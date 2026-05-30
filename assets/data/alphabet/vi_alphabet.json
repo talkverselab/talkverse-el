@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "title": "베트남어 알파벳 (Quốc ngữ)",
+    "dialect": "south",
+    "letterCount": 29,
+    "toneCount": 6,
+    "note": "발음은 남부(호치민) 기준 근사 표기. audio 필드는 vbee.ai 합성 후 채움."
+  },
+  "letters": [
+    { "upper": "A",  "lower": "a",  "name": "a",      "ko": "아",        "type": "vowel",     "example": "ba",    "exampleKo": "셋, 아버지", "audio": "" },
+    { "upper": "Ă",  "lower": "ă",  "name": "á",      "ko": "아(짧게)",  "type": "vowel",     "example": "ăn",    "exampleKo": "먹다",      "audio": "" },
+    { "upper": "Â",  "lower": "â",  "name": "ớ",      "ko": "어",        "type": "vowel",     "example": "cân",   "exampleKo": "저울",      "audio": "" },
+    { "upper": "B",  "lower": "b",  "name": "bê",     "ko": "베",        "type": "consonant", "example": "ba",    "exampleKo": "셋",        "audio": "" },
+    { "upper": "C",  "lower": "c",  "name": "xê",     "ko": "쎄(ㄲ)",    "type": "consonant", "example": "cá",    "exampleKo": "물고기",    "audio": "" },
+    { "upper": "D",  "lower": "d",  "name": "dê",     "ko": "예(남부 y)","type": "consonant", "example": "da",    "exampleKo": "피부",      "audio": "" },
+    { "upper": "Đ",  "lower": "đ",  "name": "đê",     "ko": "데(ㄷ)",    "type": "consonant", "example": "đi",    "exampleKo": "가다",      "audio": "" },
+    { "upper": "E",  "lower": "e",  "name": "e",      "ko": "애",        "type": "vowel",     "example": "me",    "exampleKo": "타마린드",  "audio": "" },
+    { "upper": "Ê",  "lower": "ê",  "name": "ê",      "ko": "에",        "type": "vowel",     "example": "đêm",   "exampleKo": "밤",        "audio": "" },
+    { "upper": "G",  "lower": "g",  "name": "giê",    "ko": "거(ㄱ)",    "type": "consonant", "example": "ga",    "exampleKo": "역(驛)",    "audio": "" },
+    { "upper": "H",  "lower": "h",  "name": "hát",    "ko": "하",        "type": "consonant", "example": "hai",   "exampleKo": "둘",        "audio": "" },
+    { "upper": "I",  "lower": "i",  "name": "i ngắn", "ko": "이",        "type": "vowel",     "example": "in",    "exampleKo": "인쇄하다",  "audio": "" },
+    { "upper": "K",  "lower": "k",  "name": "ca",     "ko": "까",        "type": "consonant", "example": "kem",   "exampleKo": "아이스크림", "audio": "" },
+    { "upper": "L",  "lower": "l",  "name": "e-lờ",   "ko": "러(ㄹ)",    "type": "consonant", "example": "lá",    "exampleKo": "잎",        "audio": "" },
+    { "upper": "M",  "lower": "m",  "name": "em-mờ",  "ko": "머(ㅁ)",    "type": "consonant", "example": "mẹ",    "exampleKo": "엄마",      "audio": "" },
+    { "upper": "N",  "lower": "n",  "name": "en-nờ",  "ko": "너(ㄴ)",    "type": "consonant", "example": "nó",    "exampleKo": "그/그것",   "audio": "" },
+    { "upper": "O",  "lower": "o",  "name": "o",      "ko": "어(입크게)","type": "vowel",     "example": "to",    "exampleKo": "크다",      "audio": "" },
+    { "upper": "Ô",  "lower": "ô",  "name": "ô",      "ko": "오",        "type": "vowel",     "example": "cô",    "exampleKo": "아가씨/선생님", "audio": "" },
+    { "upper": "Ơ",  "lower": "ơ",  "name": "ơ",      "ko": "어",        "type": "vowel",     "example": "mơ",    "exampleKo": "꿈/살구",   "audio": "" },
+    { "upper": "P",  "lower": "p",  "name": "pê",     "ko": "뻬",        "type": "consonant", "example": "pin",   "exampleKo": "건전지",    "audio": "" },
+    { "upper": "Q",  "lower": "q",  "name": "quy",    "ko": "꾸이",      "type": "consonant", "example": "quà",   "exampleKo": "선물",      "audio": "" },
+    { "upper": "R",  "lower": "r",  "name": "e-rờ",   "ko": "러(남부 r)","type": "consonant", "example": "ra",    "exampleKo": "나가다",    "audio": "" },
+    { "upper": "S",  "lower": "s",  "name": "ét-sì",  "ko": "써(남부 ʃ)","type": "consonant", "example": "sữa",   "exampleKo": "우유",      "audio": "" },
+    { "upper": "T",  "lower": "t",  "name": "tê",     "ko": "떼",        "type": "consonant", "example": "tay",   "exampleKo": "손",        "audio": "" },
+    { "upper": "U",  "lower": "u",  "name": "u",      "ko": "우",        "type": "vowel",     "example": "tu",    "exampleKo": "수행하다",  "audio": "" },
+    { "upper": "Ư",  "lower": "ư",  "name": "ư",      "ko": "으",        "type": "vowel",     "example": "tư",    "exampleKo": "넷(4)",     "audio": "" },
+    { "upper": "V",  "lower": "v",  "name": "vê",     "ko": "베(남부 y/v)","type": "consonant","example": "và",   "exampleKo": "그리고",    "audio": "" },
+    { "upper": "X",  "lower": "x",  "name": "ích-xì", "ko": "써(ㅅ)",    "type": "consonant", "example": "xe",    "exampleKo": "차/탈것",   "audio": "" },
+    { "upper": "Y",  "lower": "y",  "name": "i dài",  "ko": "이(길게)",  "type": "vowel",     "example": "y tá",  "exampleKo": "간호사",    "audio": "" }
+  ],
+  "tones": [
+    { "name": "ngang", "mark": "",  "sample": "ma", "ko": "마",  "desc": "평성 — 평평하게 유지",        "descShort": "평성",   "audio": "" },
+    { "name": "huyền", "mark": "̀",  "sample": "mà", "ko": "마↓", "desc": "현 — 낮고 부드럽게 내려감",   "descShort": "내림",   "audio": "" },
+    { "name": "sắc",   "mark": "́",  "sample": "má", "ko": "마↑", "desc": "삭 — 높고 짧게 올라감",       "descShort": "올림",   "audio": "" },
+    { "name": "hỏi",   "mark": "̉",  "sample": "mả", "ko": "마↘↗","desc": "호이 — 내렸다 다시 올라감",   "descShort": "물음",   "audio": "" },
+    { "name": "ngã",   "mark": "̃",  "sample": "mã", "ko": "마~↑","desc": "응아 — 끊겼다 급히 올라감(성문)","descShort": "꺾임",  "audio": "" },
+    { "name": "nặng",  "mark": "̣",  "sample": "mạ", "ko": "마.", "desc": "낭 — 짧고 무겁게 떨어짐(성문)", "descShort": "무겁게", "audio": "" }
+  ]
+}

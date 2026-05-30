@@ -1,0 +1,79 @@
+/// 베트남어 알파벳 한 글자.
+class AlphabetLetter {
+  final String upper;
+  final String lower;
+  final String name; // 베트남어 글자 이름 (예: "bê")
+  final String ko; // 한국어 근사 발음
+  final String type; // 'vowel' | 'consonant'
+  final String example; // 예시 단어
+  final String exampleKo; // 예시 단어 뜻
+  final String audio; // mp3 경로 (vbee 합성 후)
+
+  const AlphabetLetter({
+    required this.upper,
+    required this.lower,
+    required this.name,
+    required this.ko,
+    required this.type,
+    required this.example,
+    required this.exampleKo,
+    required this.audio,
+  });
+
+  bool get isVowel => type == 'vowel';
+
+  factory AlphabetLetter.fromJson(Map<String, dynamic> j) => AlphabetLetter(
+        upper: j['upper'] as String? ?? '',
+        lower: j['lower'] as String? ?? '',
+        name: j['name'] as String? ?? '',
+        ko: j['ko'] as String? ?? '',
+        type: j['type'] as String? ?? 'consonant',
+        example: j['example'] as String? ?? '',
+        exampleKo: j['exampleKo'] as String? ?? '',
+        audio: j['audio'] as String? ?? '',
+      );
+}
+
+/// 베트남어 6성조.
+class ToneMark {
+  final String name; // ngang, huyền, ...
+  final String mark; // 결합용 성조 부호
+  final String sample; // 예: "mà"
+  final String ko; // 한국어 근사
+  final String desc; // 설명
+  final String descShort; // 짧은 라벨
+  final String audio;
+
+  const ToneMark({
+    required this.name,
+    required this.mark,
+    required this.sample,
+    required this.ko,
+    required this.desc,
+    required this.descShort,
+    required this.audio,
+  });
+
+  factory ToneMark.fromJson(Map<String, dynamic> j) => ToneMark(
+        name: j['name'] as String? ?? '',
+        mark: j['mark'] as String? ?? '',
+        sample: j['sample'] as String? ?? '',
+        ko: j['ko'] as String? ?? '',
+        desc: j['desc'] as String? ?? '',
+        descShort: j['descShort'] as String? ?? '',
+        audio: j['audio'] as String? ?? '',
+      );
+}
+
+/// 알파벳 데이터 묶음 (글자 + 성조).
+class AlphabetData {
+  final List<AlphabetLetter> letters;
+  final List<ToneMark> tones;
+
+  const AlphabetData({required this.letters, required this.tones});
+
+  List<AlphabetLetter> get vowels =>
+      letters.where((l) => l.isVowel).toList(growable: false);
+  List<AlphabetLetter> get consonants =>
+      letters.where((l) => !l.isVowel).toList(growable: false);
+}
