@@ -55,3 +55,6 @@ _skill*.png
 
 # Audio binaries (vbee.ai 합성 mp3는 용량이 커서 git 제외)
 assets/audio/*.mp3
+
+# 임시 스크린샷
+tmp_*.png
