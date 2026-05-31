@@ -150,12 +150,6 @@ class _SolarSystemScreenState extends State<SolarSystemScreen>
               ),
               // 상단바: 타이틀 + 스트릭
               _topBar(tier),
-              // 우측 상단: 캐릭터(한 개체) → 스킬트리
-              Positioned(
-                top: 44,
-                right: 12,
-                child: _cornerCharacter(tier),
-              ),
             ],
           ),
         ),
@@ -199,6 +193,7 @@ class _SolarSystemScreenState extends State<SolarSystemScreen>
   }
 
   /// 우측 상단 캐릭터 + 장비단계 뱃지. 탭하면 스킬트리.
+  // ignore: unused_element
   Widget _cornerCharacter(int tier) {
     return GestureDetector(
       onTap: _openSkillTree,
@@ -315,11 +310,30 @@ class _SolarSystemScreenState extends State<SolarSystemScreen>
               ),
             ),
           ];
-          final pulse = 1.0 + 0.06 * math.sin(_pulse.value * math.pi * 2);
+          // 가운데: 홈 행성 + 그 위에 선 캐릭터(refapp풍). 탭하면 스킬트리.
+          final bobC = math.sin(_pulse.value * math.pi * 2) * 3;
+          const homeR = 60.0;
+          children.add(Positioned(
+            left: center.dx - homeR,
+            top: center.dy - homeR,
+            child: GestureDetector(
+              onTap: _openSkillTree,
+              behavior: HitTestBehavior.opaque,
+              child: const TinyPlanet(size: homeR * 2, color: Color(0xFF8FD9FF)),
+            ),
+          ));
           children.add(Positioned(
             left: center.dx - 50,
-            top: center.dy - 50,
-            child: Transform.scale(scale: pulse, child: const _Sun(size: 100)),
+            top: center.dy - homeR - 104 + bobC,
+            child: GestureDetector(
+              onTap: _openSkillTree,
+              behavior: HitTestBehavior.opaque,
+              child: SizedBox(
+                width: 100,
+                height: 138,
+                child: CharacterAvatar(tier: tree.weaponTier),
+              ),
+            ),
           ));
           for (final l in _levels) {
             final angle = l.phase + _orbit.value * 2 * math.pi * l.speed;
@@ -354,35 +368,6 @@ class _SolarSystemScreenState extends State<SolarSystemScreen>
           completedStages: l.completedStages,
           color: l.color),
     ));
-  }
-}
-
-class _Sun extends StatelessWidget {
-  final double size;
-  const _Sun({required this.size});
-
-  @override
-  Widget build(BuildContext context) {
-    return Container(
-      width: size,
-      height: size,
-      decoration: BoxDecoration(
-        shape: BoxShape.circle,
-        gradient: const RadialGradient(
-          colors: [Colors.white, AppTheme.gold, Color(0xFFFF8A6B)],
-          stops: [0.0, 0.5, 1.0],
-        ),
-        boxShadow: [
-          BoxShadow(
-              color: AppTheme.gold.withValues(alpha: 0.6),
-              blurRadius: size * 0.7,
-              spreadRadius: size * 0.12),
-        ],
-      ),
-      child: const Center(
-        child: Text('✦', style: TextStyle(fontSize: 28, color: Colors.white)),
-      ),
-    );
   }
 }
 

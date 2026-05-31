@@ -15,15 +15,16 @@ class AppTheme {
   static const auroraCyan = Color(0xFF66E0E0); // 시안
   static const gold = Color(0xFFFFD68A); // 금빛 별
 
-  // 캐릭터 팔레트 — 더 진한 자주색(마젠타-퍼플) 계열
-  static const violetDeep = Color(0xFF7E2A92);   // 자주 그림자
-  static const violet = Color(0xFFC23FD0);       // 자주 본색(마젠타퍼플)
-  static const violetBright = Color(0xFFE08CEE); // 밝은 자주
-  static const violetLight = Color(0xFFF7DEFB);  // 가장 연한 자주 하이라이트
+  // 캐릭터 팔레트 — Comet Ranger(연보라 라일락) 계열
+  static const violetDeep = Color(0xFF9C86DF);   // 라일락 그림자
+  static const violet = Color(0xFFC5B4FB);       // 본색(라일락)
+  static const violetBright = Color(0xFFE7DDFE); // 밝은 라일락
+  static const violetLight = Color(0xFFF7F3FF);  // 가장 연한 하이라이트
+  static const eyeDark = Color(0xFF3A2566);      // 눈동자/디테일
 
-  // 망토 — 완전 빨강
-  static const capeRed = Color(0xFFE53535);
-  static const capeRedDeep = Color(0xFFA01414);
+  // 망토 — 코멧 레드
+  static const capeRed = Color(0xFFFF6B7A);
+  static const capeRedDeep = Color(0xFFE0455A);
 
   // ── 몽환 하늘(라이트) ────────────────────────
   static const skyTop = Color(0xFF6FB1EC); // 맑은 하늘
