@@ -8,7 +8,6 @@ import '../widgets/tiny_planet.dart';
 import '../widgets/character_avatar.dart';
 import 'level_journey_screen.dart';
 import 'skill_tree_screen.dart';
-import 'poc_3d_screen.dart';
 
 /// 메인 화면 = 회화 우주.
 /// 레벨 행성이 항성 둘레를 공전. 우측 상단에 캐릭터(한 개체) → 탭하면 스킬트리.
@@ -257,10 +256,10 @@ class _SolarSystemScreenState extends State<SolarSystemScreen>
                   _openSkillTree),
               _menuItem(Icons.map_rounded, '여정', false,
                   () => _openLevel(_levels.first)),
-              // ⚠️ 임시: 프로필 자리를 3D PoC 진입점으로 사용(검증 후 원복).
-              _menuItem(Icons.threed_rotation, '3D검증', false, () {
-                Navigator.of(context).push(MaterialPageRoute<void>(
-                    builder: (_) => const Poc3dScreen()));
+              _menuItem(Icons.person_rounded, '프로필', false, () {
+                ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
+                    content: Text('프로필 — 준비 중'),
+                    duration: Duration(milliseconds: 900)));
               }),
             ],
           ),

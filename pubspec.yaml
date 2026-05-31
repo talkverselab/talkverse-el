@@ -1,7 +1,7 @@
 name: vietnamese_universe
 description: "Talkverse — 언어 학습 앱 (vi 빌드)"
 publish_to: 'none'
-version: 0.1.0+18
+version: 0.1.0+19
 
 environment:
   sdk: ^3.11.5
@@ -20,9 +20,6 @@ dependencies:
 
   # Util
   flutter_svg: ^2.0.10+1
-
-  # 3D PoC (캐릭터 3D 모델 렌더 검증용 — webview 기반 model-viewer)
-  flutter_3d_controller: ^2.3.0
 
 dev_dependencies:
   flutter_test:
@@ -57,5 +54,3 @@ flutter:
     # 캐릭터/무기 스프라이트 (GPT 생성 → tool/import_assets3.py로 슬라이스)
     - assets/character/
     - assets/weapons/
-    # 3D 모델 (.glb) — 캐릭터 3D
-    - assets/models/
