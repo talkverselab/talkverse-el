@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../core/speech_service.dart';
 import '../core/theme.dart';
 import '../data/models/alphabet.dart';
 import '../data/repositories/alphabet_repository.dart';
@@ -182,14 +183,8 @@ void _showDetail(BuildContext context, AlphabetLetter l) {
             width: double.infinity,
             child: FilledButton.icon(
               style: FilledButton.styleFrom(backgroundColor: accent),
-              onPressed: () {
-                ScaffoldMessenger.of(ctx).showSnackBar(
-                  const SnackBar(
-                    content: Text('발음 오디오 — 준비 중 (vbee.ai 합성 예정)'),
-                    duration: Duration(milliseconds: 1000),
-                  ),
-                );
-              },
+              onPressed: () =>
+                  SpeechService.instance.speak('${l.name}. ${l.example}'),
               icon: const Icon(Icons.volume_up_rounded),
               label: const Text('발음 듣기'),
             ),

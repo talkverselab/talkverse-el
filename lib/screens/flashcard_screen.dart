@@ -1,12 +1,13 @@
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
 
+import '../core/speech_service.dart';
 import '../core/theme.dart';
 import '../data/models/sentence.dart';
 import '../data/repositories/sentence_repository.dart';
 import '../widgets/dream_sky.dart';
 
-/// R1 회화 플래시카드 — 단계별(1 기능어 / 2 종결사 / 3·4 응용).
+/// R1 회화 플래시카드 — 1·2단계=기능어+종결사 통합(빈도순), 3·4단계=응용.
 /// 앞=한국어(뜻) → 탭하면 3D 플립 → 뒤=베트남어(정답). 빈도순·난이도순.
 class FlashcardScreen extends StatefulWidget {
   const FlashcardScreen({super.key});
@@ -24,9 +25,10 @@ class _FlashcardScreenState extends State<FlashcardScreen>
   int _idx = 0;
   bool _front = true; // true=한국어 보임
 
+  // 1·2단계 = 기능어+종결사 통합 100문장을 빈도순으로 분배(고빈도가 1단계).
   static const _stages = [
-    (1, '1단계 · 기능어'),
-    (2, '2단계 · 종결사'),
+    (1, '1단계 · 기초'),
+    (2, '2단계 · 기초'),
     (3, '3단계 · 응용'),
     (4, '4단계 · 응용'),
   ];
@@ -47,6 +49,7 @@ class _FlashcardScreenState extends State<FlashcardScreen>
 
   @override
   void dispose() {
+    SpeechService.instance.stop();
     _flip.dispose();
     super.dispose();
   }
@@ -301,12 +304,9 @@ class _FlashcardScreenState extends State<FlashcardScreen>
         children: [
           _roundBtn(Icons.chevron_left_rounded, hasDeck ? () => _go(-1) : null),
           _roundBtn(Icons.shuffle_rounded, hasDeck ? _shuffle : null),
-          // TTS (vbee.ai) — 추후 연결
-          _roundBtn(Icons.volume_up_rounded, hasDeck
-              ? () => ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
-                  content: Text('음성(vbee.ai) 준비 중'),
-                  duration: Duration(milliseconds: 900)))
-              : null),
+          // TTS: vbee.ai mp3 우선, 없으면 기기 내장 베트남어 음성.
+          _roundBtn(Icons.volume_up_rounded,
+              hasDeck ? () => SpeechService.instance.speak(_deck[_idx].vi) : null),
           _roundBtn(Icons.chevron_right_rounded, hasDeck ? () => _go(1) : null,
               primary: true),
         ],
