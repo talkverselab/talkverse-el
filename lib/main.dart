@@ -1,25 +1,26 @@
 import 'package:flutter/material.dart';
 
 import 'core/theme.dart';
-import 'screens/main_screen.dart';
+import 'screens/splash_screen.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
-  runApp(const VietnameseUniverseApp());
+  runApp(const UniverseApp());
 }
 
-class VietnameseUniverseApp extends StatelessWidget {
-  const VietnameseUniverseApp({super.key});
+class UniverseApp extends StatelessWidget {
+  const UniverseApp({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: '베트남어유니버스',
+      title: 'Universe',
       debugShowCheckedModeBanner: false,
-      theme: AppTheme.light(),
+      theme: AppTheme.dark(),
       darkTheme: AppTheme.dark(),
-      themeMode: ThemeMode.light,
-      home: const MainScreen(),
+      themeMode: ThemeMode.dark,
+      // 흐름: 스플래시(별·행성) → 로그인(몽환 하늘) → 솔라시스템(공전 스킬트리)
+      home: const SplashScreen(),
     );
   }
 }

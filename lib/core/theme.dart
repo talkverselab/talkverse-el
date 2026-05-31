@@ -1,16 +1,40 @@
 import 'package:flutter/material.dart';
 
-/// 베트남어유니버스 — 호치민시티 테마.
-/// 베트남 국기 빨강 + 별 노랑, 호치민 스카이라인의 청록/민트 포인트.
+/// Cosmic + dreamy 테마.
+/// - 우주(스플래시/솔라시스템): 딥 네이비 별필드 + 오로라 글로우
+/// - 몽환(로그인/온보딩): 부드러운 하늘빛 그라데이션 + serif 타이틀
 class AppTheme {
-  // 베트남 국기 빨강 — 메인 브랜드 컬러
-  static const brand = Color(0xFFDA251D);
-  // 국기 별 노랑 — 강조/포인트
-  static const star = Color(0xFFFFCD00);
-  // 호치민 스카이라인(비텍스코 타워) 청록 — 보조 포인트
-  static const teal = Color(0xFF2BB7B3);
+  // ── 우주(다크) ──────────────────────────────
+  static const spaceTop = Color(0xFF0B1026); // 깊은 네이비(상단)
+  static const spaceMid = Color(0xFF131A3A);
+  static const spaceBottom = Color(0xFF1C2350); // 보랏빛 네이비(하단)
 
-  // 홈 배경 그라데이션 (민트그린 → 연한 민트)
+  // ── 오로라 / 파스텔 액센트 ───────────────────
+  static const aurora = Color(0xFF9B7BFF); // 보라 (메인 액센트)
+  static const auroraPink = Color(0xFFFF9EC4); // 핑크
+  static const auroraCyan = Color(0xFF66E0E0); // 시안
+  static const gold = Color(0xFFFFD68A); // 금빛 별
+
+  // ── 몽환 하늘(라이트) ────────────────────────
+  static const skyTop = Color(0xFF6FB1EC); // 맑은 하늘
+  static const skyMid = Color(0xFFBFE0F5);
+  static const skyBottom = Color(0xFFFDF6F4); // 옅은 살구빛 지평선
+
+  // 행성/궤도 팔레트 (레벨별 색)
+  static const planetPalette = <Color>[
+    Color(0xFFFF9EC4), // 핑크
+    Color(0xFF9B7BFF), // 보라
+    Color(0xFF66E0E0), // 시안
+    Color(0xFFFFD68A), // 금
+    Color(0xFF7FD1A6), // 민트그린
+    Color(0xFFFF8A6B), // 코랄
+    Color(0xFF8AB4FF), // 하늘
+  ];
+
+  // ── 레거시(구 베트남 테마) — 보존된 화면 호환용 ──
+  static const brand = Color(0xFFDA251D);
+  static const star = Color(0xFFFFCD00);
+  static const teal = Color(0xFF2BB7B3);
   static const mintTop = Color(0xFFD6F5E3);
   static const mintBottom = Color(0xFFEFFBF4);
 
@@ -21,37 +45,53 @@ class AppTheme {
     'Malgun Gothic',
   ];
 
-  static ThemeData light() {
+  /// 몽환 화면용 serif 패밀리(타이틀). 번들 폰트 없이 시스템 serif로 폴백.
+  static const serifFallback = <String>[
+    'Georgia',
+    'Times New Roman',
+    'Noto Serif KR',
+    'serif',
+  ];
+
+  static ThemeData dark() {
     final scheme = ColorScheme.fromSeed(
-      seedColor: brand,
-      brightness: Brightness.light,
-    ).copyWith(secondary: teal, tertiary: star);
+      seedColor: aurora,
+      brightness: Brightness.dark,
+    ).copyWith(
+      secondary: auroraCyan,
+      tertiary: auroraPink,
+      surface: spaceMid,
+    );
     return ThemeData(
       colorScheme: scheme,
       useMaterial3: true,
-      brightness: Brightness.light,
-      scaffoldBackgroundColor: const Color(0xFFFAFAFA),
+      brightness: Brightness.dark,
+      scaffoldBackgroundColor: spaceTop,
       fontFamilyFallback: _fontFallback,
-      appBarTheme: AppBarTheme(
+      appBarTheme: const AppBarTheme(
         backgroundColor: Colors.transparent,
-        foregroundColor: scheme.onSurface,
+        foregroundColor: Colors.white,
         elevation: 0,
-        centerTitle: false,
         scrolledUnderElevation: 0,
+        centerTitle: false,
       ),
     );
   }
 
-  static ThemeData dark() {
-    final scheme = ColorScheme.fromSeed(
-      seedColor: brand,
-      brightness: Brightness.dark,
-    ).copyWith(secondary: teal, tertiary: star);
-    return ThemeData(
-      colorScheme: scheme,
-      useMaterial3: true,
-      brightness: Brightness.dark,
-      fontFamilyFallback: _fontFallback,
-    );
-  }
+  static ThemeData light() => dark();
+
+  // ── 공용 그라데이션 ──────────────────────────
+  static const spaceGradient = LinearGradient(
+    begin: Alignment.topCenter,
+    end: Alignment.bottomCenter,
+    colors: [spaceTop, spaceMid, spaceBottom],
+    stops: [0.0, 0.55, 1.0],
+  );
+
+  static const skyGradient = LinearGradient(
+    begin: Alignment.topCenter,
+    end: Alignment.bottomCenter,
+    colors: [skyTop, skyMid, skyBottom],
+    stops: [0.0, 0.55, 1.0],
+  );
 }
