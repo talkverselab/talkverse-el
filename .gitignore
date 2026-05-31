@@ -40,6 +40,9 @@ Thumbs.db
 tmp/
 tmp_vsl/
 _archive_old_db/
+_run.log
+_diag.txt
+_dev.txt
 
 # Audio binaries (vbee.ai 합성 mp3는 용량이 커서 git 제외)
 assets/audio/*.mp3
