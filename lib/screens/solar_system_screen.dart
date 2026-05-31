@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 import '../core/theme.dart';
 import '../models/skill_tree.dart';
 import '../widgets/dream_sky.dart';
-import '../widgets/glow_planet.dart';
+import '../widgets/tiny_planet.dart';
 import '../widgets/character_avatar.dart';
 import 'level_journey_screen.dart';
 import 'skill_tree_screen.dart';
@@ -401,11 +401,11 @@ class _PlanetNode extends StatelessWidget {
             alignment: Alignment.center,
             children: [
               Opacity(
-                opacity: node.locked ? 0.45 : 1.0,
-                child: GlowPlanet(
+                opacity: node.locked ? 0.5 : 1.0,
+                child: TinyPlanet(
                     size: node.planetSize,
                     color: node.color,
-                    glowStrength: node.locked ? 0.2 : 0.5),
+                    glowStrength: node.locked ? 0.15 : 0.45),
               ),
               if (node.locked)
                 const Icon(Icons.lock_rounded, size: 18, color: Colors.white70),
