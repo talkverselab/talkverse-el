@@ -47,17 +47,21 @@ class _StarfieldState extends State<Starfield>
 
   @override
   Widget build(BuildContext context) {
+    // Scaffold body는 loose 제약을 주므로 SizedBox.expand로 항상 화면을 꽉 채운다.
+    // (없으면 CustomPaint가 자식 크기에 맞춰 쪼그라들어 별/본문이 상단 띠만 렌더됨)
     return DecoratedBox(
       decoration: BoxDecoration(gradient: widget.gradient ?? AppTheme.spaceGradient),
-      child: AnimatedBuilder(
-        animation: _c,
-        builder: (context, child) {
-          return CustomPaint(
-            painter: _StarPainter(_stars, _c.value),
-            child: child,
-          );
-        },
-        child: widget.child,
+      child: SizedBox.expand(
+        child: AnimatedBuilder(
+          animation: _c,
+          builder: (context, child) {
+            return CustomPaint(
+              painter: _StarPainter(_stars, _c.value),
+              child: child,
+            );
+          },
+          child: widget.child,
+        ),
       ),
     );
   }
