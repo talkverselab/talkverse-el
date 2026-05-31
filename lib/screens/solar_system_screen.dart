@@ -115,8 +115,8 @@ class _SolarSystemScreenState extends State<SolarSystemScreen>
   void _openSkillTree() {
     Navigator.of(context).push(PageRouteBuilder<void>(
       transitionDuration: const Duration(milliseconds: 420),
-      pageBuilder: (_, __, ___) => SkillTreeScreen(tree: tree),
-      transitionsBuilder: (_, a, __, child) {
+      pageBuilder: (context, anim, secondary) => SkillTreeScreen(tree: tree),
+      transitionsBuilder: (context, a, secondary, child) {
         final cv = CurvedAnimation(parent: a, curve: Curves.easeOutCubic);
         return FadeTransition(
           opacity: cv,
@@ -350,7 +350,9 @@ class _SolarSystemScreenState extends State<SolarSystemScreen>
     }
     Navigator.of(context).push(MaterialPageRoute<void>(
       builder: (_) => LevelJourneyScreen(
-          level: l.level, completedStages: l.completedStages),
+          level: l.level,
+          completedStages: l.completedStages,
+          color: l.color),
     ));
   }
 }
