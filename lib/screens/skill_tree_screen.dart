@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../core/theme.dart';
 import '../models/skill_tree.dart';
-import '../widgets/starfield.dart';
+import '../widgets/dream_sky.dart';
 import '../widgets/character_avatar.dart';
 
 /// 캐릭터를 누르면 줌인되어 들어오는 화면.
@@ -15,8 +15,7 @@ class SkillTreeScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final tier = tree.weaponTier;
     return Scaffold(
-      body: Starfield(
-        starCount: 90,
+      body: DreamSky(
         child: SafeArea(
           child: Column(
             children: [
@@ -43,12 +42,12 @@ class SkillTreeScreen extends StatelessWidget {
         children: [
           IconButton(
             onPressed: () => Navigator.of(context).maybePop(),
-            icon: const Icon(Icons.close_rounded, color: Colors.white),
+            icon: const Icon(Icons.close_rounded, color: AppTheme.spaceTop),
           ),
           const Spacer(),
           const Text('나의 캐릭터',
               style: TextStyle(
-                  color: Colors.white,
+                  color: AppTheme.spaceTop,
                   fontSize: 18,
                   fontWeight: FontWeight.w800)),
           const Spacer(),
@@ -64,9 +63,9 @@ class SkillTreeScreen extends StatelessWidget {
       margin: const EdgeInsets.symmetric(horizontal: 24),
       padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 14),
       decoration: BoxDecoration(
-        color: Colors.white.withValues(alpha: 0.10),
+        color: Colors.white.withValues(alpha: 0.55),
         borderRadius: BorderRadius.circular(20),
-        border: Border.all(color: Colors.white.withValues(alpha: 0.15)),
+        border: Border.all(color: Colors.black.withValues(alpha: 0.06)),
       ),
       child: Row(
         children: [
@@ -75,12 +74,12 @@ class SkillTreeScreen extends StatelessWidget {
             children: [
               Text(titles[tier],
                   style: const TextStyle(
-                      color: Colors.white,
+                      color: AppTheme.spaceTop,
                       fontSize: 18,
                       fontWeight: FontWeight.w800)),
               Text('장비 단계 $tier / 5',
-                  style: TextStyle(
-                      color: Colors.white.withValues(alpha: 0.7),
+                  style: const TextStyle(
+                      color: Colors.black54,
                       fontSize: 13)),
             ],
           ),
@@ -90,7 +89,7 @@ class SkillTreeScreen extends StatelessWidget {
               padding: const EdgeInsets.only(left: 4),
               child: Icon(
                 i < tier ? Icons.star_rounded : Icons.star_border_rounded,
-                color: i < tier ? AppTheme.gold : Colors.white38,
+                color: i < tier ? AppTheme.gold : Colors.black26,
                 size: 22,
               ),
             ),
@@ -136,12 +135,12 @@ class _SkillRow extends StatelessWidget {
       child: Container(
         padding: const EdgeInsets.all(14),
         decoration: BoxDecoration(
-          color: Colors.white.withValues(alpha: 0.08),
+          color: Colors.white.withValues(alpha: 0.55),
           borderRadius: BorderRadius.circular(18),
           border: Border.all(
               color: skill.done
-                  ? AppTheme.gold.withValues(alpha: 0.6)
-                  : Colors.white.withValues(alpha: 0.12)),
+                  ? AppTheme.gold.withValues(alpha: 0.7)
+                  : Colors.black.withValues(alpha: 0.06)),
         ),
         child: Row(
           children: [
@@ -156,7 +155,7 @@ class _SkillRow extends StatelessWidget {
                   skill.done
                       ? Icons.check_rounded
                       : (unlocked ? skill.icon : Icons.lock_rounded),
-                  color: skill.done ? AppTheme.gold : Colors.white,
+                  color: skill.done ? AppTheme.gold : AppTheme.spaceTop,
                   size: 24),
             ),
             const SizedBox(width: 14),
@@ -166,12 +165,12 @@ class _SkillRow extends StatelessWidget {
                 children: [
                   Text(skill.name,
                       style: const TextStyle(
-                          color: Colors.white,
+                          color: AppTheme.spaceTop,
                           fontSize: 16,
                           fontWeight: FontWeight.w700)),
                   Text('${skill.desc}  ·  보상 ${_rewards[index]}',
-                      style: TextStyle(
-                          color: Colors.white.withValues(alpha: 0.65),
+                      style: const TextStyle(
+                          color: Colors.black54,
                           fontSize: 12)),
                   const SizedBox(height: 6),
                   ClipRRect(
@@ -179,7 +178,7 @@ class _SkillRow extends StatelessWidget {
                     child: LinearProgressIndicator(
                       value: skill.progress,
                       minHeight: 6,
-                      backgroundColor: Colors.white.withValues(alpha: 0.12),
+                      backgroundColor: Colors.black.withValues(alpha: 0.10),
                       valueColor: AlwaysStoppedAnimation(
                           skill.done ? AppTheme.gold : c),
                     ),

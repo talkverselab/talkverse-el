@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../core/theme.dart';
+import '../widgets/dream_sky.dart';
 import 'solar_system_screen.dart';
 
 /// 로그인/온보딩 (Image #1 참고): 몽환적 하늘 + serif 타이틀 + 둥근 인증 버튼.
@@ -21,8 +22,7 @@ class LoginScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: DecoratedBox(
-        decoration: const BoxDecoration(gradient: AppTheme.skyGradient),
+      body: DreamSky(
         child: SafeArea(
           child: Padding(
             padding: const EdgeInsets.symmetric(horizontal: 28),

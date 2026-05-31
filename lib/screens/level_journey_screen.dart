@@ -2,7 +2,7 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 
 import '../core/theme.dart';
-import '../widgets/starfield.dart';
+import '../widgets/dream_sky.dart';
 import '../widgets/character_avatar.dart';
 
 /// 회화 여정: 레벨 안 4단계를 경로로. 작은 캐릭터가 다음 단계로 "걸어가는" 느낌.
@@ -49,8 +49,7 @@ class _LevelJourneyScreenState extends State<LevelJourneyScreen>
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: Starfield(
-        starCount: 110,
+      body: DreamSky(
         child: SafeArea(
           child: Column(
             children: [
@@ -70,12 +69,12 @@ class _LevelJourneyScreenState extends State<LevelJourneyScreen>
         children: [
           IconButton(
             onPressed: () => Navigator.of(context).maybePop(),
-            icon: const Icon(Icons.close_rounded, color: Colors.white),
+            icon: const Icon(Icons.close_rounded, color: AppTheme.spaceTop),
           ),
           const Spacer(),
           Text('Level ${widget.level} · 회화 여정',
               style: const TextStyle(
-                  color: Colors.white,
+                  color: AppTheme.spaceTop,
                   fontSize: 18,
                   fontWeight: FontWeight.w800)),
           const Spacer(),
@@ -160,17 +159,17 @@ class _LevelJourneyScreenState extends State<LevelJourneyScreen>
     return Container(
       padding: const EdgeInsets.all(14),
       decoration: BoxDecoration(
-        color: Colors.white.withValues(alpha: 0.10),
+        color: Colors.white.withValues(alpha: 0.6),
         borderRadius: BorderRadius.circular(18),
-        border: Border.all(color: Colors.white.withValues(alpha: 0.15)),
+        border: Border.all(color: Colors.black.withValues(alpha: 0.06)),
       ),
       child: Row(
         children: [
-          const Icon(Icons.forum_rounded, color: AppTheme.auroraCyan),
+          const Icon(Icons.forum_rounded, color: AppTheme.violet),
           const SizedBox(width: 12),
           Text('회화 $done / 4 완료',
               style: const TextStyle(
-                  color: Colors.white,
+                  color: AppTheme.spaceTop,
                   fontWeight: FontWeight.w700,
                   fontSize: 15)),
           const Spacer(),
@@ -203,8 +202,8 @@ class _StageNode extends StatelessWidget {
     final color = done
         ? AppTheme.gold
         : current
-            ? AppTheme.auroraCyan
-            : Colors.white38;
+            ? AppTheme.violet
+            : Colors.black26;
     return GestureDetector(
       onTap: onTap,
       child: Column(
@@ -215,12 +214,12 @@ class _StageNode extends StatelessWidget {
             height: 68,
             decoration: BoxDecoration(
               shape: BoxShape.circle,
-              color: Colors.white.withValues(alpha: 0.10),
+              color: Colors.white.withValues(alpha: 0.7),
               border: Border.all(color: color, width: 3),
               boxShadow: current
                   ? [
                       BoxShadow(
-                          color: AppTheme.auroraCyan.withValues(alpha: 0.5),
+                          color: AppTheme.violet.withValues(alpha: 0.45),
                           blurRadius: 16)
                     ]
                   : null,
@@ -266,7 +265,7 @@ class _PathPainter extends CustomPainter {
       final paint = Paint()
         ..color = (i < completed - 1
             ? AppTheme.gold
-            : Colors.white.withValues(alpha: 0.25))
+            : Colors.black.withValues(alpha: 0.18))
         ..strokeWidth = 4
         ..strokeCap = StrokeCap.round
         ..style = PaintingStyle.stroke;

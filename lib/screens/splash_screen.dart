@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../core/theme.dart';
-import '../widgets/starfield.dart';
+import '../widgets/dream_sky.dart';
 import '../widgets/glow_planet.dart';
 import 'login_screen.dart';
 
@@ -51,8 +51,7 @@ class _SplashScreenState extends State<SplashScreen>
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: Starfield(
-        starCount: 110,
+      body: DreamSky(
         child: SafeArea(
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.center,
