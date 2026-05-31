@@ -5,7 +5,8 @@ param(
   [string]$Summary = "build"
 )
 $ErrorActionPreference = "Stop"
-$proj = "C:\Users\Johnjeon\OneDrive\talkverse\vi"
+# 프로젝트 루트 = 이 스크립트(tool/build_run.ps1)의 상위 폴더. OneDrive 경로 하드코딩 제거 → 어디로 옮겨도 동작.
+$proj = Split-Path $PSScriptRoot -Parent
 $adb = "$env:LOCALAPPDATA\Android\Sdk\platform-tools\adb.exe"
 $serial = "R3CY20HDN2K"
 Set-Location $proj
