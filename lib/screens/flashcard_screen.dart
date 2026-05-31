@@ -27,7 +27,8 @@ class _FlashcardScreenState extends State<FlashcardScreen>
   static const _stages = [
     (1, '1단계 · 기능어'),
     (2, '2단계 · 종결사'),
-    (3, '응용 (준비중)'),
+    (3, '3단계 · 응용'),
+    (4, '4단계 · 응용'),
   ];
 
   @override
@@ -134,14 +135,13 @@ class _FlashcardScreenState extends State<FlashcardScreen>
       child: Row(
         children: _stages.map((t) {
           final active = t.$1 == _stage;
-          final disabled = t.$1 == 3; // 응용 아직
           final cnt = countOf(t.$1);
           return Padding(
             padding: const EdgeInsets.only(right: 8),
             child: ChoiceChip(
-              label: Text(disabled ? t.$2 : '${t.$2} ($cnt)'),
+              label: Text('${t.$2} ($cnt)'),
               selected: active,
-              onSelected: disabled ? null : (_) => _selectStage(t.$1),
+              onSelected: (_) => _selectStage(t.$1),
             ),
           );
         }).toList(),
