@@ -2,11 +2,15 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 
 import '../core/theme.dart';
+import '../models/skill_tree.dart';
 import '../widgets/starfield.dart';
 import '../widgets/glow_planet.dart';
+import '../widgets/character_avatar.dart';
 import 'level_journey_screen.dart';
+import 'skill_tree_screen.dart';
 
-/// 회화 레벨 선택 — 레벨 행성이 항성 둘레를 공전. 레벨 탭 → 여정 화면.
+/// 메인 화면 = 회화 우주.
+/// 레벨 행성이 항성 둘레를 공전. 우측 상단에 캐릭터(한 개체) → 탭하면 스킬트리.
 class SolarSystemScreen extends StatefulWidget {
   const SolarSystemScreen({super.key});
 
@@ -41,6 +45,7 @@ class _SolarSystemScreenState extends State<SolarSystemScreen>
     with TickerProviderStateMixin {
   late final AnimationController _orbit;
   late final AnimationController _pulse;
+  final tree = SkillTree.demo;
 
   static const _levels = <_LevelNode>[
     _LevelNode(
@@ -92,12 +97,12 @@ class _SolarSystemScreenState extends State<SolarSystemScreen>
   @override
   void initState() {
     super.initState();
-    _orbit = AnimationController(
-        vsync: this, duration: const Duration(seconds: 40))
-      ..repeat();
-    _pulse = AnimationController(
-        vsync: this, duration: const Duration(seconds: 3))
-      ..repeat(reverse: true);
+    _orbit =
+        AnimationController(vsync: this, duration: const Duration(seconds: 40))
+          ..repeat();
+    _pulse =
+        AnimationController(vsync: this, duration: const Duration(seconds: 3))
+          ..repeat(reverse: true);
   }
 
   @override
@@ -107,16 +112,50 @@ class _SolarSystemScreenState extends State<SolarSystemScreen>
     super.dispose();
   }
 
+  void _openSkillTree() {
+    Navigator.of(context).push(PageRouteBuilder<void>(
+      transitionDuration: const Duration(milliseconds: 420),
+      pageBuilder: (_, __, ___) => SkillTreeScreen(tree: tree),
+      transitionsBuilder: (_, a, __, child) {
+        final cv = CurvedAnimation(parent: a, curve: Curves.easeOutCubic);
+        return FadeTransition(
+          opacity: cv,
+          child: ScaleTransition(
+            scale: Tween(begin: 0.7, end: 1.0).animate(cv),
+            alignment: Alignment.topRight,
+            child: child,
+          ),
+        );
+      },
+    ));
+  }
+
   @override
   Widget build(BuildContext context) {
+    final tier = tree.weaponTier;
     return Scaffold(
       body: Starfield(
         starCount: 120,
         child: SafeArea(
-          child: Column(
+          child: Stack(
             children: [
-              _bar(context),
-              Expanded(child: _solar()),
+              // 회화 우주(전체)
+              Positioned.fill(
+                child: Column(
+                  children: [
+                    const SizedBox(height: 52), // 상단바 공간
+                    Expanded(child: _solar()),
+                  ],
+                ),
+              ),
+              // 상단바: 타이틀 + 스트릭
+              _topBar(tier),
+              // 우측 상단: 캐릭터(한 개체) → 스킬트리
+              Positioned(
+                top: 44,
+                right: 12,
+                child: _cornerCharacter(tier),
+              ),
             ],
           ),
         ),
@@ -124,23 +163,79 @@ class _SolarSystemScreenState extends State<SolarSystemScreen>
     );
   }
 
-  Widget _bar(BuildContext context) {
+  Widget _topBar(int tier) {
     return Padding(
-      padding: const EdgeInsets.fromLTRB(8, 4, 16, 0),
+      padding: const EdgeInsets.fromLTRB(20, 8, 20, 0),
       child: Row(
         children: [
-          IconButton(
-            onPressed: () => Navigator.of(context).maybePop(),
-            icon: const Icon(Icons.close_rounded, color: Colors.white),
-          ),
-          const Spacer(),
-          const Text('회화 우주',
+          const Text('Talkverse',
               style: TextStyle(
                   color: Colors.white,
-                  fontSize: 18,
-                  fontWeight: FontWeight.w800)),
+                  fontSize: 20,
+                  fontWeight: FontWeight.w800,
+                  fontFamilyFallback: AppTheme.serifFallback)),
+          const SizedBox(width: 10),
+          const Text('회화 우주',
+              style: TextStyle(color: Colors.white60, fontSize: 13)),
           const Spacer(),
-          const SizedBox(width: 48),
+          Container(
+            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+            decoration: BoxDecoration(
+              color: Colors.white.withValues(alpha: 0.10),
+              borderRadius: BorderRadius.circular(18),
+              border: Border.all(color: Colors.white.withValues(alpha: 0.15)),
+            ),
+            child: const Row(children: [
+              Text('🔥', style: TextStyle(fontSize: 14)),
+              SizedBox(width: 4),
+              Text('5',
+                  style: TextStyle(
+                      color: Colors.white, fontWeight: FontWeight.w800)),
+            ]),
+          ),
+        ],
+      ),
+    );
+  }
+
+  /// 우측 상단 캐릭터 + 장비단계 뱃지. 탭하면 스킬트리.
+  Widget _cornerCharacter(int tier) {
+    return GestureDetector(
+      onTap: _openSkillTree,
+      child: Column(
+        children: [
+          SizedBox(
+            width: 96,
+            height: 110,
+            child: Stack(
+              clipBehavior: Clip.none,
+              children: [
+                CharacterAvatar(tier: tier),
+                Positioned(
+                  right: 0,
+                  bottom: 0,
+                  child: Container(
+                    padding:
+                        const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+                    decoration: BoxDecoration(
+                      color: Colors.black.withValues(alpha: 0.45),
+                      borderRadius: BorderRadius.circular(12),
+                    ),
+                    child: Row(children: [
+                      const Icon(Icons.star_rounded,
+                          color: AppTheme.gold, size: 13),
+                      const SizedBox(width: 3),
+                      Text('$tier/5',
+                          style: const TextStyle(
+                              color: Colors.white,
+                              fontSize: 11,
+                              fontWeight: FontWeight.w700)),
+                    ]),
+                  ),
+                ),
+              ],
+            ),
+          ),
         ],
       ),
     );
