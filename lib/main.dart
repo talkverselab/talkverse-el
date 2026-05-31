@@ -5,21 +5,21 @@ import 'screens/splash_screen.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
-  runApp(const UniverseApp());
+  runApp(const TalkverseApp());
 }
 
-class UniverseApp extends StatelessWidget {
-  const UniverseApp({super.key});
+class TalkverseApp extends StatelessWidget {
+  const TalkverseApp({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Universe',
+      title: 'Talkverse',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.dark(),
       darkTheme: AppTheme.dark(),
       themeMode: ThemeMode.dark,
-      // 흐름: 스플래시(별·행성) → 로그인(몽환 하늘) → 솔라시스템(공전 스킬트리)
+      // 흐름: 스플래시 → 로그인 → 메인(캐릭터+회화우주)
       home: const SplashScreen(),
     );
   }

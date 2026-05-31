@@ -8,7 +8,8 @@ import '../core/theme.dart';
 class Starfield extends StatefulWidget {
   final int starCount;
   final Widget? child;
-  const Starfield({super.key, this.starCount = 90, this.child});
+  final Gradient? gradient;
+  const Starfield({super.key, this.starCount = 90, this.child, this.gradient});
 
   @override
   State<Starfield> createState() => _StarfieldState();
@@ -47,7 +48,7 @@ class _StarfieldState extends State<Starfield>
   @override
   Widget build(BuildContext context) {
     return DecoratedBox(
-      decoration: const BoxDecoration(gradient: AppTheme.spaceGradient),
+      decoration: BoxDecoration(gradient: widget.gradient ?? AppTheme.spaceGradient),
       child: AnimatedBuilder(
         animation: _c,
         builder: (context, child) {

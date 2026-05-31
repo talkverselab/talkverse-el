@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../core/theme.dart';
-import 'solar_system_screen.dart';
+import 'main_home_screen.dart';
 
 /// 로그인/온보딩 (Image #1 참고): 몽환적 하늘 + serif 타이틀 + 둥근 인증 버튼.
 class LoginScreen extends StatelessWidget {
@@ -11,7 +11,7 @@ class LoginScreen extends StatelessWidget {
     Navigator.of(context).pushReplacement(
       PageRouteBuilder<void>(
         transitionDuration: const Duration(milliseconds: 700),
-        pageBuilder: (context, a, secondary) => const SolarSystemScreen(),
+        pageBuilder: (context, a, secondary) => const MainHomeScreen(),
         transitionsBuilder: (context, a, secondary, child) =>
             FadeTransition(opacity: a, child: child),
       ),
@@ -35,7 +35,7 @@ class LoginScreen extends StatelessWidget {
                 const SizedBox(height: 18),
                 // serif 히어로 타이틀
                 const Text(
-                  'Universe',
+                  'Talkverse',
                   textAlign: TextAlign.center,
                   style: TextStyle(
                     fontFamilyFallback: AppTheme.serifFallback,

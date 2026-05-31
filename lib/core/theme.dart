@@ -15,6 +15,12 @@ class AppTheme {
   static const auroraCyan = Color(0xFF66E0E0); // 시안
   static const gold = Color(0xFFFFD68A); // 금빛 별
 
+  // 밝은 보라(브랜드 전환) + 캐릭터 팔레트
+  static const violetDeep = Color(0xFF2A1A5E);
+  static const violet = Color(0xFF5B3FB5);
+  static const violetBright = Color(0xFF8A6BF0);
+  static const violetLight = Color(0xFFC4B0FF);
+
   // ── 몽환 하늘(라이트) ────────────────────────
   static const skyTop = Color(0xFF6FB1EC); // 맑은 하늘
   static const skyMid = Color(0xFFBFE0F5);
@@ -92,6 +98,14 @@ class AppTheme {
     begin: Alignment.topCenter,
     end: Alignment.bottomCenter,
     colors: [skyTop, skyMid, skyBottom],
+    stops: [0.0, 0.55, 1.0],
+  );
+
+  // 밝은 보라 배경 (캐릭터/메인/스킬트리/여정 화면)
+  static const purpleGradient = LinearGradient(
+    begin: Alignment.topCenter,
+    end: Alignment.bottomCenter,
+    colors: [Color(0xFF3A2A86), Color(0xFF5B3FB5), Color(0xFF8A6BF0)],
     stops: [0.0, 0.55, 1.0],
   );
 }
