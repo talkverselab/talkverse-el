@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
 
-/// 베트남어 스킬트리 노드 종류.
-enum SkillKind { alphabet, tone, grammar1, grammar2, grammar3 }
+/// 베트남어 스킬트리 노드 종류 (학습 순서대로).
+/// 알파벳 → 호칭 → 기초문법 → 어감종결사 → 성조연습.
+enum SkillKind { alphabet, address, grammarBasic, particles, tone }
 
 class Skill {
   final SkillKind kind;
@@ -27,7 +28,7 @@ class SkillTree {
 
   int get weaponTier => skills.where((s) => s.done).length;
 
-  /// 데모 상태: 알파벳 완료, 성조 진행 중.
+  /// 데모 상태: 알파벳 완료, 호칭 진행 중, 이후 잠김.
   static const demo = SkillTree([
     Skill(
         kind: SkillKind.alphabet,
@@ -36,28 +37,28 @@ class SkillTree {
         icon: Icons.abc_rounded,
         progress: 1.0),
     Skill(
+        kind: SkillKind.address,
+        name: '호칭',
+        desc: 'xưng hô — anh·em·con 관계 호칭',
+        icon: Icons.groups_rounded,
+        progress: 0.45),
+    Skill(
+        kind: SkillKind.grammarBasic,
+        name: '문법 1',
+        desc: '기초 문법 — 어순·기본 문형',
+        icon: Icons.short_text_rounded,
+        progress: 0),
+    Skill(
+        kind: SkillKind.particles,
+        name: '문법 2',
+        desc: '어감 종결사 — 말끝 뉘앙스 nha·hả·à',
+        icon: Icons.emoji_emotions_rounded,
+        progress: 0),
+    Skill(
         kind: SkillKind.tone,
         name: '성조 연습',
         desc: '6성조 듣기·발음',
         icon: Icons.graphic_eq_rounded,
-        progress: 0.5),
-    Skill(
-        kind: SkillKind.grammar1,
-        name: '문법 1',
-        desc: '기본 어순·호칭',
-        icon: Icons.looks_one_rounded,
-        progress: 0),
-    Skill(
-        kind: SkillKind.grammar2,
-        name: '문법 2',
-        desc: '종결사·의문',
-        icon: Icons.looks_two_rounded,
-        progress: 0),
-    Skill(
-        kind: SkillKind.grammar3,
-        name: '문법 3',
-        desc: '시제·복문',
-        icon: Icons.looks_3_rounded,
         progress: 0),
   ]);
 }
