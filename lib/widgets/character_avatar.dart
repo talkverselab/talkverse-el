@@ -46,13 +46,16 @@ class _CharacterAvatarState extends State<CharacterAvatar>
   Widget build(BuildContext context) {
     return AnimatedBuilder(
       animation: Listenable.merge([_capeCtrl, _breatheCtrl]),
-      builder: (context, _) => CustomPaint(
-        painter: _CharPainter(
-          tier: widget.tier,
-          cape: _capeCtrl.value,
-          breathe: _breatheCtrl.value,
+      builder: (context, _) => Opacity(
+        opacity: 0.82, // 전체적으로 반투명(은은하게)
+        child: CustomPaint(
+          painter: _CharPainter(
+            tier: widget.tier,
+            cape: _capeCtrl.value,
+            breathe: _breatheCtrl.value,
+          ),
+          size: Size.infinite,
         ),
-        size: Size.infinite,
       ),
     );
   }
@@ -87,7 +90,7 @@ class _CharPainter extends CustomPainter {
       r,
       Paint()
         ..shader = RadialGradient(colors: [
-          AppTheme.violetLight.withValues(alpha: 0.40),
+          AppTheme.violetLight.withValues(alpha: 0.28),
           AppTheme.violet.withValues(alpha: 0.0),
         ]).createShader(Rect.fromCircle(center: center, radius: r)),
     );

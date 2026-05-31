@@ -15,11 +15,11 @@ class AppTheme {
   static const auroraCyan = Color(0xFF66E0E0); // 시안
   static const gold = Color(0xFFFFD68A); // 금빛 별
 
-  // 캐릭터 팔레트 — 연한 자주색(라일락/모브) 계열
-  static const violetDeep = Color(0xFF6A3D7A);   // 자주 그림자
-  static const violet = Color(0xFF9B6FB0);       // 자주 본색
-  static const violetBright = Color(0xFFC79BD6); // 밝은 라일락
-  static const violetLight = Color(0xFFEAD4F2);  // 가장 연한 라일락 하이라이트
+  // 캐릭터 팔레트 — 더 자주색(마젠타-퍼플) 계열
+  static const violetDeep = Color(0xFF7A3A86);   // 자주 그림자
+  static const violet = Color(0xFFB05FC0);       // 자주 본색(마젠타퍼플)
+  static const violetBright = Color(0xFFD49BE0); // 밝은 자주
+  static const violetLight = Color(0xFFF0D8F5);  // 가장 연한 자주 하이라이트
 
   // ── 몽환 하늘(라이트) ────────────────────────
   static const skyTop = Color(0xFF6FB1EC); // 맑은 하늘

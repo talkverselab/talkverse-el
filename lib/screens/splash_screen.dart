@@ -55,33 +55,40 @@ class _SplashScreenState extends State<SplashScreen>
         starCount: 110,
         child: SafeArea(
           child: Column(
+            crossAxisAlignment: CrossAxisAlignment.center,
             children: [
               const Spacer(flex: 3),
-              AnimatedBuilder(
-                animation: _float,
-                builder: (context, child) {
-                  final dy = (_float.value - 0.5) * 22;
-                  return Transform.translate(
-                      offset: Offset(0, dy), child: child);
-                },
-                child: const GlowPlanet(
-                  size: 180,
-                  color: AppTheme.violetBright,
-                  glowColor: AppTheme.aurora,
-                  glowStrength: 0.7,
+              // 연한 자주색 행성 (은은한 글로우)
+              Center(
+                child: AnimatedBuilder(
+                  animation: _float,
+                  builder: (context, child) {
+                    final dy = (_float.value - 0.5) * 22;
+                    return Transform.translate(
+                        offset: Offset(0, dy), child: child);
+                  },
+                  child: const GlowPlanet(
+                    size: 170,
+                    color: AppTheme.violetLight,
+                    glowColor: AppTheme.violetBright,
+                    glowStrength: 0.4,
+                  ),
                 ),
               ),
               const Spacer(flex: 3),
-              Container(
-                width: 72,
-                height: 72,
-                decoration: const BoxDecoration(
-                    color: Colors.white, shape: BoxShape.circle),
-                child: Center(
-                  child: RotationTransition(
-                    turns: _spin,
-                    child: const Icon(Icons.autorenew_rounded,
-                        color: AppTheme.spaceMid, size: 30),
+              Center(
+                child: Container(
+                  width: 68,
+                  height: 68,
+                  decoration: BoxDecoration(
+                      color: Colors.white.withValues(alpha: 0.92),
+                      shape: BoxShape.circle),
+                  child: Center(
+                    child: RotationTransition(
+                      turns: _spin,
+                      child: const Icon(Icons.autorenew_rounded,
+                          color: AppTheme.violet, size: 28),
+                    ),
                   ),
                 ),
               ),

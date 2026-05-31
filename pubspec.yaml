@@ -1,7 +1,7 @@
 name: vietnamese_universe
 description: "Talkverse — 언어 학습 앱 (vi 빌드)"
 publish_to: 'none'
-version: 0.1.0+4
+version: 0.1.0+6
 
 environment:
   sdk: ^3.11.5
