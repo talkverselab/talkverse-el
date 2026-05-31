@@ -39,16 +39,16 @@ class _CharacterAvatarState extends State<CharacterAvatar>
   static const double _charAspect = 699 / 938;
 
   // 들린 주먹(그립) 위치 — 캐릭터 프레임 기준 분수 좌표.
-  static const double _gripFx = 0.105;
-  static const double _gripFy = 0.52;
+  static const double _gripFx = 0.095;
+  static const double _gripFy = 0.56;
 
-  // tier별 무기: 에셋 경로 · 가로세로비 · 캐릭터높이 대비 무기높이 · 그립이 무기 세로에서 차지하는 비율(아래에서).
+  // tier별 무기: 에셋 경로 · 가로세로비 · 캐릭터높이 대비 무기높이 · 그립 앵커(무기 세로에서 위에서부터 비율, 1=핸들끝).
   static const Map<int, _Weapon> _weapons = {
-    1: _Weapon('assets/weapons/w1_staff.png', 96 / 424, 0.52, 0.80),
-    2: _Weapon('assets/weapons/w2_sword.png', 200 / 607, 0.50, 0.82),
-    3: _Weapon('assets/weapons/w3_axe.png', 248 / 572, 0.50, 0.80),
-    4: _Weapon('assets/weapons/w4_scimitar.png', 190 / 720, 0.58, 0.82),
-    5: _Weapon('assets/weapons/w5_grandstaff.png', 286 / 735, 0.60, 0.80),
+    1: _Weapon('assets/weapons/w1_staff.png', 96 / 424, 0.52, 0.88),
+    2: _Weapon('assets/weapons/w2_sword.png', 200 / 607, 0.50, 0.85),
+    3: _Weapon('assets/weapons/w3_axe.png', 248 / 572, 0.50, 0.85),
+    4: _Weapon('assets/weapons/w4_scimitar.png', 190 / 720, 0.58, 0.86),
+    5: _Weapon('assets/weapons/w5_grandstaff.png', 286 / 735, 0.60, 0.88),
   };
 
   @override
@@ -111,7 +111,7 @@ class _CharacterAvatarState extends State<CharacterAvatar>
     final gripY = oy + fh * _gripFy;
     // 무기를 그립점에 맞춰 배치(무기의 gripFromBottom 지점이 주먹에 오도록).
     final left = gripX - ww / 2;
-    final top = gripY - wh * weapon.gripFromBottom;
+    final top = gripY - wh * weapon.gripAnchor;
     return Positioned(
       left: left,
       top: top,
@@ -134,6 +134,6 @@ class _Weapon {
   final String path;
   final double aspect; // 가로/세로
   final double heightFactor; // 캐릭터 프레임 높이 대비
-  final double gripFromBottom; // 그립이 무기 세로에서 아래로부터 차지하는 비율
-  const _Weapon(this.path, this.aspect, this.heightFactor, this.gripFromBottom);
+  final double gripAnchor; // 그립점 = 무기 세로에서 위에서부터의 비율(1=핸들 끝)
+  const _Weapon(this.path, this.aspect, this.heightFactor, this.gripAnchor);
 }
