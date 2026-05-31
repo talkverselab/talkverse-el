@@ -4,10 +4,10 @@ import 'package:flutter/material.dart';
 /// - 우주(스플래시/솔라시스템): 딥 네이비 별필드 + 오로라 글로우
 /// - 몽환(로그인/온보딩): 부드러운 하늘빛 그라데이션 + serif 타이틀
 class AppTheme {
-  // ── 우주(다크) ──────────────────────────────
-  static const spaceTop = Color(0xFF0B1026); // 깊은 네이비(상단)
-  static const spaceMid = Color(0xFF131A3A);
-  static const spaceBottom = Color(0xFF1C2350); // 보랏빛 네이비(하단)
+  // ── 우주(다크지만 최대한 밝게) ───────────────
+  static const spaceTop = Color(0xFF1B2452); // 밝은 네이비(상단)
+  static const spaceMid = Color(0xFF273164);
+  static const spaceBottom = Color(0xFF394390); // 보랏빛 밝은 네이비(하단)
 
   // ── 오로라 / 파스텔 액센트 ───────────────────
   static const aurora = Color(0xFF9B7BFF); // 보라 (메인 액센트)
@@ -15,11 +15,15 @@ class AppTheme {
   static const auroraCyan = Color(0xFF66E0E0); // 시안
   static const gold = Color(0xFFFFD68A); // 금빛 별
 
-  // 캐릭터 팔레트 — 더 자주색(마젠타-퍼플) 계열
-  static const violetDeep = Color(0xFF7A3A86);   // 자주 그림자
-  static const violet = Color(0xFFB05FC0);       // 자주 본색(마젠타퍼플)
-  static const violetBright = Color(0xFFD49BE0); // 밝은 자주
-  static const violetLight = Color(0xFFF0D8F5);  // 가장 연한 자주 하이라이트
+  // 캐릭터 팔레트 — 더 진한 자주색(마젠타-퍼플) 계열
+  static const violetDeep = Color(0xFF7E2A92);   // 자주 그림자
+  static const violet = Color(0xFFC23FD0);       // 자주 본색(마젠타퍼플)
+  static const violetBright = Color(0xFFE08CEE); // 밝은 자주
+  static const violetLight = Color(0xFFF7DEFB);  // 가장 연한 자주 하이라이트
+
+  // 망토 — 완전 빨강
+  static const capeRed = Color(0xFFE53535);
+  static const capeRedDeep = Color(0xFFA01414);
 
   // ── 몽환 하늘(라이트) ────────────────────────
   static const skyTop = Color(0xFF6FB1EC); // 맑은 하늘

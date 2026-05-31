@@ -134,6 +134,7 @@ class _SolarSystemScreenState extends State<SolarSystemScreen>
   Widget build(BuildContext context) {
     final tier = tree.weaponTier;
     return Scaffold(
+      bottomNavigationBar: _bottomMenu(),
       body: Starfield(
         starCount: 120,
         child: SafeArea(
@@ -237,6 +238,61 @@ class _SolarSystemScreenState extends State<SolarSystemScreen>
             ),
           ),
         ],
+      ),
+    );
+  }
+
+  // 하단 메뉴(글래스) — 회화우주 / 스킬트리 / 여정 / 프로필
+  Widget _bottomMenu() {
+    return Container(
+      decoration: BoxDecoration(
+        color: Colors.white.withValues(alpha: 0.06),
+        border: Border(
+            top: BorderSide(color: Colors.white.withValues(alpha: 0.12))),
+      ),
+      child: SafeArea(
+        top: false,
+        child: Padding(
+          padding: const EdgeInsets.symmetric(vertical: 8),
+          child: Row(
+            mainAxisAlignment: MainAxisAlignment.spaceAround,
+            children: [
+              _menuItem(Icons.public_rounded, '회화우주', true, () {}),
+              _menuItem(Icons.account_tree_rounded, '스킬트리', false,
+                  _openSkillTree),
+              _menuItem(Icons.map_rounded, '여정', false,
+                  () => _openLevel(_levels.first)),
+              _menuItem(Icons.person_rounded, '프로필', false, () {
+                ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
+                    content: Text('프로필 — 준비 중'),
+                    duration: Duration(milliseconds: 900)));
+              }),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+
+  Widget _menuItem(IconData icon, String label, bool active, VoidCallback onTap) {
+    final color = active ? AppTheme.aurora : Colors.white60;
+    return InkWell(
+      onTap: onTap,
+      borderRadius: BorderRadius.circular(14),
+      child: Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 4),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Icon(icon, color: color, size: 24),
+            const SizedBox(height: 3),
+            Text(label,
+                style: TextStyle(
+                    color: color,
+                    fontSize: 11,
+                    fontWeight: active ? FontWeight.w700 : FontWeight.w500)),
+          ],
+        ),
       ),
     );
   }
