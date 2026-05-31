@@ -2,13 +2,19 @@ import 'package:audioplayers/audioplayers.dart';
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:flutter_tts/flutter_tts.dart';
 
+import 'app_prefs.dart';
+
+/// 화자 성별 — 오디오는 남/여 따로 보관. R1은 모두 여성.
+enum Gender { female, male }
+
 /// 발음 재생 서비스.
 ///
 /// 파일명은 **베트남어 원어**에서 결정론적으로 만든다(인덱스/순서 무관).
-/// → 문장 정렬이 바뀌어도 같은 베트남어면 같은 mp3를 가리킨다.
-///   예: "Mày biết gì không?" → assets/audio/Mày_biết_gì_không.mp3
+/// 경로는 **지역/성별**로 분리: `assets/audio/{south|north}/{female|male}/{slug}.mp3`
+///   예: 남부 여성 "Mày biết gì không?" → assets/audio/south/female/Mày_biết_gì_không.mp3
 ///
-/// vbee.ai 합성 mp3가 있으면 그걸 재생, 없으면 기기 내장 TTS(vi-VN)로 폴백.
+/// 조회 순서: 현지역·요청성별 → 현지역·여성 → 북부·여성(edge-tts 기본) → 기기 TTS(vi-VN).
+/// → vbee 남부 mp3를 south/female 에 넣으면 남부 사용자에게 자동 적용.
 class SpeechService {
   SpeechService._();
   static final SpeechService instance = SpeechService._();
@@ -27,9 +33,6 @@ class SpeechService {
     return s;
   }
 
-  /// assets/audio/ 루트 기준 상대 경로(audioplayers AssetSource용).
-  static String _audioPath(String vi) => 'audio/${slug(vi)}.mp3';
-
   Future<void> _initTts() async {
     if (_ttsReady) return;
     await _tts.setLanguage('vi-VN');
@@ -47,14 +50,23 @@ class SpeechService {
     }
   }
 
-  /// 베트남어 문장을 재생. vbee mp3 우선, 없으면 기기 TTS.
-  Future<void> speak(String vi) async {
-    final rel = _audioPath(vi);
-    final has = await _hasAsset('assets/$rel');
-    if (has) {
-      await _player.stop();
-      await _player.play(AssetSource(rel));
-      return;
+  /// 베트남어 문장을 재생. 지역/성별 mp3 우선, 없으면 기기 TTS.
+  Future<void> speak(String vi, {Gender gender = Gender.female}) async {
+    final sl = slug(vi);
+    final region = AppPrefs.regionKey; // 'south' | 'north'
+    final g = gender == Gender.male ? 'male' : 'female';
+    // 우선순위: 현지역·요청성별 → 현지역·여성 → 북부·여성(기본) → 기기 TTS.
+    final candidates = <String>{
+      'audio/$region/$g/$sl.mp3',
+      'audio/$region/female/$sl.mp3',
+      'audio/north/female/$sl.mp3',
+    };
+    for (final rel in candidates) {
+      if (await _hasAsset('assets/$rel')) {
+        await _player.stop();
+        await _player.play(AssetSource(rel));
+        return;
+      }
     }
     await _initTts();
     await _tts.stop();

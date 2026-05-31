@@ -19,7 +19,8 @@ from pathlib import Path
 import edge_tts
 
 ROOT = Path(__file__).resolve().parent.parent
-AUDIO = ROOT / 'assets' / 'audio'
+# 북부(하노이) 여성 — edge-tts. 지역/성별 분리 보관.
+AUDIO = ROOT / 'assets' / 'audio' / 'north' / 'female'
 PUNCT = re.compile(r'[\\/?!.,;:"*<>|…“”\'`()\[\]{}]')
 WS = re.compile(r'\s+')
 VOICES = {'female': 'vi-VN-HoaiMyNeural', 'male': 'vi-VN-NamMinhNeural'}
