@@ -4,6 +4,7 @@ import '../core/theme.dart';
 import '../models/skill_tree.dart';
 import '../widgets/dream_sky.dart';
 import '../widgets/character_avatar.dart';
+import 'function_word_screen.dart';
 import 'particle_screen.dart';
 
 /// 캐릭터를 누르면 줌인되는 화면 — 게임형 스킬(탤런트) 트리.
@@ -18,6 +19,7 @@ class SkillTreeScreen extends StatelessWidget {
     '⚔️ 검',
     '🤺 대검',
     '🔮 마법 스태프',
+    '👑 왕관',
   ];
 
   @override
@@ -53,6 +55,11 @@ class SkillTreeScreen extends StatelessWidget {
                         if (s.kind == SkillKind.particles) {
                           Navigator.of(context).push(MaterialPageRoute<void>(
                               builder: (_) => const ParticleScreen()));
+                          return;
+                        }
+                        if (s.kind == SkillKind.grammarFunc) {
+                          Navigator.of(context).push(MaterialPageRoute<void>(
+                              builder: (_) => const FunctionWordScreen()));
                           return;
                         }
                         ScaffoldMessenger.of(context).showSnackBar(
@@ -100,7 +107,8 @@ class SkillTreeScreen extends StatelessWidget {
   }
 
   Widget _statusCard(int tier) {
-    const titles = ['견습생', '수련생', '주문술사', '검사', '기사', '대마법사'];
+    const titles = ['견습생', '수련생', '주문술사', '검사', '기사', '대마법사', '전설'];
+    final t = tier.clamp(0, titles.length - 1);
     return Container(
       margin: const EdgeInsets.symmetric(horizontal: 24),
       padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 14),
@@ -114,7 +122,7 @@ class SkillTreeScreen extends StatelessWidget {
           Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(titles[tier],
+              Text(titles[t],
                   style: const TextStyle(
                       color: AppTheme.spaceTop,
                       fontSize: 18,

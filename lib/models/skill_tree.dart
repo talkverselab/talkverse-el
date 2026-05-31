@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 
 /// 베트남어 스킬트리 노드 종류 (학습 순서대로).
-/// 알파벳 → 호칭 → 기초문법 → 어감종결사 → 성조연습.
-enum SkillKind { alphabet, address, grammarBasic, particles, tone }
+/// 알파벳 → 호칭 → 기초문법 → 어감종결사 → 기능어 → 성조연습.
+enum SkillKind { alphabet, address, grammarBasic, particles, grammarFunc, tone }
 
 class Skill {
   final SkillKind kind;
@@ -53,6 +53,12 @@ class SkillTree {
         name: '문법 2',
         desc: '어감 종결사 — 말끝 뉘앙스 nha·hả·à',
         icon: Icons.emoji_emotions_rounded,
+        progress: 0),
+    Skill(
+        kind: SkillKind.grammarFunc,
+        name: '문법 3',
+        desc: '기능어 — 부정·의문·시제·전치사 등',
+        icon: Icons.extension_rounded,
         progress: 0),
     Skill(
         kind: SkillKind.tone,

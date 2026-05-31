@@ -1,0 +1,169 @@
+import 'package:flutter/material.dart';
+
+import '../core/theme.dart';
+import '../data/models/function_word.dart';
+import '../data/repositories/function_word_repository.dart';
+import '../widgets/dream_sky.dart';
+
+/// 기능어 학습 화면 (문법 3). 부류별(부정·의문사·시제…)로 묶어 보여준다.
+class FunctionWordScreen extends StatelessWidget {
+  const FunctionWordScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      body: SizedBox.expand(
+        child: DreamSky(
+          child: SafeArea(
+            child: Column(
+              children: [
+                _bar(context),
+                const Padding(
+                  padding: EdgeInsets.fromLTRB(22, 2, 22, 10),
+                  child: Text(
+                    '문장을 짜는 \'기능어\' — 부류별로 묶었어요. (호칭 대명사는 호칭에서 따로)',
+                    style: TextStyle(color: Colors.black54, fontSize: 13),
+                  ),
+                ),
+                Expanded(
+                  child: FutureBuilder<List<FunctionGroup>>(
+                    future: FunctionWordRepository.instance.load(),
+                    builder: (context, snap) {
+                      if (!snap.hasData) {
+                        return const Center(
+                            child: CircularProgressIndicator());
+                      }
+                      final groups = snap.data!;
+                      return ListView.builder(
+                        padding: const EdgeInsets.fromLTRB(16, 4, 16, 28),
+                        itemCount: groups.length,
+                        itemBuilder: (context, i) =>
+                            _GroupCard(group: groups[i], index: i),
+                      );
+                    },
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+
+  Widget _bar(BuildContext context) {
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(8, 4, 16, 0),
+      child: Row(
+        children: [
+          IconButton(
+            onPressed: () => Navigator.of(context).maybePop(),
+            icon: const Icon(Icons.close_rounded, color: AppTheme.spaceTop),
+          ),
+          const Spacer(),
+          const Text('기능어',
+              style: TextStyle(
+                  color: AppTheme.spaceTop,
+                  fontSize: 18,
+                  fontWeight: FontWeight.w800)),
+          const Spacer(),
+          const SizedBox(width: 48),
+        ],
+      ),
+    );
+  }
+}
+
+class _GroupCard extends StatelessWidget {
+  final FunctionGroup group;
+  final int index;
+  const _GroupCard({required this.group, required this.index});
+
+  @override
+  Widget build(BuildContext context) {
+    final color =
+        AppTheme.planetPalette[index % AppTheme.planetPalette.length];
+    return Container(
+      margin: const EdgeInsets.only(bottom: 12),
+      padding: const EdgeInsets.fromLTRB(14, 12, 14, 6),
+      decoration: BoxDecoration(
+        color: Colors.white.withValues(alpha: 0.62),
+        borderRadius: BorderRadius.circular(18),
+        border: Border.all(color: Colors.black.withValues(alpha: 0.06)),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          // 부류 헤더
+          Row(
+            children: [
+              Text(group.emoji, style: const TextStyle(fontSize: 20)),
+              const SizedBox(width: 8),
+              Text(group.title,
+                  style: const TextStyle(
+                      color: AppTheme.spaceTop,
+                      fontSize: 17,
+                      fontWeight: FontWeight.w900)),
+              const SizedBox(width: 8),
+              Container(
+                padding:
+                    const EdgeInsets.symmetric(horizontal: 7, vertical: 2),
+                decoration: BoxDecoration(
+                  color: color.withValues(alpha: 0.18),
+                  borderRadius: BorderRadius.circular(8),
+                ),
+                child: Text('${group.words.length}',
+                    style: TextStyle(
+                        color: color,
+                        fontSize: 12,
+                        fontWeight: FontWeight.w800)),
+              ),
+            ],
+          ),
+          const SizedBox(height: 4),
+          const Divider(height: 14),
+          // 단어들
+          for (final word in group.words) _wordRow(word, color),
+        ],
+      ),
+    );
+  }
+
+  Widget _wordRow(FunctionWord word, Color color) {
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 8),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              SizedBox(
+                width: 96,
+                child: Text(word.w,
+                    style: const TextStyle(
+                        color: AppTheme.spaceTop,
+                        fontSize: 16,
+                        fontWeight: FontWeight.w800)),
+              ),
+              Expanded(
+                child: Text(word.ko,
+                    style: const TextStyle(
+                        color: Colors.black87, fontSize: 14)),
+              ),
+            ],
+          ),
+          if (word.ex.isNotEmpty)
+            Padding(
+              padding: const EdgeInsets.only(left: 96, top: 1),
+              child: Text(word.ex,
+                  style: TextStyle(
+                      color: color.withValues(alpha: 0.95),
+                      fontSize: 12.5,
+                      fontWeight: FontWeight.w600)),
+            ),
+        ],
+      ),
+    );
+  }
+}
