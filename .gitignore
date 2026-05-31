@@ -44,8 +44,14 @@ _run.log
 _diag.txt
 _dev.txt
 _logcat.txt
+_build.log
 _shot*.png
 _s[0-9]*.png
+_splash*.png
+_uni*.png
+_main*.png
+_journey*.png
+_skill*.png
 
 # Audio binaries (vbee.ai 합성 mp3는 용량이 커서 git 제외)
 assets/audio/*.mp3
