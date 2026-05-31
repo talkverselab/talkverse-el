@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 
 import '../core/theme.dart';
 import '../models/skill_tree.dart';
-import '../widgets/starfield.dart';
+import '../widgets/dream_sky.dart';
 import '../widgets/glow_planet.dart';
 import '../widgets/character_avatar.dart';
 import 'level_journey_screen.dart';
@@ -135,8 +135,7 @@ class _SolarSystemScreenState extends State<SolarSystemScreen>
     final tier = tree.weaponTier;
     return Scaffold(
       bottomNavigationBar: _bottomMenu(),
-      body: Starfield(
-        starCount: 120,
+      body: DreamSky(
         child: SafeArea(
           child: Stack(
             children: [
@@ -171,27 +170,27 @@ class _SolarSystemScreenState extends State<SolarSystemScreen>
         children: [
           const Text('Talkverse',
               style: TextStyle(
-                  color: Colors.white,
+                  color: AppTheme.spaceTop,
                   fontSize: 20,
                   fontWeight: FontWeight.w800,
                   fontFamilyFallback: AppTheme.serifFallback)),
           const SizedBox(width: 10),
           const Text('회화 우주',
-              style: TextStyle(color: Colors.white60, fontSize: 13)),
+              style: TextStyle(color: Colors.black54, fontSize: 13)),
           const Spacer(),
           Container(
             padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
             decoration: BoxDecoration(
-              color: Colors.white.withValues(alpha: 0.10),
+              color: Colors.white.withValues(alpha: 0.55),
               borderRadius: BorderRadius.circular(18),
-              border: Border.all(color: Colors.white.withValues(alpha: 0.15)),
+              border: Border.all(color: Colors.white.withValues(alpha: 0.8)),
             ),
             child: const Row(children: [
               Text('🔥', style: TextStyle(fontSize: 14)),
               SizedBox(width: 4),
               Text('5',
                   style: TextStyle(
-                      color: Colors.white, fontWeight: FontWeight.w800)),
+                      color: Colors.black87, fontWeight: FontWeight.w800)),
             ]),
           ),
         ],
@@ -246,9 +245,9 @@ class _SolarSystemScreenState extends State<SolarSystemScreen>
   Widget _bottomMenu() {
     return Container(
       decoration: BoxDecoration(
-        color: Colors.white.withValues(alpha: 0.06),
+        color: Colors.white.withValues(alpha: 0.65),
         border: Border(
-            top: BorderSide(color: Colors.white.withValues(alpha: 0.12))),
+            top: BorderSide(color: Colors.black.withValues(alpha: 0.06))),
       ),
       child: SafeArea(
         top: false,
@@ -275,7 +274,7 @@ class _SolarSystemScreenState extends State<SolarSystemScreen>
   }
 
   Widget _menuItem(IconData icon, String label, bool active, VoidCallback onTap) {
-    final color = active ? AppTheme.aurora : Colors.white60;
+    final color = active ? AppTheme.violet : Colors.black54;
     return InkWell(
       onTap: onTap,
       borderRadius: BorderRadius.circular(14),
@@ -441,7 +440,7 @@ class _OrbitPainter extends CustomPainter {
     final paint = Paint()
       ..style = PaintingStyle.stroke
       ..strokeWidth = 1
-      ..color = Colors.white.withValues(alpha: 0.10);
+      ..color = Colors.black.withValues(alpha: 0.07);
     for (final r in radii) {
       c.drawCircle(center, r, paint);
     }
