@@ -1,5 +1,6 @@
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 
 /// Talkverse 마스코트 "Comet Ranger" — GPT 생성 스프라이트(빈손 영웅) + tier 무기 PNG 오버레이.
 ///
@@ -35,12 +36,12 @@ class _CharacterAvatarState extends State<CharacterAvatar>
     super.dispose();
   }
 
-  // 캐릭터 스프라이트 비율(가로/세로). 새 플랫 마스코트(803×1278).
-  static const double _charAspect = 803 / 1278;
+  // 캐릭터 SVG 비율(viewBox 300×400).
+  static const double _charAspect = 300 / 400;
 
-  // 든 주먹(그립) 위치 — 캐릭터 프레임 기준 분수 좌표(새 캐릭터 우하단 주먹).
-  static const double _gripFx = 0.60;
-  static const double _gripFy = 0.70;
+  // 든 손(그립) 위치 — SVG 우측 흰 장갑 (208,270)/(300,400).
+  static const double _gripFx = 0.69;
+  static const double _gripFy = 0.675;
 
   // tier별 무기: 에셋 경로 · 가로세로비 · 캐릭터높이 대비 무기높이 · 그립 앵커(무기 세로에서 위에서부터 비율, 1=핸들끝).
   static const Map<int, _Weapon> _weapons = {
@@ -86,10 +87,9 @@ class _CharacterAvatarState extends State<CharacterAvatar>
                   top: oy + bob,
                   width: fw,
                   height: fh,
-                  child: Image.asset(
-                    'assets/character/comet_ranger.png',
+                  child: SvgPicture.asset(
+                    'assets/character/comet_ranger.svg',
                     fit: BoxFit.fill,
-                    filterQuality: FilterQuality.medium,
                   ),
                 ),
                 // 무기 (tier 1~5)
