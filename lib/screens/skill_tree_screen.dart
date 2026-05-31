@@ -17,7 +17,6 @@ class SkillTreeScreen extends StatelessWidget {
     return Scaffold(
       body: Starfield(
         starCount: 90,
-        gradient: AppTheme.purpleGradient,
         child: SafeArea(
           child: Column(
             children: [
@@ -123,10 +122,10 @@ class _SkillRow extends StatelessWidget {
 
   static const _rewards = [
     '🪄 마법 지팡이',
-    '🛡️ 어깨 갑옷',
+    '🗡️ 단검',
     '⚔️ 검',
-    '🦺 가슴 갑옷',
-    '👑 왕관 + 오라',
+    '🤺 대검',
+    '🔮 마법 스태프',
   ];
 
   @override

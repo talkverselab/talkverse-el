@@ -1,16 +1,25 @@
+import 'dart:math' as math;
 import 'package:flutter/material.dart';
 
 import '../core/theme.dart';
 import '../widgets/starfield.dart';
 import '../widgets/character_avatar.dart';
 
-/// 하단 우주를 누르면 줌인되어 들어오는 화면.
-/// 레벨1로 "가고 있는" 작은 캐릭터 + 회화 다이얼로그 4단계 진행.
-class LevelJourneyScreen extends StatelessWidget {
+/// 회화 여정: 레벨 안 4단계를 경로로. 작은 캐릭터가 다음 단계로 "걸어가는" 느낌.
+class LevelJourneyScreen extends StatefulWidget {
   final int level;
   final int completedStages; // 0~4
   const LevelJourneyScreen(
       {super.key, this.level = 1, this.completedStages = 1});
+
+  @override
+  State<LevelJourneyScreen> createState() => _LevelJourneyScreenState();
+}
+
+class _LevelJourneyScreenState extends State<LevelJourneyScreen>
+    with TickerProviderStateMixin {
+  late final AnimationController _walk; // 다음 노드로 걸어가는 진행
+  late final AnimationController _bob; // 위아래 걸음 흔들림
 
   static const _stages = [
     ('첫 인사', 'Chào hỏi'),
@@ -20,16 +29,33 @@ class LevelJourneyScreen extends StatelessWidget {
   ];
 
   @override
+  void initState() {
+    super.initState();
+    _walk = AnimationController(
+        vsync: this, duration: const Duration(milliseconds: 2600))
+      ..repeat(reverse: true); // 완료노드 ↔ 다음노드 사이를 천천히 왕복(걷는 느낌)
+    _bob = AnimationController(
+        vsync: this, duration: const Duration(milliseconds: 600))
+      ..repeat(reverse: true);
+  }
+
+  @override
+  void dispose() {
+    _walk.dispose();
+    _bob.dispose();
+    super.dispose();
+  }
+
+  @override
   Widget build(BuildContext context) {
     return Scaffold(
       body: Starfield(
         starCount: 110,
-        gradient: AppTheme.purpleGradient,
         child: SafeArea(
           child: Column(
             children: [
               _bar(context),
-              Expanded(child: _path(context)),
+              Expanded(child: _path()),
             ],
           ),
         ),
@@ -47,7 +73,7 @@ class LevelJourneyScreen extends StatelessWidget {
             icon: const Icon(Icons.close_rounded, color: Colors.white),
           ),
           const Spacer(),
-          Text('Level $level · 회화 여정',
+          Text('Level ${widget.level} · 회화 여정',
               style: const TextStyle(
                   color: Colors.white,
                   fontSize: 18,
@@ -59,109 +85,114 @@ class LevelJourneyScreen extends StatelessWidget {
     );
   }
 
-  Widget _path(BuildContext context) {
+  Widget _path() {
     return LayoutBuilder(builder: (context, cons) {
       final h = cons.maxHeight;
       final w = cons.maxWidth;
-      // 4단계 노드 위치(지그재그로 올라감, 아래→위)
+      // 4단계 노드(아래→위 지그재그)
       final nodes = <Offset>[];
       for (int i = 0; i < 4; i++) {
         final t = i / 3;
-        final y = h * (0.86 - t * 0.66);
+        final y = h * (0.84 - t * 0.62);
         final x = w * (0.5 + (i.isEven ? -0.22 : 0.22));
         nodes.add(Offset(x, y));
       }
-      // 작은 캐릭터: 현재 진행 노드로 "가고 있는" 위치(노드 사이 보간)
-      final progress = completedStages.clamp(0, 4).toDouble();
-      final segT = progress / 4;
-      final charPos = Offset(
-        w * (0.5 + (segT < 0.99 ? 0.1 : 0.0)),
-        h * (0.86 - segT * 0.66),
-      );
+      final done = widget.completedStages.clamp(0, 4);
 
-      return Stack(
-        children: [
-          // 경로 선
-          Positioned.fill(
-            child: CustomPaint(
-              painter: _PathPainter(nodes, completedStages),
-            ),
-          ),
-          // 단계 노드
-          for (int i = 0; i < 4; i++)
-            Positioned(
-              left: nodes[i].dx - 34,
-              top: nodes[i].dy - 34,
-              child: _StageNode(
-                index: i,
-                title: _stages[i].$1,
-                sub: _stages[i].$2,
-                done: i < completedStages,
-                current: i == completedStages,
-                onTap: () => ScaffoldMessenger.of(context).showSnackBar(
-                  SnackBar(
-                    content: Text('${_stages[i].$1} — 회화 다이얼로그 준비 중'),
-                    duration: const Duration(milliseconds: 1000),
+      return AnimatedBuilder(
+        animation: Listenable.merge([_walk, _bob]),
+        builder: (context, _) {
+          // 걷는 위치: 마지막 완료 노드 → 다음 노드 사이를 _walk 비율로 보간
+          final fromIdx = (done - 1).clamp(0, 3);
+          final toIdx = done.clamp(0, 3);
+          final segT = (fromIdx == toIdx) ? 0.0 : Curves.easeInOut
+              .transform(_walk.value);
+          final base = Offset.lerp(nodes[fromIdx], nodes[toIdx], segT)!;
+          final bob = -math.sin(_bob.value * math.pi) * 4; // 걸음 흔들림
+          final charPos = base.translate(0, bob);
+
+          return Stack(
+            children: [
+              Positioned.fill(
+                child: CustomPaint(painter: _PathPainter(nodes, done)),
+              ),
+              for (int i = 0; i < 4; i++)
+                Positioned(
+                  left: nodes[i].dx - 34,
+                  top: nodes[i].dy - 34,
+                  child: _StageNode(
+                    index: i,
+                    title: _stages[i].$1,
+                    done: i < done,
+                    current: i == done,
+                    onTap: () => ScaffoldMessenger.of(context).showSnackBar(
+                      SnackBar(
+                        content: Text('${_stages[i].$1} — 회화 다이얼로그 준비 중'),
+                        duration: const Duration(milliseconds: 1000),
+                      ),
+                    ),
                   ),
                 ),
+              // 걸어가는 작은 캐릭터
+              Positioned(
+                left: charPos.dx - 30,
+                top: charPos.dy - 96,
+                child: const SizedBox(
+                  width: 60,
+                  height: 84,
+                  child: CharacterAvatar(tier: 1),
+                ),
               ),
-            ),
-          // 가고 있는 작은 캐릭터
-          Positioned(
-            left: charPos.dx - 34,
-            top: charPos.dy - 92,
-            child: const SizedBox(
-              width: 68,
-              height: 92,
-              child: CharacterAvatar(tier: 1),
-            ),
-          ),
-          // 하단 진행 요약
-          Positioned(
-            left: 20,
-            right: 20,
-            bottom: 16,
-            child: Container(
-              padding: const EdgeInsets.all(14),
-              decoration: BoxDecoration(
-                color: Colors.white.withValues(alpha: 0.10),
-                borderRadius: BorderRadius.circular(18),
-                border: Border.all(color: Colors.white.withValues(alpha: 0.15)),
+              Positioned(
+                left: 20,
+                right: 20,
+                bottom: 16,
+                child: _summary(done),
               ),
-              child: Row(
-                children: [
-                  const Icon(Icons.forum_rounded, color: AppTheme.auroraCyan),
-                  const SizedBox(width: 12),
-                  Text('회화 $completedStages / 4 완료',
-                      style: const TextStyle(
-                          color: Colors.white,
-                          fontWeight: FontWeight.w700,
-                          fontSize: 15)),
-                  const Spacer(),
-                  Text('${(completedStages / 4 * 100).round()}%',
-                      style: const TextStyle(
-                          color: AppTheme.gold,
-                          fontWeight: FontWeight.w800,
-                          fontSize: 16)),
-                ],
-              ),
-            ),
-          ),
-        ],
+            ],
+          );
+        },
       );
     });
+  }
+
+  Widget _summary(int done) {
+    return Container(
+      padding: const EdgeInsets.all(14),
+      decoration: BoxDecoration(
+        color: Colors.white.withValues(alpha: 0.10),
+        borderRadius: BorderRadius.circular(18),
+        border: Border.all(color: Colors.white.withValues(alpha: 0.15)),
+      ),
+      child: Row(
+        children: [
+          const Icon(Icons.forum_rounded, color: AppTheme.auroraCyan),
+          const SizedBox(width: 12),
+          Text('회화 $done / 4 완료',
+              style: const TextStyle(
+                  color: Colors.white,
+                  fontWeight: FontWeight.w700,
+                  fontSize: 15)),
+          const Spacer(),
+          Text('${(done / 4 * 100).round()}%',
+              style: const TextStyle(
+                  color: AppTheme.gold,
+                  fontWeight: FontWeight.w800,
+                  fontSize: 16)),
+        ],
+      ),
+    );
   }
 }
 
 class _StageNode extends StatelessWidget {
   final int index;
-  final String title, sub;
+  final String title;
   final bool done, current;
   final VoidCallback onTap;
   const _StageNode({
     required this.index,
     required this.title,
-    required this.sub,
     required this.done,
     required this.current,
     required this.onTap,

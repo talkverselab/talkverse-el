@@ -7,17 +7,19 @@ SIZE = 1024
 OUT_DIR = "assets/icon"
 os.makedirs(OUT_DIR, exist_ok=True)
 
-# 색 (진보라 → 연보라)
-TOP = (42, 26, 94)      # #2A1A5E violetDeep
-BOT = (196, 176, 255)   # #C4B0FF violetLight
+# 배경: 자주색 보라 그라데이션 (진→연), 글자: 흰색
+BG_TOP = (106, 61, 122)   # #6A3D7A 자주 진함
+BG_BOT = (155, 111, 176)  # #9B6FB0 자주 본색
+TEXT = (255, 255, 255)
 
 
 def find_font(size):
+    # 더 뚱뚱한(블랙/헤비) 폰트 우선
     candidates = [
+        "C:/Windows/Fonts/ariblk.ttf",   # Arial Black (가장 뚱뚱)
+        "C:/Windows/Fonts/seguibl.ttf",  # Segoe UI Black
         "C:/Windows/Fonts/arialbd.ttf",
         "C:/Windows/Fonts/segoeuib.ttf",
-        "C:/Windows/Fonts/ariblk.ttf",
-        "C:/Windows/Fonts/calibrib.ttf",
     ]
     for p in candidates:
         if os.path.exists(p):
@@ -25,9 +27,21 @@ def find_font(size):
     return ImageFont.load_default()
 
 
-def gradient_text(text, font, w, h):
-    """텍스트 모양 마스크에 세로 그라데이션을 채워 RGBA 이미지 반환."""
-    # 텍스트 마스크
+def vgrad(w, h, top, bot):
+    """세로 그라데이션 RGBA 이미지."""
+    img = Image.new("RGBA", (w, h))
+    px = img.load()
+    for y in range(h):
+        t = y / (h - 1)
+        r = int(top[0] + (bot[0] - top[0]) * t)
+        g = int(top[1] + (bot[1] - top[1]) * t)
+        b = int(top[2] + (bot[2] - top[2]) * t)
+        for x in range(w):
+            px[x, y] = (r, g, b, 255)
+    return img
+
+
+def text_mask(text, font, w, h):
     mask = Image.new("L", (w, h), 0)
     md = ImageDraw.Draw(mask)
     bbox = md.textbbox((0, 0), text, font=font)
@@ -35,34 +49,22 @@ def gradient_text(text, font, w, h):
     tx = (w - tw) / 2 - bbox[0]
     ty = (h - th) / 2 - bbox[1]
     md.text((tx, ty), text, fill=255, font=font)
-
-    # 세로 그라데이션
-    grad = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-    gp = grad.load()
-    for y in range(h):
-        t = y / (h - 1)
-        r = int(TOP[0] + (BOT[0] - TOP[0]) * t)
-        g = int(TOP[1] + (BOT[1] - TOP[1]) * t)
-        b = int(TOP[2] + (BOT[2] - TOP[2]) * t)
-        for x in range(w):
-            gp[x, y] = (r, g, b, 255)
-    grad.putalpha(mask)
-    return grad
+    return mask
 
 
 def main():
-    # 흰 배경(라운드 사각형 느낌은 런처가 마스킹하므로 풀 화이트)
-    img = Image.new("RGBA", (SIZE, SIZE), (255, 255, 255, 255))
-    font = find_font(int(SIZE * 0.55))
-    txt = gradient_text("Tv", font, SIZE, SIZE)
-    img.alpha_composite(txt)
-
+    # 풀아이콘: 자주색 그라데이션 배경 + 흰 "Tv" (더 뚱뚱한 폰트)
+    img = vgrad(SIZE, SIZE, BG_TOP, BG_BOT)
+    mask = text_mask("Tv", find_font(int(SIZE * 0.60)), SIZE, SIZE)
+    white = Image.new("RGBA", (SIZE, SIZE), TEXT + (255,))
+    img.paste(white, (0, 0), mask)
     full = os.path.join(OUT_DIR, "talkverse_icon.png")
     img.convert("RGBA").save(full)
-    # 둥근 배경 버전(adaptive foreground용: 투명 배경 + Tv만)
+
+    # adaptive foreground: 투명 배경 + 흰 Tv (배경은 자주색을 별도 지정)
     fg = Image.new("RGBA", (SIZE, SIZE), (0, 0, 0, 0))
-    font2 = find_font(int(SIZE * 0.42))
-    fg.alpha_composite(gradient_text("Tv", font2, SIZE, SIZE))
+    fmask = text_mask("Tv", find_font(int(SIZE * 0.46)), SIZE, SIZE)
+    fg.paste(white, (0, 0), fmask)
     fg.save(os.path.join(OUT_DIR, "talkverse_icon_fg.png"))
     print("saved:", full)
 

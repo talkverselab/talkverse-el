@@ -6,11 +6,11 @@ import '../models/skill_tree.dart';
 import '../widgets/starfield.dart';
 import '../widgets/character_avatar.dart';
 import 'skill_tree_screen.dart';
-import 'level_journey_screen.dart';
+import 'solar_system_screen.dart';
 
-/// 메인 화면.
-/// - 상단 절반: 캐릭터 상반신 + 좌우 스킬트리 노드. 탭하면 줌인 → SkillTreeScreen.
-/// - 하단 절반: 회화 레벨(우주). 우주 탭하면 줌인 → LevelJourneyScreen.
+/// 메인 화면 (코스믹 다크 톤 유지).
+/// - 상단(작게): 캐릭터 상반신 + 좌우 스킬 노드. 탭 → SkillTreeScreen.
+/// - 하단(크게): 회화 우주. 탭 → SolarSystemScreen(레벨 선택) → 레벨 탭 → 여정.
 class MainHomeScreen extends StatefulWidget {
   const MainHomeScreen({super.key});
 
@@ -45,28 +45,26 @@ class _MainHomeScreenState extends State<MainHomeScreen> {
     final tier = tree.weaponTier;
     return Scaffold(
       body: Starfield(
-        starCount: 80,
-        gradient: AppTheme.purpleGradient,
+        starCount: 100, // 코스믹 다크 배경(원래 톤)
         child: SafeArea(
           child: Column(
             children: [
               _topBar(tier),
-              // ── 상단 절반: 캐릭터 + 좌우 스킬 ──
+              // ── 상단: 캐릭터 (작게) ──
               Expanded(
-                flex: 5,
+                flex: 4,
                 child: GestureDetector(
-                  onTap: () => _zoomTo(
-                      SkillTreeScreen(tree: tree), Alignment.topCenter),
-                  child: _characterArea(tier),
+                  onTap: () =>
+                      _zoomTo(SkillTreeScreen(tree: tree), Alignment.topCenter),
+                  child: _characterArea(),
                 ),
               ),
-              // ── 하단 절반: 회화 우주 ──
+              // ── 하단: 회화 우주 (크게) ──
               Expanded(
-                flex: 5,
+                flex: 6,
                 child: GestureDetector(
                   onTap: () => _zoomTo(
-                      const LevelJourneyScreen(level: 1, completedStages: 1),
-                      Alignment.bottomCenter),
+                      const SolarSystemScreen(), Alignment.bottomCenter),
                   child: _universeArea(),
                 ),
               ),
@@ -85,7 +83,7 @@ class _MainHomeScreenState extends State<MainHomeScreen> {
           const Text('Talkverse',
               style: TextStyle(
                   color: Colors.white,
-                  fontSize: 22,
+                  fontSize: 20,
                   fontWeight: FontWeight.w800,
                   fontFamilyFallback: AppTheme.serifFallback)),
           const Spacer(),
@@ -97,7 +95,7 @@ class _MainHomeScreenState extends State<MainHomeScreen> {
               border: Border.all(color: Colors.white.withValues(alpha: 0.15)),
             ),
             child: Row(children: [
-              const Icon(Icons.star_rounded, color: AppTheme.gold, size: 18),
+              const Icon(Icons.star_rounded, color: AppTheme.gold, size: 16),
               const SizedBox(width: 4),
               Text('$tier/5',
                   style: const TextStyle(
@@ -109,50 +107,42 @@ class _MainHomeScreenState extends State<MainHomeScreen> {
     );
   }
 
-  Widget _characterArea(int tier) {
+  Widget _characterArea() {
     return LayoutBuilder(builder: (context, cons) {
       final w = cons.maxWidth;
+      final h = cons.maxHeight;
+      // 캐릭터를 작게: 중앙에 폭 제한, 아래로 잘려 상반신만
+      final charW = math.min(w * 0.42, h * 0.95);
       return Stack(
         alignment: Alignment.center,
         children: [
-          // 캐릭터 상반신(아래로 잘려 상반신만 보이도록 정렬)
           Positioned(
-            top: 0,
-            bottom: -90,
-            left: w * 0.22,
-            right: w * 0.22,
+            top: 4,
+            bottom: -h * 0.45, // 아래로 잘림 → 상반신만
+            width: charW,
             child: const CharacterAvatar(),
           ),
-          // 좌우 스킬 노드
-          Positioned.fill(
-            child: _skillRing(w),
-          ),
-          // 안내 칩
+          Positioned.fill(child: _skillRing()),
           Positioned(
-            bottom: 6,
-            child: _hintChip('캐릭터를 누르면 스킬트리'),
+            bottom: 2,
+            child: _hintChip('캐릭터 탭 → 스킬트리'),
           ),
         ],
       );
     });
   }
 
-  Widget _skillRing(double w) {
-    // 좌3 / 우2 배치
+  Widget _skillRing() {
     final left = [tree.skills[0], tree.skills[1], tree.skills[2]];
     final right = [tree.skills[3], tree.skills[4]];
     return Padding(
-      padding: const EdgeInsets.symmetric(vertical: 18),
+      padding: const EdgeInsets.fromLTRB(8, 8, 8, 22),
       child: Row(
-        crossAxisAlignment: CrossAxisAlignment.center,
         children: [
           Expanded(
             child: Column(
               mainAxisAlignment: MainAxisAlignment.spaceEvenly,
-              children: [
-                for (int i = 0; i < left.length; i++)
-                  _skillChip(left[i], alignLeft: true),
-              ],
+              children: [for (final s in left) _skillChip(s, alignLeft: true)],
             ),
           ),
           const Spacer(flex: 2),
@@ -160,8 +150,7 @@ class _MainHomeScreenState extends State<MainHomeScreen> {
             child: Column(
               mainAxisAlignment: MainAxisAlignment.spaceEvenly,
               children: [
-                for (int i = 0; i < right.length; i++)
-                  _skillChip(right[i], alignLeft: false),
+                for (final s in right) _skillChip(s, alignLeft: false)
               ],
             ),
           ),
@@ -173,8 +162,8 @@ class _MainHomeScreenState extends State<MainHomeScreen> {
   Widget _skillChip(Skill s, {required bool alignLeft}) {
     final row = [
       Container(
-        width: 44,
-        height: 44,
+        width: 38,
+        height: 38,
         decoration: BoxDecoration(
           shape: BoxShape.circle,
           color: Colors.white.withValues(alpha: 0.12),
@@ -182,19 +171,21 @@ class _MainHomeScreenState extends State<MainHomeScreen> {
               color: s.done ? AppTheme.gold : Colors.white24, width: 2),
         ),
         child: Icon(s.done ? Icons.check_rounded : s.icon,
-            color: s.done ? AppTheme.gold : Colors.white, size: 22),
+            color: s.done ? AppTheme.gold : Colors.white, size: 18),
       ),
-      const SizedBox(width: 8),
+      const SizedBox(width: 6),
       Flexible(
         child: Text(s.name,
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
             style: const TextStyle(
                 color: Colors.white,
-                fontSize: 12,
+                fontSize: 11,
                 fontWeight: FontWeight.w700)),
       ),
     ];
     return Padding(
-      padding: const EdgeInsets.symmetric(vertical: 4),
+      padding: const EdgeInsets.symmetric(vertical: 2),
       child: Row(
         mainAxisAlignment:
             alignLeft ? MainAxisAlignment.start : MainAxisAlignment.end,
@@ -205,7 +196,7 @@ class _MainHomeScreenState extends State<MainHomeScreen> {
 
   Widget _universeArea() {
     return Container(
-      margin: const EdgeInsets.fromLTRB(16, 8, 16, 16),
+      margin: const EdgeInsets.fromLTRB(16, 4, 16, 16),
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(28),
         border: Border.all(color: Colors.white.withValues(alpha: 0.12)),
@@ -213,28 +204,27 @@ class _MainHomeScreenState extends State<MainHomeScreen> {
           begin: Alignment.topCenter,
           end: Alignment.bottomCenter,
           colors: [
-            AppTheme.violetDeep.withValues(alpha: 0.6),
-            AppTheme.spaceBottom.withValues(alpha: 0.6),
+            Colors.white.withValues(alpha: 0.04),
+            Colors.white.withValues(alpha: 0.01),
           ],
         ),
       ),
       child: Stack(
         alignment: Alignment.center,
         children: [
-          // 미니 솔라(회화 레벨)
-          CustomPaint(
-            size: Size.infinite,
-            painter: _MiniSolarPainter(),
-          ),
+          CustomPaint(size: Size.infinite, painter: _MiniSolarPainter()),
           const Positioned(
             top: 14,
             child: Text('회화 우주',
                 style: TextStyle(
                     color: Colors.white,
-                    fontSize: 15,
-                    fontWeight: FontWeight.w700)),
+                    fontSize: 16,
+                    fontWeight: FontWeight.w800)),
           ),
-          _hintChip('우주를 누르면 Level 1 여정'),
+          Positioned(
+            bottom: 14,
+            child: _hintChip('우주 탭 → 레벨 선택'),
+          ),
         ],
       ),
     );
@@ -254,35 +244,40 @@ class _MainHomeScreenState extends State<MainHomeScreen> {
   }
 }
 
-/// 하단 회화 우주 미니 일러스트 (정적).
+/// 하단 회화 우주 미니 일러스트 (큰 영역, 정적).
 class _MiniSolarPainter extends CustomPainter {
   @override
   void paint(Canvas c, Size s) {
-    final center = Offset(s.width / 2, s.height * 0.55);
+    final center = Offset(s.width / 2, s.height * 0.52);
     final ring = Paint()
       ..style = PaintingStyle.stroke
       ..strokeWidth = 1
       ..color = Colors.white.withValues(alpha: 0.10);
-    for (final r in [s.width * 0.18, s.width * 0.30, s.width * 0.42]) {
+    final radii = [
+      s.width * 0.16,
+      s.width * 0.26,
+      s.width * 0.36,
+      s.width * 0.45
+    ];
+    for (final r in radii) {
       c.drawCircle(center, r, ring);
     }
     // 항성
     c.drawCircle(
       center,
-      18,
+      22,
       Paint()
         ..shader = const RadialGradient(
                 colors: [Colors.white, AppTheme.gold, Color(0xFFFF8A6B)])
-            .createShader(Rect.fromCircle(center: center, radius: 18)),
+            .createShader(Rect.fromCircle(center: center, radius: 22)),
     );
-    // 행성 3개
+    // 레벨 행성 5개
     final palette = AppTheme.planetPalette;
-    final angles = [0.6, 2.4, 4.3];
-    final radii = [s.width * 0.18, s.width * 0.30, s.width * 0.42];
-    for (int i = 0; i < 3; i++) {
-      final p = Offset(center.dx + radii[i] * math.cos(angles[i]),
-          center.dy + radii[i] * math.sin(angles[i]));
-      c.drawCircle(p, 11, Paint()..color = palette[i]);
+    final angles = [0.5, 1.9, 3.0, 4.2, 5.4];
+    for (int i = 0; i < 5; i++) {
+      final p = Offset(center.dx + radii[i.clamp(0, 3)] * math.cos(angles[i]),
+          center.dy + radii[i.clamp(0, 3)] * math.sin(angles[i]));
+      c.drawCircle(p, 13, Paint()..color = palette[i]);
     }
   }
 
