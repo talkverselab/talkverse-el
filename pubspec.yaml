@@ -1,7 +1,7 @@
 name: vietnamese_universe
 description: "Talkverse — 언어 학습 앱 (vi 빌드)"
 publish_to: 'none'
-version: 0.1.0+17
+version: 0.1.0+18
 
 environment:
   sdk: ^3.11.5
@@ -57,3 +57,5 @@ flutter:
     # 캐릭터/무기 스프라이트 (GPT 생성 → tool/import_assets3.py로 슬라이스)
     - assets/character/
     - assets/weapons/
+    # 3D 모델 (.glb) — 캐릭터 3D
+    - assets/models/

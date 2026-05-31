@@ -16,13 +16,12 @@ class Poc3dScreen extends StatefulWidget {
 class _Poc3dScreenState extends State<Poc3dScreen> {
   final Flutter3DController _controller = Flutter3DController();
 
-  // 검증용 공개 샘플 모델들.
+  // 검증용 모델들. 번들(에셋)이 프로덕션 경로 — 네트워크 의존·로드실패 없음.
   static const Map<String, String> _models = {
-    'Astronaut (정적)':
+    '번들 에셋 (오프라인)': 'assets/models/placeholder_character.glb',
+    'Astronaut (네트워크)':
         'https://modelviewer.dev/shared-assets/models/Astronaut.glb',
-    'Robot (애니)':
-        'https://modelviewer.dev/shared-assets/models/RobotExpressive/RobotExpressive.glb',
-    'Horse (애니)':
+    'Horse (네트워크·애니)':
         'https://modelviewer.dev/shared-assets/models/Horse.glb',
   };
 
