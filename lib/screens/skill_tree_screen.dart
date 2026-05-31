@@ -4,6 +4,7 @@ import '../core/theme.dart';
 import '../models/skill_tree.dart';
 import '../widgets/dream_sky.dart';
 import '../widgets/character_avatar.dart';
+import 'particle_screen.dart';
 
 /// 캐릭터를 누르면 줌인되는 화면 — 게임형 스킬(탤런트) 트리.
 /// 노드가 척추선으로 이어지고, 깬 스킬까지 골드로 차오른다.
@@ -47,16 +48,24 @@ class SkillTreeScreen extends StatelessWidget {
                       isLast: i == tree.skills.length - 1,
                       unlocked: unlocked,
                       prevDone: prevDone,
-                      onTap: () => ScaffoldMessenger.of(context).showSnackBar(
-                        SnackBar(
-                          content: Text(s.done
-                              ? '${s.name} — 완료! 보상 ${_rewards[i]}'
-                              : unlocked
-                                  ? '${s.name} — 학습 준비 중'
-                                  : '이전 스킬을 먼저 완료하세요'),
-                          duration: const Duration(milliseconds: 1100),
-                        ),
-                      ),
+                      onTap: () {
+                        // 어감종결사 노드는 학습 콘텐츠가 있으므로 잠금과 무관하게 열어 미리보기.
+                        if (s.kind == SkillKind.particles) {
+                          Navigator.of(context).push(MaterialPageRoute<void>(
+                              builder: (_) => const ParticleScreen()));
+                          return;
+                        }
+                        ScaffoldMessenger.of(context).showSnackBar(
+                          SnackBar(
+                            content: Text(s.done
+                                ? '${s.name} — 완료! 보상 ${_rewards[i]}'
+                                : unlocked
+                                    ? '${s.name} — 학습 준비 중'
+                                    : '이전 스킬을 먼저 완료하세요'),
+                            duration: const Duration(milliseconds: 1100),
+                          ),
+                        );
+                      },
                     );
                   },
                 ),

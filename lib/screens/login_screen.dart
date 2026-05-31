@@ -2,17 +2,18 @@ import 'package:flutter/material.dart';
 
 import '../core/theme.dart';
 import '../widgets/dream_sky.dart';
-import 'solar_system_screen.dart';
+import 'dialect_select_screen.dart';
 
 /// 로그인/온보딩 (Image #1 참고): 몽환적 하늘 + serif 타이틀 + 둥근 인증 버튼.
 class LoginScreen extends StatelessWidget {
   const LoginScreen({super.key});
 
   void _enter(BuildContext context) {
+    // 메인 진입 전 방언 선택 (북부 하노이 / 남부 호치민).
     Navigator.of(context).pushReplacement(
       PageRouteBuilder<void>(
         transitionDuration: const Duration(milliseconds: 700),
-        pageBuilder: (context, a, secondary) => const SolarSystemScreen(),
+        pageBuilder: (context, a, secondary) => const DialectSelectScreen(),
         transitionsBuilder: (context, a, secondary, child) =>
             FadeTransition(opacity: a, child: child),
       ),

@@ -1,10 +1,12 @@
 import 'package:flutter/material.dart';
 
+import 'core/app_prefs.dart';
 import 'core/theme.dart';
 import 'screens/splash_screen.dart';
 
-void main() {
+void main() async {
   WidgetsFlutterBinding.ensureInitialized();
+  await AppPrefs.load();
   runApp(const TalkverseApp());
 }
 
