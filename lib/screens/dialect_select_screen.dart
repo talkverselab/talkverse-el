@@ -3,16 +3,23 @@ import 'package:flutter/material.dart';
 import '../core/app_prefs.dart';
 import '../core/theme.dart';
 import '../widgets/dream_sky.dart';
+import 'login_screen.dart';
 import 'solar_system_screen.dart';
 
-/// 방언 선택 (메인 진입 전). 북부=하노이 / 남부=호치민.
+/// 방언 선택. 북부=하노이 / 남부=호치민.
 /// 선택값은 전역 [AppPrefs.dialect]에 저장되고, 모든 콘텐츠는 이 값으로 북/남 열을 골라 참조한다.
+/// [reselect]=true 면 메인에서 다시 고르기(선택 시 pop, 뒤로=메인). false면 온보딩(뒤로=로그인).
 class DialectSelectScreen extends StatelessWidget {
-  const DialectSelectScreen({super.key});
+  final bool reselect;
+  const DialectSelectScreen({super.key, this.reselect = false});
 
   Future<void> _choose(BuildContext context, Dialect d) async {
     await AppPrefs.setDialect(d);
     if (!context.mounted) return;
+    if (reselect) {
+      Navigator.of(context).pop();
+      return;
+    }
     Navigator.of(context).pushReplacement(
       PageRouteBuilder<void>(
         transitionDuration: const Duration(milliseconds: 600),
@@ -21,6 +28,16 @@ class DialectSelectScreen extends StatelessWidget {
             FadeTransition(opacity: a, child: child),
       ),
     );
+  }
+
+  void _back(BuildContext context) {
+    if (reselect) {
+      Navigator.of(context).pop();
+    } else {
+      // 온보딩 경로: 로그인으로 되돌아가기
+      Navigator.of(context).pushReplacement(
+          MaterialPageRoute<void>(builder: (_) => const LoginScreen()));
+    }
   }
 
   @override
@@ -33,7 +50,14 @@ class DialectSelectScreen extends StatelessWidget {
               padding: const EdgeInsets.fromLTRB(18, 12, 18, 18),
               child: Column(
                 children: [
-                  const SizedBox(height: 6),
+                  Align(
+                    alignment: Alignment.centerLeft,
+                    child: IconButton(
+                      onPressed: () => _back(context),
+                      icon: const Icon(Icons.arrow_back_rounded,
+                          color: AppTheme.spaceTop),
+                    ),
+                  ),
                   const Text('어느 지역 말투로 배울까요?',
                       style: TextStyle(
                           color: AppTheme.spaceTop,

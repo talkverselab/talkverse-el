@@ -138,6 +138,69 @@
       "examples": [
         {"vi": "Vậy hen!", "ko": "그렇게 하자, 응?"}
       ]
+    },
+    {
+      "particle": "nhé", "emoji": "😊", "region": "north",
+      "nuance": "다정한 권유 (남부: nha)",
+      "ko": "~해(요)  ·  ~할게",
+      "examples": [
+        {"vi": "Cẩn thận nhé.", "ko": "조심해"},
+        {"vi": "Tạm biệt nhé!", "ko": "갈게요!"},
+        {"vi": "Đợi ở đây nhé.", "ko": "여기서 기다리세요"}
+      ]
+    },
+    {
+      "particle": "nhỉ", "emoji": "🤔", "region": "north",
+      "nuance": "추측·동의 구함 (남부: ha)",
+      "ko": "~지?/~을까?",
+      "examples": [
+        {"vi": "Ở đâu nhỉ?", "ko": "어디 있지?"},
+        {"vi": "Đi tiếp nhỉ?", "ko": "갈까?"}
+      ]
+    },
+    {
+      "particle": "ư", "emoji": "😲", "region": "north",
+      "nuance": "놀란 되물음",
+      "ko": "~라고(요)?/~요?",
+      "examples": [
+        {"vi": "Bốn người ư?", "ko": "네 명이라고?"},
+        {"vi": "Hạ Long ư?", "ko": "하롱이라고요?"}
+      ]
+    },
+    {
+      "particle": "thế", "emoji": "🤔", "region": "north",
+      "nuance": "의문 강조 (남부: vậy)",
+      "ko": "~야?/~어?  (강조 \"도대체\")",
+      "examples": [
+        {"vi": "Sao thế?", "ko": "왜 그래?"},
+        {"vi": "Cái gì thế?", "ko": "이게 뭐야?"}
+      ]
+    },
+    {
+      "particle": "đấy", "emoji": "👆", "region": "north",
+      "nuance": "환기·지적 (남부: đó)",
+      "ko": "~야/~라니까",
+      "examples": [
+        {"vi": "Của tôi đấy.", "ko": "내 거야"},
+        {"vi": "Cẩn thận đấy!", "ko": "조심해!"}
+      ]
+    },
+    {
+      "particle": "này", "emoji": "👋", "region": "north",
+      "nuance": "주의환기 (남부: nè)",
+      "ko": "자,/저기, ~",
+      "examples": [
+        {"vi": "Này, đi đâu đấy?", "ko": "야, 어디 가?"}
+      ]
+    },
+    {
+      "particle": "cơ", "emoji": "🥺", "region": "north",
+      "nuance": "응석·강조",
+      "ko": "~란 말이야/~인데",
+      "examples": [
+        {"vi": "Không, cái kia cơ!", "ko": "아니, 저거란 말이야!"},
+        {"vi": "Em muốn cái đỏ cơ.", "ko": "난 빨간 게 좋단 말이야"}
+      ]
     }
   ]
 }

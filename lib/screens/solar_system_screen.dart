@@ -1,11 +1,13 @@
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
 
+import '../core/app_prefs.dart';
 import '../core/theme.dart';
 import '../models/skill_tree.dart';
 import '../widgets/dream_sky.dart';
 import '../widgets/tiny_planet.dart';
 import '../widgets/character_avatar.dart';
+import 'dialect_select_screen.dart';
 import 'level_journey_screen.dart';
 import 'skill_tree_screen.dart';
 
@@ -172,6 +174,35 @@ class _SolarSystemScreenState extends State<SolarSystemScreen>
           const Text('회화 우주',
               style: TextStyle(color: Colors.black54, fontSize: 13)),
           const Spacer(),
+          // 방언 전환 칩 (현재 남부/북부 표시 → 탭하면 재선택)
+          GestureDetector(
+            onTap: () async {
+              await Navigator.of(context).push(MaterialPageRoute<void>(
+                  builder: (_) => const DialectSelectScreen(reselect: true)));
+              if (mounted) setState(() {});
+            },
+            child: Container(
+              padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+              decoration: BoxDecoration(
+                color: Colors.white.withValues(alpha: 0.55),
+                borderRadius: BorderRadius.circular(18),
+                border: Border.all(color: Colors.white.withValues(alpha: 0.8)),
+              ),
+              child: Row(children: [
+                const Icon(Icons.public_rounded,
+                    size: 14, color: AppTheme.spaceTop),
+                const SizedBox(width: 4),
+                Text(AppPrefs.label,
+                    style: const TextStyle(
+                        color: Colors.black87,
+                        fontSize: 13,
+                        fontWeight: FontWeight.w800)),
+                const Icon(Icons.expand_more_rounded,
+                    size: 16, color: Colors.black54),
+              ]),
+            ),
+          ),
+          const SizedBox(width: 8),
           Container(
             padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
             decoration: BoxDecoration(
