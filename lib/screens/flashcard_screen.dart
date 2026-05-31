@@ -194,61 +194,98 @@ class _FlashcardScreenState extends State<FlashcardScreen>
     );
   }
 
+  // 프로토타입: 모든 앞면에 이 실사 1장(호치민 석양). 검증 후 문장별 이미지로 교체.
+  static const _protoImage = 'assets/images/proto_scene.jpg';
+
   Widget _face(Sentence s, {required bool front}) {
+    final deco = BoxDecoration(
+      color: front
+          ? Colors.white.withValues(alpha: 0.72)
+          : AppTheme.violet.withValues(alpha: 0.92),
+      borderRadius: BorderRadius.circular(24),
+      border: Border.all(color: Colors.white.withValues(alpha: 0.85), width: 2),
+      boxShadow: [
+        BoxShadow(
+            color: Colors.black.withValues(alpha: 0.12),
+            blurRadius: 18,
+            offset: const Offset(0, 8)),
+      ],
+    );
+
+    if (front) {
+      return Container(
+        width: double.infinity,
+        clipBehavior: Clip.antiAlias,
+        decoration: deco,
+        child: Column(
+          children: [
+            // 사진 윈도우 (상단)
+            Expanded(
+              flex: 5,
+              child: Image.asset(_protoImage,
+                  width: double.infinity, fit: BoxFit.cover),
+            ),
+            // 텍스트 (하단)
+            Expanded(
+              flex: 4,
+              child: Padding(
+                padding: const EdgeInsets.all(20),
+                child: Center(
+                  child: Column(
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    children: [
+                      const Text('한국어',
+                          style: TextStyle(
+                              color: Colors.black38,
+                              fontSize: 12,
+                              fontWeight: FontWeight.w800)),
+                      const SizedBox(height: 8),
+                      Text(s.ko,
+                          textAlign: TextAlign.center,
+                          style: const TextStyle(
+                              color: AppTheme.spaceTop,
+                              fontSize: 24,
+                              fontWeight: FontWeight.w800,
+                              height: 1.3)),
+                      const SizedBox(height: 10),
+                      const Text('탭 → 베트남어',
+                          style: TextStyle(color: Colors.black26, fontSize: 13)),
+                    ],
+                  ),
+                ),
+              ),
+            ),
+          ],
+        ),
+      );
+    }
+    // 뒷면 (정답)
     return Container(
       width: double.infinity,
       padding: const EdgeInsets.all(24),
-      decoration: BoxDecoration(
-        color: front
-            ? Colors.white.withValues(alpha: 0.72)
-            : AppTheme.violet.withValues(alpha: 0.92),
-        borderRadius: BorderRadius.circular(24),
-        border: Border.all(color: Colors.white.withValues(alpha: 0.85), width: 2),
-        boxShadow: [
-          BoxShadow(
-              color: Colors.black.withValues(alpha: 0.12),
-              blurRadius: 18,
-              offset: const Offset(0, 8)),
-        ],
-      ),
+      decoration: deco,
       child: Center(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            if (front) ...[
-              const Text('한국어',
-                  style: TextStyle(color: Colors.black38, fontSize: 12, fontWeight: FontWeight.w800)),
-              const SizedBox(height: 12),
-              Text(s.ko,
-                  textAlign: TextAlign.center,
-                  style: const TextStyle(
-                      color: AppTheme.spaceTop,
-                      fontSize: 26,
-                      fontWeight: FontWeight.w800,
-                      height: 1.3)),
-              const SizedBox(height: 16),
-              Text('탭 → 베트남어',
-                  style: TextStyle(color: Colors.black26, fontSize: 13)),
-            ] else ...[
-              Text('Tiếng Việt · ${s.freq}회',
-                  style: TextStyle(
-                      color: Colors.white.withValues(alpha: 0.7),
-                      fontSize: 12,
-                      fontWeight: FontWeight.w800)),
-              const SizedBox(height: 12),
-              Text(s.vi,
-                  textAlign: TextAlign.center,
-                  style: const TextStyle(
-                      color: Colors.white,
-                      fontSize: 30,
-                      fontWeight: FontWeight.w900,
-                      height: 1.25)),
-              const SizedBox(height: 12),
-              Text(s.ko,
-                  textAlign: TextAlign.center,
-                  style: TextStyle(
-                      color: Colors.white.withValues(alpha: 0.85), fontSize: 15)),
-            ],
+            Text('Tiếng Việt · ${s.freq}회',
+                style: TextStyle(
+                    color: Colors.white.withValues(alpha: 0.7),
+                    fontSize: 12,
+                    fontWeight: FontWeight.w800)),
+            const SizedBox(height: 12),
+            Text(s.vi,
+                textAlign: TextAlign.center,
+                style: const TextStyle(
+                    color: Colors.white,
+                    fontSize: 30,
+                    fontWeight: FontWeight.w900,
+                    height: 1.25)),
+            const SizedBox(height: 12),
+            Text(s.ko,
+                textAlign: TextAlign.center,
+                style: TextStyle(
+                    color: Colors.white.withValues(alpha: 0.85), fontSize: 15)),
           ],
         ),
       ),
