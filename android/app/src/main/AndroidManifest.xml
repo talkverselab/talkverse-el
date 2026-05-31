@@ -1,4 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 3D PoC: webview 기반 model-viewer가 네트워크 .glb를 로드하는 데 필요 -->
+    <uses-permission android:name="android.permission.INTERNET"/>
     <application
         android:label="Talkverse"
         android:name="${applicationName}"
