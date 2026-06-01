@@ -51,13 +51,16 @@ class SkillTreeScreen extends StatelessWidget {
                       unlocked: unlocked,
                       prevDone: prevDone,
                       onTap: () {
-                        // 어감종결사 노드는 학습 콘텐츠가 있으므로 잠금과 무관하게 열어 미리보기.
+                        // 콘텐츠 있는 노드는 잠금과 무관하게 열어 미리보기.
+                        // 어감종결사 → 종결사 화면.
                         if (s.kind == SkillKind.particles) {
                           Navigator.of(context).push(MaterialPageRoute<void>(
                               builder: (_) => const ParticleScreen()));
                           return;
                         }
-                        if (s.kind == SkillKind.grammarFunc) {
+                        // 문법(기초문법·기능어)은 아직 안 나눔 → 모두 기능어(문법) 화면.
+                        if (s.kind == SkillKind.grammarBasic ||
+                            s.kind == SkillKind.grammarFunc) {
                           Navigator.of(context).push(MaterialPageRoute<void>(
                               builder: (_) => const FunctionWordScreen()));
                           return;

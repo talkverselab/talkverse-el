@@ -4,6 +4,7 @@ import '../core/theme.dart';
 import '../data/models/function_word.dart';
 import '../data/repositories/function_word_repository.dart';
 import '../widgets/dream_sky.dart';
+import '../widgets/speak_button.dart';
 
 /// 기능어 학습 화면 (문법 3). 부류별(부정·의문사·시제…)로 묶어 보여준다.
 class FunctionWordScreen extends StatelessWidget {
@@ -136,10 +137,12 @@ class _GroupCard extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Row(
-            crossAxisAlignment: CrossAxisAlignment.start,
+            crossAxisAlignment: CrossAxisAlignment.center,
             children: [
+              SpeakButton(word.ex.isNotEmpty ? word.ex : word.w, size: 28),
+              const SizedBox(width: 6),
               SizedBox(
-                width: 96,
+                width: 90,
                 child: Text(word.w,
                     style: const TextStyle(
                         color: AppTheme.spaceTop,
@@ -155,7 +158,7 @@ class _GroupCard extends StatelessWidget {
           ),
           if (word.ex.isNotEmpty)
             Padding(
-              padding: const EdgeInsets.only(left: 96, top: 1),
+              padding: const EdgeInsets.only(left: 34, top: 1),
               child: Text(word.ex,
                   style: TextStyle(
                       color: color.withValues(alpha: 0.95),

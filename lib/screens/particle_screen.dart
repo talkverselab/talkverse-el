@@ -5,6 +5,7 @@ import '../core/theme.dart';
 import '../data/models/particle.dart';
 import '../data/repositories/particle_repository.dart';
 import '../widgets/dream_sky.dart';
+import '../widgets/speak_button.dart';
 
 /// 어감종결사 학습 화면 (문법 2). 남부 기준.
 /// 종결사 = 말끝에 붙어 '느낌'을 바꾸는 조각. 이모지로 어감을 시각화.
@@ -180,8 +181,10 @@ class _ParticleCard extends StatelessWidget {
             Padding(
               padding: const EdgeInsets.only(bottom: 6),
               child: Row(
-                crossAxisAlignment: CrossAxisAlignment.start,
+                crossAxisAlignment: CrossAxisAlignment.center,
                 children: [
+                  SpeakButton(ex.vi, size: 28),
+                  const SizedBox(width: 6),
                   Expanded(
                     child: Text(ex.vi,
                         style: const TextStyle(
