@@ -8,7 +8,6 @@ import '../widgets/dream_sky.dart';
 import '../widgets/tiny_planet.dart';
 import '../widgets/character_avatar.dart';
 import 'dialect_select_screen.dart';
-import 'flashcard_screen.dart';
 import 'level_journey_screen.dart';
 import 'skill_tree_screen.dart';
 
@@ -394,17 +393,13 @@ class _SolarSystemScreenState extends State<SolarSystemScreen>
       );
       return;
     }
-    // Level 1 = R1 회화 → 플래시카드. (2~5는 여정 화면 유지)
-    if (l.level == 1) {
-      Navigator.of(context).push(MaterialPageRoute<void>(
-          builder: (_) => const FlashcardScreen()));
-      return;
-    }
+    // 행성 탭 = 해당 레벨의 회화 여정. Level 1은 여정 장애물이 R1 플래시카드 단계.
     Navigator.of(context).push(MaterialPageRoute<void>(
       builder: (_) => LevelJourneyScreen(
           level: l.level,
           completedStages: l.completedStages,
-          color: l.color),
+          color: l.color,
+          usesFlashcards: l.level == 1),
     ));
   }
 }

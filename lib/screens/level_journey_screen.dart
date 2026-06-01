@@ -5,6 +5,7 @@ import '../core/theme.dart';
 import '../widgets/dream_sky.dart';
 import '../widgets/character_avatar.dart';
 import '../widgets/tiny_planet.dart';
+import 'flashcard_screen.dart';
 
 /// 회화 여정: 용사가 길을 따라 **목적지 행성**까지 올라간다.
 /// 한 단계(레벨)를 깰 때마다 길목의 **장애물(바위/나무)을 하나씩 부수며** 전진.
@@ -12,11 +13,13 @@ class LevelJourneyScreen extends StatefulWidget {
   final int level;
   final int completedStages; // 0~4
   final Color color; // 목적지 행성 색(레벨 색)
+  final bool usesFlashcards; // Level 1: 장애물 = R1 플래시카드 단계
   const LevelJourneyScreen({
     super.key,
     this.level = 1,
     this.completedStages = 1,
     this.color = AppTheme.auroraPink,
+    this.usesFlashcards = false,
   });
 
   @override
@@ -29,12 +32,21 @@ class _LevelJourneyScreenState extends State<LevelJourneyScreen>
   late final AnimationController _bob; // 걸음 흔들림
   late final AnimationController _pulse; // 현재 장애물 강조 펄스
 
-  static const _stages = [
+  static const _stagesDefault = [
     ('첫 인사', 'Chào hỏi'),
     ('자기소개', 'Giới thiệu'),
     ('일상 질문', 'Hỏi thăm'),
     ('마무리 인사', 'Tạm biệt'),
   ];
+  // Level 1: 4 장애물 = R1 플래시카드 4단계.
+  static const _stagesFlash = [
+    ('기초 ①', '기능어·종결사'),
+    ('기초 ②', '기능어·종결사'),
+    ('응용 ③', 'R1 응용'),
+    ('응용 ④', 'R1 응용'),
+  ];
+  List<(String, String)> get _stages =>
+      widget.usesFlashcards ? _stagesFlash : _stagesDefault;
 
   @override
   void initState() {
@@ -92,6 +104,25 @@ class _LevelJourneyScreenState extends State<LevelJourneyScreen>
           const Spacer(),
           const SizedBox(width: 48),
         ],
+      ),
+    );
+  }
+
+  void _tapObstacle(int i, int done) {
+    // Level 1: 어느 장애물이든 해당 R1 플래시카드 단계로(학습 자유).
+    if (widget.usesFlashcards) {
+      Navigator.of(context).push(MaterialPageRoute<void>(
+          builder: (_) => FlashcardScreen(initialStage: i + 1)));
+      return;
+    }
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(
+        content: Text(i < done
+            ? '${_stages[i].$1} — 이미 클리어! (복습 준비 중)'
+            : i == done
+                ? '${_stages[i].$1} — 회화 다이얼로그 준비 중'
+                : '이전 단계를 먼저 깨야 해요'),
+        duration: const Duration(milliseconds: 1100),
       ),
     );
   }
@@ -155,18 +186,11 @@ class _LevelJourneyScreenState extends State<LevelJourneyScreen>
                     type: i.isEven ? _ObsType.rock : _ObsType.tree,
                     state: i < done
                         ? _ObsState.broken
-                        : (i == done ? _ObsState.current : _ObsState.locked),
+                        : (i == done || widget.usesFlashcards
+                            ? _ObsState.current
+                            : _ObsState.locked),
                     pulse: _pulse.value,
-                    onTap: () => ScaffoldMessenger.of(context).showSnackBar(
-                      SnackBar(
-                        content: Text(i < done
-                            ? '${_stages[i].$1} — 이미 클리어! (복습 준비 중)'
-                            : i == done
-                                ? '${_stages[i].$1} — 회화 다이얼로그 준비 중'
-                                : '이전 단계를 먼저 깨야 해요'),
-                        duration: const Duration(milliseconds: 1100),
-                      ),
-                    ),
+                    onTap: () => _tapObstacle(i, done),
                   ),
                 ),
               // 걸어가는 용사

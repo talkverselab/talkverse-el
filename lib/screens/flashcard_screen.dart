@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
 
@@ -10,7 +11,8 @@ import '../widgets/dream_sky.dart';
 /// R1 회화 플래시카드 — 1·2단계=기능어+종결사 통합(빈도순), 3·4단계=응용.
 /// 앞=한국어(뜻) → 탭하면 3D 플립 → 뒤=베트남어(정답). 빈도순·난이도순.
 class FlashcardScreen extends StatefulWidget {
-  const FlashcardScreen({super.key});
+  final int initialStage; // 여정에서 장애물 단계로 진입
+  const FlashcardScreen({super.key, this.initialStage = 1});
 
   @override
   State<FlashcardScreen> createState() => _FlashcardScreenState();
@@ -24,6 +26,8 @@ class _FlashcardScreenState extends State<FlashcardScreen>
   int _stage = 1;
   int _idx = 0;
   bool _front = true; // true=한국어 보임
+  Timer? _ttsTimer; // 뒤집기 후 1초 지연 발음용
+  int _known = 0; // 이번 단계에서 '알아요' 처리한 수
 
   // 1·2단계 = 기능어+종결사 통합 100문장을 빈도순으로 분배(고빈도가 1단계).
   static const _stages = [
@@ -42,38 +46,59 @@ class _FlashcardScreenState extends State<FlashcardScreen>
       if (!mounted) return;
       setState(() {
         _all = v;
-        _selectStage(1);
+        _selectStage(widget.initialStage);
       });
     });
   }
 
   @override
   void dispose() {
+    _ttsTimer?.cancel();
     SpeechService.instance.stop();
     _flip.dispose();
     super.dispose();
   }
 
+  void _stopAudio() {
+    _ttsTimer?.cancel();
+    SpeechService.instance.stop();
+  }
+
   void _selectStage(int s) {
+    _stopAudio();
     _stage = s;
     _deck = _all.where((e) => e.stage == s).toList();
     _idx = 0;
+    _known = 0;
     _front = true;
     _flip.value = 0;
     setState(() {});
+  }
+
+  /// 뒤집어 베트남어가 보이면 1초 뒤 자동 발음.
+  void _speakSoon() {
+    _ttsTimer?.cancel();
+    if (_deck.isEmpty) return;
+    final vi = _deck[_idx].vi;
+    _ttsTimer = Timer(const Duration(seconds: 1), () {
+      SpeechService.instance.speak(vi);
+    });
   }
 
   void _tapCard() {
     _front = !_front;
     if (_front) {
       _flip.reverse();
+      _stopAudio();
     } else {
       _flip.forward();
+      _speakSoon();
     }
   }
 
   void _go(int delta) {
     if (_deck.isEmpty) return;
+    _stopAudio();
     setState(() {
       _idx = (_idx + delta) % _deck.length;
       if (_idx < 0) _idx += _deck.length;
@@ -82,10 +107,14 @@ class _FlashcardScreenState extends State<FlashcardScreen>
     });
   }
 
-  void _shuffle() {
+  /// '알아요' — 현재 카드를 이번 단계에서 빼고 다음으로.
+  void _know() {
+    if (_deck.isEmpty) return;
+    _stopAudio();
     setState(() {
-      _deck.shuffle(math.Random(_idx + 7));
-      _idx = 0;
+      _deck.removeAt(_idx);
+      _known++;
+      if (_deck.isNotEmpty) _idx = _idx % _deck.length;
       _front = true;
       _flip.value = 0;
     });
@@ -154,9 +183,18 @@ class _FlashcardScreenState extends State<FlashcardScreen>
 
   Widget _cardArea() {
     if (_deck.isEmpty) {
-      return const Center(
-          child: Text('이 단계는 준비 중이에요.',
-              style: TextStyle(color: Colors.black54, fontSize: 15)));
+      final done = _known > 0;
+      return Center(
+        child: Padding(
+          padding: const EdgeInsets.all(28),
+          child: Text(
+              done
+                  ? '이 단계 $_known문장 다 알아요! 🎉\n단계 탭을 다시 누르면 처음부터.'
+                  : '이 단계는 준비 중이에요.',
+              textAlign: TextAlign.center,
+              style: const TextStyle(color: Colors.black54, fontSize: 16, height: 1.5)),
+        ),
+      );
     }
     final s = _deck[_idx];
     return Padding(
@@ -197,9 +235,6 @@ class _FlashcardScreenState extends State<FlashcardScreen>
     );
   }
 
-  // 프로토타입: 모든 앞면에 이 실사 1장(호치민 석양). 검증 후 문장별 이미지로 교체.
-  static const _protoImage = 'assets/images/proto_scene.jpg';
-
   Widget _face(Sentence s, {required bool front}) {
     final deco = BoxDecoration(
       color: front
@@ -218,47 +253,30 @@ class _FlashcardScreenState extends State<FlashcardScreen>
     if (front) {
       return Container(
         width: double.infinity,
-        clipBehavior: Clip.antiAlias,
+        padding: const EdgeInsets.all(28),
         decoration: deco,
-        child: Column(
-          children: [
-            // 사진 윈도우 (상단)
-            Expanded(
-              flex: 5,
-              child: Image.asset(_protoImage,
-                  width: double.infinity, fit: BoxFit.cover),
-            ),
-            // 텍스트 (하단)
-            Expanded(
-              flex: 4,
-              child: Padding(
-                padding: const EdgeInsets.all(20),
-                child: Center(
-                  child: Column(
-                    mainAxisAlignment: MainAxisAlignment.center,
-                    children: [
-                      const Text('한국어',
-                          style: TextStyle(
-                              color: Colors.black38,
-                              fontSize: 12,
-                              fontWeight: FontWeight.w800)),
-                      const SizedBox(height: 8),
-                      Text(s.ko,
-                          textAlign: TextAlign.center,
-                          style: const TextStyle(
-                              color: AppTheme.spaceTop,
-                              fontSize: 24,
-                              fontWeight: FontWeight.w800,
-                              height: 1.3)),
-                      const SizedBox(height: 10),
-                      const Text('탭 → 베트남어',
-                          style: TextStyle(color: Colors.black26, fontSize: 13)),
-                    ],
-                  ),
-                ),
-              ),
-            ),
-          ],
+        child: Center(
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              const Text('한국어',
+                  style: TextStyle(
+                      color: Colors.black38,
+                      fontSize: 13,
+                      fontWeight: FontWeight.w800)),
+              const SizedBox(height: 14),
+              Text(s.ko,
+                  textAlign: TextAlign.center,
+                  style: const TextStyle(
+                      color: AppTheme.spaceTop,
+                      fontSize: 30,
+                      fontWeight: FontWeight.w800,
+                      height: 1.3)),
+              const SizedBox(height: 16),
+              const Text('탭 → 베트남어',
+                  style: TextStyle(color: Colors.black26, fontSize: 13)),
+            ],
+          ),
         ),
       );
     }
@@ -303,13 +321,45 @@ class _FlashcardScreenState extends State<FlashcardScreen>
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [
           _roundBtn(Icons.chevron_left_rounded, hasDeck ? () => _go(-1) : null),
-          _roundBtn(Icons.shuffle_rounded, hasDeck ? _shuffle : null),
           // TTS: vbee.ai mp3 우선, 없으면 기기 내장 베트남어 음성.
           _roundBtn(Icons.volume_up_rounded,
               hasDeck ? () => SpeechService.instance.speak(_deck[_idx].vi) : null),
+          // 알아요 — 현재 카드를 빼고 다음으로.
+          _knowBtn(hasDeck ? _know : null),
           _roundBtn(Icons.chevron_right_rounded, hasDeck ? () => _go(1) : null,
               primary: true),
         ],
+      ),
+    );
+  }
+
+  /// '알아요' 알약 버튼 — 체크 + 라벨.
+  Widget _knowBtn(VoidCallback? onTap) {
+    final enabled = onTap != null;
+    return Material(
+      color: enabled
+          ? const Color(0xFF35B97A)
+          : Colors.black12,
+      shape: const StadiumBorder(),
+      child: InkWell(
+        customBorder: const StadiumBorder(),
+        onTap: onTap,
+        child: Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 11),
+          child: Row(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Icon(Icons.check_rounded,
+                  color: enabled ? Colors.white : AppTheme.spaceTop, size: 22),
+              const SizedBox(width: 5),
+              Text('알아요',
+                  style: TextStyle(
+                      color: enabled ? Colors.white : AppTheme.spaceTop,
+                      fontSize: 15,
+                      fontWeight: FontWeight.w800)),
+            ],
+          ),
+        ),
       ),
     );
   }
