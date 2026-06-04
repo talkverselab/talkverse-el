@@ -36,11 +36,19 @@ def load_sentences():
     return json.loads(p.read_text(encoding='utf-8'))['sentences']
 
 
-async def synth_one(sem, voice, vi, out: Path, rate: str):
+async def synth_one(sem, voice, vi, out: Path, rate: str, tries: int = 4):
     async with sem:
-        c = edge_tts.Communicate(vi, voice, rate=rate)
-        await c.save(str(out))
-        return out.name
+        last = None
+        for t in range(tries):
+            try:
+                c = edge_tts.Communicate(vi, voice, rate=rate)
+                await c.save(str(out))
+                if out.exists() and out.stat().st_size > 0:
+                    return out.name
+            except Exception as e:  # NoAudioReceived 등 간헐 오류 → 재시도
+                last = e
+            await asyncio.sleep(0.8 * (t + 1))
+        return f'[실패] {vi!r}: {last}'
 
 
 async def run(voice, force, rate, limit):
@@ -60,13 +68,16 @@ async def run(voice, force, rate, limit):
             continue
         todo.append(synth_one(sem, voice, vi, out, rate))
     print(f'voice={voice} todo={len(todo)} skip={skipped} (총 {len(items)})')
-    done = 0
+    done = fail = 0
     for fut in asyncio.as_completed(todo):
         name = await fut
         done += 1
+        if name and name.startswith('[실패]'):
+            fail += 1
+            print(f'  {name}')
         if done % 20 == 0 or done == len(todo):
-            print(f'  {done}/{len(todo)}  ({name})')
-    print('완료')
+            print(f'  {done}/{len(todo)}  실패 {fail}  ({name})')
+    print(f'완료 (실패 {fail})')
 
 
 def main():
