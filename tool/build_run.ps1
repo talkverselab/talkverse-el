@@ -28,8 +28,8 @@ Write-Host "[build] version = $ver"
 $an = (flutter analyze 2>&1 | Out-String)
 $anLine = ($an -split "`n" | Where-Object { $_ -match "issues found|No issues" } | Select-Object -First 1).Trim()
 
-# 3) 릴리스 빌드
-flutter build apk --release 2>&1 | Out-Null
+# 3) 릴리스 빌드 (arm64 단독 — 에뮬레이터(x86_64)·구형32비트(v7a) 제외해 APK ~절반)
+flutter build apk --release --target-platform android-arm64 2>&1 | Out-Null
 if ($LASTEXITCODE -ne 0) { Write-Host "[build] BUILD FAILED"; exit 1 }
 Write-Host "[build] apk built"
 
