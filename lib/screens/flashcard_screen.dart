@@ -28,6 +28,7 @@ class _FlashcardScreenState extends State<FlashcardScreen>
   bool _front = true; // true=한국어 보임
   Timer? _ttsTimer; // 뒤집기 후 1초 지연 발음용
   int _known = 0; // 이번 단계에서 '알아요' 처리한 수
+  String _rel = 'peer'; // 선택한 호칭 관계(자기자신·상대방)
 
   // 1·2단계 = 기능어+종결사 통합 100문장을 빈도순으로 분배(고빈도가 1단계).
   static const _stages = [
@@ -35,6 +36,16 @@ class _FlashcardScreenState extends State<FlashcardScreen>
     (2, '2단계 · 기초'),
     (3, '3단계 · 응용'),
     (4, '4단계 · 응용'),
+  ];
+
+  // 호칭 관계 프리셋(코어 5종). vi_r1_sentences.json 의 variants.rel 과 일치.
+  // (rel, 칩라벨=베트남어 짝, 한국어 설명)
+  static const _rels = [
+    ('peer', 'tôi·bạn', '또래·중립'),
+    ('to_anh', 'em·anh', '내가 손아래 → 손위 남성'),
+    ('to_chi', 'em·chị', '내가 손아래 → 손위 여성'),
+    ('as_anh', 'anh·em', '내가 손위 남성 → 손아래'),
+    ('as_chi', 'chị·em', '내가 손위 여성 → 손아래'),
   ];
 
   @override
@@ -79,10 +90,17 @@ class _FlashcardScreenState extends State<FlashcardScreen>
   void _speakSoon() {
     _ttsTimer?.cancel();
     if (_deck.isEmpty) return;
-    final vi = _deck[_idx].vi;
+    final vi = _deck[_idx].viFor(_rel);
     _ttsTimer = Timer(const Duration(seconds: 1), () {
       SpeechService.instance.speak(vi);
     });
+  }
+
+  /// 호칭 관계 변경 — 뒷면(정답)이 보이는 중이면 새 호칭으로 다시 발음.
+  void _selectRel(String rel) {
+    if (rel == _rel) return;
+    setState(() => _rel = rel);
+    if (!_front) _speakSoon();
   }
 
   void _tapCard() {
@@ -130,6 +148,7 @@ class _FlashcardScreenState extends State<FlashcardScreen>
               children: [
                 _bar(context),
                 _stageTabs(),
+                _relTabs(),
                 Expanded(child: _cardArea()),
                 _controls(),
                 const SizedBox(height: 10),
@@ -178,6 +197,49 @@ class _FlashcardScreenState extends State<FlashcardScreen>
           );
         }).toList(),
       ),
+    );
+  }
+
+  /// 호칭 관계 선택(코어 5종). 자기자신·상대방 호칭이 함께 바뀐다.
+  Widget _relTabs() {
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        const Padding(
+          padding: EdgeInsets.fromLTRB(18, 0, 18, 2),
+          child: Text('호칭 (나·상대)',
+              style: TextStyle(
+                  color: Colors.black38,
+                  fontSize: 11,
+                  fontWeight: FontWeight.w800)),
+        ),
+        SingleChildScrollView(
+          scrollDirection: Axis.horizontal,
+          padding: const EdgeInsets.fromLTRB(14, 0, 14, 4),
+          child: Row(
+            children: _rels.map((r) {
+              final active = r.$1 == _rel;
+              return Padding(
+                padding: const EdgeInsets.only(right: 7),
+                child: Tooltip(
+                  message: r.$3,
+                  child: ChoiceChip(
+                    label: Text(r.$2),
+                    labelStyle: TextStyle(
+                        fontSize: 13,
+                        fontWeight: FontWeight.w700,
+                        color: active ? Colors.white : AppTheme.spaceTop),
+                    selectedColor: AppTheme.violet,
+                    visualDensity: VisualDensity.compact,
+                    selected: active,
+                    onSelected: (_) => _selectRel(r.$1),
+                  ),
+                ),
+              );
+            }).toList(),
+          ),
+        ),
+      ],
     );
   }
 
@@ -295,7 +357,7 @@ class _FlashcardScreenState extends State<FlashcardScreen>
                     fontSize: 12,
                     fontWeight: FontWeight.w800)),
             const SizedBox(height: 12),
-            Text(s.vi,
+            Text(s.viFor(_rel),
                 textAlign: TextAlign.center,
                 style: const TextStyle(
                     color: Colors.white,
@@ -323,7 +385,9 @@ class _FlashcardScreenState extends State<FlashcardScreen>
           _roundBtn(Icons.chevron_left_rounded, hasDeck ? () => _go(-1) : null),
           // TTS: vbee.ai mp3 우선, 없으면 기기 내장 베트남어 음성.
           _roundBtn(Icons.volume_up_rounded,
-              hasDeck ? () => SpeechService.instance.speak(_deck[_idx].vi) : null),
+              hasDeck
+                  ? () => SpeechService.instance.speak(_deck[_idx].viFor(_rel))
+                  : null),
           // 알아요 — 현재 카드를 빼고 다음으로.
           _knowBtn(hasDeck ? _know : null),
           _roundBtn(Icons.chevron_right_rounded, hasDeck ? () => _go(1) : null,
