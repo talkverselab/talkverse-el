@@ -1,7 +1,7 @@
 name: vietnamese_universe
 description: "Talkverse — 언어 학습 앱 (vi 빌드)"
 publish_to: 'none'
-version: 0.1.0+40
+version: 0.1.0+41
 
 environment:
   sdk: ^3.11.5
@@ -50,10 +50,11 @@ flutter:
     - assets/data/sentences/
     - assets/data/dialogues/
     - assets/data/wordsets/
-    # 오디오 — 지역/성별 분리. 북부=edge-tts, 남부=vbee(Thảo Trinh). R1은 모두 여성.
+    # 오디오 — 지역/성별 분리. 북부=edge-tts, 남부=vbee. R1=여성, R2 챗=A(anh)남성·B(em)여성.
     - assets/audio/
     - assets/audio/north/female/
     - assets/audio/south/female/
+    - assets/audio/south/male/
     # 브랜딩 이미지 / 아이콘
     - assets/images/
     - assets/icon/

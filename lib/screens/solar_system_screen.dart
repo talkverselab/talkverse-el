@@ -7,6 +7,7 @@ import '../models/skill_tree.dart';
 import '../widgets/dream_sky.dart';
 import '../widgets/tiny_planet.dart';
 import '../widgets/character_avatar.dart';
+import 'chat_list_screen.dart';
 import 'dialect_select_screen.dart';
 import 'level_journey_screen.dart';
 import 'skill_tree_screen.dart';
@@ -391,6 +392,12 @@ class _SolarSystemScreenState extends State<SolarSystemScreen>
           duration: const Duration(milliseconds: 1000),
         ),
       );
+      return;
+    }
+    // Level 2 = R2 챗 대화(데이팅앱/언어교류앱 첫 접촉) 목록.
+    if (l.level == 2) {
+      Navigator.of(context).push(MaterialPageRoute<void>(
+          builder: (_) => const ChatListScreen()));
       return;
     }
     // 행성 탭 = 해당 레벨의 회화 여정. Level 1은 여정 장애물이 R1 플래시카드 단계.

@@ -1,0 +1,246 @@
+{
+  "_note": "R2 챗 대화. 데이팅앱/언어교류앱 '첫 접촉' 상황. 한 다이얼로그=8줄(짧으면 한 줄 2문장), 마지막에 반전(막장·코믹). 각 대화 독립(스토리 안 이어짐). A=anh(남)·B=em(여), 남부 베트남어, R2. 목표 50세트, 청크로 채움(현재 1청크=10). TTS: A=남부 남성·B=남부 여성 vbee. 슬러그=vi 원어(speech_service.dart 규칙).",
+  "target": 50,
+  "dialogues": [
+    { "id": 1, "topic": "데이팅앱", "title": "프로필 보고 첫 메시지", "twist": "유부남 + 와이프 카톡 옴",
+      "lines": [
+        {"sp":"A","vi":"Chào em, anh thấy hồ sơ em dễ thương nên nhắn nè.","ko":"안녕하세요, 프로필이 귀여워서 메시지 보냈어요."},
+        {"sp":"B","vi":"Dạ chào anh, cảm ơn anh nha.","ko":"안녕하세요, 감사해요."},
+        {"sp":"A","vi":"Em ở quận mấy vậy? Anh ở quận 1 nè.","ko":"몇 군에 살아요? 전 1군이에요."},
+        {"sp":"B","vi":"Em ở Bình Thạnh à. Anh làm nghề gì?","ko":"전 빈탄이요. 무슨 일 하세요?"},
+        {"sp":"A","vi":"Anh làm kinh doanh, rảnh hay đi cà phê lắm.","ko":"사업해요, 한가하면 카페 자주 가요."},
+        {"sp":"B","vi":"Nghe hay đó. Cuối tuần mình cà phê hông anh?","ko":"좋네요. 주말에 커피 어때요?"},
+        {"sp":"A","vi":"Được chứ, anh… ơ khoan, vợ anh nhắn gì kìa.","ko":"좋죠, 어… 잠깐, 아내가 뭐라 보냈네."},
+        {"sp":"B","vi":"Vợ?! Có vợ mà còn lên app hả trời!","ko":"아내요?! 결혼했는데 앱을 해요?!"}
+      ]
+    },
+    { "id": 2, "topic": "언어교류앱", "title": "언어 교환 첫 인사", "twist": "프사가 가짜(catfish)",
+      "lines": [
+        {"sp":"A","vi":"Chào em, mình kết bạn luyện tiếng với nhau nha.","ko":"안녕하세요, 언어 교환 친구 해요."},
+        {"sp":"B","vi":"Dạ được, anh đang học tiếng Việt hả?","ko":"네 좋아요, 베트남어 배워요?"},
+        {"sp":"A","vi":"Ừ, mà hình em xinh ghê, giống diễn viên luôn.","ko":"응, 근데 사진 진짜 예뻐요, 배우 같아요."},
+        {"sp":"B","vi":"Anh quá khen rồi á.","ko":"과찬이세요."},
+        {"sp":"A","vi":"Mình gọi video luyện nói chút được hông em?","ko":"영상통화로 말하기 연습 좀 할까요?"},
+        {"sp":"B","vi":"Ơ… giờ em hơi kẹt, để bữa khác nha anh.","ko":"어… 지금 좀 바빠서, 다음에요."},
+        {"sp":"A","vi":"Bữa nào em cũng kẹt hết trơn vậy?","ko":"맨날 바쁘네요?"},
+        {"sp":"B","vi":"Tại… cái hình đó hông phải em đâu anh ơi.","ko":"그게… 그 사진 제가 아니에요."}
+      ]
+    },
+    { "id": 3, "topic": "데이팅앱", "title": "오늘 밤 만나요", "twist": "여자가 알고보니 자기 bar 호객",
+      "lines": [
+        {"sp":"A","vi":"Em ơi, mình hợp gu ghê, nhắn nhau hoài nha.","ko":"우리 취향 잘 맞네요, 자주 연락해요."},
+        {"sp":"B","vi":"Dạ anh, tối nay anh có rảnh hông?","ko":"네, 오늘 밤 시간 있어요?"},
+        {"sp":"A","vi":"Có nè, em muốn đi đâu chơi hả?","ko":"있어요, 어디 놀러 갈래요?"},
+        {"sp":"B","vi":"Có quán bar này vui lắm, anh ghé nha.","ko":"재밌는 바 있는데 오세요."},
+        {"sp":"A","vi":"Ờ, đi với em thì anh đi liền á.","ko":"오 너랑 가면 바로 가지."},
+        {"sp":"B","vi":"Anh rủ thêm bạn cho đông nha, em giảm giá cho.","ko":"친구도 더 데려와요, 할인해 줄게요."},
+        {"sp":"A","vi":"Ủa, giảm giá? Em làm ở đó hả?","ko":"어, 할인? 거기서 일해요?"},
+        {"sp":"B","vi":"Bar của em đó! Anh ủng hộ em nha cưng!","ko":"제 바예요! 많이 와줘요, 자기!"}
+      ]
+    },
+    { "id": 4, "topic": "데이팅앱", "title": "미리 말할게요", "twist": "싱글맘+아기 → 남자는 괜찮다고(훈훈)",
+      "lines": [
+        {"sp":"A","vi":"Chào em, anh thấy nụ cười em hiền ghê.","ko":"안녕하세요, 미소가 참 선해 보여요."},
+        {"sp":"B","vi":"Dạ cảm ơn anh. Mà em nói trước cái này nha.","ko":"감사해요. 근데 이거 미리 말할게요."},
+        {"sp":"A","vi":"Em cứ nói thoải mái đi.","ko":"편하게 말해요."},
+        {"sp":"B","vi":"Em là mẹ đơn thân, có một bé gái nhỏ rồi.","ko":"저 싱글맘이에요, 어린 딸이 하나 있어요."},
+        {"sp":"A","vi":"Vậy hả? Anh thấy bình thường mà em.","ko":"그래요? 전 괜찮은데요."},
+        {"sp":"B","vi":"Thiệt hông anh? Nhiều người nghe là chạy mất.","ko":"진짜요? 많이들 듣고 도망가요."},
+        {"sp":"A","vi":"Anh thương con nít lắm, có gì đâu em.","ko":"애들 정말 좋아해요, 괜찮아요."},
+        {"sp":"B","vi":"Anh dễ thương ghê… vậy hôm nào gặp ba đứa nha!","ko":"다정하다… 그럼 언제 셋이 만나요!"}
+      ]
+    },
+    { "id": 5, "topic": "채팅", "title": "왜 답이 뜸해", "twist": "여자가 양다리",
+      "lines": [
+        {"sp":"A","vi":"Em ơi, mấy nay em làm gì mà ít rep vậy?","ko":"자기야, 요즘 뭐 하느라 답이 뜸해?"},
+        {"sp":"B","vi":"Dạ em bận xíu à, anh đừng giận nha.","ko":"좀 바빴어요, 화내지 마요."},
+        {"sp":"A","vi":"Anh đâu có giận, anh nhớ em thôi.","ko":"화 안 났어, 보고 싶어서 그래."},
+        {"sp":"B","vi":"Hihi, anh ngọt ghê á.","ko":"히히, 다정해요."},
+        {"sp":"A","vi":"Cuối tuần mình đi chơi nha em.","ko":"주말에 놀러 가자."},
+        {"sp":"B","vi":"Khoan đã, để em coi lịch với ảnh kia… à nhầm!","ko":"잠깐, 그쪽이랑 일정 좀… 아 아니!"},
+        {"sp":"A","vi":"Ảnh kia là ai? Em còn nhắn người khác hả?","ko":"그쪽이 누구야? 다른 사람도 연락해?"},
+        {"sp":"B","vi":"Ơ… anh đó cũng dễ thương mà, hihi.","ko":"어… 그 오빠도 괜찮아서, 히히."}
+      ]
+    },
+    { "id": 6, "topic": "채팅", "title": "이제야 연락해요?", "twist": "여자가 연락 재촉·집착",
+      "lines": [
+        {"sp":"A","vi":"Chào em, hôm nay em khỏe hông?","ko":"안녕, 오늘 잘 지냈어요?"},
+        {"sp":"B","vi":"Sao giờ này anh mới nhắn em vậy?","ko":"왜 이제야 연락해요?"},
+        {"sp":"A","vi":"Anh bận họp cả ngày nay đó em.","ko":"하루 종일 회의했어요."},
+        {"sp":"B","vi":"Bận gì mà bận, anh hết thương em rồi hả?","ko":"바쁘긴, 저 안 좋아하는 거죠?"},
+        {"sp":"A","vi":"Đâu có, anh vẫn nghĩ về em hoài mà.","ko":"아니에요, 계속 생각했어요."},
+        {"sp":"B","vi":"Vậy sao hông gọi? Anh gọi em liền đi!","ko":"그럼 왜 전화 안 해요? 지금 당장 전화해요!"},
+        {"sp":"A","vi":"Ờ… để anh gọi, em đừng giận nha.","ko":"어… 전화할게요, 화 풀어요."},
+        {"sp":"B","vi":"Năm phút nữa hông gọi là nghỉ chơi luôn đó!","ko":"5분 안에 전화 안 하면 끝이에요!"}
+      ]
+    },
+    { "id": 7, "topic": "언어교류앱", "title": "영상통화로 연습해요", "twist": "알고보니 처자식 있음",
+      "lines": [
+        {"sp":"A","vi":"Chào em, mình luyện tiếng với nhau cho vui nha.","ko":"안녕하세요, 언어 연습 같이 해요."},
+        {"sp":"B","vi":"Dạ được nha, anh phát âm chuẩn ghê.","ko":"네 좋아요, 발음 좋으시네요."},
+        {"sp":"A","vi":"Anh học hoài mà. Gọi video cho dễ nói nè.","ko":"계속 배웠죠. 영상통화로 해요."},
+        {"sp":"B","vi":"Dạ, em thấy anh rồi. Ủa, ai phía sau anh vậy?","ko":"네, 보여요. 어, 뒤에 누구예요?"},
+        {"sp":"A","vi":"À… mấy đứa nhỏ nhà anh đó mà.","ko":"아… 우리 집 애들이에요."},
+        {"sp":"B","vi":"Nhà anh? Anh có con rồi hả?","ko":"집? 애가 있어요?"},
+        {"sp":"A","vi":"Ờ thì… hai đứa, với bà xã nữa.","ko":"그게… 둘, 그리고 와이프도."},
+        {"sp":"B","vi":"Trời ơi, thôi dẹp! Em off đây!","ko":"세상에, 됐어요! 나갈게요!"}
+      ]
+    },
+    { "id": 8, "topic": "데이팅앱", "title": "수상한 남자", "twist": "변태남 → 여자가 일침·차단",
+      "lines": [
+        {"sp":"A","vi":"Chào em, em mặc đồ đó nhìn cuốn ghê á.","ko":"안녕, 그 옷 입으니까 눈길 가네."},
+        {"sp":"B","vi":"Anh nói chuyện kỳ vậy.","ko":"말이 좀 이상하시네요."},
+        {"sp":"A","vi":"Cho anh xin thêm vài tấm hình riêng tư nha.","ko":"좀 더 은밀한 사진 몇 장 줘요."},
+        {"sp":"B","vi":"Anh quen ai cũng vậy hả?","ko":"아무한테나 그래요?"},
+        {"sp":"A","vi":"Em chảnh gì, mình lớn hết rồi mà.","ko":"튕기지 말아요, 다 어른이잖아."},
+        {"sp":"B","vi":"Lớn nên em biết block người kỳ như anh.","ko":"어른이라 이상한 사람 차단할 줄 알죠."},
+        {"sp":"A","vi":"Ơ kìa, anh giỡn chút thôi mà!","ko":"어이, 농담 좀 한 거예요!"},
+        {"sp":"B","vi":"Chặn! Báo cáo luôn! Tạm biệt anh.","ko":"차단! 신고까지! 안녕히."}
+      ]
+    },
+    { "id": 9, "topic": "데이팅앱", "title": "얼굴 한번 봐요", "twist": "영상통화 켜니 실물 딴판(보정 들통)",
+      "lines": [
+        {"sp":"A","vi":"Em ơi, mình gọi video cho biết mặt nhau nha.","ko":"영상통화로 얼굴 봐요."},
+        {"sp":"B","vi":"Dạ… mạng nhà em yếu lắm à.","ko":"그게… 인터넷이 약해서요."},
+        {"sp":"A","vi":"Một chút thôi mà, anh muốn thấy em ngoài đời.","ko":"잠깐만요, 실제로 보고 싶어요."},
+        {"sp":"B","vi":"Thôi được, nhưng anh đừng có bất ngờ nha.","ko":"좋아요, 근데 놀라지 마요."},
+        {"sp":"A","vi":"Sao mà bất ngờ… ủa, em đó hả?","ko":"놀랄 게 뭐… 어, 본인이에요?"},
+        {"sp":"B","vi":"Dạ em nè, hình đại diện hồi xưa á.","ko":"네 저예요, 프사는 옛날 거고요."},
+        {"sp":"A","vi":"Hình với người ngoài… khác dữ ha.","ko":"사진이랑 실물이… 많이 다르네."},
+        {"sp":"B","vi":"Thì hình có chỉnh xíu… xíu xíu thôi mà!","ko":"사진 살짝 보정한 거예요… 아주 살짝!"}
+      ]
+    },
+    { "id": 10, "topic": "데이팅앱", "title": "어, 우리 매칭됐네", "twist": "알고보니 친척(사촌)",
+      "lines": [
+        {"sp":"A","vi":"Em ơi, mình match nè, duyên ghê ha.","ko":"우리 매칭됐네요, 인연이다."},
+        {"sp":"B","vi":"Dạ duyên thiệt, mà nhìn anh quen quen á.","ko":"그러게요, 근데 어디서 본 듯해요."},
+        {"sp":"A","vi":"Anh cũng thấy em quen quen nè.","ko":"저도 낯이 익어요."},
+        {"sp":"B","vi":"Hồi cấp ba anh học trường nào vậy?","ko":"고등학교 어디 나왔어요?"},
+        {"sp":"A","vi":"Trường Lê Lợi, nhà anh ở quận 5 nè.","ko":"레러이고요, 집은 5군이에요."},
+        {"sp":"B","vi":"Khoan… dì Tư là mẹ anh hả??","ko":"잠깐… 넷째 이모가 어머니예요??"},
+        {"sp":"A","vi":"Ủa, sao em biết hay vậy? Em là…","ko":"어, 어떻게 알아요? 당신은…"},
+        {"sp":"B","vi":"Em là em họ của anh nè! Quê thiệt chớ!","ko":"저 사촌동생이거든요! 진짜 민망!"}
+      ]
+    },
+    { "id": 11, "topic": "채팅", "title": "엄마가 아프시대요", "twist": "로맨스 스캠(돈 요구)",
+      "lines": [
+        {"sp":"A","vi":"Em ơi, mấy hôm nay nói chuyện với em vui ghê.","ko":"요즘 너랑 얘기하는 거 너무 즐거워."},
+        {"sp":"B","vi":"Dạ em cũng thấy anh hợp với em lắm.","ko":"저도 오빠랑 잘 맞는 것 같아요."},
+        {"sp":"A","vi":"Mai mốt anh qua thăm em được hông?","ko":"나중에 너 보러 가도 돼?"},
+        {"sp":"B","vi":"Được chứ anh… mà em đang gặp chút khó khăn.","ko":"좋죠… 근데 제가 좀 어려운 일이 있어서요."},
+        {"sp":"A","vi":"Chuyện gì vậy em? Nói anh nghe coi.","ko":"무슨 일인데? 말해 봐."},
+        {"sp":"B","vi":"Mẹ em bệnh, em kẹt tiền viện phí quá anh à.","ko":"엄마가 아프신데 병원비가 부족해요."},
+        {"sp":"A","vi":"Vậy hả… em cần bao nhiêu?","ko":"그래… 얼마나 필요한데?"},
+        {"sp":"B","vi":"Anh chuyển em mười triệu nha, em thương anh nhất!","ko":"천만 동만 보내줘요, 오빠가 제일 좋아!"}
+      ]
+    },
+    { "id": 12, "topic": "데이팅앱", "title": "경제적 자유 얻고 싶어요?", "twist": "알고보니 다단계 권유",
+      "lines": [
+        {"sp":"A","vi":"Em làm nghề gì mà nhìn thành đạt ghê.","ko":"무슨 일 하길래 성공한 사람 같아?"},
+        {"sp":"B","vi":"Em làm tự do, thu nhập cao lắm anh.","ko":"프리랜서인데 수입 좋아요."},
+        {"sp":"A","vi":"Hay vậy! Bí quyết gì chỉ anh với.","ko":"대단하다! 비결 좀 알려줘."},
+        {"sp":"B","vi":"Anh có muốn làm chủ, tự do tài chính hông?","ko":"사장 되고 경제적 자유 얻고 싶어요?"},
+        {"sp":"A","vi":"Ai mà hông muốn, em nói nghe coi.","ko":"누가 안 그래, 말해 봐."},
+        {"sp":"B","vi":"Em có cơ hội đầu tư này, lời gấp đôi nè.","ko":"이 투자 기회 있는데, 두 배로 불려요."},
+        {"sp":"A","vi":"Ủa… nghe giống đa cấp quá em ơi.","ko":"어… 다단계 같은데."},
+        {"sp":"B","vi":"Hông phải đa cấp! Là kinh doanh hệ thống nha anh!","ko":"다단계 아니에요! 시스템 사업이거든요!"}
+      ]
+    },
+    { "id": 13, "topic": "데이팅앱", "title": "몇 년생이에요?", "twist": "프사가 10년 전 사진",
+      "lines": [
+        {"sp":"A","vi":"Hình em trẻ trung dễ thương ghê á.","ko":"사진 진짜 어려 보이고 귀엽다."},
+        {"sp":"B","vi":"Anh khen làm em ngại quá à.","ko":"칭찬해 주시니 쑥스럽네요."},
+        {"sp":"A","vi":"Em sinh năm bao nhiêu vậy?","ko":"몇 년생이에요?"},
+        {"sp":"B","vi":"Anh đoán thử coi, em trẻ lắm nha.","ko":"맞혀 봐요, 저 어려요."},
+        {"sp":"A","vi":"Chắc cỡ chín tám, chín chín hả?","ko":"98, 99년생쯤?"},
+        {"sp":"B","vi":"Hihi, gần gần đúng à.","ko":"히히, 비슷해요."},
+        {"sp":"A","vi":"Vậy mình gặp nha, anh nôn quá.","ko":"그럼 만나요, 너무 기대돼."},
+        {"sp":"B","vi":"Được, mà hình đó chụp mười năm trước rồi đó nha!","ko":"좋아요, 근데 그 사진 10년 전 거예요!"}
+      ]
+    },
+    { "id": 14, "topic": "데이팅앱", "title": "나 투자 쪽 일해", "twist": "자랑하다 백수 들통",
+      "lines": [
+        {"sp":"A","vi":"Anh đang làm bên đầu tư, bận lắm em.","ko":"나 투자 쪽 일해, 엄청 바빠."},
+        {"sp":"B","vi":"Wao, nghe sang ghê anh.","ko":"와, 멋지네요."},
+        {"sp":"A","vi":"Ừ, anh đi công tác nước ngoài hoài à.","ko":"응, 해외 출장도 자주 다녀."},
+        {"sp":"B","vi":"Vậy chắc anh thu nhập khủng lắm hả?","ko":"그럼 수입도 어마어마하겠네요?"},
+        {"sp":"A","vi":"Tạm ổn em, đủ xài thôi à.","ko":"그럭저럭, 쓸 만큼은."},
+        {"sp":"B","vi":"Cuối tuần anh rảnh hông, đi chơi nha?","ko":"주말에 시간 돼요, 놀러 가요?"},
+        {"sp":"A","vi":"Anh rảnh hoài à, tại… anh mới nghỉ việc.","ko":"맨날 한가해, 사실… 얼마 전에 잘렸어."},
+        {"sp":"B","vi":"Ủa? Vậy nãy giờ anh nổ gì dữ vậy!","ko":"네? 그럼 방금까지 뭘 그렇게 허세 떨었어요!"}
+      ]
+    },
+    { "id": 15, "topic": "데이팅앱", "title": "첫 선물 뭐 해줄까", "twist": "여자가 명품 가방 요구",
+      "lines": [
+        {"sp":"A","vi":"Lần đầu gặp anh tặng em gì cho vui nha.","ko":"첫 만남에 뭐 선물할게."},
+        {"sp":"B","vi":"Anh có lòng là em vui rồi á.","ko":"마음만으로 기뻐요."},
+        {"sp":"A","vi":"Em thích gì? Anh mua cho.","ko":"뭐 좋아해? 사줄게."},
+        {"sp":"B","vi":"Em hông đòi hỏi gì đâu nha anh.","ko":"저 욕심 없어요."},
+        {"sp":"A","vi":"Cứ nói thiệt đi, anh chiều em mà.","ko":"솔직히 말해, 맞춰줄게."},
+        {"sp":"B","vi":"Thiệt ra… cái túi LV mới ra em thích lắm.","ko":"사실… 새로 나온 LV 가방 좋아해요."},
+        {"sp":"A","vi":"Ủa, cái đó mấy chục triệu lận mà.","ko":"그거 수천만 동이잖아."},
+        {"sp":"B","vi":"Anh thương em thiệt thì có đáng gì đâu nè!","ko":"진짜 좋아하면 그게 뭐가 비싸요!"}
+      ]
+    },
+    { "id": 16, "topic": "채팅", "title": "밤늦은 연락", "twist": "취중 연락 + 단톡 오발송",
+      "lines": [
+        {"sp":"B","vi":"Khuya rồi mà anh nhắn gì vậy?","ko":"밤늦게 무슨 일이에요?"},
+        {"sp":"A","vi":"Anh nhớ em quá nên nhắn nè, hic.","ko":"보고 싶어서 연락했어, 흑."},
+        {"sp":"B","vi":"Anh… xỉn rồi hả?","ko":"오빠… 취했어요?"},
+        {"sp":"A","vi":"Đâu có, anh tỉnh queo à, iu emm.","ko":"아니야, 멀쩡해, 사랑행."},
+        {"sp":"B","vi":"Anh gõ chữ sai tùm lum kìa.","ko":"오타가 한가득인데요."},
+        {"sp":"A","vi":"Tại cái bàn phím nó rung chứ bộ.","ko":"키보드가 흔들려서 그래."},
+        {"sp":"B","vi":"Thôi anh đi ngủ đi, mai nói chuyện.","ko":"그만 자요, 내일 얘기해요."},
+        {"sp":"A","vi":"Khoan… anh nhắn nhầm vô nhóm gia đình rồi!","ko":"잠깐… 가족 단톡에 잘못 보냈다!"}
+      ]
+    },
+    { "id": 17, "topic": "채팅", "title": "전 여친이 그랬는데", "twist": "전 애인 못 잊음",
+      "lines": [
+        {"sp":"A","vi":"Em nấu ăn giỏi hông? Bồ cũ anh nấu ngon lắm.","ko":"요리 잘해? 전 여친이 요리 잘했는데."},
+        {"sp":"B","vi":"Ủa, sao tự nhiên nhắc bồ cũ vậy anh.","ko":"어, 왜 갑자기 전 여친 얘기예요."},
+        {"sp":"A","vi":"À đâu có, anh nói đại thôi mà.","ko":"아 아니, 그냥 해본 말이야."},
+        {"sp":"B","vi":"Vậy anh thích kiểu con gái nào?","ko":"어떤 여자 좋아해요?"},
+        {"sp":"A","vi":"Kiểu hiền hiền, giống… bồ cũ anh á.","ko":"착한 스타일, 그… 전 여친 같은."},
+        {"sp":"B","vi":"Lại nhắc nữa rồi đó anh!","ko":"또 그 얘기예요!"},
+        {"sp":"A","vi":"Ờ ha, xin lỗi, tại anh quen miệng.","ko":"아 참, 미안, 입에 붙어서."},
+        {"sp":"B","vi":"Anh quên người ta đi đã rồi hẵng yêu nha!","ko":"그 사람 잊고 나서 연애하세요!"}
+      ]
+    },
+    { "id": 18, "topic": "약속", "title": "거의 다 왔어요", "twist": "결국 집에서 안 나옴(노쇼)",
+      "lines": [
+        {"sp":"A","vi":"Em ơi, anh tới quán rồi nè, em đâu rồi?","ko":"자기야, 나 카페 도착했어, 어디야?"},
+        {"sp":"B","vi":"Dạ em sắp tới rồi anh, chờ em xíu nha.","ko":"거의 다 왔어요, 조금만 기다려요."},
+        {"sp":"A","vi":"Ừ, anh đợi nãy giờ nửa tiếng rồi đó.","ko":"응, 벌써 30분째 기다리고 있어."},
+        {"sp":"B","vi":"Em kẹt xe quá à, anh thông cảm nha.","ko":"차가 너무 막혀요, 이해해 줘요."},
+        {"sp":"A","vi":"Em đang ở đâu rồi, gần tới chưa?","ko":"지금 어디야, 거의 왔어?"},
+        {"sp":"B","vi":"Dạ em… còn ở nhà nè.","ko":"그게 저… 아직 집이에요."},
+        {"sp":"A","vi":"Hả? Vậy chừng nào em mới ra?","ko":"응? 그럼 언제 나와?"},
+        {"sp":"B","vi":"Thôi hôm nay em hông đi nữa đâu, mệt quá hà!","ko":"오늘 안 갈래요, 너무 피곤해요!"}
+      ]
+    },
+    { "id": 19, "topic": "데이팅앱", "title": "우리 잘 맞는 것 같아", "twist": "이틀 만에 결혼하자(급발진)",
+      "lines": [
+        {"sp":"A","vi":"Em nè, anh thấy mình hợp nhau ghê á.","ko":"자기야, 우리 진짜 잘 맞는 것 같아."},
+        {"sp":"B","vi":"Dạ mình mới nhắn có hai ngày mà anh.","ko":"우리 메시지 한 지 이틀밖에 안 됐는데요."},
+        {"sp":"A","vi":"Hai ngày là đủ để anh chắc rồi.","ko":"이틀이면 확신하기 충분해."},
+        {"sp":"B","vi":"Anh nói gì em hông hiểu á.","ko":"무슨 말인지 모르겠어요."},
+        {"sp":"A","vi":"Anh muốn cưới em, lập gia đình luôn.","ko":"너랑 결혼하고 싶어, 가정 꾸리자."},
+        {"sp":"B","vi":"Trời ơi, mình còn chưa gặp mặt mà anh!","ko":"세상에, 아직 얼굴도 못 봤잖아요!"},
+        {"sp":"A","vi":"Gặp làm gì, duyên là cưới thôi em.","ko":"만날 게 뭐 있어, 인연이면 결혼이지."},
+        {"sp":"B","vi":"Anh ơi, từ từ thôi, em sợ quá à!","ko":"천천히 좀 해요, 무서워요!"}
+      ]
+    },
+    { "id": 20, "topic": "언어교류앱", "title": "주말엔 모임 가요", "twist": "알고보니 포교(종교 권유)",
+      "lines": [
+        {"sp":"A","vi":"Cuối tuần em hay đi đâu chơi vậy?","ko":"주말에 어디 자주 가?"},
+        {"sp":"B","vi":"Em hay đi sinh hoạt với hội nhóm của em.","ko":"저는 모임 활동 자주 가요."},
+        {"sp":"A","vi":"Hội gì vậy, nghe vui ghê.","ko":"무슨 모임? 재밌겠다."},
+        {"sp":"B","vi":"Tụi em gặp nhau chia sẻ, tìm bình an á.","ko":"모여서 나누고 평안을 찾아요."},
+        {"sp":"A","vi":"Nghe ấm áp ha, anh đi chung được hông?","ko":"따뜻하네, 나도 같이 가도 돼?"},
+        {"sp":"B","vi":"Được chứ! Anh tới là có duyên rồi đó.","ko":"당연하죠! 오면 인연이 닿는 거예요."},
+        {"sp":"A","vi":"Ủa, sao nghe giống dụ dỗ vậy ta.","ko":"어, 꼬시는 것 같은데."},
+        {"sp":"B","vi":"Anh tin đi, đời anh sẽ được cứu rỗi nha!","ko":"믿어 봐요, 인생이 구원받을 거예요!"}
+      ]
+    }
+  ]
+}
