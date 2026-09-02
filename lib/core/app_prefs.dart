@@ -1,9 +1,10 @@
+import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// 방언 — 모든 화면은 공통, 콘텐츠(DB)만 이 값으로 북/남 열을 골라 참조한다.
 enum Dialect { south, north }
 
-/// 앱 전역 설정(방언). shared_preferences로 영속.
+/// 앱 전역 설정(방언·한글독음 표시). shared_preferences로 영속.
 class AppPrefs {
   AppPrefs._();
 
@@ -11,10 +12,21 @@ class AppPrefs {
   static bool dialectChosen = false;
 
   static const _key = 'dialect';
+  static const _readKey = 'show_ko_reading';
+
+  /// 한글독음 표시 여부 — 모든 화면 공용 (토글 시 즉시 반영).
+  static final ValueNotifier<bool> showRead = ValueNotifier<bool>(true);
+
+  static Future<void> toggleShowRead() async {
+    showRead.value = !showRead.value;
+    final p = await SharedPreferences.getInstance();
+    await p.setBool(_readKey, showRead.value);
+  }
 
   /// 앱 시작 시 1회 로드 (main에서 runApp 전에 호출).
   static Future<void> load() async {
     final p = await SharedPreferences.getInstance();
+    showRead.value = p.getBool(_readKey) ?? true;
     final v = p.getString(_key);
     if (v == 'north') {
       dialect = Dialect.north;

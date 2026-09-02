@@ -1,10 +1,12 @@
 import 'dart:async';
 import 'package:flutter/material.dart';
 
+import '../core/app_prefs.dart';
 import '../core/speech_service.dart';
 import '../core/theme.dart';
 import '../data/models/dialogue.dart';
 import '../widgets/dream_sky.dart';
+import 'dialogue_flashcard_screen.dart';
 
 /// R2 챗 — 말풍선을 한 줄씩 공개(반전은 마지막 줄). A=anh(남)·B=em(여).
 /// 공개되면 화자 성별 보이스로 자동 발음. 말풍선 탭 → 한국어 뜻 토글.
@@ -18,21 +20,30 @@ class ChatScreen extends StatefulWidget {
 
 class _ChatScreenState extends State<ChatScreen> {
   final _scroll = ScrollController();
-  final _showKo = <int>{}; // 한국어 공개된 줄 index
   int _shown = 0; // 공개된 줄 수
+  bool _showKo = true; // 한국어 뜻 전체 표시
   Timer? _delay;
+
+  // 한글 독음 — 전역 설정(AppPrefs)과 동기화 (모든 메뉴 공용 토글).
+  bool get _showRead => AppPrefs.showRead.value;
 
   List<DialogueLine> get _lines => widget.dialogue.lines;
   bool get _done => _shown >= _lines.length;
+  // R1 기초회화(독음 있음)만 토글 노출.
+  bool get _hasRead => _lines.any((l) => l.read.isNotEmpty);
+
+  void _onReadChanged() => setState(() {});
 
   @override
   void initState() {
     super.initState();
+    AppPrefs.showRead.addListener(_onReadChanged);
     WidgetsBinding.instance.addPostFrameCallback((_) => _revealNext());
   }
 
   @override
   void dispose() {
+    AppPrefs.showRead.removeListener(_onReadChanged);
     _delay?.cancel();
     SpeechService.instance.stop();
     _scroll.dispose();
@@ -61,7 +72,6 @@ class _ChatScreenState extends State<ChatScreen> {
     SpeechService.instance.stop();
     setState(() {
       _shown = 0;
-      _showKo.clear();
     });
     _revealNext();
   }
@@ -76,13 +86,14 @@ class _ChatScreenState extends State<ChatScreen> {
             child: Column(
               children: [
                 _bar(d),
+                _toggleBar(),
                 Expanded(
                   child: ListView(
                     controller: _scroll,
                     padding: const EdgeInsets.fromLTRB(14, 8, 14, 16),
                     children: [
                       for (int i = 0; i < _shown; i++) _bubble(i, _lines[i]),
-                      if (_done) _twistCard(d),
+                      if (_done) _endCard(d),
                     ],
                   ),
                 ),
@@ -101,7 +112,7 @@ class _ChatScreenState extends State<ChatScreen> {
         child: Row(children: [
           IconButton(
             onPressed: () => Navigator.of(context).maybePop(),
-            icon: const Icon(Icons.arrow_back_rounded, color: AppTheme.spaceTop),
+            icon: const Icon(Icons.arrow_back_rounded, color: AppTheme.ink),
           ),
           Expanded(
             child: Column(
@@ -111,30 +122,73 @@ class _ChatScreenState extends State<ChatScreen> {
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                     style: const TextStyle(
-                        color: AppTheme.spaceTop,
+                        color: AppTheme.ink,
                         fontSize: 17,
-                        fontWeight: FontWeight.w800)),
+                        fontWeight: FontWeight.w800,
+                        letterSpacing: -0.4)),
                 Text('${d.topic} · 챗 ${d.id}',
-                    style: const TextStyle(color: Colors.black45, fontSize: 12)),
+                    style: const TextStyle(color: AppTheme.muted, fontSize: 12)),
               ],
             ),
           ),
           IconButton(
             onPressed: _restart,
-            icon: const Icon(Icons.replay_rounded, color: AppTheme.violet),
+            icon: const Icon(Icons.replay_rounded, color: AppTheme.ink2),
             tooltip: '처음부터',
           ),
         ]),
       );
 
+  /// 뜻·독음 표시 토글 (R1 기초회화). 독음 없는 R2 챗은 '뜻'만.
+  Widget _toggleBar() {
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(16, 0, 16, 4),
+      child: Row(
+        children: [
+          _toggleChip('뜻', _showKo, () => setState(() => _showKo = !_showKo)),
+          if (_hasRead) ...[
+            const SizedBox(width: 8),
+            _toggleChip('독음', _showRead, AppPrefs.toggleShowRead),
+          ],
+          const Spacer(),
+          const Text('말풍선 톡 = 발음',
+              style: TextStyle(color: AppTheme.muted, fontSize: 11)),
+        ],
+      ),
+    );
+  }
+
+  Widget _toggleChip(String label, bool on, VoidCallback onTap) {
+    return GestureDetector(
+      onTap: onTap,
+      child: Container(
+        padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+        decoration: BoxDecoration(
+          color: on ? AppTheme.ink : AppTheme.paper,
+          borderRadius: BorderRadius.circular(999),
+          border: Border.all(color: on ? AppTheme.ink : AppTheme.line),
+        ),
+        child: Row(mainAxisSize: MainAxisSize.min, children: [
+          Icon(on ? Icons.visibility_rounded : Icons.visibility_off_rounded,
+              size: 14, color: on ? AppTheme.washed : AppTheme.muted),
+          const SizedBox(width: 5),
+          Text(label,
+              style: TextStyle(
+                  color: on ? AppTheme.washed : AppTheme.ink2,
+                  fontSize: 12.5,
+                  fontWeight: FontWeight.w700)),
+        ]),
+      ),
+    );
+  }
+
   Widget _bubble(int i, DialogueLine l) {
     final isA = l.isA;
-    final showKo = _showKo.contains(i);
-    final bubbleColor = isA
-        ? Colors.white.withValues(alpha: 0.92)
-        : AppTheme.violet.withValues(alpha: 0.92);
-    final viColor = isA ? AppTheme.spaceTop : Colors.white;
-    final koColor = isA ? Colors.black54 : Colors.white.withValues(alpha: 0.9);
+    // A(상대)=종이 말풍선, B(나)=잉크 말풍선 — daydream btn-primary 톤.
+    final bubbleColor = isA ? AppTheme.paper : AppTheme.ink;
+    final viColor = isA ? AppTheme.ink : AppTheme.washed;
+    final koColor =
+        isA ? AppTheme.muted : AppTheme.washed.withValues(alpha: 0.85);
     final radius = BorderRadius.only(
       topLeft: const Radius.circular(18),
       topRight: const Radius.circular(18),
@@ -152,8 +206,7 @@ class _ChatScreenState extends State<ChatScreen> {
           if (isA) const SizedBox(width: 6),
           Flexible(
             child: GestureDetector(
-              onTap: () => setState(
-                  () => showKo ? _showKo.remove(i) : _showKo.add(i)),
+              onTap: () => _speak(l),
               child: Container(
                 constraints: BoxConstraints(
                     maxWidth: MediaQuery.of(context).size.width * 0.74),
@@ -161,12 +214,8 @@ class _ChatScreenState extends State<ChatScreen> {
                 decoration: BoxDecoration(
                   color: bubbleColor,
                   borderRadius: radius,
-                  boxShadow: [
-                    BoxShadow(
-                        color: Colors.black.withValues(alpha: 0.08),
-                        blurRadius: 8,
-                        offset: const Offset(0, 3)),
-                  ],
+                  border: isA ? Border.all(color: AppTheme.line) : null,
+                  boxShadow: AppTheme.shadow,
                 ),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
@@ -193,7 +242,18 @@ class _ChatScreenState extends State<ChatScreen> {
                         ),
                       ],
                     ),
-                    if (showKo) ...[
+                    if (_showRead && l.read.isNotEmpty) ...[
+                      const SizedBox(height: 4),
+                      Text(l.read,
+                          style: TextStyle(
+                              color: isA
+                                  ? AppTheme.ink2.withValues(alpha: 0.65)
+                                  : AppTheme.green2,
+                              fontSize: 12.5,
+                              fontWeight: FontWeight.w600,
+                              height: 1.2)),
+                    ],
+                    if (_showKo) ...[
                       const SizedBox(height: 5),
                       Text(l.ko,
                           style: TextStyle(
@@ -213,9 +273,62 @@ class _ChatScreenState extends State<ChatScreen> {
 
   Widget _miniAvatar(bool isA) => CircleAvatar(
         radius: 15,
-        backgroundColor:
-            isA ? AppTheme.auroraCyan : AppTheme.auroraPink,
+        backgroundColor: isA ? AppTheme.sky : AppTheme.pink,
         child: Text(isA ? '🧑' : '👩', style: const TextStyle(fontSize: 15)),
+      );
+
+  /// 끝 카드: R2=반전(twist), R1=핵심 표현(targets).
+  Widget _endCard(Dialogue d) {
+    if (d.twist.isNotEmpty) return _twistCard(d);
+    if (d.targets.isNotEmpty) return _targetsCard(d);
+    return const SizedBox.shrink();
+  }
+
+  /// R1 기초회화 — 이 장면에서 익힌 기능어·종결사 칩.
+  Widget _targetsCard(Dialogue d) => Padding(
+        padding: const EdgeInsets.fromLTRB(8, 14, 8, 4),
+        child: Container(
+          width: double.infinity,
+          padding: const EdgeInsets.all(16),
+          decoration: BoxDecoration(
+            color: AppTheme.green,
+            borderRadius: BorderRadius.circular(AppTheme.rLg),
+            border: Border.all(color: AppTheme.green2),
+          ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.center,
+            children: [
+              const Text('💬 이 장면 핵심 표현',
+                  style: TextStyle(
+                      color: AppTheme.ink,
+                      fontSize: 13,
+                      fontWeight: FontWeight.w800)),
+              const SizedBox(height: 10),
+              Wrap(
+                spacing: 7,
+                runSpacing: 7,
+                alignment: WrapAlignment.center,
+                children: [
+                  for (final t in d.targets)
+                    Container(
+                      padding: const EdgeInsets.symmetric(
+                          horizontal: 11, vertical: 5),
+                      decoration: BoxDecoration(
+                        color: AppTheme.paper,
+                        borderRadius: BorderRadius.circular(999),
+                        border: Border.all(color: AppTheme.line),
+                      ),
+                      child: Text(t,
+                          style: const TextStyle(
+                              color: AppTheme.ink,
+                              fontSize: 13.5,
+                              fontWeight: FontWeight.w700)),
+                    ),
+                ],
+              ),
+            ],
+          ),
+        ),
       );
 
   Widget _twistCard(Dialogue d) => Padding(
@@ -224,22 +337,22 @@ class _ChatScreenState extends State<ChatScreen> {
           width: double.infinity,
           padding: const EdgeInsets.all(16),
           decoration: BoxDecoration(
-            color: AppTheme.gold.withValues(alpha: 0.18),
-            borderRadius: BorderRadius.circular(16),
-            border: Border.all(color: AppTheme.gold.withValues(alpha: 0.6)),
+            color: AppTheme.orange,
+            borderRadius: BorderRadius.circular(AppTheme.rLg),
+            border: Border.all(color: AppTheme.orange2),
           ),
           child: Column(
             children: [
               const Text('🎭 반전',
                   style: TextStyle(
-                      color: AppTheme.spaceTop,
+                      color: AppTheme.ink,
                       fontSize: 13,
                       fontWeight: FontWeight.w800)),
               const SizedBox(height: 6),
               Text(d.twist,
                   textAlign: TextAlign.center,
                   style: const TextStyle(
-                      color: AppTheme.spaceTop,
+                      color: AppTheme.ink,
                       fontSize: 15,
                       fontWeight: FontWeight.w700)),
             ],
@@ -247,31 +360,63 @@ class _ChatScreenState extends State<ChatScreen> {
         ),
       );
 
+  void _openFlashcards() {
+    SpeechService.instance.stop();
+    Navigator.of(context).push(MaterialPageRoute<void>(
+        builder: (_) => DialogueFlashcardScreen(dialogue: widget.dialogue)));
+  }
+
   Widget _controls() {
+    if (!_done) {
+      return Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 20),
+        child: SizedBox(
+          width: double.infinity,
+          child: FilledButton(
+            onPressed: _revealNext,
+            style: FilledButton.styleFrom(
+                backgroundColor: AppTheme.ink,
+                foregroundColor: AppTheme.washed,
+                padding: const EdgeInsets.symmetric(vertical: 14)),
+            child: Text('다음  ($_shown / ${_lines.length})',
+                style:
+                    const TextStyle(fontSize: 16, fontWeight: FontWeight.w800)),
+          ),
+        ),
+      );
+    }
+    // 완료: 다시 듣기 + (R1 기초회화면) 말하기 플래시카드.
     return Padding(
       padding: const EdgeInsets.symmetric(horizontal: 20),
-      child: SizedBox(
-        width: double.infinity,
-        child: _done
-            ? OutlinedButton.icon(
-                onPressed: _restart,
-                icon: const Icon(Icons.replay_rounded),
-                style: OutlinedButton.styleFrom(
-                    foregroundColor: AppTheme.violet,
-                    padding: const EdgeInsets.symmetric(vertical: 14),
-                    side: const BorderSide(color: AppTheme.violet)),
-                label: const Text('다시 듣기',
-                    style: TextStyle(fontWeight: FontWeight.w800)),
-              )
-            : FilledButton(
-                onPressed: _revealNext,
-                style: FilledButton.styleFrom(
-                    backgroundColor: AppTheme.violet,
-                    padding: const EdgeInsets.symmetric(vertical: 14)),
-                child: Text('다음  ($_shown / ${_lines.length})',
-                    style: const TextStyle(
-                        fontSize: 16, fontWeight: FontWeight.w800)),
-              ),
+      child: Row(
+        children: [
+          Expanded(
+            child: OutlinedButton.icon(
+              onPressed: _restart,
+              icon: const Icon(Icons.replay_rounded, size: 20),
+              style: OutlinedButton.styleFrom(
+                  foregroundColor: AppTheme.ink,
+                  padding: const EdgeInsets.symmetric(vertical: 14),
+                  side: const BorderSide(color: AppTheme.line)),
+              label: const Text('다시 듣기',
+                  style: TextStyle(fontWeight: FontWeight.w800)),
+            ),
+          ),
+          const SizedBox(width: 10),
+          Expanded(
+            flex: 3,
+            child: FilledButton.icon(
+              onPressed: _openFlashcards,
+              icon: const Icon(Icons.style_rounded, size: 20),
+              style: FilledButton.styleFrom(
+                  backgroundColor: AppTheme.ink,
+                  foregroundColor: AppTheme.washed,
+                  padding: const EdgeInsets.symmetric(vertical: 14)),
+              label: const Text('한글 보고 말하기 →',
+                  style: TextStyle(fontSize: 15, fontWeight: FontWeight.w800)),
+            ),
+          ),
+        ],
       ),
     );
   }
