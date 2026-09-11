@@ -6,9 +6,9 @@
 남부는 hỏi·ngã 병합 → 5성: 1 ngang · 2 huyền · 3 sắc · 4 hỏi~ngã · 5 nặng
 (â ê ô ă ơ ư 의 모자/뿔/낫표는 성조 아님 → 무시)
 
-소스: corpus/extsrc_vi/_pairs_clean.jsonl (src) + corpus/analysis_vi/corpus/*.txt
-출력: corpus/analysis_vi/vi_tone_pairs_2syllable.md (통계+예시)
-      corpus/analysis_vi/vi_tone_pairs_2syllable.json (앱용 리스트)
+소스: 로컬 말뭉치 (저장소 밖)
+출력: corpus/_local/vi_tone_pairs_2syllable.md (통계+예시)
+      corpus/_local/vi_tone_pairs_2syllable.json (앱용 리스트)
 """
 import json
 import re
@@ -17,8 +17,8 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-extsrc = ROOT / 'corpus/extsrc_vi/_pairs_clean.jsonl'
-ASR_DIR = ROOT / 'corpus/analysis_vi/corpus'
+LOCAL_PAIRS = ROOT / 'corpus/_local/_pairs_clean.jsonl'
+ASR_DIR = ROOT / 'corpus/_local/texts'
 
 TONE_MARK = {'̀': 2, '́': 3, '̉': 4, '̃': 5, '̣': 6}
 NORTH_NAME = {1: 'ngang', 2: 'huyền', 3: 'sắc', 4: 'hỏi', 5: 'ngã', 6: 'nặng'}
@@ -59,9 +59,9 @@ def two_syllable(line: str):
 def collect():
     freq = Counter()
     display = {}
-    # extsrc src
-    if extsrc.exists():
-        for ln in extsrc.read_text(encoding='utf-8').splitlines():
+    # 로컬 말뭉치 src
+    if LOCAL_PAIRS.exists():
+        for ln in LOCAL_PAIRS.read_text(encoding='utf-8').splitlines():
             ln = ln.strip()
             if not ln:
                 continue
@@ -137,7 +137,7 @@ def main():
     md = []
     md.append('# 2음절 베트남어 성조쌍 통계')
     md.append('')
-    md.append(f'> 소스: extsrc 자막 + ASR 73편에서 **정확히 2음절** 발화 추출.')
+    md.append(f'> 소스: 로컬 말뭉치에서 **정확히 2음절** 발화 추출.')
     total_occ = sum(p['freq'] for p in phrases)
     md.append(f'> 서로 다른 2음절 구 **{total}개**(중복 병합), 총 출현 {total_occ}회.')
     md.append('')
@@ -158,9 +158,9 @@ def main():
     for p in phrases[:40]:
         md.append('- {vi} ({freq}회) — 북{n1}-{n2} / 남{s1}-{s2}'.format(**p))
 
-    out_md = ROOT / 'corpus/analysis_vi/vi_tone_pairs_2syllable.md'
+    out_md = ROOT / 'corpus/_local/vi_tone_pairs_2syllable.md'
     out_md.write_text('\n'.join(md) + '\n', encoding='utf-8')
-    out_json = ROOT / 'corpus/analysis_vi/vi_tone_pairs_2syllable.json'
+    out_json = ROOT / 'corpus/_local/vi_tone_pairs_2syllable.json'
     out_json.write_text(json.dumps({
         'note': '2음절 성조쌍. n=북부6성, s=남부5성',
         'north_tones': NORTH_NAME, 'south_tones': SOUTH_NAME,

@@ -59,3 +59,10 @@ assets/audio/*.mp3
 # 임시 스크린샷·로그
 tmp_*.png
 tmp_*.log
+
+# 서명 키 (로컬 전용)
+android/key.properties
+android/app/signing-key.jks
+
+# 분석 작업용 말뭉치 (로컬 전용 — 저장소에 올리지 않는다)
+corpus/

@@ -1,5 +1,5 @@
 {
-  "_note": "남부 어감종결사(공통+남부형). 북부 전용(nhé·nhỉ·ư·cơ·thế·đấy·này) 제외. 출처: corpus/analysis_vi/vi_particle_ko_translation.md",
+  "_note": "남부 어감종결사(공통+남부형). 북부 전용(nhé·nhỉ·ư·cơ·thế·đấy·này) 제외",
   "particles": [
     {
       "particle": "ơi", "emoji": "🙋", "region": "common",
