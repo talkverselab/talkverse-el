@@ -1,0 +1,114 @@
+# CLAUDE.md — talkverselab/talkverse-vi
+
+이 폴더에서 작업하는 모든 세션이 먼저 읽는 규칙. **빌드·배포를 건드리기 전에 반드시 확인할 것.**
+
+## 1. 서명 (가장 자주 사고 나는 곳)
+
+이 앱은 GitHub 릴리스로 **앱 안에서 스스로 업데이트**한다.
+폰에 이미 깔린 앱과 **서명 키가 같아야만** 덮어쓰기 설치가 된다.
+
+### 쓰는 키 — 새로 만들지 말 것
+
+- 폰에 깔린 앱과 같은 키: 로컬 `~/.android/debug.keystore`
+  (alias `androiddebugkey`, store/key 비밀번호 `android`)
+- SHA-1 `9C:C4:BC:93:26:38:BE:43:A3:98:2D:F2:0B:71:C4:75:02:88:47:6B`
+- 같은 키가 리포 시크릿 **`ANDROID_DEBUG_KEYSTORE_BASE64`** 에 base64로 들어 있고, CI가 이걸 복원해 서명한다.
+- 로컬에서 릴리스 빌드할 때도 같은 키를 쓴다. `android/key.properties`가 없으면 이렇게 만든다:
+
+```bash
+cp ~/.android/debug.keystore android/app/signing-key.jks
+printf 'storePassword=android\nkeyPassword=android\nkeyAlias=androiddebugkey\nstoreFile=signing-key.jks\n' > android/key.properties
+```
+
+### 절대 하지 말 것
+
+- **새 키스토어를 만들지 말 것.** 서명이 바뀌면 폰에서 앱을 지웠다 다시 깔아야 하고, **학습 기록이 전부 사라진다.**
+- CI의 `Restore signing key` 단계를 지우거나, `build.gradle.kts`의 release 서명을
+  `signingConfigs.getByName("debug")` 로 되돌리지 말 것.
+  GitHub 러너는 빌드할 때마다 debug 키를 **새로 만들어** 서명이 매번 달라진다.
+  (2026-09-10에 실제로 겪은 문제 — 17개 앱 설치가 전부 `INSTALL_FAILED_UPDATE_INCOMPATIBLE`로 실패했다.)
+- `android/key.properties`, `android/app/signing-key.jks`를 커밋하지 말 것 (`.gitignore`에 있음).
+
+### 설치가 실패하면
+
+```
+INSTALL_FAILED_UPDATE_INCOMPATIBLE: signatures do not match
+```
+
+→ 앱을 지우지 말고 **서명부터 확인**한다:
+
+```bash
+apksigner verify --print-certs <apk> | grep SHA-1   # 9cc4bc932638be43a3982df20b71c4750288476b 여야 한다
+```
+
+## 2. 배포 흐름
+
+- `master`(또는 기본 브랜치) 푸시 → GitHub Actions(`.github/workflows/release.yml`)가
+  서명된 APK와 `latest.json`을 `latest` 릴리스에 올린다.
+- **빌드 번호 = 워크플로 실행 번호**(`--build-number=${{ github.run_number }}`).
+  앱은 자기 빌드 번호와 `latest.json`의 `build`를 견주어 새 빌드를 판단한다.
+  로컬 `flutter build apk`로 만든 APK는 pubspec의 작은 번호를 써서 앱이 늘 "새 빌드 있음"으로 보인다 — 정상.
+- `**.md`만 고친 푸시는 빌드하지 않는다(`paths-ignore`). 헛된 업데이트 알림 방지.
+- **폰 업데이트**: 앱 → 설정(프로필) 화면 → **「앱 업데이트」** → 내려받아 설치. 케이블·adb 불필요.
+  첫 설치 때 「출처를 알 수 없는 앱 설치」 허용이 한 번 필요하다(안드로이드 강제).
+
+관련 파일: `lib/services/update_service.dart`, `lib/screens/update_screen.dart`,
+`android/app/src/main/kotlin/**/MainActivity.kt`(설치 메서드 채널),
+`android/app/src/main/res/xml/file_paths.xml`, `.github/workflows/release.yml`
+
+구현 안내서: https://github.com/talkverselab/talkverse-th/blob/master/docs/in-app-update-via-github.md
+
+## 3. 리포
+
+- 이름은 **`talkverselab/talkverse-<언어코드>`** 로 통일(2026-09-10). 옛 이름(`vi-universe` 등)은 리다이렉트되지만
+  remote는 새 이름으로 바꿔 둘 것: `git remote set-url origin https://github.com/talkverselab/talkverse-vi.git`
+- **공개(PUBLIC) 저장소**다. 앱이 토큰 없이 APK를 받으려면 공개여야 한다.
+- 다운로드 허브: https://github.com/talkverselab/talkverse-releases
+
+## 4. 공개 저장소라서 지킬 것
+
+- **출처를 드러내지 말 것.** 자막·말뭉치 제공처 이름(스트리밍 서비스, 공개 자막 데이터셋 등), 책 이름·쪽수,
+  드라마·영화 제목을 코드·에셋·문서·파일명·화면 문구 어디에도 남기지 않는다.
+- 저작권 있는 원문(자막 대본, 원서 전사)을 리포에 넣지 않는다. 단어·빈도 통계만 쓰고 문장은 자체 제작한다.
+- 새 파일을 추가할 때 위 두 가지를 먼저 확인할 것. 한 번 공개 커밋되면 히스토리에 남는다.
+
+---
+
+## ⚠ 이 리포만의 미결 사항 (2026-09-11)
+
+다른 세션이 **아이콘·브랜딩 개편 작업 중**이라 커밋하지 않은 파일이 694개(미추적 639 · 수정 55) 있습니다.
+그 작업을 덮어쓰지 않으려고 **앱 업데이트 기능을 적용만 해 두고 커밋·푸시하지 않았습니다.**
+
+### 적용돼 있지만 커밋 안 된 것
+- `lib/services/update_service.dart`, `lib/screens/update_screen.dart` (새 파일)
+- `lib/screens/home_shell_screen.dart` 「나」 탭 첫 줄에 `const UpdateEntryTile(),`
+- `android/app/src/main/kotlin/**/MainActivity.kt` 설치 메서드 채널
+- `android/app/src/main/AndroidManifest.xml` 권한 2개 + FileProvider
+- `android/app/src/main/res/xml/file_paths.xml` (새 파일)
+- `android/app/build.gradle.kts` key.properties 기반 서명 설정
+- `pubspec.yaml` `package_info_plus` 추가, `.gitignore` 서명 키 제외
+- `.github/workflows/release.yml` (새 파일), 이 `CLAUDE.md`
+
+### 마무리하려면
+1. 진행 중인 브랜딩 작업을 먼저 커밋한다.
+2. 위 파일들을 커밋·푸시하면 CI가 APK를 만든다.
+3. **리포를 공개로 바꾸기 전에** `corpus/` 를 반드시 정리한다 — 작품 제목이 파일명에 그대로 드러난
+   대본 텍스트 180개가 추적되고 있고, git 이력에도 남아 있다. 이력까지 지우려면 `git filter-repo` 가 필요하다.
+   정리 전에는 공개로 바꾸지 말 것. (공개가 아니면 앱이 APK를 받을 수 없어 업데이트 기능도 동작하지 않는다)
+
+### 2026-09-11 말뭉치 원문 삭제 · git 이력 재작성
+
+대본 원문 73편(작품 제목이 파일명에 드러남)을 삭제하고 `corpus/` 를 추적에서 뺐습니다.
+그다음 **`git filter-repo` 로 git 이력에서도 `corpus/` 를 통째로 제거하고 강제 푸시**했습니다.
+
+이 리포를 이미 클론해 두고 작업 중이었다면 **로컬 브랜치가 원격과 갈라집니다.**
+작업 중인 파일을 지키면서 맞추려면 `--hard` 가 아니라 **`--soft`** 를 쓰세요:
+
+```bash
+git fetch origin
+git reset --soft origin/main   # 워킹트리·수정분 그대로, HEAD만 새 이력으로
+git status                     # 내 변경분이 그대로 있는지 확인
+```
+
+`git reset --hard` 를 쓰면 커밋하지 않은 수정분이 사라집니다. 쓰지 마세요.
+`corpus/` 폴더는 로컬 디스크에 그대로 있고(대본 원문 73편만 삭제됨) 이제 `.gitignore` 대상입니다.
