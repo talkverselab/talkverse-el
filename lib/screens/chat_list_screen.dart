@@ -6,9 +6,17 @@ import '../data/repositories/dialogue_repository.dart';
 import '../widgets/dream_sky.dart';
 import 'chat_screen.dart';
 
-/// R2 챗 목록 — 데이팅앱/언어교류앱 첫 접촉 대화 세트. 탭하면 챗 시작.
+/// 다이얼로그 목록 — R1(기초회화 상황)·R2(챗 첫접촉) 공용. 탭하면 다이얼로그 시작.
 class ChatListScreen extends StatefulWidget {
-  const ChatListScreen({super.key});
+  final DialogueRepository? repository; // null=R2(챗) 기본
+  final String title;
+  final bool isBasics; // true=기초회화(표현 학습 라벨), false=챗(반전 라벨)
+  const ChatListScreen({
+    super.key,
+    this.repository,
+    this.title = '챗 대화',
+    this.isBasics = false,
+  });
 
   @override
   State<ChatListScreen> createState() => _ChatListScreenState();
@@ -20,7 +28,7 @@ class _ChatListScreenState extends State<ChatListScreen> {
   @override
   void initState() {
     super.initState();
-    DialogueRepository.instance.load().then((v) {
+    (widget.repository ?? DialogueRepository.r2).load().then((v) {
       if (mounted) setState(() => _all = v);
     });
   }
@@ -38,7 +46,7 @@ class _ChatListScreenState extends State<ChatListScreen> {
                   child: _all.isEmpty
                       ? const Center(
                           child: Text('준비 중이에요.',
-                              style: TextStyle(color: Colors.black54)))
+                              style: TextStyle(color: AppTheme.muted)))
                       : ListView.builder(
                           padding: const EdgeInsets.fromLTRB(16, 6, 16, 20),
                           itemCount: _all.length,
@@ -58,13 +66,14 @@ class _ChatListScreenState extends State<ChatListScreen> {
         child: Row(children: [
           IconButton(
             onPressed: () => Navigator.of(context).maybePop(),
-            icon: const Icon(Icons.arrow_back_rounded, color: AppTheme.spaceTop),
+            icon: const Icon(Icons.arrow_back_rounded, color: AppTheme.ink),
           ),
-          const Text('레벨 2 · 챗 대화',
-              style: TextStyle(
-                  color: AppTheme.spaceTop,
+          Text(widget.title,
+              style: const TextStyle(
+                  color: AppTheme.ink,
                   fontSize: 18,
-                  fontWeight: FontWeight.w800)),
+                  fontWeight: FontWeight.w800,
+                  letterSpacing: -0.4)),
         ]),
       );
 
@@ -72,10 +81,10 @@ class _ChatListScreenState extends State<ChatListScreen> {
     return Padding(
       padding: const EdgeInsets.only(bottom: 10),
       child: Material(
-        color: Colors.white.withValues(alpha: 0.72),
-        borderRadius: BorderRadius.circular(16),
+        color: AppTheme.paper,
+        borderRadius: BorderRadius.circular(AppTheme.rLg),
         child: InkWell(
-          borderRadius: BorderRadius.circular(16),
+          borderRadius: BorderRadius.circular(AppTheme.rLg),
           onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
               builder: (_) => ChatScreen(dialogue: d))),
           child: Padding(
@@ -87,12 +96,12 @@ class _ChatListScreenState extends State<ChatListScreen> {
                   height: 44,
                   alignment: Alignment.center,
                   decoration: BoxDecoration(
-                    color: AppTheme.violet.withValues(alpha: 0.14),
+                    color: AppTheme.purple,
                     borderRadius: BorderRadius.circular(12),
                   ),
                   child: Text('${d.id}',
                       style: const TextStyle(
-                          color: AppTheme.violet,
+                          color: AppTheme.ink,
                           fontSize: 18,
                           fontWeight: FontWeight.w800)),
                 ),
@@ -105,7 +114,7 @@ class _ChatListScreenState extends State<ChatListScreen> {
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
                           style: const TextStyle(
-                              color: AppTheme.spaceTop,
+                              color: AppTheme.ink,
                               fontSize: 16,
                               fontWeight: FontWeight.w800)),
                       const SizedBox(height: 3),
@@ -114,24 +123,27 @@ class _ChatListScreenState extends State<ChatListScreen> {
                           padding: const EdgeInsets.symmetric(
                               horizontal: 8, vertical: 2),
                           decoration: BoxDecoration(
-                            color: AppTheme.auroraPink.withValues(alpha: 0.22),
+                            color: AppTheme.pink,
                             borderRadius: BorderRadius.circular(8),
                           ),
                           child: Text(d.topic,
                               style: const TextStyle(
-                                  color: AppTheme.spaceTop,
+                                  color: AppTheme.ink,
                                   fontSize: 11,
                                   fontWeight: FontWeight.w700)),
                         ),
                         const SizedBox(width: 8),
-                        Text('${d.lines.length}줄 · 반전 🎭',
+                        Text(
+                            widget.isBasics
+                                ? '${d.lines.length}줄 · 표현 💬'
+                                : '${d.lines.length}줄 · 반전 🎭',
                             style: const TextStyle(
-                                color: Colors.black45, fontSize: 12)),
+                                color: AppTheme.muted, fontSize: 12)),
                       ]),
                     ],
                   ),
                 ),
-                const Icon(Icons.chevron_right_rounded, color: Colors.black38),
+                const Icon(Icons.chevron_right_rounded, color: AppTheme.muted),
               ],
             ),
           ),

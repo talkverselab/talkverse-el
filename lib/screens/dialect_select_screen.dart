@@ -3,8 +3,8 @@ import 'package:flutter/material.dart';
 import '../core/app_prefs.dart';
 import '../core/theme.dart';
 import '../widgets/dream_sky.dart';
+import 'home_shell_screen.dart';
 import 'login_screen.dart';
-import 'solar_system_screen.dart';
 
 /// 방언 선택. 북부=하노이 / 남부=호치민.
 /// 선택값은 전역 [AppPrefs.dialect]에 저장되고, 모든 콘텐츠는 이 값으로 북/남 열을 골라 참조한다.
@@ -23,7 +23,7 @@ class DialectSelectScreen extends StatelessWidget {
     Navigator.of(context).pushReplacement(
       PageRouteBuilder<void>(
         transitionDuration: const Duration(milliseconds: 600),
-        pageBuilder: (context, a, secondary) => const SolarSystemScreen(),
+        pageBuilder: (context, a, secondary) => const HomeShellScreen(),
         transitionsBuilder: (context, a, secondary, child) =>
             FadeTransition(opacity: a, child: child),
       ),
@@ -55,12 +55,12 @@ class DialectSelectScreen extends StatelessWidget {
                     child: IconButton(
                       onPressed: () => _back(context),
                       icon: const Icon(Icons.arrow_back_rounded,
-                          color: AppTheme.spaceTop),
+                          color: AppTheme.ink),
                     ),
                   ),
                   const Text('어느 지역 말투로 배울까요?',
                       style: TextStyle(
-                          color: AppTheme.spaceTop,
+                          color: AppTheme.ink,
                           fontSize: 22,
                           fontWeight: FontWeight.w900)),
                   const SizedBox(height: 6),
@@ -155,7 +155,7 @@ class _RegionCard extends StatelessWidget {
                   const SizedBox(height: 8),
                   Text(city,
                       style: TextStyle(
-                          color: AppTheme.spaceTop,
+                          color: AppTheme.ink,
                           fontSize: 30,
                           fontWeight: FontWeight.w900,
                           shadows: [
@@ -175,7 +175,7 @@ class _RegionCard extends StatelessWidget {
                         ),
                         child: Text(sample,
                             style: const TextStyle(
-                                color: AppTheme.spaceTop,
+                                color: AppTheme.ink,
                                 fontSize: 15,
                                 fontWeight: FontWeight.w800)),
                       ),

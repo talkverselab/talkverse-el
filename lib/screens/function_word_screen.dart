@@ -23,7 +23,7 @@ class FunctionWordScreen extends StatelessWidget {
                   padding: EdgeInsets.fromLTRB(22, 2, 22, 10),
                   child: Text(
                     '문장을 짜는 \'기능어\' — 부류별로 묶었어요. (호칭 대명사는 호칭에서 따로)',
-                    style: TextStyle(color: Colors.black54, fontSize: 13),
+                    style: TextStyle(color: AppTheme.muted, fontSize: 13),
                   ),
                 ),
                 Expanded(
@@ -59,14 +59,15 @@ class FunctionWordScreen extends StatelessWidget {
         children: [
           IconButton(
             onPressed: () => Navigator.of(context).maybePop(),
-            icon: const Icon(Icons.close_rounded, color: AppTheme.spaceTop),
+            icon: const Icon(Icons.close_rounded, color: AppTheme.ink),
           ),
           const Spacer(),
           const Text('기능어',
               style: TextStyle(
-                  color: AppTheme.spaceTop,
+                  color: AppTheme.ink,
                   fontSize: 18,
-                  fontWeight: FontWeight.w800)),
+                  fontWeight: FontWeight.w800,
+                  letterSpacing: -0.4)),
           const Spacer(),
           const SizedBox(width: 48),
         ],
@@ -80,17 +81,27 @@ class _GroupCard extends StatelessWidget {
   final int index;
   const _GroupCard({required this.group, required this.index});
 
+  // daydream 파스텔 아이콘 배경(부류별 순환).
+  static const _accents = <Color>[
+    AppTheme.sky,
+    AppTheme.green,
+    AppTheme.orange,
+    AppTheme.purple,
+    AppTheme.pink,
+    AppTheme.blue,
+  ];
+
   @override
   Widget build(BuildContext context) {
-    final color =
-        AppTheme.planetPalette[index % AppTheme.planetPalette.length];
+    final color = _accents[index % _accents.length];
     return Container(
       margin: const EdgeInsets.only(bottom: 12),
       padding: const EdgeInsets.fromLTRB(14, 12, 14, 6),
       decoration: BoxDecoration(
-        color: Colors.white.withValues(alpha: 0.62),
-        borderRadius: BorderRadius.circular(18),
-        border: Border.all(color: Colors.black.withValues(alpha: 0.06)),
+        color: AppTheme.paper,
+        borderRadius: BorderRadius.circular(AppTheme.rLg),
+        border: Border.all(color: AppTheme.line),
+        boxShadow: AppTheme.shadow,
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -102,7 +113,7 @@ class _GroupCard extends StatelessWidget {
               const SizedBox(width: 8),
               Text(group.title,
                   style: const TextStyle(
-                      color: AppTheme.spaceTop,
+                      color: AppTheme.ink,
                       fontSize: 17,
                       fontWeight: FontWeight.w900)),
               const SizedBox(width: 8),
@@ -110,12 +121,12 @@ class _GroupCard extends StatelessWidget {
                 padding:
                     const EdgeInsets.symmetric(horizontal: 7, vertical: 2),
                 decoration: BoxDecoration(
-                  color: color.withValues(alpha: 0.18),
+                  color: color,
                   borderRadius: BorderRadius.circular(8),
                 ),
                 child: Text('${group.words.length}',
-                    style: TextStyle(
-                        color: color,
+                    style: const TextStyle(
+                        color: AppTheme.ink,
                         fontSize: 12,
                         fontWeight: FontWeight.w800)),
               ),
@@ -130,7 +141,7 @@ class _GroupCard extends StatelessWidget {
     );
   }
 
-  Widget _wordRow(FunctionWord word, Color color) {
+  Widget _wordRow(FunctionWord word, Color _) {
     return Padding(
       padding: const EdgeInsets.only(bottom: 8),
       child: Column(
@@ -145,14 +156,14 @@ class _GroupCard extends StatelessWidget {
                 width: 90,
                 child: Text(word.w,
                     style: const TextStyle(
-                        color: AppTheme.spaceTop,
+                        color: AppTheme.ink,
                         fontSize: 16,
                         fontWeight: FontWeight.w800)),
               ),
               Expanded(
                 child: Text(word.ko,
                     style: const TextStyle(
-                        color: Colors.black87, fontSize: 14)),
+                        color: AppTheme.ink2, fontSize: 14)),
               ),
             ],
           ),
@@ -160,8 +171,8 @@ class _GroupCard extends StatelessWidget {
             Padding(
               padding: const EdgeInsets.only(left: 34, top: 1),
               child: Text(word.ex,
-                  style: TextStyle(
-                      color: color.withValues(alpha: 0.95),
+                  style: const TextStyle(
+                      color: AppTheme.muted,
                       fontSize: 12.5,
                       fontWeight: FontWeight.w600)),
             ),

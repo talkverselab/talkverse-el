@@ -41,11 +41,22 @@ INSTALL_FAILED_UPDATE_INCOMPATIBLE: signatures do not match
 apksigner verify --print-certs <apk> | grep SHA-1   # 9cc4bc932638be43a3982df20b71c4750288476b 여야 한다
 ```
 
+## 폰에 설치할 때 (PC에서 케이블로)
+
+폰에 **듀얼 메신저 프로필(user 95)** 과 보안 폴더(user 150)가 있다. `adb install` 은 프로필을 지정하지 않으면
+**모든 프로필에 설치**해서 앱 아이콘이 두 개(파란 말풍선 배지 달린 복제본)가 생긴다. 반드시 기본 프로필만 지정한다:
+
+```bash
+adb -s R3CY20HDN2K install --user 0 -r <apk>
+```
+
+(2026-09-11에 24개 앱이 전부 두 개씩 깔려 있던 것을 정리함. 앱 안의 「앱 업데이트」로 설치하면 이 문제는 생기지 않는다.)
+
 ## 2. 배포 흐름
 
 - `master`(또는 기본 브랜치) 푸시 → GitHub Actions(`.github/workflows/release.yml`)가
   서명된 APK와 `latest.json`을 `latest` 릴리스에 올린다.
-- **빌드 번호 = 워크플로 실행 번호**(`--build-number=${{ github.run_number }}`).
+- **빌드 번호 = 워크플로 실행 번호 + 100**(`release.yml` 의 `BUILD`, 2026-10-26 — 폰에 깔린 로컬 빌드 41 보다 커야 덮어 설치된다).
   앱은 자기 빌드 번호와 `latest.json`의 `build`를 견주어 새 빌드를 판단한다.
   로컬 `flutter build apk`로 만든 APK는 pubspec의 작은 번호를 써서 앱이 늘 "새 빌드 있음"으로 보인다 — 정상.
 - `**.md`만 고친 푸시는 빌드하지 않는다(`paths-ignore`). 헛된 업데이트 알림 방지.
@@ -71,6 +82,17 @@ apksigner verify --print-certs <apk> | grep SHA-1   # 9cc4bc932638be43a3982df20b
   드라마·영화 제목을 코드·에셋·문서·파일명·화면 문구 어디에도 남기지 않는다.
 - 저작권 있는 원문(자막 대본, 원서 전사)을 리포에 넣지 않는다. 단어·빈도 통계만 쓰고 문장은 자체 제작한다.
 - 새 파일을 추가할 때 위 두 가지를 먼저 확인할 것. 한 번 공개 커밋되면 히스토리에 남는다.
+
+## 5. Zealot (무선 설치, https://apps.talkverse.uk)
+
+- **Zealot 앱이름: 베트남어유니버스** (앱 표시 이름 그대로. 2026-10-11 정함 — 이 리포에는 그전에 올린 기록이 없다. 바꾸면 Zealot 에 다른 앱이 새로 생긴다.)
+- 올리기: `bash tools/zealot_push.sh ["변경 내용 한 줄"]` — 가장 최근 release APK(`build/app/outputs/flutter-apk/`)를 올린다.
+  빌드는 하지 않고, 변경 내용을 안 주면 최근 커밋 제목을 쓴다. 서명 SHA-1 이 §1 값과 다르면 올리지 않는다.
+- **덮어 설치 조건 상태(2026-10-11 확인)**: 서명 = `android/key.properties` → `android/app/signing-key.jks`, SHA-1 `9C:C4:…:47:6B` 로 §1 과 일치(정상).
+  버전 = CI 빌드 번호(실행 번호 + 100, 101 부터). 로컬 빌드로 올릴 땐 `--build-number` 를 마지막 CI 번호보다 크게.
+- 2026-10-26 부터 Zealot 업로드는 CI APK(`gh release download latest`)로 한다 — M6 로컬 Flutter 빌드가 멈춰 있어서.
+- ⚠ **이 맥미니의 `~/.android/debug.keystore` 는 다른 키다**(SHA-1 `BE:B3:…:0B:81`). §1 의 `cp ~/.android/debug.keystore …` 를
+  이 맥에서 실행하면 서명이 바뀐다 — 이미 있는 `android/app/signing-key.jks` 를 덮어쓰지 말 것.
 
 ---
 

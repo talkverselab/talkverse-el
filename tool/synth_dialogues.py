@@ -21,7 +21,12 @@ from pathlib import Path
 import requests
 
 ROOT = Path(__file__).resolve().parent.parent
-SRC = ROOT / 'assets/data/dialogues/vi_r2_dialogues.json'
+SRCS = {
+    'r2': ROOT / 'assets/data/dialogues/vi_r2_dialogues.json',
+    'r1': ROOT / 'assets/data/dialogues/vi_r1_dialogues.json',
+    'flirt': ROOT / 'assets/data/dialogues/vi_flirt_dialogues.json',
+}
+SRC = SRCS['r2']  # main()에서 --src 로 교체
 OUT_M = ROOT / 'assets/audio/south/male'
 OUT_F = ROOT / 'assets/audio/south/female'
 PUNCT = re.compile(r'[\\/?!.,;:"*<>|…“”\'`()\[\]{}]')
@@ -98,13 +103,17 @@ def vbee_one(token, app_id, voice, speed, text, out: Path):
 
 
 def main():
+    global SRC
     ap = argparse.ArgumentParser()
+    ap.add_argument('--src', default='r2', choices=['r1', 'r2', 'flirt'],
+                    help='r1=기초회화, r2=챗, flirt=플러팅')
     ap.add_argument('--voice-male', default='sg_male_minhhoang_full_48k-fhg')
     ap.add_argument('--voice-female', default='sg_female_thaotrinh_full_48k-fhg')
     ap.add_argument('--speed', default='1.0')
     ap.add_argument('--ids', default='', help='다이얼로그 id 범위(예: 1-10,12)')
     ap.add_argument('--force', action='store_true')
     a = ap.parse_args()
+    SRC = SRCS[a.src]
 
     OUT_M.mkdir(parents=True, exist_ok=True)
     OUT_F.mkdir(parents=True, exist_ok=True)

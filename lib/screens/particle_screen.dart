@@ -12,7 +12,7 @@ import '../widgets/speak_button.dart';
 class ParticleScreen extends StatelessWidget {
   const ParticleScreen({super.key});
 
-  static const _south = Color(0xFF2BB7B3); // 남부 태그색(청록)
+  static const _south = Color(0xFF1F8F8B); // 남부 태그색(딥 틸)
 
   @override
   Widget build(BuildContext context) {
@@ -62,14 +62,15 @@ class ParticleScreen extends StatelessWidget {
         children: [
           IconButton(
             onPressed: () => Navigator.of(context).maybePop(),
-            icon: const Icon(Icons.close_rounded, color: AppTheme.spaceTop),
+            icon: const Icon(Icons.close_rounded, color: AppTheme.ink),
           ),
           const Spacer(),
           const Text('어감 종결사',
               style: TextStyle(
-                  color: AppTheme.spaceTop,
+                  color: AppTheme.ink,
                   fontSize: 18,
-                  fontWeight: FontWeight.w800)),
+                  fontWeight: FontWeight.w800,
+                  letterSpacing: -0.4)),
           const Spacer(),
           const SizedBox(width: 48),
         ],
@@ -82,7 +83,7 @@ class ParticleScreen extends StatelessWidget {
       padding: const EdgeInsets.fromLTRB(22, 2, 22, 10),
       child: Text(
         '말끝에 붙어 \'느낌\'을 바꾸는 조각 (${AppPrefs.label}). 이모지로 어감을 기억하세요.',
-        style: const TextStyle(color: Colors.black54, fontSize: 13),
+        style: const TextStyle(color: AppTheme.muted, fontSize: 13),
       ),
     );
   }
@@ -95,14 +96,15 @@ class _ParticleCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final tagColor = p.isSouth ? southColor : Colors.black38;
+    final tagColor = p.isSouth ? southColor : AppTheme.muted;
     return Container(
       margin: const EdgeInsets.only(bottom: 12),
       padding: const EdgeInsets.all(14),
       decoration: BoxDecoration(
-        color: Colors.white.withValues(alpha: 0.62),
-        borderRadius: BorderRadius.circular(18),
-        border: Border.all(color: Colors.black.withValues(alpha: 0.06)),
+        color: AppTheme.paper,
+        borderRadius: BorderRadius.circular(AppTheme.rLg),
+        border: Border.all(color: AppTheme.line),
+        boxShadow: AppTheme.shadow,
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -130,7 +132,7 @@ class _ParticleCard extends StatelessWidget {
                       children: [
                         Text(p.particle,
                             style: const TextStyle(
-                                color: AppTheme.spaceTop,
+                                color: AppTheme.ink,
                                 fontSize: 24,
                                 fontWeight: FontWeight.w900)),
                         const SizedBox(width: 8),
@@ -140,7 +142,7 @@ class _ParticleCard extends StatelessWidget {
                     const SizedBox(height: 2),
                     Text(p.nuance,
                         style: const TextStyle(
-                            color: Colors.black87,
+                            color: AppTheme.ink,
                             fontSize: 13.5,
                             fontWeight: FontWeight.w700)),
                   ],
@@ -154,21 +156,21 @@ class _ParticleCard extends StatelessWidget {
             width: double.infinity,
             padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
             decoration: BoxDecoration(
-              color: AppTheme.gold.withValues(alpha: 0.14),
-              borderRadius: BorderRadius.circular(10),
+              color: AppTheme.orange,
+              borderRadius: BorderRadius.circular(AppTheme.rMd),
             ),
             child: Row(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 const Text('한국어  ',
                     style: TextStyle(
-                        color: Color(0xFF9A6A12),
+                        color: AppTheme.ink2,
                         fontSize: 12,
                         fontWeight: FontWeight.w800)),
                 Expanded(
                   child: Text(p.ko,
                       style: const TextStyle(
-                          color: Color(0xFF7A5410),
+                          color: AppTheme.ink,
                           fontSize: 13.5,
                           fontWeight: FontWeight.w700)),
                 ),
@@ -188,19 +190,19 @@ class _ParticleCard extends StatelessWidget {
                   Expanded(
                     child: Text(ex.vi,
                         style: const TextStyle(
-                            color: AppTheme.spaceTop,
+                            color: AppTheme.ink,
                             fontSize: 14.5,
                             fontWeight: FontWeight.w700)),
                   ),
                   const Padding(
                     padding: EdgeInsets.symmetric(horizontal: 8),
                     child: Text('→',
-                        style: TextStyle(color: Colors.black26, fontSize: 13)),
+                        style: TextStyle(color: AppTheme.muted, fontSize: 13)),
                   ),
                   Expanded(
                     child: Text(ex.ko,
                         style: const TextStyle(
-                            color: Colors.black54, fontSize: 13.5)),
+                            color: AppTheme.muted, fontSize: 13.5)),
                   ),
                 ],
               ),
@@ -219,7 +221,7 @@ class _ParticleCard extends StatelessWidget {
       ),
       child: Text(text,
           style: TextStyle(
-              color: c == Colors.black38 ? Colors.black54 : c,
+              color: c == AppTheme.muted ? AppTheme.ink2 : c,
               fontSize: 11,
               fontWeight: FontWeight.w800)),
     );

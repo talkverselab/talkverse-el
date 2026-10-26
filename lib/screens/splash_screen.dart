@@ -1,11 +1,9 @@
 import 'package:flutter/material.dart';
 
 import '../core/theme.dart';
-import '../widgets/dream_sky.dart';
-import '../widgets/glow_planet.dart';
 import 'login_screen.dart';
 
-/// 첫 화면: 별필드 + 빛나는 행성 + 둥근 로딩. 일정 시간 후 로그인으로 전환.
+/// 첫 화면 — daydream 종이톤: 브랜드 마크 + 잔잔한 로딩. 일정 시간 후 로그인으로.
 class SplashScreen extends StatefulWidget {
   const SplashScreen({super.key});
 
@@ -14,25 +12,21 @@ class SplashScreen extends StatefulWidget {
 }
 
 class _SplashScreenState extends State<SplashScreen>
-    with TickerProviderStateMixin {
-  late final AnimationController _float;
+    with SingleTickerProviderStateMixin {
   late final AnimationController _spin;
 
   @override
   void initState() {
     super.initState();
-    _float = AnimationController(
-        vsync: this, duration: const Duration(seconds: 4))
-      ..repeat(reverse: true);
     _spin = AnimationController(
         vsync: this, duration: const Duration(milliseconds: 900))
       ..repeat();
 
-    Future<void>.delayed(const Duration(milliseconds: 2600), () {
+    Future<void>.delayed(const Duration(milliseconds: 1800), () {
       if (!mounted) return;
       Navigator.of(context).pushReplacement(
         PageRouteBuilder<void>(
-          transitionDuration: const Duration(milliseconds: 700),
+          transitionDuration: const Duration(milliseconds: 600),
           pageBuilder: (context, a, secondary) => const LoginScreen(),
           transitionsBuilder: (context, a, secondary, child) =>
               FadeTransition(opacity: a, child: child),
@@ -43,7 +37,6 @@ class _SplashScreenState extends State<SplashScreen>
 
   @override
   void dispose() {
-    _float.dispose();
     _spin.dispose();
     super.dispose();
   }
@@ -51,49 +44,57 @@ class _SplashScreenState extends State<SplashScreen>
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: DreamSky(
-        child: SafeArea(
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.center,
-            children: [
-              const Spacer(flex: 3),
-              // 연한 자주색 행성 (은은한 글로우)
-              Center(
-                child: AnimatedBuilder(
-                  animation: _float,
-                  builder: (context, child) {
-                    final dy = (_float.value - 0.5) * 22;
-                    return Transform.translate(
-                        offset: Offset(0, dy), child: child);
-                  },
-                  child: const GlowPlanet(
-                    size: 170,
-                    color: AppTheme.violetLight,
-                    glowColor: AppTheme.violetBright,
-                    glowStrength: 0.4,
-                  ),
+      backgroundColor: AppTheme.washed,
+      body: SafeArea(
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.center,
+          children: [
+            const Spacer(flex: 3),
+            // 브랜드 마크 — 잉크 점 + 워드마크
+            Row(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                Container(
+                  width: 12,
+                  height: 12,
+                  decoration: const BoxDecoration(
+                      color: AppTheme.ink, shape: BoxShape.circle),
+                ),
+                const SizedBox(width: 9),
+                const Text('베트남어유니버스',
+                    style: TextStyle(
+                        color: AppTheme.ink,
+                        fontSize: 30,
+                        fontWeight: FontWeight.w800,
+                        letterSpacing: -1.2)),
+              ],
+            ),
+            const SizedBox(height: 10),
+            const Text('현지 말투로, 오늘의 5분',
+                style: TextStyle(
+                    color: AppTheme.muted,
+                    fontSize: 14,
+                    fontWeight: FontWeight.w500)),
+            const Spacer(flex: 3),
+            Container(
+              width: 56,
+              height: 56,
+              decoration: BoxDecoration(
+                color: AppTheme.paper,
+                shape: BoxShape.circle,
+                border: Border.all(color: AppTheme.line),
+                boxShadow: AppTheme.shadow,
+              ),
+              child: Center(
+                child: RotationTransition(
+                  turns: _spin,
+                  child: const Icon(Icons.autorenew_rounded,
+                      color: AppTheme.ink2, size: 24),
                 ),
               ),
-              const Spacer(flex: 3),
-              Center(
-                child: Container(
-                  width: 68,
-                  height: 68,
-                  decoration: BoxDecoration(
-                      color: Colors.white.withValues(alpha: 0.92),
-                      shape: BoxShape.circle),
-                  child: Center(
-                    child: RotationTransition(
-                      turns: _spin,
-                      child: const Icon(Icons.autorenew_rounded,
-                          color: AppTheme.violet, size: 28),
-                    ),
-                  ),
-                ),
-              ),
-              const Spacer(flex: 1),
-            ],
-          ),
+            ),
+            const Spacer(flex: 1),
+          ],
         ),
       ),
     );

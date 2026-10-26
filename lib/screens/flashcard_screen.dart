@@ -8,7 +8,8 @@ import '../data/models/sentence.dart';
 import '../data/repositories/sentence_repository.dart';
 import '../widgets/dream_sky.dart';
 
-/// R1 회화 플래시카드 — 1·2단계=기능어+종결사 통합(빈도순), 3·4단계=응용.
+/// R1 회화 플래시카드 — 1·2단계=기능어+종결사 통합(빈도순), 3·4단계=응용,
+/// 5~8단계=플러팅(데이팅·클럽 첫만남, anh→em 고정).
 /// 앞=한국어(뜻) → 탭하면 3D 플립 → 뒤=베트남어(정답). 빈도순·난이도순.
 class FlashcardScreen extends StatefulWidget {
   final int initialStage; // 여정에서 장애물 단계로 진입
@@ -36,6 +37,10 @@ class _FlashcardScreenState extends State<FlashcardScreen>
     (2, '2단계 · 기초'),
     (3, '3단계 · 응용'),
     (4, '4단계 · 응용'),
+    (5, '5단계 · 첫인사'),
+    (6, '6단계 · 칭찬'),
+    (7, '7단계 · 질문'),
+    (8, '8단계 · 데이트'),
   ];
 
   // 호칭 관계 프리셋(코어 5종). vi_r1_sentences.json 의 variants.rel 과 일치.
@@ -165,14 +170,15 @@ class _FlashcardScreenState extends State<FlashcardScreen>
         child: Row(children: [
           IconButton(
             onPressed: () => Navigator.of(context).maybePop(),
-            icon: const Icon(Icons.close_rounded, color: AppTheme.spaceTop),
+            icon: const Icon(Icons.close_rounded, color: AppTheme.ink),
           ),
           const Spacer(),
-          const Text('회화 · 레벨 1',
+          const Text('회화 · 플래시카드',
               style: TextStyle(
-                  color: AppTheme.spaceTop,
+                  color: AppTheme.ink,
                   fontSize: 18,
-                  fontWeight: FontWeight.w800)),
+                  fontWeight: FontWeight.w800,
+                  letterSpacing: -0.4)),
           const Spacer(),
           const SizedBox(width: 48),
         ]),
@@ -201,7 +207,9 @@ class _FlashcardScreenState extends State<FlashcardScreen>
   }
 
   /// 호칭 관계 선택(코어 5종). 자기자신·상대방 호칭이 함께 바뀐다.
+  /// 5~8단계(플러팅)는 anh→em 고정이라 칩을 숨긴다.
   Widget _relTabs() {
+    if (_stage >= 5) return const SizedBox.shrink();
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
@@ -209,7 +217,7 @@ class _FlashcardScreenState extends State<FlashcardScreen>
           padding: EdgeInsets.fromLTRB(18, 0, 18, 2),
           child: Text('호칭 (나·상대)',
               style: TextStyle(
-                  color: Colors.black38,
+                  color: AppTheme.muted,
                   fontSize: 11,
                   fontWeight: FontWeight.w800)),
         ),
@@ -228,8 +236,8 @@ class _FlashcardScreenState extends State<FlashcardScreen>
                     labelStyle: TextStyle(
                         fontSize: 13,
                         fontWeight: FontWeight.w700,
-                        color: active ? Colors.white : AppTheme.spaceTop),
-                    selectedColor: AppTheme.violet,
+                        color: active ? AppTheme.washed : AppTheme.ink2),
+                    selectedColor: AppTheme.ink,
                     visualDensity: VisualDensity.compact,
                     selected: active,
                     onSelected: (_) => _selectRel(r.$1),
@@ -254,7 +262,8 @@ class _FlashcardScreenState extends State<FlashcardScreen>
                   ? '이 단계 $_known문장 다 알아요! 🎉\n단계 탭을 다시 누르면 처음부터.'
                   : '이 단계는 준비 중이에요.',
               textAlign: TextAlign.center,
-              style: const TextStyle(color: Colors.black54, fontSize: 16, height: 1.5)),
+              style: const TextStyle(
+                  color: AppTheme.ink2, fontSize: 16, height: 1.5)),
         ),
       );
     }
@@ -265,7 +274,7 @@ class _FlashcardScreenState extends State<FlashcardScreen>
         children: [
           const SizedBox(height: 6),
           Text('${_idx + 1} / ${_deck.length}',
-              style: const TextStyle(color: Colors.black45, fontSize: 13)),
+              style: const TextStyle(color: AppTheme.muted, fontSize: 13)),
           const SizedBox(height: 10),
           Expanded(
             child: GestureDetector(
@@ -299,17 +308,11 @@ class _FlashcardScreenState extends State<FlashcardScreen>
 
   Widget _face(Sentence s, {required bool front}) {
     final deco = BoxDecoration(
-      color: front
-          ? Colors.white.withValues(alpha: 0.72)
-          : AppTheme.violet.withValues(alpha: 0.92),
-      borderRadius: BorderRadius.circular(24),
-      border: Border.all(color: Colors.white.withValues(alpha: 0.85), width: 2),
-      boxShadow: [
-        BoxShadow(
-            color: Colors.black.withValues(alpha: 0.12),
-            blurRadius: 18,
-            offset: const Offset(0, 8)),
-      ],
+      color: front ? AppTheme.paper : AppTheme.ink,
+      borderRadius: BorderRadius.circular(AppTheme.rXl),
+      border: Border.all(
+          color: front ? AppTheme.line : Colors.transparent, width: 1.5),
+      boxShadow: AppTheme.shadow,
     );
 
     if (front) {
@@ -323,20 +326,22 @@ class _FlashcardScreenState extends State<FlashcardScreen>
             children: [
               const Text('한국어',
                   style: TextStyle(
-                      color: Colors.black38,
+                      color: AppTheme.muted,
                       fontSize: 13,
                       fontWeight: FontWeight.w800)),
               const SizedBox(height: 14),
               Text(s.ko,
                   textAlign: TextAlign.center,
                   style: const TextStyle(
-                      color: AppTheme.spaceTop,
+                      color: AppTheme.ink,
                       fontSize: 30,
                       fontWeight: FontWeight.w800,
                       height: 1.3)),
               const SizedBox(height: 16),
-              const Text('탭 → 베트남어',
-                  style: TextStyle(color: Colors.black26, fontSize: 13)),
+              Text('탭 → 베트남어',
+                  style: TextStyle(
+                      color: AppTheme.muted.withValues(alpha: 0.7),
+                      fontSize: 13)),
             ],
           ),
         ),
@@ -351,7 +356,8 @@ class _FlashcardScreenState extends State<FlashcardScreen>
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Text('Tiếng Việt · ${s.freq}회',
+            // freq=0 은 코퍼스 빈도가 없는 문장(플러팅 팩) — 횟수 숨김.
+            Text(s.freq > 0 ? 'Tiếng Việt · ${s.freq}회' : 'Tiếng Việt',
                 style: TextStyle(
                     color: Colors.white.withValues(alpha: 0.7),
                     fontSize: 12,
@@ -397,13 +403,11 @@ class _FlashcardScreenState extends State<FlashcardScreen>
     );
   }
 
-  /// '알아요' 알약 버튼 — 체크 + 라벨.
+  /// '알아요' 알약 버튼 — 체크 + 라벨 (daydream 파스텔 그린 + 잉크).
   Widget _knowBtn(VoidCallback? onTap) {
     final enabled = onTap != null;
     return Material(
-      color: enabled
-          ? const Color(0xFF35B97A)
-          : Colors.black12,
+      color: enabled ? AppTheme.green : AppTheme.line,
       shape: const StadiumBorder(),
       child: InkWell(
         customBorder: const StadiumBorder(),
@@ -414,11 +418,11 @@ class _FlashcardScreenState extends State<FlashcardScreen>
             mainAxisSize: MainAxisSize.min,
             children: [
               Icon(Icons.check_rounded,
-                  color: enabled ? Colors.white : AppTheme.spaceTop, size: 22),
+                  color: enabled ? AppTheme.ink : AppTheme.muted, size: 22),
               const SizedBox(width: 5),
               Text('알아요',
                   style: TextStyle(
-                      color: enabled ? Colors.white : AppTheme.spaceTop,
+                      color: enabled ? AppTheme.ink : AppTheme.muted,
                       fontSize: 15,
                       fontWeight: FontWeight.w800)),
             ],
@@ -431,18 +435,20 @@ class _FlashcardScreenState extends State<FlashcardScreen>
   Widget _roundBtn(IconData icon, VoidCallback? onTap, {bool primary = false}) {
     return Material(
       color: onTap == null
-          ? Colors.black12
+          ? AppTheme.line
           : primary
-              ? AppTheme.violet
-              : Colors.white.withValues(alpha: 0.7),
-      shape: const CircleBorder(),
+              ? AppTheme.ink
+              : AppTheme.paper,
+      shape: onTap != null && !primary
+          ? const CircleBorder(side: BorderSide(color: AppTheme.line))
+          : const CircleBorder(),
       child: InkWell(
         customBorder: const CircleBorder(),
         onTap: onTap,
         child: Padding(
           padding: const EdgeInsets.all(12),
           child: Icon(icon,
-              color: primary ? Colors.white : AppTheme.spaceTop, size: 26),
+              color: primary ? AppTheme.washed : AppTheme.ink2, size: 26),
         ),
       ),
     );

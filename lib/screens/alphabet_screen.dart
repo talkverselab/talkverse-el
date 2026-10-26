@@ -24,10 +24,10 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: AppTheme.mintBottom,
+      backgroundColor: AppTheme.washed,
       appBar: AppBar(
         title: const Text('알파벳 · Quốc ngữ',
-            style: TextStyle(fontWeight: FontWeight.w800)),
+            style: TextStyle(fontWeight: FontWeight.w800, letterSpacing: -0.4)),
       ),
       body: FutureBuilder<AlphabetData>(
         future: _future,
@@ -54,7 +54,7 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
               Text(
                 '※ 발음은 남부(호치민) 기준 근사 표기입니다. 오디오는 추후 추가됩니다.',
                 style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                      color: Colors.black45,
+                      color: AppTheme.muted,
                     ),
               ),
             ],
@@ -76,7 +76,7 @@ class _SectionHeader extends StatelessWidget {
       padding: const EdgeInsets.symmetric(vertical: 10),
       child: Row(
         children: [
-          Container(width: 4, height: 18, color: AppTheme.brand),
+          Container(width: 4, height: 18, color: AppTheme.ink),
           const SizedBox(width: 8),
           Text(title,
               style: Theme.of(context)
@@ -88,7 +88,7 @@ class _SectionHeader extends StatelessWidget {
               style: Theme.of(context)
                   .textTheme
                   .bodySmall
-                  ?.copyWith(color: Colors.black45)),
+                  ?.copyWith(color: AppTheme.muted)),
         ],
       ),
     );
@@ -119,30 +119,39 @@ class _LetterCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final accent = letter.isVowel ? AppTheme.teal : AppTheme.brand;
+    // 모음=파스텔 블루, 자음=종이 카드 (daydream 타일 톤).
     return Material(
-      color: Colors.white,
-      borderRadius: BorderRadius.circular(14),
-      elevation: 1,
-      shadowColor: Colors.black12,
+      color: letter.isVowel ? AppTheme.blue : AppTheme.paper,
+      borderRadius: BorderRadius.circular(AppTheme.rLg),
+      elevation: 0,
       child: InkWell(
-        borderRadius: BorderRadius.circular(14),
+        borderRadius: BorderRadius.circular(AppTheme.rLg),
         onTap: () => _showDetail(context, letter),
-        child: Column(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: [
-            Text(
-              '${letter.upper} ${letter.lower}',
-              style: TextStyle(
-                fontSize: 20,
-                fontWeight: FontWeight.w800,
-                color: accent,
+        child: Container(
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(AppTheme.rLg),
+            border: Border.all(
+                color: letter.isVowel
+                    ? Colors.transparent
+                    : AppTheme.line),
+          ),
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              Text(
+                '${letter.upper} ${letter.lower}',
+                style: const TextStyle(
+                  fontSize: 20,
+                  fontWeight: FontWeight.w800,
+                  color: AppTheme.ink,
+                ),
               ),
-            ),
-            const SizedBox(height: 4),
-            Text(letter.ko,
-                style: const TextStyle(fontSize: 12, color: Colors.black54)),
-          ],
+              const SizedBox(height: 4),
+              Text(letter.ko,
+                  style: const TextStyle(
+                      fontSize: 12, color: AppTheme.ink2)),
+            ],
+          ),
         ),
       ),
     );
@@ -150,10 +159,9 @@ class _LetterCard extends StatelessWidget {
 }
 
 void _showDetail(BuildContext context, AlphabetLetter l) {
-  final accent = l.isVowel ? AppTheme.teal : AppTheme.brand;
   showModalBottomSheet<void>(
     context: context,
-    backgroundColor: Colors.white,
+    backgroundColor: AppTheme.paper,
     shape: const RoundedRectangleBorder(
       borderRadius: BorderRadius.vertical(top: Radius.circular(24)),
     ),
@@ -165,14 +173,14 @@ void _showDetail(BuildContext context, AlphabetLetter l) {
         children: [
           Center(
             child: Text('${l.upper} ${l.lower}',
-                style: TextStyle(
+                style: const TextStyle(
                     fontSize: 56,
                     fontWeight: FontWeight.w900,
-                    color: accent)),
+                    color: AppTheme.ink)),
           ),
           Center(
             child: Text('글자 이름: ${l.name}',
-                style: const TextStyle(color: Colors.black54)),
+                style: const TextStyle(color: AppTheme.muted)),
           ),
           const SizedBox(height: 20),
           _DetailRow('발음 (한국어 근사)', l.ko),
@@ -182,7 +190,9 @@ void _showDetail(BuildContext context, AlphabetLetter l) {
           SizedBox(
             width: double.infinity,
             child: FilledButton.icon(
-              style: FilledButton.styleFrom(backgroundColor: accent),
+              style: FilledButton.styleFrom(
+                  backgroundColor: AppTheme.ink,
+                  foregroundColor: AppTheme.washed),
               onPressed: () =>
                   SpeechService.instance.speak('${l.name}. ${l.example}'),
               icon: const Icon(Icons.volume_up_rounded),
@@ -210,7 +220,7 @@ class _DetailRow extends StatelessWidget {
           SizedBox(
             width: 130,
             child: Text(label,
-                style: const TextStyle(color: Colors.black45, fontSize: 13)),
+                style: const TextStyle(color: AppTheme.muted, fontSize: 13)),
           ),
           Expanded(
             child: Text(value,
@@ -235,23 +245,24 @@ class _ToneList extends StatelessWidget {
           Card(
             margin: const EdgeInsets.only(bottom: 8),
             elevation: 0,
-            color: Colors.white,
+            color: AppTheme.paper,
             shape: RoundedRectangleBorder(
-                borderRadius: BorderRadius.circular(14)),
+                borderRadius: BorderRadius.circular(AppTheme.rLg),
+                side: const BorderSide(color: AppTheme.line)),
             child: ListTile(
               leading: CircleAvatar(
-                backgroundColor: AppTheme.star.withValues(alpha: 0.25),
+                backgroundColor: AppTheme.orange,
                 child: Text(t.sample,
                     style: const TextStyle(
                         fontWeight: FontWeight.w800,
-                        color: Colors.black87)),
+                        color: AppTheme.ink)),
               ),
               title: Text('${t.name}  (${t.descShort})',
                   style: const TextStyle(fontWeight: FontWeight.w700)),
               subtitle: Text(t.desc),
               trailing: Text(t.ko,
                   style: const TextStyle(
-                      color: Colors.black45, fontWeight: FontWeight.w600)),
+                      color: AppTheme.muted, fontWeight: FontWeight.w600)),
             ),
           ),
       ],

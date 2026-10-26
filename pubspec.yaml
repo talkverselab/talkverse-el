@@ -9,6 +9,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  package_info_plus: ^8.1.1
   cupertino_icons: ^1.0.8
 
   # Audio (회화/발음 재생 — vbee.ai 합성 mp3 우선, 없으면 기기 TTS 폴백)
@@ -30,17 +31,38 @@ dev_dependencies:
   # Launcher icons
   flutter_launcher_icons: ^0.14.1
 
-# 앱 아이콘: 흰 배경 + "Tv" 진보라→연보라 그라데이션
+# 앱 아이콘: daydream 연두(#C7FFD6) 배경 + 다크 말풍선 + 흰 "Vt"
+# (branding/icons/A-vietnamese.svg → tool/make_icon_vi.py 로 PNG 생성)
 flutter_launcher_icons:
   android: true
   ios: true
-  image_path: "assets/icon/talkverse_icon.png"
-  adaptive_icon_background: "#7A4A8C"
-  adaptive_icon_foreground: "assets/icon/talkverse_icon_fg.png"
+  image_path: "assets/icon/vi_icon.png"
+  adaptive_icon_background: "#C7FFD6"
+  adaptive_icon_foreground: "assets/icon/vi_icon_fg.png"
   remove_alpha_ios: true
 
 flutter:
   uses-material-design: true
+
+  # en 프로토타입 타이포 이식: Raleway(제목·본문) + Source Code Pro(모노 강조).
+  # latin 서브셋 — 한국어/베트남어 글리프는 시스템 폴백(Noto)이 처리.
+  fonts:
+    - family: Raleway
+      fonts:
+        - asset: assets/fonts/Raleway-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Raleway-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Raleway-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Raleway-ExtraBold.ttf
+          weight: 800
+    - family: SourceCodePro
+      fonts:
+        - asset: assets/fonts/SourceCodePro-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/SourceCodePro-SemiBold.ttf
+          weight: 600
 
   assets:
     # 콘텐츠 데이터 (JSON 직접 로딩)

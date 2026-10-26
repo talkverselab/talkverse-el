@@ -16,12 +16,11 @@ class TalkverseApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Talkverse',
+      title: '베트남어유니버스',
       debugShowCheckedModeBanner: false,
-      theme: AppTheme.dark(),
-      darkTheme: AppTheme.dark(),
-      themeMode: ThemeMode.dark,
-      // 흐름: 스플래시 → 로그인 → 메인(캐릭터+회화우주)
+      theme: AppTheme.light(),
+      themeMode: ThemeMode.light,
+      // 흐름: 스플래시 → 로그인 → 방언 선택 → 홈(daydream 셸)
       home: const SplashScreen(),
     );
   }

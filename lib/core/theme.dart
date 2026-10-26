@@ -1,116 +1,217 @@
 import 'package:flutter/material.dart';
 
-/// Cosmic + dreamy 테마.
-/// - 우주(스플래시/솔라시스템): 딥 네이비 별필드 + 오로라 글로우
-/// - 몽환(로그인/온보딩): 부드러운 하늘빛 그라데이션 + serif 타이틀
+/// talkverse.uk 톤(2026-10-26) — 흰 바탕 + 남색 글자 + 인디고 포인트 하나.
+/// 이름(ink·washed·paper…)은 옛 Daydream 종이톤에서 온 것이라 화면 코드가 그대로 쓰고,
+/// 값만 사이트 토큰(`--ink`·`--body`·`--muted`·`--line`·`--soft`·`--accent`)에 맞췄다.
 class AppTheme {
-  // ── 우주(다크지만 최대한 밝게) ───────────────
-  static const spaceTop = Color(0xFF1B2452); // 밝은 네이비(상단)
-  static const spaceMid = Color(0xFF273164);
-  static const spaceBottom = Color(0xFF394390); // 보랏빛 밝은 네이비(하단)
+  // ── 잉크 · 종이 ──────────────────────────────
+  static const ink = Color(0xFF0A2540); // `--ink` 제목·주요 글자·주요 버튼
+  static const ink2 = Color(0xFF425466); // `--body` 본문
+  static const muted = Color(0xFF6B7C93); // `--muted` 보조 글자
+  static const line = Color(0xFFE6EBF1); // `--line` 구분선·카드 테두리
+  static const washed = Color(0xFFFFFFFF); // 화면 바탕(흰색)
+  static const paper = Color(0xFFFFFFFF); // 카드 바탕
+  static const card = Color(0xFFF6F9FC); // `--soft` 옅은 바탕(칩·입력칸)
 
-  // ── 오로라 / 파스텔 액센트 ───────────────────
-  static const aurora = Color(0xFF9B7BFF); // 보라 (메인 액센트)
-  static const auroraPink = Color(0xFFFF9EC4); // 핑크
-  static const auroraCyan = Color(0xFF66E0E0); // 시안
-  static const gold = Color(0xFFFFD68A); // 금빛 별
+  // ── 강조 ─────────────────────────────────────
+  static const accent = Color(0xFF635BFF); // `--accent` 버튼·강조
+  static const accentInk = Color(0xFF4B44D6); // `--accent-ink` 눌림·진한 강조
+  static const accentGradient = LinearGradient(
+    colors: [Color(0xFF00B3FF), Color(0xFF635BFF)], // 강조선: 하늘색 → 인디고
+  );
 
-  // 캐릭터 팔레트 — Comet Ranger(연보라 라일락) 계열
-  static const violetDeep = Color(0xFF9C86DF);   // 라일락 그림자
-  static const violet = Color(0xFFC5B4FB);       // 본색(라일락)
-  static const violetBright = Color(0xFFE7DDFE); // 밝은 라일락
-  static const violetLight = Color(0xFFF7F3FF);  // 가장 연한 하이라이트
-  static const eyeDark = Color(0xFF3A2566);      // 눈동자/디테일
+  /// 베트남어 카드색 — talkverse.uk 언어 카드의 `--c`(언어 배지 한 곳에만).
+  static const langVi = Color(0xFF2FB37F);
 
-  // 망토 — 코멧 레드
-  static const capeRed = Color(0xFFFF6B7A);
-  static const capeRedDeep = Color(0xFFE0455A);
+  // ── 파스텔 (아이콘 타일·하이라이트) — 사이트 메시 색을 옅게 ──
+  static const sky = Color(0xFFD6F4FF); // 하늘 #8fe3ff
+  static const blue = Color(0xFFDCE8FF);
+  static const green = Color(0xFFD5F2E6); // 베트남어 카드색 계열
+  static const green2 = Color(0xFFE4F7EE);
+  static const orange = Color(0xFFFFE9CC); // 복숭아 #ffd39b
+  static const orange2 = Color(0xFFFFD39B);
+  static const purple = Color(0xFFE4E2FF); // 라벤더 #a9a4ff
+  static const pink = Color(0xFFFBE0F4); // 분홍 #f5b8e6
 
-  // ── 몽환 하늘(라이트) ────────────────────────
-  static const skyTop = Color(0xFF6FB1EC); // 맑은 하늘
-  static const skyMid = Color(0xFFBFE0F5);
-  static const skyBottom = Color(0xFFFDF6F4); // 옅은 살구빛 지평선
+  // ── 라운드 ───────────────────────────────────
+  static const rSm = 6.0;
+  static const rMd = 8.0;
+  static const rLg = 14.0;
+  static const rXl = 18.0;
 
-  // 행성/궤도 팔레트 (레벨별 색)
-  static const planetPalette = <Color>[
-    Color(0xFFFF9EC4), // 핑크
-    Color(0xFF9B7BFF), // 보라
-    Color(0xFF66E0E0), // 시안
-    Color(0xFFFFD68A), // 금
-    Color(0xFF7FD1A6), // 민트그린
-    Color(0xFFFF8A6B), // 코랄
-    Color(0xFF8AB4FF), // 하늘
-  ];
+  /// 제목·본문 = Raleway(en 프로토타입). 한국어/베트남어는 폴백(Noto)이 처리.
+  static const fontFamily = 'Raleway';
 
-  // ── 레거시(구 베트남 테마) — 보존된 화면 호환용 ──
-  static const brand = Color(0xFFDA251D);
-  static const star = Color(0xFFFFCD00);
-  static const teal = Color(0xFF2BB7B3);
-  static const mintTop = Color(0xFFD6F5E3);
-  static const mintBottom = Color(0xFFEFFBF4);
+  /// 모노 강조(키커·카운트·칩) = Source Code Pro.
+  static const mono = 'SourceCodePro';
 
   static const _fontFallback = <String>[
-    'Noto Sans',
     'Noto Sans KR',
+    'Noto Sans',
     'Segoe UI',
     'Malgun Gothic',
   ];
 
-  /// 몽환 화면용 serif 패밀리(타이틀). 번들 폰트 없이 시스템 serif로 폴백.
-  static const serifFallback = <String>[
-    'Georgia',
-    'Times New Roman',
-    'Noto Serif KR',
-    'serif',
-  ];
+  /// 모노 라벨 스타일 헬퍼(en .kicker/.domain-chip/.sec span 톤).
+  static TextStyle monoLabel({
+    double size = 11,
+    Color color = muted,
+    FontWeight weight = FontWeight.w600,
+    double spacing = 0.3,
+  }) =>
+      TextStyle(
+        fontFamily: mono,
+        fontFamilyFallback: _fontFallback,
+        fontSize: size,
+        color: color,
+        fontWeight: weight,
+        letterSpacing: spacing,
+      );
 
-  static ThemeData dark() {
+  /// 카드 그림자 — 사이트 `0 2px 5px -1px rgba(50,50,93,.1), 0 1px 3px -1px rgba(0,0,0,.1)`.
+  static List<BoxShadow> get shadow => const [
+        BoxShadow(
+            color: Color(0x1A32325D),
+            blurRadius: 5,
+            spreadRadius: -1,
+            offset: Offset(0, 2)),
+        BoxShadow(
+            color: Color(0x1A000000),
+            blurRadius: 3,
+            spreadRadius: -1,
+            offset: Offset(0, 1)),
+      ];
+
+  /// 떠 있는 카드 그림자.
+  static List<BoxShadow> get shadowLg => const [
+        BoxShadow(
+            color: Color(0x2932325D),
+            blurRadius: 30,
+            spreadRadius: -6,
+            offset: Offset(0, 12)),
+      ];
+
+  static ThemeData light() {
     final scheme = ColorScheme.fromSeed(
-      seedColor: aurora,
-      brightness: Brightness.dark,
+      seedColor: accent,
+      brightness: Brightness.light,
     ).copyWith(
-      secondary: auroraCyan,
-      tertiary: auroraPink,
-      surface: spaceMid,
+      primary: accent,
+      onPrimary: Colors.white,
+      secondary: ink,
+      onSecondary: Colors.white,
+      surface: washed,
+      onSurface: ink,
+      onSurfaceVariant: ink2,
+      outline: muted,
+      outlineVariant: line,
+      surfaceTint: Colors.transparent,
     );
-    return ThemeData(
+    final base = ThemeData(
       colorScheme: scheme,
       useMaterial3: true,
-      brightness: Brightness.dark,
-      scaffoldBackgroundColor: spaceTop,
+      brightness: Brightness.light,
+      scaffoldBackgroundColor: washed,
+      fontFamily: fontFamily,
       fontFamilyFallback: _fontFallback,
+      splashFactory: InkSparkle.splashFactory,
+    );
+    return base.copyWith(
+      textTheme: base.textTheme.apply(bodyColor: ink2, displayColor: ink),
       appBarTheme: const AppBarTheme(
-        backgroundColor: Colors.transparent,
-        foregroundColor: Colors.white,
+        backgroundColor: washed,
+        surfaceTintColor: Colors.transparent,
+        foregroundColor: ink,
         elevation: 0,
         scrolledUnderElevation: 0,
         centerTitle: false,
+        shape: Border(bottom: BorderSide(color: line, width: 1)),
+        titleTextStyle: TextStyle(
+          fontFamily: fontFamily,
+          fontFamilyFallback: _fontFallback,
+          color: ink,
+          fontSize: 17,
+          fontWeight: FontWeight.w600,
+          letterSpacing: -0.3,
+        ),
+      ),
+      cardTheme: CardThemeData(
+        elevation: 0,
+        color: paper,
+        shadowColor: const Color(0x1A32325D),
+        surfaceTintColor: Colors.transparent,
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(rLg),
+          side: const BorderSide(color: line),
+        ),
+      ),
+      navigationBarTheme: NavigationBarThemeData(
+        backgroundColor: washed,
+        surfaceTintColor: Colors.transparent,
+        indicatorColor: const Color(0xFFEFEEFE),
+        labelTextStyle: WidgetStateProperty.resolveWith((states) {
+          final selected = states.contains(WidgetState.selected);
+          return TextStyle(
+            color: selected ? accent : muted,
+            fontSize: 11,
+            fontWeight: selected ? FontWeight.w600 : FontWeight.w500,
+          );
+        }),
+        iconTheme: WidgetStateProperty.resolveWith((states) {
+          final selected = states.contains(WidgetState.selected);
+          return IconThemeData(color: selected ? accent : muted, size: 24);
+        }),
+      ),
+      filledButtonTheme: FilledButtonThemeData(
+        style: FilledButton.styleFrom(
+          backgroundColor: accent,
+          foregroundColor: Colors.white,
+          shape: const StadiumBorder(),
+          textStyle: const TextStyle(fontWeight: FontWeight.w600),
+        ),
+      ),
+      elevatedButtonTheme: ElevatedButtonThemeData(
+        style: ElevatedButton.styleFrom(
+          backgroundColor: accent,
+          foregroundColor: Colors.white,
+          elevation: 0,
+          shape: const StadiumBorder(),
+          textStyle: const TextStyle(fontWeight: FontWeight.w600),
+        ),
+      ),
+      outlinedButtonTheme: OutlinedButtonThemeData(
+        style: OutlinedButton.styleFrom(
+          foregroundColor: ink,
+          side: const BorderSide(color: line),
+          shape: const StadiumBorder(),
+        ),
+      ),
+      textButtonTheme: TextButtonThemeData(
+        style: TextButton.styleFrom(foregroundColor: accent),
+      ),
+      chipTheme: ChipThemeData(
+        backgroundColor: card,
+        selectedColor: accent,
+        side: const BorderSide(color: line),
+        shape: const StadiumBorder(),
+        labelStyle: const TextStyle(
+            color: ink, fontSize: 13, fontWeight: FontWeight.w600),
+        secondaryLabelStyle: const TextStyle(
+            color: Colors.white, fontSize: 13, fontWeight: FontWeight.w600),
+        showCheckmark: false,
+      ),
+      dividerTheme: const DividerThemeData(color: line, thickness: 1),
+      progressIndicatorTheme: const ProgressIndicatorThemeData(
+        color: accent,
+        linearTrackColor: line,
+      ),
+      snackBarTheme: SnackBarThemeData(
+        backgroundColor: ink,
+        contentTextStyle: const TextStyle(
+            color: Colors.white, fontSize: 13, fontWeight: FontWeight.w600),
+        shape: const StadiumBorder(),
+        behavior: SnackBarBehavior.floating,
       ),
     );
   }
-
-  static ThemeData light() => dark();
-
-  // ── 공용 그라데이션 ──────────────────────────
-  static const spaceGradient = LinearGradient(
-    begin: Alignment.topCenter,
-    end: Alignment.bottomCenter,
-    colors: [spaceTop, spaceMid, spaceBottom],
-    stops: [0.0, 0.55, 1.0],
-  );
-
-  static const skyGradient = LinearGradient(
-    begin: Alignment.topCenter,
-    end: Alignment.bottomCenter,
-    colors: [skyTop, skyMid, skyBottom],
-    stops: [0.0, 0.55, 1.0],
-  );
-
-  // 밝은 보라 배경 (캐릭터/메인/스킬트리/여정 화면)
-  static const purpleGradient = LinearGradient(
-    begin: Alignment.topCenter,
-    end: Alignment.bottomCenter,
-    colors: [Color(0xFF3A2A86), Color(0xFF5B3FB5), Color(0xFF8A6BF0)],
-    stops: [0.0, 0.55, 1.0],
-  );
 }

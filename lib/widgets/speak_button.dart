@@ -18,12 +18,12 @@ class SpeakButton extends StatelessWidget {
         width: size,
         height: size,
         alignment: Alignment.center,
-        decoration: BoxDecoration(
+        decoration: const BoxDecoration(
           shape: BoxShape.circle,
-          color: AppTheme.violet.withValues(alpha: 0.12),
+          color: AppTheme.sky,
         ),
         child: Icon(Icons.volume_up_rounded,
-            size: size * 0.6, color: AppTheme.violet),
+            size: size * 0.6, color: AppTheme.ink2),
       ),
     );
   }

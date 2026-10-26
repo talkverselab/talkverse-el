@@ -1,0 +1,1432 @@
+{
+ "_note": "카페·펍·클럽 회화 플래시카드 200문장(대화문 아님). 5카테고리×40. vi/ko/read(독음)/cat/focus. 남부 구어, 음성=남부 여성 vbee. ⚠️ 원어민 감수 전제.",
+ "cats": [
+  {
+   "key": "cafe",
+   "label": "카페",
+   "emoji": "☕"
+  },
+  {
+   "key": "pub",
+   "label": "펍·바",
+   "emoji": "🍸"
+  },
+  {
+   "key": "club",
+   "label": "클럽",
+   "emoji": "🎧"
+  },
+  {
+   "key": "praise",
+   "label": "칭찬·리액션",
+   "emoji": "💗"
+  },
+  {
+   "key": "date",
+   "label": "번호·데이트",
+   "emoji": "📱"
+  }
+ ],
+ "cards": [
+  {
+   "cat": "cafe",
+   "vi": "Em ơi, quán này có gì ngon?",
+   "ko": "여기 뭐가 맛있어요?",
+   "read": "엠 어이, 꽌 나이 꼬 이 응온?",
+   "focus": "의문사 gì"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Cho anh xem menu với.",
+   "ko": "메뉴 좀 보여줘요.",
+   "read": "쩌 안 셈 메뉴 버이.",
+   "focus": "cho·với"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Anh gọi giùm em luôn nha.",
+   "ko": "내가 같이 주문해줄게.",
+   "read": "안 고이 윰 엠 루온 냐.",
+   "focus": "giùm"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Em thích uống gì?",
+   "ko": "뭐 마실래?",
+   "read": "엠 틱 우옹 이?",
+   "focus": "의문 gì"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Ở đây cà phê ngon lắm.",
+   "ko": "여기 커피 맛있어.",
+   "read": "어 더이 까 페 응온 람.",
+   "focus": "강조 lắm"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Mình ngồi gần cửa sổ nha?",
+   "ko": "창가 쪽에 앉을까?",
+   "read": "민 응오이 건 끄어 소 냐?",
+   "focus": "gần"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Anh mời em ly này.",
+   "ko": "이 잔은 내가 살게.",
+   "read": "안 머이 엠 리 나이.",
+   "focus": "지시 này"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Em uống được cà phê không?",
+   "ko": "커피 마실 수 있어?",
+   "read": "엠 우옹 득 까 페 콩?",
+   "focus": "được…không"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Quán này yên tĩnh ghê.",
+   "ko": "여기 조용하다.",
+   "read": "꽌 나이 옌 띤 게.",
+   "focus": "감탄 ghê"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Anh thích chỗ này rồi đó.",
+   "ko": "나 여기 마음에 들어.",
+   "read": "안 틱 쪼 나이 로이 도.",
+   "focus": "rồi·đó"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Em tới đây thường không?",
+   "ko": "여기 자주 와?",
+   "read": "엠 떠이 더이 트엉 콩?",
+   "focus": "빈도 thường"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Wifi ở đây mạnh không em?",
+   "ko": "여기 와이파이 빨라?",
+   "read": "와이파이 어 더이 마인 콩 엠?",
+   "focus": "형용사+không"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Anh chụp cho em tấm hình nha.",
+   "ko": "사진 찍어줄게.",
+   "read": "안 쭙 쩌 엠 떰 힌 냐.",
+   "focus": "cho"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Em cười tự nhiên đi.",
+   "ko": "자연스럽게 웃어봐.",
+   "read": "엠 끄어이 뜨 니엔 디.",
+   "focus": "명령 đi"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Bánh ở đây ngọt vừa thôi.",
+   "ko": "여기 케이크 적당히 달아.",
+   "read": "바인 어 더이 응옷 브어 토이.",
+   "focus": "thôi"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Anh gọi thêm ly nữa nha?",
+   "ko": "한 잔 더 시킬까?",
+   "read": "안 고이 템 리 느어 냐?",
+   "focus": "thêm·nữa"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Em ngồi thoải mái đi.",
+   "ko": "편하게 앉아.",
+   "read": "엠 응오이 토아이 마이 디.",
+   "focus": "đi"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Chỗ này hợp để nói chuyện ghê.",
+   "ko": "여기 얘기하기 좋다.",
+   "read": "쪼 나이 헙 데 노이 쭈옌 게.",
+   "focus": "목적 để"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Anh trả tiền rồi nha.",
+   "ko": "계산 다 했어.",
+   "read": "안 짜 띠엔 로이 냐.",
+   "focus": "완료 rồi"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Lần sau anh dẫn em quán khác.",
+   "ko": "다음엔 다른 데 데려갈게.",
+   "read": "런 사우 안 연 엠 꽌 칵.",
+   "focus": "lần sau"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Em muốn ăn gì thêm không?",
+   "ko": "뭐 더 먹을래?",
+   "read": "엠 무온 안 이 템 콩?",
+   "focus": "muốn"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Anh thấy em quen quen.",
+   "ko": "너 낯이 익어.",
+   "read": "안 터이 엠 꾸언 꾸언.",
+   "focus": "thấy"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Ở đây view đẹp nha.",
+   "ko": "여기 뷰 예쁘다.",
+   "read": "어 더이 뷰 데쁘 냐.",
+   "focus": "nha"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Mình chụp chung một tấm nha.",
+   "ko": "같이 한 장 찍자.",
+   "read": "민 쭙 쭝 못 떰 냐.",
+   "focus": "수 một"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Anh order cho em cà phê sữa nha.",
+   "ko": "연유커피 시켜줄게.",
+   "read": "안 오더 쩌 엠 까 페 스어 냐.",
+   "focus": "cho"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Em ngồi đây bao lâu rồi?",
+   "ko": "여기 앉은 지 얼마나 됐어?",
+   "read": "엠 응오이 더이 바오 러우 로이?",
+   "focus": "bao lâu rồi"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Anh thích không gian quán này.",
+   "ko": "이 카페 분위기 좋아.",
+   "read": "안 틱 콩 얀 꽌 나이.",
+   "focus": "thích"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Trời mưa, ngồi thêm chút nha.",
+   "ko": "비 온다, 좀 더 있자.",
+   "read": "쩌이 므어, 응오이 템 쭛 냐.",
+   "focus": "thêm"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Em rảnh thì mình ngồi lâu chút.",
+   "ko": "시간 되면 좀 오래 있자.",
+   "read": "엠 라인 티 민 응오이 러우 쭛.",
+   "focus": "조건 thì"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Anh kể em nghe chuyện này nha.",
+   "ko": "이 얘기 해줄게.",
+   "read": "안 케 엠 응에 쭈옌 나이 냐.",
+   "focus": "nghe"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Em thử bánh này đi, ngon lắm.",
+   "ko": "이 케이크 먹어봐, 맛있어.",
+   "read": "엠 트 바인 나이 디, 응온 람.",
+   "focus": "명령 đi"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Cà phê đắng quá, em thêm đường nha.",
+   "ko": "커피 써, 설탕 넣어.",
+   "read": "까 페 당 꽈, 엠 템 드엉 냐.",
+   "focus": "강조 quá"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Anh ngồi đối diện cho dễ nói.",
+   "ko": "얘기하기 편하게 맞은편에 앉을게.",
+   "read": "안 응오이 도이 이엔 쩌 예 노이.",
+   "focus": "cho"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Ở đây có ổ cắm không em?",
+   "ko": "여기 콘센트 있어?",
+   "read": "어 더이 꼬 오 깜 콩 엠?",
+   "focus": "có…không"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Em muốn ngồi trong hay ngoài?",
+   "ko": "안쪽 아니면 바깥쪽?",
+   "read": "엠 무온 응오이 쫑 하이 응와이?",
+   "focus": "선택 hay"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Anh gọi ít đá thôi nha.",
+   "ko": "얼음 적게 시킬게.",
+   "read": "안 고이 잇 다 토이 냐.",
+   "focus": "ít"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Uống xong mình đi dạo nha?",
+   "ko": "다 마시고 산책할까?",
+   "read": "우옹 송 민 디 야오 냐?",
+   "focus": "xong"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Quán đóng cửa mấy giờ vậy?",
+   "ko": "여기 몇 시에 닫아?",
+   "read": "꽌 동 끄어 머이 여 버이?",
+   "focus": "mấy giờ"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Anh vui khi ngồi với em.",
+   "ko": "너랑 앉아 있으니 좋아.",
+   "read": "안 부이 키 응오이 버이 엠.",
+   "focus": "với"
+  },
+  {
+   "cat": "cafe",
+   "vi": "Hôm nào mình cà phê nữa nha.",
+   "ko": "언제 또 커피하자.",
+   "read": "홈 나오 민 까 페 느어 냐.",
+   "focus": "nữa"
+  },
+  {
+   "cat": "pub",
+   "vi": "Em uống bia hay cocktail?",
+   "ko": "맥주 아니면 칵테일?",
+   "read": "엠 우옹 비아 하이 칵테일?",
+   "focus": "선택 hay"
+  },
+  {
+   "cat": "pub",
+   "vi": "Cho anh hai chai bia nha.",
+   "ko": "맥주 두 병 주세요.",
+   "read": "쩌 안 하이 짜이 비아 냐.",
+   "focus": "수 hai"
+  },
+  {
+   "cat": "pub",
+   "vi": "Mình cụng ly nào!",
+   "ko": "건배하자!",
+   "read": "민 꿍 리 나오!",
+   "focus": "청유 nào"
+  },
+  {
+   "cat": "pub",
+   "vi": "Chúc em tối nay vui vẻ.",
+   "ko": "오늘 밤 즐거워.",
+   "read": "쭉 엠 또이 나이 부이 베.",
+   "focus": "chúc"
+  },
+  {
+   "cat": "pub",
+   "vi": "Em uống được mấy ly?",
+   "ko": "몇 잔 마실 수 있어?",
+   "read": "엠 우옹 득 머이 리?",
+   "focus": "mấy"
+  },
+  {
+   "cat": "pub",
+   "vi": "Anh gọi thêm đồ nhắm nha.",
+   "ko": "안주 더 시킬게.",
+   "read": "안 고이 템 도 냠 냐.",
+   "focus": "thêm"
+  },
+  {
+   "cat": "pub",
+   "vi": "Ở đây nhạc hay ghê.",
+   "ko": "여기 음악 좋다.",
+   "read": "어 더이 냑 하이 게.",
+   "focus": "ghê"
+  },
+  {
+   "cat": "pub",
+   "vi": "Em đừng uống nhanh quá.",
+   "ko": "너무 빨리 마시지 마.",
+   "read": "엠 등 우옹 냐인 꽈.",
+   "focus": "금지 đừng"
+  },
+  {
+   "cat": "pub",
+   "vi": "Anh lo em say đó.",
+   "ko": "너 취할까 봐 걱정돼.",
+   "read": "안 로 엠 사이 도.",
+   "focus": "환기 đó"
+  },
+  {
+   "cat": "pub",
+   "vi": "Uống từ từ thôi em.",
+   "ko": "천천히 마셔.",
+   "read": "우옹 뜨 뜨 토이 엠.",
+   "focus": "thôi"
+  },
+  {
+   "cat": "pub",
+   "vi": "Em thích bia hay rượu vang?",
+   "ko": "맥주가 좋아 와인이 좋아?",
+   "read": "엠 틱 비아 하이 르어우 방?",
+   "focus": "hay"
+  },
+  {
+   "cat": "pub",
+   "vi": "Bar này chill ghê ha.",
+   "ko": "이 바 분위기 좋다.",
+   "read": "바 나이 칠 게 하.",
+   "focus": "동의 ha"
+  },
+  {
+   "cat": "pub",
+   "vi": "Anh mời em ly cocktail này.",
+   "ko": "이 칵테일 살게.",
+   "read": "안 머이 엠 리 칵테일 나이.",
+   "focus": "지시 này"
+  },
+  {
+   "cat": "pub",
+   "vi": "Em có hay đi bar không?",
+   "ko": "바 자주 가?",
+   "read": "엠 꼬 하이 디 바 콩?",
+   "focus": "có…không"
+  },
+  {
+   "cat": "pub",
+   "vi": "Nhạc này quẩy được nè.",
+   "ko": "이 노래 신난다.",
+   "read": "냑 나이 꿔이 득 네.",
+   "focus": "nè"
+  },
+  {
+   "cat": "pub",
+   "vi": "Anh không uống nhiều đâu.",
+   "ko": "나 많이 안 마셔.",
+   "read": "안 콩 우옹 니에우 더우.",
+   "focus": "부정 không…đâu"
+  },
+  {
+   "cat": "pub",
+   "vi": "Em ngồi gần anh cho ấm.",
+   "ko": "옆에 앉아, 따뜻하게.",
+   "read": "엠 응오이 건 안 쩌 엄.",
+   "focus": "cho"
+  },
+  {
+   "cat": "pub",
+   "vi": "Tối nay anh bao hết nha.",
+   "ko": "오늘 내가 다 낼게.",
+   "read": "또이 나이 안 바오 헷 냐.",
+   "focus": "hết"
+  },
+  {
+   "cat": "pub",
+   "vi": "Say rồi anh đưa em về.",
+   "ko": "취하면 데려다줄게.",
+   "read": "사이 로이 안 드어 엠 베.",
+   "focus": "rồi"
+  },
+  {
+   "cat": "pub",
+   "vi": "Em cụng với anh một ly nha.",
+   "ko": "나랑 한 잔 건배해.",
+   "read": "엠 꿍 버이 안 못 리 냐.",
+   "focus": "với"
+  },
+  {
+   "cat": "pub",
+   "vi": "Bia ở đây lạnh đã ghê.",
+   "ko": "여기 맥주 시원하다.",
+   "read": "비아 어 더이 라인 다 게.",
+   "focus": "ghê"
+  },
+  {
+   "cat": "pub",
+   "vi": "Anh thích ngồi bar hơn club.",
+   "ko": "클럽보다 바가 좋아.",
+   "read": "안 틱 응오이 바 헌 클럽.",
+   "focus": "비교 hơn"
+  },
+  {
+   "cat": "pub",
+   "vi": "Em kể chuyện đi, anh nghe.",
+   "ko": "얘기해봐, 들을게.",
+   "read": "엠 케 쭈옌 디, 안 응에.",
+   "focus": "đi"
+  },
+  {
+   "cat": "pub",
+   "vi": "Mình ra ngoài hóng gió chút nha.",
+   "ko": "나가서 바람 좀 쐬자.",
+   "read": "민 라 응와이 홍 이오 쭛 냐.",
+   "focus": "chút"
+  },
+  {
+   "cat": "pub",
+   "vi": "Em uống nước lọc xen kẽ nha.",
+   "ko": "물도 중간중간 마셔.",
+   "read": "엠 우옹 느억 록 센 께 냐.",
+   "focus": "nha"
+  },
+  {
+   "cat": "pub",
+   "vi": "Anh chưa say đâu, yên tâm.",
+   "ko": "나 아직 안 취했어, 걱정 마.",
+   "read": "안 쯔어 사이 더우, 옌 떰.",
+   "focus": "chưa…đâu"
+  },
+  {
+   "cat": "pub",
+   "vi": "Ly này ngọt, hợp gu em nè.",
+   "ko": "이거 달아, 네 취향이야.",
+   "read": "리 나이 응옷, 헙 구 엠 네.",
+   "focus": "nè"
+  },
+  {
+   "cat": "pub",
+   "vi": "Tối nay em xinh hơn mọi khi.",
+   "ko": "오늘 평소보다 예뻐.",
+   "read": "또이 나이 엠 신 헌 모이 키.",
+   "focus": "비교 hơn"
+  },
+  {
+   "cat": "pub",
+   "vi": "Anh vui vì được gặp em.",
+   "ko": "만나서 좋아.",
+   "read": "안 부이 비 득 갑 엠.",
+   "focus": "이유 vì"
+  },
+  {
+   "cat": "pub",
+   "vi": "Uống chút cho vui thôi mà.",
+   "ko": "그냥 기분 좋게 한 잔.",
+   "read": "우옹 쭛 쩌 부이 토이 마.",
+   "focus": "mà"
+  },
+  {
+   "cat": "pub",
+   "vi": "Em giữ đồ uống của mình nha.",
+   "ko": "네 잔 잘 챙겨.",
+   "read": "엠 으 도 우옹 꾸어 민 냐.",
+   "focus": "của"
+  },
+  {
+   "cat": "pub",
+   "vi": "Anh gọi taxi cho em nha.",
+   "ko": "택시 불러줄게.",
+   "read": "안 고이 딱시 쩌 엠 냐.",
+   "focus": "cho"
+  },
+  {
+   "cat": "pub",
+   "vi": "Chỗ này đông ghê ha.",
+   "ko": "여기 사람 많다.",
+   "read": "쪼 나이 동 게 하.",
+   "focus": "ha"
+  },
+  {
+   "cat": "pub",
+   "vi": "Em muốn đổi quán khác không?",
+   "ko": "다른 데로 옮길래?",
+   "read": "엠 무온 도이 꽌 칵 콩?",
+   "focus": "muốn"
+  },
+  {
+   "cat": "pub",
+   "vi": "Anh chưa muốn về đâu.",
+   "ko": "아직 가기 싫어.",
+   "read": "안 쯔어 무온 베 더우.",
+   "focus": "chưa…đâu"
+  },
+  {
+   "cat": "pub",
+   "vi": "Tụi mình chụp một tấm nha.",
+   "ko": "기념으로 한 장 찍자.",
+   "read": "뚜이 민 쭙 못 떰 냐.",
+   "focus": "một"
+  },
+  {
+   "cat": "pub",
+   "vi": "Em say là anh biết liền.",
+   "ko": "너 취하면 바로 알아.",
+   "read": "엠 사이 라 안 비엣 리엔.",
+   "focus": "là"
+  },
+  {
+   "cat": "pub",
+   "vi": "Anh thích cách em cười.",
+   "ko": "네 웃는 게 좋아.",
+   "read": "안 틱 까익 엠 끄어이.",
+   "focus": "cách"
+  },
+  {
+   "cat": "pub",
+   "vi": "Mình chơi tới khuya luôn nha.",
+   "ko": "늦게까지 놀자.",
+   "read": "민 쩌이 떠이 쿠야 루온 냐.",
+   "focus": "luôn"
+  },
+  {
+   "cat": "pub",
+   "vi": "Về sớm không em, mai còn làm?",
+   "ko": "일찍 갈까? 내일 일하잖아.",
+   "read": "베 섬 콩 엠, 마이 꼰 람?",
+   "focus": "còn"
+  },
+  {
+   "cat": "club",
+   "vi": "Nhạc quẩy quá trời!",
+   "ko": "음악 완전 신난다!",
+   "read": "냑 꿔이 꽈 쩌이!",
+   "focus": "감탄 quá trời"
+  },
+  {
+   "cat": "club",
+   "vi": "Nhảy với anh một bài đi!",
+   "ko": "나랑 한 곡 춰!",
+   "read": "냐이 버이 안 못 바이 디!",
+   "focus": "đi"
+  },
+  {
+   "cat": "club",
+   "vi": "Em nhảy đẹp quá!",
+   "ko": "너 춤 잘 춘다!",
+   "read": "엠 냐이 데쁘 꽈!",
+   "focus": "quá"
+  },
+  {
+   "cat": "club",
+   "vi": "Ở đây ồn quá, ra ngoài nha?",
+   "ko": "너무 시끄러, 나갈까?",
+   "read": "어 더이 온 꽈, 라 응와이 냐?",
+   "focus": "quá"
+  },
+  {
+   "cat": "club",
+   "vi": "Anh không nghe rõ, nói lớn chút.",
+   "ko": "안 들려, 크게 말해.",
+   "read": "안 콩 응에 로, 노이 런 쭛.",
+   "focus": "부정 không"
+  },
+  {
+   "cat": "club",
+   "vi": "Em tên gì? Nói vào tai anh nè.",
+   "ko": "이름 뭐야? 귀에 대고 말해.",
+   "read": "엠 텐 이? 노이 바오 따이 안 네.",
+   "focus": "nè"
+  },
+  {
+   "cat": "club",
+   "vi": "Quẩy hết mình đi em!",
+   "ko": "신나게 놀자!",
+   "read": "꿔이 헷 민 디 엠!",
+   "focus": "đi"
+  },
+  {
+   "cat": "club",
+   "vi": "Anh giữ đồ cho em nha.",
+   "ko": "짐 봐줄게.",
+   "read": "안 으 도 쩌 엠 냐.",
+   "focus": "cho"
+  },
+  {
+   "cat": "club",
+   "vi": "Em uống gì để anh lấy?",
+   "ko": "뭐 마실래, 가져올게?",
+   "read": "엠 우옹 이 데 안 러이?",
+   "focus": "목적 để"
+  },
+  {
+   "cat": "club",
+   "vi": "Đừng đi lạc nha, bám anh nè.",
+   "ko": "잃어버리지 마, 붙어 있어.",
+   "read": "등 디 락 냐, 밤 안 네.",
+   "focus": "금지 đừng"
+  },
+  {
+   "cat": "club",
+   "vi": "Nhạc này đỉnh thật!",
+   "ko": "이 노래 최고다!",
+   "read": "냑 나이 딘 텃!",
+   "focus": "thật"
+  },
+  {
+   "cat": "club",
+   "vi": "Em nhảy coi dễ thương ghê.",
+   "ko": "춤추는 거 귀엽다.",
+   "read": "엠 냐이 꼬이 예 트엉 게.",
+   "focus": "ghê"
+  },
+  {
+   "cat": "club",
+   "vi": "Mình ra khu vắng nói chuyện nha.",
+   "ko": "조용한 데 가서 얘기하자.",
+   "read": "민 라 쿠 방 노이 쭈옌 냐.",
+   "focus": "nha"
+  },
+  {
+   "cat": "club",
+   "vi": "Anh mệt rồi, nghỉ chút nha.",
+   "ko": "나 지쳤어, 좀 쉬자.",
+   "read": "안 멧 로이, 응이 쭛 냐.",
+   "focus": "rồi"
+  },
+  {
+   "cat": "club",
+   "vi": "Em có đi với bạn không?",
+   "ko": "친구랑 왔어?",
+   "read": "엠 꼬 디 버이 반 콩?",
+   "focus": "có…không"
+  },
+  {
+   "cat": "club",
+   "vi": "Để anh dẫn em ra sàn.",
+   "ko": "플로어로 데려갈게.",
+   "read": "데 안 연 엠 라 산.",
+   "focus": "để"
+  },
+  {
+   "cat": "club",
+   "vi": "Nóng quá, em uống nước nha.",
+   "ko": "더워, 물 마셔.",
+   "read": "농 꽈, 엠 우옹 느억 냐.",
+   "focus": "quá"
+  },
+  {
+   "cat": "club",
+   "vi": "Anh thích năng lượng của em.",
+   "ko": "네 에너지가 좋아.",
+   "read": "안 틱 낭 르엉 꾸어 엠.",
+   "focus": "của"
+  },
+  {
+   "cat": "club",
+   "vi": "Tụi mình selfie một tấm nha!",
+   "ko": "셀카 한 장 찍자!",
+   "read": "뚜이 민 셀피 못 떰 냐!",
+   "focus": "một"
+  },
+  {
+   "cat": "club",
+   "vi": "Em nhảy nữa không hay nghỉ?",
+   "ko": "더 출래 아니면 쉴래?",
+   "read": "엠 냐이 느어 콩 하이 응이?",
+   "focus": "hay"
+  },
+  {
+   "cat": "club",
+   "vi": "Ồn thế này nói chuyện mệt ghê.",
+   "ko": "이렇게 시끄러우면 얘기 힘들다.",
+   "read": "온 테 나이 노이 쭈옌 멧 게.",
+   "focus": "ghê"
+  },
+  {
+   "cat": "club",
+   "vi": "Anh chưa thấy ai quẩy như em.",
+   "ko": "너처럼 노는 사람 처음 봐.",
+   "read": "안 쯔어 터이 아이 꿔이 니으 엠.",
+   "focus": "chưa"
+  },
+  {
+   "cat": "club",
+   "vi": "Mình đổi qua bar yên hơn nha?",
+   "ko": "조용한 바로 옮길까?",
+   "read": "민 도이 꽈 바 옌 헌 냐?",
+   "focus": "hơn"
+  },
+  {
+   "cat": "club",
+   "vi": "Em cầm điện thoại cẩn thận nha.",
+   "ko": "폰 조심히 챙겨.",
+   "read": "엠 껌 디엔 토아이 껀 턴 냐.",
+   "focus": "nha"
+  },
+  {
+   "cat": "club",
+   "vi": "DJ này chơi hay thật đó.",
+   "ko": "이 디제이 잘한다.",
+   "read": "이제이 나이 쩌이 하이 텃 도.",
+   "focus": "thật·đó"
+  },
+  {
+   "cat": "club",
+   "vi": "Anh đứng đây đợi em nè.",
+   "ko": "여기서 기다릴게.",
+   "read": "안 등 더이 더이 엠 네.",
+   "focus": "nè"
+  },
+  {
+   "cat": "club",
+   "vi": "Em muốn về chưa, anh đưa.",
+   "ko": "갈래? 데려다줄게.",
+   "read": "엠 무온 베 쯔어, 안 드어.",
+   "focus": "chưa"
+  },
+  {
+   "cat": "club",
+   "vi": "Đông người quá, nắm tay anh nha.",
+   "ko": "사람 많아, 손 잡아.",
+   "read": "동 응어이 꽈, 남 따이 안 냐.",
+   "focus": "quá"
+  },
+  {
+   "cat": "club",
+   "vi": "Anh thấy em nổi bật nhất ở đây.",
+   "ko": "여기서 네가 제일 눈에 띄어.",
+   "read": "안 터이 엠 노이 벗 녓 어 더이.",
+   "focus": "최상 nhất"
+  },
+  {
+   "cat": "club",
+   "vi": "Nghỉ chút rồi quẩy tiếp nha.",
+   "ko": "좀 쉬고 또 놀자.",
+   "read": "응이 쭛 로이 꿔이 띠엡 냐.",
+   "focus": "rồi"
+  },
+  {
+   "cat": "club",
+   "vi": "Em cười lên, anh chụp nè!",
+   "ko": "웃어, 찍는다!",
+   "read": "엠 끄어이 렌, 안 쭙 네!",
+   "focus": "nè"
+  },
+  {
+   "cat": "club",
+   "vi": "Nhạc chậm rồi, nhảy gần chút nha.",
+   "ko": "느린 곡이야, 가까이서 춰.",
+   "read": "냑 쩜 로이, 냐이 건 쭛 냐.",
+   "focus": "gần"
+  },
+  {
+   "cat": "club",
+   "vi": "Anh vui khủng khiếp luôn!",
+   "ko": "완전 신난다!",
+   "read": "안 부이 쿵 키엡 루온!",
+   "focus": "luôn"
+  },
+  {
+   "cat": "club",
+   "vi": "Em có khát không, anh mua nước.",
+   "ko": "목말라? 물 사올게.",
+   "read": "엠 꼬 캇 콩, 안 무어 느억.",
+   "focus": "có…không"
+  },
+  {
+   "cat": "club",
+   "vi": "Đừng buông tay anh giữa đám đông.",
+   "ko": "사람들 속에서 손 놓지 마.",
+   "read": "등 부옹 따이 안 으어 담 동.",
+   "focus": "đừng"
+  },
+  {
+   "cat": "club",
+   "vi": "Mình quay video quẩy nha!",
+   "ko": "노는 거 영상 찍자!",
+   "read": "민 꽈이 비디오 꿔이 냐!",
+   "focus": "nha"
+  },
+  {
+   "cat": "club",
+   "vi": "Anh thấy tối nay tuyệt vời ghê.",
+   "ko": "오늘 밤 진짜 좋다.",
+   "read": "안 터이 또이 나이 뚜옛 버이 게.",
+   "focus": "ghê"
+  },
+  {
+   "cat": "club",
+   "vi": "Sắp đóng cửa rồi, quẩy bài cuối nha.",
+   "ko": "곧 닫아, 마지막 곡 놀자.",
+   "read": "삽 동 끄어 로이, 꿔이 바이 꾸오이 냐.",
+   "focus": "sắp·rồi"
+  },
+  {
+   "cat": "club",
+   "vi": "Em mệt thì mình về nha.",
+   "ko": "힘들면 가자.",
+   "read": "엠 멧 티 민 베 냐.",
+   "focus": "thì"
+  },
+  {
+   "cat": "club",
+   "vi": "Số em bao nhiêu, anh nhắn sau.",
+   "ko": "번호 뭐야? 나중에 문자할게.",
+   "read": "소 엠 바오 니에우, 안 냔 사우?",
+   "focus": "bao nhiêu"
+  },
+  {
+   "cat": "praise",
+   "vi": "Em xinh thật đó.",
+   "ko": "너 진짜 예뻐.",
+   "read": "엠 신 텃 도.",
+   "focus": "thật·đó"
+  },
+  {
+   "cat": "praise",
+   "vi": "Nụ cười em dễ thương ghê.",
+   "ko": "미소 귀엽다.",
+   "read": "누 끄어이 엠 예 트엉 게.",
+   "focus": "ghê"
+  },
+  {
+   "cat": "praise",
+   "vi": "Anh mê giọng em luôn.",
+   "ko": "목소리에 반했어.",
+   "read": "안 메 용 엠 루온.",
+   "focus": "luôn"
+  },
+  {
+   "cat": "praise",
+   "vi": "Em mặc đồ hợp ghê.",
+   "ko": "옷 잘 어울려.",
+   "read": "엠 막 도 헙 게.",
+   "focus": "ghê"
+  },
+  {
+   "cat": "praise",
+   "vi": "Da em đẹp thật.",
+   "ko": "피부 좋다.",
+   "read": "야 엠 데쁘 텃.",
+   "focus": "thật"
+  },
+  {
+   "cat": "praise",
+   "vi": "Em nói chuyện có duyên ghê.",
+   "ko": "말이 매력 있다.",
+   "read": "엠 노이 쭈옌 꼬 유옌 게.",
+   "focus": "ghê"
+  },
+  {
+   "cat": "praise",
+   "vi": "Anh thích tính em.",
+   "ko": "성격이 좋아.",
+   "read": "안 틱 띤 엠.",
+   "focus": "thích"
+  },
+  {
+   "cat": "praise",
+   "vi": "Em làm anh cười hoài.",
+   "ko": "자꾸 웃게 해.",
+   "read": "엠 람 안 끄어이 호아이.",
+   "focus": "지속 hoài"
+  },
+  {
+   "cat": "praise",
+   "vi": "Trời, em đáng yêu quá.",
+   "ko": "와, 너무 사랑스러워.",
+   "read": "쩌이, 엠 당 이에우 꽈.",
+   "focus": "quá"
+  },
+  {
+   "cat": "praise",
+   "vi": "Em thông minh nữa chứ.",
+   "ko": "게다가 똑똑하잖아.",
+   "read": "엠 통 민 느어 쯔.",
+   "focus": "당연 chứ"
+  },
+  {
+   "cat": "praise",
+   "vi": "Anh chưa gặp ai như em.",
+   "ko": "너 같은 사람 처음이야.",
+   "read": "안 쯔어 갑 아이 니으 엠.",
+   "focus": "chưa"
+  },
+  {
+   "cat": "praise",
+   "vi": "Em hợp gu anh ghê.",
+   "ko": "내 취향이야.",
+   "read": "엠 헙 구 안 게.",
+   "focus": "ghê"
+  },
+  {
+   "cat": "praise",
+   "vi": "Nhìn em anh quên hết mệt.",
+   "ko": "너 보니 피곤이 사라져.",
+   "read": "닌 엠 안 꿴 헷 멧.",
+   "focus": "hết"
+  },
+  {
+   "cat": "praise",
+   "vi": "Em càng nhìn càng xinh.",
+   "ko": "볼수록 예뻐.",
+   "read": "엠 깡 닌 깡 신.",
+   "focus": "càng…càng"
+  },
+  {
+   "cat": "praise",
+   "vi": "Anh khen thật lòng đó.",
+   "ko": "진심으로 하는 칭찬이야.",
+   "read": "안 켄 텃 롱 도.",
+   "focus": "đó"
+  },
+  {
+   "cat": "praise",
+   "vi": "Em dễ thương nhất anh từng gặp.",
+   "ko": "만난 사람 중 제일 귀여워.",
+   "read": "엠 예 트엉 녓 안 뜽 갑.",
+   "focus": "최상 nhất"
+  },
+  {
+   "cat": "praise",
+   "vi": "Sao em duyên vậy trời.",
+   "ko": "왜 이렇게 매력적이야.",
+   "read": "사오 엠 유옌 버이 쩌이.",
+   "focus": "sao"
+  },
+  {
+   "cat": "praise",
+   "vi": "Em cười là anh vui rồi.",
+   "ko": "네가 웃으면 난 행복해.",
+   "read": "엠 끄어이 라 안 부이 로이.",
+   "focus": "là"
+  },
+  {
+   "cat": "praise",
+   "vi": "Anh thích mắt em ghê.",
+   "ko": "네 눈이 좋아.",
+   "read": "안 틱 맛 엠 게.",
+   "focus": "ghê"
+  },
+  {
+   "cat": "praise",
+   "vi": "Em thơm ghê à.",
+   "ko": "향기 좋다.",
+   "read": "엠 텀 게 아.",
+   "focus": "à"
+  },
+  {
+   "cat": "praise",
+   "vi": "Anh nói thiệt chứ không xạo.",
+   "ko": "진심이야, 거짓말 아냐.",
+   "read": "안 노이 티엣 쯔 콩 사오.",
+   "focus": "chứ"
+  },
+  {
+   "cat": "praise",
+   "vi": "Em vừa xinh vừa hiền.",
+   "ko": "예쁘고 착해.",
+   "read": "엠 브어 신 브어 히엔.",
+   "focus": "vừa…vừa"
+  },
+  {
+   "cat": "praise",
+   "vi": "Nhìn em vui là anh vui.",
+   "ko": "네가 즐거우면 나도 즐거워.",
+   "read": "닌 엠 부이 라 안 부이.",
+   "focus": "là"
+  },
+  {
+   "cat": "praise",
+   "vi": "Em có nét riêng ghê.",
+   "ko": "너만의 매력이 있어.",
+   "read": "엠 꼬 넷 리엥 게.",
+   "focus": "ghê"
+  },
+  {
+   "cat": "praise",
+   "vi": "Anh bị em cuốn mất rồi.",
+   "ko": "너한테 빠졌어.",
+   "read": "안 비 엠 꾸온 멋 로이.",
+   "focus": "rồi"
+  },
+  {
+   "cat": "praise",
+   "vi": "Em làm anh tim đập nhanh.",
+   "ko": "심장 빨리 뛰게 해.",
+   "read": "엠 람 안 띰 답 냐인.",
+   "focus": "사역 làm"
+  },
+  {
+   "cat": "praise",
+   "vi": "Trông em rạng rỡ ghê.",
+   "ko": "환하게 빛나.",
+   "read": "쫑 엠 랑 러 게.",
+   "focus": "ghê"
+  },
+  {
+   "cat": "praise",
+   "vi": "Em nói tiếng Hàn giỏi quá.",
+   "ko": "한국어 잘한다.",
+   "read": "엠 노이 띠엥 한 요이 꽈.",
+   "focus": "quá"
+  },
+  {
+   "cat": "praise",
+   "vi": "Anh phục em thật đó.",
+   "ko": "진짜 대단해.",
+   "read": "안 푹 엠 텃 도.",
+   "focus": "thật"
+  },
+  {
+   "cat": "praise",
+   "vi": "Ai dạy em duyên vậy?",
+   "ko": "누가 이렇게 매력 가르쳤어?",
+   "read": "아이 야이 엠 유옌 버이?",
+   "focus": "의문 ai"
+  },
+  {
+   "cat": "praise",
+   "vi": "Em càng cười càng xinh.",
+   "ko": "웃을수록 예뻐.",
+   "read": "엠 깡 끄어이 깡 신.",
+   "focus": "càng…càng"
+  },
+  {
+   "cat": "praise",
+   "vi": "Anh thích ở bên em.",
+   "ko": "네 곁에 있는 게 좋아.",
+   "read": "안 틱 어 벤 엠.",
+   "focus": "ở"
+  },
+  {
+   "cat": "praise",
+   "vi": "Em dịu dàng ghê ha.",
+   "ko": "다정하다.",
+   "read": "엠 이우 양 게 하.",
+   "focus": "ha"
+  },
+  {
+   "cat": "praise",
+   "vi": "Nói chuyện với em vui thật.",
+   "ko": "너랑 얘기하니 즐거워.",
+   "read": "노이 쭈옌 버이 엠 부이 텃.",
+   "focus": "thật"
+  },
+  {
+   "cat": "praise",
+   "vi": "Em làm anh muốn gặp hoài.",
+   "ko": "자꾸 보고 싶게 해.",
+   "read": "엠 람 안 무온 갑 호아이.",
+   "focus": "hoài"
+  },
+  {
+   "cat": "praise",
+   "vi": "Anh chưa từng khen ai vậy đâu.",
+   "ko": "이렇게 칭찬한 적 없어.",
+   "read": "안 쯔어 뜽 켄 아이 버이 더우.",
+   "focus": "chưa từng"
+  },
+  {
+   "cat": "praise",
+   "vi": "Em xứng đáng được cưng.",
+   "ko": "너 사랑받을 만해.",
+   "read": "엠 씅 당 득 끙.",
+   "focus": "được"
+  },
+  {
+   "cat": "praise",
+   "vi": "Nhìn em anh thấy dễ chịu.",
+   "ko": "너 보면 편해.",
+   "read": "닌 엠 안 터이 예 찌우.",
+   "focus": "thấy"
+  },
+  {
+   "cat": "praise",
+   "vi": "Em là kiểu người anh thích.",
+   "ko": "내 이상형이야.",
+   "read": "엠 라 키우 응어이 안 틱.",
+   "focus": "là"
+  },
+  {
+   "cat": "praise",
+   "vi": "Được quen em anh may mắn ghê.",
+   "ko": "널 알게 돼서 운이 좋아.",
+   "read": "득 꾸언 엠 안 마이 만 게.",
+   "focus": "được"
+  },
+  {
+   "cat": "date",
+   "vi": "Cho anh xin số em nha.",
+   "ko": "번호 알려줘.",
+   "read": "쩌 안 신 소 엠 냐.",
+   "focus": "cho"
+  },
+  {
+   "cat": "date",
+   "vi": "Em cho anh Facebook được không?",
+   "ko": "페북 알려줄 수 있어?",
+   "read": "엠 쩌 안 페이스북 득 콩?",
+   "focus": "được không"
+  },
+  {
+   "cat": "date",
+   "vi": "Anh nhắn em liền nha.",
+   "ko": "바로 문자할게.",
+   "read": "안 냔 엠 리엔 냐.",
+   "focus": "liền"
+  },
+  {
+   "cat": "date",
+   "vi": "Mai mình cà phê nha?",
+   "ko": "내일 커피할까?",
+   "read": "마이 민 까 페 냐?",
+   "focus": "nha"
+  },
+  {
+   "cat": "date",
+   "vi": "Tối mai em rảnh không?",
+   "ko": "내일 저녁 시간 돼?",
+   "read": "또이 마이 엠 라인 콩?",
+   "focus": "không"
+  },
+  {
+   "cat": "date",
+   "vi": "Anh muốn gặp em nữa.",
+   "ko": "또 보고 싶어.",
+   "read": "안 무온 갑 엠 느어.",
+   "focus": "nữa"
+  },
+  {
+   "cat": "date",
+   "vi": "Mình đi ăn tối được không?",
+   "ko": "저녁 먹을까?",
+   "read": "민 디 안 또이 득 콩?",
+   "focus": "được không"
+  },
+  {
+   "cat": "date",
+   "vi": "Anh đón em lúc mấy giờ?",
+   "ko": "몇 시에 데리러 갈까?",
+   "read": "안 던 엠 룩 머이 여?",
+   "focus": "mấy giờ"
+  },
+  {
+   "cat": "date",
+   "vi": "Cuối tuần đi biển với anh nha.",
+   "ko": "주말에 바다 가자.",
+   "read": "꾸오이 뚜언 디 비엔 버이 안 냐.",
+   "focus": "với"
+  },
+  {
+   "cat": "date",
+   "vi": "Em thích đi đâu, anh chiều.",
+   "ko": "어디 가고 싶어? 맞춰줄게.",
+   "read": "엠 틱 디 더우, 안 찌에우.",
+   "focus": "의문 đâu"
+  },
+  {
+   "cat": "date",
+   "vi": "Anh nhớ em rồi đó.",
+   "ko": "벌써 보고 싶어.",
+   "read": "안 녀 엠 로이 도.",
+   "focus": "rồi·đó"
+  },
+  {
+   "cat": "date",
+   "vi": "Về nhà nhắn anh một tiếng nha.",
+   "ko": "집 가면 문자 한 번 해.",
+   "read": "베 냐 냔 안 못 띠엥 냐.",
+   "focus": "một"
+  },
+  {
+   "cat": "date",
+   "vi": "Anh đưa em về cho an toàn.",
+   "ko": "안전하게 데려다줄게.",
+   "read": "안 드어 엠 베 쩌 안 또안.",
+   "focus": "cho"
+  },
+  {
+   "cat": "date",
+   "vi": "Hôm nay vui ghê, cảm ơn em.",
+   "ko": "오늘 즐거웠어, 고마워.",
+   "read": "홈 나이 부이 게, 깜 언 엠.",
+   "focus": "ghê"
+  },
+  {
+   "cat": "date",
+   "vi": "Lần sau anh mời em ăn nha.",
+   "ko": "다음엔 밥 살게.",
+   "read": "런 사우 안 머이 엠 안 냐.",
+   "focus": "lần sau"
+  },
+  {
+   "cat": "date",
+   "vi": "Em ngủ ngon nha.",
+   "ko": "잘 자.",
+   "read": "엠 응우 응온 냐.",
+   "focus": "nha"
+  },
+  {
+   "cat": "date",
+   "vi": "Mai anh gọi em nha?",
+   "ko": "내일 전화할게.",
+   "read": "마이 안 고이 엠 냐?",
+   "focus": "nha"
+  },
+  {
+   "cat": "date",
+   "vi": "Anh chờ tin em đó.",
+   "ko": "연락 기다릴게.",
+   "read": "안 쩌 띤 엠 도.",
+   "focus": "đó"
+  },
+  {
+   "cat": "date",
+   "vi": "Mình hẹn hò thử nha?",
+   "ko": "우리 사귀어볼까?",
+   "read": "민 헨 호 트 냐?",
+   "focus": "시도 thử"
+  },
+  {
+   "cat": "date",
+   "vi": "Em cho anh cơ hội nha.",
+   "ko": "기회 좀 줘.",
+   "read": "엠 쩌 안 꺼 호이 냐.",
+   "focus": "cho"
+  },
+  {
+   "cat": "date",
+   "vi": "Anh thích em thật lòng.",
+   "ko": "진심으로 좋아해.",
+   "read": "안 틱 엠 텃 롱.",
+   "focus": "thật"
+  },
+  {
+   "cat": "date",
+   "vi": "Về tới nơi nhắn anh nha.",
+   "ko": "도착하면 문자해.",
+   "read": "베 떠이 너이 냔 안 냐.",
+   "focus": "nha"
+  },
+  {
+   "cat": "date",
+   "vi": "Anh không muốn tối nay kết thúc.",
+   "ko": "오늘 밤 끝나기 싫어.",
+   "read": "안 콩 무온 또이 나이 껫 툭.",
+   "focus": "부정 không"
+  },
+  {
+   "cat": "date",
+   "vi": "Mình gặp lại sớm nha.",
+   "ko": "곧 또 보자.",
+   "read": "민 갑 라이 섬 냐.",
+   "focus": "gặp lại"
+  },
+  {
+   "cat": "date",
+   "vi": "Em là người anh muốn tìm hiểu.",
+   "ko": "알아가고 싶은 사람이야.",
+   "read": "엠 라 응어이 안 무온 띰 히에우.",
+   "focus": "là"
+  },
+  {
+   "cat": "date",
+   "vi": "Cho anh số rồi anh đặt bàn.",
+   "ko": "번호 주면 예약할게.",
+   "read": "쩌 안 소 로이 안 닷 반.",
+   "focus": "rồi"
+  },
+  {
+   "cat": "date",
+   "vi": "Tuần sau mình đi xem phim nha.",
+   "ko": "다음 주에 영화 보자.",
+   "read": "뚜언 사우 민 디 셈 핌 냐.",
+   "focus": "nha"
+  },
+  {
+   "cat": "date",
+   "vi": "Anh rảnh cả cuối tuần đó.",
+   "ko": "주말 내내 한가해.",
+   "read": "안 라인 까 꾸오이 뚜언 도.",
+   "focus": "đó"
+  },
+  {
+   "cat": "date",
+   "vi": "Em thích quán nào thì nói anh.",
+   "ko": "좋아하는 데 있으면 말해.",
+   "read": "엠 틱 꽌 나오 티 노이 안.",
+   "focus": "thì"
+  },
+  {
+   "cat": "date",
+   "vi": "Gặp em lần nữa anh vui lắm.",
+   "ko": "또 만나면 정말 좋겠어.",
+   "read": "갑 엠 런 느어 안 부이 람.",
+   "focus": "lắm"
+  },
+  {
+   "cat": "date",
+   "vi": "Anh giữ liên lạc với em nha.",
+   "ko": "계속 연락하자.",
+   "read": "안 으 리엔 락 버이 엠 냐.",
+   "focus": "với"
+  },
+  {
+   "cat": "date",
+   "vi": "Đừng để anh chờ lâu nha.",
+   "ko": "오래 기다리게 하지 마.",
+   "read": "등 데 안 쩌 러우 냐.",
+   "focus": "đừng"
+  },
+  {
+   "cat": "date",
+   "vi": "Em nhắn anh khi nào rảnh nha.",
+   "ko": "시간 될 때 문자해.",
+   "read": "엠 냔 안 키 나오 라인 냐.",
+   "focus": "nha"
+  },
+  {
+   "cat": "date",
+   "vi": "Anh muốn biết thêm về em.",
+   "ko": "너에 대해 더 알고 싶어.",
+   "read": "안 무온 비엣 템 베 엠.",
+   "focus": "thêm"
+  },
+  {
+   "cat": "date",
+   "vi": "Chúc em về nhà bình an.",
+   "ko": "집까지 잘 가.",
+   "read": "쭉 엠 베 냐 빈 안.",
+   "focus": "chúc"
+  },
+  {
+   "cat": "date",
+   "vi": "Mai nhớ dậy sớm, đừng thức khuya nha.",
+   "ko": "내일 일찍 일어나, 밤새지 마.",
+   "read": "마이 녀 여이 섬, 등 특 쿠야 냐.",
+   "focus": "đừng"
+  },
+  {
+   "cat": "date",
+   "vi": "Anh sẽ nhắn em mỗi ngày.",
+   "ko": "매일 문자할게.",
+   "read": "안 세 냔 엠 모이 응아이.",
+   "focus": "미래 sẽ"
+  },
+  {
+   "cat": "date",
+   "vi": "Em cười lần nữa cho anh xem đi.",
+   "ko": "한 번 더 웃어봐.",
+   "read": "엠 끄어이 런 느어 쩌 안 셈 디.",
+   "focus": "đi"
+  },
+  {
+   "cat": "date",
+   "vi": "Hẹn em ngày mai, ngủ ngon nha.",
+   "ko": "내일 봐, 잘 자.",
+   "read": "헨 엠 응아이 마이, 응우 응온 냐.",
+   "focus": "nha"
+  },
+  {
+   "cat": "date",
+   "vi": "Gặp được em là điều tuyệt nhất tối nay.",
+   "ko": "널 만난 게 오늘 밤 최고야.",
+   "read": "갑 득 엠 라 디에우 뚜옛 녓 또이 나이.",
+   "focus": "nhất"
+  }
+ ]
+}
