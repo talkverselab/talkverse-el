@@ -13,7 +13,7 @@ import '../widgets/dream_sky.dart';
 /// 앞=한국어(뜻) → 탭하면 3D 플립 → 뒤=베트남어(정답). 빈도순·난이도순.
 class FlashcardScreen extends StatefulWidget {
   final int initialStage; // 여정에서 장애물 단계로 진입
-  const FlashcardScreen({super.key, this.initialStage = 1});
+  const FlashcardScreen({super.key, this.initialStage = 5});
 
   @override
   State<FlashcardScreen> createState() => _FlashcardScreenState();
@@ -24,19 +24,15 @@ class _FlashcardScreenState extends State<FlashcardScreen>
   late final AnimationController _flip;
   List<Sentence> _all = [];
   List<Sentence> _deck = [];
-  int _stage = 1;
+  int _stage = 5;
   int _idx = 0;
   bool _front = true; // true=한국어 보임
   Timer? _ttsTimer; // 뒤집기 후 1초 지연 발음용
   int _known = 0; // 이번 단계에서 '알아요' 처리한 수
   String _rel = 'peer'; // 선택한 호칭 관계(자기자신·상대방)
 
-  // 1·2단계 = 기능어+종결사 통합 100문장을 빈도순으로 분배(고빈도가 1단계).
+  // 옛 1~4단계(기초·응용)는 2026-11-02 저작권 정리로 삭제 — 자체 작문으로 다시 채우면 여기에 되살린다.
   static const _stages = [
-    (1, '1단계 · 기초'),
-    (2, '2단계 · 기초'),
-    (3, '3단계 · 응용'),
-    (4, '4단계 · 응용'),
     (5, '5단계 · 첫인사'),
     (6, '6단계 · 칭찬'),
     (7, '7단계 · 질문'),

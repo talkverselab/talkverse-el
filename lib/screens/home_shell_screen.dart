@@ -163,10 +163,8 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
                           title: '기초 회화',
                           isBasics: true,
                         ))),
-                _tile('🃏', AppTheme.sky, '표현 암기', 'R1 응용·빈도순 카드',
-                    step: 2,
-                    onTap: () =>
-                        _push(const FlashcardScreen(initialStage: 3))),
+                _tile('🃏', AppTheme.sky, '표현 암기', '첫인사·칭찬·질문·데이트 카드',
+                    step: 2, onTap: () => _push(const FlashcardScreen())),
                 _tile('💘', AppTheme.pink, '플러팅 팩', '클럽·카페·데이트 대화 10개',
                     step: 3,
                     onTap: () => _push(ChatListScreen(
