@@ -1,0 +1,136 @@
+{
+ "id": "r1_market_s1",
+ "region": "R1",
+ "variant": "south",
+ "place": "market",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "막(mắc)! 할 줄 아네?",
+ "emoji": "🧺",
+ "scene": "호찌민 동네 시장 과일가게. 학습자가 남부 말 mắc(비싸다)으로 흥정하자 아주머니가 감탄하는데, 정작 돈이 모자란다",
+ "speakers": {
+  "A": "{name}",
+  "B": "cô(시장 과일가게 아주머니)"
+ },
+ "register": "polite",
+ "twist": 7,
+ "flags": [],
+ "expressions": [
+  "cô ơi",
+  "bao nhiêu",
+  "mắc quá",
+  "bớt",
+  "trời ơi",
+  "nha"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Cô ơi, xoài này bao nhiêu một ký?",
+   "rd": "꼬 어이, 쏘아이 나이 바오 니에우 못 끼?",
+   "ko": "아주머니, 이 망고 1킬로에 얼마예요?",
+   "note": "cô ơi = 아주머니(부를 때). ký = 킬로(남부)",
+   "tags": [
+    "expr:cô ơi",
+    "expr:bao nhiêu"
+   ],
+   "twist": false
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Năm chục ngàn một ký nè con.",
+   "rd": "남 쭉 응안 못 끼 네 꼰.",
+   "ko": "1킬로에 5만 동이야.",
+   "note": "chục = 10, năm chục ngàn = 5만. nè = 남부 말끝. 손윗사람은 젊은이를 con 이라 부름",
+   "tags": [
+    "expr:nè",
+    "num:chục"
+   ],
+   "twist": false
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Trời, mắc quá! Bớt chút đi cô.",
+   "rd": "쩌이, 막 꽈! 벗 쭛 디 꼬.",
+   "ko": "헐, 너무 비싸요! 좀 깎아 주세요.",
+   "note": "mắc = 비싸다(남부, 북부는 đắt). bớt = 깎다",
+   "tags": [
+    "expr:mắc quá",
+    "expr:bớt"
+   ],
+   "twist": false
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Ủa, con biết nói \"mắc\" hả? Giỏi ghê!",
+   "rd": "우어, 꼰 비엣 노이 \"막\" 하? 요이 게!",
+   "ko": "어머, '막'도 할 줄 알아? 대단하네!",
+   "note": "ủa = 어?(남부 놀람). ghê = 엄청(남부)",
+   "tags": [
+    "expr:ủa",
+    "expr:ghê"
+   ],
+   "twist": false
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Dạ, con học ở chợ này đó cô.",
+   "rd": "야, 꼰 헙 어 쩌 나이 도 꼬.",
+   "ko": "네, 이 시장에서 배웠어요.",
+   "note": "자기를 con 이라 낮춤 — 아주머니 앞 호칭",
+   "tags": [
+    "address:con-cô"
+   ],
+   "twist": false
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Vậy cô bớt cho con, bốn chục thôi.",
+   "rd": "버이 꼬 벗 쪼 꼰, 본 쭉 토이.",
+   "ko": "그럼 깎아 줄게, 4만 동만 내.",
+   "note": "thôi = ~만(그만큼만)",
+   "tags": [
+    "expr:vậy",
+    "expr:thôi"
+   ],
+   "twist": false
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Dạ… mà con chỉ có ba chục à cô.",
+   "rd": "야… 마 꼰 찌 꼬 바 쭉 아 꼬.",
+   "ko": "저… 근데 3만 동밖에 없는데요.",
+   "note": "반전: 흥정은 잘했는데 돈이 모자람. chỉ có = ~밖에 없다",
+   "tags": [
+    "twist:의외 사실"
+   ],
+   "twist": true
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Trời ơi! Thôi, lấy đi, mai nhớ quay lại nha.",
+   "rd": "쩌이 어이! 토이, 러이 디, 마이 녀 꽈이 라이 냐.",
+   "ko": "아이고! 됐어, 가져가. 내일 꼭 다시 와.",
+   "note": "trời ơi = 아이고. nhớ = 꼭 ~해(잊지 말고)",
+   "tags": [
+    "expr:trời ơi",
+    "expr:nha"
+   ],
+   "twist": false
+  }
+ ],
+ "review": "2026-11-03 Grok 재작성 1회차(data/review/dialogues/r1_market_s1_grok_rewrite.md): 변경 없음. Gemini 검수 대기"
+}
