@@ -40,6 +40,7 @@ class AppPrefs {
       dialectChosen = true;
     }
     dialectNotifier.value = dialect;
+    lastEpisode.value = p.getString(_lastKey);
   }
 
   static Future<void> setDialect(Dialect d) async {
@@ -48,6 +49,16 @@ class AppPrefs {
     dialectNotifier.value = d;
     final p = await SharedPreferences.getInstance();
     await p.setString(_key, d == Dialect.north ? 'north' : 'south');
+  }
+
+  // 마지막으로 연 편(회화) — 홈 「이어서 읽기」용. 값 = '<저장소키>:<id>'
+  static const _lastKey = 'last_episode';
+  static final ValueNotifier<String?> lastEpisode = ValueNotifier<String?>(null);
+
+  static Future<void> setLastEpisode(String repoKey, int id) async {
+    lastEpisode.value = '$repoKey:$id';
+    final p = await SharedPreferences.getInstance();
+    await p.setString(_lastKey, lastEpisode.value!);
   }
 
   static bool get isSouth => dialect == Dialect.south;

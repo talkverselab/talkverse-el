@@ -341,7 +341,10 @@ class UpdateEntryTile extends StatelessWidget {
       decoration: BoxDecoration(
         border: Border.all(color: cs.primary.withValues(alpha: 0.7), width: 1.3),
       ),
-      child: ListTile(
+      // DreamSky 의 ColoredBox 아래라 ListTile 잉크가 묻히는 디버그 경고 → 투명 Material 로 감싼다
+      child: Material(
+        type: MaterialType.transparency,
+        child: ListTile(
         leading: Icon(Icons.system_update, color: cs.primary),
         title: const Text(
           '앱 업데이트',
@@ -356,6 +359,7 @@ class UpdateEntryTile extends StatelessWidget {
           context,
           MaterialPageRoute(builder: (_) => const UpdateScreen()),
         ),
+      ),
       ),
     );
   }

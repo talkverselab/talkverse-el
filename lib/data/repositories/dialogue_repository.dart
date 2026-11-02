@@ -11,17 +11,30 @@ class DialogueRepository {
   /// R2 챗(데이팅앱 첫접촉, 반전).
   static final DialogueRepository r2 = DialogueRepository._(
     'assets/data/dialogues/vi_r2_dialogues.json',
+    'r2',
+    '챗 대화',
   );
 
   /// R1 기초회화(상황 중심 8줄, 기능어·종결사 학습).
   static final DialogueRepository r1 = DialogueRepository._(
     'assets/data/dialogues/vi_r1_dialogues.json',
+    'r1',
+    '기초 회화',
   );
 
   /// 플러팅(클럽·카페·데이팅앱 첫접촉~데이트, 8줄).
   static final DialogueRepository flirt = DialogueRepository._(
     'assets/data/dialogues/vi_flirt_dialogues.json',
+    'flirt',
+    '플러팅 팩',
   );
+
+  static DialogueRepository? byKey(String key) =>
+      switch (key) { 'r1' => r1, 'r2' => r2, 'flirt' => flirt, _ => null };
+
+  /// 저장소 식별 키(이어서 읽기 저장용)와 표시 이름.
+  final String key;
+  final String label;
 
   /// 하위호환: 기존 호출부(R2)를 위한 별칭.
   static DialogueRepository get instance => r2;
@@ -29,7 +42,7 @@ class DialogueRepository {
   /// 남부판 경로(기본). 북부판은 같은 이름에 `_north` 를 붙인 파일
   /// (예: vi_r1_dialogues_north.json) — 회화 DB 는 방언별로 따로 둔다(2026-11-02 사용자 결정).
   final String _assetPath;
-  DialogueRepository._(this._assetPath);
+  DialogueRepository._(this._assetPath, this.key, this.label);
 
   String get _northPath => _assetPath.replaceFirst('.json', '_north.json');
 

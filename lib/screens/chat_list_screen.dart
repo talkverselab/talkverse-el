@@ -6,7 +6,8 @@ import '../data/models/dialogue.dart';
 import '../data/repositories/dialogue_repository.dart';
 import '../widgets/dialect_toggle.dart';
 import '../widgets/dream_sky.dart';
-import 'chat_screen.dart';
+import '../widgets/today_cut.dart';
+import 'episode_screen.dart';
 
 /// 다이얼로그 목록 — R1(기초회화 상황)·R2(챗 첫접촉) 공용. 탭하면 다이얼로그 시작.
 class ChatListScreen extends StatefulWidget {
@@ -115,8 +116,13 @@ class _ChatListScreenState extends State<ChatListScreen> {
         borderRadius: BorderRadius.circular(AppTheme.rLg),
         child: InkWell(
           borderRadius: BorderRadius.circular(AppTheme.rLg),
-          onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
-              builder: (_) => ChatScreen(dialogue: d))),
+          // 편 화면 = 만화책 읽기형 리더(Grok UX 시안 01) — 전체 화면
+          onTap: () => Navigator.of(context, rootNavigator: true).push(
+              MaterialPageRoute<void>(
+                  builder: (_) => EpisodeScreen(
+                      dialogue: d,
+                      repository: _repo,
+                      emoji: TodayCut.emojiOf(_repo)))),
           child: Padding(
             padding: const EdgeInsets.fromLTRB(16, 14, 14, 14),
             child: Row(

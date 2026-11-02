@@ -73,6 +73,37 @@ class SpeechService {
     await _tts.speak(vi);
   }
 
+  /// 문장을 재생하고 **끝날 때까지** 기다린다(순차 재생용). [rate] 1.0 = 보통.
+  /// mp3 는 onPlayerComplete, 기기 TTS 는 awaitSpeakCompletion 으로 끝을 안다. 20초 넘으면 포기.
+  Future<void> speakAndWait(String vi,
+      {Gender gender = Gender.female, double rate = 1.0}) async {
+    final sl = slug(vi);
+    final region = AppPrefs.regionKey;
+    final g = gender == Gender.male ? 'male' : 'female';
+    final candidates = <String>{
+      'audio/$region/$g/$sl.mp3',
+      'audio/$region/female/$sl.mp3',
+      'audio/north/female/$sl.mp3',
+    };
+    for (final rel in candidates) {
+      if (await _hasAsset('assets/$rel')) {
+        await _player.stop();
+        final done = _player.onPlayerComplete.first.then((_) {}, onError: (_) {});
+        await _player.setPlaybackRate(rate);
+        await _player.play(AssetSource(rel));
+        await done.timeout(const Duration(seconds: 20), onTimeout: () {});
+        return;
+      }
+    }
+    await _initTts();
+    await _tts.stop();
+    await _tts.setSpeechRate(0.45 * rate);
+    await _tts.awaitSpeakCompletion(true);
+    await _tts.speak(vi).timeout(const Duration(seconds: 20), onTimeout: () => 0);
+    await _tts.setSpeechRate(0.45);
+    await _tts.awaitSpeakCompletion(false);
+  }
+
   Future<void> stop() async {
     await _player.stop();
     if (_ttsReady) await _tts.stop();
