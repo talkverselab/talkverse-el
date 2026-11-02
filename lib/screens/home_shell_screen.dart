@@ -4,6 +4,7 @@ import 'update_screen.dart';
 
 import '../core/app_prefs.dart';
 import '../core/theme.dart';
+import '../widgets/account_section.dart';
 import '../widgets/dialect_toggle.dart';
 import '../widgets/dream_sky.dart';
 import '../data/repositories/dialogue_repository.dart';
@@ -412,6 +413,9 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
           child: ListView(
             padding: const EdgeInsets.fromLTRB(20, 4, 20, 24),
             children: [
+              // 계정(Talkverse ID, 선택) · 평생 이용권 · 구매 복원
+              const AccountSection(),
+              const SizedBox(height: 16),
               // 리듬 카드
               Container(
                 padding: const EdgeInsets.all(20),

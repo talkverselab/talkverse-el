@@ -19,7 +19,10 @@ BUILD="$(TZ=Asia/Seoul date +%y%m%d%H%M)"
 for ((i = 1; i <= $#; i++)); do [[ "${!i}" == "--build" ]] && { j=$((i + 1)); BUILD="${!j}"; }; done
 
 if [[ " $* " != *" --no-build "* ]]; then
+  # 서명 없는 아카이브는 entitlements 가 기록되지 않아 export 때 Sign in with Apple 권한이 빠진다(한자 빌드 46~50).
+  # 아카이브 뒤 Runner.app 에 entitlements 를 붙여 ad-hoc 서명해 두면 export(재서명)가 그대로 가져간다(가이드 §7).
   flutter build ipa --release --export-method app-store --no-codesign --build-number="$BUILD"
+  codesign --force --deep -s - --entitlements ios/Runner/Runner.entitlements "$ARCHIVE/Products/Applications/Runner.app" && echo "ad-hoc 서명 + entitlements 적용"
 fi
 [ -d "$ARCHIVE" ] || { echo "아카이브 없음: $ARCHIVE" >&2; exit 1; }
 

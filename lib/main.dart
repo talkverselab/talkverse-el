@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import 'account/account.dart';
+import 'account/purchase.dart';
 import 'core/app_prefs.dart';
 import 'core/theme.dart';
 import 'screens/splash_screen.dart';
@@ -7,6 +9,10 @@ import 'screens/splash_screen.dart';
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await AppPrefs.load();
+  Account.load(); // 저장된 로그인 표시 + 뒤에서 토큰 갱신(기다리지 않음)
+  Purchase.configure({
+    'vi': ('com.talkverse.vietnameseUniverse.lifetime', 'lang_vi'),
+  });
   runApp(const TalkverseApp());
 }
 
