@@ -56,7 +56,7 @@ class AppPrefs {
   static const _lastKey = 'last_episode';
   static final ValueNotifier<String?> lastEpisode = ValueNotifier<String?>(null);
 
-  static Future<void> setLastEpisode(String repoKey, int id) async {
+  static Future<void> setLastEpisode(String repoKey, String id) async {
     lastEpisode.value = '$repoKey:$id';
     final p = await SharedPreferences.getInstance();
     await p.setString(_lastKey, lastEpisode.value!);
@@ -66,7 +66,7 @@ class AppPrefs {
   static const _doneKey = 'done_episodes';
   static final ValueNotifier<Set<String>> doneEpisodes = ValueNotifier<Set<String>>(const {});
 
-  static Future<void> markDone(String repoKey, int id) async {
+  static Future<void> markDone(String repoKey, String id) async {
     final k = '$repoKey:$id';
     if (doneEpisodes.value.contains(k)) return;
     doneEpisodes.value = {...doneEpisodes.value, k};

@@ -189,10 +189,10 @@ Future<List<(DialogueRepository, Dialogue)>> _episodesOf(MapPlace p) async {
   for (final e in p.episodes) {
     final parts = e.split(':');
     final repo = DialogueRepository.byKey(parts[0]);
-    final id = int.tryParse(parts.length > 1 ? parts[1] : '');
-    if (repo == null || id == null) continue;
+    final id = parts.length > 1 ? parts[1] : '';
+    if (repo == null || id.isEmpty) continue;
     final list = await repo.load();
-    final d = list.where((x) => x.id == id).firstOrNull;
+    final d = list.where((x) => x.ref == id).firstOrNull;
     if (d != null) out.add((repo, d));
   }
   return out;
@@ -239,7 +239,7 @@ class _PlacePanel extends StatelessWidget {
                           separatorBuilder: (_, _) => const SizedBox(height: 6),
                           itemBuilder: (context, i) {
                             final (repo, d) = eps[i];
-                            final isDone = done.contains('${repo.key}:${d.id}');
+                            final isDone = done.contains('${repo.key}:${d.ref}');
                             return Material(
                               color: AppTheme.card,
                               borderRadius: BorderRadius.circular(12),

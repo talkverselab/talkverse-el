@@ -12,7 +12,7 @@ import 'episode_play_pane.dart';
 class TodayCut extends StatelessWidget {
   const TodayCut({super.key});
 
-  static String emojiOf(DialogueRepository r) => switch (r.key) { 'r1' => '🗣️', 'flirt' => '💘', _ => '💬' };
+  static String emojiOf(DialogueRepository r) => switch (r.key) { 'r1' => '🗣️', 'flirt' => '💘', 'new' => '🌟', _ => '💬' };
 
   @override
   Widget build(BuildContext context) {
@@ -21,7 +21,7 @@ class TodayCut extends StatelessWidget {
       builder: (context, last, _) {
         final parts = last?.split(':');
         final repo = (parts != null && parts.length == 2 ? DialogueRepository.byKey(parts[0]) : null) ?? DialogueRepository.r1;
-        final id = parts != null && parts.length == 2 ? int.tryParse(parts[1]) : null;
+        final id = parts != null && parts.length == 2 ? parts[1] : null;
         return ValueListenableBuilder<Dialect>(
           valueListenable: AppPrefs.dialectNotifier,
           builder: (context, _, _) => FutureBuilder<List<Dialogue>>(
@@ -29,8 +29,8 @@ class TodayCut extends StatelessWidget {
             builder: (context, snap) {
               final list = snap.data;
               if (list == null || list.isEmpty) return const SizedBox.shrink();
-              final d = list.where((x) => x.id == id).firstOrNull ?? list.first;
-              final resume = id != null && d.id == id;
+              final d = list.where((x) => x.ref == id).firstOrNull ?? list.first;
+              final resume = id != null && d.ref == id;
               return _card(context, repo, d, resume);
             },
           ),

@@ -400,7 +400,7 @@ class SceneCut extends StatelessWidget {
 
   Future<_ArtPick?> _pick() async {
     if (artUrl != null) return _ArtPick(artUrl!, null);
-    final scene = await ArtService.instance.sceneCut('${dialogue.id}', index + 1, large: true);
+    final scene = await ArtService.instance.sceneCut(dialogue.ref, index + 1, large: true);
     if (scene != null) return _ArtPick(scene, null);
     final w = await ArtService.instance.urlInText(line.vi);
     if (w != null) return _ArtPick(w.value, w.key);

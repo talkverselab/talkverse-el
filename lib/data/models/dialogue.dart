@@ -33,7 +33,16 @@ class Dialogue {
   final List<String> targets; // R1 핵심표현(기능어·종결사). R2는 빈 리스트.
   final List<DialogueLine> lines;
 
+  /// 새 회화(2026-11-03~, 공통 원칙 스키마)의 편 id 문자열(예 r1_cafe_s1). 옛 편은 null.
+  final String? key;
+  final String scene;
+
+  /// 편 참조 문자열 — 지도·이어서 읽기·장면 컷 매니페스트가 쓰는 값.
+  String get ref => key ?? '$id';
+
   const Dialogue({
+    this.key,
+    this.scene = '',
     required this.id,
     required this.topic,
     required this.title,
@@ -41,6 +50,30 @@ class Dialogue {
     required this.lines,
     this.targets = const [],
   });
+
+  static const _placeLabel = {
+    'cafe': '길가 카페', 'market': '시장', 'school': '학교', 'office': '회사',
+    'park': '공원', 'home': '집', 'moto': '오토바이 정류장', 'rooftop': '밤거리 루프탑',
+  };
+
+  /// 새 스키마 편(turns[{num,speaker,tl,rd,ko,…}]). [n] = 목록 안 순번(정수 id 대용).
+  factory Dialogue.fromEpisode(Map<String, dynamic> j, int n) {
+    final turns = (j['turns'] as List<dynamic>? ?? const []).cast<Map<String, dynamic>>();
+    final tw = turns.where((t) => t['twist'] == true).firstOrNull;
+    return Dialogue(
+      key: j['id'] as String,
+      scene: j['scene'] as String? ?? '',
+      id: n,
+      topic: _placeLabel[j['place']] ?? (j['place'] as String? ?? ''),
+      title: j['title'] as String? ?? '',
+      twist: tw == null ? '' : (tw['ko'] as String? ?? ''),
+      targets: ((j['expressions'] as List<dynamic>?) ?? const []).map((e) => e.toString()).toList(growable: false),
+      lines: [
+        for (final t in turns)
+          DialogueLine(sp: (t['speaker'] as String? ?? 'A').toUpperCase(), vi: t['tl'] as String? ?? '', ko: t['ko'] as String? ?? '', read: t['rd'] as String? ?? ''),
+      ],
+    );
+  }
 
   factory Dialogue.fromJson(Map<String, dynamic> j) => Dialogue(
         id: (j['id'] as num?)?.toInt() ?? 0,

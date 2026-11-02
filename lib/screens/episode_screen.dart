@@ -25,7 +25,7 @@ class _EpisodeScreenState extends State<EpisodeScreen> {
   void initState() {
     super.initState();
     // 홈 「이어서 읽기」가 듣고 있으므로 빌드가 끝난 뒤에 알린다
-    WidgetsBinding.instance.addPostFrameCallback((_) => AppPrefs.setLastEpisode(widget.repository.key, widget.dialogue.id));
+    WidgetsBinding.instance.addPostFrameCallback((_) => AppPrefs.setLastEpisode(widget.repository.key, widget.dialogue.ref));
   }
 
   @override
@@ -55,7 +55,7 @@ class _EpisodeScreenState extends State<EpisodeScreen> {
             ]),
           ),
           const Divider(height: 1, color: AppTheme.line),
-          Expanded(child: EpisodePlayPane(dialogue: d, emoji: widget.emoji, autoPlay: widget.autoPlay, onDone: () => AppPrefs.markDone(widget.repository.key, d.id))),
+          Expanded(child: EpisodePlayPane(dialogue: d, emoji: widget.emoji, autoPlay: widget.autoPlay, onDone: () => AppPrefs.markDone(widget.repository.key, d.ref))),
         ]),
       ),
     );

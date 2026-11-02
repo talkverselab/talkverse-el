@@ -85,6 +85,9 @@ flutter:
     - assets/data/functionwords/
     - assets/data/sentences/
     - assets/data/dialogues/
+    - assets/data/dialogues/south/
+    - assets/data/dialogues/south/R1/friends/
+    - assets/data/dialogues/south/R1/life/
     - assets/data/wordsets/
     - assets/data/map_places.json
     # 오디오 — 지역/성별 분리. 북부=edge-tts, 남부=vbee. R1=여성, R2 챗=A(anh)남성·B(em)여성.

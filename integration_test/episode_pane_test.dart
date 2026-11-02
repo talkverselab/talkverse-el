@@ -37,6 +37,12 @@ void main() {
     await t.tap(find.text('시장').first);
     await wait(t, 1200);
     await shot(t, '09_home_map_market');
+    // 새 남부 회화(시장 시범편) → 장면 컷(서버 그림)이 리더에 나오는지
+    await t.tap(find.textContaining('할 줄 아네').first);
+    await wait(t, 4000);
+    await shot(t, '09b_new_episode_scene');
+    await t.tap(find.byIcon(Icons.arrow_back_rounded).first);
+    await wait(t, 1200);
     if (find.byType(BottomSheet).evaluate().isNotEmpty) {
       await t.tapAt(const Offset(20, 120)); // 폰: 장소 시트 닫기
       await wait(t, 800);

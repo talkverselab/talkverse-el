@@ -29,8 +29,15 @@ class DialogueRepository {
     '플러팅 팩',
   );
 
+  /// 새 회화(공통 원칙, 2026-11-03~) — `assets/data/dialogues/south/index.json` 이 편 파일 목록. 남부판만 있음.
+  static final DialogueRepository fresh = DialogueRepository._(
+    'assets/data/dialogues/south/index.json',
+    'new',
+    '새 회화',
+  );
+
   static DialogueRepository? byKey(String key) =>
-      switch (key) { 'r1' => r1, 'r2' => r2, 'flirt' => flirt, _ => null };
+      switch (key) { 'r1' => r1, 'r2' => r2, 'flirt' => flirt, 'new' => fresh, _ => null };
 
   /// 저장소 식별 키(이어서 읽기 저장용)와 표시 이름.
   final String key;
@@ -60,7 +67,28 @@ class DialogueRepository {
     return _inflight[d] ??= _load(d);
   }
 
+  Future<List<Dialogue>> _loadIndex(Dialect d) async {
+    // 북부판 목록이 따로 생기면 index_north.json — 없으면 남부판으로 대신
+    String raw;
+    try {
+      raw = await rootBundle.loadString(d == Dialect.north ? _northPath : _assetPath);
+      northMissing = false;
+    } catch (_) {
+      raw = await rootBundle.loadString(_assetPath);
+      northMissing = d == Dialect.north;
+    }
+    final files = ((json.decode(raw) as Map<String, dynamic>)['episodes'] as List<dynamic>).cast<String>();
+    final out = <Dialogue>[];
+    for (var i = 0; i < files.length; i++) {
+      final e = json.decode(await rootBundle.loadString('assets/data/dialogues/south/${files[i]}')) as Map<String, dynamic>;
+      out.add(Dialogue.fromEpisode(e, i + 1));
+    }
+    _cache[d] = out;
+    return out;
+  }
+
   Future<List<Dialogue>> _load(Dialect d) async {
+    if (_assetPath.endsWith('index.json')) return _loadIndex(d);
     String raw;
     if (d == Dialect.north) {
       try {
