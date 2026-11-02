@@ -41,6 +41,7 @@ class AppPrefs {
     }
     dialectNotifier.value = dialect;
     lastEpisode.value = p.getString(_lastKey);
+    doneEpisodes.value = {...?p.getStringList(_doneKey)};
   }
 
   static Future<void> setDialect(Dialect d) async {
@@ -59,6 +60,18 @@ class AppPrefs {
     lastEpisode.value = '$repoKey:$id';
     final p = await SharedPreferences.getInstance();
     await p.setString(_lastKey, lastEpisode.value!);
+  }
+
+  // 끝까지 들은 편 — 지도 핀 위 완주 표시('<저장소키>:<id>')
+  static const _doneKey = 'done_episodes';
+  static final ValueNotifier<Set<String>> doneEpisodes = ValueNotifier<Set<String>>(const {});
+
+  static Future<void> markDone(String repoKey, int id) async {
+    final k = '$repoKey:$id';
+    if (doneEpisodes.value.contains(k)) return;
+    doneEpisodes.value = {...doneEpisodes.value, k};
+    final p = await SharedPreferences.getInstance();
+    await p.setStringList(_doneKey, doneEpisodes.value.toList());
   }
 
   static bool get isSouth => dialect == Dialect.south;

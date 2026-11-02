@@ -33,6 +33,17 @@ void main() {
     await wait(t, 1500);
     await shot(t, '10_home_today_cut');
 
+    // 지도 홈(시안 03): 시장 핀 → 오른쪽 칸에 편 목록
+    await t.tap(find.text('시장').first);
+    await wait(t, 1200);
+    await shot(t, '09_home_map_market');
+    if (find.byType(BottomSheet).evaluate().isNotEmpty) {
+      await t.tapAt(const Offset(20, 120)); // 폰: 장소 시트 닫기
+      await wait(t, 800);
+    }
+
+    await t.scrollUntilVisible(find.text('기초 회화'), 300, scrollable: find.byType(Scrollable).first); // 지도 아래로 밀려남(폰은 화면 밖이라 아직 안 그려짐)
+    await wait(t, 500);
     await t.tap(find.text('기초 회화').first);
     await wait(t, 1200);
     await shot(t, '11_list_south');

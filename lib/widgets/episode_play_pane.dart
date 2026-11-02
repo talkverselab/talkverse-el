@@ -19,7 +19,8 @@ class EpisodePlayPane extends StatefulWidget {
   final Dialogue dialogue;
   final String emoji; // 장면 카드용(목록 종류별)
   final bool autoPlay;
-  const EpisodePlayPane({super.key, required this.dialogue, this.emoji = '💬', this.autoPlay = false});
+  final VoidCallback? onDone; // 끝까지 들었을 때(지도 완주 표시)
+  const EpisodePlayPane({super.key, required this.dialogue, this.emoji = '💬', this.autoPlay = false, this.onDone});
 
   @override
   State<EpisodePlayPane> createState() => _EpisodePlayPaneState();
@@ -71,6 +72,7 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
       if (!mounted || my != _session) return;
       if (_i >= d.lines.length - 1) {
         setState(() => _done = true); // 끝까지 들었다 → 짧은 완주 연출(폭죽 없음)
+        widget.onDone?.call();
         break;
       }
       setState(() => _i++);

@@ -55,7 +55,7 @@ class _EpisodeScreenState extends State<EpisodeScreen> {
             ]),
           ),
           const Divider(height: 1, color: AppTheme.line),
-          Expanded(child: EpisodePlayPane(dialogue: d, emoji: widget.emoji, autoPlay: widget.autoPlay)),
+          Expanded(child: EpisodePlayPane(dialogue: d, emoji: widget.emoji, autoPlay: widget.autoPlay, onDone: () => AppPrefs.markDone(widget.repository.key, d.id))),
         ]),
       ),
     );

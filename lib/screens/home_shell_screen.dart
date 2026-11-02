@@ -6,6 +6,7 @@ import '../core/app_prefs.dart';
 import '../core/theme.dart';
 import '../widgets/account_section.dart';
 import '../widgets/dialect_toggle.dart';
+import '../widgets/home_map.dart';
 import '../widgets/today_cut.dart';
 import '../widgets/dream_sky.dart';
 import '../data/repositories/dialogue_repository.dart';
@@ -152,7 +153,11 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
                   ],
                 ),
               ),
-              // 「오늘의 컷 / 이어서 읽기」(Grok UX 시안 01 홈 맨 위)
+              // 우리 동네 지도(Grok UX 시안 03 길거리 지도형) — 장소 핀 = 주제
+              _sec('우리 동네', '8 places'),
+              const HomeMap(),
+              const SizedBox(height: 14),
+              // 「오늘의 컷 / 이어서 읽기」(Grok UX 시안 01)
               const TodayCut(),
               const SizedBox(height: 14),
               _hero(),
