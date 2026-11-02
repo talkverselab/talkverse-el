@@ -5,6 +5,7 @@ import '../core/platform.dart';
 import '../core/speech_service.dart';
 import '../core/theme.dart';
 import '../data/models/dialogue.dart';
+import '../services/art_service.dart';
 import 'tone_text.dart';
 
 /// 편 화면 = 「모든 문장 듣기」 리더 — Grok UX 시안 01 「만화책 읽기형」 베트남어판(사용자 확정 2026-11-02,
@@ -384,8 +385,8 @@ class _ControlBar extends StatelessWidget {
   }
 }
 
-/// 장면 컷: 장면 그림(아직 없음 → 장면 카드). 둥근 틀, 컷 전환 400ms 페이드, 말풍선(현재 대사) 오버레이.
-/// 장면 그림이 들어오면 [artUrl] 에 URL 을 주면 된다(A·B 대화 한 쌍당 1컷, 글자·말풍선 없는 점토 톤).
+/// 장면 컷: ① 장면 그림(uk `/art/vi/scene`, A·B 한 쌍당 1컷 — 아직 없음) → ② 이 줄 단어의 그림(공용 그림 DB) → ③ 장면 카드.
+/// 둥근 틀, 컷 전환 400ms 페이드, 말풍선(현재 대사) 오버레이.
 class SceneCut extends StatelessWidget {
   final Dialogue dialogue;
   final DialogueLine line;
@@ -395,34 +396,65 @@ class SceneCut extends StatelessWidget {
   final String? artUrl;
   const SceneCut({super.key, required this.dialogue, required this.line, required this.index, this.emoji = '💬', this.bubble = false, this.artUrl});
 
+  Future<_ArtPick?> _pick() async {
+    if (artUrl != null) return _ArtPick(artUrl!, null);
+    final scene = await ArtService.instance.sceneCut('${dialogue.id}', index + 1, large: true);
+    if (scene != null) return _ArtPick(scene, null);
+    final w = await ArtService.instance.urlInText(line.vi);
+    if (w != null) return _ArtPick(w.value, w.key);
+    return null;
+  }
+
   @override
   Widget build(BuildContext context) {
     final me = line.isA;
-    final url = artUrl;
-    return LayoutBuilder(
-      builder: (context, c) => AnimatedSwitcher(
-        duration: const Duration(milliseconds: 400),
-        child: Container(
-          key: ValueKey('$index:$url'),
-          clipBehavior: Clip.antiAlias,
-          decoration: BoxDecoration(color: AppTheme.card, border: Border.all(color: AppTheme.line), borderRadius: BorderRadius.circular(18)),
-          child: Stack(fit: StackFit.expand, children: [
-            if (url == null)
-              _SceneCard(dialogue: dialogue, line: line, index: index, emoji: emoji)
-            else
-              Image.network(url, fit: BoxFit.cover, errorBuilder: (_, _, _) => _SceneCard(dialogue: dialogue, line: line, index: index, emoji: emoji)),
-            if (bubble)
-              Positioned(
-                top: 12,
-                left: me ? null : 12,
-                right: me ? 12 : null,
-                child: _SpeechBubble(text: line.vi, right: me, maxWidth: c.maxWidth * 0.72, small: c.maxHeight < 220),
-              ),
-          ]),
-        ),
-      ),
+    return FutureBuilder<_ArtPick?>(
+      key: ValueKey('${dialogue.id}:$index'),
+      future: _pick(),
+      builder: (context, snap) {
+        final p = snap.data;
+        return LayoutBuilder(
+          builder: (context, c) => AnimatedSwitcher(
+            duration: const Duration(milliseconds: 400),
+            child: Container(
+              key: ValueKey('$index:${p?.url}'),
+              clipBehavior: Clip.antiAlias,
+              decoration: BoxDecoration(color: AppTheme.card, border: Border.all(color: AppTheme.line), borderRadius: BorderRadius.circular(18)),
+              child: Stack(fit: StackFit.expand, children: [
+                if (p == null)
+                  _SceneCard(dialogue: dialogue, line: line, index: index, emoji: emoji)
+                else
+                  Image.network(p.url, fit: p.word == null ? BoxFit.cover : BoxFit.contain, errorBuilder: (_, _, _) => _SceneCard(dialogue: dialogue, line: line, index: index, emoji: emoji)),
+                if (p?.word != null)
+                  Positioned(
+                    left: 10,
+                    bottom: 8,
+                    child: Container(
+                      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+                      decoration: BoxDecoration(color: AppTheme.paper.withValues(alpha: 0.92), borderRadius: BorderRadius.circular(12), border: Border.all(color: AppTheme.line)),
+                      child: Text(p!.word!, style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: AppTheme.ink)),
+                    ),
+                  ),
+                if (bubble)
+                  Positioned(
+                    top: 12,
+                    left: me ? null : 12,
+                    right: me ? 12 : null,
+                    child: _SpeechBubble(text: line.vi, right: me, maxWidth: c.maxWidth * 0.72, small: c.maxHeight < 220),
+                  ),
+              ]),
+            ),
+          ),
+        );
+      },
     );
   }
+}
+
+class _ArtPick {
+  final String url;
+  final String? word;
+  const _ArtPick(this.url, this.word);
 }
 
 class _SpeechBubble extends StatelessWidget {

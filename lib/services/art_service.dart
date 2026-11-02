@@ -1,0 +1,145 @@
+import 'dart:async';
+import 'dart:convert';
+
+import 'package:flutter/foundation.dart' show debugPrint;
+import 'package:http/http.dart' as http;
+import 'package:shared_preferences/shared_preferences.dart';
+
+/// 단어 그림 — talkverse.uk 공용 그림 저장소(2026-11-02 개통, 일본어앱 `art_service.dart` 와 같은 구조).
+///
+/// - 목록 `GET https://auth.talkverse.uk/art/vi/manifest` (`?level=R1..R4`)
+///   → `{base, items:[{id, rank, level, word, reading, ko, en, pos, concept, jp, key_1024, key_512}]}`
+/// - 그림 = `base + key`(512·1024 webp). 개념(en)이 겹치는 단어는 일본어 그림을 공유하고, 베트남 전용(음식·인물·장소)은 uk 세션이 새로 그려 같은 매니페스트에 추가.
+/// - 회화 장면 컷(아직 없음): `GET …/art/vi/scene/manifest?episode=<편id>` → items[{episode, cut, key_1168, key_584}] — 들어오면 [sceneCut] 이 그대로 쓴다.
+/// 매니페스트는 하루 캐시. 실패해도 화면은 그림 없이 멀쩡해야 한다.
+class ArtService {
+  ArtService._();
+  static final ArtService instance = ArtService._();
+
+  static const manifestUrl = 'https://auth.talkverse.uk/art/vi/manifest';
+  static const sceneManifestUrl = 'https://auth.talkverse.uk/art/vi/scene/manifest';
+  static const _prefKey = 'art_manifest_vi_v1';
+  static const _prefAt = 'art_manifest_vi_at';
+  static const _ttl = Duration(hours: 24);
+
+  String _base = '';
+  final Map<String, String> _byWord = {}; // word(소문자) → key_512
+  final Map<String, int> _rankByWord = {};
+  Future<void>? _loading;
+  final Map<String, Map<int, String>> _scene = {}; // 편id → {컷 → URL}
+  final Map<String, Future<void>> _sceneLoading = {};
+
+  bool get isLoaded => _byWord.isNotEmpty;
+
+  String _url(String key) => _base.endsWith('/') ? '$_base$key' : '$_base/$key';
+
+  /// 단어(표제어)의 512px 그림 주소. 없으면 null.
+  Future<String?> urlFor(String word) async {
+    await _ensure();
+    final key = _byWord[word.toLowerCase()];
+    return key == null || _base.isEmpty ? null : _url(key);
+  }
+
+  /// 문장 안의 단어(띄어쓰기 단위, 구두점 제거) 중 그림이 있는 것 — 빈도 순위가 낮은(= 더 구체적인) 단어를 고른다.
+  /// 예: "Cho em cà phê sữa đá nha" → cà phê(음식 그림이 들어오면) 또는 em.
+  Future<MapEntry<String, String>?> urlInText(String text) async {
+    await _ensure();
+    if (_base.isEmpty || text.isEmpty) return null;
+    final toks = text.toLowerCase().split(RegExp(r'[\s,.!?…:;"()]+')).where((t) => t.isNotEmpty).toList();
+    String? best;
+    int bestRank = -1;
+    // 2단어 복합어(cà phê, Việt Nam…) 먼저
+    for (var i = 0; i + 1 < toks.length; i++) {
+      final w = '${toks[i]} ${toks[i + 1]}';
+      if (_byWord.containsKey(w)) return MapEntry(w, _url(_byWord[w]!));
+    }
+    for (final t in toks) {
+      final key = _byWord[t];
+      if (key == null) continue;
+      final r = _rankByWord[t] ?? 0;
+      if (r > bestRank) {
+        bestRank = r;
+        best = t;
+      }
+    }
+    return best == null ? null : MapEntry(best, _url(_byWord[best]!));
+  }
+
+  /// 편의 장면 컷(턴 번호 1부터 → 컷 (num+1)~/2). 아직 vi 장면 컷이 없으면 null.
+  Future<String?> sceneCut(String episodeId, int turnNum, {bool large = false}) async {
+    final cuts = await _sceneCuts(episodeId, large: large);
+    if (cuts.isEmpty) return null;
+    return cuts[(turnNum + 1) ~/ 2] ?? cuts[cuts.keys.last];
+  }
+
+  Future<Map<int, String>> _sceneCuts(String episodeId, {bool large = false}) async {
+    final k = '$episodeId:${large ? 'L' : 'S'}';
+    if (_scene.containsKey(k)) return _scene[k]!;
+    await (_sceneLoading[k] ??= () async {
+      final out = <int, String>{};
+      try {
+        final r = await http.get(Uri.parse('$sceneManifestUrl?episode=$episodeId')).timeout(const Duration(seconds: 6));
+        if (r.statusCode == 200) {
+          final j = jsonDecode(r.body) as Map<String, dynamic>;
+          final base = (j['base'] as String?) ?? _base;
+          for (final it in (j['items'] as List? ?? const [])) {
+            final m = it as Map<String, dynamic>;
+            final key = (large ? m['key_1168'] : m['key_584']) as String?;
+            final cut = (m['cut'] as num?)?.toInt();
+            if (key != null && cut != null) out[cut] = base.endsWith('/') ? '$base$key' : '$base/$key';
+          }
+        }
+      } catch (e) {
+        debugPrint('art scene $episodeId: $e');
+      }
+      _scene[k] = out;
+    }());
+    return _scene[k] ?? const {};
+  }
+
+  Future<void> _ensure() => _loading ??= _load();
+
+  Future<void> _load() async {
+    SharedPreferences? p;
+    try {
+      p = await SharedPreferences.getInstance();
+      final at = p.getInt(_prefAt) ?? 0;
+      final cached = p.getString(_prefKey);
+      if (cached != null && DateTime.now().millisecondsSinceEpoch - at < _ttl.inMilliseconds) {
+        _apply(jsonDecode(cached) as Map<String, dynamic>);
+        return;
+      }
+    } catch (_) {}
+    try {
+      final r = await http.get(Uri.parse(manifestUrl)).timeout(const Duration(seconds: 8));
+      if (r.statusCode == 200) {
+        final j = jsonDecode(r.body) as Map<String, dynamic>;
+        _apply(j);
+        await p?.setString(_prefKey, r.body);
+        await p?.setInt(_prefAt, DateTime.now().millisecondsSinceEpoch);
+        return;
+      }
+    } catch (e) {
+      debugPrint('art manifest: $e');
+    }
+    // 네트워크 실패 → 오래된 캐시라도 쓴다
+    try {
+      final cached = p?.getString(_prefKey);
+      if (cached != null) _apply(jsonDecode(cached) as Map<String, dynamic>);
+    } catch (_) {}
+  }
+
+  void _apply(Map<String, dynamic> j) {
+    _base = (j['base'] as String?) ?? '';
+    _byWord.clear();
+    _rankByWord.clear();
+    for (final it in (j['items'] as List? ?? const [])) {
+      final m = it as Map<String, dynamic>;
+      final w = (m['word'] as String?)?.toLowerCase();
+      final key = m['key_512'] as String?;
+      if (w == null || key == null) continue;
+      _byWord[w] = key;
+      _rankByWord[w] = (m['rank'] as num?)?.toInt() ?? 0;
+    }
+  }
+}
