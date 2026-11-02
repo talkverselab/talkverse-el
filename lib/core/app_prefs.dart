@@ -9,6 +9,10 @@ class AppPrefs {
   AppPrefs._();
 
   static Dialect dialect = Dialect.south; // 기본 남부
+
+  /// 방언 변경 알림 — 화면 위 [DialectToggle] 로 언제든 바꾸면 듣고 있는 화면이 다시 그린다.
+  static final ValueNotifier<Dialect> dialectNotifier =
+      ValueNotifier<Dialect>(Dialect.south);
   static bool dialectChosen = false;
 
   static const _key = 'dialect';
@@ -35,11 +39,13 @@ class AppPrefs {
       dialect = Dialect.south;
       dialectChosen = true;
     }
+    dialectNotifier.value = dialect;
   }
 
   static Future<void> setDialect(Dialect d) async {
     dialect = d;
     dialectChosen = true;
+    dialectNotifier.value = d;
     final p = await SharedPreferences.getInstance();
     await p.setString(_key, d == Dialect.north ? 'north' : 'south');
   }

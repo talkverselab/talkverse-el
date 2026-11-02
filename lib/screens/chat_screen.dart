@@ -5,6 +5,7 @@ import '../core/app_prefs.dart';
 import '../core/speech_service.dart';
 import '../core/theme.dart';
 import '../data/models/dialogue.dart';
+import '../widgets/dialect_toggle.dart';
 import '../widgets/dream_sky.dart';
 import 'dialogue_flashcard_screen.dart';
 
@@ -153,6 +154,8 @@ class _ChatScreenState extends State<ChatScreen> {
           const Spacer(),
           const Text('말풍선 톡 = 발음',
               style: TextStyle(color: AppTheme.muted, fontSize: 11)),
+          const SizedBox(width: 8),
+          const DialectToggle(),
         ],
       ),
     );

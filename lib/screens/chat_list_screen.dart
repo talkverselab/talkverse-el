@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
 
+import '../core/app_prefs.dart';
 import '../core/theme.dart';
 import '../data/models/dialogue.dart';
 import '../data/repositories/dialogue_repository.dart';
+import '../widgets/dialect_toggle.dart';
 import '../widgets/dream_sky.dart';
 import 'chat_screen.dart';
 
@@ -24,12 +26,32 @@ class ChatListScreen extends StatefulWidget {
 
 class _ChatListScreenState extends State<ChatListScreen> {
   List<Dialogue> _all = [];
+  bool _northMissing = false;
+
+  DialogueRepository get _repo => widget.repository ?? DialogueRepository.r2;
 
   @override
   void initState() {
     super.initState();
-    (widget.repository ?? DialogueRepository.r2).load().then((v) {
-      if (mounted) setState(() => _all = v);
+    AppPrefs.dialectNotifier.addListener(_reload);
+    _reload();
+  }
+
+  @override
+  void dispose() {
+    AppPrefs.dialectNotifier.removeListener(_reload);
+    super.dispose();
+  }
+
+  /// 방언을 바꾸면 그 방언의 회화 DB 를 다시 읽는다.
+  void _reload() {
+    _repo.load().then((v) {
+      if (mounted) {
+        setState(() {
+          _all = v;
+          _northMissing = !AppPrefs.isSouth && _repo.northMissing;
+        });
+      }
     });
   }
 
@@ -42,6 +64,12 @@ class _ChatListScreenState extends State<ChatListScreen> {
             child: Column(
               children: [
                 _bar(),
+                if (_northMissing)
+                  const Padding(
+                    padding: EdgeInsets.fromLTRB(20, 0, 20, 6),
+                    child: Text('북부판 회화는 준비 중이에요 — 지금은 남부판을 보여 드려요.',
+                        style: TextStyle(color: AppTheme.muted, fontSize: 12)),
+                  ),
                 Expanded(
                   child: _all.isEmpty
                       ? const Center(
@@ -74,6 +102,8 @@ class _ChatListScreenState extends State<ChatListScreen> {
                   fontSize: 18,
                   fontWeight: FontWeight.w800,
                   letterSpacing: -0.4)),
+          const Spacer(),
+          const DialectToggle(),
         ]),
       );
 

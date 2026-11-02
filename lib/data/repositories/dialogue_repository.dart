@@ -2,45 +2,69 @@ import 'dart:convert';
 
 import 'package:flutter/services.dart' show rootBundle;
 
+import '../../core/app_prefs.dart';
 import '../models/dialogue.dart';
 
 /// 8줄 다이얼로그 JSON을 에셋에서 한 번 로드해 캐싱.
 /// R1(기초회화 상황 다이얼로그)·R2(챗 첫접촉)를 각각의 인스턴스로 제공.
 class DialogueRepository {
   /// R2 챗(데이팅앱 첫접촉, 반전).
-  static final DialogueRepository r2 =
-      DialogueRepository._('assets/data/dialogues/vi_r2_dialogues.json');
+  static final DialogueRepository r2 = DialogueRepository._(
+    'assets/data/dialogues/vi_r2_dialogues.json',
+  );
 
   /// R1 기초회화(상황 중심 8줄, 기능어·종결사 학습).
-  static final DialogueRepository r1 =
-      DialogueRepository._('assets/data/dialogues/vi_r1_dialogues.json');
+  static final DialogueRepository r1 = DialogueRepository._(
+    'assets/data/dialogues/vi_r1_dialogues.json',
+  );
 
   /// 플러팅(클럽·카페·데이팅앱 첫접촉~데이트, 8줄).
-  static final DialogueRepository flirt =
-      DialogueRepository._('assets/data/dialogues/vi_flirt_dialogues.json');
+  static final DialogueRepository flirt = DialogueRepository._(
+    'assets/data/dialogues/vi_flirt_dialogues.json',
+  );
 
   /// 하위호환: 기존 호출부(R2)를 위한 별칭.
   static DialogueRepository get instance => r2;
 
+  /// 남부판 경로(기본). 북부판은 같은 이름에 `_north` 를 붙인 파일
+  /// (예: vi_r1_dialogues_north.json) — 회화 DB 는 방언별로 따로 둔다(2026-11-02 사용자 결정).
   final String _assetPath;
   DialogueRepository._(this._assetPath);
 
-  List<Dialogue>? _cache;
-  Future<List<Dialogue>>? _inflight;
+  String get _northPath => _assetPath.replaceFirst('.json', '_north.json');
 
+  final Map<Dialect, List<Dialogue>> _cache = {};
+  final Map<Dialect, Future<List<Dialogue>>> _inflight = {};
+
+  /// 북부판 파일이 없어서 남부판을 대신 보여 주는 중이면 true (북부 선택 시에만 의미 있음).
+  bool northMissing = false;
+
+  /// 지금 고른 방언([AppPrefs.dialect])의 회화를 읽는다. 북부판이 없으면 남부판으로 대신한다.
   Future<List<Dialogue>> load() {
-    final cached = _cache;
+    final d = AppPrefs.dialect;
+    final cached = _cache[d];
     if (cached != null) return Future.value(cached);
-    return _inflight ??= _load();
+    return _inflight[d] ??= _load(d);
   }
 
-  Future<List<Dialogue>> _load() async {
-    final raw = await rootBundle.loadString(_assetPath);
+  Future<List<Dialogue>> _load(Dialect d) async {
+    String raw;
+    if (d == Dialect.north) {
+      try {
+        raw = await rootBundle.loadString(_northPath);
+        northMissing = false;
+      } catch (_) {
+        raw = await rootBundle.loadString(_assetPath);
+        northMissing = true;
+      }
+    } else {
+      raw = await rootBundle.loadString(_assetPath);
+    }
     final map = json.decode(raw) as Map<String, dynamic>;
     final list = ((map['dialogues'] as List<dynamic>?) ?? const [])
         .map((e) => Dialogue.fromJson(e as Map<String, dynamic>))
         .toList(growable: false);
-    _cache = list;
+    _cache[d] = list;
     return list;
   }
 }

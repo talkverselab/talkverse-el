@@ -6,6 +6,7 @@ import '../core/app_prefs.dart';
 import '../core/speech_service.dart';
 import '../core/theme.dart';
 import '../data/models/dialogue.dart';
+import '../widgets/dialect_toggle.dart';
 import '../widgets/dream_sky.dart';
 
 /// 다이얼로그 1개를 플래시카드로 연습.
@@ -109,14 +110,19 @@ class _DialogueFlashcardScreenState extends State<DialogueFlashcardScreen>
             onPressed: () => Navigator.of(context).maybePop(),
             icon: const Icon(Icons.close_rounded, color: AppTheme.ink),
           ),
-          const Spacer(),
-          Text('말하기 연습 · ${widget.dialogue.title}',
-              style: const TextStyle(
-                  color: AppTheme.ink,
-                  fontSize: 16,
-                  fontWeight: FontWeight.w800,
-                  letterSpacing: -0.4)),
-          const Spacer(),
+          Expanded(
+            child: Text('말하기 연습 · ${widget.dialogue.title}',
+                textAlign: TextAlign.center,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: const TextStyle(
+                    color: AppTheme.ink,
+                    fontSize: 16,
+                    fontWeight: FontWeight.w800,
+                    letterSpacing: -0.4)),
+          ),
+          const DialectToggle(),
+          const SizedBox(width: 6),
           ValueListenableBuilder<bool>(
             valueListenable: AppPrefs.showRead,
             builder: (context, on, _) => GestureDetector(

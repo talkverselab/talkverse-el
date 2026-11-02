@@ -8,6 +8,7 @@ import '../core/speech_service.dart';
 import '../core/theme.dart';
 import '../data/models/scene_card.dart';
 import '../data/repositories/scene_card_repository.dart';
+import '../widgets/dialect_toggle.dart';
 import '../widgets/dream_sky.dart';
 
 /// 카페·펍·클럽 회화 플래시카드 — 자주 쓰는 200문장.
@@ -203,6 +204,8 @@ class _SceneFlashcardScreenState extends State<SceneFlashcardScreen>
               Text('${_idx + 1} / ${_deck.length}',
                   style: const TextStyle(color: AppTheme.muted, fontSize: 13)),
               const Spacer(),
+              const DialectToggle(),
+              const SizedBox(width: 6),
               _readToggle(),
             ],
           ),

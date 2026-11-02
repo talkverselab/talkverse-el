@@ -4,6 +4,7 @@ import 'update_screen.dart';
 
 import '../core/app_prefs.dart';
 import '../core/theme.dart';
+import '../widgets/dialect_toggle.dart';
 import '../widgets/dream_sky.dart';
 import '../data/repositories/dialogue_repository.dart';
 import 'alphabet_screen.dart';
@@ -29,6 +30,22 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
   void _push(Widget screen) {
     Navigator.of(context)
         .push(MaterialPageRoute<void>(builder: (_) => screen));
+  }
+
+  @override
+  void initState() {
+    super.initState();
+    AppPrefs.dialectNotifier.addListener(_onDialect);
+  }
+
+  @override
+  void dispose() {
+    AppPrefs.dialectNotifier.removeListener(_onDialect);
+    super.dispose();
+  }
+
+  void _onDialect() {
+    if (mounted) setState(() {});
   }
 
   Future<void> _reselectDialect() async {
@@ -74,28 +91,8 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
                   fontWeight: FontWeight.w700,
                   letterSpacing: -0.8)),
           const Spacer(),
-          trailing ?? _dialectChip(),
+          trailing ?? const DialectToggle(),
         ],
-      ),
-    );
-  }
-
-  /// 방언 칩 (en domain-chip) — 탭하면 남부/북부 재선택.
-  Widget _dialectChip() {
-    return GestureDetector(
-      onTap: _reselectDialect,
-      child: Container(
-        padding: const EdgeInsets.symmetric(horizontal: 11, vertical: 6),
-        decoration: BoxDecoration(
-          color: AppTheme.paper,
-          borderRadius: BorderRadius.circular(999),
-          border: Border.all(color: AppTheme.line),
-        ),
-        child: Text('🌏 ${AppPrefs.label}',
-            style: const TextStyle(
-                color: AppTheme.ink2,
-                fontSize: 11,
-                fontWeight: FontWeight.w600)),
       ),
     );
   }

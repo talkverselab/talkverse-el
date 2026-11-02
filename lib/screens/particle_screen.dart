@@ -4,6 +4,7 @@ import '../core/app_prefs.dart';
 import '../core/theme.dart';
 import '../data/models/particle.dart';
 import '../data/repositories/particle_repository.dart';
+import '../widgets/dialect_toggle.dart';
 import '../widgets/dream_sky.dart';
 import '../widgets/speak_button.dart';
 
@@ -17,7 +18,9 @@ class ParticleScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: SizedBox.expand(
+      body: ValueListenableBuilder<Dialect>(
+        valueListenable: AppPrefs.dialectNotifier,
+        builder: (context, _, _) => SizedBox.expand(
         child: DreamSky(
           child: SafeArea(
             child: Column(
@@ -52,6 +55,7 @@ class ParticleScreen extends StatelessWidget {
           ),
         ),
       ),
+      ),
     );
   }
 
@@ -72,7 +76,7 @@ class ParticleScreen extends StatelessWidget {
                   fontWeight: FontWeight.w800,
                   letterSpacing: -0.4)),
           const Spacer(),
-          const SizedBox(width: 48),
+          const DialectToggle(),
         ],
       ),
     );
