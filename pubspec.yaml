@@ -55,18 +55,21 @@ flutter_launcher_icons:
 flutter:
   uses-material-design: true
 
-  # en 프로토타입 타이포 이식: Raleway(제목·본문) + Source Code Pro(모노 강조).
-  # latin 서브셋 — 한국어/베트남어 글리프는 시스템 폴백(Noto)이 처리.
+  # 본문·제목 = Be Vietnam Pro(베트남어 전용 설계 — 성조 2단 쌓임·đ ơ ư 또렷, OFL; 사용자 결정 2026-11-02 "좋은거 하나로").
+  # 옛 Raleway 는 latin 서브셋이라 ạ ậ ề 같은 성조 글자가 없어 시스템 폰트와 섞여 보였다.
+  # 한국어 글리프는 시스템 폴백(Noto)이 처리. 모노 강조 = Source Code Pro.
   fonts:
-    - family: Raleway
+    - family: BeVietnamPro
       fonts:
-        - asset: assets/fonts/Raleway-Regular.ttf
+        - asset: assets/fonts/BeVietnamPro-Regular.ttf
           weight: 400
-        - asset: assets/fonts/Raleway-Medium.ttf
+        - asset: assets/fonts/BeVietnamPro-Medium.ttf
           weight: 500
-        - asset: assets/fonts/Raleway-Bold.ttf
+        - asset: assets/fonts/BeVietnamPro-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/BeVietnamPro-Bold.ttf
           weight: 700
-        - asset: assets/fonts/Raleway-ExtraBold.ttf
+        - asset: assets/fonts/BeVietnamPro-ExtraBold.ttf
           weight: 800
     - family: SourceCodePro
       fonts:

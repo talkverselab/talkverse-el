@@ -39,8 +39,8 @@ class AppTheme {
   static const rLg = 14.0;
   static const rXl = 18.0;
 
-  /// 제목·본문 = Raleway(en 프로토타입). 한국어/베트남어는 폴백(Noto)이 처리.
-  static const fontFamily = 'Raleway';
+  /// 제목·본문 = Be Vietnam Pro(베트남어 전용 설계, 2026-11-02). 한국어는 폴백(Noto)이 처리.
+  static const fontFamily = 'BeVietnamPro';
 
   /// 모노 강조(키커·카운트·칩) = Source Code Pro.
   static const mono = 'SourceCodePro';
