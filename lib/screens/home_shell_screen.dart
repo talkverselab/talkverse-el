@@ -125,7 +125,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
   Widget _home() {
     return Column(
       children: [
-        _topBar('베트남어유니버스'),
+        _topBar('베트남어 유니버스'),
         Expanded(
           child: ListView(
             padding: const EdgeInsets.fromLTRB(20, 4, 20, 24),

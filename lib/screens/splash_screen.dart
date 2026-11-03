@@ -61,7 +61,7 @@ class _SplashScreenState extends State<SplashScreen>
                       color: AppTheme.ink, shape: BoxShape.circle),
                 ),
                 const SizedBox(width: 9),
-                const Text('베트남어유니버스',
+                const Text('베트남어 유니버스',
                     style: TextStyle(
                         color: AppTheme.ink,
                         fontSize: 30,

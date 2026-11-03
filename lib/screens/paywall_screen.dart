@@ -45,7 +45,7 @@ class PaywallScreen extends StatelessWidget {
                 child: Column(
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
-                      const Text('베트남어유니버스',
+                      const Text('베트남어 유니버스',
                           style: TextStyle(
                               fontSize: 13,
                               fontWeight: FontWeight.w800,
@@ -80,7 +80,7 @@ class PaywallScreen extends StatelessWidget {
                             ]),
                       ),
                       const SizedBox(height: 16),
-                      _row('베트남어유니버스의 모든 과정'),
+                      _row('베트남어 유니버스의 모든 과정'),
                       _row('앞으로 추가되는 과정도 추가 결제 없이'),
                       _row('남부·북부 회화와 음성 모두'),
                       const SizedBox(height: 14),

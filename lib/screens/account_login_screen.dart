@@ -80,7 +80,7 @@ class _AccountLoginScreenState extends State<AccountLoginScreen> {
                       textAlign: TextAlign.center, style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w800)),
                   const SizedBox(height: 10),
                   Text(
-                    '로그인은 선택입니다. 계정 하나로 베트남어유니버스와 다른 Talkverse 언어 앱, talkverse.uk 를 함께 씁니다.',
+                    '로그인은 선택입니다. 계정 하나로 베트남어 유니버스와 다른 Talkverse 언어 앱, talkverse.uk 를 함께 씁니다.',
                     textAlign: TextAlign.center,
                     style: const TextStyle(fontSize: 14, color: AppTheme.muted, height: 1.5),
                   ),

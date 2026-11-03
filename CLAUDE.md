@@ -85,7 +85,8 @@ adb -s R3CY20HDN2K install --user 0 -r <apk>
 
 ## 5. Zealot (무선 설치, https://apps.talkverse.uk)
 
-- **Zealot 앱이름: 베트남어유니버스** (앱 표시 이름 그대로. 2026-10-11 정함 — 이 리포에는 그전에 올린 기록이 없다. 바꾸면 Zealot 에 다른 앱이 새로 생긴다.)
+- **Zealot 앱이름: 베트남어유니버스** (2026-10-11 정함 — 바꾸면 Zealot 에 다른 앱이 새로 생기므로 그대로 둔다.)
+- **폰에 보이는 앱 이름**(2026-11-03 사용자 지시 "한국에서는 베트남어 유니버스"): 한국어 기기 = 「베트남어 유니버스」, 그 외 = 「Vietnamese Universe」. 안드로이드 `res/values(-ko)/strings.xml` `app_name`, iOS `ios/Runner/{ko,en}.lproj/InfoPlist.strings` `CFBundleDisplayName`.
 - 올리기: `bash tools/zealot_push.sh ["변경 내용 한 줄"]` — 가장 최근 release APK(`build/app/outputs/flutter-apk/`)를 올린다.
   빌드는 하지 않고, 변경 내용을 안 주면 최근 커밋 제목을 쓴다. 서명 SHA-1 이 §1 값과 다르면 올리지 않는다.
 - **덮어 설치 조건 상태(2026-10-11 확인)**: 서명 = `android/key.properties` → `android/app/signing-key.jks`, SHA-1 `9C:C4:…:47:6B` 로 §1 과 일치(정상).
