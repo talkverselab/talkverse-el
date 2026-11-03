@@ -45,9 +45,9 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Dạ, con ăn rồi bà. No lắm.",
-   "rd": "야, 꼰 안 로이 바. 노 람.",
-   "ko": "네, 먹었어요 할머니. 배불러요.",
+   "tl": "Dạ, con ăn rồi bà. Con no lắm luôn á.",
+   "rd": "야, 꼰 안 로이 바. 꼰 노 람 루온 아.",
+   "ko": "네, 먹었어요 할머니. 진짜 배불러요.",
    "note": "no = 배부르다",
    "tags": [
     "expr:rồi",
@@ -73,7 +73,7 @@
    "speaker": "A",
    "tl": "Dạ… con no thiệt mà bà.",
    "rd": "야… 꼰 노 티엣 마 바.",
-   "ko": "저… 진짜 배부른데요.",
+   "ko": "에이… 진짜 배부른데요, 할머니.",
    "note": "thiệt = 진짜(남부 thật)",
    "tags": [
     "expr:thiệt",
@@ -84,10 +84,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Ốm quá! Ăn đi, bà thương con nha.",
-   "rd": "옴 꽈! 안 디, 바 트엉 꼰 냐.",
-   "ko": "너무 말랐어! 먹어, 할머니가 예뻐서 그래.",
-   "note": "thương = 아끼다·예뻐하다 — 심쿵(다정함)",
+   "tl": "Ốm quá! Ăn đi, ngoan bà thương.",
+   "rd": "옴 꽈! 안 디, 응오안 바 트엉.",
+   "ko": "너무 말랐어! 먹어, 착하게 먹어야 할머니가 예뻐하지.",
+   "note": "ngoan bà thương = 착하면 할머니가 예뻐하지(관용) — 심쿵(다정함)",
    "tags": [
     "expr:quá"
    ],
@@ -120,10 +120,10 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Cả xóm?! Bà ơi, con về Hàn mập luôn!",
-   "rd": "까 쏨?! 바 어이, 꼰 베 한 멉 루온!",
-   "ko": "온 동네요?! 할머니, 한국 가면 살찌겠어요!",
-   "note": "mập = 살찌다(남부) · luôn = 아예",
+   "tl": "Cả xóm?! Bà ơi, chắc con mập ú về Hàn Quốc luôn!",
+   "rd": "까 쏨?! 바 어이, 짝 꼰 멉 우 베 한 꾸옥 루온!",
+   "ko": "온 동네요?! 할머니, 저 뚱보 돼서 한국 가겠어요!",
+   "note": "mập ú = 뚱뚱보(남부) · chắc = 아마",
    "tags": [
     "expr:luôn"
    ],
@@ -131,5 +131,5 @@
   }
  ],
  "twist_type": "chaos",
- "review": "2026-11-03 Grok v2(카오스·심쿵, data/review/dialogues/r1_home_s1_grok_rewrite2.md) 좋은 줄 반영 + 카오스 보강. Gemini 남부 검수 대기"
+ "review": "2026-11-03 Grok v2(카오스·심쿵, data/review/dialogues/r1_home_s1_grok_rewrite2.md) 좋은 줄 반영 + 카오스 보강. Gemini 남부 검수 반영(r1_home_s1_gemini.md: 2턴 공손·5턴 관용구 ngoan bà thương·8턴 어순·Hàn Quốc)"
 }
