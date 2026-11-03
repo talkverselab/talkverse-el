@@ -1,0 +1,115 @@
+{
+ "id": "r1_home_s5",
+ "region": "R1",
+ "variant": "north",
+ "place": "home",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "life",
+  "friends"
+ ],
+ "title": "이제 너도 한식구",
+ "emoji": "🍚",
+ "scene": "홈스테이 저녁. 할머니 자식·손주가 다 모여 저마다 학습자 밥그릇에 반찬을 올려 산이 된다",
+ "speakers": {
+  "A": "{name}",
+  "B": "bà(집주인 할머니)"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "ra",
+  "nhà",
+  "ai cũng",
+  "muốn",
+  "luôn"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Cháu ra ăn cơm này, cả nhà đợi cháu mãi rồi.",
+   "rd": "짜우 자 안 껌 나이, 까 냐 더이 짜우 마이 조이.",
+   "ko": "나와서 밥 먹어, 온 식구가 한참 기다렸어.",
+   "note": "ra = 나오다 · cả nhà = 온 가족",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Vâng! Ơ, sao đông người thế bà?",
+   "rd": "벙! 어, 싸오 동 응어이 테 바?",
+   "ko": "네! 어, 왜 이렇게 사람이 많아요?",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Con cháu bà về hết đấy. Ngồi xuống này.",
+   "rd": "꼰 짜우 바 베 헷 더이. 응오이 쑤옹 나이.",
+   "ko": "할머니 자식 손주들 다 왔어. 앉아.",
+   "note": "con cháu = 자손",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Vâng… cháu chào cả nhà ạ.",
+   "rd": "벙… 짜우 짜오 까 냐 아.",
+   "ko": "저… 모두 안녕하세요.",
+   "note": "chào cả nhà = 온 가족에게 인사",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Ai cũng muốn gắp thức ăn cho cháu đấy.",
+   "rd": "아이 꿍 무온 갑 특 안 쪼 짜우 더이.",
+   "ko": "다들 너한테 반찬 집어 주고 싶어 해.",
+   "note": "gắp = (젓가락으로) 집어 주다",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Giời… bát cháu thành núi rồi! Còn gắp nữa à bà?",
+   "rd": "저이… 밧 짜우 탄 누이 조이! 꼰 갑 느어 아 바?",
+   "ko": "아이고… 제 밥그릇이 산인데! 더 올려요?",
+   "note": "카오스: còn … nữa = 아직 더",
+   "tags": [],
+   "twist": true
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ăn đi. Cháu là người nhà rồi… bà quý cháu lắm.",
+   "rd": "안 디. 짜우 라 응어이 냐 조이… 바 꾸이 짜우 람.",
+   "ko": "먹어. 이제 너도 한식구야… 할머니가 너 참 아껴.",
+   "note": "người nhà = 식구 — 심쿵(다정함)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Vâng… thế cháu ăn hết núi này luôn nhé bà!",
+   "rd": "벙… 테 짜우 안 헷 누이 나이 루온 녜 바!",
+   "ko": "네… 그럼 이 산 다 먹을게요, 할머니!",
+   "note": "",
+   "tags": [],
+   "twist": false
+  }
+ ],
+ "review": "2026-11-04 남부판(Grok 반영본)에서 북부식으로 옮김. Gemini 남부·북부 검수 대기"
+}

@@ -1,0 +1,115 @@
+{
+ "id": "r1_market_s4",
+ "region": "R1",
+ "variant": "north",
+ "place": "market",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "life",
+  "travel"
+ ],
+ "title": "호텔엔 두리안 금지",
+ "emoji": "🍈",
+ "scene": "시장 과일가게. 두리안 맛에 반한 학습자가 호텔에 가져가려다, 호텔은 두리안 반입 금지라는 걸 알게 된다",
+ "speakers": {
+  "A": "{name}",
+  "B": "cô(시장 과일가게 아주머니)"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "cô ơi",
+  "thử",
+  "liền",
+  "đâu có",
+  "nè"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Cô ơi, quả này là quả gì thế cô?",
+   "rd": "꼬 어이, 꽈 나이 라 꽈 지 테 꼬?",
+   "ko": "아주머니, 이 과일 뭐예요?",
+   "note": "trái = 과일·열매(남부)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Sầu riêng đấy cháu. Thơm lắm nhé!",
+   "rd": "써우 지엥 더이 짜우. 텀 람 녜!",
+   "ko": "두리안이야. 엄청 향긋해!",
+   "note": "sầu riêng = 두리안 · thơm = 향긋하다",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Thơm à? Cháu thấy… hơi lạ lạ.",
+   "rd": "텀 아? 짜우 터이… 허이 라 라.",
+   "ko": "향긋해요? 제 생각엔… 좀 이상한데요.",
+   "note": "lạ lạ = 좀 이상한",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Thử đi, một miếng là mê ngay luôn!",
+   "rd": "트 디, 못 미엥 라 메 응아이 루온!",
+   "ko": "먹어 봐, 한 입이면 바로 빠져!",
+   "note": "ghiền = 중독되다(남부)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ngon thật! Cháu mua một quả mang về khách sạn.",
+   "rd": "응온 텃! 짜우 무어 못 꽈 망 베 칵 산.",
+   "ko": "진짜 맛있다! 하나 사서 호텔에 가져갈래요.",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Giời ơi, khách sạn làm gì cho mang sầu riêng! Cấm luôn!",
+   "rd": "저이 어이, 칵 산 람 지 쪼 망 써우 지엥! 껌 루온!",
+   "ko": "헉, 호텔엔 두리안 못 가지고 들어가! 완전 금지야!",
+   "note": "반전: 냄새 때문에 반입 금지 · đem = 가져가다(남부)",
+   "tags": [],
+   "twist": true
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Ơ… thế cháu ăn hết ở đây luôn à?",
+   "rd": "어… 테 짜우 안 헷 어 더이 루온 아?",
+   "ko": "어… 그럼 여기서 다 먹어야 해요?",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ừ! Cô lấy ghế cho cháu. Nhìn mà thèm quá!",
+   "rd": "으! 꼬 러이 게 쪼 짜우. 닌 마 템 꽈!",
+   "ko": "응! 의자 갖다 줄게. 보고만 있어도 침 넘어가네!",
+   "note": "다정한 끝",
+   "tags": [],
+   "twist": false
+  }
+ ],
+ "review": "2026-11-04 남부판(Grok 반영본)에서 북부식으로 옮김. Gemini 남부·북부 검수 대기"
+}
