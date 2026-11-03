@@ -20,7 +20,7 @@ def roles(e): return ', '.join(f"{k} = {v}" for k, v in e['speakers'].items()).r
 def prompt(e, name):
     return (tmpl(name).replace('{code}', e['id']).replace('{roles}', roles(e)).replace('{scene}', e['scene'])
             .replace('{register}', e['register']).replace('{twist}', str(e['twist']))
-            .replace('{targets}', '·'.join(e['expressions'])).replace('{lines}', lines(e)).replace('{{name}}', '{name}'))
+            .replace('{twist_type}', e.get('twist_type','chaos')).replace('{targets}', '·'.join(e['expressions'])).replace('{lines}', lines(e)).replace('{{name}}', '{name}'))
 
 def check(e):
     errs = []
@@ -38,6 +38,12 @@ if __name__ == '__main__':
     for f in files:
         e = load(f)
         if cmd == 'prompt': print(prompt(e, 'rewrite_grok_vi.md'))
-        elif cmd == 'gemini': print(prompt(e, 'review_gemini_vi.md'))
+        elif cmd == 'gemini': print(prompt(e, 'review_gemini_vi_north.md' if e.get('variant') == 'north' else 'review_gemini_vi.md'))
         elif cmd == 'check':
-            errs = check(e); print(f"{e['id']}: {'OK' if not errs else '; '.join(errs)}")
+            errs = check(e)
+            if e.get('twist_type') not in ('chaos', 'slip', 'reveal', 'emotion', 'ignore'): errs.append('twist_type 없음')
+            print(f"{e['id']}: {'OK' if not errs else '; '.join(errs)}")
+    if cmd == 'check' and files:
+        from collections import Counter
+        c = Counter(load(f).get('twist_type') for f in files)
+        print('반전 비율', dict(c), f"chaos {100 * c['chaos'] // len(files)}% (목표 30%+)")

@@ -1,0 +1,137 @@
+{
+ "id": "r1_park_s1",
+ "region": "R1",
+ "variant": "south",
+ "place": "park",
+ "draft": true,
+ "purpose": [
+  "travel",
+  "love"
+ ],
+ "domain": [
+  "travel",
+  "love"
+ ],
+ "title": "제 사진만 찍었어요?",
+ "emoji": "🌳",
+ "scene": "공원 호숫가. 여행 온 학습자가 현지 여자에게 사진을 부탁했는데 그녀가 자기 셀카만 찍는다 — 가벼운 설렘",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(여자 주인공)"
+ },
+ "register": "polite",
+ "twist": 5,
+ "flags": [],
+ "expressions": [
+  "giùm",
+  "được hông",
+  "nha",
+  "vậy",
+  "ủa",
+  "mà"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Bạn ơi, chụp hình giùm mình được hông?",
+   "rd": "반 어이, 쭙 힌 윰 민 득 홍?",
+   "ko": "저기요, 사진 좀 찍어 주실 수 있어요?",
+   "note": "bạn ơi = 저기요(또래 초면, 정중) · giùm = ~해 주다(남부)",
+   "tags": [
+    "expr:giùm",
+    "expr:được hông"
+   ],
+   "twist": false
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Được nè. Bạn đứng gần hồ nha.",
+   "rd": "득 네. 반 등 건 호 냐.",
+   "ko": "그럼요. 호수 가까이 서요.",
+   "note": "gần = 가까이",
+   "tags": [
+    "expr:được",
+    "expr:nha"
+   ],
+   "twist": false
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Ừa, bạn chụp giùm mình vài tấm nha.",
+   "rd": "으어, 반 쭙 윰 민 바이 떰 냐.",
+   "ko": "네, 몇 장 찍어 주세요.",
+   "note": "vài tấm = 몇 장",
+   "tags": [
+    "expr:vậy hả"
+   ],
+   "twist": false
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Một, hai, ba… cười lên nha!",
+   "rd": "못, 하이, 바… 끄어이 렌 냐!",
+   "ko": "하나, 둘, 셋… 웃어요!",
+   "note": "cười lên = 웃어요",
+   "tags": [
+    "expr:cười lên"
+   ],
+   "twist": false
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Cảm ơn nha! Ủa… sao toàn hình bạn hông vậy?",
+   "rd": "깜 언 냐! 우어… 싸오 또안 힌 반 홍 버이?",
+   "ko": "고마워요! 어… 왜 다 그쪽 사진이에요?",
+   "note": "반전: 자기 셀카만 찍음. toàn = 전부",
+   "tags": [
+    "twist:의외 사실",
+    "expr:ủa"
+   ],
+   "twist": true
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Tại mình đẹp hơn cái hồ mà. Mắc cỡ ghê!",
+   "rd": "따이 민 뎁 헌 까이 호 마. 막 꺼 게!",
+   "ko": "제가 호수보다 예쁘니까요. 아, 부끄러워!",
+   "note": "mắc cỡ = 부끄럽다(남부) — 심쿵",
+   "tags": [
+    "expr:mà"
+   ],
+   "twist": false
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Vậy… mình chụp chung một tấm nha?",
+   "rd": "버이… 민 쭙 쭝 못 떰 냐?",
+   "ko": "그럼… 같이 한 장 찍을까요?",
+   "note": "chụp chung = 같이 찍다",
+   "tags": [
+    "expr:chung"
+   ],
+   "twist": false
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Dạ, lần này anh đứng gần em hơn nha.",
+   "rd": "야, 런 나이 안 등 건 엠 헌 냐.",
+   "ko": "네, 이번엔… 오빠가 저한테 더 가까이 서요.",
+   "note": "심쿵: 호칭이 bạn/mình → anh/em 으로 바뀌는 순간(가까워지는 전환)",
+   "tags": [
+    "expr:lần này",
+    "expr:nha"
+   ],
+   "twist": false
+  }
+ ],
+ "twist_type": "emotion",
+ "review": "2026-11-03 Grok v2(카오스·심쿵, data/review/dialogues/r1_park_s1_grok_rewrite2.md) 좋은 줄 반영 + 카오스 보강. Gemini 남부 검수 반영(r1_park_s1_gemini.md: 초면 호칭 bạn/mình → 끝에 anh/em 전환·mắc cỡ·toàn hình…hông vậy)"
+}

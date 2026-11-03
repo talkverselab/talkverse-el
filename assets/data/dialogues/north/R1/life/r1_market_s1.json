@@ -1,0 +1,137 @@
+{
+ "id": "r1_market_s1",
+ "region": "R1",
+ "variant": "north",
+ "place": "market",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "막(mắc)! 할 줄 아네?",
+ "emoji": "🧺",
+ "scene": "호찌민 동네 시장 과일가게. 여행 온 학습자가 남부 말 mắc(비싸다)으로 흥정하자 아주머니가 감탄하는데, 정작 돈이 모자란다",
+ "speakers": {
+  "A": "{name}",
+  "B": "cô(시장 과일가게 아주머니)"
+ },
+ "register": "polite",
+ "twist": 7,
+ "flags": [],
+ "expressions": [
+  "cô ơi",
+  "bao nhiêu",
+  "mắc quá",
+  "bớt",
+  "trời ơi",
+  "nha"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Cô ơi, xoài này bao nhiêu một cân?",
+   "rd": "꼬 어이, 쏘아이 나이 바오 니에우 못 껀?",
+   "ko": "아주머니, 이 망고 1킬로에 얼마예요?",
+   "note": "cô ơi = 아주머니(부를 때). ký = 킬로(남부)",
+   "tags": [
+    "expr:cô ơi",
+    "expr:bao nhiêu"
+   ],
+   "twist": false
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Năm mươi nghìn một cân đấy cháu.",
+   "rd": "남 므어이 응인 못 껀 더이 짜우.",
+   "ko": "1킬로에 5만 동이란다.",
+   "note": "chục = 10, năm chục ngàn = 5만. nè = 남부 말끝. 손윗사람은 젊은이를 con 이라 부름",
+   "tags": [
+    "expr:nè",
+    "num:chục"
+   ],
+   "twist": false
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Ôi, đắt quá cô ạ! Cô bớt cho cháu chút ạ.",
+   "rd": "오이, 닷 꽈 꼬 아! 꼬 벗 쪼 짜우 쭛 아.",
+   "ko": "어머, 너무 비싸요! 좀 깎아 주세요.",
+   "note": "mắc = 비싸다(남부, 북부는 đắt). bớt = 깎다",
+   "tags": [
+    "expr:mắc quá",
+    "expr:bớt"
+   ],
+   "twist": false
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Ơ, khách Hàn mà mặc cả giỏi thế!",
+   "rd": "어, 칵 한 마 막 까 저이 테!",
+   "ko": "어머, 한국 손님인데 흥정을 잘하네!",
+   "note": "ủa = 어?(남부 놀람). ghê = 엄청(남부)",
+   "tags": [
+    "expr:ủa",
+    "expr:ghê"
+   ],
+   "twist": false
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Vâng, cháu mới học hôm qua thôi ạ.",
+   "rd": "벙, 짜우 머이 헙 홈 꽈 토이 아.",
+   "ko": "네, 어제 막 배웠어요.",
+   "note": "mới = 막·방금 · hôm qua = 어제. 여행객 설정(사용자 지시 2026-11-03)",
+   "tags": [
+    "address:con-cô"
+   ],
+   "twist": false
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Thế cô bớt cho, bốn mươi nghìn nhé.",
+   "rd": "테 꼬 벗 쪼, 본 므어이 응인 녜.",
+   "ko": "그럼 깎아 줄게, 4만 동만 내.",
+   "note": "thôi = ~만(그만큼만)",
+   "tags": [
+    "expr:vậy",
+    "expr:thôi"
+   ],
+   "twist": false
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Vâng… cháu chỉ có ba mươi nghìn, mua tặng bạn gái ạ.",
+   "rd": "벙… 짜우 찌 꼬 바 므어이 응인, 무어 땅 반 가이 아.",
+   "ko": "저… 3만 동밖에 없어요, 여자친구 선물하려고요.",
+   "note": "반전+심쿵: 돈이 모자란데 여자친구 주려고. bạn gái = 여자친구",
+   "tags": [
+    "twist:의외 사실"
+   ],
+   "twist": true
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Giời ơi! Cầm đi, cô bán cho đấy.",
+   "rd": "저이 어이! 껌 디, 꼬 반 쪼 더이.",
+   "ko": "아이고! 가져가, 그 값에 줄게.",
+   "note": "cho luôn = 그냥 줘 버리다 — 외우고 싶은 한 줄",
+   "tags": [
+    "expr:trời ơi",
+    "expr:nha"
+   ],
+   "twist": false
+  }
+ ],
+ "review": "2026-11-03 남부판에서 북부식으로 옮김(같은 내용·같은 장면 컷). Gemini 북부 검수 반영(data/review/dialogues/r1_market_s1_north_gemini.md)",
+ "twist_type": "reveal"
+}

@@ -68,10 +68,16 @@ class DialogueRepository {
   }
 
   Future<List<Dialogue>> _loadIndex(Dialect d) async {
-    // 북부판 목록이 따로 생기면 index_north.json — 없으면 남부판으로 대신
+    // 북부판 = assets/data/dialogues/north/index.json(같은 편 id·같은 장면 컷). 없으면 남부판으로 대신
     String raw;
+    var base = 'assets/data/dialogues/south/';
     try {
-      raw = await rootBundle.loadString(d == Dialect.north ? _northPath : _assetPath);
+      if (d == Dialect.north) {
+        raw = await rootBundle.loadString('assets/data/dialogues/north/index.json');
+        base = 'assets/data/dialogues/north/';
+      } else {
+        raw = await rootBundle.loadString(_assetPath);
+      }
       northMissing = false;
     } catch (_) {
       raw = await rootBundle.loadString(_assetPath);
@@ -80,7 +86,7 @@ class DialogueRepository {
     final files = ((json.decode(raw) as Map<String, dynamic>)['episodes'] as List<dynamic>).cast<String>();
     final out = <Dialogue>[];
     for (var i = 0; i < files.length; i++) {
-      final e = json.decode(await rootBundle.loadString('assets/data/dialogues/south/${files[i]}')) as Map<String, dynamic>;
+      final e = json.decode(await rootBundle.loadString('$base${files[i]}')) as Map<String, dynamic>;
       out.add(Dialogue.fromEpisode(e, i + 1));
     }
     _cache[d] = out;

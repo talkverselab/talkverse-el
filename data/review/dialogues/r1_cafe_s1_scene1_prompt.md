@@ -4,8 +4,8 @@
 장면: 호찌민 길가 카페. 학습자가 연유 아이스커피를 덜 달게 시키려다 ngọt(달다)를 ngon(맛있다)으로 말해 버린다
 등장: A = 첨부 1 오른쪽 남자 주인공(베이지 셔츠·갈색 바지, 한국인 학습자 역), B = 첨부 2 위 줄 오른쪽 카페 점원(갈색 앞치마)
 각 컷은 아래 두 대사가 오가는 순간의 표정·동작·장소를 한 장으로(대사는 그리지 말고 상황만):
-컷1: B「Dạ, anh uống gì ạ?」(네, 뭐 드시겠어요?) / A「Cho anh một ly cà phê sữa đá nha.」(아이스 연유커피 한 잔 줘요.)
-컷2: B「Dạ, anh uống ngọt hay ít ngọt ạ?」(네, 달게 드릴까요, 덜 달게 드릴까요?) / A「Ờ… ít ngon nha em.」(음… 덜 맛있게 해 줘요.)
-컷3: B「Dạ? Ít ngon hả anh? Tụi em làm ngon lắm đó!」(네? 덜 맛있게요? 저희 진짜 맛있게 만드는데요!) / A「Không không, ít ngọt! Ngọt, không phải ngon.」(아니 아니, 덜 달게! '응옷'이요, '응온' 말고요.)
-컷4: B「À, ít ngọt. Vậy em làm ít ngọt mà ngon nha.」(아, 덜 달게요. 그럼 덜 달고 맛있게 해 드릴게요.) / A「Ừ, ngon là được rồi!」(응, 맛있으면 됐어요!)
+컷1: B「Dạ, anh uống gì ạ?」(네, 뭐 드시겠어요?) / A「Cho anh một cốc cà phê sữa đá nhé em.」(아이스 연유커피 한 잔 줘요.)
+컷2: B「Dạ, anh uống bình thường hay ít ngọt ạ?」(네, 보통으로 드릴까요, 덜 달게 드릴까요?) / A「Ờ… ít ngon nhé em.」(음… 덜 맛있게 해 줘요.)
+컷3: B「Anh bảo ít ngon ạ? Để em hỏi anh chủ.」(덜 맛있게요? 사장님께 여쭤볼게요.) / A「Ơ em, sao cả quán nhìn anh thế?」(어, 왜 다들 날 쳐다봐요?)
+컷4: B「Anh chủ bảo: "Quán em không bán cà phê dở!"」(사장님이 '우리 가게는 맛없는 커피 안 팔아!'래요.) / A「Ít ngọt mà! Ngon thì đương nhiên rồi!」(덜 달게라고요! 맛있는 건 당연하고요!)
 지금 바로 이미지 4장을 생성하세요.

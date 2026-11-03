@@ -12,7 +12,7 @@
  ],
  "title": "막(mắc)! 할 줄 아네?",
  "emoji": "🧺",
- "scene": "호찌민 동네 시장 과일가게. 학습자가 남부 말 mắc(비싸다)으로 흥정하자 아주머니가 감탄하는데, 정작 돈이 모자란다",
+ "scene": "호찌민 동네 시장 과일가게. 여행 온 학습자가 남부 말 mắc(비싸다)으로 흥정하자 아주머니가 감탄하는데, 정작 돈이 모자란다",
  "speakers": {
   "A": "{name}",
   "B": "cô(시장 과일가게 아주머니)"
@@ -47,7 +47,7 @@
    "speaker": "B",
    "tl": "Năm chục ngàn một ký nè con.",
    "rd": "남 쭉 응안 못 끼 네 꼰.",
-   "ko": "1킬로에 5만 동이야.",
+   "ko": "1킬로에 5만 동이란다.",
    "note": "chục = 10, năm chục ngàn = 5만. nè = 남부 말끝. 손윗사람은 젊은이를 con 이라 부름",
    "tags": [
     "expr:nè",
@@ -58,9 +58,9 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Trời, mắc quá! Bớt chút đi cô.",
-   "rd": "쩌이, 막 꽈! 벗 쭛 디 꼬.",
-   "ko": "헐, 너무 비싸요! 좀 깎아 주세요.",
+   "tl": "Dạ, mắc quá cô ơi! Bớt chút nha cô.",
+   "rd": "야, 막 꽈 꼬 어이! 벗 쭛 냐 꼬.",
+   "ko": "어머, 너무 비싸요 아주머니! 좀 깎아 주세요.",
    "note": "mắc = 비싸다(남부, 북부는 đắt). bớt = 깎다",
    "tags": [
     "expr:mắc quá",
@@ -71,9 +71,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Ủa, con biết nói \"mắc\" hả? Giỏi ghê!",
-   "rd": "우어, 꼰 비엣 노이 \"막\" 하? 요이 게!",
-   "ko": "어머, '막'도 할 줄 알아? 대단하네!",
+   "tl": "Ủa, con biết nói \"mắc\" hả? Giỏi ghê luôn!",
+   "rd": "우어, 꼰 비엣 노이 \"막\" 하? 요이 게 루온!",
+   "ko": "어머, '막'도 할 줄 알아? 진짜 대단하네!",
    "note": "ủa = 어?(남부 놀람). ghê = 엄청(남부)",
    "tags": [
     "expr:ủa",
@@ -84,10 +84,10 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Dạ, con học ở chợ này đó cô.",
-   "rd": "야, 꼰 헙 어 쩌 나이 도 꼬.",
-   "ko": "네, 이 시장에서 배웠어요.",
-   "note": "자기를 con 이라 낮춤 — 아주머니 앞 호칭",
+   "tl": "Dạ, con mới học hôm qua đó cô.",
+   "rd": "야, 꼰 머이 헙 홈 꽈 도 꼬.",
+   "ko": "네, 어제 막 배웠어요.",
+   "note": "mới = 막·방금 · hôm qua = 어제. 여행객 설정(사용자 지시 2026-11-03)",
    "tags": [
     "address:con-cô"
    ],
@@ -96,8 +96,8 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Vậy cô bớt cho con, bốn chục thôi.",
-   "rd": "버이 꼬 벗 쪼 꼰, 본 쭉 토이.",
+   "tl": "Vậy cô bớt cho con, bốn chục nha.",
+   "rd": "버이 꼬 벗 쪼 꼰, 본 쭉 냐.",
    "ko": "그럼 깎아 줄게, 4만 동만 내.",
    "note": "thôi = ~만(그만큼만)",
    "tags": [
@@ -109,10 +109,10 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Dạ… mà con chỉ có ba chục à cô.",
-   "rd": "야… 마 꼰 찌 꼬 바 쭉 아 꼬.",
-   "ko": "저… 근데 3만 동밖에 없는데요.",
-   "note": "반전: 흥정은 잘했는데 돈이 모자람. chỉ có = ~밖에 없다",
+   "tl": "Dạ… con chỉ có ba chục à, để mua cho bạn gái.",
+   "rd": "야… 꼰 찌 꼬 바 쭉 아, 데 무어 쪼 반 가이.",
+   "ko": "저… 3만 동밖에 없어요, 여자친구 주려는 건데.",
+   "note": "반전+심쿵: 돈이 모자란데 여자친구 주려고. bạn gái = 여자친구",
    "tags": [
     "twist:의외 사실"
    ],
@@ -121,10 +121,10 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Trời ơi! Thôi, lấy đi, mai nhớ quay lại nha.",
-   "rd": "쩌이 어이! 토이, 러이 디, 마이 녀 꽈이 라이 냐.",
-   "ko": "아이고! 됐어, 가져가. 내일 꼭 다시 와.",
-   "note": "trời ơi = 아이고. nhớ = 꼭 ~해(잊지 말고)",
+   "tl": "Trời ơi! Lấy đi, cô cho luôn đó.",
+   "rd": "쩌이 어이! 러이 디, 꼬 쪼 루온 도.",
+   "ko": "아이고! 가져가, 3만 동에 그냥 줄게.",
+   "note": "cho luôn = 그냥 줘 버리다 — 외우고 싶은 한 줄",
    "tags": [
     "expr:trời ơi",
     "expr:nha"
@@ -132,5 +132,6 @@
    "twist": false
   }
  ],
- "review": "2026-11-03 Grok 재작성 1회차(data/review/dialogues/r1_market_s1_grok_rewrite.md): 변경 없음. Gemini 검수 대기"
+ "review": "2026-11-03 Grok v2(카오스·심쿵, data/review/dialogues/r1_market_s1_grok_rewrite2.md) 좋은 줄 반영 + 카오스 보강. Gemini 남부 검수 반영(r1_market_s1_gemini.md: 3턴 공손하게·7턴 어순·8턴 번역)",
+ "twist_type": "reveal"
 }

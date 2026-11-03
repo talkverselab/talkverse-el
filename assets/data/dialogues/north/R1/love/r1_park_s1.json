@@ -1,0 +1,137 @@
+{
+ "id": "r1_park_s1",
+ "region": "R1",
+ "variant": "north",
+ "place": "park",
+ "draft": true,
+ "purpose": [
+  "travel",
+  "love"
+ ],
+ "domain": [
+  "travel",
+  "love"
+ ],
+ "title": "제 사진만 찍었어요?",
+ "emoji": "🌳",
+ "scene": "공원 호숫가. 여행 온 학습자가 현지 여자에게 사진을 부탁했는데 그녀가 자기 셀카만 찍는다 — 가벼운 설렘",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(여자 주인공)"
+ },
+ "register": "polite",
+ "twist": 5,
+ "flags": [],
+ "expressions": [
+  "giùm",
+  "được hông",
+  "nha",
+  "vậy",
+  "ủa",
+  "mà"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Bạn ơi, chụp ảnh giúp mình được không?",
+   "rd": "반 어이, 쭙 아인 줍 민 드억 콩?",
+   "ko": "저기요, 사진 좀 찍어 주실 수 있어요?",
+   "note": "bạn ơi = 저기요(또래 초면, 정중) · giùm = ~해 주다(남부)",
+   "tags": [
+    "expr:giùm",
+    "expr:được hông"
+   ],
+   "twist": false
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Được chứ. Bạn đứng gần hồ nhé.",
+   "rd": "드억 쯔. 반 등 건 호 녜.",
+   "ko": "그럼요. 호수 가까이 서요.",
+   "note": "gần = 가까이",
+   "tags": [
+    "expr:được",
+    "expr:nha"
+   ],
+   "twist": false
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Ừ, bạn chụp giúp mình vài kiểu nhé.",
+   "rd": "으, 반 쭙 줍 민 바이 끼에우 녜.",
+   "ko": "네, 몇 장 찍어 주세요.",
+   "note": "vài tấm = 몇 장",
+   "tags": [
+    "expr:vậy hả"
+   ],
+   "twist": false
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Một, hai, ba… cười lên nào!",
+   "rd": "못, 하이, 바… 끄어이 렌 나오!",
+   "ko": "하나, 둘, 셋… 웃어요!",
+   "note": "cười lên = 웃어요",
+   "tags": [
+    "expr:cười lên"
+   ],
+   "twist": false
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Cảm ơn nhé! Ơ… sao toàn ảnh bạn thế?",
+   "rd": "깜 언 녜! 어… 싸오 또안 아인 반 테?",
+   "ko": "고마워요! 어… 왜 다 그쪽 사진이에요?",
+   "note": "반전: 자기 셀카만 찍음. toàn = 전부",
+   "tags": [
+    "twist:의외 사실",
+    "expr:ủa"
+   ],
+   "twist": true
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Vì mình xinh hơn cái hồ mà. Ngại quá!",
+   "rd": "비 민 씬 헌 까이 호 마. 응아이 꽈!",
+   "ko": "제가 호수보다 예쁘니까요. 아, 부끄러워!",
+   "note": "mắc cỡ = 부끄럽다(남부) — 심쿵",
+   "tags": [
+    "expr:mà"
+   ],
+   "twist": false
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Thế… mình chụp chung một kiểu nhé?",
+   "rd": "테… 민 쭙 쭝 못 끼에우 녜?",
+   "ko": "그럼… 같이 한 장 찍을까요?",
+   "note": "chụp chung = 같이 찍다",
+   "tags": [
+    "expr:chung"
+   ],
+   "twist": false
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Vâng, lần này anh đứng gần em hơn nhé.",
+   "rd": "벙, 런 나이 안 등 건 엠 헌 녜.",
+   "ko": "네, 이번엔… 오빠가 저한테 더 가까이 서요.",
+   "note": "심쿵: 호칭이 bạn/mình → anh/em 으로 바뀌는 순간(가까워지는 전환)",
+   "tags": [
+    "expr:lần này",
+    "expr:nha"
+   ],
+   "twist": false
+  }
+ ],
+ "twist_type": "emotion",
+ "review": "2026-11-03 남부판에서 북부식으로 옮김(같은 내용·같은 장면 컷). Gemini 북부 검수 반영 + 남부 호칭 전환 구조 맞춤"
+}

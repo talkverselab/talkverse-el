@@ -77,6 +77,7 @@
    "x": 0.12,
    "y": 0.62,
    "episodes": [
+    "new:r1_park_s1",
     "flirt:8",
     "flirt:9",
     "r2:9",
@@ -97,6 +98,7 @@
    "x": 0.4,
    "y": 0.53,
    "episodes": [
+    "new:r1_home_s1",
     "flirt:3",
     "r2:1",
     "r2:3",
@@ -129,6 +131,7 @@
    "x": 0.62,
    "y": 0.63,
    "episodes": [
+    "new:r1_moto_s1",
     "r1:3",
     "r2:18",
     "r2:27",
@@ -143,6 +146,7 @@
    "x": 0.85,
    "y": 0.6,
    "episodes": [
+    "new:r1_rooftop_s1",
     "flirt:1",
     "flirt:6",
     "r2:8",

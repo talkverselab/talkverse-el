@@ -47,8 +47,8 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Cho anh một ly cà phê sữa đá nha.",
-   "rd": "쪼 안 못 리 까 페 스어 다 냐.",
+   "tl": "Cho anh một ly cà phê sữa đá nha em.",
+   "rd": "쪼 안 못 리 까 페 스어 다 냐 엠.",
    "ko": "아이스 연유커피 한 잔 줘요.",
    "note": "Cho + 나 + 물건 = ~ 주세요. nha = 부드러운 남부 말끝",
    "tags": [
@@ -60,9 +60,9 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Dạ, anh uống ngọt hay ít ngọt ạ?",
-   "rd": "야, 안 우옹 응옷 하이 잇 응옷 아?",
-   "ko": "네, 달게 드릴까요, 덜 달게 드릴까요?",
+   "tl": "Dạ, anh uống bình thường hay ít ngọt ạ?",
+   "rd": "야, 안 우옹 빈 트엉 하이 잇 응옷 아?",
+   "ko": "네, 보통으로 드릴까요, 덜 달게 드릴까요?",
    "note": "ngọt 달다 · ít 조금(덜) · hay 아니면",
    "tags": [
     "form:A hay B"
@@ -75,7 +75,7 @@
    "tl": "Ờ… ít ngon nha em.",
    "rd": "어… 잇 응온 냐 엠.",
    "ko": "음… 덜 맛있게 해 줘요.",
-   "note": "반전: ngọt(달다)을 ngon(맛있다)으로 잘못 말함 — 받침 하나 차이",
+   "note": "반전 시작: ngọt(달다)을 ngon(맛있다)으로 잘못 말함 — 받침 하나 차이",
    "tags": [
     "twist:말실수"
    ],
@@ -84,10 +84,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Dạ? Ít ngon hả anh? Tụi em làm ngon lắm đó!",
-   "rd": "야? 잇 응온 하 안? 뚜이 엠 람 응온 람 도!",
-   "ko": "네? 덜 맛있게요? 저희 진짜 맛있게 만드는데요!",
-   "note": "hả = 되묻기. tụi em = 저희(남부 구어)",
+   "tl": "Ít ngon hả anh? Dạ… để em hỏi anh chủ.",
+   "rd": "잇 응온 하 안? 야… 데 엠 호이 안 쭈.",
+   "ko": "덜 맛있게요? 네… 사장님께 여쭤볼게요.",
+   "note": "để em hỏi = 제가 물어볼게요 · chủ quán = 가게 주인",
    "tags": [
     "expr:hả",
     "expr:lắm"
@@ -97,10 +97,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Không không, ít ngọt! Ngọt, không phải ngon.",
-   "rd": "콩 콩, 잇 응옷! 응옷, 콩 파이 응온.",
-   "ko": "아니 아니, 덜 달게! '응옷'이요, '응온' 말고요.",
-   "note": "không phải = ~가 아니라",
+   "tl": "Ủa em, sao cả quán nhìn anh vậy?",
+   "rd": "우어 엠, 싸오 까 꽌 닌 안 버이?",
+   "ko": "어, 왜 다들 날 쳐다봐요?",
+   "note": "카오스: 사장님이 큰 소리로 되물어 가게 전체가 쳐다봄. cả quán = 가게 전체",
    "tags": [
     "expr:không phải"
    ],
@@ -109,10 +109,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "À, ít ngọt. Vậy em làm ít ngọt mà ngon nha.",
-   "rd": "아, 잇 응옷. 버이 엠 람 잇 응옷 마 응온 냐.",
-   "ko": "아, 덜 달게요. 그럼 덜 달고 맛있게 해 드릴게요.",
-   "note": "vậy = 그럼(남부). mà = 그러면서도",
+   "tl": "Anh chủ nói: \"Quán em hông bán cà phê dở!\"",
+   "rd": "안 쭈 노이: \"꽌 엠 홍 반 까 페 여!\"",
+   "ko": "사장님이 '우리 가게는 맛없는 커피 안 팔아!'래요.",
+   "note": "dở = 맛없다(남부) · hông = 없다·안(남부 không)",
    "tags": [
     "expr:vậy",
     "expr:mà"
@@ -122,15 +122,16 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Ừ, ngon là được rồi!",
-   "rd": "으, 응온 라 득 로이!",
-   "ko": "응, 맛있으면 됐어요!",
-   "note": "được rồi = 됐다·좋다 — 외우고 싶은 한 줄",
+   "tl": "Ít ngọt mà! Ngon thì đương nhiên rồi!",
+   "rd": "잇 응옷 마! 응온 티 드엉 니엔 로이!",
+   "ko": "덜 달게라고요! 맛있는 건 당연하고요!",
+   "note": "mà = ~라니까요(답답한 정정) · đương nhiên = 당연히 — Gemini: Ngon là được rồi 는 무례하게 들릴 수 있어 교체",
    "tags": [
     "expr:được rồi"
    ],
    "twist": false
   }
  ],
- "review": "2026-11-03 Grok 재작성 1회차(data/review/dialogues/r1_cafe_s1_grok_rewrite.md): 3턴 끝에 ạ 추가 외 그대로. Gemini 검수 대기"
+ "review": "2026-11-03 Grok v2(카오스·심쿵, data/review/dialogues/r1_cafe_s1_grok_rewrite2.md) 좋은 줄 반영 + 카오스 보강. Gemini 남부 검수 반영(data/review/dialogues/r1_cafe_s1_gemini.md: 당도 질문·anh chủ·호칭·ly dở·끝줄)",
+ "twist_type": "chaos"
 }

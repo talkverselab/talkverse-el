@@ -1,0 +1,137 @@
+{
+ "id": "r1_cafe_s1",
+ "region": "R1",
+ "variant": "north",
+ "place": "cafe",
+ "draft": true,
+ "purpose": [
+  "travel",
+  "making_friends"
+ ],
+ "domain": [
+  "life",
+  "friends"
+ ],
+ "title": "덜 달게… 덜 맛있게?",
+ "emoji": "☕",
+ "scene": "호찌민 길가 카페. 학습자가 연유 아이스커피를 덜 달게 시키려다 ngọt(달다)를 ngon(맛있다)으로 말해 버린다",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(카페 점원)"
+ },
+ "register": "polite",
+ "twist": 4,
+ "flags": [],
+ "expressions": [
+  "nha",
+  "dạ",
+  "hả",
+  "vậy",
+  "được rồi",
+  "không phải"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Anh uống gì ạ?",
+   "rd": "안 우옹 지 아?",
+   "ko": "뭐 드시겠어요?",
+   "note": "Dạ … ạ = 점원의 공손한 말끝. 손님(남자)을 anh 이라 부름",
+   "tags": [
+    "expr:dạ",
+    "form:uống gì"
+   ],
+   "twist": false
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Cho anh một cốc cà phê sữa đá nhé.",
+   "rd": "쪼 안 못 꼽 까 페 스어 다 녜.",
+   "ko": "아이스 연유커피 한 잔 줘요.",
+   "note": "Cho + 나 + 물건 = ~ 주세요. nha = 부드러운 남부 말끝 (북부판)",
+   "tags": [
+    "expr:cho",
+    "expr:nha"
+   ],
+   "twist": false
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Anh uống bình thường hay ít ngọt ạ?",
+   "rd": "안 우옹 빈 트엉 하이 잇 응옷 아?",
+   "ko": "보통으로 드릴까요, 덜 달게 드릴까요?",
+   "note": "ngọt 달다 · ít 조금(덜) · hay 아니면",
+   "tags": [
+    "form:A hay B"
+   ],
+   "twist": false
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Ờ… ít ngon nhé.",
+   "rd": "어… 잇 응온 녜.",
+   "ko": "음… 덜 맛있게 해 줘요.",
+   "note": "반전 시작: ngọt(달다)을 ngon(맛있다)으로 잘못 말함 — 받침 하나 차이",
+   "tags": [
+    "twist:말실수"
+   ],
+   "twist": true
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Anh bảo ít ngon ạ? Để em hỏi anh chủ ạ.",
+   "rd": "안 바오 잇 응온 아? 데 엠 호이 안 쭈 아.",
+   "ko": "덜 맛있게요? 사장님께 여쭤볼게요.",
+   "note": "để em hỏi = 제가 물어볼게요 · chủ quán = 가게 주인",
+   "tags": [
+    "expr:hả",
+    "expr:lắm"
+   ],
+   "twist": false
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Ơ em, sao cả quán nhìn anh thế?",
+   "rd": "어 엠, 싸오 까 꽌 닌 안 테?",
+   "ko": "어, 왜 다들 날 쳐다봐요?",
+   "note": "카오스: 사장님이 큰 소리로 되물어 가게 전체가 쳐다봄. cả quán = 가게 전체",
+   "tags": [
+    "expr:không phải"
+   ],
+   "twist": false
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Anh chủ bảo quán mình không bán cà phê chán ạ.",
+   "rd": "안 쭈 바오 꽌 민 콩 반 까 페 짠 아.",
+   "ko": "사장님이 우리 가게엔 맛없는 커피 없대요.",
+   "note": "dở = 맛없다(남부) · hông = 없다·안(남부 không) (북부판)",
+   "tags": [
+    "expr:vậy",
+    "expr:mà"
+   ],
+   "twist": false
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Ít ngọt mà em! Ngon thì tất nhiên phải ngon rồi!",
+   "rd": "잇 응옷 마 엠! 응온 티 떳 니엔 파이 응온 조이!",
+   "ko": "덜 달게라니까요! 맛있는 건 당연히 맛있어야죠!",
+   "note": "mà = ~라니까요(답답한 정정) · đương nhiên = 당연히 — Gemini: Ngon là được rồi 는 무례하게 들릴 수 있어 교체",
+   "tags": [
+    "expr:được rồi"
+   ],
+   "twist": false
+  }
+ ],
+ "review": "2026-11-03 남부판에서 북부식으로 옮김(같은 내용·같은 장면 컷). Gemini 북부 검수 반영(data/review/dialogues/r1_cafe_s1_north_gemini.md)",
+ "twist_type": "chaos"
+}
