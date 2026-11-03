@@ -105,11 +105,11 @@
    "speaker": "A",
    "tl": "Ngon mà! Mai cho anh thêm một rổ nhé!",
    "rd": "응온 마! 마이 쪼 안 템 못 조 녜!",
-   "ko": "맛있는데요! 내일은 한 바구니 더 주세요!",
+   "ko": "맛있잖아요! 내일은 한 바구니 더 주세요!",
    "note": "rổ = 바구니 — 카오스 한 방",
    "tags": [],
    "twist": false
   }
  ],
- "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 대기"
+ "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_cafe_s2_north_gemini.md)"
 }

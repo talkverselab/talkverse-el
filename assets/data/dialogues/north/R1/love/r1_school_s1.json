@@ -84,8 +84,8 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Được không? Thế… mình học câu nào trước?",
-   "rd": "드억 콩? 테… 민 헙 꺼우 나오 쯔억?",
+   "tl": "Được chứ? Thế… mình học câu nào trước?",
+   "rd": "드억 쯔? 테… 민 헙 꺼우 나오 쯔억?",
    "ko": "그래도 돼요? 그럼… 어떤 말부터 배울까요?",
    "note": "",
    "tags": [],
@@ -112,5 +112,5 @@
    "twist": false
   }
  ],
- "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 대기"
+ "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_school_s1_north_gemini.md) — 「Em thích anh」 지적은 의도한 심쿵이라 유지"
 }

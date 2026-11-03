@@ -93,8 +93,8 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Ơ, thế sao có hai mươi người đang dùng ạ?",
-   "rd": "어, 테 싸오 꼬 하이 므어이 응어이 당 중 아?",
+   "tl": "Ơ, thế sao lại có hai mươi người đang dùng ạ?",
+   "rd": "어, 테 싸오 라이 꼬 하이 므어이 응어이 당 중 아?",
    "ko": "어, 그럼 왜 스무 명이 쓰고 있어요?",
    "note": "hai chục = 스물(남부 구어) · xài = 쓰다(남부)",
    "tags": [],
@@ -105,11 +105,11 @@
    "speaker": "B",
    "tl": "Giời! Bà bảo cả xóm rồi, quên mất!",
    "rd": "저이! 바 바오 까 쏨 조이, 꿴 멋!",
-   "ko": "어머! 동네에 다 알려 줬네, 깜빡했다!",
+   "ko": "어머! 동네방네 다 알려 줬지, 깜빡했네!",
    "note": "quên mất tiêu = 까맣게 잊다(남부) — 외우고 싶은 한 줄",
    "tags": [],
    "twist": false
   }
  ],
- "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 대기"
+ "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_home_s2_north_gemini.md)"
 }
