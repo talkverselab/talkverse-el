@@ -33,9 +33,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Con ra ăn cơm nè, cả nhà đợi con.",
-   "rd": "꼰 라 안 껌 네, 까 냐 더이 꼰.",
-   "ko": "나와서 밥 먹어, 온 식구가 기다려.",
+   "tl": "Con ra ăn cơm nè, cả nhà đợi con hoài rồi.",
+   "rd": "꼰 라 안 껌 네, 까 냐 더이 꼰 호아이 로이.",
+   "ko": "나와서 밥 먹어, 온 식구가 한참 기다렸어.",
    "note": "ra = 나오다 · cả nhà = 온 가족",
    "tags": [],
    "twist": false
@@ -53,8 +53,8 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Con cháu bà về hết đó. Ngồi đi con.",
-   "rd": "꼰 짜우 바 베 헷 도. 응오이 디 꼰.",
+   "tl": "Con cháu bà về hết đó. Ngồi xuống nè.",
+   "rd": "꼰 짜우 바 베 헷 도. 응오이 쑤옹 네.",
    "ko": "할머니 자식 손주들 다 왔어. 앉아.",
    "note": "con cháu = 자손",
    "tags": [],
@@ -83,19 +83,19 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Trời… chén con thành núi luôn rồi!",
-   "rd": "쩌이… 짼 꼰 탄 누이 루온 로이!",
-   "ko": "아이고… 제 밥그릇이 산이 됐어요!",
-   "note": "카오스: chén = 그릇(남부) · núi = 산",
+   "tl": "Trời… chén con thành núi rồi! Còn gắp nữa hả bà?",
+   "rd": "쩌이… 짼 꼰 탄 누이 로이! 꼰 갑 느어 하 바?",
+   "ko": "아이고… 제 밥그릇이 산인데! 더 올려요?",
+   "note": "카오스: còn … nữa = 아직 더",
    "tags": [],
    "twist": true
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Ăn đi. Ở đây con là người nhà rồi.",
-   "rd": "안 디. 어 더이 꼰 라 응어이 냐 로이.",
-   "ko": "먹어. 여기선 이제 너도 한식구야.",
+   "tl": "Ăn đi. Con là người nhà rồi… bà thương con ghê.",
+   "rd": "안 디. 꼰 라 응어이 냐 로이… 바 트엉 꼰 게.",
+   "ko": "먹어. 이제 너도 한식구야… 할머니가 너 참 아껴.",
    "note": "người nhà = 식구 — 심쿵(다정함)",
    "tags": [],
    "twist": false
@@ -103,13 +103,13 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Dạ… vậy con ăn hết núi này luôn!",
-   "rd": "야… 버이 꼰 안 헷 누이 나이 루온!",
-   "ko": "네… 그럼 이 산 다 먹을게요!",
+   "tl": "Dạ… vậy con ăn hết núi này luôn nha bà!",
+   "rd": "야… 버이 꼰 안 헷 누이 나이 루온 냐 바!",
+   "ko": "네… 그럼 이 산 다 먹을게요, 할머니!",
    "note": "",
    "tags": [],
    "twist": false
   }
  ],
- "review": "2026-11-03 초안. Grok 재작성·Gemini 남부 검수 대기"
+ "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_home_s5_grok_rewrite2.md) 반영. Gemini 남부 검수 대기"
 }

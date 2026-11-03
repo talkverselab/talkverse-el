@@ -34,9 +34,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Trời ơi, mưa lớn quá!",
-   "rd": "쩌이 어이, 므어 런 꽈!",
-   "ko": "아이고, 비가 엄청 와요!",
+   "tl": "Trời ơi, mưa to dữ vậy!",
+   "rd": "쩌이 어이, 므어 또 유 버이!",
+   "ko": "아이고, 비가 엄청 세게 오네!",
    "note": "mưa lớn = 큰비(남부 lớn)",
    "tags": [],
    "twist": false
@@ -44,9 +44,9 @@
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Anh đứng đây nè, dưới mái hiên nha.",
-   "rd": "안 등 더이 네, 유어이 마이 히엔 냐.",
-   "ko": "여기 서요, 처마 밑에요.",
+   "tl": "Anh qua đây nè, đứng dưới mái hiên với em nha.",
+   "rd": "안 꽈 더이 네, 등 유어이 마이 히엔 버이 엠 냐.",
+   "ko": "이리 와요, 저랑 처마 밑에 서요.",
    "note": "mái hiên = 처마 — 여성이 먼저 다가감",
    "tags": [],
    "twist": false
@@ -74,10 +74,10 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Ủa, mà sao em có tới hai cây dù?",
-   "rd": "우어, 마 싸오 엠 꼬 떠이 하이 꺼이 유?",
-   "ko": "어, 근데 왜 우산이 두 개예요?",
-   "note": "dù = 우산(남부)",
+   "tl": "Ủa, sao em mang hai cây dù lận vậy?",
+   "rd": "우어, 싸오 엠 망 하이 꺼이 유 런 버이?",
+   "ko": "어, 왜 우산을 두 개나 들고 있어요?",
+   "note": "lận = ~씩이나(남부) · cây dù = 우산(남부)",
    "tags": [],
    "twist": false
   },
@@ -104,13 +104,13 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Dạ. Mai trả dù ở quán này nha.",
-   "rd": "야. 마이 짜 유 어 꽌 나이 냐.",
-   "ko": "네. 내일 이 카페에서 우산 돌려줘요.",
+   "tl": "Dạ… em… hông phải… Mai trả dù ở quán này nha.",
+   "rd": "야… 엠… 홍 파이… 마이 짜 유 어 꽌 나이 냐.",
+   "ko": "네… 저… 아니에요… 내일 이 카페에서 우산 돌려줘요.",
    "note": "trả = 돌려주다 — 다음 만남 약속",
    "tags": [],
    "twist": false
   }
  ],
- "review": "2026-11-03 초안. Grok 재작성·Gemini 남부 검수 대기"
+ "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_cafe_s4_grok_rewrite2.md) 반영. Gemini 남부 검수 대기"
 }

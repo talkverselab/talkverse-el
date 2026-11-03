@@ -44,8 +44,8 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Đi! Nghe nói ở đó vui lắm.",
-   "rd": "디! 응에 노이 어 도 부이 람.",
+   "tl": "Đi luôn! Nghe nói chỗ đó vui ghê.",
+   "rd": "디 루온! 응에 노이 쪼 도 부이 게.",
    "ko": "가자! 거기 엄청 재밌대.",
    "note": "nghe nói = ~래(들은 말)",
    "tags": [],
@@ -64,8 +64,8 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Hay ghê! Ủa, sao họ chỉ tui vậy?",
-   "rd": "하이 게! 우어, 싸오 호 찌 뚜이 버이?",
+   "tl": "Hay thiệt! Ủa, sao họ chỉ tui vậy trời?",
+   "rd": "하이 티엣! 우어, 싸오 호 찌 뚜이 버이 쩌이?",
    "ko": "대박! 어, 왜 저 사람들이 날 가리켜?",
    "note": "chỉ = 가리키다",
    "tags": [],
@@ -94,9 +94,9 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Trời! Cả phố đang nhảy theo ông kìa!",
-   "rd": "쩌이! 까 포 당 냐이 테오 옹 끼어!",
-   "ko": "헐! 거리 사람들이 다 너 따라 춰!",
+   "tl": "Trời ơi! Cả phố nhảy theo ông kìa! Dễ thương ghê!",
+   "rd": "쩌이 어이! 까 포 냐이 테오 옹 끼어! 예 트엉 게!",
+   "ko": "헐! 거리 사람들이 다 너 따라 춰! 귀여워 죽겠네!",
    "note": "카오스",
    "tags": [],
    "twist": true
@@ -112,5 +112,5 @@
    "twist": false
   }
  ],
- "review": "2026-11-03 초안. Grok 재작성·Gemini 남부 검수 대기"
+ "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_rooftop_s4_grok_rewrite2.md) 반영. Gemini 남부 검수 대기"
 }

@@ -64,9 +64,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Tụi mình nói \"tụi mình\", nghe thân hơn.",
-   "rd": "뚜이 민 노이 \"뚜이 민\", 응에 턴 헌.",
-   "ko": "우리는 '뚜이민'이라고 해요, 더 친근하게 들려요.",
+   "tl": "Tụi mình nói \"tụi mình\", nghe thân hơn ghê.",
+   "rd": "뚜이 민 노이 \"뚜이 민\", 응에 턴 헌 게.",
+   "ko": "우리는 '뚜이민'이라고 해요, 훨씬 친근하게 들려요.",
    "note": "tụi mình = 우리(남부, 친근)",
    "tags": [],
    "twist": false
@@ -84,10 +84,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Ủa… vậy là bạn rủ mình đi ăn hả?",
-   "rd": "우어… 버이 라 반 루 민 디 안 하?",
-   "ko": "어… 그럼 지금 저한테 밥 먹자고 한 거예요?",
-   "note": "반전·심쿵: rủ = 같이 하자고 하다",
+   "tl": "Ủa… bạn rủ mình đi ăn hả? Tim đập ghê nè!",
+   "rd": "우어… 반 루 민 디 안 하? 띰 덥 게 네!",
+   "ko": "어… 저한테 밥 먹자고 한 거예요? 심장이 막 뛰네요!",
+   "note": "rủ = 권하다·꼬시다 · tim đập = 심장이 뛰다 — 심쿵",
    "tags": [],
    "twist": true
   },
@@ -112,5 +112,5 @@
    "twist": false
   }
  ],
- "review": "2026-11-03 초안. Grok 재작성·Gemini 남부 검수 대기"
+ "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_school_s3_grok_rewrite2.md) 반영. Gemini 남부 검수 대기"
 }
