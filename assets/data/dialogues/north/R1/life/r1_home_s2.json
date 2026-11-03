@@ -1,0 +1,115 @@
+{
+ "id": "r1_home_s2",
+ "region": "R1",
+ "variant": "north",
+ "place": "home",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "life",
+  "travel"
+ ],
+ "title": "비밀번호는 '할머니가 너 예뻐해'",
+ "emoji": "📶",
+ "scene": "홈스테이 집. 할머니의 와이파이 비밀번호가 다정한데, 동네 사람들이 다 쓰고 있다",
+ "speakers": {
+  "A": "{name}",
+  "B": "bà(집주인 할머니)"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "bà ơi",
+  "nha",
+  "hoài",
+  "rồi",
+  "quên mất"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Bà ơi, cho cháu hỏi mật khẩu wifi với ạ.",
+   "rd": "바 어이, 쪼 짜우 호이 멋 커우 와이파이 버이 아.",
+   "ko": "할머니, 와이파이 비밀번호 좀 여쭤봐도 돼요?",
+   "note": "cho con hỏi = 여쭤봐도 될까요(공손)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "\"Bà quý cháu\" viết liền, không dấu nhé.",
+   "rd": "\"바 꾸이 짜우\" 비엣 리엔, 콩 저우 녜.",
+   "ko": "'바꾸이짜우'(할머니가 너 예뻐해) 붙여서, 성조 없이 써.",
+   "note": "viết liền = 붙여 쓰다 · dấu = 성조 부호 — 심쿵(다정한 비밀번호)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Vâng… \"baquychau\". Ơ, sai rồi bà ạ.",
+   "rd": "벙… \"바꾸이짜우\". 어, 싸이 조이 바 아.",
+   "ko": "네… '바꾸이짜우'. 어, 틀렸대요 할머니.",
+   "note": "sai = 틀리다",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "À, đổi rồi! Giờ là \"baquychaunhieu\".",
+   "rd": "아, 도이 조이! 저 라 \"바꾸이짜우니에우\".",
+   "ko": "아, 바꿨지! 이제 '바꾸이짜우니에우'(많이 예뻐해)야.",
+   "note": "đổi = 바꾸다",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Vâng được rồi ạ! Mà sao bà đổi thế ạ?",
+   "rd": "벙 드억 조이 아! 마 싸오 바 도이 테 아?",
+   "ko": "네, 됐어요 할머니! 근데 왜 바꾸셨어요?",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Tại hàng xóm dùng ké mãi đấy.",
+   "rd": "따이 항 쏨 중 께 마이 더이.",
+   "ko": "이웃들이 자꾸 얹혀 써서.",
+   "note": "xài ké = 남의 것에 얹혀 쓰다(남부)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Ơ, thế sao có hai mươi người đang dùng ạ?",
+   "rd": "어, 테 싸오 꼬 하이 므어이 응어이 당 중 아?",
+   "ko": "어, 그럼 왜 스무 명이 쓰고 있어요?",
+   "note": "hai chục = 스물(남부 구어) · xài = 쓰다(남부)",
+   "tags": [],
+   "twist": true
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Giời! Bà bảo cả xóm rồi, quên mất!",
+   "rd": "저이! 바 바오 까 쏨 조이, 꿴 멋!",
+   "ko": "어머! 동네에 다 알려 줬네, 깜빡했다!",
+   "note": "quên mất tiêu = 까맣게 잊다(남부) — 외우고 싶은 한 줄",
+   "tags": [],
+   "twist": false
+  }
+ ],
+ "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 대기"
+}

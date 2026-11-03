@@ -8,8 +8,8 @@ sys.path.insert(0, '/Users/talkverse/Hanja/tools'); import grok_cdp as g
 g.BASE = 'http://127.0.0.1:' + os.environ.get('GROK_CDP_PORT', '9226')
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ART = os.path.expanduser('~/talkverse/vi-art')
-SHEET = '/tmp/grok_att/char_vi_03_sheet.jpg'  # M4 경로(scp macmini4:/tmp/grok_att/) — 주인공 시트
-TONE = '/tmp/grok_att/cast_vi_01_sheet.jpg'  # 조연 6명 시트
+SHEET = '/tmp/grok_att/vi/char_vi_03_sheet.jpg'  # M4 경로(scp macmini4:/tmp/grok_att/) — 주인공 시트
+TONE = '/tmp/grok_att/vi/cast_vi_01_sheet.jpg'  # 조연 6명 시트
 # Grok 은 M4 Chrome(2026-11-03 사용자 지시, ~/talkverse/GROK_M4_LOGIN.md) — 첨부는 브라우저가 있는 M4 경로여야 한다(scp macmini4:/tmp/grok_att/)
 if os.environ.get('GROK_ATT_DIR'):
     SHEET = os.path.join(os.environ['GROK_ATT_DIR'], 'char_vi_03_sheet.jpg'); TONE = os.path.join(os.environ['GROK_ATT_DIR'], 'cast_vi_01_sheet.jpg')

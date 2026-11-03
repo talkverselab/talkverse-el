@@ -1,0 +1,115 @@
+{
+ "id": "r1_office_s1",
+ "region": "R1",
+ "variant": "north",
+ "place": "office",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel",
+  "work"
+ ],
+ "title": "12층? 21층!",
+ "emoji": "🏢",
+ "scene": "회사 건물 로비. 옥상 카페를 찾던 학습자가 층을 잘못 듣고 회사 회의실에 들어가 회의에 끼게 된다",
+ "speakers": {
+  "A": "{name}",
+  "B": "chị(회사 선배)"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "slip",
+ "flags": [],
+ "expressions": [
+  "chị ơi",
+  "nha",
+  "lầu",
+  "mà",
+  "lộn"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Chị ơi, quán cà phê trên sân thượng ở đâu ạ?",
+   "rd": "찌 어이, 꽌 까 페 쩬 썬 트엉 어 더우 아?",
+   "ko": "저기요, 옥상 카페가 어디예요?",
+   "note": "sân thượng = 옥상",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Tầng mười hai nhé, em đi thang máy đằng kia.",
+   "rd": "떵 므어이 하이 녜, 엠 디 탕 마이 당 끼어.",
+   "ko": "12층이에요, 저쪽 엘리베이터 타세요.",
+   "note": "đằng đó = 저쪽",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Vâng, cảm ơn chị. Tầng mười hai…",
+   "rd": "벙, 깜 언 찌. 떵 므어이 하이…",
+   "ko": "감사합니다. 12층…",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Ơ, sao em vào phòng họp công ty chị thế?",
+   "rd": "어, 싸오 엠 바오 퐁 헙 꽁 띠 찌 테?",
+   "ko": "어, 왜 저희 회사 회의실에 들어오셨어요?",
+   "note": "chi = 왜(남부) · phòng họp = 회의실",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ơ? Em tưởng chị bảo tầng mười hai ạ…",
+   "rd": "어? 엠 뜨엉 찌 바오 떵 므어이 하이 아…",
+   "ko": "네? 12층이라고 하신 줄 알았는데요…",
+   "note": "tưởng = ~인 줄 알다 — 따지지 않고 부드럽게",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Chết, chị nói nhầm! Tầng hai mươi mốt!",
+   "rd": "쩻, 찌 노이 념! 떵 하이 므어이 못!",
+   "ko": "헉, 제가 잘못 말했네요! 21층이에요!",
+   "note": "반전: nói lộn = 잘못 말하다(남부)",
+   "tags": [],
+   "twist": true
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Mà sếp của chị mời em ngồi họp luôn rồi ạ…",
+   "rd": "마 쎕 꾸어 찌 머이 엠 응오이 헙 루온 조이 아…",
+   "ko": "근데 선배님 상사분이 저보고 회의에 같이 앉으래요…",
+   "note": "카오스: 관광객이 회의에 끼임. sếp = 상사",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Thôi, chị dẫn em lên. Cà phê chị mời nhé!",
+   "rd": "토이, 찌 전 엠 렌. 까 페 찌 머이 녜!",
+   "ko": "아이고, 제가 모셔다드릴게요. 커피는 제가 살게요!",
+   "note": "thôi = 아이고(수습하는 말) · bao = 한턱내다",
+   "tags": [],
+   "twist": false
+  }
+ ],
+ "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 대기"
+}

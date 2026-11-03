@@ -1,0 +1,116 @@
+{
+ "id": "r1_market_s2",
+ "region": "R1",
+ "variant": "south",
+ "place": "market",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "life",
+  "travel"
+ ],
+ "title": "매운 거 잘 먹어요(?)",
+ "emoji": "🥖",
+ "scene": "길거리 반미 수레. 학습자가 매운 걸 잘 먹는다고 큰소리쳤다가 베트남 고추에 운다",
+ "speakers": {
+  "A": "{name}",
+  "B": "cô(시장 과일가게 아주머니)"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "cô ơi",
+  "có liền",
+  "nha",
+  "hông",
+  "nè",
+  "thiệt"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Cô ơi, cho con một ổ bánh mì nha.",
+   "rd": "꼬 어이, 쪼 꼰 못 오 반 미 냐.",
+   "ko": "아주머니, 반미 하나 주세요.",
+   "note": "ổ = 덩어리(빵 분류사, 남부)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Có liền! Con ăn cay được hông?",
+   "rd": "꼬 리엔! 꼰 안 까이 득 홍?",
+   "ko": "바로 돼! 매운 거 먹을 수 있어?",
+   "note": "có liền = 바로 나와요(남부)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ, con ăn cay giỏi lắm cô.",
+   "rd": "야, 꼰 안 까이 요이 람 꼬.",
+   "ko": "네, 저 매운 거 잘 먹어요.",
+   "note": "giỏi = 잘하다",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Vậy cô bỏ ớt nhiều nhiều nha.",
+   "rd": "버이 꼬 보 엇 니에우 니에우 냐.",
+   "ko": "그럼 고추 듬뿍 넣어 줄게.",
+   "note": "bỏ = 넣다(남부) · nhiều nhiều = 듬뿍",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Dạ… ủa, sao đỏ lè hết vậy cô?",
+   "rd": "야… 우어, 싸오 도 래 헷 버이 꼬?",
+   "ko": "네… 어, 왜 이렇게 새빨개요?",
+   "note": "đỏ lè = 새빨갛다(남부, 고추·소스 색)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ớt hiểm đó con! Người Việt ăn vô cũng khóc mà.",
+   "rd": "엇 히엠 도 꼰! 응어이 비엣 안 보 꿍 콕 마.",
+   "ko": "쥐똥고추야! 베트남 사람도 먹으면 운다니까.",
+   "note": "카오스 시작: ớt hiểm = 쥐똥고추(아주 매운 품종)",
+   "tags": [],
+   "twist": true
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Trời ơi… cay quá! Cô cho con miếng nước với!",
+   "rd": "쩌이 어이… 까이 꽈! 꼬 쪼 꼰 미엥 느억 버이!",
+   "ko": "아이고… 너무 매워요! 물 좀 주세요!",
+   "note": "cho con miếng nước = 물 좀 주세요(공손)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Nè, nước mía nè. Mặt con đỏ dễ thương ghê!",
+   "rd": "네, 느억 미어 네. 맛 꼰 도 예 트엉 게!",
+   "ko": "자, 사탕수수 주스. 얼굴 빨개진 거 귀엽네!",
+   "note": "dễ thương = 귀엽다 — 다정한 끝(심쿵)",
+   "tags": [],
+   "twist": false
+  }
+ ],
+ "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_market_s2_grok_rewrite2.md) 좋은 줄 반영. Gemini 남부 검수 반영(r1_market_s2_gemini.md: đỏ lè·ăn vô·물 달라는 말 공손하게)"
+}

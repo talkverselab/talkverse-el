@@ -33,8 +33,27 @@ def check(e):
         if not t.get('ko'): errs.append(f"{t['num']}턴 한국어 없음")
     return errs
 
+# 절벽 구간 일치률(사용자 요청 2026-11-03) — 남·북 짝은 같은 단어로 센다
+PAIRS = {'hông': 'không', 'ừa': 'ừ', 'giùm': 'giúp', 'mắc': 'đắt', 'tui': 'tôi', 'coi': 'xem', 'vô': 'vào',
+         'thiệt': 'thật', 'ốm': 'gầy', 'mập': 'béo', 'chén': 'bát', 'ký': 'cân', 'ngàn': 'nghìn', 'lầu': 'tầng',
+         'nhé': 'nha', 'thế': 'vậy', 'đấy': 'đó', 'cháu': 'con'}
+def tiers():
+    out = {}
+    for line in open(ROOT / 'corpus/analysis_vi/vi_app_tiers.csv', encoding='utf-8-sig'):
+        p = line.strip().split(',')
+        if p[0] != 'rank': out.setdefault(p[1].lower(), p[4])
+    return out
+def toks(s):
+    s = re.sub(r'\{name\}', '', s.lower())
+    return [t for t in re.split(r"[\s,.!?…:;\"'()“”‘’\-]+", s) if t]
+def coverage(e, T):
+    ws = [PAIRS.get(w, w) for t in e['turns'] for w in toks(t['tl'])]
+    if not ws: return 0
+    return 100 * sum(1 for w in ws if T.get(w) in ('R1', 'R2', 'R3', 'R4')) / len(ws)
+
 if __name__ == '__main__':
     cmd, files = sys.argv[1], sys.argv[2:]
+    T = tiers()
     for f in files:
         e = load(f)
         if cmd == 'prompt': print(prompt(e, 'rewrite_grok_vi.md'))
@@ -42,8 +61,14 @@ if __name__ == '__main__':
         elif cmd == 'check':
             errs = check(e)
             if e.get('twist_type') not in ('chaos', 'slip', 'reveal', 'emotion', 'ignore'): errs.append('twist_type 없음')
-            print(f"{e['id']}: {'OK' if not errs else '; '.join(errs)}")
+            cov = coverage(e, T)
+            warn = '' if cov >= 80 else f' (절벽 R1~R4 {cov:.0f}% < 80% 목표, 경고)'
+            print(f"{e['id']}: {'OK' if not errs else '; '.join(errs)} · R1~R4 {cov:.0f}%{warn}")
     if cmd == 'check' and files:
         from collections import Counter
         c = Counter(load(f).get('twist_type') for f in files)
         print('반전 비율', dict(c), f"chaos {100 * c['chaos'] // len(files)}% (목표 30%+)")
+        used = {PAIRS.get(w, w) for f in files for t in load(f)['turns'] for w in toks(t['tl'])}
+        skip = {'mày', 'tao', 'ta'}  # R1 여행 장면에 안 맞는 하대·반말
+        miss = [w for w, l in T.items() if l == 'R1' and w not in used and w not in skip]
+        print(f'아직 안 쓴 R1 단어 {len(miss)}개:', ' '.join(miss))

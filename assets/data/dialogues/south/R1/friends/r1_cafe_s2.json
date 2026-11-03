@@ -1,0 +1,115 @@
+{
+ "id": "r1_cafe_s2",
+ "region": "R1",
+ "variant": "south",
+ "place": "cafe",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "life",
+  "travel"
+ ],
+ "title": "채소를 다 넣었더니",
+ "emoji": "🍜",
+ "scene": "퍼 가게. 학습자가 곁들이는 채소 바구니를 전부 그릇에 넣어 버린다",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(퍼 가게 점원)"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "hay",
+  "nha",
+  "hả",
+  "luôn",
+  "mà"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Anh ăn phở tái hay chín ạ?",
+   "rd": "안 안 퍼 따이 하이 찐 아?",
+   "ko": "퍼는 살짝 익힌 고기로 드려요, 익힌 걸로 드려요?",
+   "note": "tái = 살짝 익힌 · chín = 익힌",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Ờ… cái nào ngon hơn em?",
+   "rd": "어… 까이 나오 응온 헌 엠?",
+   "ko": "음… 어느 쪽이 더 맛있어요?",
+   "note": "cái nào = 어느 것",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Tái nha anh, thịt mềm lắm.",
+   "rd": "따이 냐 안, 팃 멤 람.",
+   "ko": "따이요, 고기가 엄청 부드러워요.",
+   "note": "mềm = 부드럽다",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Vậy cho anh phở tái nha em.",
+   "rd": "버이 쪼 안 퍼 따이 냐 엠.",
+   "ko": "그럼 따이로 주세요.",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Rau của anh đây nha.",
+   "rd": "라우 꾸어 안 더이 냐.",
+   "ko": "채소 여기 있어요.",
+   "note": "rau = 채소(곁들이는 허브)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Bỏ hết vô tô luôn hả em?",
+   "rd": "보 헷 보 또 루온 하 엠?",
+   "ko": "전부 그릇에 넣어도 돼요?",
+   "note": "tô = 큰 그릇(남부)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ủa, anh bỏ hết vô luôn rồi hả? Nhiều quá trời!",
+   "rd": "우어, 안 보 헷 보 루온 로이 하? 니에우 꽈 쩌이!",
+   "ko": "어머, 다 넣으셨어요? 엄청 많아요!",
+   "note": "카오스: 바구니째 다 넣음. quá trời = 엄청(남부)",
+   "tags": [],
+   "twist": true
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Ngon mà! Mai cho anh thêm một rổ nha!",
+   "rd": "응온 마! 마이 쪼 안 템 못 로 냐!",
+   "ko": "맛있는데요! 내일은 한 바구니 더 주세요!",
+   "note": "rổ = 바구니 — 카오스 한 방",
+   "tags": [],
+   "twist": false
+  }
+ ],
+ "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_cafe_s2_grok_rewrite2.md) 좋은 줄 반영. Gemini 남부 검수 반영(r1_cafe_s2_gemini.md: 점원 ạ·rau của anh·숲 비유 삭제·호칭)"
+}
