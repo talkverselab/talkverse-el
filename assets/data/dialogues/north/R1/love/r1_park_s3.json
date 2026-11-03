@@ -1,0 +1,117 @@
+{
+ "id": "r1_park_s3",
+ "region": "R1",
+ "variant": "north",
+ "place": "park",
+ "draft": true,
+ "purpose": [
+  "travel",
+  "love"
+ ],
+ "domain": [
+  "love",
+  "travel"
+ ],
+ "title": "개 열 마리와 인생 사진",
+ "emoji": "🐶",
+ "scene": "공원. 그녀의 강아지가 학습자에게 달려오고, 같이 셀카를 찍으려는데 강아지가 동네 개들을 다 데려온다",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(여자 주인공)"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "xin lỗi",
+  "không sao",
+  "nó",
+  "chung",
+  "đâu rồi",
+  "nha"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Ơ! Xin lỗi anh, chó em chạy lung tung quá.",
+   "rd": "어! 씬 로이 안, 쪼 엠 짜이 룽 뚱 꽈.",
+   "ko": "어머! 죄송해요, 저희 강아지가 막 뛰어다녀서요.",
+   "note": "lung tung = 마구·이리저리 — 여성이 먼저 말을 검",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Không sao. Nó đáng yêu quá.",
+   "rd": "콩 싸오. 노 당 이에우 꽈.",
+   "ko": "괜찮아요. 엄청 귀엽네요.",
+   "note": "nó = 그것·걔",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Nó tên Bông. Nó thích anh đấy.",
+   "rd": "노 뗀 봉. 노 틱 안 더이.",
+   "ko": "이름은 봉이에요. 오빠가 좋은가 봐요.",
+   "note": "Bông = 솜(흔한 강아지 이름) — 심쿵(강아지 핑계)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Thế mình chụp ảnh chung với Bông nhé?",
+   "rd": "테 민 쭙 아인 쭝 버이 봉 녜?",
+   "ko": "그럼 봉이랑 같이 사진 찍을까요?",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Vâng! Một, hai, ba… ơ, Bông đâu rồi?",
+   "rd": "벙! 못, 하이, 바… 어, 봉 더우 조이?",
+   "ko": "네! 하나, 둘, 셋… 어, 봉 어디 갔지?",
+   "note": "đâu rồi = 어디 갔지",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Giời! Nó kéo cả đàn chó đến luôn!",
+   "rd": "저이! 노 깨오 까 단 쪼 덴 루온!",
+   "ko": "헉! 동네 개들을 다 데려왔어요!",
+   "note": "카오스: cả bầy = 무리 전체",
+   "tags": [],
+   "twist": true
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ảnh này có mười con chó với hai người!",
+   "rd": "아인 나이 꼬 므어이 꼰 쪼 버이 하이 응어이!",
+   "ko": "이 사진에 개 열 마리랑 사람 둘이에요!",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Ảnh đẹp nhất đời anh đấy. Em gửi cho anh nhé?",
+   "rd": "아인 뎁 녓 더이 안 더이. 엠 그이 쪼 안 녜?",
+   "ko": "제 인생 사진이에요. 저한테 보내 줄래요?",
+   "note": "gửi cho anh = 나한테 보내다 — 연락처를 묻는 여운(심쿵)",
+   "tags": [],
+   "twist": false
+  }
+ ],
+ "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 대기"
+}

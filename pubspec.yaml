@@ -88,12 +88,16 @@ flutter:
     - assets/data/dialogues/south/
     - assets/data/dialogues/south/R1/friends/
     - assets/data/dialogues/south/R1/life/
+    - assets/data/dialogues/south/R1/work/
+    - assets/data/dialogues/south/R1/study/
     - assets/data/dialogues/south/R1/travel/
     - assets/data/dialogues/south/R1/culture/
     - assets/data/dialogues/south/R1/love/
     - assets/data/dialogues/north/
     - assets/data/dialogues/north/R1/friends/
     - assets/data/dialogues/north/R1/life/
+    - assets/data/dialogues/north/R1/work/
+    - assets/data/dialogues/north/R1/study/
     - assets/data/dialogues/north/R1/travel/
     - assets/data/dialogues/north/R1/culture/
     - assets/data/dialogues/north/R1/love/

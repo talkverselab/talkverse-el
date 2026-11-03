@@ -1,0 +1,115 @@
+{
+ "id": "r1_moto_s4",
+ "region": "R1",
+ "variant": "north",
+ "place": "moto",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel",
+  "life"
+ ],
+ "title": "7천 동에 50만 동 지폐",
+ "emoji": "🚌",
+ "scene": "시내버스. 학습자가 50만 동 지폐밖에 없자 안내원 아저씨가 버스 사람들에게 잔돈을 모아 준다",
+ "speakers": {
+  "A": "{name}",
+  "B": "chú(버스 안내원)"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "chứ",
+  "đâu có",
+  "hông",
+  "ai",
+  "mà"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Chú ơi, xe này có đi chợ Bến Thành không ạ?",
+   "rd": "쭈 어이, 쎄 나이 꼬 디 쩌 벤 탄 콩 아?",
+   "ko": "아저씨, 이 버스 벤탄 시장 가요?",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Có chứ! Lên đi cháu, bảy nghìn.",
+   "rd": "꼬 쯔! 렌 디 짜우, 바이 응인.",
+   "ko": "가지! 타, 7천 동이야.",
+   "note": "chứ = 당연하지(강조)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Vâng… cháu chỉ có tờ năm trăm nghìn.",
+   "rd": "벙… 짜우 찌 꼬 떠 남 짬 응인.",
+   "ko": "저… 50만 동짜리밖에 없어요.",
+   "note": "tờ = 장(지폐)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Giời! Năm trăm? Chú làm gì có tiền trả lại.",
+   "rd": "저이! 남 짬? 쭈 람 지 꼬 띠엔 짜 라이.",
+   "ko": "헉! 50만? 거스름돈이 없는데.",
+   "note": "tiền thối = 거스름돈(남부)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Thế… cháu xuống ạ chú?",
+   "rd": "테… 짜우 쑤옹 아 쭈?",
+   "ko": "그럼… 내려야 해요?",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Khoan! Mọi người ơi, ai có tiền lẻ không?",
+   "rd": "코안! 모이 응어이 어이, 아이 꼬 띠엔 레 콩?",
+   "ko": "잠깐! 여러분, 잔돈 있는 분?",
+   "note": "카오스 시작: tiền lẻ = 잔돈 · ai = 누구",
+   "tags": [],
+   "twist": true
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Ơ… sao cả xe đưa tiền cho cháu thế ạ?",
+   "rd": "어… 싸오 까 쎄 드어 띠엔 쪼 짜우 테 아?",
+   "ko": "어… 왜 버스 사람들이 다 저한테 돈을 줘요?",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Vì người Sài Gòn tốt bụng lắm mà!",
+   "rd": "비 응어이 싸이 곤 똣 붕 람 마!",
+   "ko": "사이공 사람들은 인심이 좋거든!",
+   "note": "tốt bụng = 마음씨 좋다 — 다정한 끝",
+   "tags": [],
+   "twist": false
+  }
+ ],
+ "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 대기"
+}

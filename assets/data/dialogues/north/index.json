@@ -18,6 +18,12 @@
   "R1/life/r1_market_s3.json",
   "R1/culture/r1_rooftop_s2.json",
   "R1/love/r1_park_s2.json",
-  "R1/friends/r1_cafe_s3.json"
+  "R1/friends/r1_cafe_s3.json",
+  "R1/life/r1_home_s4.json",
+  "R1/travel/r1_moto_s4.json",
+  "R1/culture/r1_rooftop_s3.json",
+  "R1/love/r1_park_s3.json",
+  "R1/study/r1_school_s2.json",
+  "R1/work/r1_office_s2.json"
  ]
 }

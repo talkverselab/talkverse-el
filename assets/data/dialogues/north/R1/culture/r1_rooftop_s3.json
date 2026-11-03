@@ -1,0 +1,117 @@
+{
+ "id": "r1_rooftop_s3",
+ "region": "R1",
+ "variant": "north",
+ "place": "rooftop",
+ "draft": true,
+ "purpose": [
+  "travel",
+  "making_friends"
+ ],
+ "domain": [
+  "culture",
+  "friends"
+ ],
+ "title": "한국 가수인 줄",
+ "emoji": "🎤",
+ "scene": "노래방. 노래 못한다던 학습자가 한국 노래를 부르자 옆방 사람들이 한국 가수인 줄 알고 몰려온다",
+ "speakers": {
+  "A": "{name}",
+  "B": "bạn(학교 친구)"
+ },
+ "register": "casual",
+ "twist": 5,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "hông",
+  "cũng",
+  "ai",
+  "muốn",
+  "tưởng",
+  "luôn"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Đi hát karaoke không cậu?",
+   "rd": "디 핫 까라오께 콩 꺼우?",
+   "ko": "노래방 갈래?",
+   "note": "hát karaoke = 노래방 가다",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Được, nhưng tớ hát dở lắm đấy.",
+   "rd": "드억, 니응 떠 핫 저 람 더이.",
+   "ko": "좋아, 근데 나 노래 엄청 못해.",
+   "note": "dở = 못하다·별로(남부)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Không sao, ở đây ai cũng hát dở.",
+   "rd": "콩 싸오, 어 더이 아이 꿍 핫 저.",
+   "ko": "괜찮아, 여기선 다 못 불러.",
+   "note": "ai cũng = 누구나 다",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Thế tớ hát bài tiếng Hàn nhé.",
+   "rd": "테 떠 핫 바이 띠엥 한 녜.",
+   "ko": "그럼 한국 노래 부를게.",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Giời! Sao phòng bên cạnh sang đây hết thế?",
+   "rd": "저이! 싸오 퐁 벤 깐 쌍 더이 헷 테?",
+   "ko": "헐! 왜 옆방 사람들이 다 넘어와?",
+   "note": "카오스: phòng bên cạnh = 옆방",
+   "tags": [],
+   "twist": true
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Ơ, mấy người đó muốn chụp ảnh với tớ à?",
+   "rd": "어, 머이 응어이 도 무온 쭙 아인 버이 떠 아?",
+   "ko": "어, 그 사람들이 나랑 사진 찍고 싶어 하는 거야?",
+   "note": "mấy người đó = 그 사람들",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Họ tưởng cậu là ca sĩ Hàn đấy!",
+   "rd": "호 뜨엉 꺼우 라 까 씨 한 더이!",
+   "ko": "너를 한국 가수인 줄 알아!",
+   "note": "tưởng = ~인 줄 알다 · ca sĩ = 가수",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Thế… tớ ký tên luôn nhé!",
+   "rd": "테… 떠 끼 뗀 루온 녜!",
+   "ko": "그럼… 사인도 해 줄게!",
+   "note": "ký tên = 사인하다 — 외우고 싶은 한 줄",
+   "tags": [],
+   "twist": false
+  }
+ ],
+ "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 대기"
+}

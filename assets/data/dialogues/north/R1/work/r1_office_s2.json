@@ -1,0 +1,116 @@
+{
+ "id": "r1_office_s2",
+ "region": "R1",
+ "variant": "north",
+ "place": "office",
+ "draft": true,
+ "purpose": [
+  "travel",
+  "love"
+ ],
+ "domain": [
+  "work",
+  "love"
+ ],
+ "title": "5번 테이블 잘생긴 오빠",
+ "emoji": "🧋",
+ "scene": "회사 건물 1층 코워킹 카페. 선배 언니가 밀크티를 잘못 받았는데 컵에 학습자를 향한 점원의 메모가 있다",
+ "speakers": {
+  "A": "{name}",
+  "B": "chị(회사 선배)"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "của",
+  "mà",
+  "chắc",
+  "đừng",
+  "nha"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Em ơi, cốc trà sữa này của em à?",
+   "rd": "엠 어이, 꼽 짜 스어 나이 꾸어 엠 아?",
+   "ko": "저기, 이 밀크티 네 거야?",
+   "note": "trà sữa = 밀크티",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Không ạ, em gọi cà phê đen mà chị.",
+   "rd": "콩 아, 엠 고이 까 페 덴 마 찌.",
+   "ko": "아니요, 저는 블랙커피 시켰는데요.",
+   "note": "gọi = 주문하다",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Thế chắc của chị rồi. Ơ, có chữ trên cốc này.",
+   "rd": "테 짝 꾸어 찌 조이. 어, 꼬 쯔 쩬 꼽 나이.",
+   "ko": "그럼 내 건가 보다. 어, 컵에 글씨가 있네.",
+   "note": "chắc = 아마",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Chữ gì thế chị?",
+   "rd": "쯔 지 테 찌?",
+   "ko": "뭐라고 써 있어요?",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "\"Anh đẹp trai bàn số năm.\"",
+   "rd": "\"안 뎁 짜이 반 쏘 남.\"",
+   "ko": "'5번 테이블 잘생긴 오빠'래.",
+   "note": "đẹp trai = 잘생기다",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Bàn số năm… là bàn của em mà!",
+   "rd": "반 쏘 남… 라 반 꾸어 엠 마!",
+   "ko": "5번 테이블… 제 자리인데요!",
+   "note": "반전: 메모가 학습자를 향함",
+   "tags": [],
+   "twist": true
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Thế là nhân viên quán thích em đấy!",
+   "rd": "테 라 년 비엔 꽌 틱 엠 더이!",
+   "ko": "그럼 카페 직원이 너 좋아하는 거네!",
+   "note": "nhân viên = 직원 — 심쿵",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Giời… thế chị đừng uống cốc đó nhé!",
+   "rd": "저이… 테 찌 등 우옹 꼽 도 녜!",
+   "ko": "아이고… 그럼 그 컵 마시지 마세요!",
+   "note": "외우고 싶은 한 줄",
+   "tags": [],
+   "twist": false
+  }
+ ],
+ "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 대기"
+}
