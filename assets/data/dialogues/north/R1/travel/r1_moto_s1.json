@@ -41,7 +41,29 @@
     "expr:hả",
     "expr:nè"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "đặt",
+     "đặt",
+     "닷"
+    ],
+    [
+     "xe ôm",
+     "xe ôm",
+     "쎄 옴"
+    ],
+    [
+     "Đội",
+     "đội",
+     "도이"
+    ],
+    [
+     "mũ",
+     "mũ",
+     "무"
+    ]
+   ]
   },
   {
    "num": 2,
@@ -54,7 +76,29 @@
     "expr:cảm ơn",
     "expr:hơi"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "cảm ơn",
+     "cảm ơn",
+     "깜 언"
+    ],
+    [
+     "mũ",
+     "mũ",
+     "무"
+    ],
+    [
+     "hơi",
+     "hơi",
+     "허이"
+    ],
+    [
+     "nhỏ",
+     "nhỏ",
+     "뇨"
+    ]
+   ]
   },
   {
    "num": 3,
@@ -67,7 +111,29 @@
     "expr:quá",
     "expr:đi đâu"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Đầu",
+     "đầu",
+     "더우"
+    ],
+    [
+     "hiện",
+     "hiện",
+     "히엔"
+    ],
+    [
+     "chỗ",
+     "chỗ",
+     "쪼"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ]
+   ]
   },
   {
    "num": 4,
@@ -79,7 +145,24 @@
    "tags": [
     "twist:말실수"
    ],
-   "twist": true
+   "twist": true,
+   "lemmas": [
+    [
+     "Chợ",
+     "chợ",
+     "쩌"
+    ],
+    [
+     "chợ",
+     "chợ",
+     "쩌"
+    ],
+    [
+     "Bến Tre",
+     "bến tre",
+     "벤 쩨"
+    ]
+   ]
   },
   {
    "num": 5,
@@ -92,7 +175,24 @@
     "expr:lắm",
     "expr:lận"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Bến Tre",
+     "bến tre",
+     "벤 쩨"
+    ],
+    [
+     "trăm",
+     "trăm",
+     "짬"
+    ],
+    [
+     "nghìn",
+     "nghìn",
+     "응인"
+    ]
+   ]
   },
   {
    "num": 6,
@@ -104,7 +204,14 @@
    "tags": [
     "expr:dạ không"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "cầu",
+     "cầu",
+     "꺼우"
+    ]
+   ]
   },
   {
    "num": 7,
@@ -117,7 +224,24 @@
     "expr:thôi",
     "expr:nha"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Bến Tre",
+     "bến tre",
+     "벤 쩨"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "cầu",
+     "cầu",
+     "꺼우"
+    ]
+   ]
   },
   {
    "num": 8,
@@ -129,7 +253,29 @@
    "tags": [
     "expr:chậm chậm"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Chợ",
+     "chợ",
+     "쩌"
+    ],
+    [
+     "Bến Thành",
+     "bến thành",
+     "벤 탄"
+    ],
+    [
+     "đầu",
+     "đầu",
+     "더우"
+    ],
+    [
+     "giúp",
+     "giúp",
+     "줍"
+    ]
+   ]
   }
  ],
  "twist_type": "chaos",

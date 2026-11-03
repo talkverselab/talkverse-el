@@ -39,7 +39,24 @@
    "ko": "오늘 밤 걷는 거리 갈래?",
    "note": "phố đi bộ = 걷는 거리(보행자 거리)",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Tối",
+     "tối",
+     "또이"
+    ],
+    [
+     "phố",
+     "phố",
+     "포"
+    ],
+    [
+     "bộ",
+     "bộ",
+     "보"
+    ]
+   ]
   },
   {
    "num": 2,
@@ -49,7 +66,19 @@
    "ko": "가자! 거기 엄청 재밌대.",
    "note": "nghe nói = ~래(들은 말)",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Nghe nói",
+     "nghe nói",
+     "응에 노이"
+    ],
+    [
+     "chỗ",
+     "chỗ",
+     "쪼"
+    ]
+   ]
   },
   {
    "num": 3,
@@ -59,7 +88,19 @@
    "ko": "저기 봐, 힙합 추는 사람 있어!",
    "note": "kìa = 저기(가리킴)",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "nhảy",
+     "nhảy",
+     "냐이"
+    ]
+   ]
   },
   {
    "num": 4,
@@ -69,7 +110,19 @@
    "ko": "대박! 어, 왜 저 사람들이 날 가리켜?",
    "note": "chỉ = 가리키다",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "thiệt",
+     "thiệt",
+     "티엣"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ]
+   ]
   },
   {
    "num": 5,
@@ -79,7 +132,19 @@
    "ko": "너보고 올라와서 같이 추재!",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "mời",
+     "mời",
+     "머이"
+    ],
+    [
+     "nhảy",
+     "nhảy",
+     "냐이"
+    ]
+   ]
   },
   {
    "num": 6,
@@ -89,7 +154,39 @@
    "ko": "나? 나 아침 체조밖에 못 추는데!",
    "note": "콜백: 공원 아침 체조(r1_park_s2)",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "nhảy",
+     "nhảy",
+     "냐이"
+    ],
+    [
+     "thể dục",
+     "thể dục",
+     "테 육"
+    ],
+    [
+     "buổi",
+     "buổi",
+     "부오이"
+    ],
+    [
+     "sáng",
+     "sáng",
+     "쌍"
+    ]
+   ]
   },
   {
    "num": 7,
@@ -99,7 +196,29 @@
    "ko": "헐! 거리 사람들이 다 너 따라 춰! 귀여워 죽겠네!",
    "note": "카오스",
    "tags": [],
-   "twist": true
+   "twist": true,
+   "lemmas": [
+    [
+     "Cả",
+     "cả",
+     "까"
+    ],
+    [
+     "phố",
+     "phố",
+     "포"
+    ],
+    [
+     "nhảy",
+     "nhảy",
+     "냐이"
+    ],
+    [
+     "Dễ thương",
+     "dễ thương",
+     "예 트엉"
+    ]
+   ]
   },
   {
    "num": 8,
@@ -109,7 +228,34 @@
    "ko": "그럼… 내일 여기서 체조 교실 열어야겠다!",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "mở",
+     "mở",
+     "머"
+    ],
+    [
+     "lớp",
+     "lớp",
+     "럽"
+    ],
+    [
+     "thể dục",
+     "thể dục",
+     "테 육"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ]
+   ]
   }
  ],
  "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_rooftop_s4_grok_rewrite2.md) 반영. Gemini 남부 검수 대기"

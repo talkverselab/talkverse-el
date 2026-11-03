@@ -5,6 +5,9 @@ import 'package:flutter/foundation.dart' show debugPrint;
 import 'package:http/http.dart' as http;
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../core/app_prefs.dart';
+import 'content_sync.dart';
+
 /// 단어 그림 — talkverse.uk 공용 그림 저장소(2026-11-02 개통, 일본어앱 `art_service.dart` 와 같은 구조).
 ///
 /// - 목록 `GET https://auth.talkverse.uk/art/vi/manifest` (`?level=R1..R4`)
@@ -25,6 +28,7 @@ class ArtService {
   String _base = '';
   final Map<String, String> _byWord = {}; // word(소문자) → key_512
   final Map<String, int> _rankByWord = {};
+  final Map<String, ({String ko, String reading})> _glossByWord = {}; // 레마 칩·단어 시트용
   Future<void>? _loading;
   final Map<String, Map<int, String>> _scene = {}; // 편id → {컷 → URL}
   final Map<String, Future<void>> _sceneLoading = {};
@@ -65,16 +69,39 @@ class ArtService {
     return best == null ? null : MapEntry(best, _url(_byWord[best]!));
   }
 
+  /// 단어장(그림 DB) 항목 — 레마 칩용. 없으면 null.
+  Future<WordArt?> word(String base) async {
+    await _ensure();
+    final w = base.toLowerCase();
+    final key = _byWord[w];
+    if (key == null) return null;
+    final g = _glossByWord[w];
+    return WordArt(w, g?.ko ?? '', g?.reading ?? '', _base.isEmpty ? null : _url(key));
+  }
+
   /// 편의 장면 컷(턴 번호 1부터 → 컷 (num+1)~/2). 아직 vi 장면 컷이 없으면 null.
+  /// 학습자가 여자로 설정돼 있으면 여자판 컷(편id + '_f')을 먼저 — 없으면 기본 컷(2026-11-04).
   Future<String?> sceneCut(String episodeId, int turnNum, {bool large = false}) async {
+    final n = (turnNum + 1) ~/ 2;
+    if (AppPrefs.isFemale) {
+      final f = await _sceneCuts('${episodeId}_f', large: large);
+      if (f[n] != null) return f[n];
+    }
     final cuts = await _sceneCuts(episodeId, large: large);
     if (cuts.isEmpty) return null;
-    return cuts[(turnNum + 1) ~/ 2] ?? cuts[cuts.keys.last];
+    return cuts[n] ?? cuts[cuts.keys.last];
   }
 
   Future<Map<int, String>> _sceneCuts(String episodeId, {bool large = false}) async {
     final k = '$episodeId:${large ? 'L' : 'S'}';
     if (_scene.containsKey(k)) return _scene[k]!;
+    // 시작 때 받아 둔 전체 장면 매니페스트(ContentSync) — 편마다 네트워크를 타지 않는다(2026-11-04)
+    final idx = ContentSync.instance.sceneIndex[episodeId];
+    if (idx != null && idx.isNotEmpty) {
+      final b = ContentSync.instance.base;
+      return _scene[k] = {for (final e in idx.entries) e.key: '$b/${e.value}'};
+    }
+    if (ContentSync.instance.sceneIndex.isNotEmpty) return _scene[k] = const {}; // 색인에 없음 = 컷 없음
     await (_sceneLoading[k] ??= () async {
       final out = <int, String>{};
       try {
@@ -133,6 +160,7 @@ class ArtService {
     _base = (j['base'] as String?) ?? '';
     _byWord.clear();
     _rankByWord.clear();
+    _glossByWord.clear();
     for (final it in (j['items'] as List? ?? const [])) {
       final m = it as Map<String, dynamic>;
       final w = (m['word'] as String?)?.toLowerCase();
@@ -140,6 +168,14 @@ class ArtService {
       if (w == null || key == null) continue;
       _byWord[w] = key;
       _rankByWord[w] = (m['rank'] as num?)?.toInt() ?? 0;
+      _glossByWord[w] = (ko: m['ko'] as String? ?? '', reading: m['reading'] as String? ?? '');
     }
   }
+}
+
+/// 그림 DB 의 단어 한 개(레마 칩·단어 시트).
+class WordArt {
+  final String word, ko, reading;
+  final String? url;
+  const WordArt(this.word, this.ko, this.reading, this.url);
 }

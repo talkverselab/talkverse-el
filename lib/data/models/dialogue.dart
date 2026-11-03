@@ -1,18 +1,33 @@
+import '../../core/app_prefs.dart';
+
+/// 문장 내용어 하나 — 표면형(문장 속 철자)·기본형(소문자, 단어장 조회 키)·한글 독음. `tools/add_lemmas_vi.py` 가 채운다(2026-11-04).
+class Lemma {
+  final String surface, base, read;
+  const Lemma(this.surface, this.base, this.read);
+}
+
 /// 다이얼로그 한 줄. sp = 화자(A=anh 남, B=em 여).
 /// read = 한글 독음(R1 기초회화). R2는 빈 문자열.
+/// 화면·음성에는 [viText]·[koText]·[readText](`{name}` → 학습자 이름)를 쓴다.
 class DialogueLine {
   final String sp;
   final String vi;
   final String ko;
   final String read;
+  final List<Lemma> lemmas;
   const DialogueLine({
     required this.sp,
     required this.vi,
     required this.ko,
     this.read = '',
+    this.lemmas = const [],
   });
 
   bool get isA => sp == 'A';
+  bool get hasName => vi.contains('{name}') || ko.contains('{name}');
+  String get viText => AppPrefs.fill(vi);
+  String get koText => AppPrefs.fill(ko, hangul: true);
+  String get readText => AppPrefs.fill(read, hangul: true);
 
   factory DialogueLine.fromJson(Map<String, dynamic> j) => DialogueLine(
         sp: (j['sp'] as String? ?? 'A').toUpperCase(),
@@ -70,7 +85,13 @@ class Dialogue {
       targets: ((j['expressions'] as List<dynamic>?) ?? const []).map((e) => e.toString()).toList(growable: false),
       lines: [
         for (final t in turns)
-          DialogueLine(sp: (t['speaker'] as String? ?? 'A').toUpperCase(), vi: t['tl'] as String? ?? '', ko: t['ko'] as String? ?? '', read: t['rd'] as String? ?? ''),
+          DialogueLine(
+            sp: (t['speaker'] as String? ?? 'A').toUpperCase(),
+            vi: t['tl'] as String? ?? '',
+            ko: t['ko'] as String? ?? '',
+            read: t['rd'] as String? ?? '',
+            lemmas: [for (final l in (t['lemmas'] as List? ?? const [])) if (l is List && l.length >= 2) Lemma('${l[0]}', '${l[1]}', l.length > 2 ? '${l[2]}' : '')],
+          ),
       ],
     );
   }

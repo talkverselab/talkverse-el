@@ -39,7 +39,19 @@
    "ko": "아주머니, 이 셔츠 얼마예요?",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "áo",
+     "áo",
+     "아오"
+    ],
+    [
+     "bao nhiêu",
+     "bao nhiêu",
+     "바오 니에우"
+    ]
+   ]
   },
   {
    "num": 2,
@@ -49,7 +61,24 @@
    "ko": "15만 동이야. 엄청 예뻐!",
    "note": "trăm rưỡi = 15만(남부 구어)",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Trăm",
+     "trăm",
+     "짬"
+    ],
+    [
+     "rưỡi",
+     "rưỡi",
+     "르어이"
+    ],
+    [
+     "Đẹp",
+     "đẹp",
+     "뎁"
+    ]
+   ]
   },
   {
    "num": 3,
@@ -59,7 +88,19 @@
    "ko": "너무 비싸요. 10만 동 돼요?",
    "note": "được hông = 돼요?(남부)",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "mắc",
+     "mắc",
+     "막"
+    ],
+    [
+     "trăm",
+     "trăm",
+     "짬"
+    ]
+   ]
   },
   {
    "num": 4,
@@ -69,7 +110,24 @@
    "ko": "10만 동이면 모자도 하나 얹어 줄게.",
    "note": "thêm = 더(얹어)",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "trăm",
+     "trăm",
+     "짬"
+    ],
+    [
+     "thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "nón",
+     "nón",
+     "논"
+    ]
+   ]
   },
   {
    "num": 5,
@@ -79,7 +137,24 @@
    "ko": "저… 모자는 필요 없는데요.",
    "note": "đâu cần = 필요 없다(남부)",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "cần",
+     "cần",
+     "껀"
+    ],
+    [
+     "nón",
+     "nón",
+     "논"
+    ]
+   ]
   },
   {
    "num": 6,
@@ -89,7 +164,29 @@
    "ko": "그럼 바지랑 슬리퍼까지 얹어 줄게!",
    "note": "카오스: 깎을수록 더 받음",
    "tags": [],
-   "twist": true
+   "twist": true,
+   "lemmas": [
+    [
+     "thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "quần",
+     "quần",
+     "꾸언"
+    ],
+    [
+     "đôi",
+     "đôi",
+     "도이"
+    ],
+    [
+     "dép",
+     "dép",
+     "엡"
+    ]
+   ]
   },
   {
    "num": 7,
@@ -99,7 +196,29 @@
    "ko": "어 아주머니, 깎았는데 물건을 더 받아요?",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "bớt",
+     "bớt",
+     "벗"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
+    ],
+    [
+     "thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "đồ",
+     "đồ",
+     "도"
+    ]
+   ]
   },
   {
    "num": 8,
@@ -109,7 +228,24 @@
    "ko": "네가 귀여워서. 내일 친구들 데리고 와!",
    "note": "dẫn = 데려오다 — 장사 수완 한 방",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "dễ thương",
+     "dễ thương",
+     "예 트엉"
+    ],
+    [
+     "dẫn",
+     "dẫn",
+     "연"
+    ]
+   ]
   }
  ],
  "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_rooftop_s2_grok_rewrite2.md): 초안과 거의 같아 말끝만 참고. Gemini 남부 검수 반영(data/review/dialogues/r1_rooftop_s2_gemini.md)"

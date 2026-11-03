@@ -7,6 +7,7 @@ import '../core/theme.dart';
 import '../widgets/account_section.dart';
 import '../widgets/dialect_toggle.dart';
 import '../widgets/home_map.dart';
+import '../widgets/learner_setup_dialog.dart';
 import '../widgets/today_cut.dart';
 import '../widgets/dream_sky.dart';
 import '../data/repositories/dialogue_repository.dart';
@@ -424,7 +425,9 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
             children: [
               // 계정(Talkverse ID, 선택) · 평생 이용권 · 구매 복원
               const AccountSection(),
-              const SizedBox(height: 16),
+              const SizedBox(height: 4),
+              const LearnerTile(), // 회화 속 이름·성별(2026-11-04)
+              const SizedBox(height: 12),
               // 리듬 카드
               Container(
                 padding: const EdgeInsets.all(20),

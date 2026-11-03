@@ -53,7 +53,7 @@ class _ChatScreenState extends State<ChatScreen> {
 
   void _speak(DialogueLine l) {
     SpeechService.instance
-        .speak(l.vi, gender: l.isA ? Gender.male : Gender.female);
+        .speak(l.viText, gender: l.isA ? Gender.male : Gender.female);
   }
 
   void _revealNext() {
@@ -229,7 +229,7 @@ class _ChatScreenState extends State<ChatScreen> {
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         Flexible(
-                          child: Text(l.vi,
+                          child: Text(l.viText,
                               style: TextStyle(
                                   color: viColor,
                                   fontSize: 18,
@@ -247,7 +247,7 @@ class _ChatScreenState extends State<ChatScreen> {
                     ),
                     if (_showRead && l.read.isNotEmpty) ...[
                       const SizedBox(height: 4),
-                      Text(l.read,
+                      Text(l.readText,
                           style: TextStyle(
                               color: isA
                                   ? AppTheme.ink2.withValues(alpha: 0.65)
@@ -258,7 +258,7 @@ class _ChatScreenState extends State<ChatScreen> {
                     ],
                     if (_showKo) ...[
                       const SizedBox(height: 5),
-                      Text(l.ko,
+                      Text(l.koText,
                           style: TextStyle(
                               color: koColor, fontSize: 13.5, height: 1.2)),
                     ],

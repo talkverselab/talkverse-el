@@ -37,7 +37,14 @@
    "ko": "손님, 여행용 유심 사실래요?",
    "note": "sim du lịch = 여행용 유심",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "du lịch",
+     "du lịch",
+     "유 릭"
+    ]
+   ]
   },
   {
    "num": 2,
@@ -47,7 +54,8 @@
    "ko": "네, 유심 하나 주세요.",
    "note": "cho + 나 + 물건 = ~ 주세요",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": []
   },
   {
    "num": 3,
@@ -57,7 +65,24 @@
    "ko": "한 달짜리로 하실래요?",
    "note": "gói = 요금제",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "lấy",
+     "lấy",
+     "러이"
+    ],
+    [
+     "gói",
+     "gói",
+     "고이"
+    ],
+    [
+     "tháng",
+     "tháng",
+     "탕"
+    ]
+   ]
   },
   {
    "num": 4,
@@ -67,7 +92,8 @@
    "ko": "네, 좋아요, 좋아요.",
    "note": "dạ 연발 — 한국인의 '네' 습관 패러디(의도). được 만 쓰면 거만하게 들릴 수 있어 dạ 와 함께",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": []
   },
   {
    "num": 5,
@@ -77,7 +103,39 @@
    "ko": "충전기랑 셀카봉도 같이 하실래요?",
    "note": "cục sạc = 충전기(남부) · gậy chụp hình = 셀카봉",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "cục",
+     "cục",
+     "꿉"
+    ],
+    [
+     "sạc",
+     "sạc",
+     "싹"
+    ],
+    [
+     "gậy",
+     "gậy",
+     "거이"
+    ],
+    [
+     "chụp",
+     "chụp",
+     "쭙"
+    ],
+    [
+     "hình",
+     "hình",
+     "힌"
+    ]
+   ]
   },
   {
    "num": 6,
@@ -87,7 +145,19 @@
    "ko": "네… 네. 어, 왜 이렇게 많아요?",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ],
+    [
+     "đồ",
+     "đồ",
+     "도"
+    ]
+   ]
   },
   {
    "num": 7,
@@ -97,7 +167,24 @@
    "ko": "계속 '네' 하시는 거 귀엽네요! 전부 100만 동이에요.",
    "note": "카오스+심쿵. hoài = 계속(남부)",
    "tags": [],
-   "twist": true
+   "twist": true,
+   "lemmas": [
+    [
+     "dạ hoài",
+     "dạ hoài",
+     "야 호아이"
+    ],
+    [
+     "dễ thương",
+     "dễ thương",
+     "예 트엉"
+    ],
+    [
+     "một triệu",
+     "một triệu",
+     "못 찌에우"
+    ]
+   ]
   },
   {
    "num": 8,
@@ -107,7 +194,24 @@
    "ko": "100만 동이요?! 아니에요, 유심만 있으면 돼요!",
    "note": "dạ thôi = 아니에요(부드러운 거절) · chỉ cần … thôi = ~만 있으면 돼",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "triệu",
+     "triệu",
+     "찌에우"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "cần",
+     "cần",
+     "껀"
+    ]
+   ]
   }
  ],
  "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_moto_s2_grok_rewrite2.md) 좋은 줄 반영. Gemini 남부 검수 반영(r1_moto_s2_gemini.md: gói·가격 안내 호칭·thôi 완화)"

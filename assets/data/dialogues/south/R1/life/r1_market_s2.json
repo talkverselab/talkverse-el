@@ -39,7 +39,19 @@
    "ko": "아주머니, 반미 하나 주세요.",
    "note": "ổ = 덩어리(빵 분류사, 남부)",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "ổ",
+     "ổ",
+     "오"
+    ],
+    [
+     "bánh mì",
+     "bánh mì",
+     "반 미"
+    ]
+   ]
   },
   {
    "num": 2,
@@ -49,7 +61,19 @@
    "ko": "금방 돼! 매운 거 먹을 수 있어?",
    "note": "có liền = 바로 나와요(남부)",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "liền",
+     "liền",
+     "리엔"
+    ],
+    [
+     "ăn cay",
+     "ăn cay",
+     "안 까이"
+    ]
+   ]
   },
   {
    "num": 3,
@@ -59,7 +83,19 @@
    "ko": "네, 저 매운 거 잘 먹어요.",
    "note": "giỏi = 잘하다",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "ăn cay",
+     "ăn cay",
+     "안 까이"
+    ],
+    [
+     "giỏi",
+     "giỏi",
+     "요이"
+    ]
+   ]
   },
   {
    "num": 4,
@@ -69,7 +105,29 @@
    "ko": "그럼 고추 듬뿍 넣어 줄게.",
    "note": "bỏ = 넣다(남부) · nhiều nhiều = 듬뿍",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "bỏ",
+     "bỏ",
+     "보"
+    ],
+    [
+     "ớt",
+     "ớt",
+     "엇"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ]
+   ]
   },
   {
    "num": 5,
@@ -79,7 +137,19 @@
    "ko": "네… 어, 왜 이렇게 새빨개요?",
    "note": "đỏ lè = 새빨갛다(남부, 고추·소스 색)",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "đỏ",
+     "đỏ",
+     "도"
+    ],
+    [
+     "lè",
+     "lè",
+     "래"
+    ]
+   ]
   },
   {
    "num": 6,
@@ -89,7 +159,34 @@
    "ko": "쥐똥고추야! 베트남 사람도 먹으면 운다니까.",
    "note": "카오스 시작: ớt hiểm = 쥐똥고추(아주 매운 품종)",
    "tags": [],
-   "twist": true
+   "twist": true,
+   "lemmas": [
+    [
+     "Ớt hiểm",
+     "ớt hiểm",
+     "엇 히엠"
+    ],
+    [
+     "Người",
+     "người",
+     "응어이"
+    ],
+    [
+     "Việt",
+     "việt",
+     "비엣"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "khóc",
+     "khóc",
+     "콕"
+    ]
+   ]
   },
   {
    "num": 7,
@@ -99,7 +196,19 @@
    "ko": "아이고… 너무 매워요! 물 좀 주세요!",
    "note": "cho con miếng nước = 물 좀 주세요(공손)",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "miếng",
+     "miếng",
+     "미엥"
+    ],
+    [
+     "nước",
+     "nước",
+     "느억"
+    ]
+   ]
   },
   {
    "num": 8,
@@ -109,7 +218,34 @@
    "ko": "자, 사탕수수 주스. 얼굴 빨개진 거 귀엽네!",
    "note": "dễ thương = 귀엽다 — 다정한 끝(심쿵)",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "nước",
+     "nước",
+     "느억"
+    ],
+    [
+     "mía",
+     "mía",
+     "미어"
+    ],
+    [
+     "Mặt",
+     "mặt",
+     "맛"
+    ],
+    [
+     "đỏ",
+     "đỏ",
+     "도"
+    ],
+    [
+     "dễ thương",
+     "dễ thương",
+     "예 트엉"
+    ]
+   ]
   }
  ],
  "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_market_s2_grok_rewrite2.md) 좋은 줄 반영. Gemini 남부 검수 반영(r1_market_s2_gemini.md: đỏ lè·ăn vô·물 달라는 말 공손하게)"

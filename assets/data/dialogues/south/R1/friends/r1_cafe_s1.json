@@ -42,7 +42,19 @@
     "expr:dạ",
     "form:uống gì"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ]
   },
   {
    "num": 2,
@@ -55,7 +67,24 @@
     "expr:cho",
     "expr:nha"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "cà phê",
+     "cà phê",
+     "까 페"
+    ],
+    [
+     "sữa",
+     "sữa",
+     "스어"
+    ],
+    [
+     "đá",
+     "đá",
+     "다"
+    ]
+   ]
   },
   {
    "num": 3,
@@ -67,7 +96,29 @@
    "tags": [
     "form:A hay B"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "bình thường",
+     "bình thường",
+     "빈 트엉"
+    ],
+    [
+     "ít",
+     "ít",
+     "잇"
+    ],
+    [
+     "ngọt",
+     "ngọt",
+     "응옷"
+    ]
+   ]
   },
   {
    "num": 4,
@@ -79,7 +130,14 @@
    "tags": [
     "twist:말실수"
    ],
-   "twist": true
+   "twist": true,
+   "lemmas": [
+    [
+     "ít",
+     "ít",
+     "잇"
+    ]
+   ]
   },
   {
    "num": 5,
@@ -92,7 +150,29 @@
     "expr:hả",
     "expr:lắm"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Ít",
+     "ít",
+     "잇"
+    ],
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ],
+    [
+     "chủ",
+     "chủ",
+     "쭈"
+    ]
+   ]
   },
   {
    "num": 6,
@@ -104,7 +184,24 @@
    "tags": [
     "expr:không phải"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "quán",
+     "quán",
+     "꽌"
+    ],
+    [
+     "nhìn",
+     "nhìn",
+     "닌"
+    ]
+   ]
   },
   {
    "num": 7,
@@ -117,7 +214,39 @@
     "expr:vậy",
     "expr:mà"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "chủ",
+     "chủ",
+     "쭈"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "Quán",
+     "quán",
+     "꽌"
+    ],
+    [
+     "bán",
+     "bán",
+     "반"
+    ],
+    [
+     "cà phê",
+     "cà phê",
+     "까 페"
+    ],
+    [
+     "dở",
+     "dở",
+     "여"
+    ]
+   ]
   },
   {
    "num": 8,
@@ -129,7 +258,24 @@
    "tags": [
     "expr:được rồi"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Ít",
+     "ít",
+     "잇"
+    ],
+    [
+     "ngọt",
+     "ngọt",
+     "응옷"
+    ],
+    [
+     "đương nhiên",
+     "đương nhiên",
+     "드엉 니엔"
+    ]
+   ]
   }
  ],
  "review": "2026-11-03 Grok v2(카오스·심쿵, data/review/dialogues/r1_cafe_s1_grok_rewrite2.md) 좋은 줄 반영 + 카오스 보강. Gemini 남부 검수 반영(data/review/dialogues/r1_cafe_s1_gemini.md: 당도 질문·anh chủ·호칭·ly dở·끝줄)",

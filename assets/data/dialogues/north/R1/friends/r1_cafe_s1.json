@@ -42,7 +42,19 @@
     "expr:dạ",
     "form:uống gì"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ]
   },
   {
    "num": 2,
@@ -55,7 +67,29 @@
     "expr:cho",
     "expr:nha"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "cốc",
+     "cốc",
+     "꼽"
+    ],
+    [
+     "cà phê",
+     "cà phê",
+     "까 페"
+    ],
+    [
+     "sữa",
+     "sữa",
+     "스어"
+    ],
+    [
+     "đá",
+     "đá",
+     "다"
+    ]
+   ]
   },
   {
    "num": 3,
@@ -67,7 +101,29 @@
    "tags": [
     "form:A hay B"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "bình thường",
+     "bình thường",
+     "빈 트엉"
+    ],
+    [
+     "ít",
+     "ít",
+     "잇"
+    ],
+    [
+     "ngọt",
+     "ngọt",
+     "응옷"
+    ]
+   ]
   },
   {
    "num": 4,
@@ -79,7 +135,14 @@
    "tags": [
     "twist:말실수"
    ],
-   "twist": true
+   "twist": true,
+   "lemmas": [
+    [
+     "ít",
+     "ít",
+     "잇"
+    ]
+   ]
   },
   {
    "num": 5,
@@ -92,7 +155,34 @@
     "expr:hả",
     "expr:lắm"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "bảo",
+     "bảo",
+     "바오"
+    ],
+    [
+     "ít",
+     "ít",
+     "잇"
+    ],
+    [
+     "Để",
+     "để",
+     "데"
+    ],
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ],
+    [
+     "chủ",
+     "chủ",
+     "쭈"
+    ]
+   ]
   },
   {
    "num": 6,
@@ -104,7 +194,24 @@
    "tags": [
     "expr:không phải"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "quán",
+     "quán",
+     "꽌"
+    ],
+    [
+     "nhìn",
+     "nhìn",
+     "닌"
+    ]
+   ]
   },
   {
    "num": 7,
@@ -117,7 +224,39 @@
     "expr:vậy",
     "expr:mà"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "chủ",
+     "chủ",
+     "쭈"
+    ],
+    [
+     "bảo",
+     "bảo",
+     "바오"
+    ],
+    [
+     "quán",
+     "quán",
+     "꽌"
+    ],
+    [
+     "bán",
+     "bán",
+     "반"
+    ],
+    [
+     "cà phê",
+     "cà phê",
+     "까 페"
+    ],
+    [
+     "chán",
+     "chán",
+     "짠"
+    ]
+   ]
   },
   {
    "num": 8,
@@ -129,7 +268,29 @@
    "tags": [
     "expr:được rồi"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Ít",
+     "ít",
+     "잇"
+    ],
+    [
+     "ngọt",
+     "ngọt",
+     "응옷"
+    ],
+    [
+     "tất nhiên",
+     "tất nhiên",
+     "떳 니엔"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ]
+   ]
   }
  ],
  "review": "2026-11-03 남부판에서 북부식으로 옮김(같은 내용·같은 장면 컷). Gemini 북부 검수 반영(data/review/dialogues/r1_cafe_s1_north_gemini.md)",

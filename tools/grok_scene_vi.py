@@ -24,6 +24,14 @@ CAST = {'{name}': '첨부 1 오른쪽 남자 주인공(베이지 셔츠·갈색 
         'bà(집주인 할머니)': '첨부 2 아래 줄 가운데 할머니(보라색 áo bà ba)', 'bạn(학교 친구)': '첨부 2 아래 줄 오른쪽 학교 친구(포니테일·후드티)',
         'em(여자 주인공)': '첨부 1 여자 주인공(긴 흑발, 아오자이 또는 운동복)'}
 
+# 여자 학습자판(2026-11-04, 일본어앱 전달 사용자 지시) — 결과는 <편id>_f/ 폴더, 앱은 프로필 성별이 여자면 이쪽을 먼저 쓴다.
+# 옷·머리색을 정확히 고정(흔들림 방지). 시트 = 첨부 3(learner_f_vi_01_sheet.jpg, 사용자 확정 뒤).
+FEMALE = '--female' in a
+FSHEET = os.path.join(os.path.dirname(SHEET), 'learner_f_vi_01_sheet.jpg')
+if FEMALE:
+    CAST['{name}'] = ('첨부 3 여자 학습자(한국인 20대 여행객 — 검은 단발 보브·앞머리 없음, 민트색 반팔 린넨 셔츠, 베이지 와이드 바지, 흰 운동화, '
+                      '갈색 가죽 크로스백 — 다른 색·다른 머리 금지) — 남자 학습자 대신 이 여자 학습자로')
+
 def who(name):
     if name in CAST: return CAST[name]
     return f'{name}(시트에 없는 조연 — 역할에 맞는 차림의 호찌민 사람, 같은 점토 톤, 실존 인물 닮지 않게)'
@@ -40,8 +48,8 @@ def prompt(ep, cuts, part):
         ds = ' / '.join(f"{t['speaker']}「{t['tl']}」({t['ko']})" for t in pair)
         lines.append(f'컷{n}: {ds}')
     cast = ', '.join(f'{k} = {who(v)}' for k, v in sp.items())
-    return (f"[SC-{ep['id']}-{part}] **이미지 {len(cuts)}장을 생성해 주세요**(글 설명 없이 그림만, 컷마다 한 장씩 따로 {len(cuts)}장). 베트남어 학습 앱 회화의 장면 컷입니다.\n"
-            f"첨부 1 = 주인공 시트(여자·남자), 첨부 2 = 조연 6명 시트 — 이 인물들의 얼굴·눈·머리·옷을 그대로.\n"
+    return (f"[SC-{ep['id']}{'-F' if FEMALE else ''}-{part}] **이미지 {len(cuts)}장을 생성해 주세요**(글 설명 없이 그림만, 컷마다 한 장씩 따로 {len(cuts)}장). 베트남어 학습 앱 회화의 장면 컷입니다.\n"
+            f"첨부 1 = 주인공 시트(여자·남자), 첨부 2 = 조연 6명 시트{', 첨부 3 = 여자 학습자 시트' if FEMALE else ''} — 이 인물들의 얼굴·눈·머리·옷을 그대로.\n"
             f"톤: 부드러운 펠트·점토 인형, 파스텔·크림 배경, 둥근 얼굴, 따뜻한 조명, 호찌민의 실제 동네 느낌. 3:2 가로. "
             f"**그림 안에 글자·말풍선·간판 글씨·로고 없음**(말풍선은 앱이 얹습니다) — 간판·수레·표지판은 무늬만, 어떤 문자·숫자도 쓰지 말 것. 실존 인물·브랜드 금지.\n"
             f"장면: {ep['scene']}\n등장: {cast}\n"
@@ -80,7 +88,7 @@ def do(eid):
     ep = json.load(open(path, encoding='utf-8'))
     turns = ep['turns']
     cuts = [((i // 2) + 1, turns[i:i + 2]) for i in range(0, len(turns), 2)]
-    out = os.path.join(ART, 'talkverse_art/scene/vi', ep['id'])
+    out = os.path.join(ART, 'talkverse_art/scene/vi', ep['id'] + ('_f' if FEMALE else ''))
     os.makedirs(out, exist_ok=True)
     for part, k in enumerate(range(0, len(cuts), 4), 1):
         chunk = cuts[k:k + 4]
@@ -96,7 +104,7 @@ def do(eid):
           # 그림은 새 대화에서만 안정적으로 나온다(2026-11-03: 긴 대화에서 그림 없이 "완료"만 답함) → 요청마다 프로젝트 첫 화면으로
           c.call('Page.navigate', url='https://grok.com/' + tab.split('?')[0] if tab.startswith('project/') and len(tab) > 20 else 'https://grok.com/project/ea655da2-d58a-4d8b-a1c5-e7890da9d116'); time.sleep(8)
           r = subprocess.run(['/usr/bin/python3', os.path.join(ROOT, 'tools/grok_send.py'), pf, pf.replace('_prompt.md', '_answer.md'),
-                            '--tab', tab, '--wait', '90', '--attach', f'{SHEET},{TONE}'], capture_output=True, text=True)
+                            '--tab', tab, '--wait', '90', '--attach', f'{SHEET},{TONE}' + (f',{FSHEET}' if FEMALE else '')], capture_output=True, text=True)
           last = (r.stdout.strip().splitlines() or [''])[-1]
         if last.startswith('LIMIT'):
             print('LIMIT', ep['id'], last, flush=True); return False

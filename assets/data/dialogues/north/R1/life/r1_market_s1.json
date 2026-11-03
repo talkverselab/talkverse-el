@@ -40,7 +40,24 @@
     "expr:cô ơi",
     "expr:bao nhiêu"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "xoài",
+     "xoài",
+     "쏘아이"
+    ],
+    [
+     "bao nhiêu",
+     "bao nhiêu",
+     "바오 니에우"
+    ],
+    [
+     "cân",
+     "cân",
+     "껀"
+    ]
+   ]
   },
   {
    "num": 2,
@@ -53,7 +70,24 @@
     "expr:nè",
     "num:chục"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Năm mươi",
+     "năm mươi",
+     "남 므어이"
+    ],
+    [
+     "nghìn",
+     "nghìn",
+     "응인"
+    ],
+    [
+     "cân",
+     "cân",
+     "껀"
+    ]
+   ]
   },
   {
    "num": 3,
@@ -66,7 +100,29 @@
     "expr:mắc quá",
     "expr:bớt"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Ôi",
+     "ôi",
+     "오이"
+    ],
+    [
+     "đắt",
+     "đắt",
+     "닷"
+    ],
+    [
+     "bớt",
+     "bớt",
+     "벗"
+    ],
+    [
+     "chút",
+     "chút",
+     "쭛"
+    ]
+   ]
   },
   {
    "num": 4,
@@ -79,7 +135,29 @@
     "expr:ủa",
     "expr:ghê"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "khách",
+     "khách",
+     "칵"
+    ],
+    [
+     "Hàn",
+     "hàn",
+     "한"
+    ],
+    [
+     "mặc cả",
+     "mặc cả",
+     "막 까"
+    ],
+    [
+     "giỏi",
+     "giỏi",
+     "저이"
+    ]
+   ]
   },
   {
    "num": 5,
@@ -91,7 +169,24 @@
    "tags": [
     "address:con-cô"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "học",
+     "học",
+     "헙"
+    ],
+    [
+     "hôm qua",
+     "hôm qua",
+     "홈 꽈"
+    ]
+   ]
   },
   {
    "num": 6,
@@ -104,7 +199,24 @@
     "expr:vậy",
     "expr:thôi"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "bớt",
+     "bớt",
+     "벗"
+    ],
+    [
+     "mươi",
+     "mươi",
+     "므어이"
+    ],
+    [
+     "nghìn",
+     "nghìn",
+     "응인"
+    ]
+   ]
   },
   {
    "num": 7,
@@ -116,7 +228,29 @@
    "tags": [
     "twist:의외 사실"
    ],
-   "twist": true
+   "twist": true,
+   "lemmas": [
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "mươi nghìn",
+     "mươi nghìn",
+     "므어이 응인"
+    ],
+    [
+     "tặng",
+     "tặng",
+     "땅"
+    ],
+    [
+     "gái",
+     "gái",
+     "가이"
+    ]
+   ]
   },
   {
    "num": 8,
@@ -129,7 +263,19 @@
     "expr:trời ơi",
     "expr:nha"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Cầm",
+     "cầm",
+     "껌"
+    ],
+    [
+     "bán",
+     "bán",
+     "반"
+    ]
+   ]
   }
  ],
  "review": "2026-11-03 남부판에서 북부식으로 옮김(같은 내용·같은 장면 컷). Gemini 북부 검수 반영(data/review/dialogues/r1_market_s1_north_gemini.md)",

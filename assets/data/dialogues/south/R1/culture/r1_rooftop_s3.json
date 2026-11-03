@@ -40,7 +40,19 @@
    "ko": "오늘 밤 노래방 갈래?",
    "note": "hát karaoke = 노래방 가다",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Tối",
+     "tối",
+     "또이"
+    ],
+    [
+     "hát",
+     "hát",
+     "핫"
+    ]
+   ]
   },
   {
    "num": 2,
@@ -50,7 +62,19 @@
    "ko": "좋아, 근데 나 노래 엄청 못해.",
    "note": "dở = 못하다·별로(남부)",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "hát",
+     "hát",
+     "핫"
+    ],
+    [
+     "dở",
+     "dở",
+     "여"
+    ]
+   ]
   },
   {
    "num": 3,
@@ -60,7 +84,29 @@
    "ko": "괜찮아, 여기선 다 못 불러.",
    "note": "ai cũng = 누구나 다",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "hát",
+     "hát",
+     "핫"
+    ],
+    [
+     "dở",
+     "dở",
+     "여"
+    ]
+   ]
   },
   {
    "num": 4,
@@ -70,7 +116,29 @@
    "ko": "그럼 한국 노래 부를게.",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "hát",
+     "hát",
+     "핫"
+    ],
+    [
+     "bài",
+     "bài",
+     "바이"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "Hàn",
+     "hàn",
+     "한"
+    ]
+   ]
   },
   {
    "num": 5,
@@ -80,7 +148,29 @@
    "ko": "헐! 왜 옆방 애들이 다 이리로 몰려와?",
    "note": "카오스: phòng bên cạnh = 옆방",
    "tags": [],
-   "twist": true
+   "twist": true,
+   "lemmas": [
+    [
+     "phòng",
+     "phòng",
+     "퐁"
+    ],
+    [
+     "bên",
+     "bên",
+     "벤"
+    ],
+    [
+     "kéo",
+     "kéo",
+     "깨오"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ]
+   ]
   },
   {
    "num": 6,
@@ -90,7 +180,29 @@
    "ko": "어, 그 사람들이 나랑 사진 찍고 싶어 하는 거야?",
    "note": "mấy người đó = 그 사람들",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "chụp",
+     "chụp",
+     "쭙"
+    ],
+    [
+     "hình",
+     "hình",
+     "힌"
+    ]
+   ]
   },
   {
    "num": 7,
@@ -100,7 +212,29 @@
    "ko": "너를 한국 가수인 줄 알아! 목소리 진짜 좋다…",
    "note": "tưởng = ~인 줄 알다 · ca sĩ = 가수 · giọng = 목소리 — 심쿵",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "tưởng",
+     "tưởng",
+     "뜨엉"
+    ],
+    [
+     "ca sĩ",
+     "ca sĩ",
+     "까 씨"
+    ],
+    [
+     "Hàn",
+     "hàn",
+     "한"
+    ],
+    [
+     "Giọng",
+     "giọng",
+     "영"
+    ]
+   ]
   },
   {
    "num": 8,
@@ -110,7 +244,24 @@
    "ko": "그럼 사인하고, 더 부를게!",
    "note": "ký tên = 사인하다 — 외우고 싶은 한 줄",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "ký tên",
+     "ký tên",
+     "끼 뗀"
+    ],
+    [
+     "hát",
+     "hát",
+     "핫"
+    ],
+    [
+     "tiếp",
+     "tiếp",
+     "띠엡"
+    ]
+   ]
   }
  ],
  "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_rooftop_s3_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 Grok 주간 한도(11/9 초기화)로 Grok 재작성 생략 — 한도 풀리면 1회. Gemini 남부 검수 반영(data/review/dialogues/r1_rooftop_s3_gemini.md)"

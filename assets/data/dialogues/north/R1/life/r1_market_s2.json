@@ -39,7 +39,14 @@
    "ko": "아주머니, 반미 하나 주세요.",
    "note": "ổ = 덩어리(빵 분류사, 남부)",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "bánh mì",
+     "bánh mì",
+     "반 미"
+    ]
+   ]
   },
   {
    "num": 2,
@@ -49,7 +56,14 @@
    "ko": "금방 돼! 매운 거 먹을 수 있어?",
    "note": "có liền = 바로 나와요(남부)",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "ăn cay",
+     "ăn cay",
+     "안 까이"
+    ]
+   ]
   },
   {
    "num": 3,
@@ -59,7 +73,19 @@
    "ko": "네, 저 매운 거 잘 먹어요.",
    "note": "giỏi = 잘하다",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "ăn cay",
+     "ăn cay",
+     "안 까이"
+    ],
+    [
+     "giỏi",
+     "giỏi",
+     "저이"
+    ]
+   ]
   },
   {
    "num": 4,
@@ -69,7 +95,19 @@
    "ko": "그럼 고추 듬뿍 넣어 줄게.",
    "note": "bỏ = 넣다(남부) · nhiều nhiều = 듬뿍",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ],
+    [
+     "ớt",
+     "ớt",
+     "엇"
+    ]
+   ]
   },
   {
    "num": 5,
@@ -79,7 +117,14 @@
    "ko": "네… 어, 왜 이렇게 새빨개요?",
    "note": "đỏ lè = 새빨갛다(남부, 고추·소스 색)",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "đỏ",
+     "đỏ",
+     "도"
+    ]
+   ]
   },
   {
    "num": 6,
@@ -89,7 +134,44 @@
    "ko": "쥐똥고추야! 베트남 사람도 먹으면 운다니까.",
    "note": "카오스 시작: ớt hiểm = 쥐똥고추(아주 매운 품종)",
    "tags": [],
-   "twist": true
+   "twist": true,
+   "lemmas": [
+    [
+     "Ớt",
+     "ớt",
+     "엇"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "thiên",
+     "thiên",
+     "티엔"
+    ],
+    [
+     "Người",
+     "người",
+     "응어이"
+    ],
+    [
+     "Việt",
+     "việt",
+     "비엣"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "khóc",
+     "khóc",
+     "콕"
+    ]
+   ]
   },
   {
    "num": 7,
@@ -99,7 +181,19 @@
    "ko": "아이고… 너무 매워요! 물 좀 주세요!",
    "note": "cho con miếng nước = 물 좀 주세요(공손)",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "cốc",
+     "cốc",
+     "꼽"
+    ],
+    [
+     "nước",
+     "nước",
+     "느억"
+    ]
+   ]
   },
   {
    "num": 8,
@@ -109,7 +203,39 @@
    "ko": "자, 사탕수수 주스. 얼굴 빨개진 거 귀엽네!",
    "note": "dễ thương = 귀엽다 — 다정한 끝(심쿵)",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "nước",
+     "nước",
+     "느억"
+    ],
+    [
+     "mía",
+     "mía",
+     "미어"
+    ],
+    [
+     "Mặt",
+     "mặt",
+     "맛"
+    ],
+    [
+     "đỏ đáng",
+     "đỏ đáng",
+     "도 당"
+    ],
+    [
+     "yêu",
+     "yêu",
+     "이에우"
+    ]
+   ]
   }
  ],
  "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김(ớt chỉ thiên = 북부 쥐똥고추). Gemini 북부 검수 반영(data/review/dialogues/r1_market_s2_north_gemini.md)"

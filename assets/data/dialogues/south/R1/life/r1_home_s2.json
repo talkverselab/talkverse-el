@@ -38,7 +38,19 @@
    "ko": "할머니, 와이파이 비밀번호 좀 여쭤봐도 돼요?",
    "note": "cho con hỏi = 여쭤봐도 될까요(공손)",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ],
+    [
+     "mật khẩu",
+     "mật khẩu",
+     "멋 커우"
+    ]
+   ]
   },
   {
    "num": 2,
@@ -48,7 +60,29 @@
    "ko": "'바트엉꼰'(할머니가 너 예뻐해) 붙여서, 성조 없이 써.",
    "note": "viết liền = 붙여 쓰다 · dấu = 성조 부호 — 심쿵(다정한 비밀번호)",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "thương",
+     "thương",
+     "트엉"
+    ],
+    [
+     "viết",
+     "viết",
+     "비엣"
+    ],
+    [
+     "liền",
+     "liền",
+     "리엔"
+    ],
+    [
+     "dấu",
+     "dấu",
+     "여우"
+    ]
+   ]
   },
   {
    "num": 3,
@@ -58,7 +92,8 @@
    "ko": "네… '바트엉꼰'. 어, 틀렸대요 할머니.",
    "note": "sai = 틀리다",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": []
   },
   {
    "num": 4,
@@ -68,7 +103,19 @@
    "ko": "아, 바꿨지! 이제 '바트엉꼰니에우'(많이 예뻐해)야.",
    "note": "đổi = 바꾸다",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "đổi",
+     "đổi",
+     "도이"
+    ],
+    [
+     "Giờ",
+     "giờ",
+     "여"
+    ]
+   ]
   },
   {
    "num": 5,
@@ -78,7 +125,14 @@
    "ko": "네, 됐어요 할머니! 근데 왜 바꾸셨어요?",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "đổi",
+     "đổi",
+     "도이"
+    ]
+   ]
   },
   {
    "num": 6,
@@ -88,7 +142,34 @@
    "ko": "이웃들이 자꾸 얹혀 써서.",
    "note": "xài ké = 남의 것에 얹혀 쓰다(남부)",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "hàng xóm",
+     "hàng xóm",
+     "항 쏨"
+    ],
+    [
+     "xài",
+     "xài",
+     "싸이"
+    ],
+    [
+     "ké",
+     "ké",
+     "께"
+    ],
+    [
+     "hoài",
+     "hoài",
+     "호아이"
+    ]
+   ]
   },
   {
    "num": 7,
@@ -98,7 +179,24 @@
    "ko": "어, 그럼 왜 스무 명이 쓰고 있어요?",
    "note": "hai chục = 스물(남부 구어) · xài = 쓰다(남부)",
    "tags": [],
-   "twist": true
+   "twist": true,
+   "lemmas": [
+    [
+     "chục",
+     "chục",
+     "쭉"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "xài",
+     "xài",
+     "싸이"
+    ]
+   ]
   },
   {
    "num": 8,
@@ -108,7 +206,34 @@
    "ko": "어머! 동네방네 다 알려 줬지, 깜빡했네!",
    "note": "quên mất tiêu = 까맣게 잊다(남부) — 외우고 싶은 한 줄",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "xóm",
+     "xóm",
+     "쏨"
+    ],
+    [
+     "quên",
+     "quên",
+     "꿴"
+    ],
+    [
+     "mất tiêu",
+     "mất tiêu",
+     "멋 띠에우"
+    ]
+   ]
   }
  ],
  "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_home_s2_grok_rewrite2.md) 좋은 줄 반영. Gemini 남부 검수 반영(r1_home_s2_gemini.md: cho con hỏi·hai chục·xài·mất tiêu)"

@@ -39,7 +39,19 @@
    "ko": "저기요, 약 사고 싶어요.",
    "note": "muốn = 원하다 · thuốc = 약",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "thuốc",
+     "thuốc",
+     "투옥"
+    ]
+   ]
   },
   {
    "num": 2,
@@ -49,7 +61,19 @@
    "ko": "어디가 안 좋아요? 말해 봐요.",
    "note": "nói … nghe = 말해 봐(남부)",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "bị",
+     "bị",
+     "비"
+    ],
+    [
+     "Nói",
+     "nói",
+     "노이"
+    ]
+   ]
   },
   {
    "num": 3,
@@ -59,7 +83,24 @@
    "ko": "어제 너무 많이 먹었어요.",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "hôm qua",
+     "hôm qua",
+     "홈 꽈"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ]
+   ]
   },
   {
    "num": 4,
@@ -69,7 +110,29 @@
    "ko": "그래서 지금 어디가 아파요?",
    "note": "bây giờ = 지금",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "bây giờ",
+     "bây giờ",
+     "버이 여"
+    ],
+    [
+     "đau",
+     "đau",
+     "다우"
+    ],
+    [
+     "chỗ",
+     "chỗ",
+     "쪼"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ]
+   ]
   },
   {
    "num": 5,
@@ -79,7 +142,24 @@
    "ko": "저… 분이 아파요. 분이 많이요.",
    "note": "반전: bụng(배)을 bún(쌀국수)으로 잘못 말함 — 성조·받침 차이",
    "tags": [],
-   "twist": true
+   "twist": true,
+   "lemmas": [
+    [
+     "đau bún",
+     "đau bún",
+     "다우 분"
+    ],
+    [
+     "Bún",
+     "bún",
+     "분"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ]
+   ]
   },
   {
    "num": 6,
@@ -89,7 +169,29 @@
    "ko": "분이요? 분을 또 먹고 싶다고요?",
    "note": "còn … nữa = 아직도 더",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Bún",
+     "bún",
+     "분"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "ăn bún",
+     "ăn bún",
+     "안 분"
+    ]
+   ]
   },
   {
    "num": 7,
@@ -99,7 +201,19 @@
    "ko": "아니요! 배요! 이 배요!",
    "note": "bụng = 배",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Bụng",
+     "bụng",
+     "붕"
+    ],
+    [
+     "bụng",
+     "bụng",
+     "붕"
+    ]
+   ]
   },
   {
    "num": 8,
@@ -109,7 +223,39 @@
    "ko": "아, 배가 아프구나. 이 약 먹고, 분은 그만 먹어요!",
    "note": "đừng = ~하지 마 — 외우고 싶은 한 줄",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "đau",
+     "đau",
+     "다우"
+    ],
+    [
+     "bụng",
+     "bụng",
+     "붕"
+    ],
+    [
+     "Uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "thuốc",
+     "thuốc",
+     "투옥"
+    ],
+    [
+     "đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "ăn bún",
+     "ăn bún",
+     "안 분"
+    ]
+   ]
   }
  ],
  "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_market_s3_grok_rewrite2.md): 초안과 거의 같아 말끝만 참고. Gemini 남부 검수 반영(data/review/dialogues/r1_market_s3_gemini.md)"

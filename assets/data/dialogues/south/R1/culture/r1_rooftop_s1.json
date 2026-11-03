@@ -43,7 +43,19 @@
    "tags": [
     "expr:hông"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Tối",
+     "tối",
+     "또이"
+    ],
+    [
+     "nhậu ốc",
+     "nhậu ốc",
+     "녀우 옥"
+    ]
+   ]
   },
   {
    "num": 2,
@@ -56,7 +68,24 @@
     "expr:vậy",
     "expr:được hông"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Ốc",
+     "ốc",
+     "옥"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ],
+    [
+     "Ăn",
+     "ăn",
+     "안"
+    ]
+   ]
   },
   {
    "num": 3,
@@ -69,7 +98,24 @@
     "expr:lắm",
     "expr:nha"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Ăn ốc",
+     "ăn ốc",
+     "안 옥"
+    ],
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "nhất",
+     "nhất",
+     "녓"
+    ]
+   ]
   },
   {
    "num": 4,
@@ -82,7 +128,19 @@
     "expr:được",
     "expr:ít thôi"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "ít",
+     "ít",
+     "잇"
+    ]
+   ]
   },
   {
    "num": 5,
@@ -94,7 +152,14 @@
    "tags": [
     "expr:dô"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "dô",
+     "dô",
+     "요"
+    ]
+   ]
   },
   {
    "num": 6,
@@ -107,7 +172,19 @@
     "twist:의외 사실",
     "expr:ủa"
    ],
-   "twist": true
+   "twist": true,
+   "lemmas": [
+    [
+     "Dô",
+     "dô",
+     "요"
+    ],
+    [
+     "cạn ly",
+     "cạn ly",
+     "깐 리"
+    ]
+   ]
   },
   {
    "num": 7,
@@ -120,7 +197,24 @@
     "expr:phải",
     "expr:nè"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "trăm",
+     "trăm",
+     "짬"
+    ],
+    [
+     "phần trăm",
+     "phần trăm",
+     "펀 짬"
+    ],
+    [
+     "Dễ thương",
+     "dễ thương",
+     "예 트엉"
+    ]
+   ]
   },
   {
    "num": 8,
@@ -132,7 +226,29 @@
    "tags": [
     "expr:cụng ly"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "từ",
+     "từ",
+     "뜨"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "여"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "cụng ly",
+     "cụng ly",
+     "꿍 리"
+    ]
+   ]
   }
  ],
  "twist_type": "reveal",

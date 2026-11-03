@@ -40,7 +40,24 @@
    "tags": [
     "expr:chưa"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "cơm",
+     "cơm",
+     "껌"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ]
+   ]
   },
   {
    "num": 2,
@@ -53,7 +70,19 @@
     "expr:rồi",
     "expr:no"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "á",
+     "á",
+     "아"
+    ]
+   ]
   },
   {
    "num": 3,
@@ -66,7 +95,29 @@
     "expr:thêm",
     "expr:nè"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "chén",
+     "chén",
+     "짼"
+    ],
+    [
+     "chè",
+     "chè",
+     "쩨"
+    ]
+   ]
   },
   {
    "num": 4,
@@ -79,7 +130,14 @@
     "expr:thiệt",
     "expr:mà"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "thiệt",
+     "thiệt",
+     "티엣"
+    ]
+   ]
   },
   {
    "num": 5,
@@ -91,7 +149,24 @@
    "tags": [
     "expr:quá"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Ốm",
+     "ốm",
+     "옴"
+    ],
+    [
+     "Ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "thương",
+     "thương",
+     "트엉"
+    ]
+   ]
   },
   {
    "num": 6,
@@ -103,7 +178,19 @@
    "tags": [
     "expr:một chút"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "một chút",
+     "một chút",
+     "못 쭛"
+    ]
+   ]
   },
   {
    "num": 7,
@@ -115,7 +202,44 @@
    "tags": [
     "twist:카오스"
    ],
-   "twist": true
+   "twist": true,
+   "lemmas": [
+    [
+     "Giỏi",
+     "giỏi",
+     "요이"
+    ],
+    [
+     "nấu",
+     "nấu",
+     "너우"
+    ],
+    [
+     "gấp",
+     "gấp",
+     "접"
+    ],
+    [
+     "đôi",
+     "đôi",
+     "도이"
+    ],
+    [
+     "kêu",
+     "kêu",
+     "께우"
+    ],
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "xóm",
+     "xóm",
+     "쏨"
+    ]
+   ]
   },
   {
    "num": 8,
@@ -127,7 +251,34 @@
    "tags": [
     "expr:luôn"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Cả",
+     "cả",
+     "까"
+    ],
+    [
+     "xóm",
+     "xóm",
+     "쏨"
+    ],
+    [
+     "chắc",
+     "chắc",
+     "짝"
+    ],
+    [
+     "mập ú",
+     "mập ú",
+     "멉 우"
+    ],
+    [
+     "Hàn Quốc",
+     "hàn quốc",
+     "한 꾸옥"
+    ]
+   ]
   }
  ],
  "twist_type": "chaos",

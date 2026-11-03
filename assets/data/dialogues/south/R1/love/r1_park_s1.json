@@ -42,7 +42,24 @@
     "expr:giùm",
     "expr:được hông"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "chụp",
+     "chụp",
+     "쭙"
+    ],
+    [
+     "hình",
+     "hình",
+     "힌"
+    ],
+    [
+     "giùm",
+     "giùm",
+     "윰"
+    ]
+   ]
   },
   {
    "num": 2,
@@ -55,7 +72,24 @@
     "expr:được",
     "expr:nha"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "đứng",
+     "đứng",
+     "등"
+    ],
+    [
+     "gần",
+     "gần",
+     "건"
+    ],
+    [
+     "hồ",
+     "hồ",
+     "호"
+    ]
+   ]
   },
   {
    "num": 3,
@@ -67,7 +101,29 @@
    "tags": [
     "expr:vậy hả"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "chụp",
+     "chụp",
+     "쭙"
+    ],
+    [
+     "giùm",
+     "giùm",
+     "윰"
+    ],
+    [
+     "vài",
+     "vài",
+     "바이"
+    ],
+    [
+     "tấm",
+     "tấm",
+     "떰"
+    ]
+   ]
   },
   {
    "num": 4,
@@ -79,7 +135,14 @@
    "tags": [
     "expr:cười lên"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "cười",
+     "cười",
+     "끄어이"
+    ]
+   ]
   },
   {
    "num": 5,
@@ -92,7 +155,24 @@
     "twist:의외 사실",
     "expr:ủa"
    ],
-   "twist": true
+   "twist": true,
+   "lemmas": [
+    [
+     "Cảm ơn",
+     "cảm ơn",
+     "깜 언"
+    ],
+    [
+     "toàn",
+     "toàn",
+     "또안"
+    ],
+    [
+     "hình",
+     "hình",
+     "힌"
+    ]
+   ]
   },
   {
    "num": 6,
@@ -104,7 +184,39 @@
    "tags": [
     "expr:mà"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "đẹp",
+     "đẹp",
+     "뎁"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ],
+    [
+     "hồ",
+     "hồ",
+     "호"
+    ],
+    [
+     "Mắc",
+     "mắc",
+     "막"
+    ],
+    [
+     "cỡ",
+     "cỡ",
+     "꺼"
+    ]
+   ]
   },
   {
    "num": 7,
@@ -116,7 +228,19 @@
    "tags": [
     "expr:chung"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "chụp",
+     "chụp",
+     "쭙"
+    ],
+    [
+     "tấm",
+     "tấm",
+     "떰"
+    ]
+   ]
   },
   {
    "num": 8,
@@ -129,7 +253,29 @@
     "expr:lần này",
     "expr:nha"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "đứng",
+     "đứng",
+     "등"
+    ],
+    [
+     "gần",
+     "gần",
+     "건"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ]
+   ]
   }
  ],
  "twist_type": "emotion",

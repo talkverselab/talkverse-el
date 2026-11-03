@@ -42,7 +42,24 @@
     "expr:giùm",
     "expr:được hông"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "chụp",
+     "chụp",
+     "쭙"
+    ],
+    [
+     "ảnh",
+     "ảnh",
+     "아인"
+    ],
+    [
+     "giúp",
+     "giúp",
+     "줍"
+    ]
+   ]
   },
   {
    "num": 2,
@@ -55,7 +72,24 @@
     "expr:được",
     "expr:nha"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "đứng",
+     "đứng",
+     "등"
+    ],
+    [
+     "gần",
+     "gần",
+     "건"
+    ],
+    [
+     "hồ",
+     "hồ",
+     "호"
+    ]
+   ]
   },
   {
    "num": 3,
@@ -67,7 +101,29 @@
    "tags": [
     "expr:vậy hả"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "chụp",
+     "chụp",
+     "쭙"
+    ],
+    [
+     "giúp",
+     "giúp",
+     "줍"
+    ],
+    [
+     "vài",
+     "vài",
+     "바이"
+    ],
+    [
+     "kiểu",
+     "kiểu",
+     "끼에우"
+    ]
+   ]
   },
   {
    "num": 4,
@@ -79,7 +135,19 @@
    "tags": [
     "expr:cười lên"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "cười",
+     "cười",
+     "끄어이"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ]
+   ]
   },
   {
    "num": 5,
@@ -92,7 +160,24 @@
     "twist:의외 사실",
     "expr:ủa"
    ],
-   "twist": true
+   "twist": true,
+   "lemmas": [
+    [
+     "Cảm ơn",
+     "cảm ơn",
+     "깜 언"
+    ],
+    [
+     "toàn",
+     "toàn",
+     "또안"
+    ],
+    [
+     "ảnh",
+     "ảnh",
+     "아인"
+    ]
+   ]
   },
   {
    "num": 6,
@@ -104,7 +189,29 @@
    "tags": [
     "expr:mà"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Vì",
+     "vì",
+     "비"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ],
+    [
+     "hồ",
+     "hồ",
+     "호"
+    ],
+    [
+     "Ngại",
+     "ngại",
+     "응아이"
+    ]
+   ]
   },
   {
    "num": 7,
@@ -116,7 +223,19 @@
    "tags": [
     "expr:chung"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "chụp",
+     "chụp",
+     "쭙"
+    ],
+    [
+     "kiểu",
+     "kiểu",
+     "끼에우"
+    ]
+   ]
   },
   {
    "num": 8,
@@ -129,7 +248,29 @@
     "expr:lần này",
     "expr:nha"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "đứng",
+     "đứng",
+     "등"
+    ],
+    [
+     "gần",
+     "gần",
+     "건"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ]
+   ]
   }
  ],
  "twist_type": "emotion",

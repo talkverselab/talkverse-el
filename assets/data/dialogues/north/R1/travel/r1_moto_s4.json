@@ -38,7 +38,19 @@
    "ko": "아저씨, 이 버스 벤탄 시장 가요?",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "chợ",
+     "chợ",
+     "쩌"
+    ],
+    [
+     "Bến Thành",
+     "bến thành",
+     "벤 탄"
+    ]
+   ]
   },
   {
    "num": 2,
@@ -48,7 +60,14 @@
    "ko": "가지! 타, 7천 동밖에 안 해.",
    "note": "chứ = 당연하지(강조)",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "nghìn",
+     "nghìn",
+     "응인"
+    ]
+   ]
   },
   {
    "num": 3,
@@ -58,7 +77,24 @@
    "ko": "저… 50만 동짜리밖에 없어요.",
    "note": "tờ = 장(지폐)",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "tờ",
+     "tờ",
+     "떠"
+    ],
+    [
+     "trăm nghìn",
+     "trăm nghìn",
+     "짬 응인"
+    ]
+   ]
   },
   {
    "num": 4,
@@ -68,7 +104,29 @@
    "ko": "아이고, 50만? 거스름돈이 없는데.",
    "note": "tiền thối = 거스름돈(남부)",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "trăm",
+     "trăm",
+     "짬"
+    ],
+    [
+     "làm gì",
+     "làm gì",
+     "람 지"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
+    ],
+    [
+     "trả",
+     "trả",
+     "짜"
+    ]
+   ]
   },
   {
    "num": 5,
@@ -78,7 +136,14 @@
    "ko": "그럼… 내려야 해요?",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "phải",
+     "phải",
+     "파이"
+    ]
+   ]
   },
   {
    "num": 6,
@@ -88,7 +153,19 @@
    "ko": "잠깐! 잔돈 있는 분? 이 애 좀 살려 줘요!",
    "note": "카오스 시작: tiền lẻ = 잔돈 · ai = 누구",
    "tags": [],
-   "twist": true
+   "twist": true,
+   "lemmas": [
+    [
+     "tiền lẻ",
+     "tiền lẻ",
+     "띠엔 레"
+    ],
+    [
+     "Cứu",
+     "cứu",
+     "끄우"
+    ]
+   ]
   },
   {
    "num": 7,
@@ -98,7 +175,24 @@
    "ko": "어… 왜 버스 사람들이 다 저한테 돈을 줘요?",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "đưa",
+     "đưa",
+     "드어"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
+    ]
+   ]
   },
   {
    "num": 8,
@@ -108,7 +202,34 @@
    "ko": "여기 사람들 인심 좋거든… 아저씨도 주고 싶네!",
    "note": "tốt bụng = 마음씨 좋다 — 다정한 끝",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Người",
+     "người",
+     "응어이"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "tốt bụng",
+     "tốt bụng",
+     "똣 붕"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ]
+   ]
   }
  ],
  "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_moto_s4_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_moto_s4_north_gemini.md)"

@@ -6,12 +6,16 @@ import '../core/speech_service.dart';
 import '../core/theme.dart';
 import '../data/models/dialogue.dart';
 import '../services/art_service.dart';
+import '../services/content_sync.dart';
+import 'learner_setup_dialog.dart';
+import 'lemma_chips.dart';
 import 'tone_text.dart';
 
 /// 편 화면 = 「모든 문장 듣기」 리더 — Grok UX 시안 01 「만화책 읽기형」 베트남어판(사용자 확정 2026-11-02,
 /// `data/review/uxui/sian_01.md`). 일본어앱 `episode_play_pane.dart` 를 베트남어 모델(sp·vi·ko·read)에 맞춰 옮김.
 ///
-/// 넓은 칸(900 이상): 왼쪽 대화 스크립트(번호·화자 점·베트남어·한글 독음·한국어·🔊) + 오른쪽 큰 장면 컷(말풍선) + 현재 문장 캡션.
+/// 넓은 칸(900 이상): 왼쪽 대화 스크립트(번호·화자 점·베트남어·한글 독음·한국어·🔊) + 오른쪽 큰 장면 컷 + 현재 문장 캡션(레마 칩).
+/// 컷 위에 말풍선을 얹지 않는다 — 문장은 아래 캡션이 보여 준다(2026-11-04 사용자 지시, 그림을 덮지 않음).
 /// 좁은 칸·폰: 컷 위(약 44%) · 스크립트 아래. 하단 고정 컨트롤 = ▶ · 진행 슬라이더 · 속도 · 자막 칩(베트남어 고정/독음/한국어).
 /// 컷 전환 400ms 페이드. 장면 그림은 아직 없음(장면 카드로 대신) — 들어오면 [SceneCut] 에 URL 을 붙인다.
 /// 음성·독음은 방언별(AppPrefs.dialect) — 위 「남부 | 북부」 버튼으로 바꾸면 그 방언 mp3 로 읽는다.
@@ -43,13 +47,20 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
   void initState() {
     super.initState();
     AppPrefs.showRead.addListener(_rebuild);
-    if (widget.autoPlay) WidgetsBinding.instance.addPostFrameCallback((_) => _play());
+    AppPrefs.learnerName.addListener(_rebuild);
+    WidgetsBinding.instance.addPostFrameCallback((_) async {
+      if (!mounted) return;
+      // 대사에 {name} 자리가 있는데 이름이 없으면 먼저 묻는다(앱 켠 뒤 한 번, 2026-11-04)
+      await ensureLearnerName(context, needed: d.lines.any((l) => l.hasName));
+      if (widget.autoPlay && mounted) _play();
+    });
   }
 
   @override
   void dispose() {
     _session++;
     AppPrefs.showRead.removeListener(_rebuild);
+    AppPrefs.learnerName.removeListener(_rebuild);
     SpeechService.instance.stop();
     super.dispose();
   }
@@ -66,7 +77,7 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
     while (mounted && my == _session && _i < d.lines.length) {
       final l = d.lines[_i];
       _scrollTo(_i);
-      await SpeechService.instance.speakAndWait(l.vi, gender: _gender(l), rate: _rate);
+      await SpeechService.instance.speakAndWait(l.viText, gender: _gender(l), rate: _rate);
       if (!mounted || my != _session) return;
       await Future.delayed(Duration(milliseconds: (650 / _rate).round())); // 턴 사이 숨
       if (!mounted || my != _session) return;
@@ -102,7 +113,7 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
   void _speakOne(DialogueLine l) {
     _session++;
     setState(() => _playing = false);
-    SpeechService.instance.speakAndWait(l.vi, gender: _gender(l), rate: _rate);
+    SpeechService.instance.speakAndWait(l.viText, gender: _gender(l), rate: _rate);
   }
 
   void _scrollTo(int i) {
@@ -207,9 +218,9 @@ class _Script extends StatelessWidget {
                     const SizedBox(width: 8),
                     Expanded(
                       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                        ToneText(text: l.vi, style: TextStyle(fontSize: on ? 16.5 : 15, fontWeight: FontWeight.w800, color: AppTheme.ink, height: 1.35)),
-                        if (showRead && l.read.isNotEmpty) Text(l.read, style: const TextStyle(fontSize: 11.5, color: AppTheme.muted)),
-                        if (showKo) Text(l.ko, style: const TextStyle(fontSize: 12.5, color: AppTheme.ink2, height: 1.35)),
+                        ToneText(text: l.viText, style: TextStyle(fontSize: on ? 16.5 : 15, fontWeight: FontWeight.w800, color: AppTheme.ink, height: 1.35)),
+                        if (showRead && l.read.isNotEmpty) Text(l.readText, style: const TextStyle(fontSize: 11.5, color: AppTheme.muted)),
+                        if (showKo) Text(l.koText, style: const TextStyle(fontSize: 12.5, color: AppTheme.ink2, height: 1.35)),
                       ]),
                     ),
                     IconButton(
@@ -268,7 +279,7 @@ class _CutPanel extends StatelessWidget {
               Text(d.topic, style: const TextStyle(fontSize: 11, color: AppTheme.muted, fontWeight: FontWeight.w700)),
             ]),
           ),
-        Expanded(child: SceneCut(dialogue: d, line: line, index: index, emoji: emoji, bubble: true)),
+        Expanded(child: SceneCut(dialogue: d, line: line, index: index, emoji: emoji)), // 문장은 아래 캡션에(그림을 덮지 않음)
         const SizedBox(height: 10),
         _Caption(line: line, showRead: showRead, showKo: showKo, onSpeak: onSpeak),
       ]),
@@ -296,9 +307,11 @@ class _Caption extends StatelessWidget {
         child: Row(crossAxisAlignment: CrossAxisAlignment.center, children: [
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              ToneText(text: line.vi, style: TextStyle(fontSize: wide ? 20 : 17, fontWeight: FontWeight.w800, color: AppTheme.ink, height: 1.35)),
-              if (showRead && line.read.isNotEmpty) Text(line.read, style: const TextStyle(fontSize: 12.5, color: AppTheme.muted)),
-              if (showKo) Padding(padding: const EdgeInsets.only(top: 2), child: Text(line.ko, style: const TextStyle(fontSize: 13.5, color: AppTheme.ink2, height: 1.35))),
+              ToneText(text: line.viText, style: TextStyle(fontSize: wide ? 20 : 17, fontWeight: FontWeight.w800, color: AppTheme.ink, height: 1.35)),
+              if (showRead && line.read.isNotEmpty) Text(line.readText, style: const TextStyle(fontSize: 12.5, color: AppTheme.muted)),
+              if (showKo) Padding(padding: const EdgeInsets.only(top: 2), child: Text(line.koText, style: const TextStyle(fontSize: 13.5, color: AppTheme.ink2, height: 1.35))),
+              // 문장 내용어 → 단어장(2026-11-04)
+              if (line.lemmas.isNotEmpty) Padding(padding: const EdgeInsets.only(top: 8), child: LemmaChips(line: line, compact: !wide)),
             ]),
           ),
           IconButton(onPressed: onSpeak, icon: const Icon(Icons.volume_up, color: AppTheme.langVi, size: 26)),
@@ -388,7 +401,7 @@ class _ControlBar extends StatelessWidget {
 }
 
 /// 장면 컷: ① 장면 그림(uk `/art/vi/scene`, A·B 한 쌍당 1컷 — 아직 없음) → ② 이 줄 단어의 그림(공용 그림 DB) → ③ 장면 카드.
-/// 둥근 틀, 컷 전환 400ms 페이드, 말풍선(현재 대사) 오버레이.
+/// 둥근 틀, 컷 전환 400ms 페이드. `bubble` 이면 현재 대사를 그림 **아래 띠**(화자 이름표 + 한 줄)로 — 그림을 덮지 않는다(2026-11-04 사용자 지시).
 class SceneCut extends StatelessWidget {
   final Dialogue dialogue;
   final DialogueLine line;
@@ -415,6 +428,22 @@ class SceneCut extends StatelessWidget {
       future: _pick(),
       builder: (context, snap) {
         final p = snap.data;
+        final pic = Stack(fit: StackFit.expand, children: [
+          if (p == null)
+            _SceneCard(dialogue: dialogue, line: line, index: index, emoji: emoji)
+          else
+            Image(image: artProvider(p.url), fit: p.word == null ? BoxFit.cover : BoxFit.contain, errorBuilder: (_, _, _) => _SceneCard(dialogue: dialogue, line: line, index: index, emoji: emoji)),
+          if (p?.word != null)
+            Positioned(
+              left: 10,
+              bottom: 8,
+              child: Container(
+                padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+                decoration: BoxDecoration(color: AppTheme.paper.withValues(alpha: 0.92), borderRadius: BorderRadius.circular(12), border: Border.all(color: AppTheme.line)),
+                child: Text(p!.word!, style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: AppTheme.ink)),
+              ),
+            ),
+        ]);
         return LayoutBuilder(
           builder: (context, c) => AnimatedSwitcher(
             duration: const Duration(milliseconds: 400),
@@ -422,29 +451,12 @@ class SceneCut extends StatelessWidget {
               key: ValueKey('$index:${p?.url}'),
               clipBehavior: Clip.antiAlias,
               decoration: BoxDecoration(color: AppTheme.card, border: Border.all(color: AppTheme.line), borderRadius: BorderRadius.circular(18)),
-              child: Stack(fit: StackFit.expand, children: [
-                if (p == null)
-                  _SceneCard(dialogue: dialogue, line: line, index: index, emoji: emoji)
-                else
-                  Image.network(p.url, fit: p.word == null ? BoxFit.cover : BoxFit.contain, errorBuilder: (_, _, _) => _SceneCard(dialogue: dialogue, line: line, index: index, emoji: emoji)),
-                if (p?.word != null)
-                  Positioned(
-                    left: 10,
-                    bottom: 8,
-                    child: Container(
-                      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
-                      decoration: BoxDecoration(color: AppTheme.paper.withValues(alpha: 0.92), borderRadius: BorderRadius.circular(12), border: Border.all(color: AppTheme.line)),
-                      child: Text(p!.word!, style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: AppTheme.ink)),
-                    ),
-                  ),
-                if (bubble)
-                  Positioned(
-                    top: 12,
-                    left: me ? null : 12,
-                    right: me ? 12 : null,
-                    child: _SpeechBubble(text: line.vi, right: me, maxWidth: c.maxWidth * 0.72, small: c.maxHeight < 220),
-                  ),
-              ]),
+              child: bubble
+                  ? Column(children: [
+                      Expanded(child: pic),
+                      _LineStrip(speaker: me ? 'A · 나' : 'B', me: me, text: line.viText, small: c.maxHeight < 220),
+                    ])
+                  : pic,
             ),
           ),
         );
@@ -459,29 +471,27 @@ class _ArtPick {
   const _ArtPick(this.url, this.word);
 }
 
-class _SpeechBubble extends StatelessWidget {
+/// 그림 아래 대사 띠 — 화자 이름표(학습자 = 포인트색) + 한 줄. 그림을 덮지 않는다(2026-11-04).
+class _LineStrip extends StatelessWidget {
+  final String speaker;
+  final bool me;
   final String text;
-  final bool right;
-  final double maxWidth;
   final bool small;
-  const _SpeechBubble({required this.text, required this.right, required this.maxWidth, this.small = false});
+  const _LineStrip({required this.speaker, required this.me, required this.text, this.small = false});
   @override
-  Widget build(BuildContext context) => ConstrainedBox(
-        constraints: BoxConstraints(maxWidth: maxWidth.clamp(120, 360)),
-        child: Container(
-          padding: EdgeInsets.fromLTRB(small ? 10 : 14, small ? 6 : 10, small ? 10 : 14, small ? 6 : 10),
-          decoration: BoxDecoration(
-            color: AppTheme.paper.withValues(alpha: 0.96),
-            border: Border.all(color: AppTheme.line),
-            borderRadius: BorderRadius.only(
-              topLeft: const Radius.circular(18),
-              topRight: const Radius.circular(18),
-              bottomLeft: Radius.circular(right ? 18 : 4),
-              bottomRight: Radius.circular(right ? 4 : 18),
-            ),
+  Widget build(BuildContext context) => Container(
+        width: double.infinity,
+        padding: EdgeInsets.fromLTRB(12, small ? 6 : 8, 12, small ? 6 : 8),
+        decoration: const BoxDecoration(color: AppTheme.paper, border: Border(top: BorderSide(color: AppTheme.line))),
+        child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Container(
+            margin: const EdgeInsets.only(top: 3, right: 8),
+            padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 2),
+            decoration: BoxDecoration(color: me ? AppTheme.accent : AppTheme.ink, borderRadius: BorderRadius.circular(8)),
+            child: Text(speaker, style: const TextStyle(fontSize: 10, fontWeight: FontWeight.w800, color: Colors.white)),
           ),
-          child: Text(text, maxLines: small ? 2 : 4, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: small ? 12 : 15, fontWeight: FontWeight.w800, color: AppTheme.ink, height: 1.35)),
-        ),
+          Expanded(child: Text(text, maxLines: small ? 2 : 3, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: small ? 12.5 : 15, fontWeight: FontWeight.w800, color: AppTheme.ink, height: 1.35))),
+        ]),
       );
 }
 

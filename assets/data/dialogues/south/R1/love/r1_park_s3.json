@@ -40,7 +40,34 @@
    "ko": "어머, 죄송해요, 저희 강아지가 진짜 막 뛰어다녀서요.",
    "note": "lung tung = 마구·이리저리 — 여성이 먼저 말을 검",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "xin lỗi",
+     "xin lỗi",
+     "씬 로이"
+    ],
+    [
+     "chó",
+     "chó",
+     "쪼"
+    ],
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ],
+    [
+     "lung tung",
+     "lung tung",
+     "룽 뚱"
+    ],
+    [
+     "thiệt",
+     "thiệt",
+     "티엣"
+    ]
+   ]
   },
   {
    "num": 2,
@@ -50,7 +77,14 @@
    "ko": "괜찮아요. 엄청 귀엽네요.",
    "note": "nó = 그것·걔",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "dễ thương",
+     "dễ thương",
+     "예 트엉"
+    ]
+   ]
   },
   {
    "num": 3,
@@ -60,7 +94,29 @@
    "ko": "이름은 봉이에요. 오빠를 진짜 좋아하나 봐요.",
    "note": "Bông = 솜(흔한 강아지 이름) — 심쿵(강아지 핑계)",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "tên",
+     "tên",
+     "뗀"
+    ],
+    [
+     "Bông",
+     "bông",
+     "봉"
+    ],
+    [
+     "thích",
+     "thích",
+     "틱"
+    ],
+    [
+     "thiệt",
+     "thiệt",
+     "티엣"
+    ]
+   ]
   },
   {
    "num": 4,
@@ -70,7 +126,24 @@
    "ko": "그럼 봉이랑 같이 사진 찍을까요?",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "chụp",
+     "chụp",
+     "쭙"
+    ],
+    [
+     "hình",
+     "hình",
+     "힌"
+    ],
+    [
+     "Bông",
+     "bông",
+     "봉"
+    ]
+   ]
   },
   {
    "num": 5,
@@ -80,7 +153,19 @@
    "ko": "네! 하나, 둘, 셋… 어, 봉 어디 갔지?",
    "note": "đâu rồi = 어디 갔지",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Bông",
+     "bông",
+     "봉"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ]
+   ]
   },
   {
    "num": 6,
@@ -90,7 +175,34 @@
    "ko": "헉! 동네 개들을 다 데려와서 같이 찍어요!",
    "note": "카오스: dẫn = 데려오다 · cả bầy = 무리 전체",
    "tags": [],
-   "twist": true
+   "twist": true,
+   "lemmas": [
+    [
+     "dẫn",
+     "dẫn",
+     "연"
+    ],
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "bầy",
+     "bầy",
+     "버이"
+    ],
+    [
+     "chó",
+     "chó",
+     "쪼"
+    ],
+    [
+     "chụp",
+     "chụp",
+     "쭙"
+    ]
+   ]
   },
   {
    "num": 7,
@@ -100,7 +212,34 @@
    "ko": "이 사진 온통 개예요, 사람은 둘뿐!",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Tấm",
+     "tấm",
+     "떰"
+    ],
+    [
+     "toàn",
+     "toàn",
+     "또안"
+    ],
+    [
+     "chó",
+     "chó",
+     "쪼"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ]
+   ]
   },
   {
    "num": 8,
@@ -110,7 +249,29 @@
    "ko": "제 인생 사진이에요. 저한테 보내 줄래요?",
    "note": "gửi cho anh = 나한테 보내다 — 연락처를 묻는 여운(심쿵)",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Hình đẹp",
+     "hình đẹp",
+     "힌 뎁"
+    ],
+    [
+     "nhất",
+     "nhất",
+     "녓"
+    ],
+    [
+     "đời",
+     "đời",
+     "더이"
+    ],
+    [
+     "gửi",
+     "gửi",
+     "그이"
+    ]
+   ]
   }
  ],
  "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_park_s3_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 Grok 주간 한도(11/9 초기화)로 Grok 재작성 생략 — 한도 풀리면 1회. Gemini 남부 검수 반영(data/review/dialogues/r1_park_s3_gemini.md)"

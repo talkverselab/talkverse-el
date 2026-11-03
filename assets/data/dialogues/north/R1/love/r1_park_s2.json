@@ -39,7 +39,14 @@
    "ko": "얘야, 우리랑 체조할래?",
    "note": "tập thể dục = 운동하다 · tụi bà = 우리 할머니들",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "tập thể dục",
+     "tập thể dục",
+     "떱 테 죽"
+    ]
+   ]
   },
   {
    "num": 2,
@@ -49,7 +56,29 @@
    "ko": "저 어떻게 하는지 몰라요.",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "tập",
+     "tập",
+     "떱"
+    ],
+    [
+     "thế nào",
+     "thế nào",
+     "테 나오"
+    ]
+   ]
   },
   {
    "num": 3,
@@ -59,7 +88,24 @@
    "ko": "쉬워! 할머니처럼 해 봐.",
    "note": "làm giống = 똑같이 하다",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Dễ",
+     "dễ",
+     "제"
+    ],
+    [
+     "Làm",
+     "làm",
+     "람"
+    ],
+    [
+     "giống",
+     "giống",
+     "종"
+    ]
+   ]
   },
   {
    "num": 4,
@@ -69,7 +115,8 @@
    "ko": "하나, 둘, 셋, 넷… 이렇게요?",
    "note": "như vầy = 이렇게(남부)",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": []
   },
   {
    "num": 5,
@@ -79,7 +126,29 @@
    "ko": "잘한다! 여러분, 얘 따라 해요!",
    "note": "카오스 시작: nó = 얘(친근하게 가리킴)",
    "tags": [],
-   "twist": true
+   "twist": true,
+   "lemmas": [
+    [
+     "Giỏi",
+     "giỏi",
+     "저이"
+    ],
+    [
+     "Mọi",
+     "mọi",
+     "모이"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ]
+   ]
   },
   {
    "num": 6,
@@ -89,7 +158,24 @@
    "ko": "어, 왜 공원 사람들이 다 저를 따라 해요?",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "công viên",
+     "công viên",
+     "꽁 비엔"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ]
+   ]
   },
   {
    "num": 7,
@@ -99,7 +185,29 @@
    "ko": "네가 우리 새 선생님이 됐으니까!",
    "note": "thầy = 선생님",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Vì",
+     "vì",
+     "비"
+    ],
+    [
+     "thành",
+     "thành",
+     "탄"
+    ],
+    [
+     "thầy",
+     "thầy",
+     "터이"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ]
+   ]
   },
   {
    "num": 8,
@@ -109,7 +217,14 @@
    "ko": "아이고… 그럼 내일 일찍 올게요 할머니.",
    "note": "sẽ = ~할 것이다 — 다정한 끝",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "sớm",
+     "sớm",
+     "썸"
+    ]
+   ]
   }
  ],
  "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_park_s2_north_gemini.md)"

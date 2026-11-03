@@ -38,7 +38,24 @@
    "ko": "베트남에 무슨 일로 오셨어요?",
    "note": "làm gì = 무엇을 하러",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Việt Nam",
+     "việt nam",
+     "비엣 남"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ]
   },
   {
    "num": 2,
@@ -48,7 +65,14 @@
    "ko": "네, 여행 왔어요.",
    "note": "tôi = 저(격식 — 공무원 앞)",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "du lịch",
+     "du lịch",
+     "유 릭"
+    ]
+   ]
   },
   {
    "num": 3,
@@ -58,7 +82,19 @@
    "ko": "얼마나 머무르세요?",
    "note": "ở lại = 머무르다 · bao lâu = 얼마 동안",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "bao lâu",
+     "bao lâu",
+     "바오 러우"
+    ]
+   ]
   },
   {
    "num": 4,
@@ -68,7 +104,19 @@
    "ko": "일주일이요. 아, 아니, 한 달이요!",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "tuần",
+     "tuần",
+     "뚜언"
+    ],
+    [
+     "tháng",
+     "tháng",
+     "탕"
+    ]
+   ]
   },
   {
    "num": 5,
@@ -78,7 +126,29 @@
    "ko": "일주일이에요, 한 달이에요? 다시 말씀하세요.",
    "note": "nói lại giùm = 다시 말해 주세요(부드럽게)",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "tuần",
+     "tuần",
+     "뚜언"
+    ],
+    [
+     "tháng",
+     "tháng",
+     "탕"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "giùm",
+     "giùm",
+     "윰"
+    ]
+   ]
   },
   {
    "num": 6,
@@ -88,7 +158,34 @@
    "ko": "저… 벌써 더 오래 있고 싶어져서요.",
    "note": "반전·심쿵: 도착하자마자 베트남이 좋아짐. muốn = 원하다",
    "tags": [],
-   "twist": true
+   "twist": true,
+   "lemmas": [
+    [
+     "tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "lâu",
+     "lâu",
+     "러우"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ]
+   ]
   },
   {
    "num": 7,
@@ -98,7 +195,29 @@
    "ko": "아직 심사대도 안 지났는데 벌써 베트남에 반했어요?",
    "note": "chưa … mà đã … = 아직 ~도 안 했는데 벌써 · mê = 푹 빠지다(남부)",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "cổng",
+     "cổng",
+     "꽁"
+    ],
+    [
+     "mê",
+     "mê",
+     "메"
+    ],
+    [
+     "Việt Nam",
+     "việt nam",
+     "비엣 남"
+    ]
+   ]
   },
   {
    "num": 8,
@@ -108,7 +227,24 @@
    "ko": "네! 한 달 도장 부탁드려요!",
    "note": "đóng dấu = 도장 찍다 · giúp tôi ạ = 부탁드려요(공무원 앞 공손)",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Đóng dấu",
+     "đóng dấu",
+     "동 여우"
+    ],
+    [
+     "tháng",
+     "tháng",
+     "탕"
+    ],
+    [
+     "giúp",
+     "giúp",
+     "윱"
+    ]
+   ]
   }
  ],
  "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_moto_s3_grok_rewrite2.md): 초안과 거의 같아 말끝만 참고. Gemini 남부 검수 반영(data/review/dialogues/r1_moto_s3_gemini.md)"

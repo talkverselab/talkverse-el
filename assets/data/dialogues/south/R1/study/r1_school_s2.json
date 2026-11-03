@@ -39,7 +39,29 @@
    "ko": "오늘 나랑 베트남어 수업 들어갈래?",
    "note": "vô lớp = 수업에 들어가다(남부)",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Hôm nay",
+     "hôm nay",
+     "홈 나이"
+    ],
+    [
+     "vô lớp",
+     "vô lớp",
+     "보 럽"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "Việt",
+     "việt",
+     "비엣"
+    ]
+   ]
   },
   {
    "num": 2,
@@ -49,7 +71,24 @@
    "ko": "진짜로? 난 뒤에서 조용히 있을게.",
    "note": "cuối lớp = 교실 맨 뒤",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "thiệt",
+     "thiệt",
+     "티엣"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "phía",
+     "phía",
+     "피어"
+    ]
+   ]
   },
   {
    "num": 3,
@@ -59,7 +98,29 @@
    "ko": "응. 입도 뻥끗하지 마, 선생님 엄청 까다로워.",
    "note": "đừng = ~하지 마 · mở miệng = 입을 열다",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "mở miệng",
+     "mở miệng",
+     "머 미엥"
+    ],
+    [
+     "thầy",
+     "thầy",
+     "터이"
+    ],
+    [
+     "khó",
+     "khó",
+     "코"
+    ]
+   ]
   },
   {
    "num": 4,
@@ -69,7 +130,19 @@
    "ko": "어… 왜 선생님이 날 봐?",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "thầy",
+     "thầy",
+     "터이"
+    ],
+    [
+     "nhìn",
+     "nhìn",
+     "닌"
+    ]
+   ]
   },
   {
    "num": 5,
@@ -79,7 +152,29 @@
    "ko": "선생님이 '새로 온 학생이냐'고 물어.",
    "note": "sinh viên = 대학생",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Thầy",
+     "thầy",
+     "터이"
+    ],
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ],
+    [
+     "sinh viên",
+     "sinh viên",
+     "씬 비엔"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ]
+   ]
   },
   {
    "num": 6,
@@ -89,7 +184,19 @@
    "ko": "네… 네 맞아요! 아니, 아니에요!",
    "note": "phải = 맞다 · không phải = 아니다 — 말실수",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ]
+   ]
   },
   {
    "num": 7,
@@ -99,7 +206,39 @@
    "ko": "헐! 선생님이 너 칠판 앞으로 나오래, 반 전체가 웃어!",
    "note": "카오스: lên bảng = 칠판 앞에 나가다",
    "tags": [],
-   "twist": true
+   "twist": true,
+   "lemmas": [
+    [
+     "Thầy",
+     "thầy",
+     "터이"
+    ],
+    [
+     "kêu",
+     "kêu",
+     "께우"
+    ],
+    [
+     "bảng",
+     "bảng",
+     "방"
+    ],
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "lớp",
+     "lớp",
+     "럽"
+    ],
+    [
+     "cười",
+     "cười",
+     "끄어이"
+    ]
+   ]
   },
   {
    "num": 8,
@@ -109,7 +248,34 @@
    "ko": "그럼… 반 전체에 한국어 가르쳐 줄게!",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "dạy",
+     "dạy",
+     "야이"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "Hàn",
+     "hàn",
+     "한"
+    ],
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "lớp",
+     "lớp",
+     "럽"
+    ]
+   ]
   }
  ],
  "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_school_s2_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 Grok 주간 한도(11/9 초기화)로 Grok 재작성 생략 — 한도 풀리면 1회. Gemini 남부 검수 반영(data/review/dialogues/r1_school_s2_gemini.md)"

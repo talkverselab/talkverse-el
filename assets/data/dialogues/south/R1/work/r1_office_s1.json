@@ -38,7 +38,34 @@
    "ko": "저기요, 옥상 카페가 어디예요?",
    "note": "sân thượng = 옥상",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "quán",
+     "quán",
+     "꽌"
+    ],
+    [
+     "cà phê",
+     "cà phê",
+     "까 페"
+    ],
+    [
+     "sân thượng",
+     "sân thượng",
+     "썬 트엉"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ]
+   ]
   },
   {
    "num": 2,
@@ -48,7 +75,24 @@
    "ko": "12층이에요, 저기 엘리베이터 타면 돼요.",
    "note": "đằng đó = 저쪽",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Lầu",
+     "lầu",
+     "러우"
+    ],
+    [
+     "thang máy",
+     "thang máy",
+     "탕 마이"
+    ],
+    [
+     "đằng",
+     "đằng",
+     "당"
+    ]
+   ]
   },
   {
    "num": 3,
@@ -58,7 +102,19 @@
    "ko": "감사합니다. 12층…",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "cảm ơn",
+     "cảm ơn",
+     "깜 언"
+    ],
+    [
+     "Lầu",
+     "lầu",
+     "러우"
+    ]
+   ]
   },
   {
    "num": 4,
@@ -68,7 +124,24 @@
    "ko": "어, 왜 저희 회사 회의실에 들어오셨어요?",
    "note": "chi = 왜(남부) · phòng họp = 회의실",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "phòng",
+     "phòng",
+     "퐁"
+    ],
+    [
+     "họp",
+     "họp",
+     "헙"
+    ],
+    [
+     "công ty",
+     "công ty",
+     "꽁 띠"
+    ]
+   ]
   },
   {
    "num": 5,
@@ -78,7 +151,24 @@
    "ko": "네? 12층이라고 하신 줄 알았는데요…",
    "note": "tưởng = ~인 줄 알다 — 따지지 않고 부드럽게",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "tưởng",
+     "tưởng",
+     "뜨엉"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "lầu",
+     "lầu",
+     "러우"
+    ]
+   ]
   },
   {
    "num": 6,
@@ -88,7 +178,34 @@
    "ko": "헉, 제가 잘못 말했네요! 21층이에요!",
    "note": "반전: nói lộn = 잘못 말하다(남부)",
    "tags": [],
-   "twist": true
+   "twist": true,
+   "lemmas": [
+    [
+     "Chết",
+     "chết",
+     "쩻"
+    ],
+    [
+     "nói lộn",
+     "nói lộn",
+     "노이 롱"
+    ],
+    [
+     "Lầu",
+     "lầu",
+     "러우"
+    ],
+    [
+     "mươi",
+     "mươi",
+     "므어이"
+    ],
+    [
+     "mốt",
+     "mốt",
+     "못"
+    ]
+   ]
   },
   {
    "num": 7,
@@ -98,7 +215,29 @@
    "ko": "근데 선배님 상사분이 저보고 회의에 같이 앉으래요…",
    "note": "카오스: 관광객이 회의에 끼임. sếp = 상사",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "sếp",
+     "sếp",
+     "쎕"
+    ],
+    [
+     "mời",
+     "mời",
+     "머이"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "họp",
+     "họp",
+     "헙"
+    ]
+   ]
   },
   {
    "num": 8,
@@ -108,7 +247,19 @@
    "ko": "아이고, 제가 모셔다드릴게요. 커피는 제가 살게요!",
    "note": "thôi = 아이고(수습하는 말) · bao = 한턱내다",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "dẫn",
+     "dẫn",
+     "연"
+    ],
+    [
+     "Cà phê",
+     "cà phê",
+     "까 페"
+    ]
+   ]
   }
  ],
  "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_office_s1_grok_rewrite2.md) 좋은 줄 반영. Gemini 남부 검수 반영(r1_office_s1_gemini.md: 공손 표지·đằng đó·tưởng·한국어 존댓말 통일)"

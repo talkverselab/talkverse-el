@@ -40,7 +40,24 @@
     "expr:cô ơi",
     "expr:bao nhiêu"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "xoài",
+     "xoài",
+     "쏘아이"
+    ],
+    [
+     "bao nhiêu",
+     "bao nhiêu",
+     "바오 니에우"
+    ],
+    [
+     "ký",
+     "ký",
+     "끼"
+    ]
+   ]
   },
   {
    "num": 2,
@@ -53,7 +70,24 @@
     "expr:nè",
     "num:chục"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "chục",
+     "chục",
+     "쭉"
+    ],
+    [
+     "ngàn",
+     "ngàn",
+     "응안"
+    ],
+    [
+     "ký",
+     "ký",
+     "끼"
+    ]
+   ]
   },
   {
    "num": 3,
@@ -66,7 +100,24 @@
     "expr:mắc quá",
     "expr:bớt"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "mắc",
+     "mắc",
+     "막"
+    ],
+    [
+     "Bớt",
+     "bớt",
+     "벗"
+    ],
+    [
+     "chút",
+     "chút",
+     "쭛"
+    ]
+   ]
   },
   {
    "num": 4,
@@ -79,7 +130,29 @@
     "expr:ủa",
     "expr:ghê"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "mắc",
+     "mắc",
+     "막"
+    ],
+    [
+     "Giỏi",
+     "giỏi",
+     "요이"
+    ]
+   ]
   },
   {
    "num": 5,
@@ -91,7 +164,24 @@
    "tags": [
     "address:con-cô"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "học",
+     "học",
+     "헙"
+    ],
+    [
+     "hôm qua",
+     "hôm qua",
+     "홈 꽈"
+    ]
+   ]
   },
   {
    "num": 6,
@@ -104,7 +194,19 @@
     "expr:vậy",
     "expr:thôi"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "bớt",
+     "bớt",
+     "벗"
+    ],
+    [
+     "chục",
+     "chục",
+     "쭉"
+    ]
+   ]
   },
   {
    "num": 7,
@@ -116,7 +218,29 @@
    "tags": [
     "twist:의외 사실"
    ],
-   "twist": true
+   "twist": true,
+   "lemmas": [
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "chục",
+     "chục",
+     "쭉"
+    ],
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "gái",
+     "gái",
+     "가이"
+    ]
+   ]
   },
   {
    "num": 8,
@@ -129,7 +253,14 @@
     "expr:trời ơi",
     "expr:nha"
    ],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Lấy",
+     "lấy",
+     "러이"
+    ]
+   ]
   }
  ],
  "review": "2026-11-03 Grok v2(카오스·심쿵, data/review/dialogues/r1_market_s1_grok_rewrite2.md) 좋은 줄 반영 + 카오스 보강. Gemini 남부 검수 반영(r1_market_s1_gemini.md: 3턴 공손하게·7턴 어순·8턴 번역)",

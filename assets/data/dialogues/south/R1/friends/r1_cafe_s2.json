@@ -38,7 +38,24 @@
    "ko": "퍼는 살짝 익힌 고기로 드려요, 익힌 걸로 드려요?",
    "note": "tái = 살짝 익힌 · chín = 익힌",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "phở",
+     "phở",
+     "퍼"
+    ],
+    [
+     "tái",
+     "tái",
+     "따이"
+    ]
+   ]
   },
   {
    "num": 2,
@@ -48,7 +65,19 @@
    "ko": "음… 어느 쪽이 더 맛있어요?",
    "note": "cái nào = 어느 것",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ]
+   ]
   },
   {
    "num": 3,
@@ -58,7 +87,24 @@
    "ko": "따이요, 고기가 엄청 부드러워요.",
    "note": "mềm = 부드럽다",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Tái",
+     "tái",
+     "따이"
+    ],
+    [
+     "thịt",
+     "thịt",
+     "팃"
+    ],
+    [
+     "mềm",
+     "mềm",
+     "멤"
+    ]
+   ]
   },
   {
    "num": 4,
@@ -68,7 +114,19 @@
    "ko": "그럼 따이로 주세요.",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "phở",
+     "phở",
+     "퍼"
+    ],
+    [
+     "tái",
+     "tái",
+     "따이"
+    ]
+   ]
   },
   {
    "num": 5,
@@ -78,7 +136,14 @@
    "ko": "채소 여기 있어요.",
    "note": "rau = 채소(곁들이는 허브)",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "đây",
+     "đây",
+     "더이"
+    ]
+   ]
   },
   {
    "num": 6,
@@ -88,7 +153,19 @@
    "ko": "전부 그릇에 넣어도 돼요?",
    "note": "tô = 큰 그릇(남부)",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Bỏ",
+     "bỏ",
+     "보"
+    ],
+    [
+     "vô tô",
+     "vô tô",
+     "보 또"
+    ]
+   ]
   },
   {
    "num": 7,
@@ -98,7 +175,19 @@
    "ko": "어머, 다 넣으셨어요? 엄청 많아요!",
    "note": "카오스: 바구니째 다 넣음. quá trời = 엄청(남부)",
    "tags": [],
-   "twist": true
+   "twist": true,
+   "lemmas": [
+    [
+     "bỏ",
+     "bỏ",
+     "보"
+    ],
+    [
+     "Nhiều",
+     "nhiều",
+     "니에우"
+    ]
+   ]
   },
   {
    "num": 8,
@@ -108,7 +197,19 @@
    "ko": "맛있잖아요! 내일은 한 바구니 더 주세요!",
    "note": "rổ = 바구니 — 카오스 한 방",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "rổ",
+     "rổ",
+     "로"
+    ]
+   ]
   }
  ],
  "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_cafe_s2_grok_rewrite2.md) 좋은 줄 반영. Gemini 남부 검수 반영(r1_cafe_s2_gemini.md: 점원 ạ·rau của anh·숲 비유 삭제·호칭)"

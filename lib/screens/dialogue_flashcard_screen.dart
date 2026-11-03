@@ -57,7 +57,7 @@ class _DialogueFlashcardScreenState extends State<DialogueFlashcardScreen>
     final l = _cur;
     _ttsTimer = Timer(const Duration(seconds: 1), () {
       SpeechService.instance
-          .speak(l.vi, gender: l.isA ? Gender.male : Gender.female);
+          .speak(l.viText, gender: l.isA ? Gender.male : Gender.female);
     });
   }
 
@@ -210,7 +210,7 @@ class _DialogueFlashcardScreenState extends State<DialogueFlashcardScreen>
                       fontSize: 13,
                       fontWeight: FontWeight.w800)),
               const SizedBox(height: 14),
-              Text(l.ko,
+              Text(l.koText,
                   textAlign: TextAlign.center,
                   style: const TextStyle(
                       color: AppTheme.ink,
@@ -241,7 +241,7 @@ class _DialogueFlashcardScreenState extends State<DialogueFlashcardScreen>
                     fontSize: 12,
                     fontWeight: FontWeight.w800)),
             const SizedBox(height: 12),
-            Text(l.vi,
+            Text(l.viText,
                 textAlign: TextAlign.center,
                 style: const TextStyle(
                     color: AppTheme.washed,
@@ -255,7 +255,7 @@ class _DialogueFlashcardScreenState extends State<DialogueFlashcardScreen>
                     ? const SizedBox.shrink()
                     : Padding(
                         padding: const EdgeInsets.only(top: 10),
-                        child: Text('[ ${l.read} ]',
+                        child: Text('[ ${l.readText} ]',
                             textAlign: TextAlign.center,
                             style: TextStyle(
                                 color: AppTheme.green2,
@@ -264,7 +264,7 @@ class _DialogueFlashcardScreenState extends State<DialogueFlashcardScreen>
                       ),
               ),
             const SizedBox(height: 12),
-            Text(l.ko,
+            Text(l.koText,
                 textAlign: TextAlign.center,
                 style: TextStyle(
                     color: AppTheme.washed.withValues(alpha: 0.85),
@@ -285,7 +285,7 @@ class _DialogueFlashcardScreenState extends State<DialogueFlashcardScreen>
           _roundBtn(Icons.volume_up_rounded, () {
             final l = _cur;
             SpeechService.instance
-                .speak(l.vi, gender: l.isA ? Gender.male : Gender.female);
+                .speak(l.viText, gender: l.isA ? Gender.male : Gender.female);
           }),
           _roundBtn(Icons.chevron_right_rounded, () => _go(1), primary: true),
         ],

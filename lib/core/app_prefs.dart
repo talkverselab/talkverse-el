@@ -41,6 +41,8 @@ class AppPrefs {
     }
     dialectNotifier.value = dialect;
     lastEpisode.value = p.getString(_lastKey);
+    learnerName.value = p.getString(_nameKey) ?? '';
+    learnerGender.value = p.getString(_genderKey) ?? 'male';
     doneEpisodes.value = {...?p.getStringList(_doneKey)};
   }
 
@@ -72,6 +74,32 @@ class AppPrefs {
     doneEpisodes.value = {...doneEpisodes.value, k};
     final p = await SharedPreferences.getInstance();
     await p.setStringList(_doneKey, doneEpisodes.value.toList());
+  }
+
+  // 학습자 이름·성별(2026-11-04, 일본어앱 전달 사용자 지시) — 회화 `{name}` 자리에 들어가고, 성별이 여자면 여자판 장면 컷(`<편id>_f`)을 먼저 쓴다.
+  static const _nameKey = 'learner_name';
+  static const _genderKey = 'learner_gender';
+  static final ValueNotifier<String> learnerName = ValueNotifier<String>('');
+  static final ValueNotifier<String> learnerGender = ValueNotifier<String>('male'); // 'male' | 'female'
+  static bool get isFemale => learnerGender.value == 'female';
+
+  static Future<void> setLearner({String? name, String? gender}) async {
+    final p = await SharedPreferences.getInstance();
+    if (name != null) {
+      learnerName.value = name.trim();
+      await p.setString(_nameKey, learnerName.value);
+    }
+    if (gender != null) {
+      learnerGender.value = gender;
+      await p.setString(_genderKey, gender);
+    }
+  }
+
+  /// 대사의 `{name}` 을 학습자 이름으로. 이름이 비면 「Min」(독음·한국어는 「민」) — 〇〇 은 쓰지 않는다.
+  static String fill(String text, {bool hangul = false}) {
+    if (!text.contains('{name}')) return text;
+    final n = learnerName.value;
+    return text.replaceAll('{name}', n.isNotEmpty ? n : (hangul ? '민' : 'Min'));
   }
 
   static bool get isSouth => dialect == Dialect.south;

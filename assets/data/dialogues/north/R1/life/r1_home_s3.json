@@ -39,7 +39,19 @@
    "ko": "체크인하시나요?",
    "note": "nhận phòng = 체크인",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "nhận",
+     "nhận",
+     "년"
+    ],
+    [
+     "phòng",
+     "phòng",
+     "퐁"
+    ]
+   ]
   },
   {
    "num": 2,
@@ -49,7 +61,24 @@
    "ko": "네, {name}(으)로 예약했어요.",
    "note": "đặt phòng = 예약하다",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "đặt",
+     "đặt",
+     "닷"
+    ],
+    [
+     "phòng",
+     "phòng",
+     "퐁"
+    ],
+    [
+     "tên",
+     "tên",
+     "뗀"
+    ]
+   ]
   },
   {
    "num": 3,
@@ -59,7 +88,24 @@
    "ko": "네, 있네요. 2인 더블룸이에요.",
    "note": "phòng đôi = 더블룸",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Phòng",
+     "phòng",
+     "퐁"
+    ],
+    [
+     "đôi",
+     "đôi",
+     "도이"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ]
+   ]
   },
   {
    "num": 4,
@@ -69,7 +115,14 @@
    "ko": "두 명이요? 아니요, 혼자 왔는데요.",
    "note": "một mình = 혼자",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "người",
+     "người",
+     "응어이"
+    ]
+   ]
   },
   {
    "num": 5,
@@ -79,7 +132,29 @@
    "ko": "어, 그럼 아까 장미꽃은 누가 주문했어요?",
    "note": "hồi nãy = 아까(남부) · ai = 누구",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "lúc",
+     "lúc",
+     "룩"
+    ],
+    [
+     "nãy",
+     "nãy",
+     "나이"
+    ],
+    [
+     "đặt",
+     "đặt",
+     "닷"
+    ],
+    [
+     "hoa hồng",
+     "hoa hồng",
+     "호아 홍"
+    ]
+   ]
   },
   {
    "num": 6,
@@ -89,7 +164,29 @@
    "ko": "장미요? 저 그런 거 몰라요!",
    "note": "đâu có = 전혀 ~ 아니다(남부) · chuyện = 일",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Hoa hồng",
+     "hoa hồng",
+     "호아 홍"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "chuyện",
+     "chuyện",
+     "쭈옌"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ]
+   ]
   },
   {
    "num": 7,
@@ -99,7 +196,34 @@
    "ko": "헉, 제가 신혼여행 방으로 잘못 배정했어요!",
    "note": "카오스: phòng trăng mật = 신혼여행 방 · lộn = 잘못(남부)",
    "tags": [],
-   "twist": true
+   "twist": true,
+   "lemmas": [
+    [
+     "Chết",
+     "chết",
+     "쩻"
+    ],
+    [
+     "xếp",
+     "xếp",
+     "쎕"
+    ],
+    [
+     "nhầm",
+     "nhầm",
+     "념"
+    ],
+    [
+     "phòng",
+     "phòng",
+     "퐁"
+    ],
+    [
+     "trăng mật",
+     "trăng mật",
+     "짱 멋"
+    ]
+   ]
   },
   {
    "num": 8,
@@ -109,7 +233,29 @@
    "ko": "바꾸지 마세요. 그 장미는… 드릴게요.",
    "note": "khỏi = ~할 필요 없다(남부) — 심쿵 한 방",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "khỏi",
+     "khỏi",
+     "코이"
+    ],
+    [
+     "đổi",
+     "đổi",
+     "도이"
+    ],
+    [
+     "Hoa hồng",
+     "hoa hồng",
+     "호아 홍"
+    ],
+    [
+     "tặng",
+     "tặng",
+     "땅"
+    ]
+   ]
   }
  ],
  "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_home_s3_north_gemini.md)"

@@ -1,3 +1,5 @@
+import 'dart:ui' show PlatformDispatcher;
+
 import 'package:flutter/material.dart';
 
 import 'account/account.dart';
@@ -5,6 +7,8 @@ import 'account/purchase.dart';
 import 'core/app_prefs.dart';
 import 'core/theme.dart';
 import 'screens/splash_screen.dart';
+import 'screens/sync_screen.dart';
+import 'services/content_sync.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -13,11 +17,16 @@ void main() async {
   Purchase.configure({
     'vi': ('com.talkverse.vietnameseUniverse.lifetime', 'lang_vi'),
   });
-  runApp(const TalkverseApp());
+  // 그림(장면 컷·단어 그림) 기기 내려받기: 그림 버전이 다르면 로딩 화면에서 받고 시작(사용자 지시 2026-11-04)
+  final v = PlatformDispatcher.instance.views.first;
+  final large = (v.physicalSize / v.devicePixelRatio).shortestSide >= 600; // 태블릿 = 큰 컷(1168)
+  final needSync = await ContentSync.instance.init(large: large);
+  runApp(TalkverseApp(syncFirst: needSync));
 }
 
 class TalkverseApp extends StatelessWidget {
-  const TalkverseApp({super.key});
+  final bool syncFirst;
+  const TalkverseApp({super.key, this.syncFirst = false});
 
   @override
   Widget build(BuildContext context) {
@@ -27,7 +36,7 @@ class TalkverseApp extends StatelessWidget {
       theme: AppTheme.light(),
       themeMode: ThemeMode.light,
       // 흐름: 스플래시 → 로그인 → 방언 선택 → 홈(daydream 셸)
-      home: const SplashScreen(),
+      home: syncFirst ? const SyncScreen(next: SplashScreen()) : const SplashScreen(),
     );
   }
 }
