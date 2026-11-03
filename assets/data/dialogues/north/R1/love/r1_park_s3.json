@@ -75,8 +75,8 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Vâng! Một, hai, ba… ơ, Bông đâu rồi?",
-   "rd": "벙! 못, 하이, 바… 어, 봉 더우 조이?",
+   "tl": "Dạ! Một, hai, ba… ơ, Bông đâu rồi?",
+   "rd": "자! 못, 하이, 바… 어, 봉 더우 조이?",
    "ko": "네! 하나, 둘, 셋… 어, 봉 어디 갔지?",
    "note": "đâu rồi = 어디 갔지",
    "tags": [],
@@ -95,8 +95,8 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Ảnh này có mười con chó với hai người!",
-   "rd": "아인 나이 꼬 므어이 꼰 쪼 버이 하이 응어이!",
+   "tl": "Tấm ảnh này có mười con chó và hai người!",
+   "rd": "떰 아인 나이 꼬 므어이 꼰 쪼 바 하이 응어이!",
    "ko": "이 사진에 개 열 마리랑 사람 둘이에요!",
    "note": "",
    "tags": [],
@@ -113,5 +113,5 @@
    "twist": false
   }
  ],
- "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 대기"
+ "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_park_s3_north_gemini.md)"
 }

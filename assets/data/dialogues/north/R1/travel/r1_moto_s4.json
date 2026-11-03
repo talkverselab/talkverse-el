@@ -73,8 +73,8 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Thế… cháu xuống ạ chú?",
-   "rd": "테… 짜우 쑤옹 아 쭈?",
+   "tl": "Thế… cháu phải xuống ạ chú?",
+   "rd": "테… 짜우 파이 쑤옹 아 쭈?",
    "ko": "그럼… 내려야 해요?",
    "note": "",
    "tags": [],
@@ -103,13 +103,13 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Vì người Sài Gòn tốt bụng lắm mà!",
-   "rd": "비 응어이 싸이 곤 똣 붕 람 마!",
-   "ko": "사이공 사람들은 인심이 좋거든!",
+   "tl": "Vì người ở đây tốt bụng lắm mà!",
+   "rd": "비 응어이 어 더이 똣 붕 람 마!",
+   "ko": "여기 사람들은 인심이 좋거든!",
    "note": "tốt bụng = 마음씨 좋다 — 다정한 끝",
    "tags": [],
    "twist": false
   }
  ],
- "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 대기"
+ "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_moto_s4_north_gemini.md)"
 }

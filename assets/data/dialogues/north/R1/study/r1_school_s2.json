@@ -46,7 +46,7 @@
    "speaker": "A",
    "tl": "Được à? Tớ ngồi cuối lớp thôi nhé.",
    "rd": "드억 아? 떠 응오이 꾸오이 럽 토이 녜.",
-   "ko": "진짜? 난 그냥 맨 뒤에 앉을래.",
+   "ko": "그래도 돼? 난 그냥 맨 뒤에 앉을래.",
    "note": "cuối lớp = 교실 맨 뒤",
    "tags": [],
    "twist": false
@@ -84,8 +84,8 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Vâng… vâng phải! À không, không phải ạ!",
-   "rd": "벙… 벙 파이! 아 콩, 콩 파이 아!",
+   "tl": "Vâng… vâng ạ! À không, không phải ạ!",
+   "rd": "벙… 벙 아! 아 콩, 콩 파이 아!",
    "ko": "네… 네 맞아요! 아니, 아니에요!",
    "note": "phải = 맞다 · không phải = 아니다 — 말실수",
    "tags": [],
@@ -112,5 +112,5 @@
    "twist": false
   }
  ],
- "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 대기"
+ "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_school_s2_north_gemini.md)"
 }
