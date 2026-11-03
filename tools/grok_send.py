@@ -1,6 +1,6 @@
 #!/usr/bin/python3
 """Grok 프로젝트 챗에 프롬프트 파일을 보내고 답을 기다려 저장한다. 한도 문구가 뜨면 LIMIT 줄을 출력(세션이 CronCreate 로 재개).
-  /usr/bin/python3 tools/grok_send.py <프롬프트파일> <저장파일> [--tab project/0dcdbcb5] [--wait 300] [--attach a.png,b.png]
+  /usr/bin/python3 tools/grok_send.py <프롬프트파일> <저장파일> [--tab project/d73988ce] [--wait 300] [--attach a.png,b.png]
 출력 마지막 줄: OK <저장파일> | LIMIT <HH:MM 또는 ?> <문구> | TIMEOUT | NOINPUT
 """
 import re, sys, time
@@ -10,7 +10,7 @@ g.BASE = 'http://127.0.0.1:' + os.environ.get('GROK_CDP_PORT', '9226')  # 이 �
 
 a = sys.argv[1:]
 src, dst = a[0], a[1]
-frag = a[a.index('--tab') + 1] if '--tab' in a else 'project/0dcdbcb5'
+frag = a[a.index('--tab') + 1] if '--tab' in a else 'project/d73988ce'
 wait = int(a[a.index('--wait') + 1]) if '--wait' in a else 300
 attach = [x for x in a[a.index('--attach') + 1].split(',') if x] if '--attach' in a else []  # 첨부 파일(쉼표 구분, 절대경로) — input[type=file] 에 DOM.setFileInputFiles
 LIMIT_RE = re.compile(r'(한도|limit|제한|rate|너무 많|사용량|초기화|다시 시도|try again|upgrade|SuperGrok)', re.I)

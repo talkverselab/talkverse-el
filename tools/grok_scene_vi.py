@@ -14,7 +14,7 @@ TONE = '/tmp/grok_att/vi/cast_vi_01_sheet.jpg'  # 조연 6명 시트
 if os.environ.get('GROK_ATT_DIR'):
     SHEET = os.path.join(os.environ['GROK_ATT_DIR'], 'char_vi_03_sheet.jpg'); TONE = os.path.join(os.environ['GROK_ATT_DIR'], 'cast_vi_01_sheet.jpg')
 a = sys.argv[1:]
-tab = a[a.index('--tab') + 1] if '--tab' in a else 'project/0dcdbcb5'
+tab = a[a.index('--tab') + 1] if '--tab' in a else 'project/ea655da2'
 push = '--push' in a
 fetch_only = '--fetch-only' in a  # 이미 보낸 요청의 그림만 현재 대화에서 받는다(보내지 않음)
 ids = [x for x in a if not x.startswith('--') and x != tab]
@@ -43,7 +43,7 @@ def prompt(ep, cuts, part):
     return (f"[SC-{ep['id']}-{part}] **이미지 {len(cuts)}장을 생성해 주세요**(글 설명 없이 그림만, 컷마다 한 장씩 따로 {len(cuts)}장). 베트남어 학습 앱 회화의 장면 컷입니다.\n"
             f"첨부 1 = 주인공 시트(여자·남자), 첨부 2 = 조연 6명 시트 — 이 인물들의 얼굴·눈·머리·옷을 그대로.\n"
             f"톤: 부드러운 펠트·점토 인형, 파스텔·크림 배경, 둥근 얼굴, 따뜻한 조명, 호찌민의 실제 동네 느낌. 3:2 가로. "
-            f"**그림 안에 글자·말풍선·간판 글씨·로고 없음**(말풍선은 앱이 얹습니다). 실존 인물·브랜드 금지.\n"
+            f"**그림 안에 글자·말풍선·간판 글씨·로고 없음**(말풍선은 앱이 얹습니다) — 간판·수레·표지판은 무늬만, 어떤 문자·숫자도 쓰지 말 것. 실존 인물·브랜드 금지.\n"
             f"장면: {ep['scene']}\n등장: {cast}\n"
             f"각 컷은 아래 두 대사가 오가는 순간의 표정·동작·장소를 한 장으로(대사는 그리지 말고 상황만):\n" + '\n'.join(lines) +
             f"\n지금 바로 이미지 {len(cuts)}장을 생성하세요.")
@@ -94,7 +94,7 @@ def do(eid):
             last = 'OK'
         else:
           # 그림은 새 대화에서만 안정적으로 나온다(2026-11-03: 긴 대화에서 그림 없이 "완료"만 답함) → 요청마다 프로젝트 첫 화면으로
-          c.call('Page.navigate', url='https://grok.com/' + tab.split('?')[0] if tab.startswith('project/') and len(tab) > 20 else 'https://grok.com/project/0dcdbcb5-c169-40ff-b09d-d6aacfa99e9b'); time.sleep(8)
+          c.call('Page.navigate', url='https://grok.com/' + tab.split('?')[0] if tab.startswith('project/') and len(tab) > 20 else 'https://grok.com/project/ea655da2-d58a-4d8b-a1c5-e7890da9d116'); time.sleep(8)
           r = subprocess.run(['/usr/bin/python3', os.path.join(ROOT, 'tools/grok_send.py'), pf, pf.replace('_prompt.md', '_answer.md'),
                             '--tab', tab, '--wait', '90', '--attach', f'{SHEET},{TONE}'], capture_output=True, text=True)
           last = (r.stdout.strip().splitlines() or [''])[-1]
