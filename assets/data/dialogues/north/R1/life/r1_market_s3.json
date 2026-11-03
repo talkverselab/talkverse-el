@@ -1,0 +1,116 @@
+{
+ "id": "r1_market_s3",
+ "region": "R1",
+ "variant": "north",
+ "place": "market",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "life",
+  "travel"
+ ],
+ "title": "배가 아파요… 분이 아파요?",
+ "emoji": "💊",
+ "scene": "동네 약국. 과식한 학습자가 bụng(배)을 bún(쌀국수)으로 말해 약사가 국수를 더 먹고 싶은 줄 안다",
+ "speakers": {
+  "A": "{name}",
+  "B": "chị(약국 약사)"
+ },
+ "register": "polite",
+ "twist": 5,
+ "twist_type": "slip",
+ "flags": [],
+ "expressions": [
+  "muốn",
+  "nghe",
+  "bây giờ",
+  "đừng",
+  "nữa",
+  "nè"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Chị ơi, em muốn mua thuốc ạ.",
+   "rd": "찌 어이, 엠 무온 무어 투옥 아.",
+   "ko": "저기요, 약 사고 싶어요.",
+   "note": "muốn = 원하다 · thuốc = 약",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Em bị sao thế? Nói chị nghe nào.",
+   "rd": "엠 비 싸오 테? 노이 찌 응에 나오.",
+   "ko": "어디가 안 좋아요? 말해 봐요.",
+   "note": "nói … nghe = 말해 봐(남부)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Vâng, hôm qua em ăn nhiều quá.",
+   "rd": "벙, 홈 꽈 엠 안 니에우 꽈.",
+   "ko": "어제 너무 많이 먹었어요.",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Thế bây giờ đau chỗ nào?",
+   "rd": "테 버이 저 다우 쪼 나오?",
+   "ko": "그래서 지금 어디가 아파요?",
+   "note": "bây giờ = 지금",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Vâng… em đau bún. Bún nhiều lắm.",
+   "rd": "벙… 엠 다우 분. 분 니에우 람.",
+   "ko": "저… 분이 아파요. 분이 많이요.",
+   "note": "반전: bụng(배)을 bún(쌀국수)으로 잘못 말함 — 성조·받침 차이",
+   "tags": [],
+   "twist": true
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Bún à? Em còn muốn ăn bún nữa à?",
+   "rd": "분 아? 엠 꼰 무온 안 분 느어 아?",
+   "ko": "분이요? 분을 또 먹고 싶다고요?",
+   "note": "còn … nữa = 아직도 더",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Không ạ! Bụng! Cái bụng này chị ạ!",
+   "rd": "콩 아! 붕! 까이 붕 나이 찌 아!",
+   "ko": "아니요! 배요! 이 배요!",
+   "note": "bụng = 배",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "À, đau bụng. Uống thuốc này, đừng ăn bún nữa nhé!",
+   "rd": "아, 다우 붕. 우옹 투옥 나이, 등 안 분 느어 녜!",
+   "ko": "아, 배가 아프구나. 이 약 먹고, 분은 그만 먹어요!",
+   "note": "đừng = ~하지 마 — 외우고 싶은 한 줄",
+   "tags": [],
+   "twist": false
+  }
+ ],
+ "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 대기"
+}

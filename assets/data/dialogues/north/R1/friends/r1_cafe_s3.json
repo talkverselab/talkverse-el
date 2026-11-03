@@ -1,0 +1,117 @@
+{
+ "id": "r1_cafe_s3",
+ "region": "R1",
+ "variant": "north",
+ "place": "cafe",
+ "draft": true,
+ "purpose": [
+  "travel",
+  "love"
+ ],
+ "domain": [
+  "love",
+  "friends"
+ ],
+ "title": "어제 우는 거 봤어요",
+ "emoji": "💗",
+ "scene": "저녁 카페. 그녀가 먼저 합석을 청하더니, 어제 반미 수레 앞에서 고추 때문에 울던 학습자를 봤다고 한다(r1_market_s2 콜백)",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(여자 주인공)"
+ },
+ "register": "polite",
+ "twist": 5,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "còn",
+  "đúng hông",
+  "nhưng",
+  "dễ thương",
+  "chung",
+  "nha"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Anh ơi, bàn này còn trống không ạ?",
+   "rd": "안 어이, 반 나이 꼰 쫑 콩 아?",
+   "ko": "저기요, 이 테이블 비었어요?",
+   "note": "còn trống = 아직 비어 있다 — 여성이 먼저 다가감",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Còn em. Em ngồi đi.",
+   "rd": "꼰 엠. 엠 응오이 디.",
+   "ko": "네, 비었어요. 앉으세요.",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Anh là người Hàn đúng không?",
+   "rd": "안 라 응어이 한 둥 콩?",
+   "ko": "한국 분 맞죠?",
+   "note": "đúng hông = 맞죠?(남부)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Đúng rồi. Sao em biết hay thế?",
+   "rd": "둥 조이. 싸오 엠 비엣 하이 테?",
+   "ko": "네. 어떻게 알았어요?",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Hôm qua em thấy anh khóc ở xe bánh mì.",
+   "rd": "홈 꽈 엠 터이 안 콕 어 쎄 반 미.",
+   "ko": "어제 반미 수레 앞에서 우시는 거 봤어요.",
+   "note": "반전(콜백 r1_market_s2): 고추 때문에 울던 장면을 봤음",
+   "tags": [],
+   "twist": true
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Giời… tại ớt chứ, đâu phải tại anh!",
+   "rd": "저이… 따이 엇 쯔, 더우 파이 따이 안!",
+   "ko": "아이고… 고추 때문이지, 울고 싶어서 운 게 아니에요!",
+   "note": "chứ bộ = ~잖아(남부 항변) · đâu phải = ~가 아니다",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Em biết. Nhưng anh khóc trông đáng yêu lắm.",
+   "rd": "엠 비엣. 니응 안 콕 쫑 당 이에우 람.",
+   "ko": "알아요. 근데 우는 모습 귀여웠어요.",
+   "note": "nhưng mà = 근데 — 심쿵",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Thế… mai mình đi ăn bánh mì cùng nhé?",
+   "rd": "테… 마이 민 디 안 반 미 꿍 녜?",
+   "ko": "그럼… 내일 같이 반미 먹으러 갈래요?",
+   "note": "đi … chung = 같이 가다 — 외우고 싶은 한 줄",
+   "tags": [],
+   "twist": false
+  }
+ ],
+ "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 대기"
+}

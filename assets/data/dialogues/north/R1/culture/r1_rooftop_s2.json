@@ -1,0 +1,116 @@
+{
+ "id": "r1_rooftop_s2",
+ "region": "R1",
+ "variant": "north",
+ "place": "rooftop",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "life",
+  "travel"
+ ],
+ "title": "깎았더니 더 받았다",
+ "emoji": "👕",
+ "scene": "야시장 옷 가게. 학습자가 값을 깎을 때마다 아주머니가 물건을 더 얹어 준다",
+ "speakers": {
+  "A": "{name}",
+  "B": "cô(시장 과일가게 아주머니)"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "bao nhiêu",
+  "mắc quá",
+  "được hông",
+  "thêm",
+  "luôn",
+  "mà"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Cô ơi, áo này bao nhiêu ạ?",
+   "rd": "꼬 어이, 아오 나이 바오 니에우 아?",
+   "ko": "아주머니, 이 셔츠 얼마예요?",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Một trăm rưỡi nhé cháu. Đẹp lắm đấy!",
+   "rd": "못 짬 즈어이 녜 짜우. 뎁 람 더이!",
+   "ko": "15만 동이야. 엄청 예뻐!",
+   "note": "trăm rưỡi = 15만(남부 구어)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Ôi, đắt quá cô ạ. Một trăm được không ạ?",
+   "rd": "오이, 닷 꽈 꼬 아. 못 짬 드억 콩 아?",
+   "ko": "너무 비싸요. 10만 동 돼요?",
+   "note": "được hông = 돼요?(남부)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Một trăm thì cô tặng thêm cái mũ nhé.",
+   "rd": "못 짬 티 꼬 땅 템 까이 무 녜.",
+   "ko": "10만 동이면 모자도 하나 얹어 줄게.",
+   "note": "thêm = 더(얹어)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Vâng… nhưng cháu đâu cần mũ ạ.",
+   "rd": "벙… 니응 짜우 더우 껀 무 아.",
+   "ko": "저… 모자는 필요 없는데요.",
+   "note": "đâu cần = 필요 없다(남부)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Thế tặng thêm cái quần với đôi dép luôn!",
+   "rd": "테 땅 템 까이 꾸언 버이 도이 젭 루온!",
+   "ko": "그럼 바지랑 슬리퍼까지 얹어 줄게!",
+   "note": "카오스: 깎을수록 더 받음",
+   "tags": [],
+   "twist": true
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Ơ cô, bớt tiền mà được thêm đồ ạ?",
+   "rd": "어 꼬, 벗 띠엔 마 드억 템 도 아?",
+   "ko": "어 아주머니, 깎았는데 물건을 더 받아요?",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Vì cháu đáng yêu. Mai dẫn bạn đến mua nhé!",
+   "rd": "비 짜우 당 이에우. 마이 전 반 덴 무어 녜!",
+   "ko": "네가 귀여워서. 내일 친구들 데리고 와!",
+   "note": "dẫn = 데려오다 — 장사 수완 한 방",
+   "tags": [],
+   "twist": false
+  }
+ ],
+ "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 대기"
+}

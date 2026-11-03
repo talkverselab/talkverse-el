@@ -1,0 +1,116 @@
+{
+ "id": "r1_park_s2",
+ "region": "R1",
+ "variant": "south",
+ "place": "park",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "life",
+  "travel"
+ ],
+ "title": "어쩌다 체조 선생님",
+ "emoji": "🤸",
+ "scene": "아침 공원. 할머니들 체조에 끼었다가 어설픈 동작을 다 따라 해서 학습자가 선생님이 된다",
+ "speakers": {
+  "A": "{name}",
+  "B": "bà(집주인 할머니)"
+ },
+ "register": "polite",
+ "twist": 5,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "hông",
+  "làm",
+  "như vầy",
+  "nó",
+  "sẽ",
+  "nha"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Con ơi, tập thể dục với tụi bà hông?",
+   "rd": "꼰 어이, 떱 테 육 버이 뚜이 바 홍?",
+   "ko": "얘야, 우리랑 체조할래?",
+   "note": "tập thể dục = 운동하다 · tụi bà = 우리 할머니들",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Dạ, con chưa biết tập sao nữa.",
+   "rd": "야, 꼰 쯔어 비엣 떱 싸오 느어.",
+   "ko": "저 어떻게 하는지 몰라요.",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Dễ lắm! Làm giống bà nè.",
+   "rd": "예 람! 람 영 바 네.",
+   "ko": "쉬워! 할머니처럼 해 봐.",
+   "note": "làm giống = 똑같이 하다",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Dạ… một, hai, ba, bốn… như vầy hả bà?",
+   "rd": "야… 못, 하이, 바, 본… 느 버이 하 바?",
+   "ko": "하나, 둘, 셋, 넷… 이렇게요?",
+   "note": "như vầy = 이렇게(남부)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Giỏi quá! Mọi người ơi, làm theo nó nè!",
+   "rd": "요이 꽈! 모이 응어이 어이, 람 테오 노 네!",
+   "ko": "잘한다! 여러분, 얘 따라 해요!",
+   "note": "카오스 시작: nó = 얘(친근하게 가리킴)",
+   "tags": [],
+   "twist": true
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Ủa, sao cả công viên làm theo con vậy?",
+   "rd": "우어, 싸오 까 꽁 비엔 람 테오 꼰 버이?",
+   "ko": "어, 왜 공원 사람들이 다 저를 따라 해요?",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Tại con là thầy mới của tụi bà rồi!",
+   "rd": "따이 꼰 라 터이 머이 꾸어 뚜이 바 로이!",
+   "ko": "네가 우리 새 선생님이 됐으니까!",
+   "note": "thầy = 선생님",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Trời… vậy mai con sẽ tới sớm nha bà.",
+   "rd": "쩌이… 버이 마이 꼰 쎄 떠이 썸 냐 바.",
+   "ko": "아이고… 그럼 내일 일찍 올게요 할머니.",
+   "note": "sẽ = ~할 것이다 — 다정한 끝",
+   "tags": [],
+   "twist": false
+  }
+ ],
+ "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_park_s2_grok_rewrite2.md): 초안과 거의 같아 말끝만 참고. Gemini 남부 검수 반영(data/review/dialogues/r1_park_s2_gemini.md)"
+}

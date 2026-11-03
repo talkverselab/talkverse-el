@@ -1,0 +1,115 @@
+{
+ "id": "r1_moto_s3",
+ "region": "R1",
+ "variant": "north",
+ "place": "moto",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "벌써 베트남이 좋아요",
+ "emoji": "🛂",
+ "scene": "공항 입국 심사대. 학습자가 머무는 기간을 일주일이라 했다가 한 달로 바꾼다 — 벌써 베트남이 좋아져서",
+ "speakers": {
+  "A": "{name}",
+  "B": "cán bộ(입국 심사관)"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "emotion",
+ "flags": [],
+ "expressions": [
+  "làm gì",
+  "lại",
+  "muốn",
+  "đã",
+  "mà",
+  "nha"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Anh đến Việt Nam làm gì?",
+   "rd": "안 덴 비엣 남 람 지?",
+   "ko": "베트남에 무슨 일로 오셨어요?",
+   "note": "làm gì = 무엇을 하러",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Vâng, tôi đi du lịch ạ.",
+   "rd": "벙, 또이 디 주 릭 아.",
+   "ko": "네, 여행 왔어요.",
+   "note": "tôi = 저(격식 — 공무원 앞)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Anh ở lại bao lâu?",
+   "rd": "안 어 라이 바오 러우?",
+   "ko": "얼마나 머무르세요?",
+   "note": "ở lại = 머무르다 · bao lâu = 얼마 동안",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Vâng, một tuần. Ơ không, một tháng!",
+   "rd": "벙, 못 뚜언. 어 콩, 못 탕!",
+   "ko": "일주일이요. 아, 아니, 한 달이요!",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Một tuần hay một tháng? Anh nói lại giúp tôi.",
+   "rd": "못 뚜언 하이 못 탕? 안 노이 라이 줍 또이.",
+   "ko": "일주일이에요, 한 달이에요? 다시 말씀하세요.",
+   "note": "nói lại giùm = 다시 말해 주세요(부드럽게)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Vâng… vì tôi muốn ở lâu hơn rồi ạ.",
+   "rd": "벙… 비 또이 무온 어 러우 헌 조이 아.",
+   "ko": "저… 벌써 더 오래 있고 싶어져서요.",
+   "note": "반전·심쿵: 도착하자마자 베트남이 좋아짐. muốn = 원하다",
+   "tags": [],
+   "twist": true
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Chưa qua cổng mà đã mê Việt Nam rồi à?",
+   "rd": "쯔어 꽈 꽁 마 다 메 비엣 남 조이 아?",
+   "ko": "아직 게이트도 안 지났는데 벌써 베트남에 반했어요?",
+   "note": "chưa … mà đã … = 아직 ~도 안 했는데 벌써 · mê = 푹 빠지다(남부)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Vâng! Đóng dấu một tháng giúp tôi ạ!",
+   "rd": "벙! 동 저우 못 탕 줍 또이 아!",
+   "ko": "네! 한 달 도장 부탁드려요!",
+   "note": "đóng dấu = 도장 찍다 · giúp tôi ạ = 부탁드려요(공무원 앞 공손)",
+   "tags": [],
+   "twist": false
+  }
+ ],
+ "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 대기"
+}
