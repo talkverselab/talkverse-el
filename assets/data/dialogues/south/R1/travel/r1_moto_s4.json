@@ -43,9 +43,9 @@
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Đi chứ! Lên đi con, bảy ngàn.",
-   "rd": "디 쯔! 렌 디 꼰, 바이 응안.",
-   "ko": "가지! 타, 7천 동이야.",
+   "tl": "Đi chứ con! Lên nha, bảy ngàn thôi.",
+   "rd": "디 쯔 꼰! 렌 냐, 바이 응안 토이.",
+   "ko": "가지! 타, 7천 동밖에 안 해.",
    "note": "chứ = 당연하지(강조)",
    "tags": [],
    "twist": false
@@ -63,9 +63,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Trời! Năm trăm? Chú đâu có tiền thối.",
-   "rd": "쩌이! 남 짬? 쭈 더우 꼬 띠엔 토이.",
-   "ko": "헉! 50만? 거스름돈이 없는데.",
+   "tl": "Trời ơi, năm trăm? Chú đâu có tiền thối nè!",
+   "rd": "쩌이 어이, 남 짬? 쭈 더우 꼬 띠엔 토이 네!",
+   "ko": "아이고, 50만? 거스름돈이 없는데!",
    "note": "tiền thối = 거스름돈(남부)",
    "tags": [],
    "twist": false
@@ -83,9 +83,9 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Khoan! Mọi người ơi, ai có tiền lẻ hông?",
-   "rd": "코안! 모이 응어이 어이, 아이 꼬 띠엔 레 홍?",
-   "ko": "잠깐! 여러분, 잔돈 있는 분?",
+   "tl": "Khoan! Ai có tiền lẻ hông? Cứu con này với!",
+   "rd": "코안! 아이 꼬 띠엔 레 홍? 끄우 꼰 나이 버이!",
+   "ko": "잠깐! 잔돈 있는 분? 이 애 좀 살려 줘요!",
    "note": "카오스 시작: tiền lẻ = 잔돈 · ai = 누구",
    "tags": [],
    "twist": true
@@ -103,13 +103,13 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Tại người Sài Gòn tốt bụng lắm mà!",
-   "rd": "따이 응어이 싸이 곤 똣 붕 람 마!",
-   "ko": "사이공 사람들은 인심이 좋거든!",
+   "tl": "Người Sài Gòn tốt bụng mà… chú cũng muốn cho luôn!",
+   "rd": "응어이 싸이 곤 똣 붕 마… 쭈 꿍 무온 쪼 루온!",
+   "ko": "사이공 사람들 인심 좋거든… 아저씨도 주고 싶네!",
    "note": "tốt bụng = 마음씨 좋다 — 다정한 끝",
    "tags": [],
    "twist": false
   }
  ],
- "review": "2026-11-03 Grok 주간 한도(11/9 초기화)로 Grok 재작성 생략 — 한도 풀리면 1회. Gemini 남부 검수 반영(data/review/dialogues/r1_moto_s4_gemini.md)"
+ "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_moto_s4_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 Grok 주간 한도(11/9 초기화)로 Grok 재작성 생략 — 한도 풀리면 1회. Gemini 남부 검수 반영(data/review/dialogues/r1_moto_s4_gemini.md)"
 }

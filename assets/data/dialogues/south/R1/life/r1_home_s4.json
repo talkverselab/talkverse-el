@@ -74,9 +74,9 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Ủa… sao hai người cười hoài vậy?",
-   "rd": "우어… 싸오 하이 응어이 끄어이 호아이 버이?",
-   "ko": "어… 왜 두 분이 계속 웃어요?",
+   "tl": "Ủa… sao hai người cười hoài vậy bà?",
+   "rd": "우어… 싸오 하이 응어이 끄어이 호아이 버이 바?",
+   "ko": "어… 왜 두 분이 계속 웃고 계세요, 할머니?",
    "note": "",
    "tags": [],
    "twist": false
@@ -84,10 +84,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Bà cho má con coi đồ ăn trong bếp nè.",
-   "rd": "바 쪼 마 꼰 꼬이 도 안 쫑 벱 네.",
-   "ko": "엄마한테 부엌에 있는 음식 보여 주는 중이야.",
-   "note": "trong = ~안에 · bếp = 부엌",
+   "tl": "Bà cho má coi đồ ăn trong bếp nè, má khoái ghê!",
+   "rd": "바 쪼 마 꼬이 도 안 쫑 벱 네, 마 코아이 게!",
+   "ko": "엄마한테 부엌 음식 보여 주는 중인데, 엄마가 완전 좋아해!",
+   "note": "khoái = 좋아하다(남부 구어) — 카오스 확대",
    "tags": [],
    "twist": false
   },
@@ -112,5 +112,5 @@
    "twist": false
   }
  ],
- "review": "2026-11-03 Grok 주간 한도(11/9 초기화)로 Grok 재작성 생략 — 한도 풀리면 1회. Gemini 남부 검수 반영(data/review/dialogues/r1_home_s4_gemini.md)"
+ "review": "2026-11-04 Grok 재작성(data/review/dialogues/r1_home_s4_grok_rewrite2.md) 반영 — 5·6번 보강. 그 전: 2026-11-03 Grok 주간 한도(11/9 초기화)로 Grok 재작성 생략 — 한도 풀리면 1회. Gemini 남부 검수 반영(data/review/dialogues/r1_home_s4_gemini.md)"
 }

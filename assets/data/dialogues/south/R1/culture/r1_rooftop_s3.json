@@ -35,9 +35,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Đi hát karaoke hông ông?",
-   "rd": "디 핫 까라오께 홍 옹?",
-   "ko": "노래방 갈래?",
+   "tl": "Tối nay đi hát karaoke hông ông?",
+   "rd": "또이 나이 디 핫 까라오께 홍 옹?",
+   "ko": "오늘 밤 노래방 갈래?",
    "note": "hát karaoke = 노래방 가다",
    "tags": [],
    "twist": false
@@ -75,9 +75,9 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Trời! Sao phòng bên cạnh qua đây hết vậy?",
-   "rd": "쩌이! 싸오 퐁 벤 깐 꽈 더이 헷 버이?",
-   "ko": "헐! 왜 옆방 사람들이 다 넘어와?",
+   "tl": "Trời ơi! Sao tụi phòng bên kéo hết qua đây vậy?",
+   "rd": "쩌이 어이! 싸오 뚜이 퐁 벤 깨오 헷 꽈 더이 버이?",
+   "ko": "헐! 왜 옆방 애들이 다 이리로 몰려와?",
    "note": "카오스: phòng bên cạnh = 옆방",
    "tags": [],
    "twist": true
@@ -95,23 +95,23 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Họ tưởng ông là ca sĩ Hàn đó!",
-   "rd": "호 뜨엉 옹 라 까 씨 한 도!",
-   "ko": "너를 한국 가수인 줄 알아!",
-   "note": "tưởng = ~인 줄 알다 · ca sĩ = 가수",
+   "tl": "Họ tưởng ông là ca sĩ Hàn đó! Giọng hay ghê…",
+   "rd": "호 뜨엉 옹 라 까 씨 한 도! 영 하이 게…",
+   "ko": "너를 한국 가수인 줄 알아! 목소리 진짜 좋다…",
+   "note": "tưởng = ~인 줄 알다 · ca sĩ = 가수 · giọng = 목소리 — 심쿵",
    "tags": [],
    "twist": false
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Vậy… tui ký tên luôn nha!",
-   "rd": "버이… 뚜이 끼 뗀 루온 냐!",
-   "ko": "그럼… 사인도 해 줄게!",
+   "tl": "Vậy tui ký tên luôn nha, rồi hát tiếp!",
+   "rd": "버이 뚜이 끼 뗀 루온 냐, 로이 핫 띠엡!",
+   "ko": "그럼 사인하고, 더 부를게!",
    "note": "ký tên = 사인하다 — 외우고 싶은 한 줄",
    "tags": [],
    "twist": false
   }
  ],
- "review": "2026-11-03 Grok 주간 한도(11/9 초기화)로 Grok 재작성 생략 — 한도 풀리면 1회. Gemini 남부 검수 반영(data/review/dialogues/r1_rooftop_s3_gemini.md)"
+ "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_rooftop_s3_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 Grok 주간 한도(11/9 초기화)로 Grok 재작성 생략 — 한도 풀리면 1회. Gemini 남부 검수 반영(data/review/dialogues/r1_rooftop_s3_gemini.md)"
 }

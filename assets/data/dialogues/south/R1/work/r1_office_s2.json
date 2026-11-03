@@ -64,9 +64,9 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Chữ gì vậy chị?",
-   "rd": "쯔 이 버이 찌?",
-   "ko": "뭐라고 써 있어요?",
+   "tl": "Chữ gì vậy chị? Em nhìn hông rõ.",
+   "rd": "쯔 이 버이 찌? 엠 닌 홍 로.",
+   "ko": "뭐라고 써 있어요? 잘 안 보여요.",
    "note": "",
    "tags": [],
    "twist": false
@@ -84,9 +84,9 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Bàn số năm… là bàn của em mà!",
-   "rd": "반 쏘 남… 라 반 꾸어 엠 마!",
-   "ko": "5번 테이블… 제 자리인데요!",
+   "tl": "Bàn số năm là bàn của em mà! Thiệt hả chị?",
+   "rd": "반 쏘 남 라 반 꾸어 엠 마! 티엣 하 찌?",
+   "ko": "5번 테이블은 제 자리인데요! 진짜예요?",
    "note": "반전: 메모가 학습자를 향함",
    "tags": [],
    "twist": true
@@ -94,23 +94,23 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Vậy là nhân viên quán thích em đó!",
-   "rd": "버이 라 년 비엔 꽌 틱 엠 도!",
-   "ko": "그럼 카페 직원이 너 좋아하는 거네!",
-   "note": "nhân viên = 직원 — 심쿵",
+   "tl": "Nhân viên thích em đó! Chị cũng thấy em dễ thương nha.",
+   "rd": "년 비엔 틱 엠 도! 찌 꿍 터이 엠 예 트엉 냐.",
+   "ko": "직원이 너 좋아하는 거네! 언니도 너 귀엽다고 생각해.",
+   "note": "nhân viên = 직원 · dễ thương = 귀엽다 — 심쿵",
    "tags": [],
    "twist": false
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Trời… vậy chị đừng uống ly đó nha!",
-   "rd": "쩌이… 버이 찌 등 우옹 리 도 냐!",
-   "ko": "아이고… 그럼 그 컵 마시지 마세요!",
+   "tl": "Trời ơi, chị đừng uống ly đó nha! Em ngại ghê.",
+   "rd": "쩌이 어이, 찌 등 우옹 리 도 냐! 엠 응아이 게.",
+   "ko": "아이고 언니, 그 컵 마시지 마세요! 너무 부끄러워요.",
    "note": "외우고 싶은 한 줄",
    "tags": [],
    "twist": false
   }
  ],
- "review": "2026-11-03 Grok 주간 한도(11/9 초기화)로 Grok 재작성 생략 — 한도 풀리면 1회. Gemini 남부 검수 반영(data/review/dialogues/r1_office_s2_gemini.md)"
+ "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_office_s2_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 Grok 주간 한도(11/9 초기화)로 Grok 재작성 생략 — 한도 풀리면 1회. Gemini 남부 검수 반영(data/review/dialogues/r1_office_s2_gemini.md)"
 }

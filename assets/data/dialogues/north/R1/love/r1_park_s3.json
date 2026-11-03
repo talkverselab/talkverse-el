@@ -55,9 +55,9 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Nó tên Bông. Nó thích anh đấy.",
-   "rd": "노 뗀 봉. 노 틱 안 더이.",
-   "ko": "이름은 봉이에요. 오빠가 좋은가 봐요.",
+   "tl": "Nó tên Bông. Nó thích anh thật rồi đấy.",
+   "rd": "노 뗀 봉. 노 틱 안 텃 조이 더이.",
+   "ko": "이름은 봉이에요. 오빠를 진짜 좋아하나 봐요.",
    "note": "Bông = 솜(흔한 강아지 이름) — 심쿵(강아지 핑계)",
    "tags": [],
    "twist": false
@@ -85,19 +85,19 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Giời! Nó kéo cả đàn chó đến luôn!",
-   "rd": "저이! 노 깨오 까 단 쪼 덴 루온!",
-   "ko": "헉! 동네 개들을 다 데려왔어요!",
-   "note": "카오스: cả bầy = 무리 전체",
+   "tl": "Giời! Nó dẫn cả đàn chó đến chụp chung luôn!",
+   "rd": "저이! 노 전 까 단 쪼 덴 쭙 쭝 루온!",
+   "ko": "헉! 동네 개들을 다 데려와서 같이 찍어요!",
+   "note": "카오스: dẫn = 데려오다 · cả bầy = 무리 전체",
    "tags": [],
    "twist": true
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Tấm ảnh này có mười con chó và hai người!",
-   "rd": "떰 아인 나이 꼬 므어이 꼰 쪼 바 하이 응어이!",
-   "ko": "이 사진에 개 열 마리랑 사람 둘이에요!",
+   "tl": "Ảnh này toàn chó, người chỉ có hai thôi!",
+   "rd": "아인 나이 또안 쪼, 응어이 찌 꼬 하이 토이!",
+   "ko": "이 사진 온통 개예요, 사람은 둘뿐!",
    "note": "",
    "tags": [],
    "twist": false
@@ -113,5 +113,5 @@
    "twist": false
   }
  ],
- "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_park_s3_north_gemini.md)"
+ "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_park_s3_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_park_s3_north_gemini.md)"
 }
