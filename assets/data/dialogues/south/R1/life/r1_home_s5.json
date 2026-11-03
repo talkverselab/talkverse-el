@@ -1,0 +1,115 @@
+{
+ "id": "r1_home_s5",
+ "region": "R1",
+ "variant": "south",
+ "place": "home",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "life",
+  "friends"
+ ],
+ "title": "이제 너도 한식구",
+ "emoji": "🍚",
+ "scene": "홈스테이 저녁. 할머니 자식·손주가 다 모여 저마다 학습자 밥그릇에 반찬을 올려 산이 된다",
+ "speakers": {
+  "A": "{name}",
+  "B": "bà(집주인 할머니)"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "ra",
+  "nhà",
+  "ai cũng",
+  "muốn",
+  "luôn"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Con ra ăn cơm nè, cả nhà đợi con.",
+   "rd": "꼰 라 안 껌 네, 까 냐 더이 꼰.",
+   "ko": "나와서 밥 먹어, 온 식구가 기다려.",
+   "note": "ra = 나오다 · cả nhà = 온 가족",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Dạ! Ủa, sao nhiều người quá vậy bà?",
+   "rd": "야! 우어, 싸오 니에우 응어이 꽈 버이 바?",
+   "ko": "네! 어, 왜 이렇게 사람이 많아요?",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Con cháu bà về hết đó. Ngồi đi con.",
+   "rd": "꼰 짜우 바 베 헷 도. 응오이 디 꼰.",
+   "ko": "할머니 자식 손주들 다 왔어. 앉아.",
+   "note": "con cháu = 자손",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Dạ… con chào cả nhà ạ.",
+   "rd": "야… 꼰 짜오 까 냐 아.",
+   "ko": "저… 모두 안녕하세요.",
+   "note": "chào cả nhà = 온 가족에게 인사",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Ai cũng muốn gắp đồ ăn cho con đó.",
+   "rd": "아이 꿍 무온 갑 도 안 쪼 꼰 도.",
+   "ko": "다들 너한테 반찬 집어 주고 싶어 해.",
+   "note": "gắp = (젓가락으로) 집어 주다",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Trời… chén con thành núi luôn rồi!",
+   "rd": "쩌이… 짼 꼰 탄 누이 루온 로이!",
+   "ko": "아이고… 제 밥그릇이 산이 됐어요!",
+   "note": "카오스: chén = 그릇(남부) · núi = 산",
+   "tags": [],
+   "twist": true
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ăn đi. Ở đây con là người nhà rồi.",
+   "rd": "안 디. 어 더이 꼰 라 응어이 냐 로이.",
+   "ko": "먹어. 여기선 이제 너도 한식구야.",
+   "note": "người nhà = 식구 — 심쿵(다정함)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Dạ… vậy con ăn hết núi này luôn!",
+   "rd": "야… 버이 꼰 안 헷 누이 나이 루온!",
+   "ko": "네… 그럼 이 산 다 먹을게요!",
+   "note": "",
+   "tags": [],
+   "twist": false
+  }
+ ],
+ "review": "2026-11-03 초안. Grok 재작성·Gemini 남부 검수 대기"
+}

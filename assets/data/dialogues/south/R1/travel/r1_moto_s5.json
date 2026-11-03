@@ -1,0 +1,114 @@
+{
+ "id": "r1_moto_s5",
+ "region": "R1",
+ "variant": "south",
+ "place": "moto",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "자전거는 맨날 타요",
+ "emoji": "🏍️",
+ "scene": "오토바이 대여점. 자전거만 타 봤다는 학습자가 시험 주행하다 옆 반미 가게로 들어가 버린다",
+ "speakers": {
+  "A": "{name}",
+  "B": "chú(오토바이 대여점 아저씨)"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "muốn",
+  "hông",
+  "đâu có",
+  "không sao",
+  "luôn"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Chú ơi, con muốn thuê xe máy một ngày.",
+   "rd": "쭈 어이, 꼰 무온 투에 쎄 마이 못 응아이.",
+   "ko": "아저씨, 오토바이 하루 빌리고 싶어요.",
+   "note": "thuê = 빌리다 · xe máy = 오토바이",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Được. Con biết chạy xe số hông?",
+   "rd": "득. 꼰 비엣 짜이 쎄 쏘 홍?",
+   "ko": "그래. 기어 있는 오토바이 탈 줄 알아?",
+   "note": "xe số = 수동 기어 오토바이",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ biết! Ở Hàn con chạy xe đạp hoài.",
+   "rd": "야 비엣! 어 한 꼰 짜이 쎄 답 호아이.",
+   "ko": "네! 한국에서 자전거 맨날 타요.",
+   "note": "xe đạp = 자전거 — 오토바이가 아님",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Xe đạp?! Xe đạp đâu có máy đâu con!",
+   "rd": "쎄 답?! 쎄 답 더우 꼬 마이 더우 꼰!",
+   "ko": "자전거?! 자전거엔 엔진이 없잖아!",
+   "note": "đâu có … đâu = 전혀 ~ 없다(남부)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Không sao, con chạy thử một vòng nha.",
+   "rd": "콩 싸오, 꼰 짜이 트 못 봉 냐.",
+   "ko": "괜찮아요, 한 바퀴 타 볼게요.",
+   "note": "chạy thử = 시험 삼아 타다",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ê ê! Thắng! Bóp thắng đi con!",
+   "rd": "에 에! 탕! 봅 탕 디 꼰!",
+   "ko": "야야! 브레이크! 브레이크 잡아!",
+   "note": "카오스: thắng = 브레이크(남부) · bóp = 잡다(쥐다)",
+   "tags": [],
+   "twist": true
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Dạ… con vô tiệm bánh mì kế bên rồi.",
+   "rd": "야… 꼰 보 띠엠 반 미 께 벤 로이.",
+   "ko": "저… 옆 반미 가게로 들어가 버렸어요.",
+   "note": "kế bên = 바로 옆(남부)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Thôi, chú chở con đi chơi luôn cho rồi!",
+   "rd": "토이, 쭈 쩌 꼰 디 쩌이 루온 쪼 로이!",
+   "ko": "됐다, 아저씨가 태워서 구경시켜 줄게!",
+   "note": "chở = 태워 주다 — 외우고 싶은 한 줄",
+   "tags": [],
+   "twist": false
+  }
+ ],
+ "review": "2026-11-03 초안. Grok 재작성·Gemini 남부 검수 대기"
+}

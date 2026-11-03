@@ -1,0 +1,115 @@
+{
+ "id": "r1_market_s4",
+ "region": "R1",
+ "variant": "south",
+ "place": "market",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "life",
+  "travel"
+ ],
+ "title": "호텔엔 두리안 금지",
+ "emoji": "🍈",
+ "scene": "시장 과일가게. 두리안 맛에 반한 학습자가 호텔에 가져가려다, 호텔은 두리안 반입 금지라는 걸 알게 된다",
+ "speakers": {
+  "A": "{name}",
+  "B": "cô(시장 과일가게 아주머니)"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "cô ơi",
+  "thử",
+  "liền",
+  "đâu có",
+  "nè"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Cô ơi, trái này là trái gì vậy cô?",
+   "rd": "꼬 어이, 짜이 나이 라 짜이 이 버이 꼬?",
+   "ko": "아주머니, 이 과일 뭐예요?",
+   "note": "trái = 과일·열매(남부)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Sầu riêng đó con. Thơm lắm nha!",
+   "rd": "써우 리엥 도 꼰. 텀 람 냐!",
+   "ko": "두리안이야. 엄청 향긋해!",
+   "note": "sầu riêng = 두리안 · thơm = 향긋하다",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Thơm hả? Con thấy… hơi lạ lạ.",
+   "rd": "텀 하? 꼰 터이… 허이 라 라.",
+   "ko": "향긋해요? 제 생각엔… 좀 이상한데요.",
+   "note": "lạ lạ = 좀 이상한",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Ăn thử đi, ăn một miếng là ghiền liền!",
+   "rd": "안 트 디, 안 못 미엥 라 기엔 리엔!",
+   "ko": "먹어 봐, 한 입이면 바로 중독돼!",
+   "note": "ghiền = 중독되다(남부)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ngon thiệt! Con mua một trái mang về khách sạn.",
+   "rd": "응온 티엣! 꼰 무어 못 짜이 망 베 칵 산.",
+   "ko": "진짜 맛있다! 하나 사서 호텔에 가져갈래요.",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Trời, khách sạn đâu có cho đem sầu riêng!",
+   "rd": "쩌이, 칵 산 더우 꼬 쪼 뎀 써우 리엥!",
+   "ko": "헉, 호텔엔 두리안 못 가지고 들어가!",
+   "note": "반전: 냄새 때문에 반입 금지 · đem = 가져가다(남부)",
+   "tags": [],
+   "twist": true
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Ủa… vậy con ăn hết ở đây luôn hả?",
+   "rd": "우어… 버이 꼰 안 헷 어 더이 루온 하?",
+   "ko": "어… 그럼 여기서 다 먹어야 해요?",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ừ! Cô lấy thêm cái ghế cho con ngồi nè.",
+   "rd": "으! 꼬 러이 템 까이 게 쪼 꼰 응오이 네.",
+   "ko": "응! 앉으라고 의자 하나 더 갖다 줄게.",
+   "note": "다정한 끝",
+   "tags": [],
+   "twist": false
+  }
+ ],
+ "review": "2026-11-03 초안. Grok 재작성·Gemini 남부 검수 대기"
+}

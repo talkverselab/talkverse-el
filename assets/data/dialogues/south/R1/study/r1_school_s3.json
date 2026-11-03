@@ -1,0 +1,116 @@
+{
+ "id": "r1_school_s3",
+ "region": "R1",
+ "variant": "south",
+ "place": "school",
+ "draft": true,
+ "purpose": [
+  "travel",
+  "making_friends"
+ ],
+ "domain": [
+  "friends",
+  "love"
+ ],
+ "title": "'tụi mình' 연습이 고백이 됨",
+ "emoji": "💬",
+ "scene": "카페 언어교환. 친구가 남부·북부의 '우리'(tụi mình / chúng mình)를 알려 주는데, 학습자의 연습 문장이 밥 먹자는 제안이 된다",
+ "speakers": {
+  "A": "{name}",
+  "B": "bạn(학교 친구)"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "emotion",
+ "flags": [],
+ "expressions": [
+  "chúng mình",
+  "tụi mình",
+  "khác gì",
+  "rủ",
+  "rồi"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Bạn ơi, \"chúng mình\" với \"tụi mình\" khác gì?",
+   "rd": "반 어이, \"쭝 민\" 버이 \"뚜이 민\" 칵 이?",
+   "ko": "저기, '쭝민'이랑 '뚜이민'은 뭐가 달라요?",
+   "note": "khác gì = 뭐가 다르다",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Giống nhau đó. Người Bắc hay nói \"chúng mình\".",
+   "rd": "영 냐우 도. 응어이 박 하이 노이 \"쭝 민\".",
+   "ko": "같은 뜻이에요. 북부 사람들은 '쭝민'을 자주 써요.",
+   "note": "chúng mình = 우리(북부에서 흔함)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Còn người Sài Gòn thì sao?",
+   "rd": "꼰 응어이 싸이 곤 티 싸오?",
+   "ko": "그럼 사이공 사람들은요?",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Tụi mình nói \"tụi mình\", nghe thân hơn.",
+   "rd": "뚜이 민 노이 \"뚜이 민\", 응에 턴 헌.",
+   "ko": "우리는 '뚜이민'이라고 해요, 더 친근하게 들려요.",
+   "note": "tụi mình = 우리(남부, 친근)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Vậy mình nói thử nha: \"Tụi mình đi ăn đi!\"",
+   "rd": "버이 민 노이 트 냐: \"뚜이 민 디 안 디!\"",
+   "ko": "그럼 해 볼게요: '우리 밥 먹으러 가자!'",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ủa… vậy là bạn rủ mình đi ăn hả?",
+   "rd": "우어… 버이 라 반 루 민 디 안 하?",
+   "ko": "어… 그럼 지금 저한테 밥 먹자고 한 거예요?",
+   "note": "반전·심쿵: rủ = 같이 하자고 하다",
+   "tags": [],
+   "twist": true
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Ờ… mình chỉ tập nói thôi mà!",
+   "rd": "어… 민 찌 떱 노이 토이 마!",
+   "ko": "어… 그냥 말 연습한 건데요!",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Trễ rồi. Mình đồng ý rồi đó!",
+   "rd": "쩨 로이. 민 동 이 로이 도!",
+   "ko": "늦었어요. 저 벌써 좋다고 했어요!",
+   "note": "trễ = 늦다(남부) — 여성이 주도하는 심쿵",
+   "tags": [],
+   "twist": false
+  }
+ ],
+ "review": "2026-11-03 초안. Grok 재작성·Gemini 남부 검수 대기"
+}

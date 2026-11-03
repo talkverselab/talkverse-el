@@ -1,0 +1,116 @@
+{
+ "id": "r1_rooftop_s4",
+ "region": "R1",
+ "variant": "south",
+ "place": "rooftop",
+ "draft": true,
+ "purpose": [
+  "travel",
+  "making_friends"
+ ],
+ "domain": [
+  "culture",
+  "friends"
+ ],
+ "title": "아침 체조밖에 못 추는데",
+ "emoji": "🕺",
+ "scene": "걷는 거리. 힙합 공연자가 학습자를 무대로 불러내고, 아침 체조 동작을 추자 거리 전체가 따라 한다(r1_park_s2 콜백)",
+ "speakers": {
+  "A": "{name}",
+  "B": "bạn(학교 친구)"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "hông",
+  "nghe nói",
+  "kìa",
+  "chung",
+  "luôn"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Tối nay đi phố đi bộ hông ông?",
+   "rd": "또이 나이 디 포 디 보 홍 옹?",
+   "ko": "오늘 밤 걷는 거리 갈래?",
+   "note": "phố đi bộ = 걷는 거리(보행자 거리)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Đi! Nghe nói ở đó vui lắm.",
+   "rd": "디! 응에 노이 어 도 부이 람.",
+   "ko": "가자! 거기 엄청 재밌대.",
+   "note": "nghe nói = ~래(들은 말)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Coi kìa, có người nhảy hip hop nè!",
+   "rd": "꼬이 끼어, 꼬 응어이 냐이 힙 홉 네!",
+   "ko": "저기 봐, 힙합 추는 사람 있어!",
+   "note": "kìa = 저기(가리킴)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Hay ghê! Ủa, sao họ chỉ tui vậy?",
+   "rd": "하이 게! 우어, 싸오 호 찌 뚜이 버이?",
+   "ko": "대박! 어, 왜 저 사람들이 날 가리켜?",
+   "note": "chỉ = 가리키다",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Họ mời ông lên nhảy chung đó!",
+   "rd": "호 머이 옹 렌 냐이 쭝 도!",
+   "ko": "너보고 올라와서 같이 추재!",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Tui hả? Tui chỉ biết nhảy… thể dục buổi sáng!",
+   "rd": "뚜이 하? 뚜이 찌 비엣 냐이… 테 육 부오이 쌍!",
+   "ko": "나? 나 아침 체조밖에 못 추는데!",
+   "note": "콜백: 공원 아침 체조(r1_park_s2)",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Trời! Cả phố đang nhảy theo ông kìa!",
+   "rd": "쩌이! 까 포 당 냐이 테오 옹 끼어!",
+   "ko": "헐! 거리 사람들이 다 너 따라 춰!",
+   "note": "카오스",
+   "tags": [],
+   "twist": true
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Vậy… mai tui mở lớp thể dục ở đây luôn!",
+   "rd": "버이… 마이 뚜이 머 럽 테 육 어 더이 루온!",
+   "ko": "그럼… 내일 여기서 체조 교실 열어야겠다!",
+   "note": "",
+   "tags": [],
+   "twist": false
+  }
+ ],
+ "review": "2026-11-03 초안. Grok 재작성·Gemini 남부 검수 대기"
+}
