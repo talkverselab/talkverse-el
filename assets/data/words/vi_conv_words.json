@@ -1,0 +1,1649 @@
+{
+"_note": "회화 레마용 단어장(그림 없는 단어 포함) — uk 세션 제작 2026-11-04(data/review/write/words_conv_vi.csv). 그림 DB 매니페스트에 없을 때 ArtService.word 가 이걸 본다.",
+"entries": [
+{
+"word": "ở",
+"reading": "어",
+"ko": "~에 있다 · 살다",
+"pos": "v"
+},
+{
+"word": "chỉ",
+"reading": "찌",
+"ko": "단지 · 가리키다",
+"pos": "adv"
+},
+{
+"word": "tiếng",
+"reading": "띠엥",
+"ko": "말 · 소리 · 언어",
+"pos": "n"
+},
+{
+"word": "chụp",
+"reading": "쭙",
+"ko": "(사진을) 찍다",
+"pos": "v"
+},
+{
+"word": "tại",
+"reading": "따이",
+"ko": "~에서 · ~때문에",
+"pos": "prep"
+},
+{
+"word": "gì",
+"reading": "지",
+"ko": "무엇",
+"pos": "pron"
+},
+{
+"word": "ít",
+"reading": "잇",
+"ko": "적다",
+"pos": "adj"
+},
+{
+"word": "trăm",
+"reading": "짬",
+"ko": "백",
+"pos": "num"
+},
+{
+"word": "phải",
+"reading": "파이",
+"ko": "~해야 한다 · 옳다",
+"pos": "v"
+},
+{
+"word": "hát",
+"reading": "핫",
+"ko": "노래하다",
+"pos": "v"
+},
+{
+"word": "cà phê",
+"reading": "까 페",
+"ko": "커피",
+"pos": "n"
+},
+{
+"word": "hơn",
+"reading": "헌",
+"ko": "~보다 더",
+"pos": "adv"
+},
+{
+"word": "dễ thương",
+"reading": "제 트엉",
+"ko": "귀엽다",
+"pos": "adj"
+},
+{
+"word": "nhảy",
+"reading": "냐이",
+"ko": "춤추다 · 뛰다",
+"pos": "v"
+},
+{
+"word": "quán",
+"reading": "꽌",
+"ko": "가게 · 식당",
+"pos": "n"
+},
+{
+"word": "cảm ơn",
+"reading": "깜 언",
+"ko": "감사합니다",
+"pos": "expr"
+},
+{
+"word": "giỏi",
+"reading": "저이",
+"ko": "잘하다 · 훌륭하다",
+"pos": "adj"
+},
+{
+"word": "chợ",
+"reading": "쩌",
+"ko": "시장",
+"pos": "n"
+},
+{
+"word": "tháng",
+"reading": "탕",
+"ko": "달 · 월",
+"pos": "n"
+},
+{
+"word": "lớp",
+"reading": "럽",
+"ko": "반 · 교실",
+"pos": "n"
+},
+{
+"word": "dạy",
+"reading": "자이",
+"ko": "가르치다",
+"pos": "v"
+},
+{
+"word": "nhưng",
+"reading": "니응",
+"ko": "그러나",
+"pos": "conj"
+},
+{
+"word": "đáng",
+"reading": "당",
+"ko": "~할 만하다",
+"pos": "v"
+},
+{
+"word": "đôi",
+"reading": "도이",
+"ko": "쌍 · 한 켤레",
+"pos": "clf"
+},
+{
+"word": "dẫn",
+"reading": "전",
+"ko": "이끌다 · 안내하다",
+"pos": "v"
+},
+{
+"word": "tái",
+"reading": "따이",
+"ko": "살짝 익힌",
+"pos": "adj"
+},
+{
+"word": "bàn",
+"reading": "반",
+"ko": "탁자",
+"pos": "n"
+},
+{
+"word": "hôm qua",
+"reading": "홈 꽈",
+"ko": "어제",
+"pos": "n"
+},
+{
+"word": "khóc",
+"reading": "콕",
+"ko": "울다",
+"pos": "v"
+},
+{
+"word": "mưa",
+"reading": "므어",
+"ko": "비",
+"pos": "n"
+},
+{
+"word": "chưa",
+"reading": "쯔어",
+"ko": "아직 ~않다",
+"pos": "adv"
+},
+{
+"word": "xóm",
+"reading": "쏨",
+"ko": "동네 · 골목",
+"pos": "n"
+},
+{
+"word": "đổi",
+"reading": "도이",
+"ko": "바꾸다",
+"pos": "v"
+},
+{
+"word": "đặt",
+"reading": "닷",
+"ko": "놓다 · 예약하다",
+"pos": "v"
+},
+{
+"word": "hoa hồng",
+"reading": "호아 홍",
+"ko": "장미",
+"pos": "n"
+},
+{
+"word": "cười",
+"reading": "끄어이",
+"ko": "웃다",
+"pos": "v"
+},
+{
+"word": "bụng",
+"reading": "붕",
+"ko": "배(몸)",
+"pos": "n"
+},
+{
+"word": "chó",
+"reading": "쪼",
+"ko": "개",
+"pos": "n"
+},
+{
+"word": "bông",
+"reading": "봉",
+"ko": "꽃송이 · 솜",
+"pos": "n"
+},
+{
+"word": "câu",
+"reading": "꺼우",
+"ko": "문장 · 낚다",
+"pos": "n"
+},
+{
+"word": "cần",
+"reading": "껀",
+"ko": "필요하다",
+"pos": "v"
+},
+{
+"word": "vì",
+"reading": "비",
+"ko": "~때문에",
+"pos": "conj"
+},
+{
+"word": "dở",
+"reading": "저",
+"ko": "맛없다 · 서툴다",
+"pos": "adj"
+},
+{
+"word": "cốc",
+"reading": "꼽",
+"ko": "잔 · 컵",
+"pos": "n"
+},
+{
+"word": "ớt",
+"reading": "엇",
+"ko": "고추",
+"pos": "n"
+},
+{
+"word": "bớt",
+"reading": "벗",
+"ko": "덜다 · 깎다",
+"pos": "v"
+},
+{
+"word": "bún",
+"reading": "분",
+"ko": "쌀국수 면(분)",
+"pos": "n"
+},
+{
+"word": "xe đạp",
+"reading": "쎄 답",
+"ko": "자전거",
+"pos": "n"
+},
+{
+"word": "mắc",
+"reading": "막",
+"ko": "비싸다",
+"pos": "adj"
+},
+{
+"word": "bao nhiêu",
+"reading": "바오 니에우",
+"ko": "얼마",
+"pos": "pron"
+},
+{
+"word": "mũ",
+"reading": "무",
+"ko": "모자",
+"pos": "n"
+},
+{
+"word": "phố",
+"reading": "포",
+"ko": "거리",
+"pos": "n"
+},
+{
+"word": "thể dục",
+"reading": "테 죽",
+"ko": "운동 · 체육",
+"pos": "n"
+},
+{
+"word": "sữa",
+"reading": "스어",
+"ko": "우유",
+"pos": "n"
+},
+{
+"word": "ngọt",
+"reading": "응옷",
+"ko": "달다",
+"pos": "adj"
+},
+{
+"word": "phở",
+"reading": "퍼",
+"ko": "쌀국수(퍼)",
+"pos": "n"
+},
+{
+"word": "đợi",
+"reading": "더이",
+"ko": "기다리다",
+"pos": "v"
+},
+{
+"word": "cơm",
+"reading": "껌",
+"ko": "밥",
+"pos": "n"
+},
+{
+"word": "mãi",
+"reading": "마이",
+"ko": "계속 · 오래",
+"pos": "adv"
+},
+{
+"word": "mươi",
+"reading": "므어이",
+"ko": "~십",
+"pos": "num"
+},
+{
+"word": "khỏi",
+"reading": "코이",
+"ko": "~할 필요 없다",
+"pos": "adv"
+},
+{
+"word": "gắp",
+"reading": "갑",
+"ko": "집다(젓가락)",
+"pos": "v"
+},
+{
+"word": "núi",
+"reading": "누이",
+"ko": "산",
+"pos": "n"
+},
+{
+"word": "nghìn",
+"reading": "응인",
+"ko": "천",
+"pos": "num"
+},
+{
+"word": "ăn cay",
+"reading": "안 까이",
+"ko": "매운 것을 먹다",
+"pos": "expr"
+},
+{
+"word": "thuốc",
+"reading": "투옥",
+"ko": "약 · 담배",
+"pos": "n"
+},
+{
+"word": "thơm",
+"reading": "텀",
+"ko": "향기롭다",
+"pos": "adj"
+},
+{
+"word": "hơi",
+"reading": "허이",
+"ko": "약간",
+"pos": "adv"
+},
+{
+"word": "mê",
+"reading": "메",
+"ko": "푹 빠지다",
+"pos": "v"
+},
+{
+"word": "khách sạn",
+"reading": "칵 산",
+"ko": "호텔",
+"pos": "n"
+},
+{
+"word": "gần",
+"reading": "건",
+"ko": "가깝다",
+"pos": "adj"
+},
+{
+"word": "hồ",
+"reading": "호",
+"ko": "호수",
+"pos": "n"
+},
+{
+"word": "toàn",
+"reading": "또안",
+"ko": "전부",
+"pos": "adv"
+},
+{
+"word": "ngại",
+"reading": "응아이",
+"ko": "꺼리다",
+"pos": "v"
+},
+{
+"word": "giống",
+"reading": "종",
+"ko": "닮다 · 같다",
+"pos": "v"
+},
+{
+"word": "xin lỗi",
+"reading": "씬 로이",
+"ko": "죄송합니다",
+"pos": "expr"
+},
+{
+"word": "cầu",
+"reading": "꺼우",
+"ko": "다리",
+"pos": "n"
+},
+{
+"word": "du lịch",
+"reading": "주 릭",
+"ko": "여행",
+"pos": "n"
+},
+{
+"word": "tuần",
+"reading": "뚜언",
+"ko": "주(週)",
+"pos": "n"
+},
+{
+"word": "tầng",
+"reading": "떵",
+"ko": "층",
+"pos": "n"
+},
+{
+"word": "họp",
+"reading": "헙",
+"ko": "회의하다",
+"pos": "v"
+},
+{
+"word": "chữ",
+"reading": "쯔",
+"ko": "글자",
+"pos": "n"
+},
+{
+"word": "nón",
+"reading": "논",
+"ko": "모자(남부)",
+"pos": "n"
+},
+{
+"word": "hoài",
+"reading": "호아이",
+"ko": "계속 · 내내",
+"pos": "adv"
+},
+{
+"word": "chục",
+"reading": "쭉",
+"ko": "열 개 묶음",
+"pos": "num"
+},
+{
+"word": "giùm",
+"reading": "윰",
+"ko": "~해 주세요",
+"pos": "part"
+},
+{
+"word": "lầu",
+"reading": "러우",
+"ko": "층(남부)",
+"pos": "n"
+},
+{
+"word": "ăn ốc",
+"reading": "안 옥",
+"ko": "우렁이 먹다",
+"pos": "expr"
+},
+{
+"word": "tặng",
+"reading": "땅",
+"ko": "선물하다",
+"pos": "v"
+},
+{
+"word": "để",
+"reading": "데",
+"ko": "~하기 위해 · 두다",
+"pos": "v"
+},
+{
+"word": "bát",
+"reading": "밧",
+"ko": "그릇(북부)",
+"pos": "n"
+},
+{
+"word": "quý",
+"reading": "꾸이",
+"ko": "귀하다",
+"pos": "adj"
+},
+{
+"word": "đồ ăn",
+"reading": "도 안",
+"ko": "음식",
+"pos": "n"
+},
+{
+"word": "thành",
+"reading": "탄",
+"ko": "이루다 · 성",
+"pos": "v"
+},
+{
+"word": "đỏ",
+"reading": "도",
+"ko": "붉다",
+"pos": "adj"
+},
+{
+"word": "ăn bún",
+"reading": "안 분",
+"ko": "국수 먹다",
+"pos": "expr"
+},
+{
+"word": "quả",
+"reading": "꽈",
+"ko": "열매 · 개(과일)",
+"pos": "n"
+},
+{
+"word": "miếng",
+"reading": "미엥",
+"ko": "조각",
+"pos": "clf"
+},
+{
+"word": "làm gì",
+"reading": "람 지",
+"ko": "뭐 하다",
+"pos": "expr"
+},
+{
+"word": "sầu riêng",
+"reading": "써우 지엥",
+"ko": "두리안",
+"pos": "n"
+},
+{
+"word": "dễ",
+"reading": "제",
+"ko": "쉽다",
+"pos": "adj"
+},
+{
+"word": "nhất",
+"reading": "녓",
+"ko": "가장 · 제일",
+"pos": "adv"
+},
+{
+"word": "trên",
+"reading": "쩬",
+"ko": "위",
+"pos": "prep"
+},
+{
+"word": "trái",
+"reading": "짜이",
+"ko": "열매(남부) · 왼쪽",
+"pos": "n"
+},
+{
+"word": "tấm",
+"reading": "떰",
+"ko": "부서진 쌀 · 조각",
+"pos": "n"
+},
+{
+"word": "ốc",
+"reading": "옥",
+"ko": "달팽이 · 우렁이",
+"pos": "n"
+},
+{
+"word": "phần trăm",
+"reading": "펀 짬",
+"ko": "퍼센트",
+"pos": "n"
+},
+{
+"word": "từ",
+"reading": "뜨",
+"ko": "~부터 · 단어",
+"pos": "prep"
+},
+{
+"word": "áo",
+"reading": "아오",
+"ko": "옷 · 윗옷",
+"pos": "n"
+},
+{
+"word": "rưỡi",
+"reading": "즈어이",
+"ko": "반(半)",
+"pos": "num"
+},
+{
+"word": "đắt",
+"reading": "닷",
+"ko": "비싸다",
+"pos": "adj"
+},
+{
+"word": "quần",
+"reading": "꾸언",
+"ko": "바지",
+"pos": "n"
+},
+{
+"word": "dép",
+"reading": "젭",
+"ko": "슬리퍼 · 샌들",
+"pos": "n"
+},
+{
+"word": "bài",
+"reading": "바이",
+"ko": "과제 · 곡 · 글",
+"pos": "n"
+},
+{
+"word": "kéo",
+"reading": "깨오",
+"ko": "당기다 · 가위",
+"pos": "v"
+},
+{
+"word": "ca sĩ",
+"reading": "까 씨",
+"ko": "가수",
+"pos": "n"
+},
+{
+"word": "giọng",
+"reading": "종",
+"ko": "목소리 · 억양",
+"pos": "n"
+},
+{
+"word": "ký tên",
+"reading": "끼 뗀",
+"ko": "서명하다",
+"pos": "v"
+},
+{
+"word": "nghe nói",
+"reading": "응에 노이",
+"ko": "듣자니",
+"pos": "expr"
+},
+{
+"word": "buổi",
+"reading": "부오이",
+"ko": "때 · 시간대",
+"pos": "n"
+},
+{
+"word": "đá",
+"reading": "다",
+"ko": "돌 · 얼음 · 차다",
+"pos": "n"
+},
+{
+"word": "bình thường",
+"reading": "빈 트엉",
+"ko": "평범하다",
+"pos": "adj"
+},
+{
+"word": "thịt",
+"reading": "팃",
+"ko": "고기",
+"pos": "n"
+},
+{
+"word": "mềm",
+"reading": "멤",
+"ko": "부드럽다",
+"pos": "adj"
+},
+{
+"word": "rổ",
+"reading": "조",
+"ko": "바구니",
+"pos": "n"
+},
+{
+"word": "trống",
+"reading": "쫑",
+"ko": "북 · 비다",
+"pos": "n"
+},
+{
+"word": "dưới",
+"reading": "즈어이",
+"ko": "아래",
+"pos": "prep"
+},
+{
+"word": "mái hiên",
+"reading": "마이 히엔",
+"ko": "처마 · 차양",
+"pos": "n"
+},
+{
+"word": "lúc nào",
+"reading": "룩 나오",
+"ko": "언제",
+"pos": "expr"
+},
+{
+"word": "một tí",
+"reading": "못 띠",
+"ko": "조금",
+"pos": "adv"
+},
+{
+"word": "tạnh",
+"reading": "따인",
+"ko": "(비가) 그치다",
+"pos": "v"
+},
+{
+"word": "mượn",
+"reading": "므언",
+"ko": "빌리다",
+"pos": "v"
+},
+{
+"word": "chè",
+"reading": "쩨",
+"ko": "쩨(디저트)",
+"pos": "n"
+},
+{
+"word": "nấu",
+"reading": "너우",
+"ko": "요리하다",
+"pos": "v"
+},
+{
+"word": "gấp",
+"reading": "접",
+"ko": "접다 · 급하다",
+"pos": "v"
+},
+{
+"word": "mật khẩu",
+"reading": "멋 커우",
+"ko": "비밀번호",
+"pos": "n"
+},
+{
+"word": "viết",
+"reading": "비엣",
+"ko": "쓰다",
+"pos": "v"
+},
+{
+"word": "dấu",
+"reading": "저우",
+"ko": "도장 · 부호",
+"pos": "n"
+},
+{
+"word": "hàng xóm",
+"reading": "항 쏨",
+"ko": "이웃",
+"pos": "n"
+},
+{
+"word": "dùng",
+"reading": "중",
+"ko": "사용하다",
+"pos": "v"
+},
+{
+"word": "ké",
+"reading": "께",
+"ko": "(차에) 얹혀 타다",
+"pos": "v"
+},
+{
+"word": "nãy",
+"reading": "나이",
+"ko": "아까",
+"pos": "adv"
+},
+{
+"word": "nhầm",
+"reading": "념",
+"ko": "착각하다",
+"pos": "v"
+},
+{
+"word": "trăng mật",
+"reading": "짱 멋",
+"ko": "신혼여행",
+"pos": "n"
+},
+{
+"word": "bằng",
+"reading": "방",
+"ko": "~으로 · 같다",
+"pos": "prep"
+},
+{
+"word": "bếp",
+"reading": "벱",
+"ko": "부엌",
+"pos": "n"
+},
+{
+"word": "người nhà",
+"reading": "응어이 냐",
+"ko": "가족",
+"pos": "n"
+},
+{
+"word": "xoài",
+"reading": "쏘아이",
+"ko": "망고",
+"pos": "n"
+},
+{
+"word": "cân",
+"reading": "껀",
+"ko": "저울 · 무게를 재다",
+"pos": "v"
+},
+{
+"word": "mía",
+"reading": "미어",
+"ko": "사탕수수",
+"pos": "n"
+},
+{
+"word": "bây giờ",
+"reading": "버이 저",
+"ko": "지금",
+"pos": "adv"
+},
+{
+"word": "lạ lạ",
+"reading": "라 라",
+"ko": "좀 낯설다",
+"pos": "adj"
+},
+{
+"word": "cấm",
+"reading": "껌",
+"ko": "금지하다",
+"pos": "v"
+},
+{
+"word": "ghế",
+"reading": "게",
+"ko": "의자",
+"pos": "n"
+},
+{
+"word": "thèm",
+"reading": "템",
+"ko": "군침 돌다",
+"pos": "v"
+},
+{
+"word": "vài",
+"reading": "바이",
+"ko": "몇",
+"pos": "num"
+},
+{
+"word": "kiểu",
+"reading": "끼에우",
+"ko": "스타일 · 방식",
+"pos": "n"
+},
+{
+"word": "tập thể dục",
+"reading": "떱 테 죽",
+"ko": "운동하다",
+"pos": "v"
+},
+{
+"word": "mọi",
+"reading": "모이",
+"ko": "모든",
+"pos": "adj"
+},
+{
+"word": "công viên",
+"reading": "꽁 비엔",
+"ko": "공원",
+"pos": "n"
+},
+{
+"word": "sớm",
+"reading": "썸",
+"ko": "일찍",
+"pos": "adv"
+},
+{
+"word": "lung tung",
+"reading": "룽 뚱",
+"ko": "엉망으로",
+"pos": "adv"
+},
+{
+"word": "gửi",
+"reading": "그이",
+"ko": "보내다 · 맡기다",
+"pos": "v"
+},
+{
+"word": "bạn đọc",
+"reading": "반 덥",
+"ko": "독자",
+"pos": "n"
+},
+{
+"word": "hôm nay",
+"reading": "홈 나이",
+"ko": "오늘",
+"pos": "n"
+},
+{
+"word": "phía",
+"reading": "피어",
+"ko": "쪽 · 방향",
+"pos": "n"
+},
+{
+"word": "mở miệng",
+"reading": "머 미엥",
+"ko": "입을 열다",
+"pos": "expr"
+},
+{
+"word": "sinh viên",
+"reading": "씬 비엔",
+"ko": "대학생",
+"pos": "n"
+},
+{
+"word": "bảng",
+"reading": "방",
+"ko": "칠판 · 표",
+"pos": "n"
+},
+{
+"word": "bắc",
+"reading": "박",
+"ko": "북쪽",
+"pos": "n"
+},
+{
+"word": "rủ",
+"reading": "주",
+"ko": "권하다 · 꼬드기다",
+"pos": "v"
+},
+{
+"word": "đập",
+"reading": "덥",
+"ko": "치다 · 깨다",
+"pos": "v"
+},
+{
+"word": "đồng ý",
+"reading": "동 이",
+"ko": "동의하다",
+"pos": "v"
+},
+{
+"word": "gói",
+"reading": "고이",
+"ko": "봉지 · 포장하다",
+"pos": "n"
+},
+{
+"word": "cục",
+"reading": "꿉",
+"ko": "덩어리",
+"pos": "clf"
+},
+{
+"word": "sạc",
+"reading": "싹",
+"ko": "충전하다",
+"pos": "v"
+},
+{
+"word": "gậy",
+"reading": "거이",
+"ko": "막대기",
+"pos": "n"
+},
+{
+"word": "một triệu",
+"reading": "못 찌에우",
+"ko": "백만",
+"pos": "num"
+},
+{
+"word": "triệu",
+"reading": "찌에우",
+"ko": "백만",
+"pos": "num"
+},
+{
+"word": "bao lâu",
+"reading": "바오 러우",
+"ko": "얼마나 오래",
+"pos": "expr"
+},
+{
+"word": "cổng",
+"reading": "꽁",
+"ko": "문 · 대문",
+"pos": "n"
+},
+{
+"word": "tờ",
+"reading": "떠",
+"ko": "장(종이)",
+"pos": "clf"
+},
+{
+"word": "tiền lẻ",
+"reading": "띠엔 레",
+"ko": "잔돈",
+"pos": "n"
+},
+{
+"word": "tốt bụng",
+"reading": "똣 붕",
+"ko": "마음씨 좋다",
+"pos": "adj"
+},
+{
+"word": "thuê",
+"reading": "투에",
+"ko": "빌리다 · 임대하다",
+"pos": "v"
+},
+{
+"word": "xe máy",
+"reading": "쎄 마이",
+"ko": "오토바이",
+"pos": "n"
+},
+{
+"word": "máy",
+"reading": "마이",
+"ko": "기계",
+"pos": "n"
+},
+{
+"word": "vòng",
+"reading": "봉",
+"ko": "바퀴 · 고리",
+"pos": "n"
+},
+{
+"word": "sắp",
+"reading": "쌉",
+"ko": "곧 ~하려 하다",
+"pos": "adv"
+},
+{
+"word": "đâm",
+"reading": "담",
+"ko": "찌르다 · 부딪히다",
+"pos": "v"
+},
+{
+"word": "tứ tung",
+"reading": "뜨 뚱",
+"ko": "사방으로",
+"pos": "adv"
+},
+{
+"word": "chở",
+"reading": "쩌",
+"ko": "태우다 · 싣다",
+"pos": "v"
+},
+{
+"word": "sân thượng",
+"reading": "썬 트엉",
+"ko": "옥상",
+"pos": "n"
+},
+{
+"word": "thang máy",
+"reading": "탕 마이",
+"ko": "엘리베이터",
+"pos": "n"
+},
+{
+"word": "đằng",
+"reading": "당",
+"ko": "쪽 · 편",
+"pos": "n"
+},
+{
+"word": "công ty",
+"reading": "꽁 띠",
+"ko": "회사",
+"pos": "n"
+},
+{
+"word": "mốt",
+"reading": "못",
+"ko": "모레",
+"pos": "n"
+},
+{
+"word": "sếp",
+"reading": "쎕",
+"ko": "상사",
+"pos": "n"
+},
+{
+"word": "trà",
+"reading": "짜",
+"ko": "차",
+"pos": "n"
+},
+{
+"word": "đen",
+"reading": "덴",
+"ko": "검다",
+"pos": "adj"
+},
+{
+"word": "rõ",
+"reading": "조",
+"ko": "분명하다",
+"pos": "adj"
+},
+{
+"word": "đẹp trai",
+"reading": "뎁 짜이",
+"ko": "잘생기다",
+"pos": "adj"
+},
+{
+"word": "nhân viên",
+"reading": "년 비엔",
+"ko": "직원",
+"pos": "n"
+},
+{
+"word": "dù",
+"reading": "유",
+"ko": "비록 · 우산",
+"pos": "conj"
+},
+{
+"word": "chén",
+"reading": "짼",
+"ko": "잔 · 그릇(남부)",
+"pos": "n"
+},
+{
+"word": "kêu",
+"reading": "께우",
+"ko": "부르다 · 울다",
+"pos": "v"
+},
+{
+"word": "chắc",
+"reading": "짝",
+"ko": "아마 · 확실하다",
+"pos": "adv"
+},
+{
+"word": "xài",
+"reading": "싸이",
+"ko": "쓰다(남부)",
+"pos": "v"
+},
+{
+"word": "ký",
+"reading": "끼",
+"ko": "서명하다 · 킬로",
+"pos": "v"
+},
+{
+"word": "ngàn",
+"reading": "응안",
+"ko": "천(남부)",
+"pos": "num"
+},
+{
+"word": "cỡ",
+"reading": "꺼",
+"ko": "크기 · 쯤",
+"pos": "n"
+},
+{
+"word": "trăm ngàn",
+"reading": "짬 응안",
+"ko": "십만",
+"pos": "num"
+},
+{
+"word": "tiệm",
+"reading": "띠엠",
+"ko": "가게(남부)",
+"pos": "n"
+},
+{
+"word": "cạn",
+"reading": "깐",
+"ko": "마르다 · 비다",
+"pos": "v"
+},
+{
+"word": "chạm cốc",
+"reading": "짬 꼽",
+"ko": "잔을 부딪치다",
+"pos": "v"
+},
+{
+"word": "chán",
+"reading": "짠",
+"ko": "지루하다",
+"pos": "adj"
+},
+{
+"word": "tất nhiên",
+"reading": "떳 니엔",
+"ko": "당연하다",
+"pos": "adv"
+},
+{
+"word": "loại",
+"reading": "로아이",
+"ko": "종류",
+"pos": "n"
+},
+{
+"word": "ấy",
+"reading": "어이",
+"ko": "그 · ~말이야",
+"pos": "part"
+},
+{
+"word": "ô",
+"reading": "오",
+"ko": "우산",
+"pos": "n"
+},
+{
+"word": "gầy",
+"reading": "거이",
+"ko": "마르다",
+"pos": "adj"
+},
+{
+"word": "béo",
+"reading": "베오",
+"ko": "뚱뚱하다",
+"pos": "adj"
+},
+{
+"word": "lăn",
+"reading": "란",
+"ko": "구르다",
+"pos": "v"
+},
+{
+"word": "thế sao",
+"reading": "테 싸오",
+"ko": "그래서 뭐",
+"pos": "expr"
+},
+{
+"word": "xếp",
+"reading": "쎕",
+"ko": "정리하다 · 줄 서다",
+"pos": "v"
+},
+{
+"word": "đông",
+"reading": "동",
+"ko": "동쪽 · 붐비다",
+"pos": "adj"
+},
+{
+"word": "thức ăn",
+"reading": "특 안",
+"ko": "음식",
+"pos": "n"
+},
+{
+"word": "năm mươi",
+"reading": "남 므어이",
+"ko": "오십",
+"pos": "num"
+},
+{
+"word": "khách",
+"reading": "칵",
+"ko": "손님",
+"pos": "n"
+},
+{
+"word": "mặc cả",
+"reading": "막 까",
+"ko": "흥정하다",
+"pos": "v"
+},
+{
+"word": "mươi nghìn",
+"reading": "므어이 응인",
+"ko": "~만 동",
+"pos": "num"
+},
+{
+"word": "cầm",
+"reading": "껌",
+"ko": "쥐다 · 들다",
+"pos": "v"
+},
+{
+"word": "thế nào",
+"reading": "테 나오",
+"ko": "어떠한가",
+"pos": "expr"
+},
+{
+"word": "đàn",
+"reading": "단",
+"ko": "악기 · 무리",
+"pos": "n"
+},
+{
+"word": "muộn",
+"reading": "무온",
+"ko": "늦다",
+"pos": "adj"
+},
+{
+"word": "xe ôm",
+"reading": "쎄 옴",
+"ko": "오토바이 택시",
+"pos": "n"
+},
+{
+"word": "tự",
+"reading": "뜨",
+"ko": "스스로",
+"pos": "adv"
+},
+{
+"word": "sướng",
+"reading": "쓰엉",
+"ko": "기분 좋다",
+"pos": "adj"
+},
+{
+"word": "cứ",
+"reading": "끄",
+"ko": "계속 ~하다",
+"pos": "adv"
+},
+{
+"word": "hộ",
+"reading": "호",
+"ko": "대신 해 주다",
+"pos": "part"
+},
+{
+"word": "trăm nghìn",
+"reading": "짬 응인",
+"ko": "십만",
+"pos": "num"
+},
+{
+"word": "đạp",
+"reading": "답",
+"ko": "밟다 · 페달 밟다",
+"pos": "v"
+},
+{
+"word": "suốt",
+"reading": "쑤옷",
+"ko": "내내",
+"pos": "adv"
+},
+{
+"word": "nhậu ốc",
+"reading": "녀우 옥",
+"ko": "우렁이 안주 술자리",
+"pos": "expr"
+},
+{
+"word": "cạn ly",
+"reading": "깐 리",
+"ko": "원샷",
+"pos": "expr"
+},
+{
+"word": "cụng ly",
+"reading": "꿍 리",
+"ko": "잔 부딪치다",
+"pos": "v"
+},
+{
+"word": "đương nhiên",
+"reading": "드엉 니엔",
+"ko": "당연히",
+"pos": "adv"
+},
+{
+"word": "to dữ",
+"reading": "또 유",
+"ko": "엄청 크다",
+"pos": "expr"
+},
+{
+"word": "chút xíu",
+"reading": "쭛 씨우",
+"ko": "아주 조금",
+"pos": "adv"
+},
+{
+"word": "cây",
+"reading": "꺼이",
+"ko": "나무 · 그루",
+"pos": "n"
+},
+{
+"word": "lận",
+"reading": "런",
+"ko": "(강조) ~나",
+"pos": "part"
+},
+{
+"word": "mai trả",
+"reading": "마이 짜",
+"ko": "내일 갚다",
+"pos": "expr"
+},
+{
+"word": "ốm",
+"reading": "옴",
+"ko": "마르다(남부) · 아프다",
+"pos": "adj"
+},
+{
+"word": "một chút",
+"reading": "못 쭛",
+"ko": "조금",
+"pos": "adv"
+},
+{
+"word": "mập ú",
+"reading": "멉 우",
+"ko": "통통하다(남부)",
+"pos": "adj"
+},
+{
+"word": "mất tiêu",
+"reading": "멋 띠에우",
+"ko": "사라져 버리다",
+"pos": "expr"
+},
+{
+"word": "xếp lộn",
+"reading": "쎕 롱",
+"ko": "잘못 정리하다",
+"pos": "expr"
+},
+{
+"word": "vô phòng",
+"reading": "보 퐁",
+"ko": "방에 들어가다",
+"pos": "expr"
+},
+{
+"word": "chào má",
+"reading": "짜오 마",
+"ko": "엄마 안녕",
+"pos": "expr"
+},
+{
+"word": "khoái",
+"reading": "코아이",
+"ko": "좋아하다(남부)",
+"pos": "v"
+},
+{
+"word": "ổ",
+"reading": "오",
+"ko": "덩어리 · 둥지",
+"pos": "n"
+},
+{
+"word": "lè",
+"reading": "래",
+"ko": "혀 내밀다",
+"pos": "v"
+},
+{
+"word": "ớt hiểm",
+"reading": "엇 히엠",
+"ko": "작은 매운 고추",
+"pos": "n"
+},
+{
+"word": "đem",
+"reading": "뎀",
+"ko": "가져가다",
+"pos": "v"
+},
+{
+"word": "như vầy",
+"reading": "느 버이",
+"ko": "이렇게",
+"pos": "adv"
+},
+{
+"word": "bầy",
+"reading": "버이",
+"ko": "무리",
+"pos": "n"
+},
+{
+"word": "hình đẹp",
+"reading": "힌 뎁",
+"ko": "예쁜 사진",
+"pos": "expr"
+},
+{
+"word": "vô lớp",
+"reading": "보 럽",
+"ko": "교실에 들어가다",
+"pos": "expr"
+},
+{
+"word": "trễ",
+"reading": "쩨",
+"ko": "늦다(남부)",
+"pos": "adj"
+},
+{
+"word": "bự",
+"reading": "브",
+"ko": "크다(남부)",
+"pos": "adj"
+},
+{
+"word": "đóng dấu",
+"reading": "동 여우",
+"ko": "도장 찍다",
+"pos": "v"
+},
+{
+"word": "thối",
+"reading": "토이",
+"ko": "썩다 · 냄새나다",
+"pos": "adj"
+},
+{
+"word": "thắng",
+"reading": "탕",
+"ko": "이기다",
+"pos": "v"
+},
+{
+"word": "nói lộn",
+"reading": "노이 롱",
+"ko": "잘못 말하다",
+"pos": "expr"
+}
+]
+}

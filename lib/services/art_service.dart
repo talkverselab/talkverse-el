@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:convert';
 
 import 'package:flutter/foundation.dart' show debugPrint;
+import 'package:flutter/services.dart' show rootBundle;
 import 'package:http/http.dart' as http;
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -69,12 +70,32 @@ class ArtService {
     return best == null ? null : MapEntry(best, _url(_byWord[best]!));
   }
 
-  /// 단어장(그림 DB) 항목 — 레마 칩용. 없으면 null.
+  // 회화 레마용 번들 단어장(그림 없는 단어 포함, uk 세션 제작 2026-11-04) — 그림 DB 에 없을 때 본다
+  Map<String, ({String ko, String reading})>? _conv;
+  Future<Map<String, ({String ko, String reading})>> _convWords() async {
+    if (_conv != null) return _conv!;
+    final m = <String, ({String ko, String reading})>{};
+    try {
+      final j = jsonDecode(await rootBundle.loadString('assets/data/words/vi_conv_words.json')) as Map<String, dynamic>;
+      for (final e in (j['entries'] as List? ?? const [])) {
+        final x = e as Map<String, dynamic>;
+        m[(x['word'] as String).toLowerCase()] = (ko: x['ko'] as String? ?? '', reading: x['reading'] as String? ?? '');
+      }
+    } catch (e) {
+      debugPrint('conv words: $e');
+    }
+    return _conv = m;
+  }
+
+  /// 단어장 항목 — 레마 칩용. 그림 DB(그림 있음) → 번들 회화 단어장(그림 없음) 순. 없으면 null.
   Future<WordArt?> word(String base) async {
     await _ensure();
     final w = base.toLowerCase();
     final key = _byWord[w];
-    if (key == null) return null;
+    if (key == null) {
+      final c = (await _convWords())[w];
+      return c == null ? null : WordArt(w, c.ko, c.reading, null);
+    }
     final g = _glossByWord[w];
     return WordArt(w, g?.ko ?? '', g?.reading ?? '', _base.isEmpty ? null : _url(key));
   }

@@ -84,6 +84,7 @@ flutter:
     - assets/data/particles/
     - assets/data/functionwords/
     - assets/data/sentences/
+    - assets/data/words/
     - assets/data/dialogues/
     - assets/data/dialogues/south/
     - assets/data/dialogues/south/R1/friends/
