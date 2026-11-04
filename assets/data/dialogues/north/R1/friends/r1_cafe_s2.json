@@ -55,7 +55,9 @@
      "tái",
      "따이"
     ]
-   ]
+   ],
+   "tl_f": "Chị ăn phở tái hay chín ạ?",
+   "rd_f": "찌 안 퍼 따이 하이 찐 아?"
   },
   {
    "num": 2,
@@ -109,7 +111,9 @@
      "mềm",
      "멤"
     ]
-   ]
+   ],
+   "tl_f": "Tái chị ạ, thịt mềm lắm.",
+   "rd_f": "따이 찌 아, 팃 멤 람."
   },
   {
    "num": 4,
@@ -131,7 +135,9 @@
      "tái",
      "따이"
     ]
-   ]
+   ],
+   "tl_f": "Thế cho chị phở tái nhé.",
+   "rd_f": "테 쪼 찌 퍼 따이 녜."
   },
   {
    "num": 5,
@@ -148,7 +154,9 @@
      "đây",
      "더이"
     ]
-   ]
+   ],
+   "tl_f": "Rau của chị đây ạ.",
+   "rd_f": "자우 꾸어 찌 더이 아."
   },
   {
    "num": 6,
@@ -182,7 +190,9 @@
      "nhiều",
      "니에우"
     ]
-   ]
+   ],
+   "tl_f": "Ơ, chị cho hết vào rồi à? Nhiều thế!",
+   "rd_f": "어, 찌 쪼 헷 바오 조이 아? 니에우 테!"
   },
   {
    "num": 8,
@@ -204,8 +214,11 @@
      "rổ",
      "조"
     ]
-   ]
+   ],
+   "tl_f": "Ngon mà! Mai cho chị thêm một rổ nhé!",
+   "rd_f": "응온 마! 마이 쪼 찌 템 못 조 녜!"
   }
  ],
- "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_cafe_s2_north_gemini.md)"
+ "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_cafe_s2_north_gemini.md)",
+ "b_gender": "male"
 }

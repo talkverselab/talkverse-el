@@ -83,7 +83,9 @@
      "mái hiên",
      "마이 히엔"
     ]
-   ]
+   ],
+   "tl_f": "Em qua đây nè, đứng dưới mái hiên với anh nha.",
+   "rd_f": "엠 꽈 더이 네, 등 유어이 마이 히엔 버이 안 냐."
   },
   {
    "num": 3,
@@ -115,7 +117,9 @@
      "lúc nào",
      "룩 나오"
     ]
-   ]
+   ],
+   "tl_f": "Cảm ơn anh. Mưa Sài Gòn lúc nào cũng vậy hả?",
+   "rd_f": "깜 언 안. 므어 싸이 곤 룩 나오 꿍 버이 하?"
   },
   {
    "num": 4,
@@ -147,7 +151,9 @@
      "liền",
      "리엔"
     ]
-   ]
+   ],
+   "tl_f": "Ừ, mưa chút xíu rồi tạnh liền à.",
+   "rd_f": "으, 므어 쭛 씨우 로이 딴 리엔 아."
   },
   {
    "num": 5,
@@ -174,7 +180,9 @@
      "lận",
      "런"
     ]
-   ]
+   ],
+   "tl_f": "Ủa, sao anh mang hai cây dù lận vậy?",
+   "rd_f": "우어, 싸오 안 망 하이 꺼이 유 런 버이?"
   },
   {
    "num": 6,
@@ -211,7 +219,9 @@
      "mượn",
      "므언"
     ]
-   ]
+   ],
+   "tl_f": "Tại… anh đợi có người cần thì cho mượn.",
+   "rd_f": "따이… 안 더이 꼬 응어이 껀 티 쪼 므언."
   },
   {
    "num": 7,
@@ -228,7 +238,9 @@
      "người",
      "응어이"
     ]
-   ]
+   ],
+   "tl_f": "Vậy… người đó là em hả?",
+   "rd_f": "버이… 응어이 도 라 엠 하?"
   },
   {
    "num": 8,
@@ -265,8 +277,18 @@
      "quán",
      "꽌"
     ]
-   ]
+   ],
+   "tl_f": "Ờ… anh… hông phải… Mai trả dù ở quán này nha.",
+   "rd_f": "어… 안… 홍 파이… 마이 짜 유 어 꽌 나이 냐.",
+   "ko_f": "응… 나… 아니에요… 내일 이 카페에서 우산 돌려줘요."
   }
  ],
- "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_cafe_s4_grok_rewrite2.md) 반영. Gemini 남부 검수 대기"
+ "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_cafe_s4_grok_rewrite2.md) 반영. Gemini 남부 검수 대기",
+ "b_gender": "female",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "anh(남자 주인공)"
+ },
+ "scene_f": "갑작스러운 사이공 소나기. 카페 처마 밑에서 그가 먼저 자리를 내주고, 우산을 두 개 갖고 있던 이유를 말한다",
+ "b_gender_f": "male"
 }

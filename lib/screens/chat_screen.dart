@@ -53,7 +53,7 @@ class _ChatScreenState extends State<ChatScreen> {
 
   void _speak(DialogueLine l) {
     SpeechService.instance
-        .speak(l.viText, gender: l.isA ? Gender.male : Gender.female);
+        .speak(l.viText, gender: l.maleVoice ? Gender.male : Gender.female);
   }
 
   void _revealNext() {

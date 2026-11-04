@@ -62,7 +62,10 @@
      "lung tung",
      "룽 뚱"
     ]
-   ]
+   ],
+   "tl_f": "Ơ! Xin lỗi em, chó anh chạy lung tung quá.",
+   "rd_f": "어! 씬 로이 엠, 쪼 안 짜이 룽 뚱 꽈.",
+   "ko_f": "앗! 죄송해요, 제 강아지가 막 뛰어다녀서요."
   },
   {
    "num": 2,
@@ -116,7 +119,10 @@
      "thật",
      "텃"
     ]
-   ]
+   ],
+   "tl_f": "Nó tên Bông. Nó thích em thật rồi đấy.",
+   "rd_f": "노 뗀 봉. 노 틱 엠 텃 조이 더이.",
+   "ko_f": "이름은 봉이에요. 그쪽을 진짜 좋아하나 봐요."
   },
   {
    "num": 4,
@@ -165,7 +171,9 @@
      "đâu",
      "더우"
     ]
-   ]
+   ],
+   "tl_f": "Ừ! Một, hai, ba… ơ, Bông đâu rồi?",
+   "rd_f": "으! 못, 하이, 바… 어, 봉 더우 조이?"
   },
   {
    "num": 6,
@@ -276,8 +284,17 @@
      "gửi",
      "그이"
     ]
-   ]
+   ],
+   "tl_f": "Ảnh đẹp nhất đời em đấy. Anh gửi cho em nhé?",
+   "rd_f": "아인 뎁 녓 더이 엠 더이. 안 그이 쪼 엠 녜?"
   }
  ],
- "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_park_s3_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_park_s3_north_gemini.md)"
+ "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_park_s3_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_park_s3_north_gemini.md)",
+ "b_gender": "female",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "anh(남자 주인공)"
+ },
+ "scene_f": "공원. 그의 강아지가 학습자에게 달려오고, 같이 셀카를 찍으려는데 강아지가 동네 개들을 다 데려온다",
+ "b_gender_f": "male"
 }

@@ -51,7 +51,9 @@
      "phòng",
      "퐁"
     ]
-   ]
+   ],
+   "tl_f": "Dạ, chị nhận phòng hả chị?",
+   "rd_f": "야, 찌 년 퐁 하 찌?"
   },
   {
    "num": 2,
@@ -154,7 +156,9 @@
      "hoa hồng",
      "호아 홍"
     ]
-   ]
+   ],
+   "tl_f": "Ủa, vậy hồi nãy ai đặt hoa hồng vậy chị?",
+   "rd_f": "우어, 버이 호이 나이 아이 닷 호아 홍 버이 찌?"
   },
   {
    "num": 6,
@@ -218,7 +222,9 @@
      "trăng mật",
      "짱 멋"
     ]
-   ]
+   ],
+   "tl_f": "Chết, em xếp lộn chị vô phòng trăng mật!",
+   "rd_f": "쩻, 엠 쎕 롱 찌 보 퐁 짱 멋!"
   },
   {
    "num": 8,
@@ -248,5 +254,6 @@
    ]
   }
  ],
- "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_home_s3_grok_rewrite2.md): 초안과 거의 같아 말끝만 참고. Gemini 남부 검수 반영(data/review/dialogues/r1_home_s3_gemini.md) — 장미 건네기는 의도한 심쿵이라 유지"
+ "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_home_s3_grok_rewrite2.md): 초안과 거의 같아 말끝만 참고. Gemini 남부 검수 반영(data/review/dialogues/r1_home_s3_gemini.md) — 장미 건네기는 의도한 심쿵이라 유지",
+ "b_gender": "male"
 }

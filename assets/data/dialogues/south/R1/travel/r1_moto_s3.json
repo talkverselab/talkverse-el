@@ -55,7 +55,9 @@
      "gì",
      "이"
     ]
-   ]
+   ],
+   "tl_f": "Chị đến Việt Nam làm gì?",
+   "rd_f": "찌 덴 비엣 남 람 이?"
   },
   {
    "num": 2,
@@ -94,7 +96,9 @@
      "bao lâu",
      "바오 러우"
     ]
-   ]
+   ],
+   "tl_f": "Chị ở lại bao lâu?",
+   "rd_f": "찌 어 라이 바오 러우?"
   },
   {
    "num": 4,
@@ -148,7 +152,9 @@
      "giùm",
      "윰"
     ]
-   ]
+   ],
+   "tl_f": "Một tuần hay một tháng? Chị nói lại giùm tôi.",
+   "rd_f": "못 뚜언 하이 못 탕? 찌 노이 라이 윰 또이."
   },
   {
    "num": 6,
@@ -247,5 +253,6 @@
    ]
   }
  ],
- "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_moto_s3_grok_rewrite2.md): 초안과 거의 같아 말끝만 참고. Gemini 남부 검수 반영(data/review/dialogues/r1_moto_s3_gemini.md)"
+ "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_moto_s3_grok_rewrite2.md): 초안과 거의 같아 말끝만 참고. Gemini 남부 검수 반영(data/review/dialogues/r1_moto_s3_gemini.md)",
+ "b_gender": "male"
 }

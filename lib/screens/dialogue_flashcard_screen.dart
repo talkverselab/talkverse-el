@@ -57,7 +57,7 @@ class _DialogueFlashcardScreenState extends State<DialogueFlashcardScreen>
     final l = _cur;
     _ttsTimer = Timer(const Duration(seconds: 1), () {
       SpeechService.instance
-          .speak(l.viText, gender: l.isA ? Gender.male : Gender.female);
+          .speak(l.viText, gender: l.maleVoice ? Gender.male : Gender.female);
     });
   }
 
@@ -285,7 +285,7 @@ class _DialogueFlashcardScreenState extends State<DialogueFlashcardScreen>
           _roundBtn(Icons.volume_up_rounded, () {
             final l = _cur;
             SpeechService.instance
-                .speak(l.viText, gender: l.isA ? Gender.male : Gender.female);
+                .speak(l.viText, gender: l.maleVoice ? Gender.male : Gender.female);
           }),
           _roundBtn(Icons.chevron_right_rounded, () => _go(1), primary: true),
         ],

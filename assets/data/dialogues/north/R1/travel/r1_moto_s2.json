@@ -44,7 +44,9 @@
      "du lịch",
      "주 릭"
     ]
-   ]
+   ],
+   "tl_f": "Chị ơi, chị mua sim du lịch không ạ?",
+   "rd_f": "찌 어이, 찌 무어 씸 주 릭 콩 아?"
   },
   {
    "num": 2,
@@ -55,7 +57,9 @@
    "note": "cho + 나 + 물건 = ~ 주세요",
    "tags": [],
    "twist": false,
-   "lemmas": []
+   "lemmas": [],
+   "tl_f": "Vâng, cho chị một cái sim nhé.",
+   "rd_f": "벙, 쪼 찌 못 까이 씸 녜."
   },
   {
    "num": 3,
@@ -82,7 +86,9 @@
      "tháng",
      "탕"
     ]
-   ]
+   ],
+   "tl_f": "Chị lấy gói một tháng nhé chị?",
+   "rd_f": "찌 러이 고이 못 탕 녜 찌?"
   },
   {
    "num": 4,
@@ -140,7 +146,9 @@
      "sướng",
      "쓰엉"
     ]
-   ]
+   ],
+   "tl_f": "Chị lấy thêm cục sạc với gậy tự sướng nhé?",
+   "rd_f": "찌 러이 템 꿉 싹 버이 거이 뜨 쓰엉 녜?"
   },
   {
    "num": 6,
@@ -199,7 +207,9 @@
      "một triệu",
      "못 찌에우"
     ]
-   ]
+   ],
+   "tl_f": "Chị cứ \"vâng\" mãi, đáng yêu thế! Hết một triệu ạ.",
+   "rd_f": "찌 끄 \"벙\" 마이, 당 이에우 테! 헷 못 찌에우 아."
   },
   {
    "num": 8,
@@ -231,8 +241,11 @@
      "chỉ",
      "찌"
     ]
-   ]
+   ],
+   "tl_f": "Một triệu?! Thôi, chị không lấy nữa đâu, chỉ sim thôi!",
+   "rd_f": "못 찌에우?! 토이, 찌 콩 러이 느어 더우, 찌 씸 토이!"
   }
  ],
- "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_moto_s2_north_gemini.md)"
+ "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_moto_s2_north_gemini.md)",
+ "b_gender": "male"
 }

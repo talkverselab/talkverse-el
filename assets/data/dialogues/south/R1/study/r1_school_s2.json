@@ -61,7 +61,9 @@
      "việt",
      "비엣"
     ]
-   ]
+   ],
+   "tl_f": "Hôm nay bà vô lớp tiếng Việt với tui nha?",
+   "rd_f": "홈 나이 바 보 럽 띠엥 비엣 버이 뚜이 냐?"
   },
   {
    "num": 2,
@@ -238,7 +240,9 @@
      "cười",
      "끄어이"
     ]
-   ]
+   ],
+   "tl_f": "Trời! Thầy kêu bà lên bảng, cả lớp cười nè!",
+   "rd_f": "쩌이! 터이 께우 바 렌 방, 까 럽 끄어이 네!"
   },
   {
    "num": 8,
@@ -278,5 +282,6 @@
    ]
   }
  ],
- "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_school_s2_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 Grok 주간 한도(11/9 초기화)로 Grok 재작성 생략 — 한도 풀리면 1회. Gemini 남부 검수 반영(data/review/dialogues/r1_school_s2_gemini.md)"
+ "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_school_s2_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 Grok 주간 한도(11/9 초기화)로 Grok 재작성 생략 — 한도 풀리면 1회. Gemini 남부 검수 반영(data/review/dialogues/r1_school_s2_gemini.md)",
+ "b_gender": "female"
 }

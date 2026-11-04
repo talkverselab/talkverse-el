@@ -216,6 +216,41 @@
      "cỡ",
      "꺼"
     ]
+   ],
+   "tl_f": "Tại mình đẹp trai hơn cái hồ mà. Mắc cỡ ghê!",
+   "rd_f": "따이 민 뎁 짜이 헌 까이 호 마. 막 꺼 게!",
+   "ko_f": "제가 호수보다 잘생겼으니까요. 아, 부끄러워!",
+   "lemmas_f": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "đẹp trai",
+     "đẹp trai",
+     "뎁 짜이"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ],
+    [
+     "hồ",
+     "hồ",
+     "호"
+    ],
+    [
+     "Mắc",
+     "mắc",
+     "막"
+    ],
+    [
+     "cỡ",
+     "cỡ",
+     "꺼"
+    ]
    ]
   },
   {
@@ -275,9 +310,19 @@
      "hơn",
      "헌"
     ]
-   ]
+   ],
+   "tl_f": "Ừ, lần này em đứng gần anh hơn nha.",
+   "rd_f": "으, 런 나이 엠 등 건 안 헌 냐.",
+   "ko_f": "좋아요, 이번엔… 저한테 더 가까이 서요."
   }
  ],
  "twist_type": "emotion",
- "review": "2026-11-03 Grok v2(카오스·심쿵, data/review/dialogues/r1_park_s1_grok_rewrite2.md) 좋은 줄 반영 + 카오스 보강. Gemini 남부 검수 반영(r1_park_s1_gemini.md: 초면 호칭 bạn/mình → 끝에 anh/em 전환·mắc cỡ·toàn hình…hông vậy)"
+ "review": "2026-11-03 Grok v2(카오스·심쿵, data/review/dialogues/r1_park_s1_grok_rewrite2.md) 좋은 줄 반영 + 카오스 보강. Gemini 남부 검수 반영(r1_park_s1_gemini.md: 초면 호칭 bạn/mình → 끝에 anh/em 전환·mắc cỡ·toàn hình…hông vậy)",
+ "b_gender": "female",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "anh(남자 주인공)"
+ },
+ "scene_f": "공원 호숫가. 여행 온 학습자가 현지 남자에게 사진을 부탁했는데 그가 자기 셀카만 찍는다 — 가벼운 설렘",
+ "b_gender_f": "male"
 }

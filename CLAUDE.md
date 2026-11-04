@@ -119,6 +119,8 @@ adb -s R3CY20HDN2K install --user 0 -r <apk>
 여성 학습자판은 상대와의 나이 관계에 따라 A 의 자칭·호칭만 규칙으로 바꾼다: 상대가 손위 남성이면 A `em` ↔ B `anh`, 손위 여성이면 A `em` ↔ B `chị`, A 가 손위면 A `chị` ↔ B `em`.
 문장 나머지는 그대로 두고, 한국어 뜻은 관계에 맞춰 존댓말·반말을 다시 맞춘다. 호칭 치환 프리셋은 `tool/expand_address.py` 의 5종(peer·to_anh·to_chi·as_anh·as_chi)을 쓴다.
 
+**R1 회화 여자판(2026-11-04 사용자 결정 "호칭만 자동 치환" + "연애편 B 를 남자 캐릭터로")**: `python3 tools/make_female_vi.py` 가 턴마다 `tl_f`·`rd_f`(·`ko_f`)를 남자판과 다를 때만 넣는다 — 점원·직원·심사관 편은 A 를 가리키는 anh→chị(제3자 anh chủ 제외), 남부 친구 ông→bà, 연애편 4개(cafe_s3·s4, park_s1·s3)는 anh↔em 맞바꿈 + B = 남자 주인공(`speakers_f`·`scene_f`·`b_gender_f`). 성별이 드러나는 낱말·손질 줄은 `data/female/overrides.json`. 대사를 고치면 이 도구 → `tools/add_lemmas_vi.py`(lemmas_f) 순으로 다시 돌린다. 앱은 학습자가 여자면 `*_f` 를 먼저 쓰고, 목소리는 A = 학습자 성별·B = `b_gender(_f)`.
+
 ---
 
 ## ⚠ 이 리포만의 미결 사항 (2026-09-11)

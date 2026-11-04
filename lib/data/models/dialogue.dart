@@ -6,28 +6,46 @@ class Lemma {
   const Lemma(this.surface, this.base, this.read);
 }
 
-/// 다이얼로그 한 줄. sp = 화자(A=anh 남, B=em 여).
+/// 다이얼로그 한 줄. sp = 화자(A = 학습자, B = 상대).
 /// read = 한글 독음(R1 기초회화). R2는 빈 문자열.
 /// 화면·음성에는 [viText]·[koText]·[readText](`{name}` → 학습자 이름)를 쓴다.
+/// 학습자가 여자면 여자판 줄(viF·koF·readF·lemmasF — `tools/make_female_vi.py`, 호칭 anh→chị·연애편 B 남자)을 먼저 쓴다(2026-11-04 사용자 결정).
 class DialogueLine {
   final String sp;
   final String vi;
   final String ko;
   final String read;
-  final List<Lemma> lemmas;
+  final List<Lemma> lemmasM;
+  final String? viF, koF, readF;
+  final List<Lemma>? lemmasF;
+
+  /// B 음성 성별(남자판·여자판). A 는 학습자 성별을 따른다.
+  final bool bMale, bMaleF;
   const DialogueLine({
     required this.sp,
     required this.vi,
     required this.ko,
     this.read = '',
-    this.lemmas = const [],
-  });
+    List<Lemma> lemmas = const [],
+    this.viF,
+    this.koF,
+    this.readF,
+    this.lemmasF,
+    this.bMale = false,
+    bool? bMaleF,
+  })  : lemmasM = lemmas,
+        bMaleF = bMaleF ?? bMale;
 
+  static bool get _f => AppPrefs.isFemale;
   bool get isA => sp == 'A';
   bool get hasName => vi.contains('{name}') || ko.contains('{name}');
-  String get viText => AppPrefs.fill(vi);
-  String get koText => AppPrefs.fill(ko, hangul: true);
-  String get readText => AppPrefs.fill(read, hangul: true);
+  String get viText => AppPrefs.fill(_f ? (viF ?? vi) : vi);
+  String get koText => AppPrefs.fill(_f ? (koF ?? ko) : ko, hangul: true);
+  String get readText => AppPrefs.fill(_f ? (readF ?? read) : read, hangul: true);
+  List<Lemma> get lemmas => _f ? (lemmasF ?? lemmasM) : lemmasM;
+
+  /// 이 줄을 남자 목소리로 읽을지.
+  bool get maleVoice => isA ? !_f : (_f ? bMaleF : bMale);
 
   factory DialogueLine.fromJson(Map<String, dynamic> j) => DialogueLine(
         sp: (j['sp'] as String? ?? 'A').toUpperCase(),
@@ -50,21 +68,27 @@ class Dialogue {
 
   /// 새 회화(2026-11-03~, 공통 원칙 스키마)의 편 id 문자열(예 r1_cafe_s1). 옛 편은 null.
   final String? key;
-  final String scene;
+  final String sceneM;
+  final String? sceneF;
+  String get scene => AppPrefs.isFemale ? (sceneF ?? sceneM) : sceneM;
 
   /// 편 참조 문자열 — 지도·이어서 읽기·장면 컷 매니페스트가 쓰는 값.
   String get ref => key ?? '$id';
 
   const Dialogue({
     this.key,
-    this.scene = '',
+    String scene = '',
+    this.sceneF,
     required this.id,
     required this.topic,
     required this.title,
     required this.twist,
     required this.lines,
     this.targets = const [],
-  });
+  }) : sceneM = scene;
+
+  static List<Lemma>? _lemmas(dynamic v) =>
+      v is List ? [for (final l in v) if (l is List && l.length >= 2) Lemma('${l[0]}', '${l[1]}', l.length > 2 ? '${l[2]}' : '')] : null;
 
   static const _placeLabel = {
     'cafe': '길가 카페', 'market': '시장', 'school': '학교', 'office': '회사',
@@ -78,6 +102,7 @@ class Dialogue {
     return Dialogue(
       key: j['id'] as String,
       scene: j['scene'] as String? ?? '',
+      sceneF: j['scene_f'] as String?,
       id: n,
       topic: _placeLabel[j['place']] ?? (j['place'] as String? ?? ''),
       title: j['title'] as String? ?? '',
@@ -90,7 +115,13 @@ class Dialogue {
             vi: t['tl'] as String? ?? '',
             ko: t['ko'] as String? ?? '',
             read: t['rd'] as String? ?? '',
-            lemmas: [for (final l in (t['lemmas'] as List? ?? const [])) if (l is List && l.length >= 2) Lemma('${l[0]}', '${l[1]}', l.length > 2 ? '${l[2]}' : '')],
+            lemmas: _lemmas(t['lemmas']) ?? const [],
+            viF: t['tl_f'] as String?,
+            koF: t['ko_f'] as String?,
+            readF: t['rd_f'] as String?,
+            lemmasF: _lemmas(t['lemmas_f']),
+            bMale: j['b_gender'] == 'male',
+            bMaleF: j['b_gender_f'] == null ? null : j['b_gender_f'] == 'male',
           ),
       ],
     );

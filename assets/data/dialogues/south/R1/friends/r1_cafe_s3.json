@@ -57,7 +57,9 @@
      "trống",
      "쫑"
     ]
-   ]
+   ],
+   "tl_f": "Em ơi, bàn này còn trống hông em?",
+   "rd_f": "엠 어이, 반 나이 꼰 쫑 홍 엠?"
   },
   {
    "num": 2,
@@ -79,7 +81,9 @@
      "ngồi",
      "응오이"
     ]
-   ]
+   ],
+   "tl_f": "Dạ còn. Anh ngồi đi.",
+   "rd_f": "야 꼰. 안 응오이 디."
   },
   {
    "num": 3,
@@ -106,7 +110,9 @@
      "đúng",
      "둥"
     ]
-   ]
+   ],
+   "tl_f": "Em là người Hàn đúng hông?",
+   "rd_f": "엠 라 응어이 한 둥 홍?"
   },
   {
    "num": 4,
@@ -128,7 +134,9 @@
      "biết",
      "비엣"
     ]
-   ]
+   ],
+   "tl_f": "Dạ đúng. Sao anh biết hay vậy?",
+   "rd_f": "야 둥. 싸오 안 비엣 하이 버이?"
   },
   {
    "num": 5,
@@ -165,7 +173,9 @@
      "bánh mì",
      "반 미"
     ]
-   ]
+   ],
+   "tl_f": "Hôm qua anh thấy em khóc ở xe bánh mì.",
+   "rd_f": "홈 꽈 안 터이 엠 콕 어 쎄 반 미."
   },
   {
    "num": 6,
@@ -207,7 +217,9 @@
      "tại",
      "따이"
     ]
-   ]
+   ],
+   "tl_f": "Trời… tại ớt chứ bộ, đâu phải tại em!",
+   "rd_f": "쩌이… 따이 엇 쯔 보, 더우 파이 따이 엠!"
   },
   {
    "num": 7,
@@ -244,7 +256,9 @@
      "dễ thương",
      "예 트엉"
     ]
-   ]
+   ],
+   "tl_f": "Anh biết. Nhưng mà em khóc nhìn dễ thương ghê.",
+   "rd_f": "안 비엣. 니응 마 엠 콕 닌 예 트엉 게."
   },
   {
    "num": 8,
@@ -269,5 +283,12 @@
    ]
   }
  ],
- "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_cafe_s3_grok_rewrite2.md): 초안과 거의 같아 말끝만 참고. Gemini 남부 검수 반영(data/review/dialogues/r1_cafe_s3_gemini.md)"
+ "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_cafe_s3_grok_rewrite2.md): 초안과 거의 같아 말끝만 참고. Gemini 남부 검수 반영(data/review/dialogues/r1_cafe_s3_gemini.md)",
+ "b_gender": "female",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "anh(남자 주인공)"
+ },
+ "scene_f": "저녁 카페. 그가 먼저 합석을 청하더니, 어제 반미 수레 앞에서 고추 때문에 울던 학습자를 봤다고 한다(r1_market_s2 콜백)",
+ "b_gender_f": "male"
 }

@@ -54,7 +54,9 @@
      "gì",
      "지"
     ]
-   ]
+   ],
+   "tl_f": "Chị uống gì ạ?",
+   "rd_f": "찌 우옹 지 아?"
   },
   {
    "num": 2,
@@ -89,7 +91,9 @@
      "đá",
      "다"
     ]
-   ]
+   ],
+   "tl_f": "Cho chị một cốc cà phê sữa đá nhé.",
+   "rd_f": "쪼 찌 못 꼽 까 페 스어 다 녜."
   },
   {
    "num": 3,
@@ -123,7 +127,9 @@
      "ngọt",
      "응옷"
     ]
-   ]
+   ],
+   "tl_f": "Chị uống bình thường hay ít ngọt ạ?",
+   "rd_f": "찌 우옹 빈 트엉 하이 잇 응옷 아?"
   },
   {
    "num": 4,
@@ -182,7 +188,9 @@
      "chủ",
      "쭈"
     ]
-   ]
+   ],
+   "tl_f": "Chị bảo ít ngon ạ? Để em hỏi anh chủ ạ.",
+   "rd_f": "찌 바오 잇 응온 아? 데 엠 호이 안 쭈 아."
   },
   {
    "num": 6,
@@ -211,7 +219,9 @@
      "nhìn",
      "닌"
     ]
-   ]
+   ],
+   "tl_f": "Ơ em, sao cả quán nhìn chị thế?",
+   "rd_f": "어 엠, 싸오 까 꽌 닌 찌 테?"
   },
   {
    "num": 7,
@@ -294,5 +304,6 @@
   }
  ],
  "review": "2026-11-03 남부판에서 북부식으로 옮김(같은 내용·같은 장면 컷). Gemini 북부 검수 반영(data/review/dialogues/r1_cafe_s1_north_gemini.md)",
- "twist_type": "chaos"
+ "twist_type": "chaos",
+ "b_gender": "male"
 }

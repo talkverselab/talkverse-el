@@ -56,7 +56,9 @@
      "bộ",
      "보"
     ]
-   ]
+   ],
+   "tl_f": "Tối nay đi phố đi bộ hông bà?",
+   "rd_f": "또이 나이 디 포 디 보 홍 바?"
   },
   {
    "num": 2,
@@ -144,7 +146,9 @@
      "nhảy",
      "냐이"
     ]
-   ]
+   ],
+   "tl_f": "Họ mời bà lên nhảy chung đó!",
+   "rd_f": "호 머이 바 렌 냐이 쭝 도!"
   },
   {
    "num": 6,
@@ -218,7 +222,9 @@
      "dễ thương",
      "예 트엉"
     ]
-   ]
+   ],
+   "tl_f": "Trời ơi! Cả phố nhảy theo bà kìa! Dễ thương ghê!",
+   "rd_f": "쩌이 어이! 까 포 냐이 테오 바 끼어! 예 트엉 게!"
   },
   {
    "num": 8,
@@ -258,5 +264,6 @@
    ]
   }
  ],
- "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_rooftop_s4_grok_rewrite2.md) 반영. Gemini 남부 검수 대기"
+ "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_rooftop_s4_grok_rewrite2.md) 반영. Gemini 남부 검수 대기",
+ "b_gender": "female"
 }

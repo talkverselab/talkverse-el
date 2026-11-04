@@ -223,5 +223,6 @@
    ]
   }
  ],
- "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_park_s2_grok_rewrite2.md): 초안과 거의 같아 말끝만 참고. Gemini 남부 검수 반영(data/review/dialogues/r1_park_s2_gemini.md)"
+ "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_park_s2_grok_rewrite2.md): 초안과 거의 같아 말끝만 참고. Gemini 남부 검수 반영(data/review/dialogues/r1_park_s2_gemini.md)",
+ "b_gender": "female"
 }

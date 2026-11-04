@@ -94,6 +94,18 @@ def main():
             if t.get('lemmas') != ls:
                 t['lemmas'] = ls
                 ch = True
+            # 여자 학습자판 줄(tools/make_female_vi.py)이 있으면 그 레마도 따로
+            if 'tl_f' in t:
+                lf = lemmas_of(t['tl_f'], t.get('rd_f', t.get('rd', '')))
+                for _, b, r in lf:
+                    if b not in db and b not in miss:
+                        miss[b] += 1; ex.setdefault(b, (r, t['tl_f'], d.get('variant', '')))
+                if lf != ls and t.get('lemmas_f') != lf:
+                    t['lemmas_f'] = lf; ch = True
+                elif lf == ls and 'lemmas_f' in t:
+                    t.pop('lemmas_f'); ch = True
+            elif 'lemmas_f' in t:
+                t.pop('lemmas_f'); ch = True
         if ch:
             open(f, 'w', encoding='utf-8').write(json.dumps(d, ensure_ascii=False, indent=1) + '\n')
     out = ROOT / 'data/review/write/missing_lemmas.csv'

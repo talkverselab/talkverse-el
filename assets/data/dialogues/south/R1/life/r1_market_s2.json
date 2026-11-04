@@ -248,5 +248,6 @@
    ]
   }
  ],
- "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_market_s2_grok_rewrite2.md) 좋은 줄 반영. Gemini 남부 검수 반영(r1_market_s2_gemini.md: đỏ lè·ăn vô·물 달라는 말 공손하게)"
+ "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_market_s2_grok_rewrite2.md) 좋은 줄 반영. Gemini 남부 검수 반영(r1_market_s2_gemini.md: đỏ lè·ăn vô·물 달라는 말 공손하게)",
+ "b_gender": "female"
 }

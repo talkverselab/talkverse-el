@@ -1,0 +1,79 @@
+#!/usr/bin/env python3
+"""여자 학습자판 대사 만들기(2026-11-04 사용자 결정: 호칭만 자동 치환 + 연애편은 B 를 남자로).
+턴마다 tl_f·rd_f(·ko_f) 를 남자판과 다를 때만 넣고, 편에 speakers_f·scene_f·b_gender(_f) 를 넣는다. 앱은 학습자가 여자면 *_f 를 먼저 쓴다.
+- 일반 편: A 를 가리키는 anh → chị(A 가 손위 — 점원·직원·심사관 편), 남부 친구 호칭 ông → bà. 제3자 'anh chủ' 는 그대로.
+- 연애편(B = 여자 주인공 → 남자 주인공): anh ↔ em 맞바꿈(A em ↔ B anh) 뒤 data/female/overrides.json 의 손질 줄을 얹는다.
+- 성별이 드러나는 낱말(bạn gái·đẹp trai 등)도 overrides 로.
+  python3 tools/make_female_vi.py        → 바뀐 편 수 출력. 그다음 ~/.venvs/vi/bin/python tools/add_lemmas_vi.py(lemmas_f)"""
+import glob, json, re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+OV = json.loads((ROOT / 'data/female/overrides.json').read_text(encoding='utf-8'))
+AS_CHI = {'r1_cafe_s1', 'r1_cafe_s2', 'r1_home_s3', 'r1_moto_s2', 'r1_moto_s3'}  # A 를 anh 으로 부르는 편 → chị
+FRIEND_ONG = {'r1_rooftop_s1', 'r1_rooftop_s3', 'r1_rooftop_s4', 'r1_school_s2'}  # 남부 친구가 A 를 ông → bà
+LOVE = {'r1_cafe_s3', 'r1_cafe_s4', 'r1_park_s1', 'r1_park_s3'}
+READ = {'anh': '안', 'chị': '찌', 'em': '엠', 'ông': '옹', 'bà': '바'}
+MALE_B = ('chú', 'cán bộ', 'em(카페', 'em(퍼', 'em(호텔', 'em(공항')  # 조연 시트: 점원 em = 10대 후반 남
+P = '"\'“”().,!?…:;'
+
+
+def swap(tl, rd, table, skip_next=()):
+    a, b = tl.split(), rd.split()
+    ok = len(a) == len(b)
+    for i, w in enumerate(a):
+        core = w.strip(P)
+        lo = core.lower()
+        if lo not in table:
+            continue
+        nxt = a[i + 1].strip(P).lower() if i + 1 < len(a) else ''
+        if nxt in skip_next:
+            continue
+        new = table[lo]
+        new = new[0].upper() + new[1:] if core[:1].isupper() else new
+        a[i] = w.replace(core, new, 1)
+        if ok:
+            b[i] = b[i].replace(READ[lo], READ[table[lo]], 1)
+    return ' '.join(a), ' '.join(b) if ok else rd
+
+
+def main():
+    n = 0
+    for f in sorted(glob.glob(str(ROOT / 'assets/data/dialogues/*/R1/*/*.json'))):
+        d = json.loads(open(f, encoding='utf-8').read())
+        eid, var = d['id'], d.get('variant', 'south')
+        bsp = d['speakers'].get('B', '')
+        d['b_gender'] = 'male' if bsp.startswith(MALE_B) else 'female'
+        ov = OV.get(f'{var}:{eid}', {})
+        for t in d['turns']:
+            for k in ('tl_f', 'rd_f', 'ko_f'):
+                t.pop(k, None)
+            tl, rd = t['tl'], t.get('rd', '')
+            if eid in LOVE:
+                tl, rd = swap(tl, rd, {'anh': 'em', 'em': 'anh'})
+            elif eid in AS_CHI:
+                tl, rd = swap(tl, rd, {'anh': 'chị'}, skip_next=('chủ',))
+            elif eid in FRIEND_ONG and var == 'south':
+                tl, rd = swap(tl, rd, {'ông': 'bà'})
+            o = ov.get(str(t['num']), {})
+            tl, rd = o.get('tl', tl), o.get('rd', rd)
+            if tl != t['tl']:
+                t['tl_f'] = tl
+            if rd != t.get('rd', ''):
+                t['rd_f'] = rd
+            if 'ko' in o and o['ko'] != t['ko']:
+                t['ko_f'] = o['ko']
+        for k in ('speakers_f', 'scene_f', 'b_gender_f'):
+            d.pop(k, None)
+        if eid in LOVE:
+            d['speakers_f'] = {'A': '{name}', 'B': 'anh(남자 주인공)'}
+            d['scene_f'] = ov.get('scene') or d['scene'].replace('그녀', '그')
+            d['b_gender_f'] = 'male'
+        out = json.dumps(d, ensure_ascii=False, indent=1) + '\n'
+        if out != open(f, encoding='utf-8').read():
+            open(f, 'w', encoding='utf-8').write(out); n += 1
+    print('바뀐 편', n)
+
+
+if __name__ == '__main__':
+    main()

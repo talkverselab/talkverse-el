@@ -51,7 +51,9 @@
      "phòng",
      "퐁"
     ]
-   ]
+   ],
+   "tl_f": "Chị nhận phòng ạ?",
+   "rd_f": "찌 년 퐁 아?"
   },
   {
    "num": 2,
@@ -223,7 +225,9 @@
      "trăng mật",
      "짱 멋"
     ]
-   ]
+   ],
+   "tl_f": "Chết, em xếp nhầm chị vào phòng trăng mật!",
+   "rd_f": "쩻, 엠 쎕 념 찌 바오 퐁 짱 멋!"
   },
   {
    "num": 8,
@@ -258,5 +262,6 @@
    ]
   }
  ],
- "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_home_s3_north_gemini.md)"
+ "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_home_s3_north_gemini.md)",
+ "b_gender": "male"
 }

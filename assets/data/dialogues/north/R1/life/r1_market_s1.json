@@ -250,6 +250,26 @@
      "gái",
      "가이"
     ]
+   ],
+   "tl_f": "Vâng… cháu chỉ có ba mươi nghìn, mua tặng bạn trai ạ.",
+   "rd_f": "벙… 짜우 찌 꼬 바 므어이 응인, 무어 땅 반 짜이 아.",
+   "ko_f": "저… 3만 동밖에 없어요, 남자친구 선물하려고요.",
+   "lemmas_f": [
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "mươi nghìn",
+     "mươi nghìn",
+     "므어이 응인"
+    ],
+    [
+     "tặng",
+     "tặng",
+     "땅"
+    ]
    ]
   },
   {
@@ -279,5 +299,6 @@
   }
  ],
  "review": "2026-11-03 남부판에서 북부식으로 옮김(같은 내용·같은 장면 컷). Gemini 북부 검수 반영(data/review/dialogues/r1_market_s1_north_gemini.md)",
- "twist_type": "reveal"
+ "twist_type": "reveal",
+ "b_gender": "female"
 }

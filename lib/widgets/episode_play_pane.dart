@@ -48,6 +48,7 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
     super.initState();
     AppPrefs.showRead.addListener(_rebuild);
     AppPrefs.learnerName.addListener(_rebuild);
+    AppPrefs.learnerGender.addListener(_rebuild);
     WidgetsBinding.instance.addPostFrameCallback((_) async {
       if (!mounted) return;
       // 대사에 {name} 자리가 있는데 이름이 없으면 먼저 묻는다(앱 켠 뒤 한 번, 2026-11-04)
@@ -61,6 +62,7 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
     _session++;
     AppPrefs.showRead.removeListener(_rebuild);
     AppPrefs.learnerName.removeListener(_rebuild);
+    AppPrefs.learnerGender.removeListener(_rebuild);
     SpeechService.instance.stop();
     super.dispose();
   }
@@ -69,7 +71,7 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
     if (mounted) setState(() {});
   }
 
-  Gender _gender(DialogueLine l) => l.isA ? Gender.male : Gender.female;
+  Gender _gender(DialogueLine l) => l.maleVoice ? Gender.male : Gender.female;
 
   Future<void> _play() async {
     final my = ++_session;
