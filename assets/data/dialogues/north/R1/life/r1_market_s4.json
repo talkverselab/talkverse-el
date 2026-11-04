@@ -119,8 +119,8 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Thử đi, một miếng là mê ngay luôn!",
-   "rd": "트 디, 못 미엥 라 메 응아이 루온!",
+   "tl": "Thử đi, một miếng là mê ngay!",
+   "rd": "트 디, 못 미엥 라 메 응아이!",
    "ko": "먹어 봐, 한 입이면 바로 빠져!",
    "note": "ghiền = 중독되다(남부)",
    "tags": [],
@@ -205,8 +205,8 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Ơ… thế cháu ăn hết ở đây luôn à?",
-   "rd": "어… 테 짜우 안 헷 어 더이 루온 아?",
+   "tl": "Dạ… thế cháu ăn hết ở đây luôn ạ?",
+   "rd": "자… 테 짜우 안 헷 어 더이 루온 아?",
    "ko": "어… 그럼 여기서 다 먹어야 해요?",
    "note": "",
    "tags": [],
@@ -234,7 +234,7 @@
    "speaker": "B",
    "tl": "Ừ! Cô lấy ghế cho cháu. Nhìn mà thèm quá!",
    "rd": "으! 꼬 러이 게 쪼 짜우. 닌 마 템 꽈!",
-   "ko": "응! 의자 갖다 줄게. 보고만 있어도 침 넘어가네!",
+   "ko": "응! 의자 갖다 줄게. 네가 먹는 거 보니까 나도 군침 도네!",
    "note": "다정한 끝",
    "tags": [],
    "twist": false,
@@ -262,6 +262,6 @@
    ]
   }
  ],
- "review": "2026-11-04 남부판(Grok 반영본)에서 북부식으로 옮김. Gemini 남부·북부 검수 대기",
+ "review": "2026-11-04 남부판(Grok 반영본)에서 북부식으로 옮김. Gemini 남부·북부 검수 대기 · 남부 Gemini 반영분 옮김 · Gemini 북부 검수 반영(data/review/dialogues/r1_market_s4_north_gemini.md)",
  "b_gender": "female"
 }

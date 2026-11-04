@@ -184,9 +184,9 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Ơ… bạn rủ mình đi ăn à? Tim đập quá này!",
-   "rd": "어… 반 주 민 디 안 아? 띰 덥 꽈 나이!",
-   "ko": "어… 저한테 밥 먹자고 한 거예요? 심장이 막 뛰네요!",
+   "tl": "Ơ… bạn rủ mình đi ăn à? Tim mình đập thình thịch này!",
+   "rd": "어… 반 주 민 디 안 아? 띰 민 덥 틴 틱 나이!",
+   "ko": "어… 저한테 밥 먹자고 한 거예요? 심장이 콩닥콩닥해요!",
    "note": "rủ = 권하다·꼬시다 · tim đập = 심장이 뛰다 — 심쿵",
    "tags": [],
    "twist": true,
@@ -205,6 +205,11 @@
      "đập",
      "đập",
      "덥"
+    ],
+    [
+     "thình thịch",
+     "thình thịch",
+     "틴 틱"
     ]
    ]
   },
@@ -240,7 +245,7 @@
    "speaker": "B",
    "tl": "Muộn rồi. Mình đồng ý rồi đấy!",
    "rd": "무온 조이. 민 동 이 조이 더이!",
-   "ko": "늦었어요. 저 벌써 좋다고 했어요!",
+   "ko": "늦었어요. 저 벌써 그러자고 했어요!",
    "note": "trễ = 늦다(남부) — 여성이 주도하는 심쿵",
    "tags": [],
    "twist": false,
@@ -258,6 +263,6 @@
    ]
   }
  ],
- "review": "2026-11-04 남부판(Grok 반영본)에서 북부식으로 옮김. Gemini 남부·북부 검수 대기",
+ "review": "2026-11-04 남부판(Grok 반영본)에서 북부식으로 옮김. Gemini 남부·북부 검수 대기 · 남부 Gemini 반영분 옮김 · Gemini 북부 검수 반영(data/review/dialogues/r1_school_s3_north_gemini.md)",
  "b_gender": "female"
 }

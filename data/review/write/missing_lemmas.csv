@@ -12,6 +12,7 @@ việt,비엣,10,Vâng… nhưng mẹ cháu không biết tiếng Việt.,north
 cảm ơn,깜 언,8,Cảm ơn em. Mưa ở đây lúc nào cũng thế à?,north
 giỏi,저이,8,"Giỏi! Mai bà nấu gấp đôi, gọi cả xóm sang nhé.",north
 tháng,탕,8,Anh lấy gói một tháng nhé anh?,north
+để,데,7,Anh bảo ít ngon ạ? Để em hỏi anh chủ ạ.,north
 nhưng,니응,6,"Được, nhưng tớ uống ít thôi đấy.",north
 đáng,당,6,Zô là trăm phần trăm đấy! Cậu đáng yêu thế.,north
 đôi,도이,6,Thế tặng thêm cái quần với đôi dép luôn!,north
@@ -39,7 +40,7 @@ nghìn,응인,4,Năm mươi nghìn một cân đấy cháu.,north
 ăn cay,안 까이,4,Có ngay! Cháu ăn cay được không?,north
 thơm,텀,4,Sầu riêng đấy cháu. Thơm lắm nhé!,north
 hơi,허이,4,Thơm à? Cháu thấy… hơi lạ lạ.,north
-mê,메,4,"Thử đi, một miếng là mê ngay luôn!",north
+mê,메,4,"Thử đi, một miếng là mê ngay!",north
 gần,건,4,Được chứ. Bạn đứng gần hồ nhé.,north
 toàn,또안,4,Cảm ơn nhé! Ơ… sao toàn ảnh bạn thế?,north
 ngại,응아이,4,Vì mình xinh hơn cái hồ mà. Ngại quá!,north
@@ -56,13 +57,12 @@ giùm,윰,4,"Bạn ơi, chụp hình giùm mình được hông?",south
 lầu,러우,4,"Lầu mười hai nha, em đi thang máy đằng đó.",south
 ăn ốc,안 옥,3,Tối nay đi ăn ốc không?,north
 zô,조,3,"Một, hai, ba, zô!",north
-để,데,3,Anh bảo ít ngon ạ? Để em hỏi anh chủ ạ.,north
 quý,꾸이,3,"Gầy quá! Ăn đi, bà quý cháu mà.",north
 đồ ăn,도 안,3,"Bà cho mẹ xem đồ ăn trong bếp này, mẹ thích lắm!",north
-thành,탄,3,Giời… bát cháu thành núi rồi! Còn gắp nữa à bà?,north
+thành,탄,3,Giời… bát cháu đầy thành núi rồi! Còn gắp nữa à bà?,north
 đỏ,도,3,"Vâng… ơ, sao đỏ hết thế cô?",north
 ăn bún,안 분,3,Bún à? Em còn muốn ăn bún nữa à?,north
-miếng,미엥,3,"Thử đi, một miếng là mê ngay luôn!",north
+miếng,미엥,3,"Thử đi, một miếng là mê ngay!",north
 làm gì,람 지,3,"Giời ơi, khách sạn làm gì cho mang sầu riêng! Cấm luôn!",north
 đẹp trai,뎁 짜이,3,Vì mình đẹp trai hơn cái hồ mà. Ngại quá!,north
 nhất,녓,3,Ảnh đẹp nhất đời anh đấy. Em gửi cho anh nhé?,north
@@ -111,8 +111,9 @@ phía,피어,2,Được thật à? Tớ ngồi im phía sau nhé.,north
 mở miệng,머 미엥,2,"Ừ. Đừng mở miệng nhé, thầy khó lắm.",north
 bảng,방,2,"Giời! Thầy gọi cậu lên bảng, cả lớp cười kìa!",north
 bắc,박,2,Còn người Bắc thì sao?,north
-rủ,주,2,Ơ… bạn rủ mình đi ăn à? Tim đập quá này!,north
-đập,덥,2,Ơ… bạn rủ mình đi ăn à? Tim đập quá này!,north
+rủ,주,2,Ơ… bạn rủ mình đi ăn à? Tim mình đập thình thịch này!,north
+đập,덥,2,Ơ… bạn rủ mình đi ăn à? Tim mình đập thình thịch này!,north
+thình thịch,틴 틱,2,Ơ… bạn rủ mình đi ăn à? Tim mình đập thình thịch này!,north
 đồng ý,동 이,2,Muộn rồi. Mình đồng ý rồi đấy!,north
 cục,꿉,2,Anh lấy thêm cục sạc với gậy tự sướng nhé?,north
 gậy,거이,2,Anh lấy thêm cục sạc với gậy tự sướng nhé?,north
@@ -123,7 +124,7 @@ tờ,떠,2,Vâng… cháu chỉ có tờ năm trăm nghìn.,north
 tiền lẻ,띠엔 레,2,Khoan! Ai có tiền lẻ không? Cứu cháu này với!,north
 tốt bụng,똣 붕,2,Người ở đây tốt bụng mà… chú cũng muốn cho luôn!,north
 máy,마이,2,Xe đạp?! Thật à? Xe đạp làm gì có máy hả cháu!,north
-vòng,봉,2,"Không sao, cháu đi thử một vòng nhé.",north
+vòng,봉,2,"Dạ không sao, để cháu đi thử một vòng nhé.",north
 sắp,쌉,2,Giời ơi! Phanh đi! Sắp đâm vào hàng bánh mì rồi kìa!,north
 đâm,담,2,Giời ơi! Phanh đi! Sắp đâm vào hàng bánh mì rồi kìa!,north
 tứ tung,뜨 뚱,2,"Vâng… cháu vào hàng rồi, bánh mì bay tứ tung luôn!",north
@@ -146,13 +147,14 @@ tất nhiên,떳 니엔,1,Ít ngọt mà em! Ngon thì tất nhiên phải ngon 
 loại,로아이,1,Ờ… loại nào ngon hơn em?,north
 trông đáng,쫑 당,1,Em biết. Nhưng anh khóc trông đáng yêu lắm.,north
 ấy,어이,1,"Vâng, mưa một tí rồi tạnh ngay ấy mà.",north
-trả ô,짜 오,1,Vâng… em… không phải… Mai trả ô ở quán này nhé.,north
+trả ô,짜 오,1,Ơ… em… không phải… Mai trả ô ở quán này nhé.,north
 lăn,란,1,"Cả xóm?! Bà ơi, cháu béo lăn về Hàn mất!",north
 hàn mất,한 멋,1,"Cả xóm?! Bà ơi, cháu béo lăn về Hàn mất!",north
 thế sao,테 싸오,1,"Ơ, thế sao lại có hai mươi người đang dùng ạ?",north
 xếp,쎕,1,"Chết, em xếp nhầm anh vào phòng trăng mật!",north
 đông,동,1,"Vâng! Ơ, sao đông người thế bà?",north
 thức ăn,특 안,1,Ai cũng muốn gắp thức ăn cho cháu đấy.,north
+đầy,더이,1,Giời… bát cháu đầy thành núi rồi! Còn gắp nữa à bà?,north
 năm mươi,남 므어이,1,Năm mươi nghìn một cân đấy cháu.,north
 mươi nghìn,므어이 응인,1,"Vâng… cháu chỉ có ba mươi nghìn, mua tặng bạn gái ạ.",north
 cầm,껌,1,"Giời ơi! Cầm đi, cô bán cho đấy.",north
@@ -167,8 +169,7 @@ sướng,쓰엉,1,Anh lấy thêm cục sạc với gậy tự sướng nhé?,no
 cứ,끄,1,"Anh cứ ""vâng"" mãi, đáng yêu thế! Hết một triệu ạ.",north
 hộ,호,1,Một tuần hay một tháng? Anh nói lại hộ tôi.,north
 trăm nghìn,짬 응인,1,Vâng… cháu chỉ có tờ năm trăm nghìn.,north
-đạp,답,1,Vâng biết ạ! Ở Hàn cháu đạp xe suốt.,north
-suốt,쑤옷,1,Vâng biết ạ! Ở Hàn cháu đạp xe suốt.,north
+đạp,답,1,Vâng biết ạ! Ở Hàn cháu hay đạp xe lắm.,north
 thế chắc,테 짝,1,"Thế chắc của chị rồi. Ơ, có chữ trên cốc này.",north
 xinh đẹp,씬 뎁,1,"""Chị xinh đẹp bàn số năm.""",north
 nhậu ốc,녀우 옥,1,Tối nay đi nhậu ốc hông ông?,south

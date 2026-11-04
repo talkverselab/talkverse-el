@@ -160,7 +160,7 @@
    "speaker": "A",
    "tl": "Ủa, sao em mang hai cây dù lận vậy?",
    "rd": "우어, 싸오 엠 망 하이 꺼이 유 런 버이?",
-   "ko": "어, 왜 우산을 두 개나 들고 있어요?",
+   "ko": "어, 왜 우산을 무려 두 개나 들고 있어요?",
    "note": "lận = ~씩이나(남부) · cây dù = 우산(남부)",
    "tags": [],
    "twist": false,
@@ -283,7 +283,7 @@
    "ko_f": "응… 나… 아니에요… 내일 이 카페에서 우산 돌려줘요."
   }
  ],
- "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_cafe_s4_grok_rewrite2.md) 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_cafe_s4_grok_rewrite2.md) 반영. Gemini 남부 검수 대기 · 북부 검수의 한국어 뜻 손질 함께",
  "b_gender": "female",
  "speakers_f": {
   "A": "{name}",

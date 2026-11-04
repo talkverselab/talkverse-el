@@ -160,7 +160,7 @@
    "speaker": "A",
    "tl": "Ơ, sao em mang những hai cái ô thế?",
    "rd": "어, 싸오 엠 망 니응 하이 까이 오 테?",
-   "ko": "어, 왜 우산을 두 개나 들고 있어요?",
+   "ko": "어, 왜 우산을 무려 두 개나 들고 있어요?",
    "note": "lận = ~씩이나(남부) · cây dù = 우산(남부)",
    "tags": [],
    "twist": false,
@@ -235,9 +235,9 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Vâng… em… không phải… Mai trả ô ở quán này nhé.",
-   "rd": "벙… 엠… 콩 파이… 마이 짜 오 어 꽌 나이 녜.",
-   "ko": "네… 저… 아니에요… 내일 이 카페에서 우산 돌려줘요.",
+   "tl": "Ơ… em… không phải… Mai trả ô ở quán này nhé.",
+   "rd": "어… 엠… 콩 파이… 마이 짜 오 어 꽌 나이 녜.",
+   "ko": "어… 저… 아니에요… 내일 이 카페에서 우산 돌려줘요.",
    "note": "trả = 돌려주다 — 다음 만남 약속",
    "tags": [],
    "twist": false,
@@ -268,7 +268,7 @@
    "ko_f": "응… 나… 아니에요… 내일 이 카페에서 우산 돌려줘요."
   }
  ],
- "review": "2026-11-04 남부판(Grok 반영본)에서 북부식으로 옮김. Gemini 남부·북부 검수 대기",
+ "review": "2026-11-04 남부판(Grok 반영본)에서 북부식으로 옮김. Gemini 남부·북부 검수 대기 · Gemini 북부 검수 반영(data/review/dialogues/r1_cafe_s4_north_gemini.md)",
  "b_gender": "female",
  "speakers_f": {
   "A": "{name}",

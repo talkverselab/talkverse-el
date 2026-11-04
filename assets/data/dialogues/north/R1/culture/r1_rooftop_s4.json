@@ -107,7 +107,7 @@
    "speaker": "A",
    "tl": "Hay thật! Ơ, sao họ chỉ tớ thế nhỉ?",
    "rd": "하이 텃! 어, 싸오 호 찌 떠 테 니?",
-   "ko": "대박! 어, 왜 저 사람들이 날 가리켜?",
+   "ko": "대박! 어, 왜 저 사람들이 날 콕 집어?",
    "note": "chỉ = 가리키다",
    "tags": [],
    "twist": false,
@@ -268,6 +268,6 @@
    ]
   }
  ],
- "review": "2026-11-04 남부판(Grok 반영본)에서 북부식으로 옮김. Gemini 남부·북부 검수 대기",
+ "review": "2026-11-04 남부판(Grok 반영본)에서 북부식으로 옮김. Gemini 남부·북부 검수 대기 · 남부 Gemini 반영분 옮김 · Gemini 북부 검수 확인(data/review/dialogues/r1_rooftop_s4_north_gemini.md, đáng yêu 유지)",
  "b_gender": "female"
 }
