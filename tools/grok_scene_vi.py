@@ -32,6 +32,12 @@ if FEMALE:
     CAST['{name}'] = ('첨부 3 여자 학습자(한국인 20대 여행객 — 검은 단발 보브·앞머리 없음, 민트색 반팔 린넨 셔츠, 베이지 와이드 바지, 흰 운동화, '
                       '갈색 가죽 크로스백 — 다른 색·다른 머리 금지) — 남자 학습자 대신 이 여자 학습자로')
 
+# 연애편 여자판(2026-11-04 사용자 결정 "B 를 남자 캐릭터로") — B = 남자 주인공 시트(첨부 4, hero_m_vi_01_sheet.jpg 사용자 확정)
+HSHEET = os.path.join(os.path.dirname(SHEET), 'hero_m_vi_01_sheet.jpg')
+CAST['anh(남자 주인공)'] = ('첨부 4 남자 주인공(호찌민 20대 중반 — 옆으로 넘긴 살짝 긴 흑발, 구릿빛 피부, 흰 반팔 린넨 셔츠 소매 걷음, 남색 치노 바지, '
+                         '갈색 로퍼, 가죽 손목시계 — 첨부 1 의 남자와 다른 사람)')
+
+
 def who(name):
     if name in CAST: return CAST[name]
     return f'{name}(시트에 없는 조연 — 역할에 맞는 차림의 호찌민 사람, 같은 점토 톤, 실존 인물 닮지 않게)'
@@ -41,18 +47,22 @@ def find(eid):
     fs = glob.glob(os.path.join(ROOT, f'assets/data/dialogues/*/R*/*/{eid}.json'))
     return fs[0] if fs else None
 
+def hero(ep):
+    return FEMALE and 'speakers_f' in ep
+
+
 def prompt(ep, cuts, part):
-    sp = ep['speakers']
+    sp = ep['speakers_f'] if hero(ep) else ep['speakers']
     lines = []
     for n, pair in cuts:
-        ds = ' / '.join(f"{t['speaker']}「{t['tl']}」({t['ko']})" for t in pair)
+        ds = ' / '.join(f"{t['speaker']}「{t.get('tl_f', t['tl']) if FEMALE else t['tl']}」({t.get('ko_f', t['ko']) if FEMALE else t['ko']})" for t in pair)
         lines.append(f'컷{n}: {ds}')
     cast = ', '.join(f'{k} = {who(v)}' for k, v in sp.items())
     return (f"[SC-{ep['id']}{'-F' if FEMALE else ''}-{part}] **이미지 {len(cuts)}장을 생성해 주세요**(글 설명 없이 그림만, 컷마다 한 장씩 따로 {len(cuts)}장). 베트남어 학습 앱 회화의 장면 컷입니다.\n"
-            f"첨부 1 = 주인공 시트(여자·남자), 첨부 2 = 조연 6명 시트{', 첨부 3 = 여자 학습자 시트' if FEMALE else ''} — 이 인물들의 얼굴·눈·머리·옷을 그대로.\n"
+            f"첨부 1 = 주인공 시트(여자·남자), 첨부 2 = 조연 6명 시트{', 첨부 3 = 여자 학습자 시트' if FEMALE else ''}{', 첨부 4 = 남자 주인공 시트' if hero(ep) else ''} — 이 인물들의 얼굴·눈·머리·옷을 그대로.\n"
             f"톤: 부드러운 펠트·점토 인형, 파스텔·크림 배경, 둥근 얼굴, 따뜻한 조명, 호찌민의 실제 동네 느낌. 3:2 가로. "
             f"**그림 안에 글자·말풍선·간판 글씨·로고 없음**(말풍선은 앱이 얹습니다) — 간판·수레·표지판은 무늬만, 어떤 문자·숫자도 쓰지 말 것. 실존 인물·브랜드 금지.\n"
-            f"장면: {ep['scene']}\n등장: {cast}\n"
+            f"장면: {ep.get('scene_f', ep['scene']) if FEMALE else ep['scene']}\n등장: {cast}\n"
             f"각 컷은 아래 두 대사가 오가는 순간의 표정·동작·장소를 한 장으로(대사는 그리지 말고 상황만):\n" + '\n'.join(lines) +
             f"\n지금 바로 이미지 {len(cuts)}장을 생성하세요.")
 
@@ -104,7 +114,7 @@ def do(eid):
           # 그림은 새 대화에서만 안정적으로 나온다(2026-11-03: 긴 대화에서 그림 없이 "완료"만 답함) → 요청마다 프로젝트 첫 화면으로
           c.call('Page.navigate', url='https://grok.com/' + tab.split('?')[0] if tab.startswith('project/') and len(tab) > 20 else 'https://grok.com/project/ea655da2-d58a-4d8b-a1c5-e7890da9d116'); time.sleep(8)
           r = subprocess.run(['/usr/bin/python3', os.path.join(ROOT, 'tools/grok_send.py'), pf, pf.replace('_prompt.md', '_answer.md'),
-                            '--tab', tab, '--wait', '90', '--attach', f'{SHEET},{TONE}' + (f',{FSHEET}' if FEMALE else '')], capture_output=True, text=True)
+                            '--tab', tab, '--wait', '90', '--attach', f'{SHEET},{TONE}' + (f',{FSHEET}' if FEMALE else '') + (f',{HSHEET}' if hero(ep) else '')], capture_output=True, text=True)
           last = (r.stdout.strip().splitlines() or [''])[-1]
         if last.startswith('LIMIT'):
             print('LIMIT', ep['id'], last, flush=True); return False
