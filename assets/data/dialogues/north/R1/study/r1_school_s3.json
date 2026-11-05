@@ -34,8 +34,8 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Bạn ơi, \"chúng mình\" với \"tụi mình\" khác gì?",
-   "rd": "반 어이, \"쭝 민\" 버이 \"뚜이 민\" 칵 지?",
+   "tl": "Bạn ơi, \"chúng mình\" với \"tụi mình\" khác gì nhau?",
+   "rd": "반 어이, \"쭝 민\" 버이 \"뚜이 민\" 칵 지 냐우?",
    "ko": "저기, '쭝민'이랑 '뚜이민'은 뭐가 달라요?",
    "note": "khác gì = 뭐가 다르다",
    "tags": [],
@@ -61,8 +61,8 @@
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Giống nhau đấy. Người Nam hay nói \"tụi mình\".",
-   "rd": "종 냐우 더이. 응어이 남 하이 노이 \"뚜이 민\".",
+   "tl": "Giống nhau đấy. Người miền Nam hay nói \"tụi mình\".",
+   "rd": "종 냐우 더이. 응어이 미엔 남 하이 노이 \"뚜이 민\".",
    "ko": "같은 뜻이에요. 남부 사람들은 '뚜이민'을 자주 써요.",
    "note": "chúng mình = 우리(북부에서 흔함)",
    "tags": [],
@@ -79,6 +79,11 @@
      "응어이"
     ],
     [
+     "miền",
+     "miền",
+     "미엔"
+    ],
+    [
      "nói",
      "nói",
      "노이"
@@ -88,8 +93,8 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Còn người Bắc thì sao?",
-   "rd": "꼰 응어이 박 티 싸오?",
+   "tl": "Còn người miền Bắc thì sao?",
+   "rd": "꼰 응어이 미엔 박 티 싸오?",
    "ko": "그럼 북부 사람들은요?",
    "note": "",
    "tags": [],
@@ -106,6 +111,11 @@
      "응어이"
     ],
     [
+     "miền",
+     "miền",
+     "미엔"
+    ],
+    [
      "Bắc",
      "bắc",
      "박"
@@ -115,13 +125,18 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Bọn mình nói \"chúng mình\", nghe thân hơn nhiều.",
-   "rd": "본 민 노이 \"쭝 민\", 응에 턴 헌 니에우.",
+   "tl": "Chúng mình nói \"chúng mình\", nghe thân hơn nhiều.",
+   "rd": "쭝 민 노이 \"쭝 민\", 응에 턴 헌 니에우.",
    "ko": "우리는 '쭝민'이라고 해요, 훨씬 친근하게 들려요.",
    "note": "tụi mình = 우리(남부, 친근)",
    "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "Chúng",
+     "chúng",
+     "쭝"
+    ],
     [
      "nói",
      "nói",
@@ -216,8 +231,8 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Ờ… mình chỉ tập nói thôi mà!",
-   "rd": "어… 민 찌 떱 노이 토이 마!",
+   "tl": "Ơ, mình chỉ tập nói thôi mà!",
+   "rd": "어, 민 찌 떱 노이 토이 마!",
    "ko": "어… 그냥 말 연습한 건데요!",
    "note": "",
    "tags": [],
@@ -243,9 +258,9 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Muộn rồi. Mình đồng ý rồi đấy!",
-   "rd": "무온 조이. 민 동 이 조이 더이!",
-   "ko": "늦었어요. 저 벌써 그러자고 했어요!",
+   "tl": "Muộn rồi. Mình chốt rồi đấy!",
+   "rd": "무온 조이. 민 쫏 조이 더이!",
+   "ko": "늦었어요. 전 벌써 콜이에요!",
    "note": "trễ = 늦다(남부) — 여성이 주도하는 심쿵",
    "tags": [],
    "twist": false,
@@ -256,13 +271,13 @@
      "무온"
     ],
     [
-     "đồng ý",
-     "đồng ý",
-     "동 이"
+     "chốt",
+     "chốt",
+     "쫏"
     ]
    ]
   }
  ],
- "review": "2026-11-04 남부판(Grok 반영본)에서 북부식으로 옮김. Gemini 남부·북부 검수 대기 · 남부 Gemini 반영분 옮김 · Gemini 북부 검수 반영(data/review/dialogues/r1_school_s3_north_gemini.md)",
+ "review": "2026-11-04 남부판(Grok 반영본)에서 북부식으로 옮김. Gemini 남부·북부 검수 대기 · 남부 Gemini 반영분 옮김 · Gemini 북부 검수 반영(data/review/dialogues/r1_school_s3_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "b_gender": "female"
 }

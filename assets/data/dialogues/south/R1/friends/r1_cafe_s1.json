@@ -26,9 +26,7 @@
   "nha",
   "dạ",
   "hả",
-  "vậy",
-  "được rồi",
-  "không phải"
+  "vậy"
  ],
  "turns": [
   {
@@ -129,8 +127,8 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Ờ… ít ngon nha em.",
-   "rd": "어… 잇 응온 냐 엠.",
+   "tl": "Ừm… ít ngon nha em.",
+   "rd": "음… 잇 응온 냐 엠.",
    "ko": "음… 덜 맛있게 해 줘요.",
    "note": "반전 시작: ngọt(달다)을 ngon(맛있다)으로 잘못 말함 — 받침 하나 차이",
    "tags": [
@@ -138,6 +136,11 @@
    ],
    "twist": true,
    "lemmas": [
+    [
+     "Ừm",
+     "ừm",
+     "음"
+    ],
     [
      "ít",
      "ít",
@@ -216,8 +219,8 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Anh chủ nói: \"Quán em hông bán cà phê dở!\"",
-   "rd": "안 쭈 노이: \"꽌 엠 홍 반 까 페 여!\"",
+   "tl": "Anh chủ nói: \"Quán này hông bán cà phê dở!\"",
+   "rd": "안 쭈 노이: \"꽌 나이 홍 반 까 페 여!\"",
    "ko": "사장님이 '우리 가게는 맛없는 커피 안 팔아!'래요.",
    "note": "dở = 맛없다(남부) · hông = 없다·안(남부 không)",
    "tags": [
@@ -261,8 +264,8 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Ít ngọt mà! Ngon thì đương nhiên rồi!",
-   "rd": "잇 응옷 마! 응온 티 드엉 니엔 로이!",
+   "tl": "Ít ngọt mà em! Ngon thì chắc rồi!",
+   "rd": "잇 응옷 마 엠! 응온 티 짝 로이!",
    "ko": "덜 달게라고요! 맛있는 건 당연하고요!",
    "note": "mà = ~라니까요(답답한 정정) · đương nhiên = 당연히 — Gemini: Ngon là được rồi 는 무례하게 들릴 수 있어 교체",
    "tags": [
@@ -281,14 +284,14 @@
      "응옷"
     ],
     [
-     "đương nhiên",
-     "đương nhiên",
-     "드엉 니엔"
+     "chắc",
+     "chắc",
+     "짝"
     ]
    ]
   }
  ],
- "review": "2026-11-03 Grok v2(카오스·심쿵, data/review/dialogues/r1_cafe_s1_grok_rewrite2.md) 좋은 줄 반영 + 카오스 보강. Gemini 남부 검수 반영(data/review/dialogues/r1_cafe_s1_gemini.md: 당도 질문·anh chủ·호칭·ly dở·끝줄)",
+ "review": "2026-11-03 Grok v2(카오스·심쿵, data/review/dialogues/r1_cafe_s1_grok_rewrite2.md) 좋은 줄 반영 + 카오스 보강. Gemini 남부 검수 반영(data/review/dialogues/r1_cafe_s1_gemini.md: 당도 질문·anh chủ·호칭·ly dở·끝줄) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "twist_type": "chaos",
  "b_gender": "male"
 }

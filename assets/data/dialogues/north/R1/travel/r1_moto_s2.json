@@ -22,10 +22,10 @@
  "twist_type": "chaos",
  "flags": [],
  "expressions": [
-  "dạ",
-  "nha",
+  "vâng",
+  "nhé",
   "hông",
-  "hoài",
+  "mãi",
   "thôi"
  ],
  "turns": [
@@ -58,8 +58,8 @@
    "tags": [],
    "twist": false,
    "lemmas": [],
-   "tl_f": "Vâng, cho chị một cái sim nhé.",
-   "rd_f": "벙, 쪼 찌 못 까이 씸 녜."
+   "tl_f": "Vâng, cho một cái sim nhé.",
+   "rd_f": "벙, 쪼 못 까이 씸 녜."
   },
   {
    "num": 3,
@@ -104,8 +104,8 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Anh lấy thêm cục sạc với gậy tự sướng nhé?",
-   "rd": "안 러이 템 꿉 싹 버이 거이 뜨 쓰엉 녜?",
+   "tl": "Anh lấy thêm sạc dự phòng với gậy tự sướng nhé?",
+   "rd": "안 러이 템 싹 즈 퐁 버이 거이 뜨 쓰엉 녜?",
    "ko": "충전기랑 셀카봉도 같이 하실래요?",
    "note": "cục sạc = 충전기(남부) · gậy chụp hình = 셀카봉",
    "tags": [],
@@ -122,14 +122,14 @@
      "템"
     ],
     [
-     "cục",
-     "cục",
-     "꿉"
-    ],
-    [
      "sạc",
      "sạc",
      "싹"
+    ],
+    [
+     "dự phòng",
+     "dự phòng",
+     "즈 퐁"
     ],
     [
      "gậy",
@@ -147,8 +147,8 @@
      "쓰엉"
     ]
    ],
-   "tl_f": "Chị lấy thêm cục sạc với gậy tự sướng nhé?",
-   "rd_f": "찌 러이 템 꿉 싹 버이 거이 뜨 쓰엉 녜?"
+   "tl_f": "Chị lấy thêm sạc dự phòng với gậy tự sướng nhé?",
+   "rd_f": "찌 러이 템 싹 즈 퐁 버이 거이 뜨 쓰엉 녜?"
   },
   {
    "num": 6,
@@ -214,9 +214,9 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Một triệu?! Thôi, anh không lấy nữa đâu, chỉ sim thôi!",
-   "rd": "못 찌에우?! 토이, 안 콩 러이 느어 더우, 찌 씸 토이!",
-   "ko": "100만 동이요?! 됐어요, 다른 건 안 살래요, 유심만요!",
+   "tl": "Một triệu?! Thôi, anh chỉ lấy sim thôi!",
+   "rd": "못 찌에우?! 토이, 안 찌 러이 씸 토이!",
+   "ko": "100만 동이요?! 됐어요, 유심만 살게요!",
    "note": "dạ thôi = 아니에요(부드러운 거절) · chỉ cần … thôi = ~만 있으면 돼",
    "tags": [],
    "twist": false,
@@ -227,25 +227,20 @@
      "찌에우"
     ],
     [
-     "lấy",
-     "lấy",
-     "러이"
-    ],
-    [
-     "đâu",
-     "đâu",
-     "더우"
-    ],
-    [
      "chỉ",
      "chỉ",
      "찌"
+    ],
+    [
+     "lấy",
+     "lấy",
+     "러이"
     ]
    ],
-   "tl_f": "Một triệu?! Thôi, chị không lấy nữa đâu, chỉ sim thôi!",
-   "rd_f": "못 찌에우?! 토이, 찌 콩 러이 느어 더우, 찌 씸 토이!"
+   "tl_f": "Một triệu?! Thôi, chỉ lấy sim thôi!",
+   "rd_f": "못 찌에우?! 토이, 찌 러이 씸 토이!"
   }
  ],
- "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_moto_s2_north_gemini.md)",
+ "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_moto_s2_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "b_gender": "male"
 }

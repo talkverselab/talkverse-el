@@ -26,8 +26,7 @@
   "cô ơi",
   "thử",
   "liền",
-  "đâu có",
-  "nè"
+  "đâu có"
  ],
  "turns": [
   {
@@ -82,8 +81,8 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Thơm hả? Con thấy… hơi lạ lạ.",
-   "rd": "텀 하? 꼰 터이… 허이 라 라.",
+   "tl": "Thơm hả cô? Con thấy… hơi lạ lạ.",
+   "rd": "텀 하 꼬? 꼰 터이… 허이 라 라.",
    "ko": "향긋해요? 제 생각엔… 좀 이상한데요.",
    "note": "lạ lạ = 좀 이상한",
    "tags": [],
@@ -146,8 +145,8 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Ngon thiệt! Con mua một trái mang về khách sạn.",
-   "rd": "응온 티엣! 꼰 무어 못 짜이 망 베 칵 산.",
+   "tl": "Ngon thiệt cô! Con mua một trái đem về khách sạn.",
+   "rd": "응온 티엣 꼬! 꼰 무어 못 짜이 뎀 베 칵 산.",
    "ko": "진짜 맛있다! 하나 사서 호텔에 가져갈래요.",
    "note": "",
    "tags": [],
@@ -162,6 +161,11 @@
      "trái",
      "trái",
      "짜이"
+    ],
+    [
+     "đem",
+     "đem",
+     "뎀"
     ],
     [
      "khách sạn",
@@ -237,8 +241,8 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Ừ nè! Cô lấy ghế cho con. Nhìn mà thèm ghê!",
-   "rd": "으 네! 꼬 러이 게 쪼 꼰. 닌 마 템 게!",
+   "tl": "Ừa! Cô lấy ghế cho con. Nhìn mà thèm ghê!",
+   "rd": "으어! 꼬 러이 게 쪼 꼰. 닌 마 템 게!",
    "ko": "응! 의자 갖다 줄게. 네가 먹는 거 보니까 나도 군침 도네!",
    "note": "다정한 끝",
    "tags": [],
@@ -267,6 +271,6 @@
    ]
   }
  ],
- "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_market_s4_grok_rewrite2.md) 반영. Gemini 남부 검수 대기 · Gemini 남부 검수 반영(data/review/dialogues/r1_market_s4_gemini.md) · 북부 검수의 한국어 뜻 손질 함께",
+ "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_market_s4_grok_rewrite2.md) 반영. Gemini 남부 검수 대기 · Gemini 남부 검수 반영(data/review/dialogues/r1_market_s4_gemini.md) · 북부 검수의 한국어 뜻 손질 함께 / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "b_gender": "female"
 }

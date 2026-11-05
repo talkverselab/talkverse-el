@@ -23,12 +23,9 @@
  "twist": 4,
  "flags": [],
  "expressions": [
-  "nha",
-  "dạ",
+  "nhé",
   "hả",
-  "vậy",
-  "được rồi",
-  "không phải"
+  "thế"
  ],
  "turns": [
   {
@@ -61,8 +58,8 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Cho anh một cốc cà phê sữa đá nhé.",
-   "rd": "쪼 안 못 꼽 까 페 스어 다 녜.",
+   "tl": "Cho anh một cốc nâu đá nhé.",
+   "rd": "쪼 안 못 꼽 너우 다 녜.",
    "ko": "아이스 연유커피 한 잔 줘요.",
    "note": "Cho + 나 + 물건 = ~ 주세요. nha = 부드러운 남부 말끝 (북부판)",
    "tags": [
@@ -77,14 +74,9 @@
      "꼽"
     ],
     [
-     "cà phê",
-     "cà phê",
-     "까 페"
-    ],
-    [
-     "sữa",
-     "sữa",
-     "스어"
+     "nâu",
+     "nâu",
+     "너우"
     ],
     [
      "đá",
@@ -92,8 +84,8 @@
      "다"
     ]
    ],
-   "tl_f": "Cho chị một cốc cà phê sữa đá nhé.",
-   "rd_f": "쪼 찌 못 꼽 까 페 스어 다 녜."
+   "tl_f": "Cho chị một cốc nâu đá nhé.",
+   "rd_f": "쪼 찌 못 꼽 너우 다 녜."
   },
   {
    "num": 3,
@@ -134,8 +126,8 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Ờ… ít ngon nhé.",
-   "rd": "어… 잇 응온 녜.",
+   "tl": "Ừm… ít ngon nhé.",
+   "rd": "음… 잇 응온 녜.",
    "ko": "음… 덜 맛있게 해 줘요.",
    "note": "반전 시작: ngọt(달다)을 ngon(맛있다)으로 잘못 말함 — 받침 하나 차이",
    "tags": [
@@ -143,6 +135,11 @@
    ],
    "twist": true,
    "lemmas": [
+    [
+     "Ừm",
+     "ừm",
+     "음"
+    ],
     [
      "ít",
      "ít",
@@ -195,9 +192,9 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Ơ em, sao cả quán nhìn anh thế?",
-   "rd": "어 엠, 싸오 까 꽌 닌 안 테?",
-   "ko": "어, 왜 다들 날 쳐다봐요?",
+   "tl": "Em ơi, sao cả quán nhìn anh thế?",
+   "rd": "엠 어이, 싸오 까 꽌 닌 안 테?",
+   "ko": "저기요, 왜 다들 날 쳐다봐요?",
    "note": "카오스: 사장님이 큰 소리로 되물어 가게 전체가 쳐다봄. cả quán = 가게 전체",
    "tags": [
     "expr:không phải"
@@ -220,14 +217,14 @@
      "닌"
     ]
    ],
-   "tl_f": "Ơ em, sao cả quán nhìn chị thế?",
-   "rd_f": "어 엠, 싸오 까 꽌 닌 찌 테?"
+   "tl_f": "Em ơi, sao cả quán nhìn chị thế?",
+   "rd_f": "엠 어이, 싸오 까 꽌 닌 찌 테?"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Anh chủ bảo quán mình không bán cà phê chán ạ.",
-   "rd": "안 쭈 바오 꽌 민 콩 반 까 페 짠 아.",
+   "tl": "Anh chủ bảo quán mình không bán cà phê dở ạ.",
+   "rd": "안 쭈 바오 꽌 민 콩 반 까 페 저 아.",
    "ko": "사장님이 우리 가게엔 맛없는 커피 없대요.",
    "note": "dở = 맛없다(남부) · hông = 없다·안(남부 không) (북부판)",
    "tags": [
@@ -262,9 +259,9 @@
      "까 페"
     ],
     [
-     "chán",
-     "chán",
-     "짠"
+     "dở",
+     "dở",
+     "저"
     ]
    ]
   },
@@ -303,7 +300,7 @@
    ]
   }
  ],
- "review": "2026-11-03 남부판에서 북부식으로 옮김(같은 내용·같은 장면 컷). Gemini 북부 검수 반영(data/review/dialogues/r1_cafe_s1_north_gemini.md)",
+ "review": "2026-11-03 남부판에서 북부식으로 옮김(같은 내용·같은 장면 컷). Gemini 북부 검수 반영(data/review/dialogues/r1_cafe_s1_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "twist_type": "chaos",
  "b_gender": "male"
 }

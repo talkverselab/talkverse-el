@@ -207,8 +207,8 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Trời ơi! Thắng đi! Sắp đâm tiệm bánh mì rồi kìa!",
-   "rd": "쩌이 어이! 탕 디! 쌉 담 띠엠 반 미 로이 끼어!",
+   "tl": "Trời ơi! Thắng đi! Sắp tông vô tiệm bánh mì rồi kìa!",
+   "rd": "쩌이 어이! 탕 디! 쌉 똥 보 띠엠 반 미 로이 끼어!",
    "ko": "세상에! 브레이크! 반미 가게에 박겠어!",
    "note": "카오스: thắng = 브레이크(남부) · đâm = 들이받다",
    "tags": [],
@@ -220,14 +220,9 @@
      "탕"
     ],
     [
-     "Sắp",
-     "sắp",
-     "쌉"
-    ],
-    [
-     "đâm",
-     "đâm",
-     "담"
+     "Sắp tông",
+     "sắp tông",
+     "쌉 똥"
     ],
     [
      "tiệm",
@@ -271,9 +266,9 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Thôi, để chú chở con đi chơi luôn, dễ thương quá!",
-   "rd": "토이, 데 쭈 쩌 꼰 디 쩌이 루온, 예 트엉 꽈!",
-   "ko": "됐다, 아저씨가 태워 줄 테니 같이 놀러 가자, 귀여워 죽겠네!",
+   "tl": "Thôi, để chú chạy, con ngồi sau ôm bánh mì đi!",
+   "rd": "토이, 데 쭈 짜이, 꼰 응오이 싸우 옴 반 미 디!",
+   "ko": "됐다, 아저씨가 몰 테니 넌 뒤에서 반미나 안고 있어!",
    "note": "chở = 태워 주다 — 외우고 싶은 한 줄",
    "tags": [],
    "twist": false,
@@ -284,23 +279,28 @@
      "데"
     ],
     [
-     "chở",
-     "chở",
-     "쩌"
+     "chạy",
+     "chạy",
+     "짜이"
     ],
     [
-     "chơi",
-     "chơi",
-     "쩌이"
+     "ngồi",
+     "ngồi",
+     "응오이"
     ],
     [
-     "dễ thương",
-     "dễ thương",
-     "예 트엉"
+     "ôm",
+     "ôm",
+     "옴"
+    ],
+    [
+     "bánh mì",
+     "bánh mì",
+     "반 미"
     ]
    ]
   }
  ],
- "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_moto_s5_grok_rewrite2.md) 반영. Gemini 남부 검수 대기 · Gemini 남부 검수 반영(data/review/dialogues/r1_moto_s5_gemini.md)",
+ "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_moto_s5_grok_rewrite2.md) 반영. Gemini 남부 검수 대기 · Gemini 남부 검수 반영(data/review/dialogues/r1_moto_s5_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "b_gender": "male"
 }

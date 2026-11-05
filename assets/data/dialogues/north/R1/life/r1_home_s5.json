@@ -75,8 +75,8 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Vâng! Ơ, sao đông người thế bà?",
-   "rd": "벙! 어, 싸오 동 응어이 테 바?",
+   "tl": "Vâng! Ơ, sao đông người thế hả bà?",
+   "rd": "벙! 어, 싸오 동 응어이 테 하 바?",
    "ko": "네! 어, 왜 이렇게 사람이 많아요?",
    "note": "",
    "tags": [],
@@ -97,8 +97,8 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Con cháu bà về hết đấy. Ngồi xuống này.",
-   "rd": "꼰 짜우 바 베 헷 더이. 응오이 쑤옹 나이.",
+   "tl": "Con cháu bà về hết đấy. Ngồi xuống đây.",
+   "rd": "꼰 짜우 바 베 헷 더이. 응오이 쑤옹 더이.",
    "ko": "할머니 자식 손주들 다 왔어. 앉아.",
    "note": "con cháu = 자손",
    "tags": [],
@@ -108,6 +108,11 @@
      "Ngồi",
      "ngồi",
      "응오이"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
     ]
    ]
   },
@@ -168,9 +173,9 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Giời… bát cháu đầy thành núi rồi! Còn gắp nữa à bà?",
-   "rd": "저이… 밧 짜우 더이 탄 누이 조이! 꼰 갑 느어 아 바?",
-   "ko": "아이고… 제 밥그릇이 산처럼 쌓였어요! 또 올려 주시는 거예요?",
+   "tl": "Giời… bát cháu đầy thành núi rồi! Đủ rồi bà ơi!",
+   "rd": "저이… 밧 짜우 더이 탄 누이 조이! 두 조이 바 어이!",
+   "ko": "아이고… 제 밥그릇이 산처럼 쌓였어요! 이제 됐어요, 할머니!",
    "note": "카오스: còn … nữa = 아직 더",
    "tags": [],
    "twist": true,
@@ -196,14 +201,9 @@
      "누이"
     ],
     [
-     "Còn",
-     "còn",
-     "꼰"
-    ],
-    [
-     "gắp",
-     "gắp",
-     "갑"
+     "Đủ",
+     "đủ",
+     "두"
     ]
    ]
   },
@@ -237,8 +237,8 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Vâng… thế cháu ăn hết núi này luôn nhé bà!",
-   "rd": "벙… 테 짜우 안 헷 누이 나이 루온 녜 바!",
+   "tl": "Vâng… thế cháu ăn hết núi này luôn nhé bà ạ!",
+   "rd": "벙… 테 짜우 안 헷 누이 나이 루온 녜 바 아!",
    "ko": "네… 그럼 이 산 다 먹을게요, 할머니!",
    "note": "",
    "tags": [],
@@ -257,6 +257,6 @@
    ]
   }
  ],
- "review": "2026-11-04 남부판(Grok 반영본)에서 북부식으로 옮김. Gemini 남부·북부 검수 대기 · Gemini 북부 검수 반영(data/review/dialogues/r1_home_s5_north_gemini.md)",
+ "review": "2026-11-04 남부판(Grok 반영본)에서 북부식으로 옮김. Gemini 남부·북부 검수 대기 · Gemini 북부 검수 반영(data/review/dialogues/r1_home_s5_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "b_gender": "female"
 }

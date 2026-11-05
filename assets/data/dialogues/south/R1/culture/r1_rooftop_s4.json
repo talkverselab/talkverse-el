@@ -36,7 +36,7 @@
    "speaker": "B",
    "tl": "Tối nay đi phố đi bộ hông ông?",
    "rd": "또이 나이 디 포 디 보 홍 옹?",
-   "ko": "오늘 밤 걷는 거리 갈래?",
+   "ko": "오늘 밤 보행자 거리 갈래?",
    "note": "phố đi bộ = 걷는 거리(보행자 거리)",
    "tags": [],
    "twist": false,
@@ -85,8 +85,8 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Coi kìa, có người nhảy hip hop nè!",
-   "rd": "꼬이 끼어, 꼬 응어이 냐이 힙 홉 네!",
+   "tl": "Coi kìa, có người nhảy hip hop đó!",
+   "rd": "꼬이 끼어, 꼬 응어이 냐이 힙 홉 도!",
    "ko": "저기 봐, 힙합 추는 사람 있어!",
    "note": "kìa = 저기(가리킴)",
    "tags": [],
@@ -153,9 +153,9 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Tui hả? Tui chỉ biết nhảy… thể dục buổi sáng!",
-   "rd": "뚜이 하? 뚜이 찌 비엣 냐이… 테 육 부오이 쌍!",
-   "ko": "나? 나 아침 체조밖에 못 추는데!",
+   "tl": "Tui hả? Tui chỉ biết tập… thể dục buổi sáng!",
+   "rd": "뚜이 하? 뚜이 찌 비엣 떱… 테 육 부오이 쌍!",
+   "ko": "나? 나 아침 체조밖에 못 하는데!",
    "note": "콜백: 공원 아침 체조(r1_park_s2)",
    "tags": [],
    "twist": false,
@@ -171,9 +171,9 @@
      "비엣"
     ],
     [
-     "nhảy",
-     "nhảy",
-     "냐이"
+     "tập",
+     "tập",
+     "떱"
     ],
     [
      "thể dục",
@@ -231,7 +231,7 @@
    "speaker": "A",
    "tl": "Vậy… mai tui mở lớp thể dục ở đây luôn!",
    "rd": "버이… 마이 뚜이 머 럽 테 육 어 더이 루온!",
-   "ko": "그럼… 내일 여기서 체조 교실 열어야겠다!",
+   "ko": "그럼… 내일 여기서 아예 체조 교실 열어야겠다!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -264,6 +264,6 @@
    ]
   }
  ],
- "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_rooftop_s4_grok_rewrite2.md) 반영. Gemini 남부 검수 대기 · Gemini 남부 검수 반영(data/review/dialogues/r1_rooftop_s4_gemini.md)",
+ "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_rooftop_s4_grok_rewrite2.md) 반영. Gemini 남부 검수 대기 · Gemini 남부 검수 반영(data/review/dialogues/r1_rooftop_s4_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "b_gender": "female"
 }

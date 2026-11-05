@@ -27,7 +27,7 @@
   "hông",
   "nghe nói",
   "kìa",
-  "chung",
+  "cùng",
   "luôn"
  ],
  "turns": [
@@ -36,7 +36,7 @@
    "speaker": "B",
    "tl": "Tối nay đi phố đi bộ không cậu?",
    "rd": "또이 나이 디 포 디 보 콩 꺼우?",
-   "ko": "오늘 밤 걷는 거리 갈래?",
+   "ko": "오늘 밤 보행자 거리 갈래?",
    "note": "phố đi bộ = 걷는 거리(보행자 거리)",
    "tags": [],
    "twist": false,
@@ -83,13 +83,18 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Xem kìa, có người nhảy hip hop này!",
-   "rd": "쎔 끼어, 꼬 응어이 냐이 힙 홉 나이!",
+   "tl": "Nhìn kìa, có người nhảy hip hop này!",
+   "rd": "닌 끼어, 꼬 응어이 냐이 힙 홉 나이!",
    "ko": "저기 봐, 힙합 추는 사람 있어!",
    "note": "kìa = 저기(가리킴)",
    "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "Nhìn",
+     "nhìn",
+     "닌"
+    ],
     [
      "người",
      "người",
@@ -105,13 +110,18 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Hay thật! Ơ, sao họ chỉ tớ thế nhỉ?",
-   "rd": "하이 텃! 어, 싸오 호 찌 떠 테 니?",
+   "tl": "Đỉnh thật! Ơ, sao họ chỉ tớ thế nhỉ?",
+   "rd": "딘 텃! 어, 싸오 호 찌 떠 테 니?",
    "ko": "대박! 어, 왜 저 사람들이 날 콕 집어?",
    "note": "chỉ = 가리키다",
    "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "Đỉnh",
+     "đỉnh",
+     "딘"
+    ],
     [
      "thật",
      "thật",
@@ -154,9 +164,9 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Tớ à? Tớ chỉ biết nhảy… thể dục buổi sáng!",
-   "rd": "떠 아? 떠 찌 비엣 냐이… 테 죽 부오이 쌍!",
-   "ko": "나? 나 아침 체조밖에 못 추는데!",
+   "tl": "Tớ à? Tớ chỉ biết tập… thể dục buổi sáng!",
+   "rd": "떠 아? 떠 찌 비엣 떱… 테 죽 부오이 쌍!",
+   "ko": "나? 나 아침 체조밖에 못 하는데!",
    "note": "콜백: 공원 아침 체조(r1_park_s2)",
    "tags": [],
    "twist": false,
@@ -172,9 +182,9 @@
      "비엣"
     ],
     [
-     "nhảy",
-     "nhảy",
-     "냐이"
+     "tập",
+     "tập",
+     "떱"
     ],
     [
      "thể dục",
@@ -196,9 +206,9 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Giời ơi! Cả phố nhảy theo cậu kìa! Đáng yêu quá!",
-   "rd": "저이 어이! 까 포 냐이 테오 꺼우 끼어! 당 이에우 꽈!",
-   "ko": "헐! 거리 사람들이 다 너 따라 춰! 귀여워 죽겠네!",
+   "tl": "Giời ơi! Cả phố nhảy theo cậu kìa! Buồn cười quá!",
+   "rd": "저이 어이! 까 포 냐이 테오 꺼우 끼어! 부온 끄어이 꽈!",
+   "ko": "헐! 거리 사람들이 다 너 따라 춰! 웃겨 죽겠네!",
    "note": "카오스",
    "tags": [],
    "twist": true,
@@ -219,14 +229,14 @@
      "냐이"
     ],
     [
-     "Đáng",
-     "đáng",
-     "당"
+     "Buồn",
+     "buồn",
+     "부온"
     ],
     [
-     "yêu",
-     "yêu",
-     "이에우"
+     "cười",
+     "cười",
+     "끄어이"
     ]
    ]
   },
@@ -235,7 +245,7 @@
    "speaker": "A",
    "tl": "Thế… mai tớ mở lớp thể dục ở đây luôn!",
    "rd": "테… 마이 떠 머 럽 테 죽 어 더이 루온!",
-   "ko": "그럼… 내일 여기서 체조 교실 열어야겠다!",
+   "ko": "그럼… 내일 여기서 아예 체조 교실 열어야겠다!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -268,6 +278,6 @@
    ]
   }
  ],
- "review": "2026-11-04 남부판(Grok 반영본)에서 북부식으로 옮김. Gemini 남부·북부 검수 대기 · 남부 Gemini 반영분 옮김 · Gemini 북부 검수 확인(data/review/dialogues/r1_rooftop_s4_north_gemini.md, đáng yêu 유지)",
+ "review": "2026-11-04 남부판(Grok 반영본)에서 북부식으로 옮김. Gemini 남부·북부 검수 대기 · 남부 Gemini 반영분 옮김 · Gemini 북부 검수 확인(data/review/dialogues/r1_rooftop_s4_north_gemini.md, đáng yêu 유지) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "b_gender": "female"
 }

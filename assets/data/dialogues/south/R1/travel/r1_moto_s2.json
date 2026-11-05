@@ -58,8 +58,8 @@
    "tags": [],
    "twist": false,
    "lemmas": [],
-   "tl_f": "Dạ, cho chị một cái sim nha.",
-   "rd_f": "야, 쪼 찌 못 까이 씸 냐."
+   "tl_f": "Dạ, cho một cái sim nha.",
+   "rd_f": "야, 쪼 못 까이 씸 냐."
   },
   {
    "num": 3,
@@ -222,8 +222,8 @@
      "껀"
     ]
    ],
-   "tl_f": "Một triệu?! Dạ thôi, chị chỉ cần cái sim thôi!",
-   "rd_f": "못 찌에우?! 야 토이, 찌 찌 껀 까이 씸 토이!"
+   "tl_f": "Một triệu?! Dạ thôi, chỉ cần cái sim thôi!",
+   "rd_f": "못 찌에우?! 야 토이, 찌 껀 까이 씸 토이!"
   }
  ],
  "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_moto_s2_grok_rewrite2.md) 좋은 줄 반영. Gemini 남부 검수 반영(r1_moto_s2_gemini.md: gói·가격 안내 호칭·thôi 완화)",

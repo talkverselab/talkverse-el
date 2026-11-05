@@ -29,7 +29,7 @@
   "nó",
   "chung",
   "đâu rồi",
-  "nha"
+  "nhé"
  ],
  "turns": [
   {
@@ -77,6 +77,25 @@
    "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "đáng",
+     "đáng",
+     "당"
+    ],
+    [
+     "yêu",
+     "yêu",
+     "이에우"
+    ]
+   ],
+   "tl_f": "Không sao đâu ạ. Nó đáng yêu quá.",
+   "rd_f": "콩 싸오 더우 아. 노 당 이에우 꽈.",
+   "lemmas_f": [
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
     [
      "đáng",
      "đáng",
@@ -149,7 +168,9 @@
      "bông",
      "봉"
     ]
-   ]
+   ],
+   "tl_f": "Thế chụp ảnh chung với Bông nhé anh?",
+   "rd_f": "테 쭙 아인 쭝 버이 봉 녜 안?"
   },
   {
    "num": 5,
@@ -172,19 +193,25 @@
      "더우"
     ]
    ],
-   "tl_f": "Ừ! Một, hai, ba… ơ, Bông đâu rồi?",
-   "rd_f": "으! 못, 하이, 바… 어, 봉 더우 조이?"
+   "tl_f": "Được! Một, hai, ba… ơ, Bông đâu rồi?",
+   "rd_f": "드억! 못, 하이, 바… 어, 봉 더우 조이?",
+   "ko_f": "좋아요! 하나, 둘, 셋… 어, 봉 어디 갔지?"
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Giời! Nó dẫn cả đàn chó đến chụp chung luôn!",
-   "rd": "저이! 노 전 까 단 쪼 덴 쭙 쭝 루온!",
+   "tl": "Ối giời! Nó dẫn cả đàn chó đến chụp chung!",
+   "rd": "오이 저이! 노 전 까 단 쪼 덴 쭙 쭝!",
    "ko": "헉! 동네 개들을 다 데려와서 같이 찍어요!",
    "note": "카오스: dẫn = 데려오다 · cả bầy = 무리 전체",
    "tags": [],
    "twist": true,
    "lemmas": [
+    [
+     "Ối",
+     "ối",
+     "오이"
+    ],
     [
      "dẫn",
      "dẫn",
@@ -215,8 +242,8 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Ảnh này toàn chó, người chỉ có hai thôi!",
-   "rd": "아인 나이 또안 쪼, 응어이 찌 꼬 하이 토이!",
+   "tl": "Ảnh này toàn chó, chỉ có hai người thôi!",
+   "rd": "아인 나이 또안 쪼, 찌 꼬 하이 응어이 토이!",
    "ko": "이 사진 온통 개예요, 사람은 둘뿐!",
    "note": "",
    "tags": [],
@@ -238,14 +265,14 @@
      "쪼"
     ],
     [
-     "người",
-     "người",
-     "응어이"
-    ],
-    [
      "chỉ",
      "chỉ",
      "찌"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
     ]
    ]
   },
@@ -285,11 +312,11 @@
      "그이"
     ]
    ],
-   "tl_f": "Ảnh đẹp nhất đời em đấy. Anh gửi cho em nhé?",
-   "rd_f": "아인 뎁 녓 더이 엠 더이. 안 그이 쪼 엠 녜?"
+   "tl_f": "Ảnh đẹp nhất đời em đấy. Anh gửi cho em nhé ạ?",
+   "rd_f": "아인 뎁 녓 더이 엠 더이. 안 그이 쪼 엠 녜 아?"
   }
  ],
- "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_park_s3_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_park_s3_north_gemini.md)",
+ "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_park_s3_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_park_s3_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "b_gender": "female",
  "speakers_f": {
   "A": "{name}",

@@ -25,10 +25,10 @@
  "flags": [],
  "expressions": [
   "còn",
-  "đúng hông",
+  "đúng không",
   "nhưng",
-  "dễ thương",
-  "chung",
+  "đáng yêu",
+  "cùng",
   "nha"
  ],
  "turns": [
@@ -82,8 +82,25 @@
      "응오이"
     ]
    ],
-   "tl_f": "Còn anh. Anh ngồi đi.",
-   "rd_f": "꼰 안. 안 응오이 디."
+   "tl_f": "Vâng, còn ạ. Mời anh ngồi.",
+   "rd_f": "벙, 꼰 아. 머이 안 응오이.",
+   "lemmas_f": [
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "Mời",
+     "mời",
+     "머이"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ]
+   ]
   },
   {
    "num": 3,
@@ -135,8 +152,15 @@
      "비엣"
     ]
    ],
-   "tl_f": "Đúng rồi. Sao anh biết hay thế?",
-   "rd_f": "둥 조이. 싸오 안 비엣 하이 테?"
+   "tl_f": "Vâng ạ. Sao anh biết hay thế?",
+   "rd_f": "벙 아. 싸오 안 비엣 하이 테?",
+   "lemmas_f": [
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ]
+   ]
   },
   {
    "num": 5,
@@ -213,8 +237,8 @@
      "따이"
     ]
    ],
-   "tl_f": "Giời… tại ớt chứ, đâu phải tại em!",
-   "rd_f": "저이… 따이 엇 쯔, 더우 파이 따이 엠!"
+   "tl_f": "Giời… tại ớt đấy ạ, đâu phải tại em!",
+   "rd_f": "저이… 따이 엇 더이 아, 더우 파이 따이 엠!"
   },
   {
    "num": 7,
@@ -258,8 +282,8 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Thế… mai mình đi ăn bánh mì cùng nhé?",
-   "rd": "테… 마이 민 디 안 반 미 꿍 녜?",
+   "tl": "Thế… mai mình đi ăn bánh mì cùng nhau nhé?",
+   "rd": "테… 마이 민 디 안 반 미 꿍 냐우 녜?",
    "ko": "그럼… 내일 같이 반미 먹으러 갈래요?",
    "note": "đi … chung = 같이 가다 — 외우고 싶은 한 줄",
    "tags": [],
@@ -283,7 +307,7 @@
    ]
   }
  ],
- "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_cafe_s3_north_gemini.md)",
+ "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_cafe_s3_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "b_gender": "female",
  "speakers_f": {
   "A": "{name}",

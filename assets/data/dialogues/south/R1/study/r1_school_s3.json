@@ -125,8 +125,8 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Tụi mình nói \"tụi mình\", nghe thân hơn ghê.",
-   "rd": "뚜이 민 노이 \"뚜이 민\", 응에 턴 헌 게.",
+   "tl": "Tụi mình nói \"tụi mình\", nghe thân hơn nhiều.",
+   "rd": "뚜이 민 노이 \"뚜이 민\", 응에 턴 헌 니에우.",
    "ko": "우리는 '뚜이민'이라고 해요, 훨씬 친근하게 들려요.",
    "note": "tụi mình = 우리(남부, 친근)",
    "tags": [],
@@ -146,6 +146,11 @@
      "hơn",
      "hơn",
      "헌"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
     ]
    ]
   },
@@ -211,8 +216,8 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Ờ… mình chỉ tập nói thôi mà!",
-   "rd": "어… 민 찌 떱 노이 토이 마!",
+   "tl": "Ủa, mình chỉ tập nói thôi mà!",
+   "rd": "우어, 민 찌 떱 노이 토이 마!",
    "ko": "어… 그냥 말 연습한 건데요!",
    "note": "",
    "tags": [],
@@ -238,9 +243,9 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Trễ rồi. Mình đồng ý rồi đó!",
-   "rd": "쩨 로이. 민 동 이 로이 도!",
-   "ko": "늦었어요. 저 벌써 그러자고 했어요!",
+   "tl": "Trễ rồi. Mình chốt rồi đó!",
+   "rd": "쩨 로이. 민 쫏 로이 도!",
+   "ko": "늦었어요. 전 벌써 콜이에요!",
    "note": "trễ = 늦다(남부) — 여성이 주도하는 심쿵",
    "tags": [],
    "twist": false,
@@ -251,13 +256,13 @@
      "쩨"
     ],
     [
-     "đồng ý",
-     "đồng ý",
-     "동 이"
+     "chốt",
+     "chốt",
+     "쫏"
     ]
    ]
   }
  ],
- "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_school_s3_grok_rewrite2.md) 반영. Gemini 남부 검수 대기 · Gemini 남부 검수 반영(data/review/dialogues/r1_school_s3_gemini.md) · 북부 검수의 한국어 뜻 손질 함께",
+ "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_school_s3_grok_rewrite2.md) 반영. Gemini 남부 검수 대기 · Gemini 남부 검수 반영(data/review/dialogues/r1_school_s3_gemini.md) · 북부 검수의 한국어 뜻 손질 함께 / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "b_gender": "female"
 }

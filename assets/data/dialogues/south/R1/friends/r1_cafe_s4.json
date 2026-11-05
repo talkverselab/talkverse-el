@@ -34,8 +34,8 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Trời ơi, mưa to dữ vậy!",
-   "rd": "쩌이 어이, 므어 또 유 버이!",
+   "tl": "Trời ơi, mưa lớn dữ vậy!",
+   "rd": "쩌이 어이, 므어 런 유 버이!",
    "ko": "아이고, 비가 엄청 세게 오네!",
    "note": "mưa lớn = 큰비(남부 lớn)",
    "tags": [],
@@ -47,9 +47,14 @@
      "므어"
     ],
     [
-     "to dữ",
-     "to dữ",
-     "또 유"
+     "lớn",
+     "lớn",
+     "런"
+    ],
+    [
+     "dữ",
+     "dữ",
+     "유"
     ]
    ]
   },
@@ -118,8 +123,30 @@
      "룩 나오"
     ]
    ],
-   "tl_f": "Cảm ơn anh. Mưa Sài Gòn lúc nào cũng vậy hả?",
-   "rd_f": "깜 언 안. 므어 싸이 곤 룩 나오 꿍 버이 하?"
+   "tl_f": "Dạ, cảm ơn anh. Mưa Sài Gòn lúc nào cũng vậy hả?",
+   "rd_f": "야, 깜 언 안. 므어 싸이 곤 룩 나오 꿍 버이 하?",
+   "lemmas_f": [
+    [
+     "cảm ơn",
+     "cảm ơn",
+     "깜 언"
+    ],
+    [
+     "Mưa",
+     "mưa",
+     "므어"
+    ],
+    [
+     "Sài Gòn",
+     "sài gòn",
+     "싸이 곤"
+    ],
+    [
+     "lúc nào",
+     "lúc nào",
+     "룩 나오"
+    ]
+   ]
   },
   {
    "num": 4,
@@ -152,19 +179,47 @@
      "리엔"
     ]
    ],
-   "tl_f": "Ừ, mưa chút xíu rồi tạnh liền à.",
-   "rd_f": "으, 므어 쭛 씨우 로이 딴 리엔 아."
+   "tl_f": "Mưa chút xíu rồi tạnh liền à.",
+   "rd_f": "므어 쭛 씨우 로이 딴 리엔 아.",
+   "ko_f": "잠깐 오다가 금방 그쳐요.",
+   "lemmas_f": [
+    [
+     "Mưa",
+     "mưa",
+     "므어"
+    ],
+    [
+     "chút xíu",
+     "chút xíu",
+     "쭛 씨우"
+    ],
+    [
+     "tạnh",
+     "tạnh",
+     "딴"
+    ],
+    [
+     "liền",
+     "liền",
+     "리엔"
+    ]
+   ]
   },
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Ủa, sao em mang hai cây dù lận vậy?",
-   "rd": "우어, 싸오 엠 망 하이 꺼이 유 런 버이?",
+   "tl": "Ủa, sao em đem hai cây dù lận vậy?",
+   "rd": "우어, 싸오 엠 뎀 하이 꺼이 유 런 버이?",
    "ko": "어, 왜 우산을 무려 두 개나 들고 있어요?",
    "note": "lận = ~씩이나(남부) · cây dù = 우산(남부)",
    "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "đem",
+     "đem",
+     "뎀"
+    ],
     [
      "cây",
      "cây",
@@ -181,14 +236,14 @@
      "런"
     ]
    ],
-   "tl_f": "Ủa, sao anh mang hai cây dù lận vậy?",
-   "rd_f": "우어, 싸오 안 망 하이 꺼이 유 런 버이?"
+   "tl_f": "Ủa, sao anh đem hai cây dù lận vậy?",
+   "rd_f": "우어, 싸오 안 뎀 하이 꺼이 유 런 버이?"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Tại… em đợi có người cần thì cho mượn.",
-   "rd": "따이… 엠 더이 꼬 응어이 껀 티 쪼 므언.",
+   "tl": "Tại… lỡ có ai cần thì em cho mượn.",
+   "rd": "따이… 러 꼬 아이 껀 티 엠 쪼 므언.",
    "ko": "그게… 필요한 사람 있으면 빌려주려고요.",
    "note": "cho mượn = 빌려주다",
    "tags": [],
@@ -200,14 +255,9 @@
      "따이"
     ],
     [
-     "đợi",
-     "đợi",
-     "더이"
-    ],
-    [
-     "người",
-     "người",
-     "응어이"
+     "lỡ",
+     "lỡ",
+     "러"
     ],
     [
      "cần",
@@ -220,8 +270,8 @@
      "므언"
     ]
    ],
-   "tl_f": "Tại… anh đợi có người cần thì cho mượn.",
-   "rd_f": "따이… 안 더이 꼬 응어이 껀 티 쪼 므언."
+   "tl_f": "Tại… lỡ có ai cần thì anh cho mượn.",
+   "rd_f": "따이… 러 꼬 아이 껀 티 안 쪼 므언."
   },
   {
    "num": 7,
@@ -245,8 +295,8 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Dạ… em… hông phải… Mai trả dù ở quán này nha.",
-   "rd": "야… 엠… 홍 파이… 마이 짜 유 어 꽌 나이 냐.",
+   "tl": "Dạ… em… hông phải… Mai anh trả dù ở quán này nha.",
+   "rd": "야… 엠… 홍 파이… 마이 안 짜 유 어 꽌 나이 냐.",
    "ko": "네… 저… 아니에요… 내일 이 카페에서 우산 돌려줘요.",
    "note": "trả = 돌려주다 — 다음 만남 약속",
    "tags": [],
@@ -258,9 +308,9 @@
      "파이"
     ],
     [
-     "Mai trả",
-     "mai trả",
-     "마이 짜"
+     "trả",
+     "trả",
+     "짜"
     ],
     [
      "dù",
@@ -278,12 +328,12 @@
      "꽌"
     ]
    ],
-   "tl_f": "Ờ… anh… hông phải… Mai trả dù ở quán này nha.",
-   "rd_f": "어… 안… 홍 파이… 마이 짜 유 어 꽌 나이 냐.",
-   "ko_f": "응… 나… 아니에요… 내일 이 카페에서 우산 돌려줘요."
+   "tl_f": "Ờ… anh… hông phải… Mai em trả dù ở quán này nha.",
+   "rd_f": "어… 안… 홍 파이… 마이 엠 짜 유 어 꽌 나이 냐.",
+   "ko_f": "아… 저… 그게 아니라… 내일 이 카페에서 우산 돌려줘요."
   }
  ],
- "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_cafe_s4_grok_rewrite2.md) 반영. Gemini 남부 검수 대기 · 북부 검수의 한국어 뜻 손질 함께",
+ "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_cafe_s4_grok_rewrite2.md) 반영. Gemini 남부 검수 대기 · 북부 검수의 한국어 뜻 손질 함께 / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "b_gender": "female",
  "speakers_f": {
   "A": "{name}",
