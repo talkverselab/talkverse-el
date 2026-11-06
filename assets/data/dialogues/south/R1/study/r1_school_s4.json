@@ -27,7 +27,7 @@
   "điện thoại",
   "chủ nhà"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_school_s4_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_school_s4_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
@@ -60,8 +60,8 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Dạ cô ơi, con chó ăn mất rồi.",
-   "rd": "야 꼬 어이, 꼰 쪼 안 멋 로이.",
+   "tl": "Dạ cô ơi, chó ăn mất tiêu bài của em rồi.",
+   "rd": "야 꼬 어이, 쪼 안 멋 띠에우 바이 꾸어 엠 로이.",
    "ko": "선생님, 개가 먹었어요.",
    "note": "",
    "tags": [],
@@ -81,14 +81,19 @@
      "mất",
      "mất",
      "멋"
+    ],
+    [
+     "tiêu bài",
+     "tiêu bài",
+     "띠에우 바이"
     ]
    ]
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Em đâu có nuôi chó mà?",
-   "rd": "엠 더우 꼬 누오이 쪼 마?",
+   "tl": "Em đâu có nuôi chó đâu?",
+   "rd": "엠 더우 꼬 누오이 쪼 더우?",
    "ko": "개 안 키우잖아요?",
    "note": "",
    "tags": [],
@@ -108,14 +113,19 @@
      "chó",
      "chó",
      "쪼"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
     ]
    ]
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Dạ chó của chủ nhà cô ơi.",
-   "rd": "야 쪼 꾸어 쭈 냐 꼬 어이.",
+   "tl": "Dạ chó của chủ nhà em đó cô.",
+   "rd": "야 쪼 꾸어 쭈 냐 엠 도 꼬.",
    "ko": "집주인 개요.",
    "note": "",
    "tags": [],
@@ -141,8 +151,8 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Bài tập gửi qua điện thoại mà em!",
-   "rd": "바이 떱 그이 꽈 디엔 토아이 마 엠!",
+   "tl": "Bài tập nộp qua điện thoại mà em!",
+   "rd": "바이 떱 놉 꽈 디엔 토아이 마 엠!",
    "ko": "숙제는 폰으로 내는 건데요!",
    "note": "",
    "tags": [],
@@ -159,9 +169,9 @@
      "떱"
     ],
     [
-     "gửi",
-     "gửi",
-     "그이"
+     "nộp",
+     "nộp",
+     "놉"
     ],
     [
      "điện thoại",
@@ -173,8 +183,8 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Dạ… nó ăn luôn cái điện thoại rồi.",
-   "rd": "야… 노 안 루온 까이 디엔 토아이 로이.",
+   "tl": "Dạ… nó ăn luôn điện thoại của em rồi.",
+   "rd": "야… 노 안 루온 디엔 토아이 꾸어 엠 로이.",
    "ko": "네… 개가 폰도 먹었어요.",
    "note": "",
    "tags": [],
@@ -195,9 +205,9 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Vậy sao em đang cầm điện thoại kìa?",
-   "rd": "버이 싸오 엠 당 껌 디엔 토아이 끼어?",
-   "ko": "그럼 손에 든 그 폰은 뭐예요?",
+   "tl": "Vậy em đang cầm cái gì đó?",
+   "rd": "버이 엠 당 껌 까이 이 도?",
+   "ko": "그럼 손에 든 건 뭐예요?",
    "note": "",
    "tags": [],
    "twist": true,
@@ -208,9 +218,9 @@
      "껌"
     ],
     [
-     "điện thoại",
-     "điện thoại",
-     "디엔 토아이"
+     "gì",
+     "gì",
+     "이"
     ]
    ]
   },

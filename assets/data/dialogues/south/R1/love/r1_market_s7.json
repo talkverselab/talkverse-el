@@ -1,0 +1,349 @@
+{
+ "id": "r1_market_s7",
+ "region": "R1",
+ "variant": "south",
+ "place": "market",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love",
+  "life"
+ ],
+ "title": "꽃다발",
+ "emoji": "💐",
+ "scene": "꽃가게. 학습자가 고백할 꽃을 사는데, 고백 상대가 꽃집 아주머니의 딸이다",
+ "speakers": {
+  "A": "{name}",
+  "B": "cô(꽃 파는 아주머니)"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "bó hoa",
+  "tỏ tình",
+  "đầu hẻm",
+  "nửa giá"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_market_s7_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Cô ơi, bó hoa này bao nhiêu vậy cô?",
+   "rd": "꼬 어이, 보 호아 나이 바오 니에우 버이 꼬?",
+   "ko": "이 꽃다발 얼마예요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bó",
+     "bó",
+     "보"
+    ],
+    [
+     "bao nhiêu",
+     "bao nhiêu",
+     "바오 니에우"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Hai trăm ngàn. Mua cho bạn gái hả con?",
+   "rd": "하이 짬 응안. 무어 쪼 반 가이 하 꼰?",
+   "ko": "20만 동. 여자친구 주려고?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Hai trăm ngàn. Mua cho bạn trai hả con?",
+   "rd_f": "하이 짬 응안. 무어 쪼 반 짜이 하 꼰?",
+   "ko_f": "20만 동. 남자친구 주려고?",
+   "lemmas": [
+    [
+     "trăm",
+     "trăm",
+     "짬"
+    ],
+    [
+     "ngàn",
+     "ngàn",
+     "응안"
+    ],
+    [
+     "gái",
+     "gái",
+     "가이"
+    ]
+   ],
+   "lemmas_f": [
+    [
+     "trăm",
+     "trăm",
+     "짬"
+    ],
+    [
+     "ngàn",
+     "ngàn",
+     "응안"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ chưa phải bạn gái. Con định tỏ tình.",
+   "rd": "야 쯔어 파이 반 가이. 꼰 딘 또 띤.",
+   "ko": "아직 여자친구는 아니에요. 고백하려고요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Dạ chưa phải bạn trai. Con định tỏ tình.",
+   "rd_f": "야 쯔어 파이 반 짜이. 꼰 딘 또 띤.",
+   "ko_f": "아직 남자친구는 아니에요. 고백하려고요.",
+   "lemmas": [
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "gái",
+     "gái",
+     "가이"
+    ],
+    [
+     "Con định",
+     "con định",
+     "꼰 딘"
+    ],
+    [
+     "tỏ tình",
+     "tỏ tình",
+     "또 띤"
+    ]
+   ],
+   "lemmas_f": [
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "Con định",
+     "con định",
+     "꼰 딘"
+    ],
+    [
+     "tỏ tình",
+     "tỏ tình",
+     "또 띤"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Ủa tên gì vậy? Cô biết hết xóm này á.",
+   "rd": "우어 뗀 이 버이? 꼬 비엣 헷 쏨 나이 아.",
+   "ko": "어머, 이름이 뭐야? 이 동네 다 알아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tên",
+     "tên",
+     "뗀"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "xóm",
+     "xóm",
+     "쏨"
+    ],
+    [
+     "á",
+     "á",
+     "아"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Dạ tên Linh, bán cà phê đầu hẻm.",
+   "rd": "야 뗀 린, 반 까 페 더우 헴.",
+   "ko": "링이요, 골목 입구에서 커피 팔아요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Dạ tên Minh, bán cà phê đầu hẻm.",
+   "rd_f": "야 뗀 민, 반 까 페 더우 헴.",
+   "ko_f": "민이요, 골목 입구에서 커피 팔아요.",
+   "lemmas": [
+    [
+     "tên",
+     "tên",
+     "뗀"
+    ],
+    [
+     "bán",
+     "bán",
+     "반"
+    ],
+    [
+     "cà phê",
+     "cà phê",
+     "까 페"
+    ],
+    [
+     "đầu",
+     "đầu",
+     "더우"
+    ],
+    [
+     "hẻm",
+     "hẻm",
+     "헴"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Linh hả? Con gái cô đó! Nó hay nhắc con á!",
+   "rd": "린 하? 꼰 가이 꼬 도! 노 하이 냑 꼰 아!",
+   "ko": "링? 내 딸이야! 걔가 네 얘기 자주 해!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "tl_f": "Minh hả? Con trai cô đó! Nó hay nhắc con á!",
+   "rd_f": "민 하? 꼰 짜이 꼬 도! 노 하이 냑 꼰 아!",
+   "ko_f": "민? 내 아들이야! 걔가 네 얘기 자주 해!",
+   "lemmas": [
+    [
+     "gái",
+     "gái",
+     "가이"
+    ],
+    [
+     "nhắc",
+     "nhắc",
+     "냑"
+    ],
+    [
+     "á",
+     "á",
+     "아"
+    ]
+   ],
+   "lemmas_f": [
+    [
+     "nhắc",
+     "nhắc",
+     "냑"
+    ],
+    [
+     "á",
+     "á",
+     "아"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Dạ?! Vậy… con mua bó lớn hơn nha cô.",
+   "rd": "야?! 버이… 꼰 무어 보 런 헌 냐 꼬.",
+   "ko": "네?! 그럼… 더 큰 걸로 살게요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bó",
+     "bó",
+     "보"
+    ],
+    [
+     "lớn",
+     "lớn",
+     "런"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Khỏi! Cô bớt nửa giá, mai về nhà ăn cơm nha!",
+   "rd": "코이! 꼬 벗 느어 야, 마이 베 냐 안 껌 냐!",
+   "ko": "됐어! 반값에 줄게, 내일 집에 밥 먹으러 와!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Khỏi",
+     "khỏi",
+     "코이"
+    ],
+    [
+     "bớt",
+     "bớt",
+     "벗"
+    ],
+    [
+     "nửa giá",
+     "nửa giá",
+     "느어 야"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "cơm",
+     "cơm",
+     "껌"
+    ]
+   ]
+  }
+ ]
+}

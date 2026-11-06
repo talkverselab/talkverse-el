@@ -27,7 +27,7 @@
   "lộn nhà",
   "nuôi chó"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_chat_s14_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_chat_s14_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
@@ -39,8 +39,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Em ơi, chị tới nhà rồi mà cửa khóa.",
-   "rd_f": "엠 어이, 찌 떠이 냐 로이 마 끄어 코아.",
    "lemmas": [
     [
      "nhà",
@@ -57,7 +55,9 @@
      "khóa",
      "코아"
     ]
-   ]
+   ],
+   "tl_f": "Em ơi, chị tới nhà rồi mà cửa khóa.",
+   "rd_f": "엠 어이, 찌 떠이 냐 로이 마 끄어 코아."
   },
   {
    "num": 2,
@@ -68,35 +68,30 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Dạ chị bấm một hai ba bốn nha.",
-   "rd_f": "야 찌 밤 못 하이 바 본 냐.",
    "lemmas": [
     [
      "bấm",
      "bấm",
      "밤"
     ]
-   ]
+   ],
+   "tl_f": "Dạ chị bấm một hai ba bốn nha.",
+   "rd_f": "야 찌 밤 못 하이 바 본 냐."
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Hông mở gì hết. Mà chó sủa quá trời.",
-   "rd": "홍 머 이 헷. 마 쪼 쑤어 꽈 쩌이.",
+   "tl": "Bấm hông được. Mà chó sủa quá trời.",
+   "rd": "밤 홍 득. 마 쪼 쑤어 꽈 쩌이.",
    "ko": "안 열려요. 근데 개가 엄청 짖어요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "mở",
-     "mở",
-     "머"
-    ],
-    [
-     "gì",
-     "gì",
-     "이"
+     "Bấm",
+     "bấm",
+     "밤"
     ],
     [
      "chó",
@@ -145,21 +140,26 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Có ông chú đi ra nhìn anh kìa.",
-   "rd": "꼬 옹 쭈 디 라 년 안 끼어.",
+   "tl": "Có chú nào đi ra nhìn anh kìa.",
+   "rd": "꼬 쭈 나오 디 라 년 안 끼어.",
    "ko": "아저씨가 나와서 저를 봐요.",
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Có ông chú đi ra nhìn chị kìa.",
-   "rd_f": "꼬 옹 쭈 디 라 년 찌 끼어.",
    "lemmas": [
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
     [
      "nhìn",
      "nhìn",
      "년"
     ]
-   ]
+   ],
+   "tl_f": "Có chú nào đi ra nhìn chị kìa.",
+   "rd_f": "꼬 쭈 나오 디 라 년 찌 끼어."
   },
   {
    "num": 6,
@@ -170,8 +170,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Chị đang đứng số mấy? Nhà em số mười bảy.",
-   "rd_f": "찌 당 등 쏘 머이? 냐 엠 쏘 므어이 바이.",
    "lemmas": [
     [
      "đứng",
@@ -193,7 +191,9 @@
      "số",
      "쏘"
     ]
-   ]
+   ],
+   "tl_f": "Chị đang đứng số mấy? Nhà em số mười bảy.",
+   "rd_f": "찌 당 등 쏘 머이? 냐 엠 쏘 므어이 바이."
   },
   {
    "num": 7,
@@ -204,8 +204,6 @@
    "note": "",
    "tags": [],
    "twist": true,
-   "tl_f": "Số mười một. Trời ơi, chị bấm lộn nhà rồi!",
-   "rd_f": "쏘 므어이 못. 쩌이 어이, 찌 밤 롱 냐 로이!",
    "lemmas": [
     [
      "Số",
@@ -244,7 +242,9 @@
      "nhà",
      "냐"
     ]
-   ]
+   ],
+   "tl_f": "Số mười một. Trời ơi, chị bấm lộn nhà rồi!",
+   "rd_f": "쏘 므어이 못. 쩌이 어이, 찌 밤 롱 냐 로이!"
   },
   {
    "num": 8,

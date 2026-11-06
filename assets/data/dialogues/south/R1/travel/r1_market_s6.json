@@ -23,19 +23,19 @@
  "twist_type": "chaos",
  "flags": [],
  "expressions": [
-  "cỡ",
+  "size",
   "mập",
   "chật",
   "thở"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_market_s6_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_market_s6_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Dạ chị ơi, áo này có cỡ lớn hông?",
-   "rd": "야 찌 어이, 아오 나이 꼬 꺼 런 홍?",
+   "tl": "Dạ chị ơi, áo này có size lớn hông?",
+   "rd": "야 찌 어이, 아오 나이 꼬 싸이 런 홍?",
    "ko": "이 옷 큰 사이즈 있어요?",
    "note": "",
    "tags": [],
@@ -47,11 +47,6 @@
      "아오"
     ],
     [
-     "cỡ",
-     "cỡ",
-     "꺼"
-    ],
-    [
      "lớn",
      "lớn",
      "런"
@@ -61,9 +56,9 @@
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Có nè! Em mặc cỡ nào vậy?",
-   "rd": "꼬 네! 엠 막 꺼 나오 버이?",
-   "ko": "있지! 뭐 입어?",
+   "tl": "Có nè! Em mặc size nào vậy?",
+   "rd": "꼬 네! 엠 막 싸이 나오 버이?",
+   "ko": "있어요! 뭐 입으세요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -72,11 +67,6 @@
      "mặc",
      "mặc",
      "막"
-    ],
-    [
-     "cỡ",
-     "cỡ",
-     "꺼"
     ],
     [
      "nào",
@@ -88,8 +78,8 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Dạ bên Hàn em mặc cỡ M.",
-   "rd": "야 벤 한 엠 막 꺼 엠.",
+   "tl": "Dạ bên Hàn em mặc size M.",
+   "rd": "야 벤 한 엠 막 싸이 엠.",
    "ko": "한국에서는 M 입어요.",
    "note": "",
    "tags": [],
@@ -111,18 +101,18 @@
      "막"
     ],
     [
-     "cỡ",
-     "cỡ",
-     "꺼"
+     "size M",
+     "size m",
+     "싸이 엠"
     ]
    ]
   },
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Ủa thiệt? Bên đây em mặc XXL nha.",
-   "rd": "우어 티엣? 벤 더이 엠 막 엑스엑스엘 냐.",
-   "ko": "진짜? 여기선 XXL이야.",
+   "tl": "Ủa thiệt hả? Bên đây em mặc XXL nha.",
+   "rd": "우어 티엣 하? 벤 더이 엠 막 엑스엑스엘 냐.",
+   "ko": "진짜요? 여기선 XXL 입으셔야 해요.",
    "note": "",
    "tags": [],
    "twist": true,
@@ -152,17 +142,17 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Dạ chị, em hông mập vậy đâu!",
-   "rd": "야 찌, 엠 홍 멉 버이 더우!",
+   "tl": "Dạ, em hông mập dữ vậy đâu!",
+   "rd": "야, 엠 홍 멉 여 버이 더우!",
    "ko": "저 그렇게 안 뚱뚱해요!",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "hông mập",
-     "hông mập",
-     "홍 멉"
+     "mập dữ",
+     "mập dữ",
+     "멉 여"
     ],
     [
      "đâu",
@@ -176,7 +166,7 @@
    "speaker": "B",
    "tl": "Áo bên đây nhỏ lắm, thử đi em!",
    "rd": "아오 벤 더이 뇨 람, 트 디 엠!",
-   "ko": "여기 옷이 작아서 그래, 입어 봐!",
+   "ko": "여기 옷이 작아서 그래요, 입어 보세요!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -240,7 +230,7 @@
    "speaker": "B",
    "tl": "Đẹp mà! Vậy đừng thở nha em!",
    "rd": "뎁 마! 버이 등 터 냐 엠!",
-   "ko": "예쁘잖아! 그럼 숨 쉬지 마!",
+   "ko": "예쁘잖아요! 그럼 숨 쉬지 마세요!",
    "note": "",
    "tags": [],
    "twist": false,

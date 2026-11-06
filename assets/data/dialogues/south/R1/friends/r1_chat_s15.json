@@ -1,0 +1,268 @@
+{
+ "id": "r1_chat_s15",
+ "region": "R1",
+ "variant": "south",
+ "place": "chat",
+ "draft": true,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "0 하나 더",
+ "emoji": "💬",
+ "scene": "채팅. 학습자가 10만 동을 100만 동으로 잘못 보내고, 친구는 벌써 반 전체 전골을 시켰다",
+ "speakers": {
+  "A": "{name}",
+  "B": "ông(베트남 친구)"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "chuyển tiền",
+  "bấm lộn",
+  "đặt lẩu",
+  "cả lớp"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_chat_s15_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Ông ơi, tui chuyển tiền ăn cho ông rồi.",
+   "rd": "옹 어이, 뚜이 쭈옌 띠엔 안 쪼 옹 로이.",
+   "ko": "밥값 보냈어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Bà ơi, tui chuyển tiền ăn cho bà rồi.",
+   "rd_f": "바 어이, 뚜이 쭈옌 띠엔 안 쪼 바 로이.",
+   "lemmas": [
+    [
+     "chuyển",
+     "chuyển",
+     "쭈옌"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Ủa, sao ông chuyển một triệu vậy?",
+   "rd": "우어, 싸오 옹 쭈옌 못 찌에우 버이?",
+   "ko": "어, 왜 100만 동을 보냈어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Ủa, sao bà chuyển một triệu vậy?",
+   "rd_f": "우어, 싸오 바 쭈옌 못 찌에우 버이?",
+   "lemmas": [
+    [
+     "chuyển",
+     "chuyển",
+     "쭈옌"
+    ],
+    [
+     "triệu",
+     "triệu",
+     "찌에우"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Hả? Tui chuyển một trăm ngàn thôi mà.",
+   "rd": "하? 뚜이 쭈옌 못 짬 응안 토이 마.",
+   "ko": "뭐? 10만 동 보냈는데.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chuyển",
+     "chuyển",
+     "쭈옌"
+    ],
+    [
+     "trăm ngàn",
+     "trăm ngàn",
+     "짬 응안"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Một triệu nè, dư một số không kìa.",
+   "rd": "못 찌에우 네, 여 못 쏘 콩 끼어.",
+   "ko": "100만이야, 0이 하나 더 있어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "triệu",
+     "triệu",
+     "찌에우"
+    ],
+    [
+     "dư",
+     "dư",
+     "여"
+    ],
+    [
+     "một số",
+     "một số",
+     "못 쏘"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Trời ơi! Tui bấm lộn rồi! Trả tui đi!",
+   "rd": "쩌이 어이! 뚜이 밤 롱 로이! 짜 뚜이 디!",
+   "ko": "세상에! 잘못 눌렀어! 돌려줘!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bấm lộn",
+     "bấm lộn",
+     "밤 롱"
+    ],
+    [
+     "Trả",
+     "trả",
+     "짜"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Trễ rồi ông. Tui đặt lẩu cho cả lớp rồi.",
+   "rd": "쩨 로이 옹. 뚜이 닷 러우 쪼 까 럽 로이.",
+   "ko": "늦었어. 반 전체 전골 시켰어.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "tl_f": "Trễ rồi bà. Tui đặt lẩu cho cả lớp rồi.",
+   "rd_f": "쩨 로이 바. 뚜이 닷 러우 쪼 까 럽 로이.",
+   "lemmas": [
+    [
+     "Trễ",
+     "trễ",
+     "쩨"
+    ],
+    [
+     "đặt",
+     "đặt",
+     "닷"
+    ],
+    [
+     "lẩu",
+     "lẩu",
+     "러우"
+    ],
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "lớp",
+     "lớp",
+     "럽"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Cái gì? Cả lớp là bao nhiêu người?",
+   "rd": "까이 이? 까 럽 라 바오 니에우 응어이?",
+   "ko": "뭐? 반 전체면 몇 명이야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "gì",
+     "gì",
+     "이"
+    ],
+    [
+     "Cả",
+     "cả",
+     "까"
+    ],
+    [
+     "lớp",
+     "lớp",
+     "럽"
+    ],
+    [
+     "bao nhiêu",
+     "bao nhiêu",
+     "바오 니에우"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ba chục người. Tối nay ông tới ăn nha!",
+   "rd": "바 쭉 응어이. 또이 나이 옹 떠이 안 냐!",
+   "ko": "서른 명. 오늘 밤 와서 먹어!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Ba chục người. Tối nay bà tới ăn nha!",
+   "rd_f": "바 쭉 응어이. 또이 나이 바 떠이 안 냐!",
+   "lemmas": [
+    [
+     "chục",
+     "chục",
+     "쭉"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "Tối",
+     "tối",
+     "또이"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ]
+   ]
+  }
+ ]
+}

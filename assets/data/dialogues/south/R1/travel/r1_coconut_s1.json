@@ -27,7 +27,7 @@
   "chặt",
   "cơm dừa"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_coconut_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_coconut_s1_gemini.md)",
  "b_gender": "male",
  "turns": [
   {
@@ -55,8 +55,8 @@
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Có liền! Con uống tại đây hông?",
-   "rd": "꼬 리엔! 꼰 우옹 따이 더이 홍?",
+   "tl": "Có liền! Con uống đây hông?",
+   "rd": "꼬 리엔! 꼰 우옹 더이 홍?",
    "ko": "바로 줄게! 여기서 마셔?",
    "note": "",
    "tags": [],
@@ -71,11 +71,6 @@
      "uống",
      "uống",
      "우옹"
-    ],
-    [
-     "tại",
-     "tại",
-     "따이"
     ],
     [
      "đây",
@@ -114,17 +109,17 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Hết sạch rồi. Uống thẳng luôn đi con.",
-   "rd": "헷 쌋 로이. 우옹 탕 루온 디 꼰.",
+   "tl": "Hết trơn rồi. Uống thẳng luôn đi con.",
+   "rd": "헷 쩐 로이. 우옹 탕 루온 디 꼰.",
    "ko": "다 떨어졌어. 그냥 마셔.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "sạch",
-     "sạch",
-     "쌋"
+     "trơn",
+     "trơn",
+     "쩐"
     ],
     [
      "Uống",
@@ -168,8 +163,8 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Để chú chặt miệng rộng hơn cho dễ uống.",
-   "rd": "데 쭈 짯 미엥 롱 헌 쪼 예 우옹.",
+   "tl": "Để chú chặt bự ra cho dễ uống.",
+   "rd": "데 쭈 짯 브 라 쪼 예 우옹.",
    "ko": "입구를 더 넓게 잘라 줄게.",
    "note": "",
    "tags": [],
@@ -186,19 +181,9 @@
      "짯"
     ],
     [
-     "miệng",
-     "miệng",
-     "미엥"
-    ],
-    [
-     "rộng",
-     "rộng",
-     "롱"
-    ],
-    [
-     "hơn",
-     "hơn",
-     "헌"
+     "bự",
+     "bự",
+     "브"
     ],
     [
      "dễ",

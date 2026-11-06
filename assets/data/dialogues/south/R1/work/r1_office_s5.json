@@ -27,7 +27,7 @@
   "phần mềm",
   "được nhận"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_office_s5_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_office_s5_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
