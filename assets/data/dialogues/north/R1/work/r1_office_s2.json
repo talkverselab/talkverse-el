@@ -228,7 +228,7 @@
    "speaker": "B",
    "tl": "Nhân viên thích em đấy! Chị cũng thấy em dễ thương mà.",
    "rd": "년 비엔 틱 엠 더이! 찌 꿍 터이 엠 제 트엉 마.",
-   "ko": "직원이 너 좋아하는 거네! 언니도 너 귀엽다고 생각해.",
+   "ko": "직원이 너 좋아하는 거네! 누나도 너 귀엽다고 생각해.",
    "note": "nhân viên = 직원 · dễ thương = 귀엽다 — 심쿵",
    "tags": [],
    "twist": false,
@@ -253,14 +253,15 @@
      "dễ thương",
      "제 트엉"
     ]
-   ]
+   ],
+   "ko_f": "직원이 너 좋아하는 거네! 언니도 너 귀엽다고 생각해."
   },
   {
    "num": 8,
    "speaker": "A",
    "tl": "Giời ơi, chị đừng uống cốc đấy nhé! Em ngại quá.",
    "rd": "저이 어이, 찌 등 우옹 꼽 더이 녜! 엠 응아이 꽈.",
-   "ko": "아이고 언니, 그거 마시지 마세요! 너무 부끄러워요.",
+   "ko": "아이고 누나, 그거 마시지 마세요! 너무 부끄러워요.",
    "note": "외우고 싶은 한 줄",
    "tags": [],
    "twist": false,
@@ -285,7 +286,8 @@
      "ngại",
      "응아이"
     ]
-   ]
+   ],
+   "ko_f": "아이고 언니, 그거 마시지 마세요! 너무 부끄러워요."
   }
  ],
  "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_office_s2_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_office_s2_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",

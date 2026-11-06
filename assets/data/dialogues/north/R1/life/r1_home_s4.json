@@ -24,7 +24,6 @@
  "flags": [],
  "expressions": [
   "mẹ",
-  "và",
   "trong",
   "không sao",
   "luôn"
@@ -87,8 +86,8 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Vâng… nhưng mẹ cháu không biết tiếng Việt.",
-   "rd": "벙… 니응 메 짜우 콩 비엣 띠엥 비엣.",
+   "tl": "Vâng… nhưng mẹ cháu không biết tiếng Việt ạ.",
+   "rd": "벙… 니응 메 짜우 콩 비엣 띠엥 비엣 아.",
    "ko": "근데 엄마는 베트남어 몰라요.",
    "note": "",
    "tags": [],
@@ -124,8 +123,8 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Không sao! Bà và mẹ cháu ra hiệu bằng tay.",
-   "rd": "콩 싸오! 바 바 메 짜우 자 히에우 방 따이.",
+   "tl": "Không sao! Bà với mẹ cháu ra hiệu bằng tay.",
+   "rd": "콩 싸오! 바 버이 메 짜우 자 히에우 방 따이.",
    "ko": "괜찮아! 할머니랑 엄마는 손짓으로 하면 돼.",
    "note": "và = ~와/그리고 · bằng tay = 손으로",
    "tags": [],

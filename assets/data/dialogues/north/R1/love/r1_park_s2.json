@@ -25,7 +25,6 @@
  "expressions": [
   "hông",
   "làm",
-  "nó",
   "sẽ"
  ],
  "turns": [
@@ -119,8 +118,8 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Giỏi quá! Mọi người ơi, làm theo nó này!",
-   "rd": "저이 꽈! 모이 응어이 어이, 람 테오 노 나이!",
+   "tl": "Giỏi quá! Mọi người ơi, làm theo cháu này!",
+   "rd": "저이 꽈! 모이 응어이 어이, 람 테오 짜우 나이!",
    "ko": "잘한다! 여러분, 얘 따라 해요!",
    "note": "카오스 시작: nó = 얘(친근하게 가리킴)",
    "tags": [],
@@ -210,8 +209,8 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Giời… thế mai cháu sẽ đến sớm nhé bà.",
-   "rd": "저이… 테 마이 짜우 쎄 덴 썸 녜 바.",
+   "tl": "Giời ơi… thế mai cháu sẽ đến sớm bà nhé.",
+   "rd": "저이 어이… 테 마이 짜우 쎄 덴 썸 바 녜.",
    "ko": "아이고… 그럼 내일 일찍 올게요 할머니.",
    "note": "sẽ = ~할 것이다 — 다정한 끝",
    "tags": [],

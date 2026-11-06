@@ -50,39 +50,34 @@
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Có ngay! Cháu ăn cay được không?",
-   "rd": "꼬 응아이! 짜우 안 까이 드억 콩?",
+   "tl": "Có ngay! Cháu có ăn được cay không?",
+   "rd": "꼬 응아이! 짜우 꼬 안 드억 까이 콩?",
    "ko": "금방 돼! 매운 거 먹을 수 있어?",
    "note": "có liền = 바로 나와요(남부)",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "ăn cay",
-     "ăn cay",
-     "안 까이"
+     "ăn",
+     "ăn",
+     "안"
     ]
    ]
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Vâng, cháu ăn cay giỏi lắm cô ạ.",
-   "rd": "벙, 짜우 안 까이 저이 람 꼬 아.",
+   "tl": "Vâng, cháu ăn được cay lắm cô ạ.",
+   "rd": "벙, 짜우 안 드억 까이 람 꼬 아.",
    "ko": "네, 저 매운 거 잘 먹어요.",
    "note": "giỏi = 잘하다",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "ăn cay",
-     "ăn cay",
-     "안 까이"
-    ],
-    [
-     "giỏi",
-     "giỏi",
-     "저이"
+     "ăn",
+     "ăn",
+     "안"
     ]
    ]
   },

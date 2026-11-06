@@ -148,13 +148,18 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Khoan! Ai có tiền lẻ không? Trả hộ cháu này với!",
-   "rd": "코안! 아이 꼬 띠엔 레 콩? 짜 호 짜우 나이 버이!",
+   "tl": "Từ từ đã! Ai có tiền lẻ không? Trả hộ cháu này!",
+   "rd": "뜨 뜨 다! 아이 꼬 띠엔 레 콩? 짜 호 짜우 나이!",
    "ko": "잠깐! 잔돈 있는 분? 이 애 것 좀 내 주세요!",
    "note": "카오스 시작: tiền lẻ = 잔돈 · ai = 누구",
    "tags": [],
    "twist": true,
    "lemmas": [
+    [
+     "Từ từ",
+     "từ từ",
+     "뜨 뜨"
+    ],
     [
      "tiền lẻ",
      "tiền lẻ",

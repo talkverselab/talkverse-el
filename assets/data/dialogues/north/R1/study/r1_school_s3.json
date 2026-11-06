@@ -125,18 +125,13 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Chúng mình nói \"chúng mình\", nghe thân hơn nhiều.",
-   "rd": "쭝 민 노이 \"쭝 민\", 응에 턴 헌 니에우.",
+   "tl": "Bọn mình nói \"chúng mình\", nghe thân hơn nhiều.",
+   "rd": "본 민 노이 \"쭝 민\", 응에 턴 헌 니에우.",
    "ko": "우리는 '쭝민'이라고 해요, 훨씬 친근하게 들려요.",
    "note": "tụi mình = 우리(남부, 친근)",
    "tags": [],
    "twist": false,
    "lemmas": [
-    [
-     "Chúng",
-     "chúng",
-     "쭝"
-    ],
     [
      "nói",
      "nói",

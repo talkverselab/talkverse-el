@@ -56,8 +56,8 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Được, nhưng tớ hát dở lắm đấy.",
-   "rd": "드억, 니응 떠 핫 저 람 더이.",
+   "tl": "Được, nhưng tớ hát kém lắm đấy.",
+   "rd": "드억, 니응 떠 핫 깸 람 더이.",
    "ko": "좋아, 근데 나 노래 엄청 못해.",
    "note": "dở = 못하다·별로(남부)",
    "tags": [],
@@ -69,14 +69,14 @@
      "니응"
     ],
     [
-     "hát",
-     "hát",
-     "핫"
+     "tớ hát",
+     "tớ hát",
+     "떠 핫"
     ],
     [
-     "dở",
-     "dở",
-     "저"
+     "kém",
+     "kém",
+     "깸"
     ]
    ]
   },
@@ -137,13 +137,18 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Giời ơi! Sao bọn phòng bên kéo hết sang đây thế?",
-   "rd": "저이 어이! 싸오 본 퐁 벤 깨오 헷 쌍 더이 테?",
-   "ko": "헐! 왜 옆방 애들이 다 이리로 몰려와?",
+   "tl": "Giời ơi! Sao mấy người phòng bên kéo hết sang đây thế?",
+   "rd": "저이 어이! 싸오 머이 응어이 퐁 벤 깨오 헷 쌍 더이 테?",
+   "ko": "헐! 왜 옆방 사람들이 다 이리로 몰려와?",
    "note": "카오스: phòng bên cạnh = 옆방",
    "tags": [],
    "twist": true,
    "lemmas": [
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
     [
      "phòng",
      "phòng",
@@ -233,17 +238,17 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Thế tớ ký tên luôn nhé, rồi hát tiếp!",
-   "rd": "테 떠 끼 뗀 루온 녜, 조이 핫 띠엡!",
+   "tl": "Thế tớ ký luôn nhé, rồi hát tiếp!",
+   "rd": "테 떠 끼 루온 녜, 조이 핫 띠엡!",
    "ko": "그럼 사인하고, 더 부를게!",
    "note": "ký tên = 사인하다 — 외우고 싶은 한 줄",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "ký tên",
-     "ký tên",
-     "끼 뗀"
+     "ký",
+     "ký",
+     "끼"
     ],
     [
      "hát",

@@ -145,9 +145,9 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Ngon thật cô ạ! Cháu mua một quả mang về khách sạn.",
-   "rd": "응온 텃 꼬 아! 짜우 무어 못 꽈 망 베 칵 산.",
-   "ko": "진짜 맛있다! 하나 사서 호텔에 가져갈래요.",
+   "tl": "Ngon thật cô ạ! Cháu lấy một quả mang về khách sạn.",
+   "rd": "응온 텃 꼬 아! 짜우 러이 못 꽈 망 베 칵 산.",
+   "ko": "진짜 맛있네요! 하나 사서 호텔에 가져갈래요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -156,6 +156,11 @@
      "thật",
      "thật",
      "텃"
+    ],
+    [
+     "lấy",
+     "lấy",
+     "러이"
     ],
     [
      "quả",
@@ -204,8 +209,8 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Dạ… thế cháu ăn hết ở đây luôn ạ?",
-   "rd": "자… 테 짜우 안 헷 어 더이 루온 아?",
+   "tl": "Vâng… thế cháu ăn hết ở đây luôn ạ?",
+   "rd": "벙… 테 짜우 안 헷 어 더이 루온 아?",
    "ko": "어… 그럼 여기서 다 먹어야 해요?",
    "note": "",
    "tags": [],

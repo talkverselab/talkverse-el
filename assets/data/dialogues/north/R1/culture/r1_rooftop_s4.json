@@ -61,8 +61,8 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Đi luôn! Nghe nói chỗ đó vui lắm.",
-   "rd": "디 루온! 응에 노이 쪼 도 부이 람.",
+   "tl": "Đi luôn! Nghe nói chỗ đấy vui lắm.",
+   "rd": "디 루온! 응에 노이 쪼 더이 부이 람.",
    "ko": "가자! 거기 엄청 재밌대.",
    "note": "nghe nói = ~래(들은 말)",
    "tags": [],
@@ -83,8 +83,8 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Nhìn kìa, có người nhảy hip hop này!",
-   "rd": "닌 끼어, 꼬 응어이 냐이 힙 홉 나이!",
+   "tl": "Nhìn kìa, có người nhảy hip hop!",
+   "rd": "닌 끼어, 꼬 응어이 냐이 힙 홉!",
    "ko": "저기 봐, 힙합 추는 사람 있어!",
    "note": "kìa = 저기(가리킴)",
    "tags": [],
@@ -164,8 +164,8 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Tớ à? Tớ chỉ biết tập… thể dục buổi sáng!",
-   "rd": "떠 아? 떠 찌 비엣 떱… 테 죽 부오이 쌍!",
+   "tl": "Tớ à? Tớ chỉ biết tập… thể dục buổi sáng thôi!",
+   "rd": "떠 아? 떠 찌 비엣 떱… 테 죽 부오이 쌍 토이!",
    "ko": "나? 나 아침 체조밖에 못 하는데!",
    "note": "콜백: 공원 아침 체조(r1_park_s2)",
    "tags": [],

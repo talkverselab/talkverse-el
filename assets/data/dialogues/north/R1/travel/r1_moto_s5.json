@@ -213,13 +213,18 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Vâng… cháu đâm vào hàng rồi, bánh mì bay tứ tung!",
-   "rd": "벙… 짜우 담 바오 항 조이, 반 미 바이 뜨 뚱!",
+   "tl": "Ối… cháu đâm vào hàng rồi, bánh mì bay tứ tung!",
+   "rd": "오이… 짜우 담 바오 항 조이, 반 미 바이 뜨 뚱!",
    "ko": "저… 가게에 박았어요, 반미가 사방으로 날아가요!",
    "note": "kế bên = 바로 옆(남부)",
    "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "Ối",
+     "ối",
+     "오이"
+    ],
     [
      "đâm",
      "đâm",
