@@ -1,0 +1,230 @@
+{
+ "id": "r1_airport_s1",
+ "region": "R1",
+ "variant": "south",
+ "place": "airport",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "내 캐리어",
+ "emoji": "🧳",
+ "scene": "공항 수하물. 똑같은 캐리어를 두고 학습자와 아주머니가 다투다 열어 보니 젓갈이 가득하다",
+ "speakers": {
+  "A": "{name}",
+  "B": "cô(공항 아주머니)"
+ },
+ "register": "polite",
+ "twist": 5,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "vali",
+  "giống y chang",
+  "mắm",
+  "chạy lẹ"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_airport_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Dạ cô ơi, cái vali đen này của con nha.",
+   "rd": "야 꼬 어이, 까이 발리 댄 나이 꾸어 꼰 냐.",
+   "ko": "아주머니, 이 검은 캐리어 제 거예요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đen",
+     "đen",
+     "댄"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Đâu có, vali của cô mà con.",
+   "rd": "더우 꼬, 발리 꾸어 꼬 마 꼰.",
+   "ko": "아니야, 내 캐리어야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đâu",
+     "đâu",
+     "더우"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Đen với dây đỏ giống y chang nè cô.",
+   "rd": "댄 버이 여이 도 용 이 짱 네 꼬.",
+   "ko": "검은색에 빨간 끈까지 완전 똑같아요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đen",
+     "đen",
+     "댄"
+    ],
+    [
+     "dây",
+     "dây",
+     "여이"
+    ],
+    [
+     "đỏ",
+     "đỏ",
+     "도"
+    ],
+    [
+     "giống",
+     "giống",
+     "용"
+    ],
+    [
+     "y chang",
+     "y chang",
+     "이 짱"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Mở ra coi đi con, biết liền à.",
+   "rd": "머 라 꼬이 디 꼰, 비엣 리엔 아.",
+   "ko": "열어 봐, 바로 알지.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Mở",
+     "mở",
+     "머"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "liền",
+     "liền",
+     "리엔"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Trời ơi cô, mắm chảy ra hết, ai cũng nhìn nè!",
+   "rd": "쩌이 어이 꼬, 맘 짜이 라 헷, 아이 꿍 년 네!",
+   "ko": "세상에 아주머니, 젓갈이 다 샜어요, 다들 쳐다봐요!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "mắm",
+     "mắm",
+     "맘"
+    ],
+    [
+     "chảy",
+     "chảy",
+     "짜이"
+    ],
+    [
+     "nhìn",
+     "nhìn",
+     "년"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Đúng của cô rồi! Cô mua cho con gái.",
+   "rd": "둥 꾸어 꼬 로이! 꼬 무어 쪼 꼰 가이.",
+   "ko": "맞아 내 거네! 딸 주려고 산 거야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đúng",
+     "đúng",
+     "둥"
+    ],
+    [
+     "gái",
+     "gái",
+     "가이"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Dạ vậy vali của con đâu rồi cô?",
+   "rd": "야 버이 발리 꾸어 꼰 더우 로이 꼬?",
+   "ko": "그럼 제 캐리어는 어디 있어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ông kia kéo đi rồi! Chạy lẹ đi con, cô giữ mắm!",
+   "rd": "옹 끼어 깨오 디 로이! 짜이 레 디 꼰, 꼬 여 맘!",
+   "ko": "저 아저씨가 끌고 갔어! 얼른 뛰어, 젓갈은 내가 볼게!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "kéo",
+     "kéo",
+     "깨오"
+    ],
+    [
+     "Chạy lẹ",
+     "chạy lẹ",
+     "짜이 레"
+    ],
+    [
+     "giữ",
+     "giữ",
+     "여"
+    ],
+    [
+     "mắm",
+     "mắm",
+     "맘"
+    ]
+   ]
+  }
+ ]
+}

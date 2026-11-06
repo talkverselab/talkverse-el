@@ -1,0 +1,293 @@
+{
+ "id": "r1_chat_s7",
+ "region": "R1",
+ "variant": "south",
+ "place": "chat",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love",
+  "travel"
+ ],
+ "title": "창밖을 봐요",
+ "emoji": "💬",
+ "scene": "채팅. 그녀가 아침 안부를 묻더니 학습자가 묵는 숙소 앞까지 와 있다",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(여자 주인공)"
+ },
+ "register": "polite",
+ "twist": 4,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "dậy",
+  "rèm",
+  "rửa mặt",
+  "buồn ngủ"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_chat_s7_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Anh ơi, anh dậy chưa? Em chờ nè.",
+   "rd": "안 어이, 안 여이 쯔어? 엠 쩌 네.",
+   "ko": "일어났어요? 기다리고 있어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "dậy",
+     "dậy",
+     "여이"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "chờ",
+     "chờ",
+     "쩌"
+    ]
+   ],
+   "tl_f": "Em ơi, em dậy chưa? Anh chờ nè.",
+   "rd_f": "엠 어이, 엠 여이 쯔어? 안 쩌 네."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Mới dậy nè em, còn buồn ngủ ghê. Sao vậy?",
+   "rd": "머이 여이 네 엠, 꼰 부온 응우 게. 싸오 버이?",
+   "ko": "방금 일어났어요, 아직 졸려요. 왜요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "dậy",
+     "dậy",
+     "여이"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "buồn",
+     "buồn",
+     "부온"
+    ],
+    [
+     "ngủ",
+     "ngủ",
+     "응우"
+    ]
+   ],
+   "tl_f": "Mới dậy nè anh, còn buồn ngủ ghê. Sao vậy?",
+   "rd_f": "머이 여이 네 안, 꼰 부온 응우 게. 싸오 버이?"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Anh mở rèm nhìn xuống đường đi.",
+   "rd": "안 머 렘 년 쑤옹 드엉 디.",
+   "ko": "커튼 열고 아래 좀 봐요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mở",
+     "mở",
+     "머"
+    ],
+    [
+     "rèm",
+     "rèm",
+     "렘"
+    ],
+    [
+     "nhìn",
+     "nhìn",
+     "년"
+    ],
+    [
+     "xuống đường",
+     "xuống đường",
+     "쑤옹 드엉"
+    ]
+   ],
+   "tl_f": "Em mở rèm nhìn xuống đường đi.",
+   "rd_f": "엠 머 렘 년 쑤옹 드엉 디."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Ủa, em đứng dưới khách sạn hả?",
+   "rd": "우어, 엠 등 으어이 칵 산 하?",
+   "ko": "어, 호텔 아래 서 있어요?",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "đứng",
+     "đứng",
+     "등"
+    ],
+    [
+     "dưới",
+     "dưới",
+     "으어이"
+    ],
+    [
+     "khách sạn",
+     "khách sạn",
+     "칵 산"
+    ]
+   ],
+   "tl_f": "Ủa, anh đứng dưới khách sạn hả?",
+   "rd_f": "우어, 안 등 으어이 칵 산 하?"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Dạ, em mua bánh mì cho anh nè.",
+   "rd": "야, 엠 무어 반 미 쪼 안 네.",
+   "ko": "네, 반미 사 왔어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bánh mì",
+     "bánh mì",
+     "반 미"
+    ]
+   ],
+   "tl_f": "Ừ, anh mua bánh mì cho em nè.",
+   "rd_f": "으, 안 무어 반 미 쪼 엠 네."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Trời ơi, anh chưa rửa mặt, tóc rối ghê luôn!",
+   "rd": "쩌이 어이, 안 쯔어 르어 맛, 똑 로이 게 루온!",
+   "ko": "세상에, 세수도 안 했고 머리도 산발인데!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "rửa",
+     "rửa",
+     "르어"
+    ],
+    [
+     "mặt",
+     "mặt",
+     "맛"
+    ],
+    [
+     "tóc",
+     "tóc",
+     "똑"
+    ],
+    [
+     "rối",
+     "rối",
+     "로이"
+    ]
+   ],
+   "tl_f": "Trời ơi, em chưa rửa mặt, tóc rối ghê luôn!",
+   "rd_f": "쩌이 어이, 엠 쯔어 르어 맛, 똑 로이 게 루온!"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Em thấy rồi, anh mở rèm mà.",
+   "rd": "엠 터이 로이, 안 머 렘 마.",
+   "ko": "봤어요, 커튼 열었잖아요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "mở",
+     "mở",
+     "머"
+    ],
+    [
+     "rèm",
+     "rèm",
+     "렘"
+    ]
+   ],
+   "tl_f": "Anh thấy rồi, em mở rèm mà.",
+   "rd_f": "안 터이 로이, 엠 머 렘 마."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Thôi anh xuống liền, đừng chụp hình anh nha!",
+   "rd": "토이 안 쑤옹 리엔, 등 쭙 힌 안 냐!",
+   "ko": "알았어요, 바로 내려갈게요, 사진 찍지 마요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "liền",
+     "liền",
+     "리엔"
+    ],
+    [
+     "đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "chụp",
+     "chụp",
+     "쭙"
+    ],
+    [
+     "hình",
+     "hình",
+     "힌"
+    ]
+   ],
+   "tl_f": "Thôi em xuống liền, đừng chụp hình em nha!",
+   "rd_f": "토이 엠 쑤옹 리엔, 등 쭙 힌 엠 냐!"
+  }
+ ],
+ "speakers_f": {
+  "A": "{name}",
+  "B": "anh(남자 주인공)"
+ },
+ "scene_f": "채팅. 그가 아침 안부를 묻더니 학습자가 묵는 숙소 앞까지 와 있다",
+ "b_gender_f": "male"
+}

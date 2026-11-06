@@ -1,0 +1,242 @@
+{
+ "id": "r1_wedding_s1",
+ "region": "R1",
+ "variant": "south",
+ "place": "wedding",
+ "draft": true,
+ "purpose": [
+  "friends",
+  "travel"
+ ],
+ "domain": [
+  "friends",
+  "life"
+ ],
+ "title": "축하합니다",
+ "emoji": "💒",
+ "scene": "결혼식. 학습자가 친구 결혼식인 줄 알고 다른 식장에 앉아 축의금까지 낸다. 하객들은 그냥 같이 마시자고 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "chú(결혼식 하객 아저씨)"
+ },
+ "register": "polite",
+ "twist": 4,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "chúc mừng",
+  "chú rể",
+  "đám cưới",
+  "phong bì"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_wedding_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "b_gender": "male",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Dạ chúc mừng! Con là {name}, bạn chú rể.",
+   "rd": "야 쭉 믕! 꼰 라 {name}, 반 쭈 레.",
+   "ko": "축하드려요! 저 {name}, 신랑 친구예요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chúc mừng",
+     "chúc mừng",
+     "쭉 믕"
+    ],
+    [
+     "chú rể",
+     "chú rể",
+     "쭈 레"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Vui quá! Ngồi đây ăn với chú đi con.",
+   "rd": "부이 꽈! 응오이 더이 안 버이 쭈 디 꼰.",
+   "ko": "반갑다! 여기 앉아서 나랑 먹자.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ, Minh đâu rồi chú ơi?",
+   "rd": "야, 민 더우 로이 쭈 어이?",
+   "ko": "네, 민은 어디 있어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Minh đâu",
+     "minh đâu",
+     "민 더우"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Minh nào? Chú rể tên Tuấn mà con.",
+   "rd": "민 나오? 쭈 레 뗀 뚜언 마 꼰.",
+   "ko": "민이 누구야? 신랑은 뚜언인데.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "Chú rể",
+     "chú rể",
+     "쭈 레"
+    ],
+    [
+     "tên",
+     "tên",
+     "뗀"
+    ],
+    [
+     "Tuấn",
+     "tuấn",
+     "뚜언"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ủa, đây hông phải đám cưới bạn con hả chú?",
+   "rd": "우어, 더이 홍 파이 담 끄어이 반 꼰 하 쭈?",
+   "ko": "어, 여기 제 친구 결혼식 아니에요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "đám cưới",
+     "đám cưới",
+     "담 끄어이"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Thôi kệ! Vô đây là người nhà rồi!",
+   "rd": "토이 께! 보 더이 라 응어이 냐 로이!",
+   "ko": "됐어! 들어왔으면 가족이지!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "kệ",
+     "kệ",
+     "께"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "người nhà",
+     "người nhà",
+     "응어이 냐"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Dạ… con đưa phong bì rồi chú ơi.",
+   "rd": "야… 꼰 드어 퐁 비 로이 쭈 어이.",
+   "ko": "네… 축의금도 냈는데요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đưa",
+     "đưa",
+     "드어"
+    ],
+    [
+     "phong bì",
+     "phong bì",
+     "퐁 비"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Vậy uống đi cho đỡ tiếc! Một hai ba dô!",
+   "rd": "버이 우옹 디 쪼 더 띠엑! 못 하이 바 요!",
+   "ko": "그럼 아까우니까 마셔! 하나 둘 셋 건배!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "đỡ",
+     "đỡ",
+     "더"
+    ],
+    [
+     "tiếc",
+     "tiếc",
+     "띠엑"
+    ],
+    [
+     "dô",
+     "dô",
+     "요"
+    ]
+   ]
+  }
+ ]
+}

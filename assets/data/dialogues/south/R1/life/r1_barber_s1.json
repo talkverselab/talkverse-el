@@ -1,0 +1,266 @@
+{
+ "id": "r1_barber_s1",
+ "region": "R1",
+ "variant": "south",
+ "place": "barber",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "life",
+  "travel"
+ ],
+ "title": "조금만요",
+ "emoji": "💇",
+ "scene": "미용실. 조금만 잘라 달라고 했는데 미용사가 양쪽 길이를 맞추다 점점 짧아진다",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(미용사)"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "cắt",
+  "ngắn",
+  "lỡ tay",
+  "cái nón"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_barber_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Dạ anh cắt sao? Em cắt khéo lắm á.",
+   "rd": "야 안 깟 싸오? 엠 깟 캐오 람 아.",
+   "ko": "어떻게 잘라 드릴까요? 저 잘 잘라요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "cắt",
+     "cắt",
+     "깟"
+    ],
+    [
+     "cắt",
+     "cắt",
+     "깟"
+    ],
+    [
+     "khéo",
+     "khéo",
+     "캐오"
+    ],
+    [
+     "á",
+     "á",
+     "아"
+    ]
+   ],
+   "tl_f": "Dạ chị cắt sao? Em cắt khéo lắm á.",
+   "rd_f": "야 찌 깟 싸오? 엠 깟 캐오 람 아."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Ngắn một chút thôi nha em, đừng nhiều.",
+   "rd": "응안 못 쭛 토이 냐 엠, 등 니에우.",
+   "ko": "조금만 짧게요, 많이 말고요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ngắn",
+     "ngắn",
+     "응안"
+    ],
+    [
+     "một chút",
+     "một chút",
+     "못 쭛"
+    ],
+    [
+     "đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Dạ để em lo hết, anh thư giãn đi.",
+   "rd": "야 데 엠 로 헷, 안 트 얀 디.",
+   "ko": "네, 제가 다 할게요. 편히 계세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "thư giãn",
+     "thư giãn",
+     "트 얀"
+    ]
+   ],
+   "tl_f": "Dạ để em lo hết, chị thư giãn đi.",
+   "rd_f": "야 데 엠 로 헷, 찌 트 얀 디."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Ủa, sao đầu anh nhẹ quá vậy em?",
+   "rd": "우어, 싸오 더우 안 네 꽈 버이 엠?",
+   "ko": "어, 머리가 왜 이렇게 가볍죠?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đầu",
+     "đầu",
+     "더우"
+    ],
+    [
+     "nhẹ",
+     "nhẹ",
+     "네"
+    ]
+   ],
+   "tl_f": "Ủa, sao đầu chị nhẹ quá vậy em?",
+   "rd_f": "우어, 싸오 더우 찌 네 꽈 버이 엠?"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Dạ em lỡ tay chút, để em chỉnh cho bằng.",
+   "rd": "야 엠 러 따이 쭛, 데 엠 찐 쪼 방.",
+   "ko": "손이 좀 미끄러졌어요, 맞춰 드릴게요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "lỡ",
+     "lỡ",
+     "러"
+    ],
+    [
+     "chút",
+     "chút",
+     "쭛"
+    ],
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "chỉnh",
+     "chỉnh",
+     "찐"
+    ],
+    [
+     "bằng",
+     "bằng",
+     "방"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Trời ơi! Càng chỉnh càng ngắn luôn hả em?",
+   "rd": "쩌이 어이! 깡 찐 깡 응안 루온 하 엠?",
+   "ko": "세상에! 맞출수록 더 짧아져요?",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Càng chỉnh",
+     "càng chỉnh",
+     "깡 찐"
+    ],
+    [
+     "càng",
+     "càng",
+     "깡"
+    ],
+    [
+     "ngắn",
+     "ngắn",
+     "응안"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Dạ phải cắt cho đều mà anh.",
+   "rd": "야 파이 깟 쪼 데우 마 안.",
+   "ko": "네, 고르게 맞춰야 해서요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "cắt",
+     "cắt",
+     "깟"
+    ],
+    [
+     "đều",
+     "đều",
+     "데우"
+    ]
+   ],
+   "tl_f": "Dạ phải cắt cho đều mà chị.",
+   "rd_f": "야 파이 깟 쪼 데우 마 찌."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Thôi em bán anh cái nón luôn đi.",
+   "rd": "토이 엠 반 안 까이 논 루온 디.",
+   "ko": "됐어요, 모자나 하나 파세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bán",
+     "bán",
+     "반"
+    ],
+    [
+     "nón",
+     "nón",
+     "논"
+    ]
+   ],
+   "tl_f": "Thôi em bán chị cái nón luôn đi.",
+   "rd_f": "토이 엠 반 찌 까이 논 루온 디."
+  }
+ ]
+}
