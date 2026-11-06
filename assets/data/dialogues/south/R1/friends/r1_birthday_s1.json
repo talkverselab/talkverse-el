@@ -1,0 +1,109 @@
+{
+ "id": "r1_birthday_s1",
+ "region": "R1",
+ "variant": "south",
+ "place": "home",
+ "draft": true,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "생일 케이크",
+ "emoji": "🎂",
+ "scene": "생일. 친구들이 깜짝 파티를 해 주는데 케이크에 학습자 이름 대신 김치라고 적혀 있다",
+ "speakers": {
+  "A": "{name}",
+  "B": "bà(현지 친구)"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [],
+ "review": "2026-11-06 초안, Grok 재작성 대기",
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Ông ơi, vô đây coi cái này.",
+   "rd": "· · · · · · ·",
+   "ko": "이리 와서 이것 좀 봐.",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Gì vậy bà? Sao tắt đèn vậy?",
+   "rd": "· · · · · · ·",
+   "ko": "뭐야? 왜 불을 껐어?",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Chúc mừng sinh nhật! Bất ngờ chưa?",
+   "rd": "· · · · · · ·",
+   "ko": "생일 축하해! 놀랐지?",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Trời ơi, mấy bà nhớ hả? Tui cảm động quá.",
+   "rd": "· · · · · · · · · ·",
+   "ko": "세상에, 기억했어? 너무 감동이야.",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Thổi nến đi ông, tụi tui đặt bánh đó.",
+   "rd": "· · · · · · · · ·",
+   "ko": "촛불 불어, 우리가 케이크 주문했어.",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Mà chữ trên bánh là gì vậy?",
+   "rd": "· · · · · · ·",
+   "ko": "근데 케이크에 뭐라고 쓴 거야?",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "\"Chúc mừng sinh nhật Kim Chi\" đó.",
+   "rd": "· · · · · · ·",
+   "ko": "'김치 생일 축하해'야.",
+   "note": "",
+   "tags": [],
+   "twist": true
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Tên tui đâu phải Kim Chi đâu bà!",
+   "rd": "· · · · · · · ·",
+   "ko": "내 이름은 김치가 아니야!",
+   "note": "",
+   "tags": [],
+   "twist": false
+  }
+ ]
+}

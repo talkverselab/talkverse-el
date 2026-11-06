@@ -1,0 +1,240 @@
+{
+ "id": "r1_midautumn_s1",
+ "region": "R1",
+ "variant": "south",
+ "place": "street",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "등불",
+ "emoji": "🏮",
+ "scene": "중추절 골목. 아이들이 학습자에게 등을 들려 노래하게 하는데, 목소리가 너무 커서 동네 엄마가 월병을 주며 조용히 해 달라고 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "bé(골목 아이)"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [],
+ "review": "2026-11-06 초안, Grok 재작성 대기",
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Anh ơi, cầm lồng đèn đi với tụi em!",
+   "rd": "· · · · · · · · ·",
+   "ko": "같이 등 들고 가요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "cầm",
+     "cầm",
+     "·"
+    ],
+    [
+     "lồng",
+     "lồng",
+     "·"
+    ],
+    [
+     "đèn",
+     "đèn",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Ủa, mình đi đâu vậy bé?",
+   "rd": "· · · · · ·",
+   "ko": "어, 어디 가는데?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đâu",
+     "đâu",
+     "·"
+    ],
+    [
+     "bé",
+     "bé",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Đi hết xóm, vừa đi vừa hát nha!",
+   "rd": "· · · · · · · ·",
+   "ko": "동네 한 바퀴요, 노래하면서요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "xóm",
+     "xóm",
+     "·"
+    ],
+    [
+     "vừa",
+     "vừa",
+     "·"
+    ],
+    [
+     "vừa",
+     "vừa",
+     "·"
+    ],
+    [
+     "hát",
+     "hát",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Anh hông biết hát tiếng Việt đâu.",
+   "rd": "· · · · · · ·",
+   "ko": "베트남 노래 못 하는데.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "biết",
+     "biết",
+     "·"
+    ],
+    [
+     "hát",
+     "hát",
+     "·"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "·"
+    ],
+    [
+     "Việt",
+     "việt",
+     "·"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Dễ lắm! Anh cứ hát theo tụi em.",
+   "rd": "· · · · · · · ·",
+   "ko": "쉬워요! 따라 부르면 돼요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Dễ",
+     "dễ",
+     "·"
+    ],
+    [
+     "cứ",
+     "cứ",
+     "·"
+    ],
+    [
+     "hát",
+     "hát",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Ủa, sao tụi em cười anh vậy?",
+   "rd": "· · · · · · ·",
+   "ko": "어, 왜 웃어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "cười",
+     "cười",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Anh hát to nhất xóm luôn đó!",
+   "rd": "· · · · · · ·",
+   "ko": "동네에서 제일 크게 불러요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hát",
+     "hát",
+     "·"
+    ],
+    [
+     "nhất",
+     "nhất",
+     "·"
+    ],
+    [
+     "xóm",
+     "xóm",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Vậy sao má em cho anh bánh trung thu?",
+   "rd": "· · · · · · · · ·",
+   "ko": "그런데 왜 너희 엄마가 월병을 주시지?",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "má",
+     "má",
+     "·"
+    ],
+    [
+     "bánh trung thu",
+     "bánh trung thu",
+     "· · ·"
+    ]
+   ]
+  }
+ ]
+}

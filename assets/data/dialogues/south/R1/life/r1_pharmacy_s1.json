@@ -1,0 +1,245 @@
+{
+ "id": "r1_pharmacy_s1",
+ "region": "R1",
+ "variant": "south",
+ "place": "pharmacy",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "약국",
+ "emoji": "💊",
+ "scene": "약국. 배가 아프다는 학습자가 먹은 것을 하나씩 말하자 약사가 병이 아니라 그냥 배부른 거라고 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(약사)"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [],
+ "review": "2026-11-06 초안, Grok 재작성 대기",
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Em ơi, có thuốc đau bụng hông?",
+   "rd": "· · · · · · ·",
+   "ko": "배 아픈 데 먹는 약 있어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thuốc",
+     "thuốc",
+     "·"
+    ],
+    [
+     "đau",
+     "đau",
+     "·"
+    ],
+    [
+     "bụng",
+     "bụng",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Dạ có. Anh đau từ khi nào?",
+   "rd": "· · · · · · ·",
+   "ko": "네. 언제부터 아팠어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đau",
+     "đau",
+     "·"
+    ],
+    [
+     "từ",
+     "từ",
+     "·"
+    ],
+    [
+     "nào",
+     "nào",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Từ trưa. Bụng anh to lên nữa.",
+   "rd": "· · · · · · ·",
+   "ko": "점심부터요. 배도 커졌어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Từ",
+     "từ",
+     "·"
+    ],
+    [
+     "trưa",
+     "trưa",
+     "·"
+    ],
+    [
+     "Bụng",
+     "bụng",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Dạ trưa nay anh ăn gì?",
+   "rd": "· · · · · ·",
+   "ko": "점심에 뭐 드셨어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "trưa",
+     "trưa",
+     "·"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "·"
+    ],
+    [
+     "gì",
+     "gì",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Anh ăn ba tô bún thôi.",
+   "rd": "· · · · · ·",
+   "ko": "국수 세 그릇만요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ăn",
+     "ăn",
+     "·"
+    ],
+    [
+     "tô bún",
+     "tô bún",
+     "· ·"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ba tô? Rồi còn ăn gì nữa?",
+   "rd": "· · · · · · ·",
+   "ko": "세 그릇요? 또 뭐 드셨어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ba tô",
+     "ba tô",
+     "· ·"
+    ],
+    [
+     "còn",
+     "còn",
+     "·"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "·"
+    ],
+    [
+     "gì",
+     "gì",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Thêm chè với hai ổ bánh mì.",
+   "rd": "· · · · · · ·",
+   "ko": "쩨랑 반미 두 개요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thêm",
+     "thêm",
+     "·"
+    ],
+    [
+     "chè",
+     "chè",
+     "·"
+    ],
+    [
+     "ổ",
+     "ổ",
+     "·"
+    ],
+    [
+     "bánh mì",
+     "bánh mì",
+     "· ·"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Dạ cái này hông phải bệnh, anh no thôi.",
+   "rd": "· · · · · · · · ·",
+   "ko": "이건 병이 아니에요, 배부른 거예요.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "phải",
+     "phải",
+     "·"
+    ],
+    [
+     "bệnh",
+     "bệnh",
+     "·"
+    ]
+   ]
+  }
+ ]
+}

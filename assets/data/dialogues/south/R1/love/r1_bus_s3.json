@@ -1,0 +1,215 @@
+{
+ "id": "r1_bus_s3",
+ "region": "R1",
+ "variant": "south",
+ "place": "bus",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "어깨",
+ "emoji": "🚌",
+ "scene": "시내버스. 졸던 학습자가 옆자리 그녀의 어깨에 기대 잠들었다가 종점에서 깬다. 그녀는 자기 정류장을 일부러 지나쳤다",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(여자 주인공)"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "emotion",
+ "flags": [],
+ "expressions": [],
+ "review": "2026-11-06 초안, Grok 재작성 대기",
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Ủa, tới đâu rồi em? Anh ngủ quên.",
+   "rd": "· · · · · · · ·",
+   "ko": "어, 어디까지 왔어요? 깜빡 잠들었어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đâu",
+     "đâu",
+     "·"
+    ],
+    [
+     "ngủ",
+     "ngủ",
+     "·"
+    ],
+    [
+     "quên",
+     "quên",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Tới bến cuối rồi anh ơi.",
+   "rd": "· · · · · ·",
+   "ko": "종점이에요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bến",
+     "bến",
+     "·"
+    ],
+    [
+     "cuối",
+     "cuối",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Trời ơi! Anh dựa vai em hả?",
+   "rd": "· · · · · · ·",
+   "ko": "세상에! 제가 어깨에 기댔어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "dựa",
+     "dựa",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Dạ, dựa gần một tiếng đó.",
+   "rd": "· · · · · ·",
+   "ko": "네, 거의 한 시간이요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "dựa",
+     "dựa",
+     "·"
+    ],
+    [
+     "gần",
+     "gần",
+     "·"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Xin lỗi em. Sao em hông kêu anh?",
+   "rd": "· · · · · · · ·",
+   "ko": "미안해요. 왜 안 깨웠어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Xin lỗi",
+     "xin lỗi",
+     "· ·"
+    ],
+    [
+     "kêu",
+     "kêu",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Tại anh ngủ ngon quá mà.",
+   "rd": "· · · · · ·",
+   "ko": "너무 잘 자서요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tại",
+     "tại",
+     "·"
+    ],
+    [
+     "ngủ",
+     "ngủ",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Mà em xuống trạm nào vậy?",
+   "rd": "· · · · · ·",
+   "ko": "그런데 어느 정류장에서 내려요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "trạm",
+     "trạm",
+     "·"
+    ],
+    [
+     "nào",
+     "nào",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Em qua trạm nhà em lâu rồi.",
+   "rd": "· · · · · · ·",
+   "ko": "우리 집 정류장은 벌써 지났어요.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "trạm",
+     "trạm",
+     "·"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "·"
+    ],
+    [
+     "lâu",
+     "lâu",
+     "·"
+    ]
+   ]
+  }
+ ]
+}

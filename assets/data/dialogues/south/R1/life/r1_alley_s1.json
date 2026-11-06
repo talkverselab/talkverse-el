@@ -1,0 +1,109 @@
+{
+ "id": "r1_alley_s1",
+ "region": "R1",
+ "variant": "south",
+ "place": "street",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "외상 커피",
+ "emoji": "☕",
+ "scene": "골목 커피 노점. 할머니가 학습자의 출근 시간까지 기억하고, 사흘 치 커피값을 안 낸 것도 말없이 넘겨 왔다",
+ "speakers": {
+  "A": "{name}",
+  "B": "bà(커피 노점 할머니)"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [],
+ "review": "2026-11-06 초안, Grok 재작성 대기",
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Dạ bà ơi, cho con ly cà phê sữa đá.",
+   "rd": "· · · · · · · · · ·",
+   "ko": "할머니, 연유 아이스커피 한 잔 주세요.",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Bữa nay con hông đi làm hả?",
+   "rd": "· · · · · · ·",
+   "ko": "오늘은 일 안 가니?",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ sao bà biết con đi làm?",
+   "rd": "· · · · · · ·",
+   "ko": "제가 일하는 거 어떻게 아세요?",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Ngày nào con cũng ngang đây lúc tám giờ.",
+   "rd": "· · · · · · · · ·",
+   "ko": "매일 여덟 시에 여기 지나가잖아.",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Dạ bà nhớ con luôn hả?",
+   "rd": "· · · · · ·",
+   "ko": "저를 기억하세요?",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Nhớ chứ. Con quên trả tiền ba bữa rồi.",
+   "rd": "· · · · · · · · ·",
+   "ko": "기억하지. 사흘 치 커피값 안 냈잖아.",
+   "note": "",
+   "tags": [],
+   "twist": true
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Trời ơi! Sao bà hông nói con?",
+   "rd": "· · · · · · ·",
+   "ko": "세상에! 왜 말씀 안 하셨어요?",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Nói chi. Tại con hay cười với bà.",
+   "rd": "· · · · · · · ·",
+   "ko": "뭘 말해. 네가 나한테 잘 웃어 주는데.",
+   "note": "",
+   "tags": [],
+   "twist": false
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "id": "r1_postoffice_s1",
+ "region": "R1",
+ "variant": "south",
+ "place": "post_office",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "엽서",
+ "emoji": "📮",
+ "scene": "중앙우체국. 학습자가 한국의 자기 자신에게 엽서를 보낸다. 직원 아주머니가 예쁜 우표를 하나 더 붙여 준다",
+ "speakers": {
+  "A": "{name}",
+  "B": "cô(우체국 직원)"
+ },
+ "register": "polite",
+ "twist": 5,
+ "twist_type": "emotion",
+ "flags": [],
+ "expressions": [],
+ "review": "2026-11-06 초안, Grok 재작성 대기",
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Dạ cô ơi, con gửi tấm bưu thiếp này.",
+   "rd": "· · · · · · · · ·",
+   "ko": "이 엽서 보낼게요.",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Gửi đi đâu vậy con?",
+   "rd": "· · · · ·",
+   "ko": "어디로 보내니?",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ gửi về Hàn Quốc đó cô.",
+   "rd": "· · · · · · ·",
+   "ko": "한국으로요.",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Ủa, người nhận trùng tên con nè.",
+   "rd": "· · · · · · ·",
+   "ko": "어, 받는 사람이 네 이름이랑 같네.",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Dạ, con gửi cho con đó.",
+   "rd": "· · · · · ·",
+   "ko": "네, 저한테 보내는 거예요.",
+   "note": "",
+   "tags": [],
+   "twist": true
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Gửi cho mình chi vậy con?",
+   "rd": "· · · · · ·",
+   "ko": "왜 자기한테 보내?",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Dạ để sau này nhớ Sài Gòn.",
+   "rd": "· · · · · · ·",
+   "ko": "나중에 사이공이 그리울 때 보려고요.",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Vậy cô dán thêm con tem đẹp nha.",
+   "rd": "· · · · · · · ·",
+   "ko": "그럼 예쁜 우표 하나 더 붙여 줄게.",
+   "note": "",
+   "tags": [],
+   "twist": false
+  }
+ ]
+}

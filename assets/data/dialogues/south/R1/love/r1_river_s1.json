@@ -1,0 +1,109 @@
+{
+ "id": "r1_river_s1",
+ "region": "R1",
+ "variant": "south",
+ "place": "river",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "마지막 단어",
+ "emoji": "🌉",
+ "scene": "강변, 귀국 전날 밤. 그녀가 마지막 단어로 ở lại를 가르치고 문장을 만들어 보라고 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(여자 주인공)"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "emotion",
+ "flags": [],
+ "expressions": [],
+ "review": "2026-11-06 초안, Grok 재작성 대기",
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Mai anh đi rồi, em dạy anh chữ cuối nha.",
+   "rd": "· · · · · · · · · ·",
+   "ko": "내일 가니까 마지막 단어 가르쳐 줄게요.",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Chữ gì vậy em? Khó hông?",
+   "rd": "· · · · · ·",
+   "ko": "무슨 단어요? 어려워요?",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Dễ lắm. \"Ở lại\" nghĩa là hông đi.",
+   "rd": "· · · · · · · ·",
+   "ko": "쉬워요. 'ở lại'는 안 간다는 뜻이에요.",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "\"Ở lại\". Anh đọc đúng hông em?",
+   "rd": "· · · · · · ·",
+   "ko": "'ở lại'. 맞게 읽었어요?",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Đúng rồi. Giờ đặt câu đi anh.",
+   "rd": "· · · · · · ·",
+   "ko": "맞아요. 이제 문장 만들어 봐요.",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "\"Anh ở lại…\" Rồi sao nữa em?",
+   "rd": "· · · · · · ·",
+   "ko": "'내가 남아서…' 그다음은요?",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "\"Anh ở lại với em.\" Hết bài rồi.",
+   "rd": "· · · · · · · ·",
+   "ko": "'나랑 같이 남아요.' 수업 끝이에요.",
+   "note": "",
+   "tags": [],
+   "twist": true
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Bài tập này… anh làm thiệt được hông?",
+   "rd": "· · · · · · · ·",
+   "ko": "이 숙제… 진짜로 해도 돼요?",
+   "note": "",
+   "tags": [],
+   "twist": false
+  }
+ ]
+}

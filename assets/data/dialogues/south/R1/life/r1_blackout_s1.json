@@ -1,0 +1,109 @@
+{
+ "id": "r1_blackout_s1",
+ "region": "R1",
+ "variant": "south",
+ "place": "home",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "정전",
+ "emoji": "💡",
+ "scene": "아파트 복도. 정전인 줄 알았는데 학습자 집만 불이 꺼졌다. 넉 달째 전기세를 안 냈다",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(옆집 여자)"
+ },
+ "register": "polite",
+ "twist": 5,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [],
+ "review": "2026-11-06 초안, Grok 재작성 대기",
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Em ơi, nhà em cúp điện hông?",
+   "rd": "· · · · · · ·",
+   "ko": "그쪽 집도 정전이에요?",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Dạ hông. Nhà em có điện mà.",
+   "rd": "· · · · · · ·",
+   "ko": "아니요. 우리 집은 전기 들어와요.",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Ủa, sao nhà anh cúp vậy?",
+   "rd": "· · · · · ·",
+   "ko": "어, 왜 우리 집만 나갔죠?",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Dạ anh đóng tiền điện chưa?",
+   "rd": "· · · · · ·",
+   "ko": "전기세 냈어요?",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Tiền điện? Đóng ở đâu vậy em?",
+   "rd": "· · · · · · ·",
+   "ko": "전기세요? 어디서 내요?",
+   "note": "",
+   "tags": [],
+   "twist": true
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Trời! Anh ở đây mấy tháng rồi?",
+   "rd": "· · · · · · ·",
+   "ko": "세상에! 여기 몇 달 살았어요?",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Bốn tháng rồi. Ở Hàn là tự trừ mà.",
+   "rd": "· · · · · · · · ·",
+   "ko": "넉 달요. 한국은 자동으로 빠지는데요.",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Thôi qua nhà em sạc điện thoại đi.",
+   "rd": "· · · · · · · ·",
+   "ko": "일단 우리 집에서 폰 충전해요.",
+   "note": "",
+   "tags": [],
+   "twist": false
+  }
+ ]
+}

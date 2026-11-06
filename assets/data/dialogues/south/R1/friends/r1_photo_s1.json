@@ -1,0 +1,229 @@
+{
+ "id": "r1_photo_s1",
+ "region": "R1",
+ "variant": "south",
+ "place": "street",
+ "draft": true,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "사진",
+ "emoji": "📸",
+ "scene": "명소 앞. 친구가 사진을 찍어 주는데 전면 카메라를 잘못 눌러 30장이 전부 친구 얼굴이고 학습자는 귀만 나온다",
+ "speakers": {
+  "A": "{name}",
+  "B": "bà(현지 친구)"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [],
+ "review": "2026-11-06 초안, Grok 재작성 대기",
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Đứng yên đi ông, tui chụp nè!",
+   "rd": "· · · · · · ·",
+   "ko": "가만있어, 찍는다!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đứng",
+     "đứng",
+     "·"
+    ],
+    [
+     "yên",
+     "yên",
+     "·"
+    ],
+    [
+     "chụp",
+     "chụp",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Chụp đẹp nha bà. Tui gửi về nhà.",
+   "rd": "· · · · · · · ·",
+   "ko": "잘 찍어 줘. 집에 보낼 거야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chụp",
+     "chụp",
+     "·"
+    ],
+    [
+     "đẹp",
+     "đẹp",
+     "·"
+    ],
+    [
+     "gửi",
+     "gửi",
+     "·"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Một, hai, ba! Xong rồi, coi đi.",
+   "rd": "· · · · · · ·",
+   "ko": "하나, 둘, 셋! 다 됐어, 봐.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Ủa, sao toàn mặt bà vậy?",
+   "rd": "· · · · · ·",
+   "ko": "어, 왜 전부 네 얼굴이야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "toàn",
+     "toàn",
+     "·"
+    ],
+    [
+     "mặt",
+     "mặt",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Chết, tui bấm lộn camera trước.",
+   "rd": "· · · · · ·",
+   "ko": "어머, 전면 카메라를 잘못 눌렀어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chết",
+     "chết",
+     "·"
+    ],
+    [
+     "bấm lộn",
+     "bấm lộn",
+     "· ·"
+    ],
+    [
+     "trước",
+     "trước",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Ba mươi tấm mà tui đâu hết vậy?",
+   "rd": "· · · · · · · ·",
+   "ko": "서른 장인데 나는 어디 있어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ba mươi",
+     "ba mươi",
+     "· ·"
+    ],
+    [
+     "tấm",
+     "tấm",
+     "·"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Đây nè, tai ông ở góc hình.",
+   "rd": "· · · · · · ·",
+   "ko": "여기, 구석에 네 귀.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Đây",
+     "đây",
+     "·"
+    ],
+    [
+     "ở",
+     "ở",
+     "·"
+    ],
+    [
+     "góc hình",
+     "góc hình",
+     "· ·"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Cảm ơn bà. Tui gửi cái tai về nhà.",
+   "rd": "· · · · · · · · ·",
+   "ko": "고마워. 귀를 집에 보낼게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cảm ơn",
+     "cảm ơn",
+     "· ·"
+    ],
+    [
+     "gửi",
+     "gửi",
+     "·"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "·"
+    ]
+   ]
+  }
+ ]
+}

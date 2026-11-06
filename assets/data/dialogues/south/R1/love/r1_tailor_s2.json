@@ -1,0 +1,109 @@
+{
+ "id": "r1_tailor_s2",
+ "region": "R1",
+ "variant": "south",
+ "place": "tailor",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "치수",
+ "emoji": "📏",
+ "scene": "양복점. 그녀가 치수를 재는 동안 학습자 심장이 너무 뛰어 가슴 쪽을 넉넉하게 해 달라고 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(양복점 딸)"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "emotion",
+ "flags": [],
+ "expressions": [],
+ "review": "2026-11-06 초안, Grok 재작성 대기",
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Anh đứng thẳng lên, em đo vai nha.",
+   "rd": "· · · · · · · ·",
+   "ko": "똑바로 서요, 어깨 잴게요.",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Đo gì mà lâu vậy em?",
+   "rd": "· · · · · ·",
+   "ko": "뭘 그렇게 오래 재요?",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Tại anh đứng hoài hông yên.",
+   "rd": "· · · · · ·",
+   "ko": "계속 가만히 안 서 있어서요.",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Tại tim anh đập nhanh quá.",
+   "rd": "· · · · · ·",
+   "ko": "심장이 너무 빨리 뛰어서요.",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Cái này em đâu đo được.",
+   "rd": "· · · · · ·",
+   "ko": "그건 제가 못 재요.",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Vậy may rộng chỗ ngực chút nha.",
+   "rd": "· · · · · · ·",
+   "ko": "그럼 가슴 쪽은 넉넉하게 해 주세요.",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Rộng chi vậy anh?",
+   "rd": "· · · ·",
+   "ko": "왜 넉넉하게요?",
+   "note": "",
+   "tags": [],
+   "twist": false
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Để dành chỗ cho em đó.",
+   "rd": "· · · · · ·",
+   "ko": "그 자리, 너한테 남겨 두려고요.",
+   "note": "",
+   "tags": [],
+   "twist": true
+  }
+ ]
+}
