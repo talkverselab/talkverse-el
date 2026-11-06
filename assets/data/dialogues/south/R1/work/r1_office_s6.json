@@ -24,10 +24,10 @@
  "expressions": [
   "đi nhậu",
   "cụng ly",
-  "cạn",
+  "trăm phần trăm",
   "nước lọc"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_office_s6_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_office_s6_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
@@ -60,17 +60,17 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Dạ đi chị, mà em uống yếu lắm.",
-   "rd": "야 디 찌, 마 엠 우옹 이에우 람.",
-   "ko": "네, 근데 술이 약해요.",
+   "tl": "Dạ đi chị, mà đô em yếu lắm.",
+   "rd": "야 디 찌, 마 도 엠 이에우 람.",
+   "ko": "네, 근데 주량이 약해요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "uống",
-     "uống",
-     "우옹"
+     "đô",
+     "đô",
+     "도"
     ],
     [
      "yếu",
@@ -146,8 +146,8 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Ừ, cụng ly là phải cạn nha em.",
-   "rd": "으, 꿍 리 라 파이 깐 냐 엠.",
+   "tl": "Ừ, cụng ly là phải trăm phần trăm nha em.",
+   "rd": "으, 꿍 리 라 파이 짬 펀 짬 냐 엠.",
    "ko": "응, 잔 부딪치면 비워야 해.",
    "note": "",
    "tags": [],
@@ -164,9 +164,14 @@
      "파이"
     ],
     [
-     "cạn",
-     "cạn",
-     "깐"
+     "trăm",
+     "trăm",
+     "짬"
+    ],
+    [
+     "phần trăm",
+     "phần trăm",
+     "펀 짬"
     ]
    ]
   },

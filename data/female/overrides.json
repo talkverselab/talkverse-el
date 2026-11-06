@@ -535,8 +535,26 @@
    "rd": "따이 게 도이 마 엠."
   },
   "8": {
-   "tl": "Hông, anh hết ca rồi, anh ngồi đó.",
-   "rd": "홍, 안 헷 까 로이, 안 응오이 도."
+   "tl": "Hông, chỗ đó của anh. Anh hết ca rồi.",
+   "rd": "홍, 쪼 도 꾸어 안. 안 헷 까 로이."
+  }
+ },
+ "south:r1_bookstore_s1": {
+  "2": {
+   "tl": "Có em. Em học bao lâu rồi?",
+   "rd": "꼬 엠. 엠 혹 바오 러우 로이?"
+  },
+  "4": {
+   "tl": "Vậy em đọc thử cuốn này nha.",
+   "rd": "버이 엠 덥 트 꾸온 나이 냐."
+  },
+  "6": {
+   "tl": "Sách cho bé ba tuổi đó em.",
+   "rd": "싹 쪼 배 바 뚜오이 도 엠."
+  },
+  "8": {
+   "tl": "Mua đi em, anh dạy đọc cho.",
+   "rd": "무어 디 엠, 안 야이 덥 쪼."
   }
  }
 }

@@ -28,7 +28,7 @@
   "chui",
   "phụ"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_market_s8_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_market_s8_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
@@ -115,8 +115,8 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Á! Nó nhảy vô áo em mất tiêu rồi!",
-   "rd": "아! 노 냐이 보 아오 엠 멋 띠에우 로이!",
+   "tl": "Á! Nó nhảy vô áo em rồi!",
+   "rd": "아! 노 냐이 보 아오 엠 로이!",
    "ko": "악! 옷 속으로 뛰어들었어요!",
    "note": "",
    "tags": [],
@@ -133,19 +133,9 @@
      "냐이"
     ],
     [
-     "vô áo",
-     "vô áo",
-     "보 아오"
-    ],
-    [
-     "mất",
-     "mất",
-     "멋"
-    ],
-    [
-     "tiêu",
-     "tiêu",
-     "띠에우"
+     "áo",
+     "áo",
+     "아오"
     ]
    ]
   },
@@ -179,40 +169,30 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Trời ơi chị ơi! Nó chui xuống quần em!",
-   "rd": "쩌이 어이 찌 어이! 노 쭈이 쑤옹 꾸언 엠!",
-   "ko": "세상에! 바지로 내려갔어요!",
+   "tl": "Trời ơi chị ơi! Nó chui xuống lưng em!",
+   "rd": "쩌이 어이 찌 어이! 노 쭈이 쑤옹 릉 엠!",
+   "ko": "세상에! 등으로 내려갔어요!",
    "note": "",
    "tags": [],
    "twist": true,
    "lemmas": [
     [
-     "quần",
-     "quần",
-     "꾸언"
+     "lưng",
+     "lưng",
+     "릉"
     ]
    ]
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Mọi người ơi! Phụ bắt cá giùm với!",
-   "rd": "모이 응어이 어이! 푸 밧 까 윰 버이!",
+   "tl": "Bà con ơi! Phụ bắt cá giùm với!",
+   "rd": "바 꼰 어이! 푸 밧 까 윰 버이!",
    "ko": "여러분! 생선 좀 같이 잡아 줘요!",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
-    [
-     "Mọi",
-     "mọi",
-     "모이"
-    ],
-    [
-     "người",
-     "người",
-     "응어이"
-    ],
     [
      "Phụ bắt",
      "phụ bắt",

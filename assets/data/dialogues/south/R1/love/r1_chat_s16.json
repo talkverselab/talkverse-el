@@ -24,10 +24,10 @@
  "expressions": [
   "về Hàn Quốc",
   "kiểm tra",
-  "bức thư",
+  "lá thư",
   "đừng đi"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_chat_s16_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_chat_s16_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
@@ -39,27 +39,25 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Mai em về Hàn Quốc rồi hả?",
-   "rd_f": "마이 엠 베 한 꾸옥 로이 하?",
    "lemmas": [
     [
      "Hàn Quốc",
      "hàn quốc",
      "한 꾸옥"
     ]
-   ]
+   ],
+   "tl_f": "Mai em về Hàn Quốc rồi hả?",
+   "rd_f": "마이 엠 베 한 꾸옥 로이 하?"
   },
   {
    "num": 2,
    "speaker": "A",
    "tl": "Ừ, sáng mai anh bay. Anh cũng buồn lắm.",
    "rd": "으, 쌍 마이 안 바이. 안 꿍 부온 람.",
-   "ko": "네, 내일 아침에 가요. 나도 슬퍼요.",
+   "ko": "응, 내일 아침에 가요. 나도 슬퍼요.",
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Dạ, sáng mai em bay. Em cũng buồn lắm.",
-   "rd_f": "야, 쌍 마이 엠 바이. 엠 꿍 부온 람.",
    "lemmas": [
     [
      "sáng mai",
@@ -71,7 +69,9 @@
      "buồn",
      "부온"
     ]
-   ]
+   ],
+   "tl_f": "Dạ, sáng mai em bay. Em cũng buồn lắm.",
+   "rd_f": "야, 쌍 마이 엠 바이. 엠 꿍 부온 람."
   },
   {
    "num": 3,
@@ -82,8 +82,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Em có quên gì ở đây hông?",
-   "rd_f": "엠 꼬 꾸엔 이 어 더이 홍?",
    "lemmas": [
     [
      "quên",
@@ -105,26 +103,28 @@
      "đây",
      "더이"
     ]
-   ]
+   ],
+   "tl_f": "Em có quên gì ở đây hông?",
+   "rd_f": "엠 꼬 꾸엔 이 어 더이 홍?"
   },
   {
    "num": 4,
    "speaker": "A",
    "tl": "Hông, anh kiểm tra vali rồi.",
    "rd": "홍, 안 끼엠 짜 발리 로이.",
-   "ko": "없어요, 캐리어 다 확인했어요.",
+   "ko": "아니요, 캐리어 다 확인했어요.",
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Hông, em kiểm tra vali rồi.",
-   "rd_f": "홍, 엠 끼엠 짜 발리 로이.",
    "lemmas": [
     [
      "kiểm tra",
      "kiểm tra",
      "끼엠 짜"
     ]
-   ]
+   ],
+   "tl_f": "Hông, em kiểm tra vali rồi.",
+   "rd_f": "홍, 엠 끼엠 짜 발리 로이."
   },
   {
    "num": 5,
@@ -135,44 +135,44 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Em coi lại đi, coi trong giày nữa.",
-   "rd_f": "엠 꼬이 라이 디, 꼬이 쫑 야이 느어.",
    "lemmas": [
     [
      "giày",
      "giày",
      "야이"
     ]
-   ]
+   ],
+   "tl_f": "Em coi lại đi, coi trong giày nữa.",
+   "rd_f": "엠 꼬이 라이 디, 꼬이 쫑 야이 느어."
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Ủa, sao có bức thư trong giày anh?",
-   "rd": "우어, 싸오 꼬 븍 트 쫑 야이 안?",
+   "tl": "Ủa, sao trong giày anh có lá thư?",
+   "rd": "우어, 싸오 쫑 야이 안 꼬 라 트?",
    "ko": "어, 왜 신발 안에 편지가 있어요?",
    "note": "",
    "tags": [],
    "twist": true,
-   "tl_f": "Ủa, sao có bức thư trong giày em?",
-   "rd_f": "우어, 싸오 꼬 븍 트 쫑 야이 엠?",
    "lemmas": [
     [
-     "bức",
-     "bức",
-     "븍"
+     "giày",
+     "giày",
+     "야이"
+    ],
+    [
+     "lá",
+     "lá",
+     "라"
     ],
     [
      "thư",
      "thư",
      "트"
-    ],
-    [
-     "giày",
-     "giày",
-     "야이"
     ]
-   ]
+   ],
+   "tl_f": "Ủa, sao trong giày em có lá thư?",
+   "rd_f": "우어, 싸오 쫑 야이 엠 꼬 라 트?"
   },
   {
    "num": 7,
@@ -183,8 +183,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Anh viết vài chữ thôi. Đọc đi, đừng cười nha.",
-   "rd_f": "안 비엣 바이 쯔 토이. 덥 디, 등 끄어이 냐.",
    "lemmas": [
     [
      "viết",
@@ -216,7 +214,9 @@
      "cười",
      "끄어이"
     ]
-   ]
+   ],
+   "tl_f": "Anh viết vài chữ thôi. Đọc đi, đừng cười nha.",
+   "rd_f": "안 비엣 바이 쯔 토이. 덥 디, 등 끄어이 냐."
   },
   {
    "num": 8,
@@ -227,8 +227,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Em đọc hông hiểu! Chắc là \"đừng đi\" hả anh?",
-   "rd_f": "엠 덥 홍 히에우! 짝 라 \"등 디\" 하 안?",
    "lemmas": [
     [
      "đọc",
@@ -250,7 +248,9 @@
      "đừng",
      "등"
     ]
-   ]
+   ],
+   "tl_f": "Em đọc hông hiểu! Chắc là \"đừng đi\" hả anh?",
+   "rd_f": "엠 덥 홍 히에우! 짝 라 \"등 디\" 하 안?"
   }
  ],
  "speakers_f": {

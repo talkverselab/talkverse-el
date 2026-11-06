@@ -1,0 +1,215 @@
+{
+ "id": "r1_home_s8",
+ "region": "R1",
+ "variant": "south",
+ "place": "home",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "떠나는 날",
+ "emoji": "🍱",
+ "scene": "홈스테이 마지막 날. 할머니가 음식을 잔뜩 싸 주고, 와이파이는 그대로 두겠다고 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "bà(집주인 할머니)"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "emotion",
+ "flags": [],
+ "expressions": [
+  "gói",
+  "đỡ nhớ",
+  "quay lại",
+  "thăm"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_home_s8_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Dạ bà ơi, mai con về Hàn Quốc rồi.",
+   "rd": "야 바 어이, 마이 꼰 베 한 꾸옥 로이.",
+   "ko": "할머니, 내일 한국 가요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hàn Quốc",
+     "hàn quốc",
+     "한 꾸옥"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Ủa, sao gấp vậy con?",
+   "rd": "우어, 싸오 갑 버이 꼰?",
+   "ko": "어, 왜 이렇게 급해?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "gấp",
+     "gấp",
+     "갑"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ con ở đây gần ba tháng rồi đó.",
+   "rd": "야 꼰 어 더이 건 바 탕 로이 도.",
+   "ko": "벌써 석 달 가까이 있었어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "gần",
+     "gần",
+     "건"
+    ],
+    [
+     "tháng",
+     "tháng",
+     "탕"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Vậy bà gói đồ ăn cho con nè.",
+   "rd": "버이 바 고이 도 안 쪼 꼰 네.",
+   "ko": "그럼 먹을 거 싸 줄게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "gói",
+     "gói",
+     "고이"
+    ],
+    [
+     "đồ ăn",
+     "đồ ăn",
+     "도 안"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Trời ơi nhiều ghê! Vali con đầy rồi bà.",
+   "rd": "쩌이 어이 니에우 게! 발리 꼰 더이 로이 바.",
+   "ko": "세상에, 너무 많아요! 캐리어가 꽉 찼어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ],
+    [
+     "đầy",
+     "đầy",
+     "더이"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Đem theo đi, ăn cho đỡ nhớ bà.",
+   "rd": "댐 테오 디, 안 쪼 더 녀 바.",
+   "ko": "가져가, 먹으면서 할머니 생각해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đem",
+     "đem",
+     "댐"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "đỡ",
+     "đỡ",
+     "더"
+    ],
+    [
+     "nhớ",
+     "nhớ",
+     "녀"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Dạ… con sẽ quay lại thăm bà.",
+   "rd": "야… 꼰 쌔 꽈이 라이 탐 바.",
+   "ko": "네… 다시 뵈러 올게요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thăm",
+     "thăm",
+     "탐"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ừ, bà để wifi cho con hoài nha.",
+   "rd": "으, 바 데 와이파이 쪼 꼰 호아이 냐.",
+   "ko": "그래, 와이파이는 계속 켜 둘게.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "hoài",
+     "hoài",
+     "호아이"
+    ]
+   ]
+  }
+ ]
+}

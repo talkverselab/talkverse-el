@@ -27,7 +27,7 @@
   "kẹo",
   "lố trạm"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_bus_s2_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_bus_s2_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
@@ -82,18 +82,13 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Dạ con xin lỗi, tại con thấy bà mệt.",
-   "rd": "야 꼰 씬 로이, 따이 꼰 터이 바 멧.",
-   "ko": "죄송해요, 피곤해 보이셔서요.",
+   "tl": "Dạ, tại con thấy bà mệt.",
+   "rd": "야, 따이 꼰 터이 바 멧.",
+   "ko": "피곤해 보이셔서요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
-    [
-     "xin lỗi",
-     "xin lỗi",
-     "씬 로이"
-    ],
     [
      "tại",
      "tại",
@@ -141,9 +136,9 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Trời ơi, bà đừng nhảy trên xe!",
-   "rd": "쩌이 어이, 바 등 냐이 쩬 쎄!",
-   "ko": "세상에, 버스에서 뛰지 마세요!",
+   "tl": "Dạ bà đừng nhảy trên xe, té đó bà!",
+   "rd": "야 바 등 냐이 쩬 쎄, 떼 도 바!",
+   "ko": "세상에, 버스에서 뛰지 마세요, 넘어져요!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -162,6 +157,11 @@
      "trên",
      "trên",
      "쩬"
+    ],
+    [
+     "té",
+     "té",
+     "떼"
     ]
    ]
   },
@@ -170,7 +170,7 @@
    "speaker": "B",
    "tl": "Con ngồi đi, mặt con xanh quá.",
    "rd": "꼰 응오이 디, 맛 꼰 싼 꽈.",
-   "ko": "네가 앉아, 얼굴이 새파랗다.",
+   "ko": "네가 앉아, 얼굴이 창백하다.",
    "note": "",
    "tags": [],
    "twist": false,

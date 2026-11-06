@@ -1,89 +1,93 @@
 lemma,reading,count,example,variant
-gì,지,39,Ốc là gì thế? Ngon không?,north
-ở,어,36,Thế… mai tớ mở lớp thể dục ở đây luôn!,north
-chỉ,찌,31,"Thế… từ giờ tớ chỉ ""chạm cốc"" thôi!",north
+gì,지,43,Ốc là gì thế? Ngon không?,north
+ở,어,37,Thế… mai tớ mở lớp thể dục ở đây luôn!,north
+chỉ,찌,32,"Thế… từ giờ tớ chỉ ""chạm cốc"" thôi!",north
 tại,따이,29,"Giời… tại ớt chứ, có phải tại anh đâu!",north
 hàn,한,25,Thế thì tớ hát bài tiếng Hàn nhé.,north
+để,데,25,Anh bảo ít ngon á? Để em hỏi anh chủ ạ.,north
 phải,파이,25,Ít ngọt mà em! Ngon thì tất nhiên phải ngon rồi!,north
-để,데,24,Anh bảo ít ngon á? Để em hỏi anh chủ ạ.,north
-chưa,쯔어,21,Cháu về rồi à? Ăn cơm chưa?,north
-hơn,헌,16,Ừm… loại nào ngon hơn em?,north
-trăm,짬,14,Zô là trăm phần trăm đấy! Cậu buồn cười thế.,north
-việt,비엣,13,Vâng… nhưng mẹ cháu không biết tiếng Việt ạ.,north
+chưa,쯔어,22,Cháu về rồi à? Ăn cơm chưa?,north
+hơn,헌,17,Ừm… loại nào ngon hơn em?,north
+trăm,짬,15,Zô là trăm phần trăm đấy! Cậu buồn cười thế.,north
+việt,비엣,14,Vâng… nhưng mẹ cháu không biết tiếng Việt ạ.,north
 bông,봉,13,Nó tên Bông. Nó thích anh thật rồi đấy.,north
 chục,쭉,13,Ba chục người. Tối nay ông tới ăn nha!,south
 hôm qua,홈 꽈,12,Hôm qua em thấy anh khóc ở xe bánh mì ạ.,north
 cảm ơn,깜 언,12,Cảm ơn em. Mưa ở đây lúc nào cũng thế à?,north
 xóm,쏨,11,"Giỏi! Mai bà nấu gấp đôi, gọi cả xóm sang nhé.",north
-mọi,모이,11,"Giỏi quá! Mọi người ơi, làm theo cháu này!",north
 ít,잇,10,"Được, nhưng tớ uống ít thôi đấy.",north
 bao nhiêu,바오 니에우,10,"Cô ơi, áo này bao nhiêu ạ?",north
 đôi,도이,10,Thế tặng thêm cái quần với đôi dép luôn!,north
 giỏi,저이,10,"Giỏi! Mai bà nấu gấp đôi, gọi cả xóm sang nhé.",north
+mọi,모이,10,"Giỏi quá! Mọi người ơi, làm theo cháu này!",north
+tháng,탕,10,Anh lấy gói một tháng nhé ạ?,north
 bấm,밤,10,Con bấm nút xanh chưa con?,south
 giùm,윰,10,Trời ơi bà ơi! Xóa liền giùm con nha!,south
+đổi,도이,9,"À, đổi rồi! Giờ là ""baquychaunhieu"".",north
 mắc,막,9,"Dạ, mắc quá cô ơi. Một trăm được hông?",south
 mặc,막,9,"Dạ chút gì cô, áo này em bé mặc được luôn!",south
-đổi,도이,8,"À, đổi rồi! Giờ là ""baquychaunhieu"".",north
 đặt,닷,8,"Anh có đặt phòng, tên {name} nhé.",north
 đỏ,도,8,"Vâng… ơ, sao đỏ hết thế cô?",north
-tháng,탕,8,Anh lấy gói một tháng nhé ạ?,north
 ôm,옴,8,"Thôi, để chú lái, cháu ngồi sau ôm bánh mì đi!",north
+đọc,덥,8,"Trễ rồi. Minh đọc rồi, đang gõ kìa.",south
 vé,배,8,"Em ơi, cho anh một vé coi phim.",south
 nhưng,니응,7,"Được, nhưng tớ uống ít thôi đấy.",north
 cần,껀,7,Vâng… nhưng cháu có cần mũ đâu ạ.,north
+bài,바이,7,Thế thì tớ hát bài tiếng Hàn nhé.,north
 ngọt,응옷,7,Anh uống bình thường hay ít ngọt ạ?,north
 ừm,음,7,Ừm… ít ngon nhé.,north
+câu,꺼우,7,Được không? Thế… mình học câu nào trước?,north
 chắc,짝,7,"Cả xóm?! Bà ơi, chắc con mập ú về Hàn Quốc luôn!",south
+hoài,호아이,7,Tại hàng xóm xài ké hoài à.,south
 khỏi,코이,7,Thôi khỏi đổi. Bông hồng đó… anh tự tặng mình!,south
 mạnh,만,7,"Cái trên cùng á, bấm mạnh lên.",south
 dẫn,전,6,Vì cháu khéo miệng. Mai dẫn bạn đến mua nhé!,north
 tái,따이,6,Anh ăn phở tái hay chín ạ?,north
 bớt,벗,6,"Ôi, đắt quá cô ạ! Cô bớt cho cháu một tí ạ.",north
-câu,꺼우,6,Được không? Thế… mình học câu nào trước?,north
 bến tre,벤 쩨,6,Chợ… chợ Bến Tre chú ạ.,north
+tuần,뚜언,6,"Một tuần ạ. À không, một tháng ạ!",north
 đen,덴,6,"Không ạ, em gọi cà phê đen mà chị.",north
 chữ,쯔,6,"Thế chắc của chị rồi. Ơ, có chữ trên cốc này.",north
 dở,여,6,"Được, mà tui hát dở lắm đó.",south
 chút xíu,쭛 씨우,6,"Dạ, mưa chút xíu rồi tạnh liền à.",south
 bánh,반,6,"Ủa, cái này nè, bánh… bánh ngọt!",south
 cá,까,6,"Con ơi, tối nay ăn cá kho nha.",south
-hoài,호아이,6,Tại hàng xóm xài ké hoài à.,south
 lầu,러우,6,"Dạ chú ơi, con ở khách sạn, lầu ba nha.",south
-bài,바이,5,Thế thì tớ hát bài tiếng Hàn nhé.,north
 máy,마이,5,"Ơ, thế sao lại có hai mươi máy đang dùng ạ?",north
+nãy,나이,5,"Ơ, thế lúc nãy ai đặt hoa hồng ạ?",north
+đồ ăn,도 안,5,"Bà cho mẹ xem đồ ăn trong bếp này, mẹ thích lắm!",north
 hơi,허이,5,Thơm thế ạ? Cháu thấy… hơi lạ lạ.,north
 mê,메,5,"Thử đi, một miếng là mê ngay!",north
 hộ,호,5,"Bạn ơi, chụp ảnh hộ mình được không?",north
+gần,건,5,Được chứ. Bạn đứng gần hồ nhé.,north
 toàn,또안,5,Cảm ơn nhé! Ơ… sao toàn ảnh bạn thế?,north
-xin lỗi,씬 로이,5,"Ơ! Xin lỗi anh ạ, chó nhà em chạy lung tung quá.",north
 bến thành,벤 탄,5,"Không phải ạ! Chợ Bến Thành ạ, chú quay đầu hộ cháu!",north
 du lịch,주 릭,5,"Anh ơi, anh mua sim du lịch không ạ?",north
 triệu,찌에우,5,"Một triệu?! Thôi, anh chỉ lấy sim thôi!",north
-tuần,뚜언,5,"Một tuần ạ. À không, một tháng ạ!",north
+hàn quốc,한 꾸옥,5,Dạ thôi bà ơi… con về Hàn Quốc liền!,south
 ngàn,응안,5,Năm chục ngàn một ký nè con.,south
+chậm,쩜,5,Trời ơi! Mà anh đọc chậm hơn bé nữa!,south
 quận,꾸언,5,"Khoan, anh đang ở quận mấy vậy?",south
 lẹ,레,5,"Ủa, lẹ vậy? Vậy lần sau anh mời nha.",south
 từ,뜨,4,"Thế… từ giờ tớ chỉ ""chạm cốc"" thôi!",north
 ký,끼,4,"Thế tớ ký luôn nhé, rồi hát tiếp!",north
+gấp,접,4,"Giỏi! Mai bà nấu gấp đôi, gọi cả xóm sang nhé.",north
 mãi,마이,4,Tại hàng xóm dùng ké mãi đấy.,north
-nãy,나이,4,"Ơ, thế lúc nãy ai đặt hoa hồng ạ?",north
 tự,뜨,4,Thôi không cần đổi. Hoa hồng đó… anh tự tặng mình!,north
-đồ ăn,도 안,4,"Bà cho mẹ xem đồ ăn trong bếp này, mẹ thích lắm!",north
 nghìn,응인,4,Năm mươi nghìn một cân đấy cháu.,north
 thơm,텀,4,Sầu riêng đấy cháu. Thơm lắm nhé!,north
-gần,건,4,Được chứ. Bạn đứng gần hồ nhé.,north
+xin lỗi,씬 로이,4,"Ơ! Xin lỗi anh ạ, chó nhà em chạy lung tung quá.",north
 việt nam,비엣 남,4,Anh đến Việt Nam làm gì?,north
+bao lâu,바오 러우,4,Anh ở lại bao lâu?,north
 tờ,떠,4,Vâng… cháu chỉ có tờ năm trăm nghìn.,north
 tầng,떵,4,"Tầng mười hai nhé, em đi thang máy đằng kia.",north
 sài gòn,싸이 곤,4,Cảm ơn em. Mưa Sài Gòn lúc nào cũng vậy hả?,south
+đem,뎀,4,"Ủa, sao em đem hai cây dù lận vậy?",south
 trăm ngàn,짬 응안,4,Hả? Tui chuyển một trăm ngàn thôi mà.,south
 trễ,쩨,4,Trễ rồi ông. Tui đặt lẩu cho cả lớp rồi.,south
 lộn,롱,4,Ủa {name}! Ông gửi lộn vô nhóm lớp rồi!,south
-đọc,덥,4,"Trễ rồi. Minh đọc rồi, đang gõ kìa.",south
-tiêu,띠에우,4,Thầy cũng vô nhóm nữa kìa! Ông tiêu rồi!,south
-đầu tiên,더우 띠엔,4,Con là người đầu tiên vô nhà năm nay!,south
-hên,헨,4,Cả năm nhà chú hên xui tại con đó.,south
+khỏe,코에,4,Dạ con chúc cô năm mới vui khỏe nha.,south
+hên,헨,4,Cả năm nhà chú hên xui là do con đó.,south
 cắt,깟,4,Dạ anh cắt sao? Em cắt đẹp lắm á.,south
 xóa,쏘아,4,Trời ơi bà ơi! Xóa liền giùm con nha!,south
 gà,가,4,Con nhớ mua con gà cho bà nghe.,south
@@ -97,13 +101,13 @@ tấm,떰,4,Bạn chụp giùm mình vài tấm nha.,south
 ước,으억,4,Đẹp ghê! Em ước lẹ đi.,south
 ăn ốc,안 옥,3,Tối nay đi ăn ốc không?,north
 zô,조,3,"Một, hai, ba, zô!",north
+phần trăm,펀 짬,3,Zô là trăm phần trăm đấy! Cậu buồn cười thế.,north
 rưỡi,즈어이,3,Một trăm rưỡi cháu nhé. Đẹp lắm đấy!,north
 đá,다,3,Cho anh một cốc nâu đá nhé.,north
 bình thường,빈 트엉,3,Anh uống bình thường hay ít ngọt ạ?,north
 dưới,즈어이,3,"Anh sang đây này, đứng dưới mái hiên với em nhé.",north
 một tí,못 띠,3,"Vâng, mưa một tí rồi tạnh ngay ấy mà.",north
 quý,꾸이,3,"Gầy quá! Ăn đi, bà quý cháu mà.",north
-gấp,접,3,"Giỏi! Mai bà nấu gấp đôi, gọi cả xóm sang nhé.",north
 dấu,저우,3,"""Bà quý cháu"" viết liền, không dấu nhé.",north
 ké,께,3,Tại hàng xóm dùng ké mãi đấy.,north
 thành,탄,3,Giời… bát cháu đầy thành núi rồi! Nhiều quá bà ơi!,north
@@ -117,20 +121,18 @@ vài,바이,3,Chụp hộ mình vài kiểu nhé.,north
 đẹp trai,뎁 짜이,3,Vì mình đẹp trai hơn cái hồ mà. Đúng không?,north
 nhất,녓,3,Ảnh đẹp nhất đời anh đấy. Em gửi cho anh nhé?,north
 ngại,응아이,3,"Trời, ngại quá… mình đang học mà.",north
-bao lâu,바오 러우,3,Anh ở lại bao lâu?,north
 từ từ,뜨 뜨,3,Từ từ đã! Ai có tiền lẻ không? Trả hộ cháu này!,north
+vòng,봉,3,"Vâng, không sao, để cháu đi thử một vòng ạ.",north
 sắp,쌉,3,Giời ơi! Phanh đi! Sắp đâm vào hàng bánh mì rồi kìa!,north
 dô,요,3,"Một, hai, ba, dô!",south
-đem,뎀,3,"Ủa, sao em đem hai cây dù lận vậy?",south
 lỡ,러,3,Tại… lỡ có ai cần thì em cho mượn.,south
 chuyển,쭈옌,3,"Ông ơi, tui chuyển tiền ăn cho ông rồi.",south
-khỏe,코에,3,Dạ con chúc cô năm mới vui khỏe nha.,south
+tiêu,띠에우,3,Thầy cũng vô nhóm nữa kìa! Ông tiêu rồi!,south
 cửa,끄어,3,Ngoài cửa còn hai chục đứa xếp hàng đó!,south
-quan trọng,꽌 쫑,3,Hông! Người đầu tiên quan trọng lắm đó.,south
+quan trọng,꽌 쫑,3,Hông! Xông đất quan trọng lắm đó.,south
 tiệm,띠엠,3,"À, bánh! Hồi nãy cả tiệm sợ anh luôn.",south
 nút,눗,3,Con bấm nút xanh chưa con?,south
 ngắn,응안,3,"Cắt chút xíu thôi nha em, đừng ngắn quá.",south
-hàn quốc,한 꾸옥,3,Dạ thôi bà ơi… con về Hàn Quốc liền!,south
 điện thoại,디엔 토아이,3,"Hông, bà nói vô điện thoại đó con.",south
 múa,무어,3,Em mới nói mưa hay múa vậy?,south
 yếu,이에우,3,Hèn chi! Anh tưởng anh yếu thiệt.,south
@@ -139,11 +141,13 @@ nãy giờ,나이 여,3,"Con ra ăn cơm nè, cả nhà đợi con nãy giờ r�
 màu,마우,3,"Dạ… ủa, nút nào màu xanh vậy bà?",south
 diễn viên,옌 비엔,3,"Con ơi, con giống diễn viên Hàn ghê.",south
 trúng,쭝,3,Ủa! Trúng rồi con ơi! Một trăm ngàn luôn!,south
+sách,싹,3,Ba tháng thôi. Anh đọc được sách rồi đó.,south
 vẫy,버이,3,Nhiều người áo đỏ ghê. Em vẫy tay mạnh lên đi.,south
 cỡ,꺼,3,Biết mà còn làm anh mắc cỡ ghê!,south
+thở,터,3,Em nhanh ghê. Anh thở hông nổi.,south
+lưng,·,3,Suỵt! Cô đang đứng sau lưng bạn kìa.,south
 khóa,코아,3,"Em ơi, anh tới nhà rồi mà cửa khóa.",south
-cạn,깐,2,"Zô! …Ơ, sao cậu uống cạn luôn thế?",north
-phần trăm,펀 짬,2,Zô là trăm phần trăm đấy! Cậu buồn cười thế.,north
+con đội,꼰 도이,3,"Dạ, con đội trên đầu đây chú.",south
 buồn cười,부온 끄어이,2,Zô là trăm phần trăm đấy! Cậu buồn cười thế.,north
 ôi,오이,2,"Ôi, đắt quá cô ạ. Một trăm được không ạ?",north
 đắt,닷,2,"Ôi, đắt quá cô ạ. Một trăm được không ạ?",north
@@ -161,6 +165,7 @@ nhầm,념,2,"Chết, em xếp nhầm anh vào phòng trăng mật ạ!",north
 trăng mật,짱 멋,2,"Chết, em xếp nhầm anh vào phòng trăng mật ạ!",north
 bằng,방,2,Không sao! Bà với mẹ cháu ra hiệu bằng tay.,north
 đông,동,2,"Vâng! Ơ, sao đông người thế hả bà?",north
+đầy,더이,2,Giời… bát cháu đầy thành núi rồi! Nhiều quá bà ơi!,north
 đau bún,다우 분,2,Ừm… em đau bún. Bún nhiều lắm.,north
 lạ lạ,라 라,2,Thơm thế ạ? Cháu thấy… hơi lạ lạ.,north
 cấm,껌,2,"Giời ơi, khách sạn làm gì cho mang sầu riêng! Cấm luôn!",north
@@ -186,7 +191,6 @@ một triệu,못 찌에우,2,"Anh cứ ""vâng"" mãi, đáng yêu thế! Hết
 quầy,꾸어이,2,Chưa qua quầy mà đã mê Việt Nam rồi à?,north
 tiền lẻ,띠엔 레,2,Từ từ đã! Ai có tiền lẻ không? Trả hộ cháu này!,north
 tốt bụng,똣 붕,2,Người ở đây tốt bụng mà… chú cũng không lấy tiền!,north
-vòng,봉,2,"Vâng, không sao, để cháu đi thử một vòng ạ.",north
 đâm,담,2,Giời ơi! Phanh đi! Sắp đâm vào hàng bánh mì rồi kìa!,north
 tứ tung,뜨 뚱,2,"Ối… cháu đâm vào hàng rồi, bánh mì bay tứ tung!",north
 đằng,당,2,"Tầng mười hai nhé, em đi thang máy đằng kia.",north
@@ -199,8 +203,10 @@ gõ,고,2,"Trễ rồi. Minh đọc rồi, đang gõ kìa.",south
 nhắn,냔,2,"Ông ơi, tui vừa gửi lộn tin nhắn rồi!",south
 kể,께,2,Ủa lộn gì vậy? Từ từ kể nghe coi.,south
 mặn,만,2,Tui nói canh cô chủ nhà mặn quá.,south
+xông,쏭,2,Con là người xông đất nhà chú năm nay!,south
 đám cưới,담 끄어이,2,"Dạ chúc mừng đám cưới! Con là {name}, bạn chú rể.",south
 chú rể,쭈 레,2,"Dạ chúc mừng đám cưới! Con là {name}, bạn chú rể.",south
+đỡ,더,2,Vậy uống đi cho đỡ tiếc! Một hai ba dô!,south
 đói,도이,2,"Bạn ngọt! Anh đói, anh muốn ăn bạn!",south
 nói lộn,노이 롱,2,"Anh nói lộn, cho anh hai cái bánh nha.",south
 thẻ,테,2,"Cô ơi, thẻ của con kẹt hông ra.",south
@@ -213,6 +219,7 @@ trắng,짱,2,Dạ hũ trắng này nè chị.,south
 tô,또,2,"Chú ơi, cho con một tô bún bò nha.",south
 nâng,넝,2,Anh thử nâng cái này coi nè.,south
 tạ,따,2,"Ủa, sao tạ hông nhúc nhích vậy?",south
+hèn chi,핸 찌,2,Hèn chi! Anh tưởng anh yếu thiệt.,south
 nóng,농,2,"Bà ơi, phòng con nóng quá bà.",south
 ăn cay,안 까이,2,Có liền! Con ăn cay được hông?,south
 rẻ,래,2,Vậy số rẻ nhất là số nào em?,south
@@ -222,6 +229,8 @@ nắm,남,2,"Trời ơi! Nắm tay em nè, em kéo anh vô.",south
 mắc cỡ,막 꺼,2,Xóa đi em ơi! Mắc cỡ quá trời luôn!,south
 xấu,써우,2,Lưu chi vậy trời? Hình xấu lắm mà!,south
 giày,야이,2,"Anh coi lại đi, coi trong giày nữa.",south
+trăng,짱,2,Trăng tròn lắm. Em ngồi ban công coi nè.,south
+đầu tiên,더우 띠엔,2,Em là người đầu tiên anh nhắn đó.,south
 sửa,스어,2,Vậy em sửa tiếng Việt cho anh nha… em hồi hộp quá.,south
 dậy,여이,2,"Anh ơi, anh dậy chưa? Em chờ nè.",south
 mở màn,머 만,2,Anh mở màn nhìn xuống đường đi.,south
@@ -229,9 +238,12 @@ rửa,르어,2,"Trời ơi, anh chưa rửa mặt, tóc rối ghê luôn!",south
 mà còn,마 꼰,2,Biết mà còn làm anh mắc cỡ ghê!,south
 ngày mai,응아이 마이,2,Ừm… ngày mai được hông em?,south
 bó,보,2,"Cô ơi, bó hoa này bao nhiêu vậy cô?",south
+té,떼,2,"Trời ơi, eo nè! Ôm chặt, té bây giờ!",south
 chật,쩟,2,"Ủa, nón bảo hiểm chật hả anh?",south
 như vầy,느 버이,2,"Dạ… một, hai, ba, bốn… như vầy hả bà?",south
+nổi,노이,2,Em nhanh ghê. Anh thở hông nổi.,south
 nuôi,누오이,2,Em đâu có nuôi chó đâu?,south
+nộp,놉,2,Bài tập nộp qua điện thoại mà em!,south
 y chang,이 짱,2,Đen với dây đỏ giống y chang nè cô.,south
 mắm,맘,2,"Trời ơi cô, mắm chảy ra hết, ai cũng nhìn nè!",south
 vớt,벗,2,"Khỏi lo, cô vớt lên cho con liền.",south
@@ -239,14 +251,16 @@ chớ,쩌,2,"Đi chớ em! Lên lẹ nè, xe chạy liền!",south
 dừa,여어,2,"Chú ơi, cho con một trái dừa nha.",south
 thẳng,탕,2,Hết trơn rồi. Uống thẳng luôn đi con.,south
 bự,브,2,Để chú chặt bự ra cho dễ uống.,south
-thở,터,2,"Trời ơi chật ghê, em hông thở nổi!",south
+dừng,융,2,Dạ… nhưng xe đâu chịu dừng!,south
 phút,풋,2,Hai chục phút. Mấy giờ em bay?,south
+nồi,노이,2,Trời đất! Nồi nấu canh hả con?,south
 chìa,찌어,2,Dạ để con bấm chìa khóa thử nha.,south
 tít,띳,2,"Ủa, sao nguyên bãi kêu tít tít vậy?",south
 quẹo,꾸애오,2,Giỏi thiệt! Quẹo trái hay quẹo phải vậy con?,south
 giỏ,요,2,Của con hả? Để chú coi giỏ cái đã.,south
 mập,멉,2,"Dạ, hồi đó em mập hơn.",south
 nghỉ việc,응이 비엑,2,"Dạ chị ơi, mai em xin nghỉ việc nha.",south
+cạn,깐,1,"Zô! …Ơ, sao cậu uống cạn luôn thế?",north
 thế tặng,테 땅,1,Thế tặng thêm cái quần với đôi dép luôn!,north
 khéo miệng,캐오 미엥,1,Vì cháu khéo miệng. Mai dẫn bạn đến mua nhé!,north
 tớ hát,떠 핫,1,"Được, nhưng tớ hát kém lắm đấy.",north
@@ -265,7 +279,6 @@ thế sao,테 싸오,1,"Ơ, thế sao lại có hai mươi máy đang dùng ạ?
 xếp,쎕,1,"Chết, em xếp nhầm anh vào phòng trăng mật ạ!",north
 ra hiệu,자 히에우,1,Không sao! Bà với mẹ cháu ra hiệu bằng tay.,north
 thức ăn,특 안,1,Ai cũng muốn gắp thức ăn cho cháu đấy.,north
-đầy,더이,1,Giời… bát cháu đầy thành núi rồi! Nhiều quá bà ơi!,north
 năm mươi,남 므어이,1,Năm mươi nghìn một cân đấy cháu.,north
 mươi nghìn,므어이 응인,1,"Vâng… cháu chỉ có ba mươi nghìn, mua cho bạn gái ạ.",north
 thiên,티엔,1,Ớt chỉ thiên đấy! Người Việt ăn vào cũng khóc.,north
@@ -320,7 +333,6 @@ minh đâu,민 더우,1,"Dạ, Minh đâu rồi chú ơi?",south
 tuấn,뚜언,1,Minh nào? Chú rể tên Tuấn mà con.,south
 kệ,께,1,Thôi kệ! Vô đây là người nhà rồi!,south
 bao thư,바오 트,1,Dạ… con đưa bao thư rồi chú ơi.,south
-đỡ,더,1,Vậy uống đi cho đỡ tiếc! Một hai ba dô!,south
 tiếc,띠엑,1,Vậy uống đi cho đỡ tiếc! Một hai ba dô!,south
 vỗ tay,보 따이,1,Thẻ ra rồi nè! Mọi người vỗ tay kìa!,south
 yên tâm,옌 땀,1,"Dạ để em lo hết, anh cứ yên tâm.",south
@@ -347,7 +359,6 @@ miễn phí,미엔 피,1,"Ăn hết tô này, chú cho miễn phí luôn!",south
 nhúc nhích,눅 닉,1,"Ủa, sao tạ hông nhúc nhích vậy?",south
 gắn,간,1,"Anh ơi, tạ đó gắn dưới sàn mà.",south
 sàn,산,1,"Anh ơi, tạ đó gắn dưới sàn mà.",south
-hèn chi,핸 찌,1,Hèn chi! Anh tưởng anh yếu thiệt.,south
 tạ kia,따 끼어,1,Dạ anh yếu thiệt. Tạ kia của bé năm tuổi.,south
 năm tuổi,남 뚜오이,1,Dạ anh yếu thiệt. Tạ kia của bé năm tuổi.,south
 mất tiêu,멋 띠에우,1,"Trời! Bà nói cho cả xóm rồi, quên mất tiêu!",south
@@ -361,6 +372,7 @@ mát,맛,1,"Vậy ra sân ngồi đi con, mát lắm.",south
 con giống,꼰 용,1,"Con ơi, con giống diễn viên Hàn ghê.",south
 đóng,동,1,Bà mê phim Hàn. Con đóng phim hả con?,south
 chữ ký,쯔 끼,1,Hông tin! Để bà kêu cả xóm xin chữ ký.,south
+thăm,탐,1,Dạ… con sẽ quay lại thăm bà.,south
 sơ mi,써 미,1,Đây nè con. Áo sơ mi trắng của con.,south
 nhỏ xíu,뇨 씨우,1,"Ủa, sao áo nhỏ xíu vậy cô?",south
 rút,룻,1,"Tại nước nóng quá, áo rút lại chút xíu thôi.",south
@@ -391,6 +403,10 @@ vọp,벅,1,"Khoan! Chân anh bị vọp bẻ, tại nhìn em đó!",south
 bẻ,배,1,"Khoan! Chân anh bị vọp bẻ, tại nhìn em đó!",south
 nợ,너,1,"Em cứu anh rồi, anh nợ em cả đời nha!",south
 anh cả,안 까,1,"Anh cứu em rồi, em nợ anh cả đời nha!",south
+sách học,싹 혹,1,"Em ơi, có sách học tiếng Việt hông?",south
+cuốn,꾸온,1,Dạ vậy anh đọc thử cuốn này nha.,south
+mèo,매오,1,"""Con mèo… đi… ăn""… Ủa, sách gì vậy em?",south
+tuổi,뚜오이,1,Dạ sách cho bé ba tuổi đó anh.,south
 nhường,니으엉,1,Vậy để anh nhường ghế cho em nha.,south
 nhường ghế,니으엉 게,1,Dạ vậy để em nhường ghế cho anh nha.,south
 lạc,락,1,"Đúng rồi, anh tới hôm qua, còn lạc đường.",south
@@ -407,8 +423,12 @@ rạp,랍,1,Anh tới chưa? Em chờ trước rạp phim nè.,south
 cột,꼿,1,"Em mặc áo đỏ, đứng kế cây cột nè.",south
 sáng mai,쌍 마이,1,"Ừ, sáng mai anh bay. Anh cũng buồn lắm.",south
 kiểm tra,끼엠 짜,1,"Hông, anh kiểm tra vali rồi.",south
-bức,븍,1,"Ủa, sao có bức thư trong giày anh?",south
-thư,트,1,"Ủa, sao có bức thư trong giày anh?",south
+lá,라,1,"Ủa, sao trong giày anh có lá thư?",south
+thư,트,1,"Ủa, sao trong giày anh có lá thư?",south
+ngước,응으억,1,Anh ngủ chưa? Ngước lên trời coi nha.,south
+tròn,쫀,1,Trăng tròn lắm. Em ngồi ban công coi nè.,south
+ban công,반 꽁,1,Trăng tròn lắm. Em ngồi ban công coi nè.,south
+lén,렌,1,Anh lén mở hình em ra coi thôi.,south
 hàn thiệt,한 티엣,1,Chào anh! Anh người Hàn thiệt hả?,south
 hồi hộp,호이 홉,1,Vậy em sửa tiếng Việt cho anh nha… em hồi hộp quá.,south
 suốt,쑤옷,1,Sửa suốt đời được hông em?,south
@@ -424,12 +444,11 @@ nửa giá,느어 야,1,"Khỏi! Cô bớt nửa giá, mai qua nhà ăn cơm nha
 nhà ăn,냐 안,1,"Khỏi! Cô bớt nửa giá, mai qua nhà ăn cơm nha!",south
 nặng,낭,1,Em chở anh hả? Anh nặng lắm đó.,south
 gạo,가오,1,Em chở bao gạo hoài mà. Ôm eo em đi.,south
-té,떼,1,"Trời ơi, eo nè! Ôm chặt, té bây giờ!",south
 nón bảo hiểm,논 바오 히엠,1,"Ủa, nón bảo hiểm chật hả anh?",south
-chậm,쩜,1,"Hông, tại em đó. Chạy chậm chút nha.",south
 bầy,버이,1,Trời! Nó dẫn cả bầy chó tới chụp chung luôn!,south
 dắt,얏,1,"Dạ, em dắt Bông đi dạo thôi mà.",south
 dạo,야오,1,"Dạ, em dắt Bông đi dạo thôi mà.",south
+trường,쯔엉,1,Hồi đó em chạy thi cho trường đó.,south
 tài xế,따이 쎄,1,Tới rồi nè! Chú tài xế hỏi em là ai.,south
 hoảng,호앙,1,"Em hoảng quá, nói đại em là bạn gái anh.",south
 đại,다이,1,"Em hoảng quá, nói đại em là bạn gái anh.",south
@@ -442,7 +461,7 @@ lớn tiếng,런 띠엥,1,Tại bạn đọc lớn tiếng quá trời.,south
 vô lớp,보 럽,1,Hôm nay ông vô lớp tiếng Việt với tui nha?,south
 im đằng,임 당,1,Được thiệt hả? Tui ngồi im đằng sau nha.,south
 tiêu bài,띠에우 바이,1,"Dạ cô ơi, chó ăn mất tiêu bài của em rồi.",south
-nộp,놉,1,Bài tập nộp qua điện thoại mà em!,south
+suỵt,·,1,Suỵt! Cô đang đứng sau lưng bạn kìa.,south
 dây,여이,1,Đen với dây đỏ giống y chang nè cô.,south
 chảy,짜이,1,"Trời ơi cô, mắm chảy ra hết, ai cũng nhìn nè!",south
 chạy lẹ,짜이 레,1,"Ông kia kéo đi rồi! Chạy lẹ đi con, cô giữ mắm!",south
@@ -472,11 +491,9 @@ thẻ phòng,테 퐁,1,"Cửa bị khóa, thẻ phòng ở trong rồi.",south
 bán xoài,반 쏘아이,1,"Thôi, ngồi đây bán xoài với cô đi con.",south
 size m,싸이 엠,1,Dạ bên Hàn em mặc size M.,south
 mập dữ,멉 여,1,"Dạ, em hông mập dữ vậy đâu!",south
-nổi,노이,1,"Trời ơi chật ghê, em hông thở nổi!",south
 tươi,뜨어이,1,Cá tươi nè em! Mua một con đi!,south
-vô áo,보 아오,1,Á! Nó nhảy vô áo em mất tiêu rồi!,south
 móc,목,1,Đứng yên nha! Chị móc ra cho!,south
-phụ bắt,푸 밧,1,Mọi người ơi! Phụ bắt cá giùm với!,south
+phụ bắt,푸 밧,1,Bà con ơi! Phụ bắt cá giùm với!,south
 dạ lộn,야 롱,1,"Dạ lộn rồi chú ơi! Chợ Bến Thành, quay lại giùm con!",south
 cục,꿉,1,Thêm cục sạc với gậy chụp hình nha anh?,south
 dạ hoài,야 호아이,1,Anh dạ hoài dễ thương ghê! Hết một triệu nha anh.,south
@@ -484,11 +501,14 @@ thối,토이,1,"Trời ơi, năm trăm? Chú đâu có tiền thối đâu!",so
 thắng,탕,1,Trời ơi! Thắng lại! Sắp tông vô tiệm bánh mì rồi kìa!,south
 sắp tông,쌉 똥,1,Trời ơi! Thắng lại! Sắp tông vô tiệm bánh mì rồi kìa!,south
 chịu,찌우,1,Dạ… nhưng xe đâu chịu dừng!,south
-dừng,융,1,Dạ… nhưng xe đâu chịu dừng!,south
 tránh,짠,1,"Ủa, sao xe tránh mình hết vậy bà?",south
 sân bay,썬 바이,1,"Dạ chị ơi, tới sân bay bao lâu vậy chị?",south
 lề,레,1,Chị ơi! Sao chạy trên lề vậy chị?,south
 ngồi yên,응오이 옌,1,"Kẹt xe mà! Ngồi yên, đừng la!",south
+bảo hiểm,바오 히엠,1,Dừng lại coi con! Nón bảo hiểm đâu?,south
+cái nồi,까이 노이,1,Trời ơi! Cái nồi mà con đội lên vậy!,south
+tạm,땀,1,Dạ? Bà chủ nhà đưa con đội tạm mà!,south
+an toàn,안 또안,1,"Dạ, bà nói đội cho an toàn.",south
 chiếc,찌엑,1,Ở đây năm trăm chiếc xe đen đó con!,south
 nguyên bãi,응우옌 바이,1,"Ủa, sao nguyên bãi kêu tít tít vậy?",south
 áo mưa,아오 므어,1,"Chú ơi, áo mưa bao nhiêu vậy chú?",south
@@ -514,6 +534,7 @@ mì,미,1,Dạ em nấu mì gói ngon lắm chị.,south
 phần mềm,펀 멤,1,"Ủa, công ty chị làm phần mềm mà em.",south
 mỏi,모이,1,Dạ em ngồi lâu cũng hông mỏi luôn.,south
 nếu,네우,1,"Dạ tám tiếng, nếu có cà phê sữa đá.",south
+đô,도,1,"Dạ đi chị, mà đô em yếu lắm.",south
 gục,국,1,"Ủa, sếp gục mất tiêu rồi! Em còn tỉnh hả?",south
 tỉnh,띤,1,"Ủa, sếp gục mất tiêu rồi! Em còn tỉnh hả?",south
 lọc,록,1,Dạ… em uống nước lọc nãy giờ mà chị.,south

@@ -1,0 +1,257 @@
+{
+ "id": "r1_park_s5",
+ "region": "R1",
+ "variant": "south",
+ "place": "park",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "달리기",
+ "emoji": "🏃",
+ "scene": "공원. 달리기가 빠른 그녀가 잡으면 커피를 사겠다고 하자 학습자가 갑자기 빨라진다",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(여자 주인공)"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "emotion",
+ "flags": [],
+ "expressions": [
+  "một vòng",
+  "chạy thi",
+  "hèn chi",
+  "bắt được"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_park_s5_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Anh chậm dữ vậy! Mới một vòng nè.",
+   "rd": "안 쩜 여 버이! 머이 못 봉 네.",
+   "ko": "너무 느려요! 이제 한 바퀴인데요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Em chậm dữ vậy! Mới một vòng nè.",
+   "rd_f": "엠 쩜 여 버이! 머이 못 봉 네.",
+   "lemmas": [
+    [
+     "chậm",
+     "chậm",
+     "쩜"
+    ],
+    [
+     "dữ",
+     "dữ",
+     "여"
+    ],
+    [
+     "Mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "vòng",
+     "vòng",
+     "봉"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Em nhanh ghê. Anh thở hông nổi.",
+   "rd": "엠 냔 게. 안 터 홍 노이.",
+   "ko": "엄청 빠르네요. 숨이 안 쉬어져요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Anh nhanh ghê. Em thở hông nổi.",
+   "rd_f": "안 냔 게. 엠 터 홍 노이.",
+   "lemmas": [
+    [
+     "thở",
+     "thở",
+     "터"
+    ],
+    [
+     "nổi",
+     "nổi",
+     "노이"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Hồi đó em chạy thi cho trường đó.",
+   "rd": "호이 도 엠 짜이 티 쪼 쯔엉 도.",
+   "ko": "예전에 학교 대표로 뛰었어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Hồi đó anh chạy thi cho trường đó.",
+   "rd_f": "호이 도 안 짜이 티 쪼 쯔엉 도.",
+   "lemmas": [
+    [
+     "Hồi",
+     "hồi",
+     "호이"
+    ],
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ],
+    [
+     "trường",
+     "trường",
+     "쯔엉"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Hèn chi. Đợi anh với!",
+   "rd": "핸 찌. 더이 안 버이!",
+   "ko": "어쩐지. 같이 가요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Hèn chi. Đợi em với!",
+   "rd_f": "핸 찌. 더이 엠 버이!",
+   "lemmas": [
+    [
+     "Hèn chi",
+     "hèn chi",
+     "핸 찌"
+    ],
+    [
+     "Đợi",
+     "đợi",
+     "더이"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Hông đợi! Bắt được em thì em mời cà phê.",
+   "rd": "홍 더이! 밧 득 엠 티 엠 머이 까 페.",
+   "ko": "안 기다려요! 잡으면 커피 살게요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Hông đợi! Bắt được anh thì anh mời cà phê.",
+   "rd_f": "홍 더이! 밧 득 안 티 안 머이 까 페.",
+   "lemmas": [
+    [
+     "đợi",
+     "đợi",
+     "더이"
+    ],
+    [
+     "Bắt",
+     "bắt",
+     "밧"
+    ],
+    [
+     "mời",
+     "mời",
+     "머이"
+    ],
+    [
+     "cà phê",
+     "cà phê",
+     "까 페"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Thiệt hả? Vậy anh chạy nè!",
+   "rd": "티엣 하? 버이 안 짜이 네!",
+   "ko": "진짜요? 그럼 뛸게요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Thiệt hả? Vậy em chạy nè!",
+   "rd_f": "티엣 하? 버이 엠 짜이 네!",
+   "lemmas": [
+    [
+     "Thiệt",
+     "thiệt",
+     "티엣"
+    ],
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ủa, sao giờ anh nhanh dữ vậy?",
+   "rd": "우어, 싸오 여 안 냔 여 버이?",
+   "ko": "어, 왜 갑자기 빨라졌어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Ủa, sao giờ em nhanh dữ vậy?",
+   "rd_f": "우어, 싸오 여 엠 냔 여 버이?",
+   "lemmas": [
+    [
+     "giờ",
+     "giờ",
+     "여"
+    ],
+    [
+     "dữ",
+     "dữ",
+     "여"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Tại cà phê… với có em nữa.",
+   "rd": "따이 까 페… 버이 꼬 엠 느어.",
+   "ko": "커피 때문에요… 그쪽도 있고요.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "tl_f": "Tại cà phê… với có anh nữa.",
+   "rd_f": "따이 까 페… 버이 꼬 안 느어.",
+   "lemmas": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "cà phê",
+     "cà phê",
+     "까 페"
+    ]
+   ]
+  }
+ ],
+ "speakers_f": {
+  "A": "{name}",
+  "B": "anh(남자 주인공)"
+ },
+ "scene_f": "공원. 달리기가 빠른 그가 잡으면 커피를 사겠다고 하자 학습자가 갑자기 빨라진다",
+ "b_gender_f": "male"
+}

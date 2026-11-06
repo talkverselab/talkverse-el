@@ -24,19 +24,19 @@
  "twist_type": "chaos",
  "flags": [],
  "expressions": [
-  "người đầu tiên",
+  "xông đất",
   "hên xui",
   "bể",
   "đền"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_tet_s2_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_tet_s2_gemini.md)",
  "b_gender": "male",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Con là người đầu tiên vô nhà năm nay!",
-   "rd": "꼰 라 응어이 더우 띠엔 보 냐 남 나이!",
+   "tl": "Con là người xông đất nhà chú năm nay!",
+   "rd": "꼰 라 응어이 쏭 덧 냐 쭈 남 나이!",
    "ko": "네가 올해 우리 집 첫 손님이야!",
    "note": "",
    "tags": [],
@@ -48,9 +48,14 @@
      "응어이"
     ],
     [
-     "đầu tiên",
-     "đầu tiên",
-     "더우 띠엔"
+     "xông",
+     "xông",
+     "쏭"
+    ],
+    [
+     "đất",
+     "đất",
+     "덧"
     ],
     [
      "nhà",
@@ -79,22 +84,22 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Hông! Người đầu tiên quan trọng lắm đó.",
-   "rd": "홍! 응어이 더우 띠엔 꽌 쫑 람 도.",
+   "tl": "Hông! Xông đất quan trọng lắm đó.",
+   "rd": "홍! 쏭 덧 꽌 쫑 람 도.",
    "ko": "아니! 첫 손님은 아주 중요해.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Người",
-     "người",
-     "응어이"
+     "Xông",
+     "xông",
+     "쏭"
     ],
     [
-     "đầu tiên",
-     "đầu tiên",
-     "더우 띠엔"
+     "đất",
+     "đất",
+     "덧"
     ],
     [
      "quan trọng",
@@ -106,8 +111,8 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Dạ quan trọng sao chú?",
-   "rd": "야 꽌 쫑 싸오 쭈?",
+   "tl": "Dạ sao mà quan trọng vậy chú?",
+   "rd": "야 싸오 마 꽌 쫑 버이 쭈?",
    "ko": "어떻게 중요해요?",
    "note": "",
    "tags": [],
@@ -123,8 +128,8 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Cả năm nhà chú hên xui tại con đó.",
-   "rd": "까 남 냐 쭈 헨 쑤이 따이 꼰 도.",
+   "tl": "Cả năm nhà chú hên xui là do con đó.",
+   "rd": "까 남 냐 쭈 헨 쑤이 라 요 꼰 도.",
    "ko": "우리 집 한 해 운이 너한테 달렸어.",
    "note": "",
    "tags": [],
@@ -144,11 +149,6 @@
      "hên",
      "hên",
      "헨"
-    ],
-    [
-     "tại",
-     "tại",
-     "따이"
     ]
    ]
   },

@@ -1,0 +1,265 @@
+{
+ "id": "r1_moto_s9",
+ "region": "R1",
+ "variant": "south",
+ "place": "street",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "헬멧",
+ "emoji": "🛵",
+ "scene": "길가 단속. 학습자가 집주인 할머니가 준 냄비를 헬멧으로 쓰고 있다가 교통경찰에게 걸린다",
+ "speakers": {
+  "A": "{name}",
+  "B": "chú(교통경찰)"
+ },
+ "register": "polite",
+ "twist": 3,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "nón bảo hiểm",
+  "đội",
+  "cái nồi",
+  "đổi"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_moto_s9_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "b_gender": "male",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Dừng lại coi con! Nón bảo hiểm đâu?",
+   "rd": "융 라이 꼬이 꼰! 논 바오 히엠 더우?",
+   "ko": "멈춰 봐! 헬멧 어디 있어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Dừng",
+     "dừng",
+     "융"
+    ],
+    [
+     "Nón",
+     "nón",
+     "논"
+    ],
+    [
+     "bảo hiểm",
+     "bảo hiểm",
+     "바오 히엠"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Dạ, con đội trên đầu đây chú.",
+   "rd": "야, 꼰 도이 쩬 더우 더이 쭈.",
+   "ko": "네, 머리에 쓰고 있어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "con đội",
+     "con đội",
+     "꼰 도이"
+    ],
+    [
+     "trên",
+     "trên",
+     "쩬"
+    ],
+    [
+     "đầu",
+     "đầu",
+     "더우"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Trời ơi! Cái nồi mà con đội lên vậy!",
+   "rd": "쩌이 어이! 까이 노이 마 꼰 도이 렌 버이!",
+   "ko": "세상에! 냄비를 쓰고 있잖아!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Cái nồi",
+     "cái nồi",
+     "까이 노이"
+    ],
+    [
+     "con đội",
+     "con đội",
+     "꼰 도이"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Dạ? Bà chủ nhà đưa con đội tạm mà!",
+   "rd": "야? 바 쭈 냐 드어 꼰 도이 땀 마!",
+   "ko": "네? 집주인 할머니가 쓰라고 주셨는데요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chủ",
+     "chủ",
+     "쭈"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ],
+    [
+     "đưa",
+     "đưa",
+     "드어"
+    ],
+    [
+     "con đội",
+     "con đội",
+     "꼰 도이"
+    ],
+    [
+     "tạm",
+     "tạm",
+     "땀"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Trời đất! Nồi nấu canh hả con?",
+   "rd": "쩌이 덧! 노이 너우 깐 하 꼰?",
+   "ko": "세상에! 국 끓이는 냄비야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đất",
+     "đất",
+     "덧"
+    ],
+    [
+     "Nồi",
+     "nồi",
+     "노이"
+    ],
+    [
+     "nấu",
+     "nấu",
+     "너우"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Dạ, bà nói đội cho an toàn.",
+   "rd": "야, 바 노이 도이 쪼 안 또안.",
+   "ko": "네, 안전하게 쓰라고 하셨어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "đội",
+     "đội",
+     "도이"
+    ],
+    [
+     "an toàn",
+     "an toàn",
+     "안 또안"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Thôi, về nhà đổi nón đi con.",
+   "rd": "토이, 베 냐 도이 논 디 꼰.",
+   "ko": "됐어, 집에 가서 바꿔 써.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ],
+    [
+     "đổi",
+     "đổi",
+     "도이"
+    ],
+    [
+     "nón",
+     "nón",
+     "논"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Dạ… vậy con trả nồi cho bà nấu canh.",
+   "rd": "야… 버이 꼰 짜 노이 쪼 바 너우 깐.",
+   "ko": "네… 그럼 냄비 돌려드려서 국 끓이시게 할게요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "trả",
+     "trả",
+     "짜"
+    ],
+    [
+     "nồi",
+     "nồi",
+     "노이"
+    ],
+    [
+     "nấu",
+     "nấu",
+     "너우"
+    ]
+   ]
+  }
+ ]
+}

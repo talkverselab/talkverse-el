@@ -1,0 +1,230 @@
+{
+ "id": "r1_school_s5",
+ "region": "R1",
+ "variant": "south",
+ "place": "school",
+ "draft": true,
+ "purpose": [
+  "study"
+ ],
+ "domain": [
+  "study"
+ ],
+ "title": "시험",
+ "emoji": "📝",
+ "scene": "베트남어 시험. 학습자가 sẽ(미래)와 và(그리고)를 헷갈려 친구에게 답을 묻다가 선생님에게 들킨다",
+ "speakers": {
+  "A": "{name}",
+  "B": "bạn(학교 친구)"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "slip",
+ "flags": [],
+ "expressions": [],
+ "review": "2026-11-06 초안, Grok 재작성 대기",
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Bạn ơi, câu ba viết \"sẽ\" hay \"và\"?",
+   "rd": "· · · · · · · ·",
+   "ko": "3번에 sẽ 써, và 써?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "câu",
+     "câu",
+     "·"
+    ],
+    [
+     "viết",
+     "viết",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Suỵt! Cô đang đứng sau lưng bạn kìa.",
+   "rd": "· · · · · · · ·",
+   "ko": "쉿! 선생님이 네 뒤에 계셔.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Suỵt",
+     "suỵt",
+     "·"
+    ],
+    [
+     "đứng",
+     "đứng",
+     "·"
+    ],
+    [
+     "lưng",
+     "lưng",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Sau lưng hả? Mình đâu có thấy gì.",
+   "rd": "· · · · · · · ·",
+   "ko": "뒤에? 아무것도 안 보이는데.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "lưng",
+     "lưng",
+     "·"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "·"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "·"
+    ],
+    [
+     "gì",
+     "gì",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Bạn quay lại đi, chậm chậm thôi.",
+   "rd": "· · · · · · ·",
+   "ko": "돌아봐, 천천히.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chậm",
+     "chậm",
+     "·"
+    ],
+    [
+     "chậm",
+     "chậm",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Dạ… em chào cô. Cô khỏe hông?",
+   "rd": "· · · · · · ·",
+   "ko": "네… 안녕하세요, 선생님. 잘 지내세요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chào",
+     "chào",
+     "·"
+    ],
+    [
+     "khỏe",
+     "khỏe",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Cô nói bạn viết \"sẽ\" rồi nộp bài đi.",
+   "rd": "· · · · · · · · ·",
+   "ko": "선생님이 sẽ 쓰고 내래.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "·"
+    ],
+    [
+     "viết",
+     "viết",
+     "·"
+    ],
+    [
+     "nộp",
+     "nộp",
+     "·"
+    ],
+    [
+     "bài",
+     "bài",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Ủa, cô chỉ bài cho mình hả?",
+   "rd": "· · · · · · ·",
+   "ko": "어, 선생님이 답을 알려 주셨어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chỉ",
+     "chỉ",
+     "·"
+    ],
+    [
+     "bài",
+     "bài",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Hông, cô nói bạn sẽ thi lại tuần sau.",
+   "rd": "· · · · · · · · ·",
+   "ko": "아니, 다음 주에 재시험 본다고.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "·"
+    ],
+    [
+     "tuần",
+     "tuần",
+     "·"
+    ]
+   ]
+  }
+ ]
+}
