@@ -34,8 +34,8 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Con ơi, tập thể dục với tụi bà hông?",
-   "rd": "꼰 어이, 떱 테 육 버이 뚜이 바 홍?",
+   "tl": "Con ơi, tập thể dục với mấy bà hông?",
+   "rd": "꼰 어이, 떱 테 육 버이 머이 바 홍?",
    "ko": "얘야, 우리랑 체조할래?",
    "note": "tập thể dục = 운동하다 · tụi bà = 우리 할머니들",
    "tags": [],
@@ -53,7 +53,7 @@
    "speaker": "A",
    "tl": "Dạ, con chưa biết tập sao nữa.",
    "rd": "야, 꼰 쯔어 비엣 떱 싸오 느어.",
-   "ko": "저 어떻게 하는지 몰라요.",
+   "ko": "저 아직 어떻게 하는지 몰라요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -154,22 +154,22 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Ủa, sao cả công viên làm theo con vậy?",
-   "rd": "우어, 싸오 까 꽁 비엔 람 테오 꼰 버이?",
+   "tl": "Ủa, sao mọi người làm theo con vậy?",
+   "rd": "우어, 싸오 모이 응어이 람 테오 꼰 버이?",
    "ko": "어, 왜 공원 사람들이 다 저를 따라 해요?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "cả",
-     "cả",
-     "까"
+     "mọi",
+     "mọi",
+     "모이"
     ],
     [
-     "công viên",
-     "công viên",
-     "꽁 비엔"
+     "người",
+     "người",
+     "응어이"
     ],
     [
      "làm",
@@ -181,8 +181,8 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Tại con là thầy mới của tụi bà rồi!",
-   "rd": "따이 꼰 라 터이 머이 꾸어 뚜이 바 로이!",
+   "tl": "Tại con là thầy mới của mấy bà rồi!",
+   "rd": "따이 꼰 라 터이 머이 꾸어 머이 바 로이!",
    "ko": "네가 우리 새 선생님이 됐으니까!",
    "note": "thầy = 선생님",
    "tags": [],
@@ -223,6 +223,6 @@
    ]
   }
  ],
- "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_park_s2_grok_rewrite2.md): 초안과 거의 같아 말끝만 참고. Gemini 남부 검수 반영(data/review/dialogues/r1_park_s2_gemini.md)",
+ "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_park_s2_grok_rewrite2.md): 초안과 거의 같아 말끝만 참고. Gemini 남부 검수 반영(data/review/dialogues/r1_park_s2_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "b_gender": "female"
 }

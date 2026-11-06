@@ -33,8 +33,8 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Anh ăn phở tái hay chín ạ?",
-   "rd": "안 안 퍼 따이 하이 찐 아?",
+   "tl": "Dạ, anh ăn phở tái hay chín?",
+   "rd": "야, 안 안 퍼 따이 하이 찐?",
    "ko": "퍼는 살짝 익힌 고기로 드려요, 익힌 걸로 드려요?",
    "note": "tái = 살짝 익힌 · chín = 익힌",
    "tags": [],
@@ -56,19 +56,29 @@
      "따이"
     ]
    ],
-   "tl_f": "Chị ăn phở tái hay chín ạ?",
-   "rd_f": "찌 안 퍼 따이 하이 찐 아?"
+   "tl_f": "Dạ, chị ăn phở tái hay chín?",
+   "rd_f": "야, 찌 안 퍼 따이 하이 찐?"
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Ờ… cái nào ngon hơn em?",
-   "rd": "어… 까이 나오 응온 헌 엠?",
+   "tl": "Ừm… loại nào ngon hơn em?",
+   "rd": "음… 로아이 나오 응온 헌 엠?",
    "ko": "음… 어느 쪽이 더 맛있어요?",
    "note": "cái nào = 어느 것",
    "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "Ừm",
+     "ừm",
+     "음"
+    ],
+    [
+     "loại",
+     "loại",
+     "로아이"
+    ],
     [
      "nào",
      "nào",
@@ -137,28 +147,22 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Rau của anh đây nha.",
-   "rd": "라우 꾸어 안 더이 냐.",
+   "tl": "Rau của anh nè.",
+   "rd": "라우 꾸어 안 네.",
    "ko": "채소 여기 있어요.",
    "note": "rau = 채소(곁들이는 허브)",
    "tags": [],
    "twist": false,
-   "lemmas": [
-    [
-     "đây",
-     "đây",
-     "더이"
-    ]
-   ],
-   "tl_f": "Rau của chị đây nha.",
-   "rd_f": "라우 꾸어 찌 더이 냐."
+   "lemmas": [],
+   "tl_f": "Rau của chị nè.",
+   "rd_f": "라우 꾸어 찌 네."
   },
   {
    "num": 6,
    "speaker": "A",
    "tl": "Bỏ hết vô tô luôn hả em?",
    "rd": "보 헷 보 또 루온 하 엠?",
-   "ko": "전부 그릇에 넣어도 돼요?",
+   "ko": "전부 그릇에 넣는 거예요?",
    "note": "tô = 큰 그릇(남부)",
    "tags": [],
    "twist": false,
@@ -224,6 +228,6 @@
    "rd_f": "응온 마! 마이 쪼 찌 템 못 로 냐!"
   }
  ],
- "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_cafe_s2_grok_rewrite2.md) 좋은 줄 반영. Gemini 남부 검수 반영(r1_cafe_s2_gemini.md: 점원 ạ·rau của anh·숲 비유 삭제·호칭)",
+ "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_cafe_s2_grok_rewrite2.md) 좋은 줄 반영. Gemini 남부 검수 반영(r1_cafe_s2_gemini.md: 점원 ạ·rau của anh·숲 비유 삭제·호칭) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "b_gender": "male"
 }

@@ -62,13 +62,18 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Ờ… loại nào ngon hơn em?",
-   "rd": "어… 로아이 나오 응온 헌 엠?",
+   "tl": "Ừm… loại nào ngon hơn em?",
+   "rd": "음… 로아이 나오 응온 헌 엠?",
    "ko": "음… 어느 쪽이 더 맛있어요?",
    "note": "cái nào = 어느 것",
    "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "Ừm",
+     "ừm",
+     "음"
+    ],
     [
      "loại",
      "loại",
@@ -163,7 +168,7 @@
    "speaker": "A",
    "tl": "Cho hết vào bát luôn à em?",
    "rd": "쪼 헷 바오 밧 루온 아 엠?",
-   "ko": "전부 그릇에 넣어도 돼요?",
+   "ko": "전부 그릇에 넣는 거예요?",
    "note": "tô = 큰 그릇(남부)",
    "tags": [],
    "twist": false,
@@ -219,6 +224,6 @@
    "rd_f": "응온 마! 마이 쪼 찌 템 못 조 녜!"
   }
  ],
- "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_cafe_s2_north_gemini.md)",
+ "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_cafe_s2_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "b_gender": "male"
 }

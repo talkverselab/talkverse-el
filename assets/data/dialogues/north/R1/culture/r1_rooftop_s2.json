@@ -27,8 +27,7 @@
   "đắt quá",
   "được không",
   "thêm",
-  "luôn",
-  "mà"
+  "luôn"
  ],
  "turns": [
   {
@@ -142,8 +141,8 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Vâng… nhưng cháu đâu cần mũ ạ.",
-   "rd": "벙… 니응 짜우 더우 껀 무 아.",
+   "tl": "Vâng… nhưng cháu có cần mũ đâu ạ.",
+   "rd": "벙… 니응 짜우 꼬 껀 무 더우 아.",
    "ko": "저… 모자는 필요 없는데요.",
    "note": "đâu cần = 필요 없다(남부)",
    "tags": [],
@@ -155,11 +154,6 @@
      "니응"
     ],
     [
-     "đâu",
-     "đâu",
-     "더우"
-    ],
-    [
      "cần",
      "cần",
      "껀"
@@ -168,6 +162,11 @@
      "mũ",
      "mũ",
      "무"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
     ]
    ]
   },
@@ -211,46 +210,26 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Ơ cô, cháu trả ít tiền mà được nhiều đồ thế ạ?",
-   "rd": "어 꼬, 짜우 짜 잇 띠엔 마 드억 니에우 도 테 아?",
-   "ko": "어 아주머니, 돈은 덜 냈는데 물건을 이렇게 많이 받아요?",
+   "tl": "Ơ cô, sao cô cho cháu nhiều thế ạ?",
+   "rd": "어 꼬, 싸오 꼬 쪼 짜우 니에우 테 아?",
+   "ko": "어 아주머니, 왜 이렇게 많이 주세요?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "trả",
-     "trả",
-     "짜"
-    ],
-    [
-     "ít",
-     "ít",
-     "잇"
-    ],
-    [
-     "tiền",
-     "tiền",
-     "띠엔"
-    ],
-    [
      "nhiều",
      "nhiều",
      "니에우"
-    ],
-    [
-     "đồ",
-     "đồ",
-     "도"
     ]
    ]
   },
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Vì cháu đáng yêu. Mai dẫn bạn đến mua nhé!",
-   "rd": "비 짜우 당 이에우. 마이 전 반 덴 무어 녜!",
-   "ko": "네가 귀여워서. 내일 친구들 데리고 와!",
+   "tl": "Vì cháu khéo miệng. Mai dẫn bạn đến mua nhé!",
+   "rd": "비 짜우 캐오 미엥. 마이 전 반 덴 무어 녜!",
+   "ko": "네가 말을 예쁘게 해서. 내일 친구들 데리고 와!",
    "note": "dẫn = 데려오다 — 장사 수완 한 방",
    "tags": [],
    "twist": false,
@@ -261,14 +240,9 @@
      "비"
     ],
     [
-     "đáng",
-     "đáng",
-     "당"
-    ],
-    [
-     "yêu",
-     "yêu",
-     "이에우"
+     "khéo miệng",
+     "khéo miệng",
+     "캐오 미엥"
     ],
     [
      "dẫn",
@@ -278,6 +252,6 @@
    ]
   }
  ],
- "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_rooftop_s2_north_gemini.md)",
+ "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_rooftop_s2_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "b_gender": "female"
 }

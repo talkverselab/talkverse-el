@@ -35,8 +35,8 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Ơ! Xin lỗi anh, chó em chạy lung tung quá.",
-   "rd": "어! 씬 로이 안, 쪼 엠 짜이 룽 뚱 꽈.",
+   "tl": "Ơ! Xin lỗi anh, chó nhà em chạy lung tung quá.",
+   "rd": "어! 씬 로이 안, 쪼 냐 엠 짜이 룽 뚱 꽈.",
    "ko": "어머! 죄송해요, 저희 강아지가 막 뛰어다녀서요.",
    "note": "lung tung = 마구·이리저리 — 여성이 먼저 말을 검",
    "tags": [],
@@ -53,6 +53,11 @@
      "쪼"
     ],
     [
+     "nhà",
+     "nhà",
+     "냐"
+    ],
+    [
      "chạy",
      "chạy",
      "짜이"
@@ -63,8 +68,8 @@
      "룽 뚱"
     ]
    ],
-   "tl_f": "Ơ! Xin lỗi em, chó anh chạy lung tung quá.",
-   "rd_f": "어! 씬 로이 엠, 쪼 안 짜이 룽 뚱 꽈.",
+   "tl_f": "Ơ! Xin lỗi em, chó nhà anh chạy lung tung quá.",
+   "rd_f": "어! 씬 로이 엠, 쪼 냐 안 짜이 룽 뚱 꽈.",
    "ko_f": "앗! 죄송해요, 제 강아지가 막 뛰어다녀서요."
   },
   {
@@ -88,8 +93,6 @@
      "이에우"
     ]
    ],
-   "tl_f": "Không sao đâu ạ. Nó đáng yêu quá.",
-   "rd_f": "콩 싸오 더우 아. 노 당 이에우 꽈.",
    "lemmas_f": [
     [
      "đâu",
@@ -106,7 +109,9 @@
      "yêu",
      "이에우"
     ]
-   ]
+   ],
+   "tl_f": "Không sao đâu ạ. Nó đáng yêu quá.",
+   "rd_f": "콩 싸오 더우 아. 노 당 이에우 꽈."
   },
   {
    "num": 3,
@@ -175,8 +180,8 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Dạ! Một, hai, ba… ơ, Bông đâu rồi?",
-   "rd": "자! 못, 하이, 바… 어, 봉 더우 조이?",
+   "tl": "Vâng! Một, hai, ba… ơ, Bông đâu rồi?",
+   "rd": "벙! 못, 하이, 바… 어, 봉 더우 조이?",
    "ko": "네! 하나, 둘, 셋… 어, 봉 어디 갔지?",
    "note": "đâu rồi = 어디 갔지",
    "tags": [],
@@ -202,7 +207,7 @@
    "speaker": "A",
    "tl": "Ối giời! Nó dẫn cả đàn chó đến chụp chung!",
    "rd": "오이 저이! 노 전 까 단 쪼 덴 쭙 쭝!",
-   "ko": "헉! 동네 개들을 다 데려와서 같이 찍어요!",
+   "ko": "헉! 개 떼를 데려와서 같이 찍으러 왔어요!",
    "note": "카오스: dẫn = 데려오다 · cả bầy = 무리 전체",
    "tags": [],
    "twist": true,
@@ -316,7 +321,7 @@
    "rd_f": "아인 뎁 녓 더이 엠 더이. 안 그이 쪼 엠 녜 아?"
   }
  ],
- "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_park_s3_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_park_s3_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
+ "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_park_s3_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_park_s3_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "b_gender": "female",
  "speakers_f": {
   "A": "{name}",

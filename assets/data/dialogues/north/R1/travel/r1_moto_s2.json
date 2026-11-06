@@ -64,8 +64,8 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Anh lấy gói một tháng nhé anh?",
-   "rd": "안 러이 고이 못 탕 녜 안?",
+   "tl": "Anh lấy gói một tháng nhé ạ?",
+   "rd": "안 러이 고이 못 탕 녜 아?",
    "ko": "한 달짜리로 하실래요?",
    "note": "gói = 요금제",
    "tags": [],
@@ -87,15 +87,15 @@
      "탕"
     ]
    ],
-   "tl_f": "Chị lấy gói một tháng nhé chị?",
-   "rd_f": "찌 러이 고이 못 탕 녜 찌?"
+   "tl_f": "Chị lấy gói một tháng nhé ạ?",
+   "rd_f": "찌 러이 고이 못 탕 녜 아?"
   },
   {
    "num": 4,
    "speaker": "A",
    "tl": "Vâng, được, được.",
    "rd": "벙, 드억, 드억.",
-   "ko": "네, 좋아요, 좋아요.",
+   "ko": "네, 알겠어요, 알겠어요.",
    "note": "dạ 연발 — 한국인의 '네' 습관 패러디(의도). được 만 쓰면 거만하게 들릴 수 있어 dạ 와 함께",
    "tags": [],
    "twist": false,
@@ -104,8 +104,8 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Anh lấy thêm sạc dự phòng với gậy tự sướng nhé?",
-   "rd": "안 러이 템 싹 즈 퐁 버이 거이 뜨 쓰엉 녜?",
+   "tl": "Anh lấy thêm sạc dự phòng với gậy tự sướng nhé ạ?",
+   "rd": "안 러이 템 싹 즈 퐁 버이 거이 뜨 쓰엉 녜 아?",
    "ko": "충전기랑 셀카봉도 같이 하실래요?",
    "note": "cục sạc = 충전기(남부) · gậy chụp hình = 셀카봉",
    "tags": [],
@@ -147,8 +147,8 @@
      "쓰엉"
     ]
    ],
-   "tl_f": "Chị lấy thêm sạc dự phòng với gậy tự sướng nhé?",
-   "rd_f": "찌 러이 템 싹 즈 퐁 버이 거이 뜨 쓰엉 녜?"
+   "tl_f": "Chị lấy thêm sạc dự phòng với gậy tự sướng nhé ạ?",
+   "rd_f": "찌 러이 템 싹 즈 퐁 버이 거이 뜨 쓰엉 녜 아?"
   },
   {
    "num": 6,
@@ -241,6 +241,6 @@
    "rd_f": "못 찌에우?! 토이, 찌 러이 씸 토이!"
   }
  ],
- "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_moto_s2_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
+ "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_moto_s2_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "b_gender": "male"
 }

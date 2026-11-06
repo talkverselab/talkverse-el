@@ -81,23 +81,13 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Không sao, ở đây ai cũng hát dở.",
-   "rd": "콩 싸오, 어 더이 아이 꿍 핫 여.",
-   "ko": "괜찮아, 여기선 다 못 불러.",
+   "tl": "Không sao, tụi mình ai cũng hát dở.",
+   "rd": "콩 싸오, 뚜이 민 아이 꿍 핫 여.",
+   "ko": "괜찮아, 우리 다 못 불러.",
    "note": "ai cũng = 누구나 다",
    "tags": [],
    "twist": false,
    "lemmas": [
-    [
-     "ở",
-     "ở",
-     "어"
-    ],
-    [
-     "đây",
-     "đây",
-     "더이"
-    ],
     [
      "hát",
      "hát",
@@ -209,13 +199,18 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Họ tưởng ông là ca sĩ Hàn đó! Giọng hay ghê…",
-   "rd": "호 뜨엉 옹 라 까 씨 한 도! 영 하이 게…",
+   "tl": "Người ta tưởng ông là ca sĩ Hàn đó! Giọng hay ghê…",
+   "rd": "응어이 따 뜨엉 옹 라 까 씨 한 도! 영 하이 게…",
    "ko": "너를 한국 가수인 줄 알아! 목소리 진짜 좋다…",
    "note": "tưởng = ~인 줄 알다 · ca sĩ = 가수 · giọng = 목소리 — 심쿵",
    "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "Người",
+     "người",
+     "응어이"
+    ],
     [
      "tưởng",
      "tưởng",
@@ -237,8 +232,8 @@
      "영"
     ]
    ],
-   "tl_f": "Họ tưởng bà là ca sĩ Hàn đó! Giọng hay ghê…",
-   "rd_f": "호 뜨엉 바 라 까 씨 한 도! 영 하이 게…"
+   "tl_f": "Người ta tưởng bà là ca sĩ Hàn đó! Giọng hay ghê…",
+   "rd_f": "응어이 따 뜨엉 바 라 까 씨 한 도! 영 하이 게…"
   },
   {
    "num": 8,
@@ -268,6 +263,6 @@
    ]
   }
  ],
- "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_rooftop_s3_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 Grok 주간 한도(11/9 초기화)로 Grok 재작성 생략 — 한도 풀리면 1회. Gemini 남부 검수 반영(data/review/dialogues/r1_rooftop_s3_gemini.md)",
+ "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_rooftop_s3_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 Grok 주간 한도(11/9 초기화)로 Grok 재작성 생략 — 한도 풀리면 1회. Gemini 남부 검수 반영(data/review/dialogues/r1_rooftop_s3_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "b_gender": "female"
 }

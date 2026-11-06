@@ -185,7 +185,7 @@
    "speaker": "A",
    "tl": "Trời! Nó dẫn cả bầy chó tới chụp chung luôn!",
    "rd": "쩌이! 노 연 까 버이 쪼 떠이 쭙 쭝 루온!",
-   "ko": "헉! 동네 개들을 다 데려와서 같이 찍어요!",
+   "ko": "헉! 개 떼를 데려와서 같이 찍어요!",
    "note": "카오스: dẫn = 데려오다 · cả bầy = 무리 전체",
    "tags": [],
    "twist": true,
@@ -220,8 +220,8 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Tấm này toàn chó hết, chỉ có hai người thôi!",
-   "rd": "떰 나이 또안 쪼 헷, 찌 꼬 하이 응어이 토이!",
+   "tl": "Tấm này toàn chó không à, chỉ có hai người thôi!",
+   "rd": "떰 나이 또안 쪼 콩 아, 찌 꼬 하이 응어이 토이!",
    "ko": "이 사진 온통 개예요, 사람은 둘뿐!",
    "note": "",
    "tags": [],
@@ -257,22 +257,22 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Hình đẹp nhất đời anh đó. Em gửi cho anh nha?",
-   "rd": "힌 뎁 녓 더이 안 도. 엠 그이 쪼 안 냐?",
+   "tl": "Hình để đời của anh đó. Em gửi cho anh nha?",
+   "rd": "힌 데 더이 꾸어 안 도. 엠 그이 쪼 안 냐?",
    "ko": "제 인생 사진이에요. 저한테 보내 줄래요?",
    "note": "gửi cho anh = 나한테 보내다 — 연락처를 묻는 여운(심쿵)",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Hình đẹp",
-     "hình đẹp",
-     "힌 뎁"
+     "Hình",
+     "hình",
+     "힌"
     ],
     [
-     "nhất",
-     "nhất",
-     "녓"
+     "để",
+     "để",
+     "데"
     ],
     [
      "đời",
@@ -285,11 +285,11 @@
      "그이"
     ]
    ],
-   "tl_f": "Hình đẹp nhất đời em đó. Anh gửi cho em nha?",
-   "rd_f": "힌 뎁 녓 더이 엠 도. 안 그이 쪼 엠 냐?"
+   "tl_f": "Hình để đời của em đó. Anh gửi cho em nha?",
+   "rd_f": "힌 데 더이 꾸어 엠 도. 안 그이 쪼 엠 냐?"
   }
  ],
- "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_park_s3_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 Grok 주간 한도(11/9 초기화)로 Grok 재작성 생략 — 한도 풀리면 1회. Gemini 남부 검수 반영(data/review/dialogues/r1_park_s3_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
+ "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_park_s3_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 Grok 주간 한도(11/9 초기화)로 Grok 재작성 생략 — 한도 풀리면 1회. Gemini 남부 검수 반영(data/review/dialogues/r1_park_s3_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "b_gender": "female",
  "speakers_f": {
   "A": "{name}",

@@ -57,7 +57,7 @@
    "speaker": "B",
    "tl": "\"Bà quý cháu\" viết liền, không dấu nhé.",
    "rd": "\"바 꾸이 짜우\" 비엣 리엔, 콩 저우 녜.",
-   "ko": "'바꾸이짜우'(할머니가 너 예뻐해) 붙여서, 성조 없이 써.",
+   "ko": "'바꾸이짜우'(할머니가 너 예뻐해) 붙여서, 부호 없이 써.",
    "note": "viết liền = 붙여 쓰다 · dấu = 성조 부호 — 심쿵(다정한 비밀번호)",
    "tags": [],
    "twist": false,
@@ -89,7 +89,7 @@
    "speaker": "A",
    "tl": "Vâng… \"baquychau\". Ơ, sai rồi bà ạ.",
    "rd": "벙… \"바꾸이짜우\". 어, 싸이 조이 바 아.",
-   "ko": "네… '바꾸이짜우'. 어, 틀렸대요 할머니.",
+   "ko": "네… '바꾸이짜우'. 어, 틀렸어요 할머니.",
    "note": "sai = 틀리다",
    "tags": [],
    "twist": false,
@@ -174,9 +174,9 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Ơ, thế sao lại có hai mươi người đang dùng ạ?",
-   "rd": "어, 테 싸오 라이 꼬 하이 므어이 응어이 당 중 아?",
-   "ko": "어, 그럼 왜 스무 명이 쓰고 있어요?",
+   "tl": "Ơ, thế sao lại có hai mươi máy đang dùng ạ?",
+   "rd": "어, 테 싸오 라이 꼬 하이 므어이 마이 당 중 아?",
+   "ko": "어, 그럼 왜 스무 대가 쓰고 있어요?",
    "note": "hai chục = 스물(남부 구어) · xài = 쓰다(남부)",
    "tags": [],
    "twist": true,
@@ -192,9 +192,9 @@
      "므어이"
     ],
     [
-     "người",
-     "người",
-     "응어이"
+     "máy",
+     "máy",
+     "마이"
     ],
     [
      "dùng",
@@ -241,6 +241,6 @@
    ]
   }
  ],
- "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_home_s2_north_gemini.md)",
+ "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_home_s2_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "b_gender": "female"
 }

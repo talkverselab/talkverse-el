@@ -166,7 +166,7 @@
    "speaker": "B",
    "tl": "Một, hai, ba, dô!",
    "rd": "못, 하이, 바, 요!",
-   "ko": "하나, 둘, 셋, 들어가자!",
+   "ko": "하나, 둘, 셋, 건배!",
    "note": "dô = 건배 구호(남부, 마시자!)",
    "tags": [
     "expr:dô"
@@ -185,7 +185,7 @@
    "speaker": "A",
    "tl": "Dô! …Ủa, sao bà cạn ly luôn vậy?",
    "rd": "요! …우어, 싸오 바 깐 리 루온 버이?",
-   "ko": "들어가자! …어, 왜 한 잔을 다 비워?",
+   "ko": "건배! …어, 왜 한 잔을 다 비워?",
    "note": "반전: dô 는 원샷하자는 뜻",
    "tags": [
     "twist:의외 사실",
@@ -273,6 +273,6 @@
   }
  ],
  "twist_type": "reveal",
- "review": "2026-11-03 Grok v2(카오스·심쿵, data/review/dialogues/r1_rooftop_s1_grok_rewrite2.md) 좋은 줄 반영 + 카오스 보강. Gemini 남부 검수 반영(r1_rooftop_s1_gemini.md: nhậu·ăn ốc uống bia·친구 호칭 ông/bà–tui·dô 번역)",
+ "review": "2026-11-03 Grok v2(카오스·심쿵, data/review/dialogues/r1_rooftop_s1_grok_rewrite2.md) 좋은 줄 반영 + 카오스 보강. Gemini 남부 검수 반영(r1_rooftop_s1_gemini.md: nhậu·ăn ốc uống bia·친구 호칭 ông/bà–tui·dô 번역) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "b_gender": "female"
 }

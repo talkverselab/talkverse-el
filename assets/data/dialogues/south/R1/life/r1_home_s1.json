@@ -171,8 +171,8 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Dạ, vậy con ăn một chút thôi.",
-   "rd": "야, 버이 꼰 안 못 쭛 토이.",
+   "tl": "Dạ, vậy cho con ăn chút xíu thôi nha.",
+   "rd": "야, 버이 쪼 꼰 안 쭛 씨우 토이 냐.",
    "ko": "네, 그럼 조금만 먹을게요.",
    "note": "một chút thôi = 조금만",
    "tags": [
@@ -186,9 +186,9 @@
      "안"
     ],
     [
-     "một chút",
-     "một chút",
-     "못 쭛"
+     "chút xíu",
+     "chút xíu",
+     "쭛 씨우"
     ]
    ]
   },
@@ -197,7 +197,7 @@
    "speaker": "B",
    "tl": "Giỏi! Mai bà nấu gấp đôi, kêu cả xóm qua nha.",
    "rd": "요이! 마이 바 너우 접 도이, 께우 까 쏨 꽈 냐.",
-   "ko": "착하다! 내일은 두 배로 하고, 동네 사람들 다 부를게.",
+   "ko": "기특하다! 내일은 두 배로 하고, 동네 사람들 다 부를게.",
    "note": "카오스: 조금 먹었더니 내일은 두 배 + 동네 잔치. cả xóm = 온 동네",
    "tags": [
     "twist:카오스"
@@ -282,6 +282,6 @@
   }
  ],
  "twist_type": "chaos",
- "review": "2026-11-03 Grok v2(카오스·심쿵, data/review/dialogues/r1_home_s1_grok_rewrite2.md) 좋은 줄 반영 + 카오스 보강. Gemini 남부 검수 반영(r1_home_s1_gemini.md: 2턴 공손·5턴 관용구 ngoan bà thương·8턴 어순·Hàn Quốc)",
+ "review": "2026-11-03 Grok v2(카오스·심쿵, data/review/dialogues/r1_home_s1_grok_rewrite2.md) 좋은 줄 반영 + 카오스 보강. Gemini 남부 검수 반영(r1_home_s1_gemini.md: 2턴 공손·5턴 관용구 ngoan bà thương·8턴 어순·Hàn Quốc) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "b_gender": "female"
 }

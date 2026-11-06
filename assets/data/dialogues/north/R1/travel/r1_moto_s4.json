@@ -33,9 +33,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Chú ơi, xe này có đi chợ Bến Thành không ạ?",
-   "rd": "쭈 어이, 쎄 나이 꼬 디 쩌 벤 탄 콩 아?",
-   "ko": "아저씨, 이 버스 벤탄 시장 가요?",
+   "tl": "Chú ơi, xe này có đi chợ Đồng Xuân không ạ?",
+   "rd": "쭈 어이, 쎄 나이 꼬 디 쩌 동 쑤언 콩 아?",
+   "ko": "아저씨, 이 버스 동쑤언 시장 가요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -46,9 +46,9 @@
      "쩌"
     ],
     [
-     "Bến Thành",
-     "bến thành",
-     "벤 탄"
+     "Đồng Xuân",
+     "đồng xuân",
+     "동 쑤언"
     ]
    ]
   },
@@ -131,8 +131,8 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Thế… cháu phải xuống ạ chú?",
-   "rd": "테… 짜우 파이 쑤옹 아 쭈?",
+   "tl": "Thế… cháu phải xuống ạ?",
+   "rd": "테… 짜우 파이 쑤옹 아?",
    "ko": "그럼… 내려야 해요?",
    "note": "",
    "tags": [],
@@ -150,7 +150,7 @@
    "speaker": "B",
    "tl": "Khoan! Ai có tiền lẻ không? Cứu cháu này với!",
    "rd": "코안! 아이 꼬 띠엔 레 콩? 끄우 짜우 나이 버이!",
-   "ko": "잠깐! 잔돈 있는 분? 이 애 좀 살려 줘요!",
+   "ko": "잠깐! 잔돈 있는 분? 이 애 좀 도와줘요!",
    "note": "카오스 시작: tiền lẻ = 잔돈 · ai = 누구",
    "tags": [],
    "twist": true,
@@ -199,7 +199,7 @@
    "speaker": "B",
    "tl": "Người ở đây tốt bụng mà… chú cũng muốn cho luôn!",
    "rd": "응어이 어 더이 똣 붕 마… 쭈 꿍 무온 쪼 루온!",
-   "ko": "여기 사람들 인심 좋거든… 아저씨도 주고 싶네!",
+   "ko": "여기 사람들 인심 좋거든… 아저씨도 그냥 태워 주고 싶네!",
    "note": "tốt bụng = 마음씨 좋다 — 다정한 끝",
    "tags": [],
    "twist": false,
@@ -232,6 +232,6 @@
    ]
   }
  ],
- "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_moto_s4_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_moto_s4_north_gemini.md)",
+ "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_moto_s4_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_moto_s4_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "b_gender": "male"
 }

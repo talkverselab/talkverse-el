@@ -124,8 +124,8 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Không sao! Bà và mẹ cháu nói bằng tay.",
-   "rd": "콩 싸오! 바 바 메 짜우 노이 방 따이.",
+   "tl": "Không sao! Bà và mẹ cháu ra hiệu bằng tay.",
+   "rd": "콩 싸오! 바 바 메 짜우 자 히에우 방 따이.",
    "ko": "괜찮아! 할머니랑 엄마는 손짓으로 하면 돼.",
    "note": "và = ~와/그리고 · bằng tay = 손으로",
    "tags": [],
@@ -137,9 +137,9 @@
      "메"
     ],
     [
-     "nói",
-     "nói",
-     "노이"
+     "ra hiệu",
+     "ra hiệu",
+     "자 히에우"
     ],
     [
      "bằng",
@@ -151,17 +151,17 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Ơ… sao hai người cười mãi thế bà?",
-   "rd": "어… 싸오 하이 응어이 끄어이 마이 테 바?",
+   "tl": "Ơ… sao bà với mẹ cười mãi thế ạ?",
+   "rd": "어… 싸오 바 버이 메 끄어이 마이 테 아?",
    "ko": "어… 왜 두 분이 계속 웃고 계세요, 할머니?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "người",
-     "người",
-     "응어이"
+     "mẹ",
+     "mẹ",
+     "메"
     ],
     [
      "cười",
@@ -247,8 +247,8 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Mẹ cháu bảo: \"Ở đấy luôn đi, khỏi về!\"",
-   "rd": "메 짜우 바오: \"어 더이 루온 디, 코이 베!\"",
+   "tl": "Mẹ cháu bảo: \"Ở đấy luôn đi, đừng về!\"",
+   "rd": "메 짜우 바오: \"어 더이 루온 디, 등 베!\"",
    "ko": "엄마가 '거기서 그냥 살아, 오지 마!'래.",
    "note": "khỏi về = 안 돌아와도 돼 — 카오스 한 방",
    "tags": [],
@@ -270,13 +270,13 @@
      "어"
     ],
     [
-     "khỏi",
-     "khỏi",
-     "코이"
+     "đừng",
+     "đừng",
+     "등"
     ]
    ]
   }
  ],
- "review": "2026-11-04 Grok 재작성(data/review/dialogues/r1_home_s4_grok_rewrite2.md) 반영 — 5·6번 보강. 그 전: 2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_home_s4_north_gemini.md)",
+ "review": "2026-11-04 Grok 재작성(data/review/dialogues/r1_home_s4_grok_rewrite2.md) 반영 — 5·6번 보강. 그 전: 2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_home_s4_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "b_gender": "female"
 }

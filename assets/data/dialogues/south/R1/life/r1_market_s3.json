@@ -34,17 +34,17 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Chị ơi, em muốn mua thuốc.",
-   "rd": "찌 어이, 엠 무온 무어 투옥.",
-   "ko": "저기요, 약 사고 싶어요.",
+   "tl": "Chị ơi, chị bán thuốc cho em.",
+   "rd": "찌 어이, 찌 반 투옥 쪼 엠.",
+   "ko": "저기요, 약 좀 주세요.",
    "note": "muốn = 원하다 · thuốc = 약",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "muốn",
-     "muốn",
-     "무온"
+     "bán",
+     "bán",
+     "반"
     ],
     [
      "thuốc",
@@ -196,8 +196,8 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Không! Bụng! Cái bụng nè chị!",
-   "rd": "콩! 붕! 까이 붕 네 찌!",
+   "tl": "Dạ không! Bụng! Cái bụng nè chị!",
+   "rd": "야 콩! 붕! 까이 붕 네 찌!",
    "ko": "아니요! 배요! 이 배요!",
    "note": "bụng = 배",
    "tags": [],
@@ -218,8 +218,8 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "À, đau bụng. Uống thuốc này, đừng ăn bún nữa nha!",
-   "rd": "아, 다우 붕. 우옹 투옥 나이, 등 안 분 느어 냐!",
+   "tl": "À, đau bụng. Uống thuốc này đi, đừng ăn bún nữa nha!",
+   "rd": "아, 다우 붕. 우옹 투옥 나이 디, 등 안 분 느어 냐!",
    "ko": "아, 배가 아프구나. 이 약 먹고, 분은 그만 먹어요!",
    "note": "đừng = ~하지 마 — 외우고 싶은 한 줄",
    "tags": [],
@@ -258,6 +258,6 @@
    ]
   }
  ],
- "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_market_s3_grok_rewrite2.md): 초안과 거의 같아 말끝만 참고. Gemini 남부 검수 반영(data/review/dialogues/r1_market_s3_gemini.md)",
+ "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_market_s3_grok_rewrite2.md): 초안과 거의 같아 말끝만 참고. Gemini 남부 검수 반영(data/review/dialogues/r1_market_s3_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "b_gender": "female"
 }

@@ -94,7 +94,7 @@
    "speaker": "A",
    "tl": "Dạ, mắc quá cô ơi! Bớt chút nha cô.",
    "rd": "야, 막 꽈 꼬 어이! 벗 쭛 냐 꼬.",
-   "ko": "어머, 너무 비싸요 아주머니! 좀 깎아 주세요.",
+   "ko": "아이고, 너무 비싸요 아주머니! 좀 깎아 주세요.",
    "note": "mắc = 비싸다(남부, 북부는 đắt). bớt = 깎다",
    "tags": [
     "expr:mắc quá",
@@ -265,8 +265,8 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Trời ơi! Lấy đi, cô cho luôn đó.",
-   "rd": "쩌이 어이! 러이 디, 꼬 쪼 루온 도.",
+   "tl": "Trời ơi! Lấy đi, cô bán luôn đó.",
+   "rd": "쩌이 어이! 러이 디, 꼬 반 루온 도.",
    "ko": "아이고! 가져가, 3만 동에 그냥 줄게.",
    "note": "cho luôn = 그냥 줘 버리다 — 외우고 싶은 한 줄",
    "tags": [
@@ -279,11 +279,16 @@
      "Lấy",
      "lấy",
      "러이"
+    ],
+    [
+     "bán",
+     "bán",
+     "반"
     ]
    ]
   }
  ],
- "review": "2026-11-03 Grok v2(카오스·심쿵, data/review/dialogues/r1_market_s1_grok_rewrite2.md) 좋은 줄 반영 + 카오스 보강. Gemini 남부 검수 반영(r1_market_s1_gemini.md: 3턴 공손하게·7턴 어순·8턴 번역)",
+ "review": "2026-11-03 Grok v2(카오스·심쿵, data/review/dialogues/r1_market_s1_grok_rewrite2.md) 좋은 줄 반영 + 카오스 보강. Gemini 남부 검수 반영(r1_market_s1_gemini.md: 3턴 공손하게·7턴 어순·8턴 번역) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "twist_type": "reveal",
  "b_gender": "female"
 }

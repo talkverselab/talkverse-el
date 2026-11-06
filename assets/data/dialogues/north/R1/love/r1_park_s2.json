@@ -51,7 +51,7 @@
    "speaker": "A",
    "tl": "Vâng, cháu chưa biết tập thế nào ạ.",
    "rd": "벙, 짜우 쯔어 비엣 떱 테 나오 아.",
-   "ko": "저 어떻게 하는지 몰라요.",
+   "ko": "저 아직 어떻게 하는지 몰라요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -108,8 +108,8 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Vâng… một, hai, ba, bốn… thế này ạ bà?",
-   "rd": "벙… 못, 하이, 바, 본… 테 나이 아 바?",
+   "tl": "Vâng… một, hai, ba, bốn… thế này hả bà?",
+   "rd": "벙… 못, 하이, 바, 본… 테 나이 하 바?",
    "ko": "하나, 둘, 셋, 넷… 이렇게요?",
    "note": "như vầy = 이렇게(남부)",
    "tags": [],
@@ -178,17 +178,17 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Vì cháu thành thầy mới của các bà rồi!",
-   "rd": "비 짜우 탄 터이 머이 꾸어 깍 바 조이!",
+   "tl": "Tại cháu thành thầy mới của các bà rồi!",
+   "rd": "따이 짜우 탄 터이 머이 꾸어 깍 바 조이!",
    "ko": "네가 우리 새 선생님이 됐으니까!",
    "note": "thầy = 선생님",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Vì",
-     "vì",
-     "비"
+     "Tại",
+     "tại",
+     "따이"
     ],
     [
      "thành",
@@ -210,8 +210,8 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Giời… thế mai cháu sẽ đến sớm ạ.",
-   "rd": "저이… 테 마이 짜우 쎄 덴 썸 아.",
+   "tl": "Giời… thế mai cháu sẽ đến sớm nhé bà.",
+   "rd": "저이… 테 마이 짜우 쎄 덴 썸 녜 바.",
    "ko": "아이고… 그럼 내일 일찍 올게요 할머니.",
    "note": "sẽ = ~할 것이다 — 다정한 끝",
    "tags": [],
@@ -225,6 +225,6 @@
    ]
   }
  ],
- "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_park_s2_north_gemini.md)",
+ "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_park_s2_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "b_gender": "female"
 }

@@ -33,8 +33,8 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Chú ơi, xe này đi chợ Bến Thành hông?",
-   "rd": "쭈 어이, 쎄 나이 디 쩌 벤 탄 홍?",
+   "tl": "Dạ chú ơi, xe này đi chợ Bến Thành hông chú?",
+   "rd": "야 쭈 어이, 쎄 나이 디 쩌 벤 탄 홍 쭈?",
    "ko": "아저씨, 이 버스 벤탄 시장 가요?",
    "note": "",
    "tags": [],
@@ -99,8 +99,8 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Trời ơi, năm trăm? Chú đâu có tiền thối nè!",
-   "rd": "쩌이 어이, 남 짬? 쭈 더우 꼬 띠엔 토이 네!",
+   "tl": "Trời ơi, năm trăm? Chú đâu có tiền thối đâu!",
+   "rd": "쩌이 어이, 남 짬? 쭈 더우 꼬 띠엔 토이 더우!",
    "ko": "아이고, 50만? 거스름돈이 없는데!",
    "note": "tiền thối = 거스름돈(남부)",
    "tags": [],
@@ -125,6 +125,11 @@
      "thối",
      "thối",
      "토이"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
     ]
    ]
   },
@@ -142,9 +147,9 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Khoan! Ai có tiền lẻ hông? Cứu con này với!",
-   "rd": "코안! 아이 꼬 띠엔 레 홍? 끄우 꼰 나이 버이!",
-   "ko": "잠깐! 잔돈 있는 분? 이 애 좀 살려 줘요!",
+   "tl": "Khoan! Ai có tiền lẻ hông? Cứu đứa nhỏ này với!",
+   "rd": "코안! 아이 꼬 띠엔 레 홍? 끄우 드어 뇨 나이 버이!",
+   "ko": "잠깐! 잔돈 있는 분? 이 애 좀 도와줘요!",
    "note": "카오스 시작: tiền lẻ = 잔돈 · ai = 누구",
    "tags": [],
    "twist": true,
@@ -158,23 +163,38 @@
      "Cứu",
      "cứu",
      "끄우"
+    ],
+    [
+     "đứa",
+     "đứa",
+     "드어"
+    ],
+    [
+     "nhỏ",
+     "nhỏ",
+     "뇨"
     ]
    ]
   },
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Ủa… sao cả xe đưa tiền cho con vậy?",
-   "rd": "우어… 싸오 까 쎄 드어 띠엔 쪼 꼰 버이?",
+   "tl": "Dạ… sao mọi người đưa tiền cho con vậy chú?",
+   "rd": "야… 싸오 모이 응어이 드어 띠엔 쪼 꼰 버이 쭈?",
    "ko": "어… 왜 버스 사람들이 다 저한테 돈을 줘요?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "cả",
-     "cả",
-     "까"
+     "mọi",
+     "mọi",
+     "모이"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
     ],
     [
      "đưa",
@@ -193,7 +213,7 @@
    "speaker": "B",
    "tl": "Người Sài Gòn tốt bụng mà… chú cũng muốn cho luôn!",
    "rd": "응어이 싸이 곤 똣 붕 마… 쭈 꿍 무온 쪼 루온!",
-   "ko": "사이공 사람들 인심 좋거든… 아저씨도 주고 싶네!",
+   "ko": "사이공 사람들 인심 좋거든… 아저씨도 그냥 태워 주고 싶네!",
    "note": "tốt bụng = 마음씨 좋다 — 다정한 끝",
    "tags": [],
    "twist": false,
@@ -221,6 +241,6 @@
    ]
   }
  ],
- "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_moto_s4_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 Grok 주간 한도(11/9 초기화)로 Grok 재작성 생략 — 한도 풀리면 1회. Gemini 남부 검수 반영(data/review/dialogues/r1_moto_s4_gemini.md)",
+ "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_moto_s4_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 Grok 주간 한도(11/9 초기화)로 Grok 재작성 생략 — 한도 풀리면 1회. Gemini 남부 검수 반영(data/review/dialogues/r1_moto_s4_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "b_gender": "male"
 }

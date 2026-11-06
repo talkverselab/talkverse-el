@@ -61,9 +61,9 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Vâng, tôi đi du lịch ạ.",
-   "rd": "벙, 또이 디 주 릭 아.",
-   "ko": "네, 여행 왔어요.",
+   "tl": "Tôi đi du lịch ạ.",
+   "rd": "또이 디 주 릭 아.",
+   "ko": "여행 왔어요.",
    "note": "tôi = 저(격식 — 공무원 앞)",
    "tags": [],
    "twist": false,
@@ -102,8 +102,8 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Vâng, một tuần ạ. À không, một tháng ạ!",
-   "rd": "벙, 못 뚜언 아. 아 콩, 못 탕 아!",
+   "tl": "Một tuần ạ. À không, một tháng ạ!",
+   "rd": "못 뚜언 아. 아 콩, 못 탕 아!",
    "ko": "일주일이요. 아, 아니, 한 달이요!",
    "note": "",
    "tags": [],
@@ -124,8 +124,8 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Một tuần hay một tháng? Anh nói lại hộ tôi.",
-   "rd": "못 뚜언 하이 못 탕? 안 노이 라이 호 또이.",
+   "tl": "Một tuần hay một tháng? Anh nói lại đi.",
+   "rd": "못 뚜언 하이 못 탕? 안 노이 라이 디.",
    "ko": "일주일이에요, 한 달이에요? 다시 말씀하세요.",
    "note": "nói lại giùm = 다시 말해 주세요(부드럽게)",
    "tags": [],
@@ -145,30 +145,25 @@
      "nói",
      "nói",
      "노이"
-    ],
-    [
-     "hộ",
-     "hộ",
-     "호"
     ]
    ],
-   "tl_f": "Một tuần hay một tháng? Chị nói lại hộ tôi.",
-   "rd_f": "못 뚜언 하이 못 탕? 찌 노이 라이 호 또이."
+   "tl_f": "Một tuần hay một tháng? Chị nói lại đi.",
+   "rd_f": "못 뚜언 하이 못 탕? 찌 노이 라이 디."
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Vâng… vì tôi muốn ở lâu hơn rồi ạ.",
-   "rd": "벙… 비 또이 무온 어 러우 헌 조이 아.",
+   "tl": "Ừm… tôi đã muốn ở lâu hơn rồi ạ.",
+   "rd": "음… 또이 다 무온 어 러우 헌 조이 아.",
    "ko": "저… 벌써 더 오래 있고 싶어져서요.",
    "note": "반전·심쿵: 도착하자마자 베트남이 좋아짐. muốn = 원하다",
    "tags": [],
    "twist": true,
    "lemmas": [
     [
-     "vì",
-     "vì",
-     "비"
+     "Ừm",
+     "ừm",
+     "음"
     ],
     [
      "muốn",
@@ -195,8 +190,8 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Chưa qua cổng mà đã mê Việt Nam rồi à?",
-   "rd": "쯔어 꽈 꽁 마 다 메 비엣 남 조이 아?",
+   "tl": "Chưa qua quầy mà đã mê Việt Nam rồi à?",
+   "rd": "쯔어 꽈 꾸어이 마 다 메 비엣 남 조이 아?",
    "ko": "아직 심사대도 안 지났는데 벌써 베트남에 반했어요?",
    "note": "chưa … mà đã … = 아직 ~도 안 했는데 벌써 · mê = 푹 빠지다(남부)",
    "tags": [],
@@ -208,9 +203,9 @@
      "쯔어"
     ],
     [
-     "cổng",
-     "cổng",
-     "꽁"
+     "quầy",
+     "quầy",
+     "꾸어이"
     ],
     [
      "mê",
@@ -227,9 +222,9 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Vâng ạ! Tôi xin ở lại một tháng ạ!",
-   "rd": "벙 아! 또이 씬 어 라이 못 탕 아!",
-   "ko": "네! 한 달 머물게 해 주세요!",
+   "tl": "Vâng ạ! Cho tôi ở một tháng được không ạ?",
+   "rd": "벙 아! 쪼 또이 어 못 탕 드억 콩 아?",
+   "ko": "네! 한 달 있어도 될까요?",
    "note": "đóng dấu = 도장 찍다 · giúp tôi ạ = 부탁드려요(공무원 앞 공손)",
    "tags": [],
    "twist": false,
@@ -247,6 +242,6 @@
    ]
   }
  ],
- "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_moto_s3_north_gemini.md)",
+ "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_moto_s3_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "b_gender": "male"
 }

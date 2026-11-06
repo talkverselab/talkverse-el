@@ -223,9 +223,9 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Anh chủ bảo quán mình không bán cà phê dở ạ.",
-   "rd": "안 쭈 바오 꽌 민 콩 반 까 페 저 아.",
-   "ko": "사장님이 우리 가게엔 맛없는 커피 없대요.",
+   "tl": "Anh chủ bảo quán mình chỉ bán cà phê ngon thôi ạ.",
+   "rd": "안 쭈 바오 꽌 민 찌 반 까 페 응온 토이 아.",
+   "ko": "사장님이 우리 가게는 맛있는 커피만 판대요.",
    "note": "dở = 맛없다(남부) · hông = 없다·안(남부 không) (북부판)",
    "tags": [
     "expr:vậy",
@@ -249,6 +249,11 @@
      "꽌"
     ],
     [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
      "bán",
      "bán",
      "반"
@@ -257,11 +262,6 @@
      "cà phê",
      "cà phê",
      "까 페"
-    ],
-    [
-     "dở",
-     "dở",
-     "저"
     ]
    ]
   },
@@ -300,7 +300,7 @@
    ]
   }
  ],
- "review": "2026-11-03 남부판에서 북부식으로 옮김(같은 내용·같은 장면 컷). Gemini 북부 검수 반영(data/review/dialogues/r1_cafe_s1_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
+ "review": "2026-11-03 남부판에서 북부식으로 옮김(같은 내용·같은 장면 컷). Gemini 북부 검수 반영(data/review/dialogues/r1_cafe_s1_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "twist_type": "chaos",
  "b_gender": "male"
 }

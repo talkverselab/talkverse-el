@@ -94,9 +94,9 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Dạ, bạn chụp giùm mình vài tấm nha.",
-   "rd": "야, 반 쭙 윰 민 바이 떰 냐.",
-   "ko": "네, 몇 장 찍어 주세요.",
+   "tl": "Bạn chụp giùm mình vài tấm nha.",
+   "rd": "반 쭙 윰 민 바이 떰 냐.",
+   "ko": "몇 장 찍어 주세요.",
    "note": "vài tấm = 몇 장",
    "tags": [
     "expr:vậy hả"
@@ -312,7 +312,7 @@
   }
  ],
  "twist_type": "emotion",
- "review": "2026-11-03 Grok v2(카오스·심쿵, data/review/dialogues/r1_park_s1_grok_rewrite2.md) 좋은 줄 반영 + 카오스 보강. Gemini 남부 검수 반영(r1_park_s1_gemini.md: 초면 호칭 bạn/mình → 끝에 anh/em 전환·mắc cỡ·toàn hình…hông vậy) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
+ "review": "2026-11-03 Grok v2(카오스·심쿵, data/review/dialogues/r1_park_s1_grok_rewrite2.md) 좋은 줄 반영 + 카오스 보강. Gemini 남부 검수 반영(r1_park_s1_gemini.md: 초면 호칭 bạn/mình → 끝에 anh/em 전환·mắc cỡ·toàn hình…hông vậy) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "b_gender": "female",
  "speakers_f": {
   "A": "{name}",

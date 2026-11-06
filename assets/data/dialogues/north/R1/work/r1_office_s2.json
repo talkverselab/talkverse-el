@@ -258,9 +258,9 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Giời ơi, chị đừng uống cốc đó nhé! Em ngại quá.",
-   "rd": "저이 어이, 찌 등 우옹 꼽 도 녜! 엠 응아이 꽈.",
-   "ko": "아이고 언니, 그 컵 마시지 마세요! 너무 부끄러워요.",
+   "tl": "Giời ơi, chị đừng uống cốc đấy nhé! Em ngại quá.",
+   "rd": "저이 어이, 찌 등 우옹 꼽 더이 녜! 엠 응아이 꽈.",
+   "ko": "아이고 언니, 그거 마시지 마세요! 너무 부끄러워요.",
    "note": "외우고 싶은 한 줄",
    "tags": [],
    "twist": false,
@@ -288,6 +288,6 @@
    ]
   }
  ],
- "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_office_s2_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_office_s2_north_gemini.md)",
+ "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_office_s2_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_office_s2_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "b_gender": "female"
 }

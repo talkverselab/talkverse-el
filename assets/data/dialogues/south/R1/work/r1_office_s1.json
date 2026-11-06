@@ -16,7 +16,7 @@
  "scene": "회사 건물 로비. 옥상 카페를 찾던 학습자가 층을 잘못 듣고 회사 회의실에 들어가 회의에 끼게 된다",
  "speakers": {
   "A": "{name}",
-  "B": "chị(회사 선배)"
+  "B": "chị(회사 직원)"
  },
  "register": "polite",
  "twist": 6,
@@ -210,9 +210,9 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Mà sếp của chị mời em ngồi họp luôn rồi…",
-   "rd": "마 쎕 꾸어 찌 머이 엠 응오이 헙 루온 로이…",
-   "ko": "근데 선배님 상사분이 저보고 회의에 같이 앉으래요…",
+   "tl": "Mà sếp chị mời em ngồi họp luôn rồi…",
+   "rd": "마 쎕 찌 머이 엠 응오이 헙 루온 로이…",
+   "ko": "근데 상사분이 저보고 회의에 같이 앉으래요…",
    "note": "카오스: 관광객이 회의에 끼임. sếp = 상사",
    "tags": [],
    "twist": false,
@@ -262,6 +262,6 @@
    ]
   }
  ],
- "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_office_s1_grok_rewrite2.md) 좋은 줄 반영. Gemini 남부 검수 반영(r1_office_s1_gemini.md: 공손 표지·đằng đó·tưởng·한국어 존댓말 통일)",
+ "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_office_s1_grok_rewrite2.md) 좋은 줄 반영. Gemini 남부 검수 반영(r1_office_s1_gemini.md: 공손 표지·đằng đó·tưởng·한국어 존댓말 통일) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "b_gender": "female"
 }

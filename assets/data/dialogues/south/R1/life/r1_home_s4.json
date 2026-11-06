@@ -23,9 +23,7 @@
  "twist_type": "ignore",
  "flags": [],
  "expressions": [
-  "mẹ",
   "má",
-  "và",
   "trong",
   "không sao",
   "luôn"
@@ -34,8 +32,8 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Bà ơi, con gọi video cho mẹ ở Hàn nha.",
-   "rd": "바 어이, 꼰 고이 비데오 쪼 메 어 한 냐.",
+   "tl": "Bà ơi, con gọi video cho má ở Hàn nha.",
+   "rd": "바 어이, 꼰 고이 비데오 쪼 마 어 한 냐.",
    "ko": "할머니, 한국에 있는 엄마한테 영상통화할게요.",
    "note": "mẹ = 엄마",
    "tags": [],
@@ -47,9 +45,9 @@
      "고이"
     ],
     [
-     "mẹ",
-     "mẹ",
-     "메"
+     "má",
+     "má",
+     "마"
     ],
     [
      "ở",
@@ -83,17 +81,17 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Dạ… mà mẹ con hông biết tiếng Việt.",
-   "rd": "야… 마 메 꼰 홍 비엣 띠엥 비엣.",
+   "tl": "Dạ… mà má con hông biết tiếng Việt.",
+   "rd": "야… 마 마 꼰 홍 비엣 띠엥 비엣.",
    "ko": "근데 엄마는 베트남어 몰라요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "mẹ",
-     "mẹ",
-     "메"
+     "má",
+     "má",
+     "마"
     ],
     [
      "biết",
@@ -115,8 +113,8 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Không sao! Bà và má con nói bằng tay.",
-   "rd": "콩 싸오! 바 바 마 꼰 노이 방 따이.",
+   "tl": "Không sao! Bà với má con ra dấu.",
+   "rd": "콩 싸오! 바 버이 마 꼰 라 여우.",
    "ko": "괜찮아! 할머니랑 엄마는 손짓으로 하면 돼.",
    "note": "và = ~와/그리고 · bằng tay = 손으로",
    "tags": [],
@@ -128,14 +126,9 @@
      "마"
     ],
     [
-     "nói",
-     "nói",
-     "노이"
-    ],
-    [
-     "bằng",
-     "bằng",
-     "방"
+     "dấu",
+     "dấu",
+     "여우"
     ]
    ]
   },
@@ -206,27 +199,27 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Mẹ ơi? Mẹ… mẹ quên con rồi hả?",
-   "rd": "메 어이? 메… 메 꿴 꼰 로이 하?",
+   "tl": "Má ơi? Má… má quên con rồi hả?",
+   "rd": "마 어이? 마… 마 꿴 꼰 로이 하?",
    "ko": "엄마? 엄마… 저 잊으셨어요?",
    "note": "반전: 학습자는 뒷전(무시)",
    "tags": [],
    "twist": true,
    "lemmas": [
     [
-     "Mẹ",
-     "mẹ",
-     "메"
+     "Má",
+     "má",
+     "마"
     ],
     [
-     "Mẹ",
-     "mẹ",
-     "메"
+     "Má",
+     "má",
+     "마"
     ],
     [
-     "mẹ",
-     "mẹ",
-     "메"
+     "má",
+     "má",
+     "마"
     ],
     [
      "quên",
@@ -268,6 +261,6 @@
    ]
   }
  ],
- "review": "2026-11-04 Grok 재작성(data/review/dialogues/r1_home_s4_grok_rewrite2.md) 반영 — 5·6번 보강. 그 전: 2026-11-03 Grok 주간 한도(11/9 초기화)로 Grok 재작성 생략 — 한도 풀리면 1회. Gemini 남부 검수 반영(data/review/dialogues/r1_home_s4_gemini.md)",
+ "review": "2026-11-04 Grok 재작성(data/review/dialogues/r1_home_s4_grok_rewrite2.md) 반영 — 5·6번 보강. 그 전: 2026-11-03 Grok 주간 한도(11/9 초기화)로 Grok 재작성 생략 — 한도 풀리면 1회. Gemini 남부 검수 반영(data/review/dialogues/r1_home_s4_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "b_gender": "female"
 }

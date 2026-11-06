@@ -25,7 +25,6 @@
  "expressions": [
   "vâng",
   "ai",
-  "chuyện",
   "đâu",
   "mà"
  ],
@@ -57,8 +56,8 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Vâng, tôi đặt phòng tên {name}.",
-   "rd": "벙, 또이 닷 퐁 뗀 {name}.",
+   "tl": "Anh có đặt phòng, tên {name} nhé.",
+   "rd": "안 꼬 닷 퐁, 뗀 {name} 녜.",
    "ko": "네, {name}(으)로 예약했어요.",
    "note": "đặt phòng = 예약하다",
    "tags": [],
@@ -79,18 +78,25 @@
      "tên",
      "뗀"
     ]
-   ]
+   ],
+   "tl_f": "Chị có đặt phòng, tên {name} nhé.",
+   "rd_f": "찌 꼬 닷 퐁, 뗀 {name} 녜."
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Vâng, có rồi ạ. Phòng đôi cho hai người ạ.",
-   "rd": "벙, 꼬 조이 아. 퐁 도이 쪼 하이 응어이 아.",
-   "ko": "네, 있네요. 2인 더블룸이에요.",
+   "tl": "Vâng, thấy rồi ạ. Phòng đôi cho hai người ạ.",
+   "rd": "벙, 터이 조이 아. 퐁 도이 쪼 하이 응어이 아.",
+   "ko": "네, 확인됐어요. 2인 더블룸이에요.",
    "note": "phòng đôi = 더블룸",
    "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
     [
      "Phòng",
      "phòng",
@@ -111,8 +117,8 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Hai người? Không, tôi đi một mình mà.",
-   "rd": "하이 응어이? 콩, 또이 디 못 민 마.",
+   "tl": "Hai người? Không, anh đi một mình mà.",
+   "rd": "하이 응어이? 콩, 안 디 못 민 마.",
    "ko": "두 명이요? 아니요, 혼자 왔는데요.",
    "note": "một mình = 혼자",
    "tags": [],
@@ -123,7 +129,9 @@
      "người",
      "응어이"
     ]
-   ]
+   ],
+   "tl_f": "Hai người? Không, chị đi một mình mà.",
+   "rd_f": "하이 응어이? 콩, 찌 디 못 민 마."
   },
   {
    "num": 5,
@@ -160,8 +168,8 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Hoa hồng? Tôi có biết chuyện đó đâu!",
-   "rd": "호아 홍? 또이 꼬 비엣 쭈옌 도 더우!",
+   "tl": "Hoa hồng? Anh có biết gì đâu!",
+   "rd": "호아 홍? 안 꼬 비엣 지 더우!",
    "ko": "장미요? 저 그런 거 몰라요!",
    "note": "đâu có = 전혀 ~ 아니다(남부) · chuyện = 일",
    "tags": [],
@@ -178,16 +186,18 @@
      "비엣"
     ],
     [
-     "chuyện",
-     "chuyện",
-     "쭈옌"
+     "gì",
+     "gì",
+     "지"
     ],
     [
      "đâu",
      "đâu",
      "더우"
     ]
-   ]
+   ],
+   "tl_f": "Hoa hồng? Chị có biết gì đâu!",
+   "rd_f": "호아 홍? 찌 꼬 비엣 지 더우!"
   },
   {
    "num": 7,
@@ -231,17 +241,17 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Thôi khỏi đổi. Hoa hồng đó… tặng em nhé.",
-   "rd": "토이 코이 도이. 호아 홍 도… 땅 엠 녜.",
-   "ko": "바꾸지 마세요. 그 장미는… 드릴게요.",
+   "tl": "Thôi không cần đổi. Hoa hồng đó… anh tự tặng anh!",
+   "rd": "토이 콩 껀 도이. 호아 홍 도… 안 뜨 땅 안!",
+   "ko": "안 바꿔도 돼요. 그 장미는… 제가 저한테 줄게요!",
    "note": "khỏi = ~할 필요 없다(남부) — 심쿵 한 방",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "khỏi",
-     "khỏi",
-     "코이"
+     "cần",
+     "cần",
+     "껀"
     ],
     [
      "đổi",
@@ -254,13 +264,20 @@
      "호아 홍"
     ],
     [
+     "tự",
+     "tự",
+     "뜨"
+    ],
+    [
      "tặng",
      "tặng",
      "땅"
     ]
-   ]
+   ],
+   "tl_f": "Thôi không cần đổi. Hoa hồng đó… chị tự tặng chị!",
+   "rd_f": "토이 콩 껀 도이. 호아 홍 도… 찌 뜨 땅 찌!"
   }
  ],
- "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_home_s3_north_gemini.md)",
+ "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_home_s3_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "b_gender": "male"
 }

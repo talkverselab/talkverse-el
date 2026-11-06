@@ -32,8 +32,8 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Dạ, anh uống gì ạ?",
-   "rd": "야, 안 우옹 이 아?",
+   "tl": "Dạ, anh uống gì?",
+   "rd": "야, 안 우옹 이?",
    "ko": "네, 뭐 드시겠어요?",
    "note": "Dạ … ạ = 점원의 공손한 말끝. 손님(남자)을 anh 이라 부름",
    "tags": [
@@ -53,8 +53,8 @@
      "이"
     ]
    ],
-   "tl_f": "Dạ, chị uống gì ạ?",
-   "rd_f": "야, 찌 우옹 이 아?"
+   "tl_f": "Dạ, chị uống gì?",
+   "rd_f": "야, 찌 우옹 이?"
   },
   {
    "num": 2,
@@ -91,8 +91,8 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Dạ, anh uống bình thường hay ít ngọt ạ?",
-   "rd": "야, 안 우옹 빈 트엉 하이 잇 응옷 아?",
+   "tl": "Dạ, anh uống bình thường hay ít ngọt?",
+   "rd": "야, 안 우옹 빈 트엉 하이 잇 응옷?",
    "ko": "네, 보통으로 드릴까요, 덜 달게 드릴까요?",
    "note": "ngọt 달다 · ít 조금(덜) · hay 아니면",
    "tags": [
@@ -121,8 +121,8 @@
      "응옷"
     ]
    ],
-   "tl_f": "Dạ, chị uống bình thường hay ít ngọt ạ?",
-   "rd_f": "야, 찌 우옹 빈 트엉 하이 잇 응옷 아?"
+   "tl_f": "Dạ, chị uống bình thường hay ít ngọt?",
+   "rd_f": "야, 찌 우옹 빈 트엉 하이 잇 응옷?"
   },
   {
    "num": 4,
@@ -264,8 +264,8 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Ít ngọt mà em! Ngon thì chắc rồi!",
-   "rd": "잇 응옷 마 엠! 응온 티 짝 로이!",
+   "tl": "Ít ngọt mà em! Chắc chắn là ngon rồi!",
+   "rd": "잇 응옷 마 엠! 짝 짠 라 응온 로이!",
    "ko": "덜 달게라고요! 맛있는 건 당연하고요!",
    "note": "mà = ~라니까요(답답한 정정) · đương nhiên = 당연히 — Gemini: Ngon là được rồi 는 무례하게 들릴 수 있어 교체",
    "tags": [
@@ -284,14 +284,14 @@
      "응옷"
     ],
     [
-     "chắc",
-     "chắc",
-     "짝"
+     "Chắc chắn",
+     "chắc chắn",
+     "짝 짠"
     ]
    ]
   }
  ],
- "review": "2026-11-03 Grok v2(카오스·심쿵, data/review/dialogues/r1_cafe_s1_grok_rewrite2.md) 좋은 줄 반영 + 카오스 보강. Gemini 남부 검수 반영(data/review/dialogues/r1_cafe_s1_gemini.md: 당도 질문·anh chủ·호칭·ly dở·끝줄) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
+ "review": "2026-11-03 Grok v2(카오스·심쿵, data/review/dialogues/r1_cafe_s1_grok_rewrite2.md) 좋은 줄 반영 + 카오스 보강. Gemini 남부 검수 반영(data/review/dialogues/r1_cafe_s1_gemini.md: 당도 질문·anh chủ·호칭·ly dở·끝줄) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "twist_type": "chaos",
  "b_gender": "male"
 }

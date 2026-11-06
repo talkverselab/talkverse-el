@@ -64,15 +64,15 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Dạ còn. Em ngồi đi.",
-   "rd": "야 꼰. 엠 응오이 디.",
+   "tl": "Còn nha. Em ngồi đi.",
+   "rd": "꼰 냐. 엠 응오이 디.",
    "ko": "네, 비었어요. 앉으세요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "còn",
+     "Còn",
      "còn",
      "꼰"
     ],
@@ -82,8 +82,6 @@
      "응오이"
     ]
    ],
-   "tl_f": "Dạ còn. Mời anh ngồi.",
-   "rd_f": "야 꼰. 머이 안 응오이.",
    "lemmas_f": [
     [
      "còn",
@@ -100,7 +98,9 @@
      "ngồi",
      "응오이"
     ]
-   ]
+   ],
+   "tl_f": "Dạ còn. Mời anh ngồi.",
+   "rd_f": "야 꼰. 머이 안 응오이."
   },
   {
    "num": 3,
@@ -134,15 +134,15 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Dạ đúng. Sao em biết hay vậy?",
-   "rd": "야 둥. 싸오 엠 비엣 하이 버이?",
-   "ko": "네. 어떻게 알았어요?",
+   "tl": "Đúng rồi. Sao em biết hay vậy?",
+   "rd": "둥 로이. 싸오 엠 비엣 하이 버이?",
+   "ko": "네. 어떻게 그렇게 잘 아세요?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "đúng",
+     "Đúng",
      "đúng",
      "둥"
     ],
@@ -153,7 +153,19 @@
     ]
    ],
    "tl_f": "Dạ đúng. Sao anh biết hay vậy?",
-   "rd_f": "야 둥. 싸오 안 비엣 하이 버이?"
+   "rd_f": "야 둥. 싸오 안 비엣 하이 버이?",
+   "lemmas_f": [
+    [
+     "đúng",
+     "đúng",
+     "둥"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ]
+   ]
   },
   {
    "num": 5,
@@ -300,7 +312,7 @@
    ]
   }
  ],
- "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_cafe_s3_grok_rewrite2.md): 초안과 거의 같아 말끝만 참고. Gemini 남부 검수 반영(data/review/dialogues/r1_cafe_s3_gemini.md)",
+ "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_cafe_s3_grok_rewrite2.md): 초안과 거의 같아 말끝만 참고. Gemini 남부 검수 반영(data/review/dialogues/r1_cafe_s3_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "b_gender": "female",
  "speakers_f": {
   "A": "{name}",

@@ -92,9 +92,9 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Ừ. Đừng mở miệng nhé, thầy khó lắm.",
-   "rd": "으. 등 머 미엥 녜, 터이 코 람.",
-   "ko": "응. 입도 뻥끗하지 마, 선생님 엄청 까다로워.",
+   "tl": "Ừ. Đừng nói gì nhé, thầy khó lắm.",
+   "rd": "으. 등 노이 지 녜, 터이 코 람.",
+   "ko": "응. 아무 말도 하지 마, 선생님 엄청 까다로워.",
    "note": "đừng = ~하지 마 · mở miệng = 입을 열다",
    "tags": [],
    "twist": false,
@@ -105,9 +105,14 @@
      "등"
     ],
     [
-     "mở miệng",
-     "mở miệng",
-     "머 미엥"
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
     ],
     [
      "thầy",
@@ -146,8 +151,8 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Thầy hỏi: \"Em là sinh viên mới à?\"",
-   "rd": "터이 호이: \"엠 라 씬 비엔 머이 아?\"",
+   "tl": "Thầy hỏi cậu có phải sinh viên mới không.",
+   "rd": "터이 호이 꺼우 꼬 파이 씬 비엔 머이 콩.",
    "ko": "선생님이 '새로 온 학생이냐'고 물어.",
    "note": "sinh viên = 대학생",
    "tags": [],
@@ -162,6 +167,11 @@
      "hỏi",
      "hỏi",
      "호이"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
     ],
     [
      "sinh viên",
@@ -197,7 +207,7 @@
    "speaker": "B",
    "tl": "Giời! Thầy gọi cậu lên bảng, cả lớp cười kìa!",
    "rd": "저이! 터이 고이 꺼우 렌 방, 까 럽 끄어이 끼어!",
-   "ko": "헐! 선생님이 너 칠판 앞으로 나오래, 반 전체가 웃어!",
+   "ko": "헐! 선생님이 너 칠판 앞으로 나오래, 반 전체가 웃잖아!",
    "note": "카오스: lên bảng = 칠판 앞에 나가다",
    "tags": [],
    "twist": true,
@@ -272,6 +282,6 @@
    ]
   }
  ],
- "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_school_s2_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_school_s2_north_gemini.md)",
+ "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_school_s2_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_school_s2_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
  "b_gender": "female"
 }
