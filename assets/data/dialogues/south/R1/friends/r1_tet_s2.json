@@ -1,0 +1,227 @@
+{
+ "id": "r1_tet_s2",
+ "region": "R1",
+ "variant": "south",
+ "place": "home",
+ "draft": true,
+ "purpose": [
+  "friends",
+  "travel"
+ ],
+ "domain": [
+  "friends",
+  "life"
+ ],
+ "title": "첫 손님",
+ "emoji": "🧧",
+ "scene": "뗏 아침. 학습자가 그 해 첫 손님이 되어 온 집안의 운을 맡게 되는데 들어서자마자 컵을 깬다",
+ "speakers": {
+  "A": "{name}",
+  "B": "chú(친구 아버지)"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "người đầu tiên",
+  "hên xui",
+  "bể",
+  "đền"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_tet_s2_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "b_gender": "male",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Con là người đầu tiên vô nhà năm nay!",
+   "rd": "꼰 라 응어이 더우 띠엔 보 냐 남 나이!",
+   "ko": "네가 올해 우리 집 첫 손님이야!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "đầu tiên",
+     "đầu tiên",
+     "더우 띠엔"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Dạ, con tới sớm quá hả chú?",
+   "rd": "야, 꼰 떠이 썸 꽈 하 쭈?",
+   "ko": "제가 너무 일찍 왔어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "sớm",
+     "sớm",
+     "썸"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Hông! Người đầu tiên quan trọng lắm đó.",
+   "rd": "홍! 응어이 더우 띠엔 꽌 쫑 람 도.",
+   "ko": "아니! 첫 손님은 아주 중요해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Người",
+     "người",
+     "응어이"
+    ],
+    [
+     "đầu tiên",
+     "đầu tiên",
+     "더우 띠엔"
+    ],
+    [
+     "quan trọng",
+     "quan trọng",
+     "꽌 쫑"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Dạ quan trọng sao chú?",
+   "rd": "야 꽌 쫑 싸오 쭈?",
+   "ko": "어떻게 중요해요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "quan trọng",
+     "quan trọng",
+     "꽌 쫑"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Cả năm nhà chú hên xui tại con đó.",
+   "rd": "까 남 냐 쭈 헨 쑤이 따이 꼰 도.",
+   "ko": "우리 집 한 해 운이 너한테 달렸어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cả",
+     "cả",
+     "까"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ],
+    [
+     "hên",
+     "hên",
+     "헨"
+    ],
+    [
+     "tại",
+     "tại",
+     "따이"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Trời ơi chú ơi, con mới làm bể cái ly!",
+   "rd": "쩌이 어이 쭈 어이, 꼰 머이 람 베 까이 리!",
+   "ko": "세상에, 방금 컵을 깼어요!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "bể",
+     "bể",
+     "베"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Trời đất! Đầu năm mà bể ly!",
+   "rd": "쩌이 덧! 더우 남 마 베 리!",
+   "ko": "세상에! 새해 첫날 컵을 깨다니!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đất",
+     "đất",
+     "덧"
+    ],
+    [
+     "Đầu",
+     "đầu",
+     "더우"
+    ],
+    [
+     "bể ly",
+     "bể ly",
+     "베 리"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Dạ con đền chú mười cái ly nha.",
+   "rd": "야 꼰 덴 쭈 므어이 까이 리 냐.",
+   "ko": "컵 열 개로 갚을게요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đền",
+     "đền",
+     "덴"
+    ]
+   ]
+  }
+ ]
+}

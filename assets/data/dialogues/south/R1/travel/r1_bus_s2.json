@@ -1,0 +1,235 @@
+{
+ "id": "r1_bus_s2",
+ "region": "R1",
+ "variant": "south",
+ "place": "bus",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "자리 양보",
+ "emoji": "🚌",
+ "scene": "버스. 학습자가 할머니에게 자리를 양보했다가 할머니가 건강을 증명하는 사이 내릴 곳을 지나친다",
+ "speakers": {
+  "A": "{name}",
+  "B": "bà(버스 승객 할머니)"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "ngồi",
+  "nhảy",
+  "kẹo",
+  "lố trạm"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_bus_s2_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Dạ bà ngồi đi, con đứng được.",
+   "rd": "야 바 응오이 디, 꼰 등 득.",
+   "ko": "앉으세요, 저 서도 돼요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "đứng",
+     "đứng",
+     "등"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Ủa, bà khỏe như trâu nè con!",
+   "rd": "우어, 바 코에 느 쩌우 네 꼰!",
+   "ko": "어, 나 황소처럼 튼튼해!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "khỏe",
+     "khỏe",
+     "코에"
+    ],
+    [
+     "như",
+     "như",
+     "느"
+    ],
+    [
+     "trâu",
+     "trâu",
+     "쩌우"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ con xin lỗi, tại con thấy bà mệt.",
+   "rd": "야 꼰 씬 로이, 따이 꼰 터이 바 멧.",
+   "ko": "죄송해요, 피곤해 보이셔서요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "xin lỗi",
+     "xin lỗi",
+     "씬 로이"
+    ],
+    [
+     "tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "mệt",
+     "mệt",
+     "멧"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Bà bảy mươi lăm mà còn nhảy được! Coi nè!",
+   "rd": "바 바이 므어이 람 마 꼰 냐이 득! 꼬이 네!",
+   "ko": "일흔다섯인데 뛸 수도 있어! 봐!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mươi lăm",
+     "mươi lăm",
+     "므어이 람"
+    ],
+    [
+     "mà còn",
+     "mà còn",
+     "마 꼰"
+    ],
+    [
+     "nhảy",
+     "nhảy",
+     "냐이"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Trời ơi, bà đừng nhảy trên xe!",
+   "rd": "쩌이 어이, 바 등 냐이 쩬 쎄!",
+   "ko": "세상에, 버스에서 뛰지 마세요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "nhảy",
+     "nhảy",
+     "냐이"
+    ],
+    [
+     "trên",
+     "trên",
+     "쩬"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Con ngồi đi, mặt con xanh quá.",
+   "rd": "꼰 응오이 디, 맛 꼰 싼 꽈.",
+   "ko": "네가 앉아, 얼굴이 새파랗다.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "mặt",
+     "mặt",
+     "맛"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Dạ… sao bà cho con kẹo vậy?",
+   "rd": "야… 싸오 바 쪼 꼰 깨오 버이?",
+   "ko": "네… 왜 사탕을 주세요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "kẹo",
+     "kẹo",
+     "깨오"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ăn lẹ rồi xuống, lố trạm rồi con!",
+   "rd": "안 레 로이 쑤옹, 로 짬 로이 꼰!",
+   "ko": "얼른 먹고 내려, 정류장 지나쳤어!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Ăn lẹ",
+     "ăn lẹ",
+     "안 레"
+    ],
+    [
+     "lố",
+     "lố",
+     "로"
+    ],
+    [
+     "trạm",
+     "trạm",
+     "짬"
+    ]
+   ]
+  }
+ ]
+}

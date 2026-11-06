@@ -511,8 +511,32 @@
  },
  "south:r1_moto_s8": {
   "6": {
-   "tl": "Dạ… ôm rồi. Mặt em nóng ghê.",
-   "rd": "야… 옴 로이. 맛 엠 농 게."
+   "tl": "Dạ… ôm rồi. Em đỏ mặt ghê.",
+   "rd": "야… 옴 로이. 엠 도 맛 게."
+  }
+ },
+ "south:r1_chat_s16": {
+  "2": {
+   "tl": "Dạ, sáng mai em bay. Em cũng buồn lắm.",
+   "rd": "야, 쌍 마이 엠 바이. 엠 꿍 부온 람."
+  }
+ },
+ "south:r1_cinema_s1": {
+  "2": {
+   "tl": "Còn ghế đôi thôi em.",
+   "rd": "꼰 게 도이 토이 엠."
+  },
+  "4": {
+   "tl": "Ngồi một mình cũng được mà em.",
+   "rd": "응오이 못 민 꿍 득 마 엠."
+  },
+  "6": {
+   "tl": "Tại ghế đôi mà em.",
+   "rd": "따이 게 도이 마 엠."
+  },
+  "8": {
+   "tl": "Hông, anh hết ca rồi, anh ngồi đó.",
+   "rd": "홍, 안 헷 까 로이, 안 응오이 도."
   }
  }
 }

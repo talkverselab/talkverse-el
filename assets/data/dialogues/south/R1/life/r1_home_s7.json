@@ -27,7 +27,7 @@
   "chữ ký",
   "cả xóm"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_home_s7_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_home_s7_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
@@ -60,13 +60,18 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Dạ đâu có bà, con bình thường mà.",
-   "rd": "야 더우 꼬 바, 꼰 빈 트엉 마.",
+   "tl": "Dạ đâu có đâu bà, con bình thường mà.",
+   "rd": "야 더우 꼬 더우 바, 꼰 빈 트엉 마.",
    "ko": "아니에요, 저 평범해요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
     [
      "đâu",
      "đâu",
@@ -128,7 +133,7 @@
    "speaker": "B",
    "tl": "Hông tin! Để bà kêu cả xóm xin chữ ký.",
    "rd": "홍 띤! 데 바 께우 까 쏨 씬 쯔 끼.",
-   "ko": "못 믿어! 동네 사람들 불러서 사인 받을게.",
+   "ko": "못 믿어! 동네 사람들 불러서 사인 받게 할게.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -163,8 +168,8 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Dạ khoan bà! Con hông phải diễn viên đâu!",
-   "rd": "야 코안 바! 꼰 홍 파이 옌 비엔 더우!",
+   "tl": "Dạ khoan đã bà ơi! Con hông phải diễn viên!",
+   "rd": "야 코안 다 바 어이! 꼰 홍 파이 옌 비엔!",
    "ko": "잠깐만요! 저 배우 아니에요!",
    "note": "",
    "tags": [],
@@ -179,11 +184,6 @@
      "diễn viên",
      "diễn viên",
      "옌 비엔"
-    ],
-    [
-     "đâu",
-     "đâu",
-     "더우"
     ]
    ]
   },

@@ -28,7 +28,7 @@
   "nón bảo hiểm",
   "chạy chậm"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_moto_s8_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_moto_s8_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
@@ -40,15 +40,15 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Em lên xe đi, anh chở nha.",
-   "rd_f": "엠 렌 쎄 디, 안 쩌 냐.",
    "lemmas": [
     [
      "chở",
      "chở",
      "쩌"
     ]
-   ]
+   ],
+   "tl_f": "Em lên xe đi, anh chở nha.",
+   "rd_f": "엠 렌 쎄 디, 안 쩌 냐."
   },
   {
    "num": 2,
@@ -59,8 +59,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Anh chở em hả? Em nặng lắm đó.",
-   "rd_f": "안 쩌 엠 하? 엠 낭 람 도.",
    "lemmas": [
     [
      "chở",
@@ -72,7 +70,9 @@
      "nặng",
      "낭"
     ]
-   ]
+   ],
+   "tl_f": "Anh chở em hả? Em nặng lắm đó.",
+   "rd_f": "안 쩌 엠 하? 엠 낭 람 도."
   },
   {
    "num": 3,
@@ -83,8 +83,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Anh chở bao gạo hoài mà. Ôm eo anh đi.",
-   "rd_f": "안 쩌 바오 가오 호아이 마. 옴 애오 안 디.",
    "lemmas": [
     [
      "chở",
@@ -106,7 +104,9 @@
      "ôm",
      "옴"
     ]
-   ]
+   ],
+   "tl_f": "Anh chở bao gạo hoài mà. Ôm eo anh đi.",
+   "rd_f": "안 쩌 바오 가오 호아이 마. 옴 애오 안 디."
   },
   {
    "num": 4,
@@ -117,8 +117,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Ôm… ôm chỗ nào vậy anh?",
-   "rd_f": "옴… 옴 쪼 나오 버이 안?",
    "lemmas": [
     [
      "Ôm",
@@ -140,7 +138,9 @@
      "nào",
      "나오"
     ]
-   ]
+   ],
+   "tl_f": "Ôm… ôm chỗ nào vậy anh?",
+   "rd_f": "옴… 옴 쪼 나오 버이 안?"
   },
   {
    "num": 5,
@@ -177,14 +177,12 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Ừ… ôm rồi. Mặt anh nóng ghê.",
-   "rd": "으… 옴 로이. 맛 안 농 게.",
-   "ko": "네… 잡았어요. 얼굴이 뜨거워요.",
+   "tl": "Ừ… ôm rồi. Anh đỏ mặt ghê.",
+   "rd": "으… 옴 로이. 안 도 맛 게.",
+   "ko": "네… 잡았어요. 얼굴이 빨개져요.",
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Dạ… ôm rồi. Mặt em nóng ghê.",
-   "rd_f": "야… 옴 로이. 맛 엠 농 게.",
    "lemmas": [
     [
      "ôm",
@@ -192,16 +190,18 @@
      "옴"
     ],
     [
-     "Mặt",
-     "mặt",
-     "맛"
+     "đỏ",
+     "đỏ",
+     "도"
     ],
     [
-     "nóng",
-     "nóng",
-     "농"
+     "mặt",
+     "mặt",
+     "맛"
     ]
-   ]
+   ],
+   "tl_f": "Dạ… ôm rồi. Em đỏ mặt ghê.",
+   "rd_f": "야… 옴 로이. 엠 도 맛 게."
   },
   {
    "num": 7,
@@ -212,8 +212,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Ủa, nón bảo hiểm chật hả em?",
-   "rd_f": "우어, 논 바오 히엠 쩟 하 엠?",
    "lemmas": [
     [
      "nón bảo hiểm",
@@ -225,7 +223,9 @@
      "chật",
      "쩟"
     ]
-   ]
+   ],
+   "tl_f": "Ủa, nón bảo hiểm chật hả em?",
+   "rd_f": "우어, 논 바오 히엠 쩟 하 엠?"
   },
   {
    "num": 8,
@@ -236,8 +236,6 @@
    "note": "",
    "tags": [],
    "twist": true,
-   "tl_f": "Hông, tại anh đó. Chạy chậm chút nha.",
-   "rd_f": "홍, 따이 안 도. 짜이 쩜 쭛 냐.",
    "lemmas": [
     [
      "tại",
@@ -259,7 +257,9 @@
      "chút",
      "쭛"
     ]
-   ]
+   ],
+   "tl_f": "Hông, tại anh đó. Chạy chậm chút nha.",
+   "rd_f": "홍, 따이 안 도. 짜이 쩜 쭛 냐."
   }
  ],
  "speakers_f": {

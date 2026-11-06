@@ -28,7 +28,7 @@
   "đầu hẻm",
   "nửa giá"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_market_s7_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_market_s7_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
@@ -62,9 +62,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Hai trăm ngàn. Mua cho bạn trai hả con?",
-   "rd_f": "하이 짬 응안. 무어 쪼 반 짜이 하 꼰?",
-   "ko_f": "20만 동. 남자친구 주려고?",
    "lemmas": [
     [
      "trăm",
@@ -93,7 +90,10 @@
      "ngàn",
      "응안"
     ]
-   ]
+   ],
+   "tl_f": "Hai trăm ngàn. Mua cho bạn trai hả con?",
+   "rd_f": "하이 짬 응안. 무어 쪼 반 짜이 하 꼰?",
+   "ko_f": "20만 동. 남자친구 주려고?"
   },
   {
    "num": 3,
@@ -104,9 +104,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Dạ chưa phải bạn trai. Con định tỏ tình.",
-   "rd_f": "야 쯔어 파이 반 짜이. 꼰 딘 또 띤.",
-   "ko_f": "아직 남자친구는 아니에요. 고백하려고요.",
    "lemmas": [
     [
      "chưa",
@@ -155,7 +152,10 @@
      "tỏ tình",
      "또 띤"
     ]
-   ]
+   ],
+   "tl_f": "Dạ chưa phải bạn trai. Con định tỏ tình.",
+   "rd_f": "야 쯔어 파이 반 짜이. 꼰 딘 또 띤.",
+   "ko_f": "아직 남자친구는 아니에요. 고백하려고요."
   },
   {
    "num": 4,
@@ -203,9 +203,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Dạ tên Minh, bán cà phê đầu hẻm.",
-   "rd_f": "야 뗀 민, 반 까 페 더우 헴.",
-   "ko_f": "민이요, 골목 입구에서 커피 팔아요.",
    "lemmas": [
     [
      "tên",
@@ -232,7 +229,10 @@
      "hẻm",
      "헴"
     ]
-   ]
+   ],
+   "tl_f": "Dạ tên Minh, bán cà phê đầu hẻm.",
+   "rd_f": "야 뗀 민, 반 까 페 더우 헴.",
+   "ko_f": "민이요, 골목 입구에서 커피 팔아요."
   },
   {
    "num": 6,
@@ -243,9 +243,6 @@
    "note": "",
    "tags": [],
    "twist": true,
-   "tl_f": "Minh hả? Con trai cô đó! Nó hay nhắc con á!",
-   "rd_f": "민 하? 꼰 짜이 꼬 도! 노 하이 냑 꼰 아!",
-   "ko_f": "민? 내 아들이야! 걔가 네 얘기 자주 해!",
    "lemmas": [
     [
      "gái",
@@ -274,7 +271,10 @@
      "á",
      "아"
     ]
-   ]
+   ],
+   "tl_f": "Minh hả? Con trai cô đó! Nó hay nhắc con á!",
+   "rd_f": "민 하? 꼰 짜이 꼬 도! 노 하이 냑 꼰 아!",
+   "ko_f": "민? 내 아들이야! 걔가 네 얘기 자주 해!"
   },
   {
    "num": 7,
@@ -306,8 +306,8 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Khỏi! Cô bớt nửa giá, mai về nhà ăn cơm nha!",
-   "rd": "코이! 꼬 벗 느어 야, 마이 베 냐 안 껌 냐!",
+   "tl": "Khỏi! Cô bớt nửa giá, mai qua nhà ăn cơm nha!",
+   "rd": "코이! 꼬 벗 느어 야, 마이 꽈 냐 안 껌 냐!",
    "ko": "됐어! 반값에 줄게, 내일 집에 밥 먹으러 와!",
    "note": "",
    "tags": [],
@@ -329,14 +329,9 @@
      "느어 야"
     ],
     [
-     "nhà",
-     "nhà",
-     "냐"
-    ],
-    [
-     "ăn",
-     "ăn",
-     "안"
+     "nhà ăn",
+     "nhà ăn",
+     "냐 안"
     ],
     [
      "cơm",

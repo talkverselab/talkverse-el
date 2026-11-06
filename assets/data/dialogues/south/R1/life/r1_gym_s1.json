@@ -27,7 +27,7 @@
   "nhúc nhích",
   "yếu"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_gym_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_gym_s1_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
@@ -39,8 +39,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Chị thử nâng cái này coi nè.",
-   "rd_f": "찌 트 넝 까이 나이 꼬이 네.",
    "lemmas": [
     [
      "thử",
@@ -52,7 +50,9 @@
      "nâng",
      "넝"
     ]
-   ]
+   ],
+   "tl_f": "Chị thử nâng cái này coi nè.",
+   "rd_f": "찌 트 넝 까이 나이 꼬이 네."
   },
   {
    "num": 2,
@@ -63,8 +63,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Dễ ợt em ơi. Hồi đó chị tập dữ lắm.",
-   "rd_f": "예 엇 엠 어이. 호이 도 찌 떱 여 람.",
    "lemmas": [
     [
      "Dễ",
@@ -91,7 +89,9 @@
      "dữ",
      "여"
     ]
-   ]
+   ],
+   "tl_f": "Dễ ợt em ơi. Hồi đó chị tập dữ lắm.",
+   "rd_f": "예 엇 엠 어이. 호이 도 찌 떱 여 람."
   },
   {
    "num": 3,
@@ -102,15 +102,15 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Dạ chị nâng lên đi, một hai ba.",
-   "rd_f": "야 찌 넝 렌 디, 못 하이 바.",
    "lemmas": [
     [
      "nâng",
      "nâng",
      "넝"
     ]
-   ]
+   ],
+   "tl_f": "Dạ chị nâng lên đi, một hai ba.",
+   "rd_f": "야 찌 넝 렌 디, 못 하이 바."
   },
   {
    "num": 4,
@@ -143,8 +143,6 @@
    "note": "",
    "tags": [],
    "twist": true,
-   "tl_f": "Chị ơi, tạ đó gắn dưới sàn mà.",
-   "rd_f": "찌 어이, 따 도 간 으어이 산 마.",
    "lemmas": [
     [
      "tạ",
@@ -166,29 +164,24 @@
      "sàn",
      "산"
     ]
-   ]
+   ],
+   "tl_f": "Chị ơi, tạ đó gắn dưới sàn mà.",
+   "rd_f": "찌 어이, 따 도 간 으어이 산 마."
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Thảo nào! Anh tưởng anh yếu thiệt.",
-   "rd": "타오 나오! 안 뜨엉 안 이에우 티엣.",
-   "ko": "어쩐지! 내가 약한 줄 알았어요.",
+   "tl": "Hèn chi! Anh tưởng anh yếu thiệt.",
+   "rd": "핸 찌! 안 뜨엉 안 이에우 티엣.",
+   "ko": "어쩐지! 내가 진짜 약한 줄 알았어요.",
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Thảo nào! Chị tưởng chị yếu thiệt.",
-   "rd_f": "타오 나오! 찌 뜨엉 찌 이에우 티엣.",
    "lemmas": [
     [
-     "Thảo",
-     "thảo",
-     "타오"
-    ],
-    [
-     "nào",
-     "nào",
-     "나오"
+     "Hèn chi",
+     "hèn chi",
+     "핸 찌"
     ],
     [
      "tưởng",
@@ -205,7 +198,9 @@
      "thiệt",
      "티엣"
     ]
-   ]
+   ],
+   "tl_f": "Hèn chi! Chị tưởng chị yếu thiệt.",
+   "rd_f": "핸 찌! 찌 뜨엉 찌 이에우 티엣."
   },
   {
    "num": 7,
@@ -216,8 +211,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Dạ chị yếu thiệt. Tạ kia của bé năm tuổi.",
-   "rd_f": "야 찌 이에우 티엣. 따 끼어 꾸어 배 남 뚜오이.",
    "lemmas": [
     [
      "yếu",
@@ -244,36 +237,28 @@
      "năm tuổi",
      "남 뚜오이"
     ]
-   ]
+   ],
+   "tl_f": "Dạ chị yếu thiệt. Tạ kia của bé năm tuổi.",
+   "rd_f": "야 찌 이에우 티엣. 따 끼어 꾸어 배 남 뚜오이."
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Thôi anh về, mai anh ăn thêm cơm.",
-   "rd": "토이 안 베, 마이 안 안 템 껌.",
-   "ko": "집에 갈게요, 내일 밥 더 먹을게요.",
+   "tl": "Thôi anh về, mai anh tập lại.",
+   "rd": "토이 안 베, 마이 안 떱 라이.",
+   "ko": "집에 갈게요, 내일 다시 할게요.",
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Thôi chị về, mai chị ăn thêm cơm.",
-   "rd_f": "토이 찌 베, 마이 찌 안 템 껌.",
    "lemmas": [
     [
-     "ăn",
-     "ăn",
-     "안"
-    ],
-    [
-     "thêm",
-     "thêm",
-     "템"
-    ],
-    [
-     "cơm",
-     "cơm",
-     "껌"
+     "tập",
+     "tập",
+     "떱"
     ]
-   ]
+   ],
+   "tl_f": "Thôi chị về, mai chị tập lại.",
+   "rd_f": "토이 찌 베, 마이 찌 떱 라이."
   }
  ]
 }

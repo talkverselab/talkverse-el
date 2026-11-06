@@ -1,0 +1,285 @@
+{
+ "id": "r1_cinema_s1",
+ "region": "R1",
+ "variant": "south",
+ "place": "cinema",
+ "draft": true,
+ "purpose": [
+  "love",
+  "travel"
+ ],
+ "domain": [
+  "love",
+  "travel"
+ ],
+ "title": "커플석",
+ "emoji": "🎬",
+ "scene": "영화관. 혼자 온 학습자에게 커플석만 남았는데, 옆자리는 교대를 마친 직원이 앉는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(영화관 직원)"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "emotion",
+ "flags": [],
+ "expressions": [
+  "vé",
+  "ghế đôi",
+  "gấp đôi",
+  "hết ca"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_cinema_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Em ơi, cho anh một vé coi phim.",
+   "rd": "엠 어이, 쪼 안 못 배 꼬이 핌.",
+   "ko": "영화표 한 장 주세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Anh ơi, cho em một vé coi phim.",
+   "rd_f": "안 어이, 쪼 엠 못 배 꼬이 핌.",
+   "lemmas": [
+    [
+     "vé",
+     "vé",
+     "배"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Dạ còn ghế đôi thôi anh.",
+   "rd": "야 꼰 게 도이 토이 안.",
+   "ko": "커플석밖에 없어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Còn ghế đôi thôi em.",
+   "rd_f": "꼰 게 도이 토이 엠.",
+   "lemmas": [
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "ghế",
+     "ghế",
+     "게"
+    ],
+    [
+     "đôi",
+     "đôi",
+     "도이"
+    ]
+   ],
+   "lemmas_f": [
+    [
+     "Còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "ghế",
+     "ghế",
+     "게"
+    ],
+    [
+     "đôi",
+     "đôi",
+     "도이"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Ủa ghế đôi hả? Anh đi một mình nè.",
+   "rd": "우어 게 도이 하? 안 디 못 민 네.",
+   "ko": "어, 커플석요? 혼자 왔는데요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Ủa ghế đôi hả? Em đi một mình nè.",
+   "rd_f": "우어 게 도이 하? 엠 디 못 민 네.",
+   "lemmas": [
+    [
+     "ghế",
+     "ghế",
+     "게"
+    ],
+    [
+     "đôi",
+     "đôi",
+     "도이"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Dạ ngồi một mình cũng được mà anh.",
+   "rd": "야 응오이 못 민 꿍 득 마 안.",
+   "ko": "혼자 앉으셔도 돼요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Ngồi một mình cũng được mà em.",
+   "rd_f": "응오이 못 민 꿍 득 마 엠.",
+   "lemmas": [
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ]
+   ],
+   "lemmas_f": [
+    [
+     "Ngồi",
+     "ngồi",
+     "응오이"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ủa, sao mắc gấp đôi vậy em?",
+   "rd": "우어, 싸오 막 갑 도이 버이 엠?",
+   "ko": "어, 왜 가격이 두 배예요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Ủa, sao mắc gấp đôi vậy anh?",
+   "rd_f": "우어, 싸오 막 갑 도이 버이 안?",
+   "lemmas": [
+    [
+     "mắc",
+     "mắc",
+     "막"
+    ],
+    [
+     "gấp",
+     "gấp",
+     "갑"
+    ],
+    [
+     "đôi",
+     "đôi",
+     "도이"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Dạ tại ghế đôi mà anh.",
+   "rd": "야 따이 게 도이 마 안.",
+   "ko": "커플석이니까요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Tại ghế đôi mà em.",
+   "rd_f": "따이 게 도이 마 엠.",
+   "lemmas": [
+    [
+     "tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "ghế",
+     "ghế",
+     "게"
+    ],
+    [
+     "đôi",
+     "đôi",
+     "도이"
+    ]
+   ],
+   "lemmas_f": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "ghế",
+     "ghế",
+     "게"
+    ],
+    [
+     "đôi",
+     "đôi",
+     "도이"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Vậy ghế kế bên trống hông em?",
+   "rd": "버이 게 께 벤 쫑 홍 엠?",
+   "ko": "그럼 옆자리는 비어 있어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Vậy ghế kế bên trống hông anh?",
+   "rd_f": "버이 게 께 벤 쫑 홍 안?",
+   "lemmas": [
+    [
+     "ghế",
+     "ghế",
+     "게"
+    ],
+    [
+     "kế",
+     "kế",
+     "께"
+    ],
+    [
+     "bên",
+     "bên",
+     "벤"
+    ],
+    [
+     "trống",
+     "trống",
+     "쫑"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Dạ hông, em hết ca rồi, em ngồi đó.",
+   "rd": "야 홍, 엠 헷 까 로이, 엠 응오이 도.",
+   "ko": "아니요, 저 퇴근했어요, 제가 앉아요.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "tl_f": "Hông, anh hết ca rồi, anh ngồi đó.",
+   "rd_f": "홍, 안 헷 까 로이, 안 응오이 도.",
+   "lemmas": [
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ]
+   ]
+  }
+ ],
+ "speakers_f": {
+  "A": "{name}",
+  "B": "anh(남자 주인공)"
+ },
+ "scene_f": "영화관. 혼자 온 학습자에게 커플석만 남았는데, 옆자리는 교대를 마친 직원이 앉는다",
+ "b_gender_f": "male"
+}

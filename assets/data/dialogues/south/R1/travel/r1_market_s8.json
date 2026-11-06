@@ -1,0 +1,245 @@
+{
+ "id": "r1_market_s8",
+ "region": "R1",
+ "variant": "south",
+ "place": "market",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel",
+  "life"
+ ],
+ "title": "살아 있는 생선",
+ "emoji": "🐟",
+ "scene": "시장. 살아 있는 생선이 학습자 옷 속으로 뛰어들어 시장 사람들이 함께 잡는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "chị(생선 장수)"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "cá tươi",
+  "còn sống",
+  "chui",
+  "phụ"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_market_s8_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Cá tươi nè em! Mua một con đi!",
+   "rd": "까 뜨어이 네 엠! 무어 못 꼰 디!",
+   "ko": "싱싱한 생선이야! 한 마리 사!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cá",
+     "cá",
+     "까"
+    ],
+    [
+     "tươi",
+     "tươi",
+     "뜨어이"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Dạ chị ơi, con này còn sống thiệt hả?",
+   "rd": "야 찌 어이, 꼰 나이 꼰 쏭 티엣 하?",
+   "ko": "이거 진짜 살아 있어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "sống",
+     "sống",
+     "쏭"
+    ],
+    [
+     "thiệt",
+     "thiệt",
+     "티엣"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Sống chớ! Cầm thử coi em!",
+   "rd": "쏭 쩌! 껌 트 꼬이 엠!",
+   "ko": "살아 있지! 들어 봐!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Sống",
+     "sống",
+     "쏭"
+    ],
+    [
+     "chớ",
+     "chớ",
+     "쩌"
+    ],
+    [
+     "Cầm",
+     "cầm",
+     "껌"
+    ],
+    [
+     "thử",
+     "thử",
+     "트"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Á! Nó nhảy vô áo em mất tiêu rồi!",
+   "rd": "아! 노 냐이 보 아오 엠 멋 띠에우 로이!",
+   "ko": "악! 옷 속으로 뛰어들었어요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Á",
+     "á",
+     "아"
+    ],
+    [
+     "nhảy",
+     "nhảy",
+     "냐이"
+    ],
+    [
+     "vô áo",
+     "vô áo",
+     "보 아오"
+    ],
+    [
+     "mất",
+     "mất",
+     "멋"
+    ],
+    [
+     "tiêu",
+     "tiêu",
+     "띠에우"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Đứng yên nha! Chị móc ra cho!",
+   "rd": "등 옌 냐! 찌 목 라 쪼!",
+   "ko": "가만있어! 내가 꺼내 줄게!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đứng",
+     "đứng",
+     "등"
+    ],
+    [
+     "yên",
+     "yên",
+     "옌"
+    ],
+    [
+     "móc",
+     "móc",
+     "목"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Trời ơi chị ơi! Nó chui xuống quần em!",
+   "rd": "쩌이 어이 찌 어이! 노 쭈이 쑤옹 꾸언 엠!",
+   "ko": "세상에! 바지로 내려갔어요!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "quần",
+     "quần",
+     "꾸언"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Mọi người ơi! Phụ bắt cá giùm với!",
+   "rd": "모이 응어이 어이! 푸 밧 까 윰 버이!",
+   "ko": "여러분! 생선 좀 같이 잡아 줘요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Mọi",
+     "mọi",
+     "모이"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "Phụ bắt",
+     "phụ bắt",
+     "푸 밧"
+    ],
+    [
+     "cá",
+     "cá",
+     "까"
+    ],
+    [
+     "giùm",
+     "giùm",
+     "윰"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Dạ… thôi chị, em mua con này luôn nha!",
+   "rd": "야… 토이 찌, 엠 무어 꼰 나이 루온 냐!",
+   "ko": "네… 됐어요, 이 생선 살게요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": []
+  }
+ ]
+}

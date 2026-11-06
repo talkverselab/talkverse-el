@@ -1,0 +1,275 @@
+{
+ "id": "r1_office_s6",
+ "region": "R1",
+ "variant": "south",
+ "place": "office",
+ "draft": true,
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "회식",
+ "emoji": "🍻",
+ "scene": "회식. 술이 약하다던 학습자가 끝까지 멀쩡한데, 알고 보니 내내 물을 마셨다",
+ "speakers": {
+  "A": "{name}",
+  "B": "chị(회사 선배)"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "đi nhậu",
+  "cụng ly",
+  "cạn",
+  "nước lọc"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_office_s6_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Tối nay công ty đi nhậu, em đi hông?",
+   "rd": "또이 나이 꽁 띠 디 녀우, 엠 디 홍?",
+   "ko": "오늘 밤 회식인데 갈 거야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tối",
+     "tối",
+     "또이"
+    ],
+    [
+     "công ty",
+     "công ty",
+     "꽁 띠"
+    ],
+    [
+     "nhậu",
+     "nhậu",
+     "녀우"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Dạ đi chị, mà em uống yếu lắm.",
+   "rd": "야 디 찌, 마 엠 우옹 이에우 람.",
+   "ko": "네, 근데 술이 약해요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "yếu",
+     "yếu",
+     "이에우"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Hông sao đâu, sếp uống nhiều mà.",
+   "rd": "홍 싸오 더우, 쎕 우옹 니에우 마.",
+   "ko": "괜찮아, 사장님이 많이 마시니까.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "sếp",
+     "sếp",
+     "쎕"
+    ],
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Ủa, sếp uống thì em phải uống theo hả?",
+   "rd": "우어, 쎕 우옹 티 엠 파이 우옹 테오 하?",
+   "ko": "어, 사장님이 마시면 저도 마셔야 해요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "sếp",
+     "sếp",
+     "쎕"
+    ],
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Ừ, cụng ly là phải cạn nha em.",
+   "rd": "으, 꿍 리 라 파이 깐 냐 엠.",
+   "ko": "응, 잔 부딪치면 비워야 해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "cụng ly",
+     "cụng ly",
+     "꿍 리"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "cạn",
+     "cạn",
+     "깐"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Trời ơi chị ơi, em chưa ăn gì hết!",
+   "rd": "쩌이 어이 찌 어이, 엠 쯔어 안 이 헷!",
+   "ko": "세상에, 아직 아무것도 못 먹었어요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ủa, sếp gục mất tiêu rồi! Em còn tỉnh hả?",
+   "rd": "우어, 쎕 국 멋 띠에우 로이! 엠 꼰 띤 하?",
+   "ko": "어, 사장님 쓰러졌다! 넌 멀쩡해?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "sếp",
+     "sếp",
+     "쎕"
+    ],
+    [
+     "gục",
+     "gục",
+     "국"
+    ],
+    [
+     "mất",
+     "mất",
+     "멋"
+    ],
+    [
+     "tiêu",
+     "tiêu",
+     "띠에우"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "tỉnh",
+     "tỉnh",
+     "띤"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Dạ… em uống nước lọc nãy giờ mà chị.",
+   "rd": "야… 엠 우옹 느억 록 나이 여 마 찌.",
+   "ko": "네… 아까부터 물 마셨거든요.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "nước",
+     "nước",
+     "느억"
+    ],
+    [
+     "lọc",
+     "lọc",
+     "록"
+    ],
+    [
+     "nãy giờ",
+     "nãy giờ",
+     "나이 여"
+    ]
+   ]
+  }
+ ]
+}
