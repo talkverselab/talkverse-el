@@ -34,8 +34,8 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Dạ anh ơi, anh gọi xe về quận Một hả?",
-   "rd": "야 안 어이, 안 고이 쎄 베 꾸언 못 하?",
+   "tl": "Dạ anh ơi, anh gọi xe về quận Nhất hả?",
+   "rd": "야 안 어이, 안 고이 쎄 베 꾸언 녓 하?",
    "ko": "1군으로 가는 차 부르셨어요?",
    "note": "",
    "tags": [],
@@ -50,10 +50,15 @@
      "quận",
      "quận",
      "꾸언"
+    ],
+    [
+     "Nhất",
+     "nhất",
+     "녓"
     ]
    ],
-   "tl_f": "Em ơi, em gọi xe về quận Một hả?",
-   "rd_f": "엠 어이, 엠 고이 쎄 베 꾸언 못 하?"
+   "tl_f": "Em ơi, em gọi xe về quận Nhất hả?",
+   "rd_f": "엠 어이, 엠 고이 쎄 베 꾸언 녓 하?"
   },
   {
    "num": 2,
@@ -76,17 +81,22 @@
      "đúng",
      "đúng",
      "둥"
+    ],
+    [
+     "xin lỗi",
+     "xin lỗi",
+     "씬 로이"
     ]
    ],
-   "tl_f": "Dạ đúng rồi, mà anh là ai vậy?",
-   "rd_f": "야 둥 로이, 마 안 라 아이 버이?"
+   "tl_f": "Dạ đúng rồi, mà xin lỗi, anh là ai vậy?",
+   "rd_f": "야 둥 로이, 마 씬 로이, 안 라 아이 버이?"
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Em cũng về quận Một. Cho em đi ké nha!",
-   "rd": "엠 꿍 베 꾸언 못. 쪼 엠 디 깨 냐!",
-   "ko": "저도 1군 가요. 같이 타요!",
+   "tl": "Em cũng về quận Nhất. Cho em đi ké nha!",
+   "rd": "엠 꿍 베 꾸언 녓. 쪼 엠 디 깨 냐!",
+   "ko": "저도 1군 가요. 같이 좀 타요!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -97,20 +107,25 @@
      "꾸언"
     ],
     [
+     "Nhất",
+     "nhất",
+     "녓"
+    ],
+    [
      "ké",
      "ké",
      "깨"
     ]
    ],
-   "tl_f": "Anh cũng về quận Một. Cho anh đi ké nha!",
-   "rd_f": "안 꿍 베 꾸언 못. 쪼 안 디 깨 냐!"
+   "tl_f": "Anh cũng về quận Nhất. Cho anh đi ké nha!",
+   "rd_f": "안 꿍 베 꾸언 녓. 쪼 안 디 깨 냐!"
   },
   {
    "num": 4,
    "speaker": "A",
    "tl": "Được em, xe tới chưa vậy?",
    "rd": "득 엠, 쎄 떠이 쯔어 버이?",
-   "ko": "좋아요, 차는 왔어요?",
+   "ko": "그래요, 차는 왔어요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -122,7 +137,8 @@
     ]
    ],
    "tl_f": "Dạ được, xe tới chưa vậy anh?",
-   "rd_f": "야 득, 쎄 떠이 쯔어 버이 안?"
+   "rd_f": "야 득, 쎄 떠이 쯔어 버이 안?",
+   "ko_f": "네, 그러세요. 차는 왔어요?"
   },
   {
    "num": 5,
@@ -170,9 +186,9 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Em hoảng quá, nói đại em là bạn gái anh.",
-   "rd": "엠 호앙 꽈, 노이 다이 엠 라 반 가이 안.",
-   "ko": "당황해서 여자친구라고 했어요.",
+   "tl": "Em hoảng quá, nói đại là bạn gái anh.",
+   "rd": "엠 호앙 꽈, 노이 다이 라 반 가이 안.",
+   "ko": "당황해서 그냥 여자친구라고 해 버렸어요.",
    "note": "",
    "tags": [],
    "twist": true,
@@ -215,9 +231,9 @@
      "다이"
     ]
    ],
-   "tl_f": "Anh hoảng quá, nói đại anh là bạn trai em.",
-   "rd_f": "안 호앙 꽈, 노이 다이 안 라 반 짜이 엠.",
-   "ko_f": "당황해서 남자친구라고 했어요."
+   "tl_f": "Anh hoảng quá, nói đại là bạn trai em.",
+   "rd_f": "안 호앙 꽈, 노이 다이 라 반 짜이 엠.",
+   "ko_f": "당황해서 그냥 남자친구라고 해 버렸어요."
   },
   {
    "num": 8,

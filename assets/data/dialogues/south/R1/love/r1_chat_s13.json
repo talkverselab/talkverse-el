@@ -63,7 +63,8 @@
     ]
    ],
    "tl_f": "Em tới chưa? Anh chờ trước rạp phim nè.",
-   "rd_f": "엠 떠이 쯔어? 안 쩌 쯔억 랍 핌 네."
+   "rd_f": "엠 떠이 쯔어? 안 쩌 쯔억 랍 핌 네.",
+   "ko_f": "왔어? 영화관 앞에서 기다려."
   },
   {
    "num": 2,
@@ -86,8 +87,8 @@
      "더우"
     ]
    ],
-   "tl_f": "Tới rồi anh ơi. Mà hông thấy anh đâu hết.",
-   "rd_f": "떠이 로이 안 어이. 마 홍 터이 안 더우 헷."
+   "tl_f": "Dạ tới rồi anh ơi. Mà hông thấy anh đâu hết.",
+   "rd_f": "야 떠이 로이 안 어이. 마 홍 터이 안 더우 헷."
   },
   {
    "num": 3,
@@ -136,14 +137,15 @@
     ]
    ],
    "tl_f": "Anh mặc áo đỏ, đứng kế cây cột nè.",
-   "rd_f": "안 막 아오 도, 등 께 꺼이 꼿 네."
+   "rd_f": "안 막 아오 도, 등 께 꺼이 꼿 네.",
+   "ko_f": "빨간 옷 입고 기둥 옆에 서 있어."
   },
   {
    "num": 4,
    "speaker": "A",
    "tl": "Nhiều người áo đỏ ghê. Em vẫy tay mạnh lên đi.",
    "rd": "니에우 응어이 아오 도 게. 엠 버이 따이 만 렌 디.",
-   "ko": "빨간 옷이 많아요. 손 세게 흔들어 봐요.",
+   "ko": "빨간 옷 입은 사람이 많아요. 손 세게 흔들어 봐요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -179,8 +181,8 @@
      "만"
     ]
    ],
-   "tl_f": "Nhiều người áo đỏ ghê. Anh vẫy tay mạnh lên đi.",
-   "rd_f": "니에우 응어이 아오 도 게. 안 버이 따이 만 렌 디."
+   "tl_f": "Nhiều người áo đỏ ghê. Anh vẫy tay mạnh lên nha.",
+   "rd_f": "니에우 응어이 아오 도 게. 안 버이 따이 만 렌 냐."
   },
   {
    "num": 5,
@@ -209,26 +211,27 @@
     ]
    ],
    "tl_f": "Vẫy rồi nè! Em thấy chưa?",
-   "rd_f": "버이 로이 네! 엠 터이 쯔어?"
+   "rd_f": "버이 로이 네! 엠 터이 쯔어?",
+   "ko_f": "흔들었어! 보여?"
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Ủa… sao chị kia vẫy lại anh vậy?",
-   "rd": "우어… 싸오 찌 끼어 버이 라이 안 버이?",
+   "tl": "Ủa… sao chị kia vẫy tay với anh vậy?",
+   "rd": "우어… 싸오 찌 끼어 버이 따이 버이 안 버이?",
    "ko": "어… 왜 저 여자가 나한테 손을 흔들어 줘요?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "vẫy",
-     "vẫy",
-     "버이"
+     "vẫy tay",
+     "vẫy tay",
+     "버이 따이"
     ]
    ],
-   "tl_f": "Ủa… sao chị kia vẫy lại em vậy?",
-   "rd_f": "우어… 싸오 찌 끼어 버이 라이 엠 버이?"
+   "tl_f": "Ủa… sao chị kia vẫy tay với em vậy?",
+   "rd_f": "우어… 싸오 찌 끼어 버이 따이 버이 엠 버이?"
   },
   {
    "num": 7,
@@ -252,13 +255,14 @@
     ]
    ],
    "tl_f": "Khoan, em đang ở quận mấy vậy?",
-   "rd_f": "코안, 엠 당 어 꾸언 머이 버이?"
+   "rd_f": "코안, 엠 당 어 꾸언 머이 버이?",
+   "ko_f": "잠깐, 너 몇 군에 있어?"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Quận Bảy nè. Ủa… em ở quận Một hả?",
-   "rd": "꾸언 바이 네. 우어… 엠 어 꾸언 못 하?",
+   "tl": "Quận Bảy nè. Ủa… em ở quận Nhất hả?",
+   "rd": "꾸언 바이 네. 우어… 엠 어 꾸언 녓 하?",
    "ko": "7군요. 어… 1군에 있어요?",
    "note": "",
    "tags": [],
@@ -278,10 +282,32 @@
      "quận",
      "quận",
      "꾸언"
+    ],
+    [
+     "Nhất",
+     "nhất",
+     "녓"
     ]
    ],
-   "tl_f": "Quận Bảy nè. Ủa… anh ở quận Một hả?",
-   "rd_f": "꾸언 바이 네. 우어… 안 어 꾸언 못 하?"
+   "tl_f": "Dạ quận Bảy nè. Ủa… quận Nhất hả anh?",
+   "rd_f": "야 꾸언 바이 네. 우어… 꾸언 녓 하 안?",
+   "lemmas_f": [
+    [
+     "quận",
+     "quận",
+     "꾸언"
+    ],
+    [
+     "quận",
+     "quận",
+     "꾸언"
+    ],
+    [
+     "Nhất",
+     "nhất",
+     "녓"
+    ]
+   ]
   }
  ],
  "speakers_f": {

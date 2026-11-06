@@ -23,7 +23,7 @@
  "flags": [],
  "expressions": [
   "về Hàn Quốc",
-  "kiểm tra",
+  "vali",
   "lá thư",
   "đừng đi"
  ],
@@ -47,7 +47,8 @@
     ]
    ],
    "tl_f": "Mai em về Hàn Quốc rồi hả?",
-   "rd_f": "마이 엠 베 한 꾸옥 로이 하?"
+   "rd_f": "마이 엠 베 한 꾸옥 로이 하?",
+   "ko_f": "내일 한국 가는 거야?"
   },
   {
    "num": 2,
@@ -71,7 +72,8 @@
     ]
    ],
    "tl_f": "Dạ, sáng mai em bay. Em cũng buồn lắm.",
-   "rd_f": "야, 쌍 마이 엠 바이. 엠 꿍 부온 람."
+   "rd_f": "야, 쌍 마이 엠 바이. 엠 꿍 부온 람.",
+   "ko_f": "네, 내일 아침에 가요. 나도 슬퍼요."
   },
   {
    "num": 3,
@@ -105,26 +107,21 @@
     ]
    ],
    "tl_f": "Em có quên gì ở đây hông?",
-   "rd_f": "엠 꼬 꾸엔 이 어 더이 홍?"
+   "rd_f": "엠 꼬 꾸엔 이 어 더이 홍?",
+   "ko_f": "여기 두고 가는 거 없어?"
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Hông, anh kiểm tra vali rồi.",
-   "rd": "홍, 안 끼엠 짜 발리 로이.",
+   "tl": "Hông, anh coi vali rồi.",
+   "rd": "홍, 안 꼬이 발리 로이.",
    "ko": "아니요, 캐리어 다 확인했어요.",
    "note": "",
    "tags": [],
    "twist": false,
-   "lemmas": [
-    [
-     "kiểm tra",
-     "kiểm tra",
-     "끼엠 짜"
-    ]
-   ],
-   "tl_f": "Hông, em kiểm tra vali rồi.",
-   "rd_f": "홍, 엠 끼엠 짜 발리 로이."
+   "lemmas": [],
+   "tl_f": "Dạ hông, em coi vali rồi.",
+   "rd_f": "야 홍, 엠 꼬이 발리 로이."
   },
   {
    "num": 5,
@@ -143,7 +140,8 @@
     ]
    ],
    "tl_f": "Em coi lại đi, coi trong giày nữa.",
-   "rd_f": "엠 꼬이 라이 디, 꼬이 쫑 야이 느어."
+   "rd_f": "엠 꼬이 라이 디, 꼬이 쫑 야이 느어.",
+   "ko_f": "다시 봐, 신발 안도."
   },
   {
    "num": 6,
@@ -216,14 +214,15 @@
     ]
    ],
    "tl_f": "Anh viết vài chữ thôi. Đọc đi, đừng cười nha.",
-   "rd_f": "안 비엣 바이 쯔 토이. 덥 디, 등 끄어이 냐."
+   "rd_f": "안 비엣 바이 쯔 토이. 덥 디, 등 끄어이 냐.",
+   "ko_f": "몇 글자만 썼어. 읽어 봐, 웃지 말고."
   },
   {
    "num": 8,
    "speaker": "A",
    "tl": "Anh đọc hông hiểu! Chắc là \"đừng đi\" hả em?",
    "rd": "안 덥 홍 히에우! 짝 라 \"등 디\" 하 엠?",
-   "ko": "못 읽겠어요! 아마 \"가지 마요\" 맞죠?",
+   "ko": "읽어도 모르겠어요! 아마 \"가지 마요\" 맞죠?",
    "note": "",
    "tags": [],
    "twist": false,

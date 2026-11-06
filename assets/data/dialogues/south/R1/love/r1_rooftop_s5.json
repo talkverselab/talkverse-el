@@ -22,7 +22,7 @@
  "twist_type": "slip",
  "flags": [],
  "expressions": [
-  "pháo hoa",
+  "pháo bông",
   "ước",
   "đoán",
   "kế bên"
@@ -33,8 +33,8 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Anh ơi nhìn kìa, pháo hoa sắp bắn rồi!",
-   "rd": "안 어이 년 끼어, 파오 호아 쌉 반 로이!",
+   "tl": "Anh ơi nhìn kìa, pháo bông sắp bắn rồi!",
+   "rd": "안 어이 년 끼어, 파오 봉 쌉 반 로이!",
    "ko": "저기 봐요, 불꽃놀이 곧 시작해요!",
    "note": "",
    "tags": [],
@@ -46,9 +46,14 @@
      "년"
     ],
     [
-     "pháo hoa",
-     "pháo hoa",
-     "파오 호아"
+     "pháo",
+     "pháo",
+     "파오"
+    ],
+    [
+     "bông",
+     "bông",
+     "봉"
     ],
     [
      "sắp",
@@ -61,8 +66,9 @@
      "반"
     ]
    ],
-   "tl_f": "Em ơi nhìn kìa, pháo hoa sắp bắn rồi!",
-   "rd_f": "엠 어이 년 끼어, 파오 호아 쌉 반 로이!"
+   "tl_f": "Em ơi nhìn kìa, pháo bông sắp bắn rồi!",
+   "rd_f": "엠 어이 년 끼어, 파오 봉 쌉 반 로이!",
+   "ko_f": "저기 봐, 불꽃놀이 곧 시작해!"
   },
   {
    "num": 2,
@@ -120,7 +126,8 @@
     ]
    ],
    "tl_f": "Anh ước xong rồi. Em đoán thử đi.",
-   "rd_f": "안 으억 쏭 로이. 엠 도안 트 디."
+   "rd_f": "안 으억 쏭 로이. 엠 도안 트 디.",
+   "ko_f": "다 빌었어. 맞혀 봐."
   },
   {
    "num": 4,
@@ -250,8 +257,8 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Trời ơi anh! Bên này nè, là anh đó.",
-   "rd": "쩌이 어이 안! 벤 나이 네, 라 안 도.",
+   "tl": "Trời ơi! Bên này nè, là anh đó.",
+   "rd": "쩌이 어이! 벤 나이 네, 라 안 도.",
    "ko": "아유, 정말! 이쪽이요, 그쪽이라고요.",
    "note": "",
    "tags": [],
@@ -263,8 +270,9 @@
      "벤"
     ]
    ],
-   "tl_f": "Trời ơi em! Bên này nè, là em đó.",
-   "rd_f": "쩌이 어이 엠! 벤 나이 네, 라 엠 도."
+   "tl_f": "Trời ơi! Bên này nè, là em đó.",
+   "rd_f": "쩌이 어이! 벤 나이 네, 라 엠 도.",
+   "ko_f": "아유! 이쪽이야, 바로 너라고."
   },
   {
    "num": 8,
