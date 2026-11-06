@@ -22,28 +22,28 @@
  "twist_type": "reveal",
  "flags": [],
  "expressions": [
-  "tin nhắn thoại",
+  "tin nhắn voice",
   "quan trọng",
   "nhanh",
   "thứ bảy"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_chat_s11_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_chat_s11_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Anh nghe tin nhắn thoại của em chưa?",
-   "rd": "안 응에 띤 냑 토아이 꾸어 엠 쯔어?",
+   "tl": "Anh nghe tin nhắn voice của em chưa?",
+   "rd": "안 응에 띤 냑 보이스 꾸어 엠 쯔어?",
    "ko": "제 음성 메시지 들었어요?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "nhắn thoại",
-     "nhắn thoại",
-     "냑 토아이"
+     "nhắn voice",
+     "nhắn voice",
+     "냑 보이스"
     ],
     [
      "chưa",
@@ -51,8 +51,8 @@
      "쯔어"
     ]
    ],
-   "tl_f": "Em nghe tin nhắn thoại của anh chưa?",
-   "rd_f": "엠 응에 띤 냑 토아이 꾸어 안 쯔어?"
+   "tl_f": "Em nghe tin nhắn voice của anh chưa?",
+   "rd_f": "엠 응에 띤 냑 보이스 꾸어 안 쯔어?"
   },
   {
    "num": 2,
@@ -81,8 +81,8 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Nghe đi! Em nói chuyện quan trọng lắm.",
-   "rd": "응에 디! 엠 노이 쭈옌 꽌 쫑 람.",
+   "tl": "Nghe đi anh! Em nói chuyện quan trọng lắm.",
+   "rd": "응에 디 안! 엠 노이 쭈옌 꽌 쫑 람.",
    "ko": "들어 봐요! 중요한 얘기예요.",
    "note": "",
    "tags": [],
@@ -99,8 +99,8 @@
      "꽌 쫑"
     ]
    ],
-   "tl_f": "Nghe đi! Anh nói chuyện quan trọng lắm.",
-   "rd_f": "응에 디! 안 노이 쭈옌 꽌 쫑 람."
+   "tl_f": "Nghe đi em! Anh nói chuyện quan trọng lắm.",
+   "rd_f": "응에 디 엠! 안 노이 쭈옌 꽌 쫑 람."
   },
   {
    "num": 4,
@@ -182,8 +182,8 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Trời, thứ bảy mẹ em muốn gặp anh đó!",
-   "rd": "쩌이, 트 바이 메 엠 무온 갑 안 도!",
+   "tl": "Trời ơi, thứ bảy mẹ em muốn gặp anh đó!",
+   "rd": "쩌이 어이, 트 바이 메 엠 무온 갑 안 도!",
    "ko": "세상에, 토요일에 엄마가 만나재요!",
    "note": "",
    "tags": [],
@@ -210,14 +210,14 @@
      "갑"
     ]
    ],
-   "tl_f": "Trời, thứ bảy mẹ anh muốn gặp em đó!",
-   "rd_f": "쩌이, 트 바이 메 안 무온 갑 엠 도!"
+   "tl_f": "Trời ơi, thứ bảy mẹ anh muốn gặp em đó!",
+   "rd_f": "쩌이 어이, 트 바이 메 안 무온 갑 엠 도!"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Khoan… để anh học thêm tiếng Việt đã!",
-   "rd": "코안… 데 안 혹 템 띠엥 비엣 다!",
+   "tl": "Khoan… để anh học thêm tiếng Việt cái đã!",
+   "rd": "코안… 데 안 혹 템 띠엥 비엣 까이 다!",
    "ko": "잠깐… 베트남어부터 더 배울게요!",
    "note": "",
    "tags": [],
@@ -249,8 +249,8 @@
      "비엣"
     ]
    ],
-   "tl_f": "Khoan… để em học thêm tiếng Việt đã!",
-   "rd_f": "코안… 데 엠 혹 템 띠엥 비엣 다!"
+   "tl_f": "Khoan… để em học thêm tiếng Việt cái đã!",
+   "rd_f": "코안… 데 엠 혹 템 띠엥 비엣 까이 다!"
   }
  ],
  "speakers_f": {

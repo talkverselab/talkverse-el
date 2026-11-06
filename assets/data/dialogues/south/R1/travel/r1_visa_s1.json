@@ -1,0 +1,264 @@
+{
+ "id": "r1_visa_s1",
+ "region": "R1",
+ "variant": "south",
+ "place": "office",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "여권 사진",
+ "emoji": "🛂",
+ "scene": "출입국 사무소. 여권 사진과 지금 얼굴이 너무 달라 직원이 사진처럼 웃어 보라고 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "chị(출입국 사무소 직원)"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "gia hạn",
+  "hộ chiếu",
+  "mập",
+  "y chang"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_visa_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Dạ chị ơi, em muốn gia hạn visa.",
+   "rd": "야 찌 어이, 엠 무온 야 한 비자.",
+   "ko": "비자 연장하고 싶어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "gia hạn",
+     "gia hạn",
+     "야 한"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Đưa hộ chiếu đây. Ủa, hình này là anh hả?",
+   "rd": "드어 호 찌에우 더이. 우어, 힌 나이 라 안 하?",
+   "ko": "여권 주세요. 어, 이 사진이 본인이에요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đưa",
+     "đưa",
+     "드어"
+    ],
+    [
+     "hộ chiếu",
+     "hộ chiếu",
+     "호 찌에우"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "hình",
+     "hình",
+     "힌"
+    ]
+   ],
+   "tl_f": "Đưa hộ chiếu đây. Ủa, hình này là chị hả?",
+   "rd_f": "드어 호 찌에우 더이. 우어, 힌 나이 라 찌 하?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ, hồi đó em mập hơn.",
+   "rd": "야, 호이 도 엠 멉 헌.",
+   "ko": "네, 그때는 더 뚱뚱했어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hồi",
+     "hồi",
+     "호이"
+    ],
+    [
+     "mập",
+     "mập",
+     "멉"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Mập hơn nhiều! Hai người khác nhau luôn.",
+   "rd": "멉 헌 니에우! 하이 응어이 칵 냐우 루온.",
+   "ko": "훨씬요! 완전히 다른 사람이에요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Mập",
+     "mập",
+     "멉"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "khác",
+     "khác",
+     "칵"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Dạ tại qua đây em đi bộ nhiều.",
+   "rd": "야 따이 꽈 더이 엠 디 보 니에우.",
+   "ko": "여기 와서 많이 걸어서요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "bộ",
+     "bộ",
+     "보"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Thôi, anh cười giống trong hình coi.",
+   "rd": "토이, 안 끄어이 용 쫑 힌 꼬이.",
+   "ko": "자, 사진처럼 웃어 보세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "cười",
+     "cười",
+     "끄어이"
+    ],
+    [
+     "giống",
+     "giống",
+     "용"
+    ],
+    [
+     "hình",
+     "hình",
+     "힌"
+    ]
+   ],
+   "tl_f": "Thôi, chị cười giống trong hình coi.",
+   "rd_f": "토이, 찌 끄어이 용 쫑 힌 꼬이."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Dạ như vầy được hông chị?",
+   "rd": "야 느 버이 득 홍 찌?",
+   "ko": "이렇게요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "như vầy",
+     "như vầy",
+     "느 버이"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Giống rồi! Cười xấu y chang!",
+   "rd": "용 로이! 끄어이 써우 이 짱!",
+   "ko": "똑같네요! 못 웃는 게 똑같아요!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Giống",
+     "giống",
+     "용"
+    ],
+    [
+     "Cười",
+     "cười",
+     "끄어이"
+    ],
+    [
+     "xấu",
+     "xấu",
+     "써우"
+    ],
+    [
+     "y chang",
+     "y chang",
+     "이 짱"
+    ]
+   ]
+  }
+ ]
+}

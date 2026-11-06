@@ -1,0 +1,235 @@
+{
+ "id": "r1_rain_s2",
+ "region": "R1",
+ "variant": "south",
+ "place": "rain",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love",
+  "travel"
+ ],
+ "title": "같이 타요",
+ "emoji": "🚕",
+ "scene": "비 오는 날 차량 호출. 그녀가 합승을 청하더니 기사에게 학습자 여자친구라고 말해 버린다",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(여자 주인공)"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "emotion",
+ "flags": [],
+ "expressions": [
+  "đi ké",
+  "tài xế",
+  "bạn gái",
+  "tưởng"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_rain_s2_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Anh ơi, anh gọi xe về quận Một hả?",
+   "rd": "안 어이, 안 고이 쎄 베 꾸언 못 하?",
+   "ko": "1군으로 가는 차 부르셨어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "gọi",
+     "gọi",
+     "고이"
+    ],
+    [
+     "quận",
+     "quận",
+     "꾸언"
+    ]
+   ],
+   "tl_f": "Em ơi, em gọi xe về quận Một hả?",
+   "rd_f": "엠 어이, 엠 고이 쎄 베 꾸언 못 하?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Ừ, mà em là ai vậy?",
+   "rd": "으, 마 엠 라 아이 버이?",
+   "ko": "네, 근데 누구세요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [],
+   "tl_f": "Dạ, mà anh là ai vậy?",
+   "rd_f": "야, 마 안 라 아이 버이?"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Em cũng về quận Một. Cho em đi ké nha!",
+   "rd": "엠 꿍 베 꾸언 못. 쪼 엠 디 깨 냐!",
+   "ko": "저도 1군 가요. 같이 타요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "quận",
+     "quận",
+     "꾸언"
+    ],
+    [
+     "ké",
+     "ké",
+     "깨"
+    ]
+   ],
+   "tl_f": "Anh cũng về quận Một. Cho anh đi ké nha!",
+   "rd_f": "안 꿍 베 꾸언 못. 쪼 안 디 깨 냐!"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Được, xe tới chưa vậy em?",
+   "rd": "득, 쎄 떠이 쯔어 버이 엠?",
+   "ko": "좋아요, 차는 왔어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ]
+   ],
+   "tl_f": "Được, xe tới chưa vậy anh?",
+   "rd_f": "득, 쎄 떠이 쯔어 버이 안?"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Tới rồi nè! Tài xế hỏi em là ai.",
+   "rd": "떠이 로이 네! 따이 쎄 호이 엠 라 아이.",
+   "ko": "왔어요! 기사님이 제가 누구냐고 해요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tài xế",
+     "tài xế",
+     "따이 쎄"
+    ],
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ]
+   ],
+   "tl_f": "Tới rồi nè! Tài xế hỏi anh là ai.",
+   "rd_f": "떠이 로이 네! 따이 쎄 호이 안 라 아이."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Ủa, rồi em nói sao?",
+   "rd": "우어, 로이 엠 노이 싸오?",
+   "ko": "어, 그래서 뭐라고 했어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ]
+   ],
+   "tl_f": "Ủa, rồi anh nói sao?",
+   "rd_f": "우어, 로이 안 노이 싸오?"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Em hoảng quá, nói em là bạn gái anh.",
+   "rd": "엠 호앙 꽈, 노이 엠 라 반 가이 안.",
+   "ko": "당황해서 여자친구라고 했어요.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "hoảng",
+     "hoảng",
+     "호앙"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "gái",
+     "gái",
+     "가이"
+    ]
+   ],
+   "lemmas_f": [
+    [
+     "hoảng",
+     "hoảng",
+     "호앙"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ]
+   ],
+   "tl_f": "Anh hoảng quá, nói anh là bạn trai em.",
+   "rd_f": "안 호앙 꽈, 노이 안 라 반 짜이 엠.",
+   "ko_f": "당황해서 남자친구라고 했어."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Trời! Giờ chú tưởng thiệt rồi đó em.",
+   "rd": "쩌이! 여 쭈 뜨엉 티엣 로이 도 엠.",
+   "ko": "세상에! 이제 기사님이 진짜로 알겠어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Giờ",
+     "giờ",
+     "여"
+    ],
+    [
+     "tưởng",
+     "tưởng",
+     "뜨엉"
+    ],
+    [
+     "thiệt",
+     "thiệt",
+     "티엣"
+    ]
+   ],
+   "tl_f": "Trời! Giờ chú tưởng thiệt rồi đó anh.",
+   "rd_f": "쩌이! 여 쭈 뜨엉 티엣 로이 도 안."
+  }
+ ],
+ "speakers_f": {
+  "A": "{name}",
+  "B": "anh(남자 주인공)"
+ },
+ "scene_f": "비 오는 날 차량 호출. 그가 합승을 청하더니 기사에게 학습자 여자친구라고 말해 버린다",
+ "b_gender_f": "male"
+}

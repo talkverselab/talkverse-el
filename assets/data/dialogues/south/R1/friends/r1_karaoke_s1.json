@@ -27,7 +27,7 @@
   "bảo vệ",
   "hát chung"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_karaoke_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_karaoke_s1_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
@@ -120,8 +120,8 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Thôi được, tui hát bài tiếng Việt nha.",
-   "rd": "토이 득, 뚜이 핫 바이 띠엥 비엣 냐.",
+   "tl": "Được rồi, tui hát bài tiếng Việt nha.",
+   "rd": "득 로이, 뚜이 핫 바이 띠엥 비엣 냐.",
    "ko": "알았어, 베트남어 노래 할게.",
    "note": "",
    "tags": [],
@@ -210,13 +210,18 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Hông, chú khen hay, kéo thêm hai chú vô hát chung!",
-   "rd": "홍, 쭈 캔 하이, 깨오 템 하이 쭈 보 핫 쭝!",
+   "tl": "Hông, ổng khen hay, kéo thêm hai chú vô hát chung!",
+   "rd": "홍, 옹 캔 하이, 깨오 템 하이 쭈 보 핫 쭝!",
    "ko": "아니, 잘한다고 아저씨 둘 더 데려왔어, 같이 부르재!",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "ổng",
+     "ổng",
+     "옹"
+    ],
     [
      "kéo",
      "kéo",

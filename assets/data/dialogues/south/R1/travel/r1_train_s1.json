@@ -23,11 +23,11 @@
  "flags": [],
  "expressions": [
   "ghế",
-  "cái giỏ",
+  "giỏ",
   "con gà",
   "ngồi chung"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_train_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_train_s1_gemini.md)",
  "b_gender": "male",
  "turns": [
   {
@@ -50,8 +50,8 @@
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Của con hả? Để chú coi cái giỏ đã.",
-   "rd": "꾸어 꼰 하? 데 쭈 꼬이 까이 요 다.",
+   "tl": "Của con hả? Để chú coi giỏ cái đã.",
+   "rd": "꾸어 꼰 하? 데 쭈 꼬이 요 까이 다.",
    "ko": "네 자리라고? 바구니부터 볼게.",
    "note": "",
    "tags": [],
@@ -72,8 +72,8 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Ủa, sao giỏ chú kêu cục tác vậy?",
-   "rd": "우어, 싸오 요 쭈 께우 꾹 딱 버이?",
+   "tl": "Ủa, sao trong giỏ kêu cục tác vậy chú?",
+   "rd": "우어, 싸오 쫑 요 께우 꾹 딱 버이 쭈?",
    "ko": "어, 왜 바구니에서 꼬꼬 소리가 나요?",
    "note": "",
    "tags": [],
@@ -126,8 +126,8 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Dạ? Con gà có vé thiệt hông chú?",
-   "rd": "야? 꼰 가 꼬 배 티엣 홍 쭈?",
+   "tl": "Hả? Con gà có vé thiệt hông chú?",
+   "rd": "하? 꼰 가 꼬 배 티엣 홍 쭈?",
    "ko": "네? 닭도 진짜 표가 있어요?",
    "note": "",
    "tags": [],
@@ -175,8 +175,8 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Trời ơi, vé con cũng số mười hai!",
-   "rd": "쩌이 어이, 배 꼰 꿍 쏘 므어이 하이!",
+   "tl": "Trời ơi chú, vé con cũng số mười hai!",
+   "rd": "쩌이 어이 쭈, 배 꼰 꿍 쏘 므어이 하이!",
    "ko": "세상에, 제 표도 12번이에요!",
    "note": "",
    "tags": [],

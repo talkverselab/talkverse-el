@@ -25,9 +25,9 @@
   "nghỉ việc",
   "nghỉ phép",
   "sếp",
-  "tiễn"
+  "chia tay"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_office_s4_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_office_s4_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
@@ -72,22 +72,17 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Dạ em chỉ muốn đi Đà Lạt hai ngày.",
-   "rd": "야 엠 찌 무온 디 다 랏 하이 응아이.",
-   "ko": "달랏에 이틀만 가고 싶어요.",
+   "tl": "Dạ em tính đi Đà Lạt hai ngày thôi.",
+   "rd": "야 엠 띤 디 다 랏 하이 응아이 토이.",
+   "ko": "달랏에 이틀만 다녀오려고요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "chỉ",
-     "chỉ",
-     "찌"
-    ],
-    [
-     "muốn",
-     "muốn",
-     "무온"
+     "tính",
+     "tính",
+     "띤"
     ],
     [
      "Đà Lạt",
@@ -175,8 +170,8 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Dạ sếp buồn, mua bánh tiễn em luôn.",
-   "rd": "야 쎕 부온, 무어 반 띠엔 엠 루온.",
+   "tl": "Dạ sếp buồn, mua bánh chia tay em luôn.",
+   "rd": "야 쎕 부온, 무어 반 찌어 따이 엠 루온.",
    "ko": "서운하다고 송별 케이크를 사셨어요.",
    "note": "",
    "tags": [],
@@ -193,31 +188,36 @@
      "부온"
     ],
     [
-     "bánh tiễn",
-     "bánh tiễn",
-     "반 띠엔"
+     "bánh",
+     "bánh",
+     "반"
+    ],
+    [
+     "chia tay",
+     "chia tay",
+     "찌어 따이"
     ]
    ]
   },
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Đi lẹ nói lại đi! Nghỉ phép nha em!",
-   "rd": "디 레 노이 라이 디! 응이 팹 냐 엠!",
+   "tl": "Đi nói lại lẹ đi! Nghỉ phép nha em!",
+   "rd": "디 노이 라이 레 디! 응이 팹 냐 엠!",
    "ko": "얼른 다시 말해! 휴가라고!",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "lẹ",
-     "lẹ",
-     "레"
-    ],
-    [
      "nói",
      "nói",
      "노이"
+    ],
+    [
+     "lẹ",
+     "lẹ",
+     "레"
     ],
     [
      "Nghỉ phép",

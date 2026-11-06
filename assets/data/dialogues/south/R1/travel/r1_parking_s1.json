@@ -25,9 +25,9 @@
   "làm mất",
   "xe thuê",
   "chìa khóa",
-  "cả bãi"
+  "nguyên bãi"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_parking_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_parking_s1_gemini.md)",
  "b_gender": "male",
  "turns": [
   {
@@ -87,9 +87,9 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Mất vé thì tả xe đi. Xe màu gì?",
-   "rd": "멋 배 티 따 쎄 디. 쎄 마우 이?",
-   "ko": "그럼 오토바이를 설명해 봐. 무슨 색이야?",
+   "tl": "Mất vé hả? Xe con xe gì, màu gì?",
+   "rd": "멋 배 하? 쎄 꼰 쎄 이, 마우 이?",
+   "ko": "표를 잃어버렸어? 무슨 오토바이야, 무슨 색이야?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -105,9 +105,9 @@
      "배"
     ],
     [
-     "tả",
-     "tả",
-     "따"
+     "gì",
+     "gì",
+     "이"
     ],
     [
      "màu",
@@ -190,7 +190,7 @@
    "speaker": "A",
    "tl": "Dạ để con bấm chìa khóa thử nha.",
    "rd": "야 데 꼰 밤 찌어 코아 트 냐.",
-   "ko": "열쇠를 눌러 볼게요.",
+   "ko": "리모컨을 눌러 볼게요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -225,22 +225,17 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Ủa, sao cả bãi kêu tít tít vậy?",
-   "rd": "우어, 싸오 까 바이 께우 띳 띳 버이?",
+   "tl": "Ủa, sao nguyên bãi kêu tít tít vậy?",
+   "rd": "우어, 싸오 응우옌 바이 께우 띳 띳 버이?",
    "ko": "어, 왜 주차장 전체가 삑삑거려?",
    "note": "",
    "tags": [],
    "twist": true,
    "lemmas": [
     [
-     "cả",
-     "cả",
-     "까"
-    ],
-    [
-     "bãi",
-     "bãi",
-     "바이"
+     "nguyên bãi",
+     "nguyên bãi",
+     "응우옌 바이"
     ],
     [
      "kêu",

@@ -28,7 +28,7 @@
   "muỗng",
   "nếm thử"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_cooking_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_cooking_s1_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
@@ -149,8 +149,8 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Dạ năm muỗng. Tại em thích ngọt.",
-   "rd": "야 남 무옹. 따이 엠 틱 응옷.",
+   "tl": "Dạ năm muỗng. Tại em thích ăn ngọt.",
+   "rd": "야 남 무옹. 따이 엠 틱 안 응옷.",
    "ko": "다섯 숟가락요. 단 걸 좋아해서요.",
    "note": "",
    "tags": [],
@@ -172,9 +172,9 @@
      "틱"
     ],
     [
-     "ngọt",
-     "ngọt",
-     "응옷"
+     "ăn ngọt",
+     "ăn ngọt",
+     "안 응옷"
     ]
    ]
   },
@@ -183,7 +183,7 @@
    "speaker": "B",
    "tl": "Thôi, cả lớp nếm thử đi.",
    "rd": "토이, 까 럽 넴 트 디.",
-   "ko": "자, 다들 맛봐요.",
+   "ko": "에휴, 다들 맛봐요.",
    "note": "",
    "tags": [],
    "twist": false,

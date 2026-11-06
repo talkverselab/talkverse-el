@@ -24,11 +24,11 @@
  "flags": [],
  "expressions": [
   "coi",
-  "cô gái",
+  "chỉ tay",
   "làm mai",
   "trả tiền"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_palm_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_palm_s1_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
@@ -78,9 +78,9 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Con sắp gặp một cô gái tốt lắm.",
-   "rd": "꼰 쌉 갑 못 꼬 가이 똣 람.",
-   "ko": "곧 아주 좋은 아가씨를 만나겠어.",
+   "tl": "Con sắp gặp một người tốt lắm.",
+   "rd": "꼰 쌉 갑 못 응어이 똣 람.",
+   "ko": "곧 아주 좋은 사람을 만나겠어.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -96,41 +96,16 @@
      "갑"
     ],
     [
-     "gái",
-     "gái",
-     "가이"
+     "người",
+     "người",
+     "응어이"
     ],
     [
      "tốt",
      "tốt",
      "똣"
     ]
-   ],
-   "lemmas_f": [
-    [
-     "sắp",
-     "sắp",
-     "쌉"
-    ],
-    [
-     "gặp",
-     "gặp",
-     "갑"
-    ],
-    [
-     "chàng",
-     "chàng",
-     "짱"
-    ],
-    [
-     "tốt",
-     "tốt",
-     "똣"
-    ]
-   ],
-   "tl_f": "Con sắp gặp một chàng trai tốt lắm.",
-   "rd_f": "꼰 쌉 갑 못 짱 짜이 똣 람.",
-   "ko_f": "곧 아주 좋은 청년을 만나겠어."
+   ]
   },
   {
    "num": 4,
@@ -197,13 +172,18 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Dạ? Bà coi tay hay làm mai vậy bà?",
-   "rd": "야? 바 꼬이 따이 하이 람 마이 버이 바?",
+   "tl": "Dạ? Bà coi chỉ tay hay làm mai vậy bà?",
+   "rd": "야? 바 꼬이 찌 따이 하이 람 마이 버이 바?",
    "ko": "네? 손금 보시는 거예요, 중매 서시는 거예요?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
     [
      "làm",
      "làm",
@@ -214,18 +194,13 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Cả hai! Con ơi, ra đây gặp anh này!",
-   "rd": "까 하이! 꼰 어이, 라 더이 갑 안 나이!",
+   "tl": "Hai cái luôn! Con ơi, ra đây gặp anh nè!",
+   "rd": "하이 까이 루온! 꼰 어이, 라 더이 갑 안 네!",
    "ko": "둘 다! 얘야, 나와서 이 청년 봐라!",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
-    [
-     "Cả",
-     "cả",
-     "까"
-    ],
     [
      "đây",
      "đây",
@@ -237,8 +212,8 @@
      "갑"
     ]
    ],
-   "tl_f": "Cả hai! Con ơi, ra đây gặp cô này!",
-   "rd_f": "까 하이! 꼰 어이, 라 더이 갑 꼬 나이!",
+   "tl_f": "Hai cái luôn! Con ơi, ra đây gặp cô nè!",
+   "rd_f": "하이 까이 루온! 꼰 어이, 라 더이 갑 꼬 네!",
    "ko_f": "둘 다! 얘야, 나와서 이 아가씨 봐라!"
   },
   {

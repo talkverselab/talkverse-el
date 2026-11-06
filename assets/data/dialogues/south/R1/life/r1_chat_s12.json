@@ -1,0 +1,245 @@
+{
+ "id": "r1_chat_s12",
+ "region": "R1",
+ "variant": "south",
+ "place": "chat",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "할머니의 페이스북",
+ "emoji": "💬",
+ "scene": "채팅. 홈스테이 할머니가 학습자가 입 벌리고 자는 사진을 SNS에 올리고, 친구 할머니들이 중매를 서겠다고 나선다",
+ "speakers": {
+  "A": "{name}",
+  "B": "bà(집주인 할머니)"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "đăng hình",
+  "há miệng",
+  "xóa",
+  "làm mai"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_chat_s12_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Con ơi, bà vừa đăng hình con lên mạng rồi.",
+   "rd": "꼰 어이, 바 브어 당 힌 꼰 렌 망 로이.",
+   "ko": "얘야, 네 사진 인터넷에 올렸다.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "vừa",
+     "vừa",
+     "브어"
+    ],
+    [
+     "đăng hình",
+     "đăng hình",
+     "당 힌"
+    ],
+    [
+     "mạng",
+     "mạng",
+     "망"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Dạ? Hình gì vậy bà ơi?",
+   "rd": "야? 힌 이 버이 바 어이?",
+   "ko": "네? 무슨 사진이요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hình",
+     "hình",
+     "힌"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Hình con ngủ há miệng đó con.",
+   "rd": "힌 꼰 응우 하 미엥 도 꼰.",
+   "ko": "입 벌리고 자는 사진이야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hình",
+     "hình",
+     "힌"
+    ],
+    [
+     "ngủ",
+     "ngủ",
+     "응우"
+    ],
+    [
+     "há",
+     "há",
+     "하"
+    ],
+    [
+     "miệng",
+     "miệng",
+     "미엥"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Trời ơi bà! Xóa liền giùm con đi!",
+   "rd": "쩌이 어이 바! 쏘아 리엔 윰 꼰 디!",
+   "ko": "세상에 할머니! 바로 지워 주세요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Xóa",
+     "xóa",
+     "쏘아"
+    ],
+    [
+     "liền",
+     "liền",
+     "리엔"
+    ],
+    [
+     "giùm",
+     "giùm",
+     "윰"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Hông được đâu, năm trăm người thích rồi.",
+   "rd": "홍 득 더우, 남 짬 응어이 틱 로이.",
+   "ko": "안 돼, 벌써 500명이 좋아했어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "trăm",
+     "trăm",
+     "짬"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "thích",
+     "thích",
+     "틱"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Dạ? Ai thích cái hình đó vậy bà?",
+   "rd": "야? 아이 틱 까이 힌 도 버이 바?",
+   "ko": "네? 누가 그 사진을 좋아해요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ai thích",
+     "ai thích",
+     "아이 틱"
+    ],
+    [
+     "hình",
+     "hình",
+     "힌"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Bạn bà hết á. Mấy bà đòi làm mai cho con.",
+   "rd": "반 바 헷 아. 머이 바 더이 람 마이 쪼 꼰.",
+   "ko": "다 내 친구들이야. 너 중매 서 주겠대.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "á",
+     "á",
+     "아"
+    ],
+    [
+     "đòi",
+     "đòi",
+     "더이"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Dạ thôi bà ơi… con về Hàn Quốc liền!",
+   "rd": "야 토이 바 어이… 꼰 베 한 꾸옥 리엔!",
+   "ko": "됐어요 할머니… 저 바로 한국 갈게요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hàn Quốc",
+     "hàn quốc",
+     "한 꾸옥"
+    ],
+    [
+     "liền",
+     "liền",
+     "리엔"
+    ]
+   ]
+  }
+ ]
+}

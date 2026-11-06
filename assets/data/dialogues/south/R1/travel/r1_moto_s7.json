@@ -27,7 +27,7 @@
   "kẹt xe",
   "ngày mai"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_moto_s7_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_moto_s7_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
@@ -200,9 +200,9 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Dạ tới rồi! Còn mười phút, cảm ơn chị!",
-   "rd": "야 떠이 로이! 꼰 므어이 풋, 깜 언 찌!",
-   "ko": "도착했어요! 10분 남았어요, 고마워요!",
+   "tl": "May quá! Còn mười phút nữa, cảm ơn chị!",
+   "rd": "마이 꽈! 꼰 므어이 풋 느어, 깜 언 찌!",
+   "ko": "다행이다! 10분 남았어요, 고마워요!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -213,9 +213,9 @@
      "꼰"
     ],
     [
-     "mười phút",
-     "mười phút",
-     "므어이 풋"
+     "phút",
+     "phút",
+     "풋"
     ],
     [
      "cảm ơn",

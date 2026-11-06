@@ -27,7 +27,7 @@
   "lần sau",
   "đặt bàn"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_food_s2_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_food_s2_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
@@ -62,8 +62,8 @@
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Hông, em trả. Em mời anh mà.",
-   "rd": "홍, 엠 짜. 엠 머이 안 마.",
+   "tl": "Hông, em trả. Em bao anh mà.",
+   "rd": "홍, 엠 짜. 엠 바오 안 마.",
    "ko": "아니요, 제가 내요. 제가 초대했잖아요.",
    "note": "",
    "tags": [],
@@ -73,15 +73,10 @@
      "trả",
      "trả",
      "짜"
-    ],
-    [
-     "mời",
-     "mời",
-     "머이"
     ]
    ],
-   "tl_f": "Hông, anh trả. Anh mời em mà.",
-   "rd_f": "홍, 안 짜. 안 머이 엠 마."
+   "tl_f": "Hông, anh trả. Anh bao em mà.",
+   "rd_f": "홍, 안 짜. 안 바오 엠 마."
   },
   {
    "num": 3,
@@ -246,8 +241,8 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Được, em đặt bàn từ hôm qua rồi.",
-   "rd": "득, 엠 닷 반 뜨 홈 꽈 로이.",
+   "tl": "Dạ được, em đặt bàn từ hôm qua rồi.",
+   "rd": "야 득, 엠 닷 반 뜨 홈 꽈 로이.",
    "ko": "좋아요, 어제 예약해 뒀어요.",
    "note": "",
    "tags": [],

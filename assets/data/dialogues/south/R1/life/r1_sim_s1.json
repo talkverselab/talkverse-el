@@ -28,28 +28,34 @@
   "hên",
   "chủ nợ"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_sim_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_sim_s1_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Em ơi, cho anh mua một cái sim.",
-   "rd": "엠 어이, 쪼 안 무어 못 까이 씸.",
+   "tl": "Em ơi, bán cho anh một cái sim.",
+   "rd": "엠 어이, 반 쪼 안 못 까이 씸.",
    "ko": "유심 하나 주세요.",
    "note": "",
    "tags": [],
    "twist": false,
-   "lemmas": [],
-   "tl_f": "Em ơi, cho chị mua một cái sim.",
-   "rd_f": "엠 어이, 쪼 찌 무어 못 까이 씸."
+   "lemmas": [
+    [
+     "bán",
+     "bán",
+     "반"
+    ]
+   ],
+   "tl_f": "Em ơi, bán cho chị một cái sim.",
+   "rd_f": "엠 어이, 반 쪼 찌 못 까이 씸."
   },
   {
    "num": 2,
    "speaker": "B",
    "tl": "Dạ anh chọn số đi. Số này đẹp nè.",
    "rd": "야 안 쫀 쏘 디. 쏘 나이 뎁 네.",
-   "ko": "번호 고르세요. 이 번호 좋아요.",
+   "ko": "번호 고르세요. 이 번호 예뻐요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -83,7 +89,7 @@
    "speaker": "A",
    "tl": "Đẹp là sao em? Bao nhiêu vậy?",
    "rd": "뎁 라 싸오 엠? 바오 니에우 버이?",
-   "ko": "좋다는 게 뭐예요? 얼마예요?",
+   "ko": "예쁘다는 게 뭐예요? 얼마예요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -105,7 +111,7 @@
    "speaker": "B",
    "tl": "Dạ năm triệu thôi anh. Toàn số tám.",
    "rd": "야 남 찌에우 토이 안. 또안 쏘 땀.",
-   "ko": "500만 동이에요. 전부 8이에요.",
+   "ko": "단돈 500만 동이에요. 전부 8이에요.",
    "note": "",
    "tags": [],
    "twist": false,
