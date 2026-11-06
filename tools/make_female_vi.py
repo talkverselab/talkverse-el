@@ -10,9 +10,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OV = json.loads((ROOT / 'data/female/overrides.json').read_text(encoding='utf-8'))
-AS_CHI = {'r1_cafe_s1', 'r1_cafe_s2', 'r1_home_s3', 'r1_moto_s2', 'r1_moto_s3', 'r1_store_s1', 'r1_barber_s1'}  # A 를 anh 으로 부르는 편 → chị
-FRIEND_ONG = {'r1_rooftop_s1', 'r1_rooftop_s3', 'r1_rooftop_s4', 'r1_school_s2', 'r1_chat_s2', 'r1_chat_s8'}  # 남부 친구가 A 를 ông → bà
-LOVE = {'r1_cafe_s3', 'r1_cafe_s4', 'r1_park_s1', 'r1_park_s3', 'r1_chat_s1', 'r1_chat_s4', 'r1_cafe_s5', 'r1_park_s4', 'r1_hotel_s1', 'r1_chat_s7', 'r1_chat_s9', 'r1_beach_s1'}
+AS_CHI = {'r1_cafe_s1', 'r1_cafe_s2', 'r1_home_s3', 'r1_moto_s2', 'r1_moto_s3', 'r1_store_s1', 'r1_barber_s1', 'r1_sim_s1'}  # A 를 anh 으로 부르는 편 → chị
+FRIEND_ONG = {'r1_rooftop_s1', 'r1_rooftop_s3', 'r1_rooftop_s4', 'r1_school_s2', 'r1_chat_s2', 'r1_chat_s8', 'r1_karaoke_s1'}  # 남부 친구가 A 를 ông → bà
+LOVE = {'r1_cafe_s3', 'r1_cafe_s4', 'r1_park_s1', 'r1_park_s3', 'r1_chat_s1', 'r1_chat_s4', 'r1_cafe_s5', 'r1_park_s4', 'r1_hotel_s1', 'r1_chat_s7', 'r1_chat_s9', 'r1_beach_s1', 'r1_chat_s10'}
 READ = {'anh': '안', 'chị': '찌', 'em': '엠', 'ông': '옹', 'bà': '바'}
 MALE_B = ('chú', 'cán bộ', 'em(카페', 'em(퍼', 'em(호텔', 'em(공항')  # 조연 시트: 점원 em = 10대 후반 남
 P = '"\'“”().,!?…:;'
