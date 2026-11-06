@@ -27,7 +27,7 @@
   "uống thuốc",
   "hết bệnh"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_clinic_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_clinic_s1_gemini.md)",
  "turns": [
   {
    "num": 1,
@@ -113,9 +113,9 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Dạ, hôm qua em dầm mưa lâu lắm.",
-   "rd": "야, 홈 꽈 엠 염 므어 러우 람.",
-   "ko": "어제 비를 오래 맞았어요.",
+   "tl": "Dạ có, hôm qua em mắc mưa lâu lắm.",
+   "rd": "야 꼬, 홈 꽈 엠 막 므어 러우 람.",
+   "ko": "네, 어제 비를 오래 맞았어요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -126,9 +126,9 @@
      "홈 꽈"
     ],
     [
-     "dầm",
-     "dầm",
-     "염"
+     "mắc",
+     "mắc",
+     "막"
     ],
     [
      "mưa",

@@ -239,5 +239,24 @@
    "tl": "Khoan, đừng đi. Em lần đầu tới Sài Gòn hả?",
    "rd": "코안, 등 디. 엠 런 더우 떠이 싸이 곤 하?"
   }
+ },
+ "south:r1_hotel_s1": {
+  "2": {
+   "tl": "Ủa? Sao em đứng ngoài này vậy?",
+   "rd": "우어? 싸오 엠 등 응오아이 나이 버이?",
+   "ko": "어? 왜 밖에 서 있어요?"
+  },
+  "4": {
+   "tl": "Em đợi chút. Anh cho mượn áo khoác nha.",
+   "rd": "엠 더이 쭛. 안 쪼 므언 아오 코악 냐."
+  },
+  "6": {
+   "tl": "Hông sao. Em mặc áo này cũng đẹp ghê.",
+   "rd": "홍 싸오. 엠 막 아오 나이 꿍 뎁 게."
+  },
+  "8": {
+   "tl": "Mai trả áo nha. Phòng anh ở lầu năm.",
+   "rd": "마이 짜 아오 냐. 퐁 안 어 러우 남."
+  }
  }
 }

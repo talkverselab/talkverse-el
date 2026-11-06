@@ -25,17 +25,17 @@
  "expressions": [
   "thêm",
   "luôn",
-  "đổi",
+  "tích điểm",
   "nãy giờ"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_store_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_store_s1_gemini.md)",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Dạ anh lấy bọc hông? Em gói luôn nha.",
-   "rd": "야 안 러이 벅 홍? 엠 고이 루온 냐.",
-   "ko": "봉투 드릴까요? 제가 싸 드릴게요.",
+   "tl": "Dạ anh lấy bọc hông? Em bỏ vô luôn nha.",
+   "rd": "야 안 러이 벅 홍? 엠 보 보 루온 냐.",
+   "ko": "봉투 드릴까요? 담아 드릴게요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -51,13 +51,13 @@
      "벅"
     ],
     [
-     "gói",
-     "gói",
-     "고이"
+     "bỏ",
+     "bỏ",
+     "보"
     ]
    ],
-   "tl_f": "Dạ chị lấy bọc hông? Em gói luôn nha.",
-   "rd_f": "야 찌 러이 벅 홍? 엠 고이 루온 냐."
+   "tl_f": "Dạ chị lấy bọc hông? Em bỏ vô luôn nha.",
+   "rd_f": "야 찌 러이 벅 홍? 엠 보 보 루온 냐."
   },
   {
    "num": 2,
@@ -108,23 +108,13 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Ừm… ừm, lấy luôn đi em.",
-   "rd": "음… 음, 러이 루온 디 엠.",
-   "ko": "음… 음, 그것도 주세요.",
+   "tl": "À… à, lấy luôn đi em.",
+   "rd": "아… 아, 러이 루온 디 엠.",
+   "ko": "아… 네, 그것도 주세요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
-    [
-     "Ừm",
-     "ừm",
-     "음"
-    ],
-    [
-     "ừm",
-     "ừm",
-     "음"
-    ],
     [
      "lấy",
      "lấy",
@@ -186,9 +176,9 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Dạ, nước hết rồi, em đổi bánh luôn nha.",
-   "rd": "야, 느억 헷 로이, 엠 도이 반 루온 냐.",
-   "ko": "네, 물은 다 나갔어요, 과자로 바꿔 드릴게요.",
+   "tl": "Dạ, nước hết rồi. Anh lấy bánh nha?",
+   "rd": "야, 느억 헷 로이. 안 러이 반 냐?",
+   "ko": "네, 물은 다 나갔어요. 과자로 하실래요?",
    "note": "",
    "tags": [],
    "twist": true,
@@ -199,16 +189,18 @@
      "느억"
     ],
     [
-     "đổi",
-     "đổi",
-     "도이"
+     "lấy",
+     "lấy",
+     "러이"
     ],
     [
      "bánh",
      "bánh",
      "반"
     ]
-   ]
+   ],
+   "tl_f": "Dạ, nước hết rồi. Chị lấy bánh nha?",
+   "rd_f": "야, 느억 헷 로이. 찌 러이 반 냐?"
   },
   {
    "num": 8,

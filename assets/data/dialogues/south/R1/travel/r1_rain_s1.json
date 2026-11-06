@@ -28,7 +28,7 @@
   "rẻ",
   "che mưa"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_rain_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_rain_s1_gemini.md)",
  "turns": [
   {
    "num": 1,
@@ -57,7 +57,7 @@
    "speaker": "B",
    "tl": "Hai chục ngàn thôi con. Rẻ lắm.",
    "rd": "하이 쭉 응안 토이 꼰. 래 람.",
-   "ko": "2만 동이야. 엄청 싸.",
+   "ko": "2만 동밖에 안 해. 엄청 싸.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -132,8 +132,8 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Tại đó là khăn trải bàn mà con!",
-   "rd": "따이 도 라 칸 짜이 반 마 꼰!",
+   "tl": "Tại nó là khăn bàn mà con!",
+   "rd": "따이 노 라 칸 반 마 꼰!",
    "ko": "그거 식탁보거든!",
    "note": "",
    "tags": [],
@@ -148,11 +148,6 @@
      "khăn",
      "khăn",
      "칸"
-    ],
-    [
-     "trải",
-     "trải",
-     "짜이"
     ],
     [
      "bàn",

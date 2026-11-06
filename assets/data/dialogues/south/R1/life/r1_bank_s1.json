@@ -27,7 +27,7 @@
   "coi",
   "mọi người ơi"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_bank_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_bank_s1_gemini.md)",
  "turns": [
   {
    "num": 1,
@@ -209,30 +209,30 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Dạ… sao cả hàng tới coi vậy cô?",
-   "rd": "야… 싸오 까 항 떠이 꼬이 버이 꼬?",
+   "tl": "Dạ… sao mọi người tới coi vậy cô?",
+   "rd": "야… 싸오 모이 응어이 떠이 꼬이 버이 꼬?",
    "ko": "네… 왜 줄 선 사람들이 다 보러 와요?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "cả",
-     "cả",
-     "까"
+     "mọi",
+     "mọi",
+     "모이"
     ],
     [
-     "hàng",
-     "hàng",
-     "항"
+     "người",
+     "người",
+     "응어이"
     ]
    ]
   },
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Thẻ ra rồi nè! Cả hàng vỗ tay kìa!",
-   "rd": "테 라 로이 네! 까 항 보 따이 끼어!",
+   "tl": "Thẻ ra rồi nè! Mọi người vỗ tay kìa!",
+   "rd": "테 라 로이 네! 모이 응어이 보 따이 끼어!",
    "ko": "카드 나왔다! 다들 박수 치네!",
    "note": "",
    "tags": [],
@@ -244,14 +244,14 @@
      "테"
     ],
     [
-     "Cả",
-     "cả",
-     "까"
+     "Mọi",
+     "mọi",
+     "모이"
     ],
     [
-     "hàng",
-     "hàng",
-     "항"
+     "người",
+     "người",
+     "응어이"
     ],
     [
      "vỗ tay",
