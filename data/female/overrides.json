@@ -461,14 +461,29 @@
   }
  },
  "south:r1_rain_s2": {
+  "1": {
+   "tl": "Em ơi, em gọi xe về quận Một hả?",
+   "rd": "엠 어이, 엠 고이 쎄 베 꾸언 못 하?"
+  },
   "2": {
-   "tl": "Dạ, mà anh là ai vậy?",
-   "rd": "야, 마 안 라 아이 버이?"
+   "tl": "Dạ đúng rồi, mà anh là ai vậy?",
+   "rd": "야 둥 로이, 마 안 라 아이 버이?"
+  },
+  "4": {
+   "tl": "Dạ được, xe tới chưa vậy anh?",
+   "rd": "야 득, 쎄 떠이 쯔어 버이 안?"
   },
   "7": {
-   "tl": "Anh hoảng quá, nói anh là bạn trai em.",
-   "rd": "안 호앙 꽈, 노이 안 라 반 짜이 엠.",
+   "tl": "Anh hoảng quá, nói đại anh là bạn trai em.",
+   "rd": "안 호앙 꽈, 노이 다이 안 라 반 짜이 엠.",
    "ko": "당황해서 남자친구라고 했어."
+  }
+ },
+ "south:r1_rooftop_s5": {
+  "5": {
+   "tl": "Hông. Anh ước người kế bên anh thương anh.",
+   "rd": "홍. 안 으억 응어이 께 벤 안 트엉 안.",
+   "ko": "아니. 내 옆 사람이 날 좋아하게 해 달라고."
   }
  }
 }

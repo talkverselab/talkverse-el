@@ -1,0 +1,275 @@
+{
+ "id": "r1_coconut_s1",
+ "region": "R1",
+ "variant": "south",
+ "place": "street",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "코코넛",
+ "emoji": "🥥",
+ "scene": "길가 코코넛 장수. 빨대가 없어 입구를 넓히다 코코넛을 다 잘라 버린다",
+ "speakers": {
+  "A": "{name}",
+  "B": "chú(코코넛 장수 아저씨)"
+ },
+ "register": "polite",
+ "twist": 5,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "trái dừa",
+  "ống hút",
+  "chặt",
+  "cơm dừa"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_coconut_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "b_gender": "male",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Chú ơi, cho con một trái dừa nha.",
+   "rd": "쭈 어이, 쪼 꼰 못 짜이 여어 냐.",
+   "ko": "코코넛 하나 주세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "trái",
+     "trái",
+     "짜이"
+    ],
+    [
+     "dừa",
+     "dừa",
+     "여어"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Có liền! Con uống tại đây hông?",
+   "rd": "꼬 리엔! 꼰 우옹 따이 더이 홍?",
+   "ko": "바로 줄게! 여기서 마셔?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "liền",
+     "liền",
+     "리엔"
+    ],
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ. Ủa, ống hút đâu rồi chú?",
+   "rd": "야. 우어, 옹 훗 더우 로이 쭈?",
+   "ko": "네. 어, 빨대는요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ống",
+     "ống",
+     "옹"
+    ],
+    [
+     "hút",
+     "hút",
+     "훗"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Hết sạch rồi. Uống thẳng luôn đi con.",
+   "rd": "헷 쌋 로이. 우옹 탕 루온 디 꼰.",
+   "ko": "다 떨어졌어. 그냥 마셔.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "sạch",
+     "sạch",
+     "쌋"
+    ],
+    [
+     "Uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "thẳng",
+     "thẳng",
+     "탕"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Dạ… trời ơi, nước đổ hết lên áo con!",
+   "rd": "야… 쩌이 어이, 느억 도 헷 렌 아오 꼰!",
+   "ko": "네… 세상에, 옷에 다 쏟았어요!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "nước",
+     "nước",
+     "느억"
+    ],
+    [
+     "đổ",
+     "đổ",
+     "도"
+    ],
+    [
+     "áo",
+     "áo",
+     "아오"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Để chú chặt miệng rộng hơn cho dễ uống.",
+   "rd": "데 쭈 짯 미엥 롱 헌 쪼 예 우옹.",
+   "ko": "입구를 더 넓게 잘라 줄게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Để",
+     "để",
+     "데"
+    ],
+    [
+     "chặt",
+     "chặt",
+     "짯"
+    ],
+    [
+     "miệng",
+     "miệng",
+     "미엥"
+    ],
+    [
+     "rộng",
+     "rộng",
+     "롱"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ],
+    [
+     "dễ",
+     "dễ",
+     "예"
+    ],
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Dạ thôi chú ơi! Chú chặt hết trái luôn rồi!",
+   "rd": "야 토이 쭈 어이! 쭈 짯 헷 짜이 루온 로이!",
+   "ko": "됐어요! 코코넛을 다 잘랐잖아요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chặt",
+     "chặt",
+     "짯"
+    ],
+    [
+     "trái",
+     "trái",
+     "짜이"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Vậy ăn cơm dừa đi, khỏi uống!",
+   "rd": "버이 안 껌 여어 디, 코이 우옹!",
+   "ko": "그럼 과육 먹어, 마실 필요 없어!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "cơm",
+     "cơm",
+     "껌"
+    ],
+    [
+     "dừa",
+     "dừa",
+     "여어"
+    ],
+    [
+     "khỏi",
+     "khỏi",
+     "코이"
+    ],
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ]
+   ]
+  }
+ ]
+}

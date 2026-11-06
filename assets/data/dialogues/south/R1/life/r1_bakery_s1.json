@@ -24,11 +24,10 @@
  "flags": [],
  "expressions": [
   "bánh ngọt",
-  "nói lại",
-  "hồi nãy",
-  "xin lỗi"
+  "nói lộn",
+  "hồi nãy"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_bakery_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_bakery_s1_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
@@ -72,8 +71,8 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Dạ? Một cái bạn? Anh nói lại đi.",
-   "rd": "야? 못 까이 반? 안 노이 라이 디.",
+   "tl": "Dạ? Một cái bạn? Anh nói sao dạ?",
+   "rd": "야? 못 까이 반? 안 노이 싸오 야?",
    "ko": "네? 친구 하나요? 다시 말씀해 주세요.",
    "note": "",
    "tags": [],
@@ -85,8 +84,8 @@
      "노이"
     ]
    ],
-   "tl_f": "Dạ? Một cái bạn? Chị nói lại đi.",
-   "rd_f": "야? 못 까이 반? 찌 노이 라이 디."
+   "tl_f": "Dạ? Một cái bạn? Chị nói sao dạ?",
+   "rd_f": "야? 못 까이 반? 찌 노이 싸오 야?"
   },
   {
    "num": 4,
@@ -220,26 +219,26 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Vậy cho anh hai cái bánh, xin lỗi nha.",
-   "rd": "버이 쪼 안 하이 까이 반, 씬 로이 냐.",
-   "ko": "그럼 빵 두 개 주세요, 미안해요.",
+   "tl": "Anh nói lộn, cho anh hai cái bánh nha.",
+   "rd": "안 노이 롱, 쪼 안 하이 까이 반 냐.",
+   "ko": "제가 잘못 말했어요, 빵 두 개 주세요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
+     "nói lộn",
+     "nói lộn",
+     "노이 롱"
+    ],
+    [
      "bánh",
      "bánh",
      "반"
-    ],
-    [
-     "xin lỗi",
-     "xin lỗi",
-     "씬 로이"
     ]
    ],
-   "tl_f": "Vậy cho chị hai cái bánh, xin lỗi nha.",
-   "rd_f": "버이 쪼 찌 하이 까이 반, 씬 로이 냐."
+   "tl_f": "Chị nói lộn, cho chị hai cái bánh nha.",
+   "rd_f": "찌 노이 롱, 쪼 찌 하이 까이 반 냐."
   }
  ]
 }

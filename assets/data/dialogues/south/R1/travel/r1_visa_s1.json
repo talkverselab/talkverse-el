@@ -27,7 +27,7 @@
   "mập",
   "y chang"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_visa_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_visa_s1_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
@@ -55,36 +55,24 @@
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Đưa hộ chiếu đây. Ủa, hình này là anh hả?",
-   "rd": "드어 호 찌에우 더이. 우어, 힌 나이 라 안 하?",
+   "tl": "Cho chị coi hộ chiếu. Ủa, hình này là em hả?",
+   "rd": "쪼 찌 꼬이 호 찌에우. 우어, 힌 나이 라 엠 하?",
    "ko": "여권 주세요. 어, 이 사진이 본인이에요?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Đưa",
-     "đưa",
-     "드어"
-    ],
-    [
      "hộ chiếu",
      "hộ chiếu",
      "호 찌에우"
-    ],
-    [
-     "đây",
-     "đây",
-     "더이"
     ],
     [
      "hình",
      "hình",
      "힌"
     ]
-   ],
-   "tl_f": "Đưa hộ chiếu đây. Ủa, hình này là chị hả?",
-   "rd_f": "드어 호 찌에우 더이. 우어, 힌 나이 라 찌 하?"
+   ]
   },
   {
    "num": 3,
@@ -185,8 +173,8 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Thôi, anh cười giống trong hình coi.",
-   "rd": "토이, 안 끄어이 용 쫑 힌 꼬이.",
+   "tl": "Thôi, em cười giống trong hình coi.",
+   "rd": "토이, 엠 끄어이 용 쫑 힌 꼬이.",
    "ko": "자, 사진처럼 웃어 보세요.",
    "note": "",
    "tags": [],
@@ -207,9 +195,7 @@
      "hình",
      "힌"
     ]
-   ],
-   "tl_f": "Thôi, chị cười giống trong hình coi.",
-   "rd_f": "토이, 찌 끄어이 용 쫑 힌 꼬이."
+   ]
   },
   {
    "num": 7,
@@ -233,7 +219,7 @@
    "speaker": "B",
    "tl": "Giống rồi! Cười xấu y chang!",
    "rd": "용 로이! 끄어이 써우 이 짱!",
-   "ko": "똑같네요! 못 웃는 게 똑같아요!",
+   "ko": "똑같네요! 못생기게 웃는 게 똑같아요!",
    "note": "",
    "tags": [],
    "twist": true,

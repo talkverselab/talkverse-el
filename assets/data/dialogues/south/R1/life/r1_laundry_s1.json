@@ -22,19 +22,19 @@
  "twist_type": "chaos",
  "flags": [],
  "expressions": [
-  "đồ giặt",
+  "gửi",
   "nhỏ xíu",
   "rút lại",
   "quần"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_laundry_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_laundry_s1_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Dạ cô ơi, con tới lấy đồ giặt hôm qua.",
-   "rd": "야 꼬 어이, 꼰 떠이 러이 도 얏 홈 꽈.",
+   "tl": "Dạ cô ơi, con tới lấy đồ hôm qua gửi.",
+   "rd": "야 꼬 어이, 꼰 떠이 러이 도 홈 꽈 그이.",
    "ko": "어제 맡긴 빨래 찾으러 왔어요.",
    "note": "",
    "tags": [],
@@ -51,14 +51,14 @@
      "도"
     ],
     [
-     "giặt",
-     "giặt",
-     "얏"
-    ],
-    [
      "hôm qua",
      "hôm qua",
      "홈 꽈"
+    ],
+    [
+     "gửi",
+     "gửi",
+     "그이"
     ]
    ]
   },
@@ -163,7 +163,7 @@
    "speaker": "A",
    "tl": "Dạ chút gì cô, áo này em bé mặc được luôn!",
    "rd": "야 쭛 이 꼬, 아오 나이 엠 배 막 득 루온!",
-   "ko": "조금이라뇨, 이거 아기 옷이 됐어요!",
+   "ko": "조금이라뇨, 아기가 입어도 되겠어요!",
    "note": "",
    "tags": [],
    "twist": true,
@@ -262,22 +262,22 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Vậy hả? Ông kia mặc quần con đi rồi!",
-   "rd": "버이 하? 옹 끼어 막 꾸언 꼰 디 로이!",
-   "ko": "그래? 저 아저씨가 네 바지 입고 갔어!",
+   "tl": "Vậy hả? Ông kia lấy mặc luôn rồi!",
+   "rd": "버이 하? 옹 끼어 러이 막 루온 로이!",
+   "ko": "그래? 저 아저씨가 가져가서 입었어!",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
+     "lấy",
+     "lấy",
+     "러이"
+    ],
+    [
      "mặc",
      "mặc",
      "막"
-    ],
-    [
-     "quần",
-     "quần",
-     "꾸언"
     ]
    ]
   }

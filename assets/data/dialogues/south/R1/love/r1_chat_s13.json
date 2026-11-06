@@ -1,0 +1,288 @@
+{
+ "id": "r1_chat_s13",
+ "region": "R1",
+ "variant": "south",
+ "place": "chat",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love",
+  "travel"
+ ],
+ "title": "영화관 앞",
+ "emoji": "💬",
+ "scene": "채팅. 영화관 앞에서 서로 못 찾는데 알고 보니 서로 다른 구의 영화관에 서 있다",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(여자 주인공)"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "rạp phim",
+  "áo đỏ",
+  "vẫy tay",
+  "quận"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_chat_s13_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Anh tới chưa? Em chờ trước rạp phim nè.",
+   "rd": "안 떠이 쯔어? 엠 쩌 쯔억 랍 핌 네.",
+   "ko": "왔어요? 영화관 앞에서 기다려요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Em tới chưa? Anh chờ trước rạp phim nè.",
+   "rd_f": "엠 떠이 쯔어? 안 쩌 쯔억 랍 핌 네.",
+   "lemmas": [
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "chờ",
+     "chờ",
+     "쩌"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ],
+    [
+     "rạp",
+     "rạp",
+     "랍"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Tới rồi em ơi. Mà hông thấy em đâu hết.",
+   "rd": "떠이 로이 엠 어이. 마 홍 터이 엠 더우 헷.",
+   "ko": "왔어요. 근데 안 보여요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Tới rồi anh ơi. Mà hông thấy anh đâu hết.",
+   "rd_f": "떠이 로이 안 어이. 마 홍 터이 안 더우 헷.",
+   "lemmas": [
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Em mặc áo đỏ, đứng kế cây cột nè.",
+   "rd": "엠 막 아오 도, 등 께 꺼이 꼿 네.",
+   "ko": "빨간 옷 입고 기둥 옆에 서 있어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Anh mặc áo đỏ, đứng kế cây cột nè.",
+   "rd_f": "안 막 아오 도, 등 께 꺼이 꼿 네.",
+   "lemmas": [
+    [
+     "mặc",
+     "mặc",
+     "막"
+    ],
+    [
+     "áo",
+     "áo",
+     "아오"
+    ],
+    [
+     "đỏ",
+     "đỏ",
+     "도"
+    ],
+    [
+     "đứng",
+     "đứng",
+     "등"
+    ],
+    [
+     "kế",
+     "kế",
+     "께"
+    ],
+    [
+     "cây",
+     "cây",
+     "꺼이"
+    ],
+    [
+     "cột",
+     "cột",
+     "꼿"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Áo đỏ nhiều ghê. Em vẫy tay mạnh lên đi.",
+   "rd": "아오 도 니에우 게. 엠 버이 따이 만 렌 디.",
+   "ko": "빨간 옷이 많아요. 손 세게 흔들어 봐요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Áo đỏ nhiều ghê. Anh vẫy tay mạnh lên đi.",
+   "rd_f": "아오 도 니에우 게. 안 버이 따이 만 렌 디.",
+   "lemmas": [
+    [
+     "Áo",
+     "áo",
+     "아오"
+    ],
+    [
+     "đỏ",
+     "đỏ",
+     "도"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ],
+    [
+     "vẫy",
+     "vẫy",
+     "버이"
+    ],
+    [
+     "mạnh",
+     "mạnh",
+     "만"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Vẫy rồi nè! Anh thấy chưa?",
+   "rd": "버이 로이 네! 안 터이 쯔어?",
+   "ko": "흔들었어요! 보여요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Vẫy rồi nè! Em thấy chưa?",
+   "rd_f": "버이 로이 네! 엠 터이 쯔어?",
+   "lemmas": [
+    [
+     "Vẫy",
+     "vẫy",
+     "버이"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Ủa… sao cô kia vẫy lại anh vậy?",
+   "rd": "우어… 싸오 꼬 끼어 버이 라이 안 버이?",
+   "ko": "어… 왜 저 아주머니가 나한테 손을 흔들죠?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Ủa… sao cô kia vẫy lại em vậy?",
+   "rd_f": "우어… 싸오 꼬 끼어 버이 라이 엠 버이?",
+   "lemmas": [
+    [
+     "vẫy",
+     "vẫy",
+     "버이"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Khoan, anh đang ở quận mấy vậy?",
+   "rd": "코안, 안 당 어 꾸언 머이 버이?",
+   "ko": "잠깐, 몇 군에 있어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Khoan, em đang ở quận mấy vậy?",
+   "rd_f": "코안, 엠 당 어 꾸언 머이 버이?",
+   "lemmas": [
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "quận",
+     "quận",
+     "꾸언"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Quận Bảy nè. Ủa… em ở quận Một hả?",
+   "rd": "꾸언 바이 네. 우어… 엠 어 꾸언 못 하?",
+   "ko": "7군요. 어… 1군에 있어요?",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "tl_f": "Quận Bảy nè. Ủa… anh ở quận Một hả?",
+   "rd_f": "꾸언 바이 네. 우어… 안 어 꾸언 못 하?",
+   "lemmas": [
+    [
+     "Quận",
+     "quận",
+     "꾸언"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "quận",
+     "quận",
+     "꾸언"
+    ]
+   ]
+  }
+ ],
+ "speakers_f": {
+  "A": "{name}",
+  "B": "anh(남자 주인공)"
+ },
+ "scene_f": "채팅. 영화관 앞에서 서로 못 찾는데 알고 보니 서로 다른 구의 영화관에 서 있다",
+ "b_gender_f": "male"
+}

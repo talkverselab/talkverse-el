@@ -28,14 +28,14 @@
   "bạn gái",
   "tưởng"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_rain_s2_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_rain_s2_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Anh ơi, anh gọi xe về quận Một hả?",
-   "rd": "안 어이, 안 고이 쎄 베 꾸언 못 하?",
+   "tl": "Dạ anh ơi, anh gọi xe về quận Một hả?",
+   "rd": "야 안 어이, 안 고이 쎄 베 꾸언 못 하?",
    "ko": "1군으로 가는 차 부르셨어요?",
    "note": "",
    "tags": [],
@@ -58,15 +58,28 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Ừ, mà em là ai vậy?",
-   "rd": "으, 마 엠 라 아이 버이?",
+   "tl": "Đúng rồi, mà em là ai vậy?",
+   "rd": "둥 로이, 마 엠 라 아이 버이?",
    "ko": "네, 근데 누구세요?",
    "note": "",
    "tags": [],
    "twist": false,
-   "lemmas": [],
-   "tl_f": "Dạ, mà anh là ai vậy?",
-   "rd_f": "야, 마 안 라 아이 버이?"
+   "lemmas": [
+    [
+     "Đúng",
+     "đúng",
+     "둥"
+    ]
+   ],
+   "tl_f": "Dạ đúng rồi, mà anh là ai vậy?",
+   "rd_f": "야 둥 로이, 마 안 라 아이 버이?",
+   "lemmas_f": [
+    [
+     "đúng",
+     "đúng",
+     "둥"
+    ]
+   ]
   },
   {
    "num": 3,
@@ -95,8 +108,8 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Được, xe tới chưa vậy em?",
-   "rd": "득, 쎄 떠이 쯔어 버이 엠?",
+   "tl": "Được em, xe tới chưa vậy?",
+   "rd": "득 엠, 쎄 떠이 쯔어 버이?",
    "ko": "좋아요, 차는 왔어요?",
    "note": "",
    "tags": [],
@@ -108,21 +121,21 @@
      "쯔어"
     ]
    ],
-   "tl_f": "Được, xe tới chưa vậy anh?",
-   "rd_f": "득, 쎄 떠이 쯔어 버이 안?"
+   "tl_f": "Dạ được, xe tới chưa vậy anh?",
+   "rd_f": "야 득, 쎄 떠이 쯔어 버이 안?"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Tới rồi nè! Tài xế hỏi em là ai.",
-   "rd": "떠이 로이 네! 따이 쎄 호이 엠 라 아이.",
+   "tl": "Tới rồi nè! Chú tài xế hỏi em là ai.",
+   "rd": "떠이 로이 네! 쭈 따이 쎄 호이 엠 라 아이.",
    "ko": "왔어요! 기사님이 제가 누구냐고 해요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Tài xế",
+     "tài xế",
      "tài xế",
      "따이 쎄"
     ],
@@ -132,8 +145,8 @@
      "호이"
     ]
    ],
-   "tl_f": "Tới rồi nè! Tài xế hỏi anh là ai.",
-   "rd_f": "떠이 로이 네! 따이 쎄 호이 안 라 아이."
+   "tl_f": "Tới rồi nè! Chú tài xế hỏi anh là ai.",
+   "rd_f": "떠이 로이 네! 쭈 따이 쎄 호이 안 라 아이."
   },
   {
    "num": 6,
@@ -157,8 +170,8 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Em hoảng quá, nói em là bạn gái anh.",
-   "rd": "엠 호앙 꽈, 노이 엠 라 반 가이 안.",
+   "tl": "Em hoảng quá, nói đại em là bạn gái anh.",
+   "rd": "엠 호앙 꽈, 노이 다이 엠 라 반 가이 안.",
    "ko": "당황해서 여자친구라고 했어요.",
    "note": "",
    "tags": [],
@@ -173,6 +186,11 @@
      "nói",
      "nói",
      "노이"
+    ],
+    [
+     "đại",
+     "đại",
+     "다이"
     ],
     [
      "gái",
@@ -190,10 +208,15 @@
      "nói",
      "nói",
      "노이"
+    ],
+    [
+     "đại",
+     "đại",
+     "다이"
     ]
    ],
-   "tl_f": "Anh hoảng quá, nói anh là bạn trai em.",
-   "rd_f": "안 호앙 꽈, 노이 안 라 반 짜이 엠.",
+   "tl_f": "Anh hoảng quá, nói đại anh là bạn trai em.",
+   "rd_f": "안 호앙 꽈, 노이 다이 안 라 반 짜이 엠.",
    "ko_f": "당황해서 남자친구라고 했어."
   },
   {
@@ -201,7 +224,7 @@
    "speaker": "A",
    "tl": "Trời! Giờ chú tưởng thiệt rồi đó em.",
    "rd": "쩌이! 여 쭈 뜨엉 티엣 로이 도 엠.",
-   "ko": "세상에! 이제 기사님이 진짜로 알겠어요.",
+   "ko": "세상에! 이제 기사님이 진짜로 믿겠어요.",
    "note": "",
    "tags": [],
    "twist": false,

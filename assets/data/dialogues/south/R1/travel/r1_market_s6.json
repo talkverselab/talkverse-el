@@ -1,0 +1,266 @@
+{
+ "id": "r1_market_s6",
+ "region": "R1",
+ "variant": "south",
+ "place": "market",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel",
+  "life"
+ ],
+ "title": "옷 사이즈",
+ "emoji": "👕",
+ "scene": "옷가게. 한국에서 M을 입는 학습자에게 베트남 점원이 XXL을 권하고, 입어 보니 숨을 못 쉰다",
+ "speakers": {
+  "A": "{name}",
+  "B": "chị(옷가게 점원)"
+ },
+ "register": "polite",
+ "twist": 4,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "cỡ",
+  "mập",
+  "chật",
+  "thở"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_market_s6_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Dạ chị ơi, áo này có cỡ lớn hông?",
+   "rd": "야 찌 어이, 아오 나이 꼬 꺼 런 홍?",
+   "ko": "이 옷 큰 사이즈 있어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "áo",
+     "áo",
+     "아오"
+    ],
+    [
+     "cỡ",
+     "cỡ",
+     "꺼"
+    ],
+    [
+     "lớn",
+     "lớn",
+     "런"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Có nè! Em mặc cỡ nào vậy?",
+   "rd": "꼬 네! 엠 막 꺼 나오 버이?",
+   "ko": "있지! 뭐 입어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mặc",
+     "mặc",
+     "막"
+    ],
+    [
+     "cỡ",
+     "cỡ",
+     "꺼"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ bên Hàn em mặc cỡ M.",
+   "rd": "야 벤 한 엠 막 꺼 엠.",
+   "ko": "한국에서는 M 입어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bên",
+     "bên",
+     "벤"
+    ],
+    [
+     "Hàn",
+     "hàn",
+     "한"
+    ],
+    [
+     "mặc",
+     "mặc",
+     "막"
+    ],
+    [
+     "cỡ",
+     "cỡ",
+     "꺼"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Ủa thiệt? Bên đây em mặc XXL nha.",
+   "rd": "우어 티엣? 벤 더이 엠 막 엑스엑스엘 냐.",
+   "ko": "진짜? 여기선 XXL이야.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "thiệt",
+     "thiệt",
+     "티엣"
+    ],
+    [
+     "Bên",
+     "bên",
+     "벤"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "mặc",
+     "mặc",
+     "막"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Dạ chị, em hông mập vậy đâu!",
+   "rd": "야 찌, 엠 홍 멉 버이 더우!",
+   "ko": "저 그렇게 안 뚱뚱해요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hông mập",
+     "hông mập",
+     "홍 멉"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Áo bên đây nhỏ lắm, thử đi em!",
+   "rd": "아오 벤 더이 뇨 람, 트 디 엠!",
+   "ko": "여기 옷이 작아서 그래, 입어 봐!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Áo",
+     "áo",
+     "아오"
+    ],
+    [
+     "bên",
+     "bên",
+     "벤"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "nhỏ",
+     "nhỏ",
+     "뇨"
+    ],
+    [
+     "thử",
+     "thử",
+     "트"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Trời ơi chật ghê, em hông thở nổi!",
+   "rd": "쩌이 어이 쩟 게, 엠 홍 터 노이!",
+   "ko": "세상에, 꽉 껴요, 숨을 못 쉬겠어요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chật",
+     "chật",
+     "쩟"
+    ],
+    [
+     "thở",
+     "thở",
+     "터"
+    ],
+    [
+     "nổi",
+     "nổi",
+     "노이"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Đẹp mà! Vậy đừng thở nha em!",
+   "rd": "뎁 마! 버이 등 터 냐 엠!",
+   "ko": "예쁘잖아! 그럼 숨 쉬지 마!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đẹp",
+     "đẹp",
+     "뎁"
+    ],
+    [
+     "đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "thở",
+     "thở",
+     "터"
+    ]
+   ]
+  }
+ ]
+}
