@@ -1,0 +1,235 @@
+{
+ "id": "r1_chat_s10",
+ "region": "R1",
+ "variant": "south",
+ "place": "chat",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "프로필 사진",
+ "emoji": "💬",
+ "scene": "채팅. 그녀가 프로필 사진을 바꿨는데, 사진 속 손이 학습자 손이다",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(여자 주인공)"
+ },
+ "register": "polite",
+ "twist": 4,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "hình đại diện",
+  "nhận ra",
+  "trả lời",
+  "chưa biết"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_chat_s10_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Em ơi, sao em đổi hình đại diện vậy?",
+   "rd": "엠 어이, 싸오 엠 도이 힌 다이 옌 버이?",
+   "ko": "왜 프로필 사진 바꿨어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đổi hình",
+     "đổi hình",
+     "도이 힌"
+    ],
+    [
+     "đại diện",
+     "đại diện",
+     "다이 옌"
+    ]
+   ],
+   "tl_f": "Anh ơi, sao anh đổi hình đại diện vậy?",
+   "rd_f": "안 어이, 싸오 안 도이 힌 다이 옌 버이?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Em đổi hồi sáng nè. Anh thấy sao?",
+   "rd": "엠 도이 호이 쌍 네. 안 터이 싸오?",
+   "ko": "아침에 바꿨어요. 어때요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đổi",
+     "đổi",
+     "도이"
+    ],
+    [
+     "hồi",
+     "hồi",
+     "호이"
+    ],
+    [
+     "sáng",
+     "sáng",
+     "쌍"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ]
+   ],
+   "tl_f": "Anh đổi hồi sáng nè. Em thấy sao?",
+   "rd_f": "안 도이 호이 쌍 네. 엠 터이 싸오?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Ủa, tay trong hình là của ai vậy?",
+   "rd": "우어, 따이 쫑 힌 라 꾸어 아이 버이?",
+   "ko": "어, 사진 속 손은 누구 거예요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hình",
+     "hình",
+     "힌"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Tay của anh đó. Anh hông nhận ra hả?",
+   "rd": "따이 꾸어 안 도. 안 홍 년 라 하?",
+   "ko": "그쪽 손이에요. 몰랐어요?",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "nhận",
+     "nhận",
+     "년"
+    ]
+   ],
+   "tl_f": "Tay của em đó. Em hông nhận ra hả?",
+   "rd_f": "따이 꾸어 엠 도. 엠 홍 년 라 하?"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Trời! Hình đi chợ hôm qua hả em?",
+   "rd": "쩌이! 힌 디 쩌 홈 꽈 하 엠?",
+   "ko": "세상에! 어제 시장 갔을 때 사진이에요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hình",
+     "hình",
+     "힌"
+    ],
+    [
+     "chợ",
+     "chợ",
+     "쩌"
+    ],
+    [
+     "hôm qua",
+     "hôm qua",
+     "홈 꽈"
+    ]
+   ],
+   "tl_f": "Trời! Hình đi chợ hôm qua hả anh?",
+   "rd_f": "쩌이! 힌 디 쩌 홈 꽈 하 안?"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Dạ. Bạn em hỏi anh là ai quá trời.",
+   "rd": "야. 반 엠 호이 안 라 아이 꽈 쩌이.",
+   "ko": "네. 친구들이 누구냐고 엄청 물어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ]
+   ],
+   "tl_f": "Ừ. Bạn anh hỏi em là ai quá trời.",
+   "rd_f": "으. 반 안 호이 엠 라 아이 꽈 쩌이."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Rồi em trả lời sao vậy?",
+   "rd": "로이 엠 짜 러이 싸오 버이?",
+   "ko": "그래서 뭐라고 했어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "trả lời",
+     "trả lời",
+     "짜 러이"
+    ]
+   ],
+   "tl_f": "Rồi anh trả lời sao vậy?",
+   "rd_f": "로이 안 짜 러이 싸오 버이?"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Em nói chưa biết. Anh muốn là ai của em?",
+   "rd": "엠 노이 쯔어 비엣. 안 무온 라 아이 꾸어 엠?",
+   "ko": "아직 모른다고 했어요. 제 누구이고 싶어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ]
+   ],
+   "tl_f": "Anh nói chưa biết. Em muốn là ai của anh?",
+   "rd_f": "안 노이 쯔어 비엣. 엠 무온 라 아이 꾸어 안?"
+  }
+ ],
+ "speakers_f": {
+  "A": "{name}",
+  "B": "anh(남자 주인공)"
+ },
+ "scene_f": "채팅. 그가 프로필 사진을 바꿨는데, 사진 속 손이 학습자 손이다",
+ "b_gender_f": "male"
+}

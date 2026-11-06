@@ -1,0 +1,260 @@
+{
+ "id": "r1_sim_s1",
+ "region": "R1",
+ "variant": "south",
+ "place": "store",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "life",
+  "travel"
+ ],
+ "title": "좋은 번호",
+ "emoji": "📱",
+ "scene": "폰 가게. 유심을 사려는데 좋은 번호는 500만 동이고, 가장 싼 번호는 빚쟁이 전화가 온다",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(폰 가게 직원)"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "chọn số",
+  "mắc",
+  "hên",
+  "chủ nợ"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_sim_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Em ơi, cho anh mua một cái sim.",
+   "rd": "엠 어이, 쪼 안 무어 못 까이 씸.",
+   "ko": "유심 하나 주세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [],
+   "tl_f": "Em ơi, cho chị mua một cái sim.",
+   "rd_f": "엠 어이, 쪼 찌 무어 못 까이 씸."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Dạ anh chọn số đi. Số này đẹp nè.",
+   "rd": "야 안 쫀 쏘 디. 쏘 나이 뎁 네.",
+   "ko": "번호 고르세요. 이 번호 좋아요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chọn",
+     "chọn",
+     "쫀"
+    ],
+    [
+     "số",
+     "số",
+     "쏘"
+    ],
+    [
+     "Số",
+     "số",
+     "쏘"
+    ],
+    [
+     "đẹp",
+     "đẹp",
+     "뎁"
+    ]
+   ],
+   "tl_f": "Dạ chị chọn số đi. Số này đẹp nè.",
+   "rd_f": "야 찌 쫀 쏘 디. 쏘 나이 뎁 네."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Đẹp là sao em? Bao nhiêu vậy?",
+   "rd": "뎁 라 싸오 엠? 바오 니에우 버이?",
+   "ko": "좋다는 게 뭐예요? 얼마예요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đẹp",
+     "đẹp",
+     "뎁"
+    ],
+    [
+     "Bao nhiêu",
+     "bao nhiêu",
+     "바오 니에우"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Dạ năm triệu thôi anh. Toàn số tám.",
+   "rd": "야 남 찌에우 토이 안. 또안 쏘 땀.",
+   "ko": "500만 동이에요. 전부 8이에요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "triệu",
+     "triệu",
+     "찌에우"
+    ],
+    [
+     "Toàn",
+     "toàn",
+     "또안"
+    ],
+    [
+     "số",
+     "số",
+     "쏘"
+    ]
+   ],
+   "tl_f": "Dạ năm triệu thôi chị. Toàn số tám.",
+   "rd_f": "야 남 찌에우 토이 찌. 또안 쏘 땀."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Trời ơi, mắc ghê! Anh chỉ cần gọi thôi mà.",
+   "rd": "쩌이 어이, 막 게! 안 찌 껀 고이 토이 마.",
+   "ko": "세상에, 비싸네요! 전화만 되면 되는데요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mắc",
+     "mắc",
+     "막"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "cần",
+     "cần",
+     "껀"
+    ],
+    [
+     "gọi",
+     "gọi",
+     "고이"
+    ]
+   ],
+   "tl_f": "Trời ơi, mắc ghê! Chị chỉ cần gọi thôi mà.",
+   "rd_f": "쩌이 어이, 막 게! 찌 찌 껀 고이 토이 마."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Dạ số này hên lắm đó anh.",
+   "rd": "야 쏘 나이 헨 람 도 안.",
+   "ko": "이 번호 운이 정말 좋아요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "số",
+     "số",
+     "쏘"
+    ],
+    [
+     "hên",
+     "hên",
+     "헨"
+    ]
+   ],
+   "tl_f": "Dạ số này hên lắm đó chị.",
+   "rd_f": "야 쏘 나이 헨 람 도 찌."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Vậy số rẻ nhất là số nào em?",
+   "rd": "버이 쏘 래 녓 라 쏘 나오 엠?",
+   "ko": "그럼 제일 싼 번호는 뭐예요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "số",
+     "số",
+     "쏘"
+    ],
+    [
+     "rẻ",
+     "rẻ",
+     "래"
+    ],
+    [
+     "nhất",
+     "nhất",
+     "녓"
+    ],
+    [
+     "số",
+     "số",
+     "쏘"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Dạ số này nè, mà chủ nợ gọi hoài.",
+   "rd": "야 쏘 나이 네, 마 쭈 너 고이 호아이.",
+   "ko": "이거요, 근데 빚쟁이 전화가 계속 와요.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "số",
+     "số",
+     "쏘"
+    ],
+    [
+     "chủ nợ",
+     "chủ nợ",
+     "쭈 너"
+    ],
+    [
+     "gọi",
+     "gọi",
+     "고이"
+    ],
+    [
+     "hoài",
+     "hoài",
+     "호아이"
+    ]
+   ]
+  }
+ ]
+}

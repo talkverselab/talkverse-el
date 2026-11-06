@@ -1,0 +1,246 @@
+{
+ "id": "r1_cooking_s1",
+ "region": "R1",
+ "variant": "south",
+ "place": "kitchen",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "life",
+  "travel"
+ ],
+ "title": "한 숟가락",
+ "emoji": "🍳",
+ "scene": "쿠킹 클래스. 학습자가 설탕 대신 소금을 다섯 숟가락 넣고, 수강생 모두가 맛을 본다",
+ "speakers": {
+  "A": "{name}",
+  "B": "chị(요리 강사)"
+ },
+ "register": "polite",
+ "twist": 5,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "đường",
+  "muối",
+  "muỗng",
+  "nếm thử"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_cooking_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Em cho đường vô đi, một muỗng thôi.",
+   "rd": "엠 쪼 드엉 보 디, 못 무옹 토이.",
+   "ko": "설탕 넣어요, 한 숟가락만.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đường",
+     "đường",
+     "드엉"
+    ],
+    [
+     "muỗng",
+     "muỗng",
+     "무옹"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Dạ, muỗng này đúng hông chị?",
+   "rd": "야, 무옹 나이 둥 홍 찌?",
+   "ko": "네, 이 숟가락 맞아요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "muỗng",
+     "muỗng",
+     "무옹"
+    ],
+    [
+     "đúng",
+     "đúng",
+     "둥"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Ủa, em lấy hũ nào vậy?",
+   "rd": "우어, 엠 러이 후 나오 버이?",
+   "ko": "어, 어느 통에서 꺼냈어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "lấy",
+     "lấy",
+     "러이"
+    ],
+    [
+     "hũ",
+     "hũ",
+     "후"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Dạ hũ trắng này nè chị.",
+   "rd": "야 후 짱 나이 네 찌.",
+   "ko": "이 하얀 통이요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hũ",
+     "hũ",
+     "후"
+    ],
+    [
+     "trắng",
+     "trắng",
+     "짱"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Trời ơi, muối đó! Em cho mấy muỗng rồi?",
+   "rd": "쩌이 어이, 무오이 도! 엠 쪼 머이 무옹 로이?",
+   "ko": "세상에, 그거 소금이에요! 몇 숟가락 넣었어요?",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "muối",
+     "muối",
+     "무오이"
+    ],
+    [
+     "muỗng",
+     "muỗng",
+     "무옹"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Dạ năm muỗng. Tại em thích ngọt.",
+   "rd": "야 남 무옹. 따이 엠 틱 응옷.",
+   "ko": "다섯 숟가락요. 단 걸 좋아해서요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "muỗng",
+     "muỗng",
+     "무옹"
+    ],
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "thích",
+     "thích",
+     "틱"
+    ],
+    [
+     "ngọt",
+     "ngọt",
+     "응옷"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Thôi, cả lớp nếm thử đi.",
+   "rd": "토이, 까 럽 넴 트 디.",
+   "ko": "자, 다들 맛봐요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "lớp",
+     "lớp",
+     "럽"
+    ],
+    [
+     "nếm",
+     "nếm",
+     "넴"
+    ],
+    [
+     "thử",
+     "thử",
+     "트"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Ủa, sao cả lớp uống nước hết vậy chị?",
+   "rd": "우어, 싸오 까 럽 우옹 느억 헷 버이 찌?",
+   "ko": "어, 왜 다들 물을 마셔요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "lớp",
+     "lớp",
+     "럽"
+    ],
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "nước",
+     "nước",
+     "느억"
+    ]
+   ]
+  }
+ ]
+}
