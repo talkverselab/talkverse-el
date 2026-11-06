@@ -40,8 +40,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Chào em! Em người Hàn thiệt hả?",
-   "rd_f": "짜오 엠! 엠 응어이 한 티엣 하?",
    "lemmas": [
     [
      "Chào",
@@ -58,7 +56,9 @@
      "hàn thiệt",
      "한 티엣"
     ]
-   ]
+   ],
+   "tl_f": "Chào em! Em người Hàn thiệt hả?",
+   "rd_f": "짜오 엠! 엠 응어이 한 티엣 하?"
   },
   {
    "num": 2,
@@ -69,8 +69,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Đúng rồi, em là {name}. Tiếng Việt em dở ghê.",
-   "rd_f": "둥 로이, 엠 라 {name}. 띠엥 비엣 엠 여 게.",
    "lemmas": [
     [
      "Đúng",
@@ -92,7 +90,9 @@
      "dở",
      "여"
     ]
-   ]
+   ],
+   "tl_f": "Đúng rồi, em là {name}. Tiếng Việt em dở ghê.",
+   "rd_f": "둥 로이, 엠 라 {name}. 띠엥 비엣 엠 여 게."
   },
   {
    "num": 3,
@@ -103,8 +103,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Hông sao đâu. Em đang làm gì đó?",
-   "rd_f": "홍 싸오 더우. 엠 당 람 이 도?",
    "lemmas": [
     [
      "đâu",
@@ -121,7 +119,9 @@
      "gì",
      "이"
     ]
-   ]
+   ],
+   "tl_f": "Hông sao đâu. Em đang làm gì đó?",
+   "rd_f": "홍 싸오 더우. 엠 당 람 이 도?"
   },
   {
    "num": 4,
@@ -132,8 +132,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Em đang tập nhắn tin với anh đó.",
-   "rd_f": "엠 당 떱 냑 띤 버이 안 도.",
    "lemmas": [
     [
      "tập",
@@ -145,7 +143,9 @@
      "nhắn tin",
      "냑 띤"
     ]
-   ]
+   ],
+   "tl_f": "Em đang tập nhắn tin với anh đó.",
+   "rd_f": "엠 당 떱 냑 띤 버이 안 도."
   },
   {
    "num": 5,
@@ -156,8 +156,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Tập với anh hả? Em tập mấy người rồi?",
-   "rd_f": "떱 버이 안 하? 엠 떱 머이 응어이 로이?",
    "lemmas": [
     [
      "Tập",
@@ -174,7 +172,9 @@
      "người",
      "응어이"
     ]
-   ]
+   ],
+   "tl_f": "Tập với anh hả? Em tập mấy người rồi?",
+   "rd_f": "떱 버이 안 하? 엠 떱 머이 응어이 로이?"
   },
   {
    "num": 6,
@@ -185,8 +185,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Anh là người đầu tiên thiệt mà.",
-   "rd_f": "안 라 응어이 더우 띠엔 티엣 마.",
    "lemmas": [
     [
      "người",
@@ -203,7 +201,9 @@
      "thiệt",
      "티엣"
     ]
-   ]
+   ],
+   "tl_f": "Anh là người đầu tiên thiệt mà.",
+   "rd_f": "안 라 응어이 더우 띠엔 티엣 마."
   },
   {
    "num": 7,
@@ -214,8 +214,6 @@
    "note": "",
    "tags": [],
    "twist": true,
-   "tl_f": "Vậy anh sửa tiếng Việt cho em nha… tim anh đập ghê.",
-   "rd_f": "버이 안 스어 띠엥 비엣 쪼 엠 냐… 띰 안 덥 게.",
    "lemmas": [
     [
      "sửa",
@@ -237,7 +235,9 @@
      "đập",
      "덥"
     ]
-   ]
+   ],
+   "tl_f": "Vậy anh sửa tiếng Việt cho em nha… tim anh đập ghê.",
+   "rd_f": "버이 안 스어 띠엥 비엣 쪼 엠 냐… 띰 안 덥 게."
   },
   {
    "num": 8,
@@ -248,8 +248,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Sửa suốt đời được hông anh?",
-   "rd_f": "스어 쑤옷 더이 득 홍 안?",
    "lemmas": [
     [
      "Sửa",
@@ -266,7 +264,9 @@
      "đời",
      "더이"
     ]
-   ]
+   ],
+   "tl_f": "Sửa suốt đời được hông anh?",
+   "rd_f": "스어 쑤옷 더이 득 홍 안?"
   }
  ],
  "b_gender": "female",

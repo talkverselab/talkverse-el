@@ -1,0 +1,251 @@
+{
+ "id": "r1_market_s5",
+ "region": "R1",
+ "variant": "south",
+ "place": "market",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "life",
+  "travel"
+ ],
+ "title": "다섯 개가 오십 개",
+ "emoji": "🥭",
+ "scene": "시장. 학습자가 숫자를 잘못 말해 망고 5개가 아니라 50개를 산다",
+ "speakers": {
+  "A": "{name}",
+  "B": "cô(시장 과일가게 아주머니)"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "năm chục",
+  "trái",
+  "đi bộ",
+  "trễ rồi"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_market_s5_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Cô ơi, cho con năm chục trái xoài nha.",
+   "rd": "꼬 어이, 쪼 꼰 남 쭉 짜이 쏘아이 냐.",
+   "ko": "아주머니, 망고 50개 주세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chục",
+     "chục",
+     "쭉"
+    ],
+    [
+     "trái",
+     "trái",
+     "짜이"
+    ],
+    [
+     "xoài",
+     "xoài",
+     "쏘아이"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Năm chục trái? Con mở quán hả con?",
+   "rd": "남 쭉 짜이? 꼰 머 꽌 하 꼰?",
+   "ko": "50개? 가게 여니?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chục",
+     "chục",
+     "쭉"
+    ],
+    [
+     "trái",
+     "trái",
+     "짜이"
+    ],
+    [
+     "mở",
+     "mở",
+     "머"
+    ],
+    [
+     "quán",
+     "quán",
+     "꽌"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ không cô, con ăn một mình thôi.",
+   "rd": "야 콩 꼬, 꼰 안 못 민 토이.",
+   "ko": "아니요, 혼자 먹을 거예요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Trời ơi! Ăn một mình năm chục trái thiệt hả?",
+   "rd": "쩌이 어이! 안 못 민 남 쭉 짜이 티엣 하?",
+   "ko": "세상에! 혼자 50개를 진짜로?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "chục",
+     "chục",
+     "쭉"
+    ],
+    [
+     "trái",
+     "trái",
+     "짜이"
+    ],
+    [
+     "thiệt",
+     "thiệt",
+     "티엣"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ủa cô, năm chục là năm trái đúng hông?",
+   "rd": "우어 꼬, 남 쭉 라 남 짜이 둥 홍?",
+   "ko": "어 아주머니, 50이 5개 맞죠?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chục",
+     "chục",
+     "쭉"
+    ],
+    [
+     "trái",
+     "trái",
+     "짜이"
+    ],
+    [
+     "đúng",
+     "đúng",
+     "둥"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Trễ rồi! Cô gói hết, xe đang chờ ngoài kia nè!",
+   "rd": "쩨 로이! 꼬 고이 헷, 쎄 당 쩌 응오아이 끼어 네!",
+   "ko": "늦었어! 다 포장했고, 차가 밖에서 기다려!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Trễ",
+     "trễ",
+     "쩨"
+    ],
+    [
+     "gói",
+     "gói",
+     "고이"
+    ],
+    [
+     "chờ",
+     "chờ",
+     "쩌"
+    ],
+    [
+     "ngoài",
+     "ngoài",
+     "응오아이"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Dạ… xe nào vậy cô? Con đi bộ mà.",
+   "rd": "야… 쎄 나오 버이 꼬? 꼰 디 보 마.",
+   "ko": "네… 무슨 차요? 저 걸어왔는데요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "bộ",
+     "bộ",
+     "보"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Thôi, ngồi đây bán xoài với cô đi con.",
+   "rd": "토이, 응오이 더이 반 쏘아이 버이 꼬 디 꼰.",
+   "ko": "됐다, 여기 앉아서 나랑 망고 팔자.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "bán xoài",
+     "bán xoài",
+     "반 쏘아이"
+    ]
+   ]
+  }
+ ],
+ "b_gender": "female"
+}

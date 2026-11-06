@@ -1,0 +1,240 @@
+{
+ "id": "r1_home_s6",
+ "region": "R1",
+ "variant": "south",
+ "place": "home",
+ "draft": true,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "에어컨 리모컨",
+ "emoji": "❄️",
+ "scene": "홈스테이. 에어컨 리모컨을 잘못 눌러 온 집 전기가 나간다. 할머니는 웃는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "bà(집주인 할머니)"
+ },
+ "register": "polite",
+ "twist": 5,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "nóng quá",
+  "tối thui",
+  "cả xóm",
+  "mát"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_home_s6_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Bà ơi, phòng con nóng quá bà.",
+   "rd": "바 어이, 퐁 꼰 농 꽈 바.",
+   "ko": "할머니, 방이 너무 더워요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "phòng",
+     "phòng",
+     "퐁"
+    ],
+    [
+     "nóng",
+     "nóng",
+     "농"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Bấm cái nút xanh đó con.",
+   "rd": "밤 까이 눗 싼 도 꼰.",
+   "ko": "파란 버튼 눌러.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Bấm",
+     "bấm",
+     "밤"
+    ],
+    [
+     "nút",
+     "nút",
+     "눗"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ… ủa, nút nào xanh vậy bà?",
+   "rd": "야… 우어, 눗 나오 싼 버이 바?",
+   "ko": "네… 어, 어떤 게 파란 거예요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nút",
+     "nút",
+     "눗"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Cái trên cùng á, bấm mạnh lên.",
+   "rd": "까이 쩬 꿍 아, 밤 만 렌.",
+   "ko": "맨 위에 거, 세게 눌러.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "trên",
+     "trên",
+     "쩬"
+    ],
+    [
+     "cùng",
+     "cùng",
+     "꿍"
+    ],
+    [
+     "á",
+     "á",
+     "아"
+    ],
+    [
+     "bấm",
+     "bấm",
+     "밤"
+    ],
+    [
+     "mạnh",
+     "mạnh",
+     "만"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Trời ơi! Cả nhà tối thui rồi bà ơi!",
+   "rd": "쩌이 어이! 까 냐 또이 투이 로이 바 어이!",
+   "ko": "헐! 온 집이 깜깜해졌어요 할머니!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Cả",
+     "cả",
+     "까"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ],
+    [
+     "tối thui",
+     "tối thui",
+     "또이 투이"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Hả? Con bấm cái gì vậy con?",
+   "rd": "하? 꼰 밤 까이 이 버이 꼰?",
+   "ko": "뭐? 뭘 누른 거야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bấm",
+     "bấm",
+     "밤"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Dạ, cả xóm cũng tối thui luôn rồi!",
+   "rd": "야, 까 쏨 꿍 또이 투이 루온 로이!",
+   "ko": "온 동네도 깜깜해요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "xóm",
+     "xóm",
+     "쏨"
+    ],
+    [
+     "tối",
+     "tối",
+     "또이"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Vậy ra sân ngồi đi con, mát lắm.",
+   "rd": "버이 라 썬 응오이 디 꼰, 맛 람.",
+   "ko": "그럼 마당에 나와 앉자, 시원해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "sân",
+     "sân",
+     "썬"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "mát",
+     "mát",
+     "맛"
+    ]
+   ]
+  }
+ ],
+ "b_gender": "female"
+}

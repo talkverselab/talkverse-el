@@ -1,0 +1,225 @@
+{
+ "id": "r1_office_s3",
+ "region": "R1",
+ "variant": "south",
+ "place": "office",
+ "draft": true,
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "첫 출근 인사",
+ "emoji": "👔",
+ "scene": "회사 첫날. 학습자가 인사를 잘못 말해 사장을 후배로 착각한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "chị(회사 선배)"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "slip",
+ "flags": [],
+ "expressions": [
+  "mới vô làm",
+  "đi theo",
+  "tự",
+  "sếp"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_office_s3_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Dạ chào chị! Em là {name}, mới vô làm.",
+   "rd": "야 짜오 찌! 엠 라 {name}, 머이 보 람.",
+   "ko": "안녕하세요! 저 {name}, 신입이에요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chào",
+     "chào",
+     "짜오"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Chào em. Em đi theo chị nha.",
+   "rd": "짜오 엠. 엠 디 테오 찌 냐.",
+   "ko": "안녕. 나 따라와.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chào",
+     "chào",
+     "짜오"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ. Ủa, anh trẻ kia là ai vậy chị?",
+   "rd": "야. 우어, 안 째 끼어 라 아이 버이 찌?",
+   "ko": "네. 어, 저 젊은 분은 누구예요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "trẻ",
+     "trẻ",
+     "째"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Em tự tới chào đi nha.",
+   "rd": "엠 뜨 떠이 짜오 디 냐.",
+   "ko": "직접 가서 인사해 봐.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tự",
+     "tự",
+     "뜨"
+    ],
+    [
+     "chào",
+     "chào",
+     "짜오"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ê bạn! Mới vô làm hả? Mình chỉ bạn nha!",
+   "rd": "에 반! 머이 보 람 하? 민 찌 반 냐!",
+   "ko": "야! 너도 신입이야? 내가 알려 줄게!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Trời đất ơi! Đó là sếp đó em!",
+   "rd": "쩌이 덧 어이! 도 라 쎕 도 엠!",
+   "ko": "세상에! 저분 사장님이야!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "đất",
+     "đất",
+     "덧"
+    ],
+    [
+     "sếp",
+     "sếp",
+     "쎕"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Dạ… giờ em nói sao đây chị?",
+   "rd": "야… 여 엠 노이 싸오 더이 찌?",
+   "ko": "네… 이제 뭐라고 말해요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "giờ",
+     "giờ",
+     "여"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Sếp cười rồi. Mai em làm trợ lý nha.",
+   "rd": "쎕 끄어이 로이. 마이 엠 람 쩌 리 냐.",
+   "ko": "사장님이 웃으셨어. 내일부터 비서래.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Sếp",
+     "sếp",
+     "쎕"
+    ],
+    [
+     "cười",
+     "cười",
+     "끄어이"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "trợ lý",
+     "trợ lý",
+     "쩌 리"
+    ]
+   ]
+  }
+ ],
+ "b_gender": "female"
+}

@@ -1,0 +1,294 @@
+{
+ "id": "r1_park_s4",
+ "region": "R1",
+ "variant": "south",
+ "place": "park",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "강아지 핑계",
+ "emoji": "🐕",
+ "scene": "공원. 그녀가 강아지 산책을 핑계로 매일 같은 시간에 나온다는 걸 학습자가 알게 된다",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(여자 주인공)"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "dẫn",
+  "đi dạo",
+  "hơi mệt",
+  "nói lớn"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_park_s4_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Ủa, em lại ra đây giờ này nữa hả?",
+   "rd": "우어, 엠 라이 라 더이 여 나이 느어 하?",
+   "ko": "어, 또 이 시간에 나왔어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Ủa, anh lại ra đây giờ này nữa hả?",
+   "rd_f": "우어, 안 라이 라 더이 여 나이 느어 하?",
+   "lemmas": [
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "여"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Dạ, em dẫn Bông đi dạo thôi mà.",
+   "rd": "야, 엠 연 봉 디 야오 토이 마.",
+   "ko": "네, 봉이 산책시키는 거예요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Đâu, anh dẫn Bông đi dạo thôi mà.",
+   "rd_f": "더우, 안 연 봉 디 야오 토이 마.",
+   "ko_f": "아니, 봉이 산책시키는 거예요.",
+   "lemmas": [
+    [
+     "dẫn",
+     "dẫn",
+     "연"
+    ],
+    [
+     "Bông",
+     "bông",
+     "봉"
+    ],
+    [
+     "dạo",
+     "dạo",
+     "야오"
+    ]
+   ],
+   "lemmas_f": [
+    [
+     "Đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "dẫn",
+     "dẫn",
+     "연"
+    ],
+    [
+     "Bông",
+     "bông",
+     "봉"
+    ],
+    [
+     "dạo",
+     "dạo",
+     "야오"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Hôm qua em cũng ra giờ này luôn.",
+   "rd": "홈 꽈 엠 꿍 라 여 나이 루온.",
+   "ko": "어제도 이 시간에 나왔잖아요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Hôm qua anh cũng ra giờ này luôn.",
+   "rd_f": "홈 꽈 안 꿍 라 여 나이 루온.",
+   "lemmas": [
+    [
+     "Hôm qua",
+     "hôm qua",
+     "홈 꽈"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "여"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Tại Bông thích giờ này đó anh.",
+   "rd": "따이 봉 틱 여 나이 도 안.",
+   "ko": "봉이가 이 시간을 좋아해서요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Tại Bông thích giờ này đó em.",
+   "rd_f": "따이 봉 틱 여 나이 도 엠.",
+   "lemmas": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "Bông",
+     "bông",
+     "봉"
+    ],
+    [
+     "thích",
+     "thích",
+     "틱"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "여"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Nhưng Bông đang ngủ ngon kìa em.",
+   "rd": "니응 봉 당 응우 응온 끼어 엠.",
+   "ko": "근데 봉이 쿨쿨 자고 있는데요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Nhưng Bông đang ngủ ngon kìa anh.",
+   "rd_f": "니응 봉 당 응우 응온 끼어 안.",
+   "lemmas": [
+    [
+     "Nhưng",
+     "nhưng",
+     "니응"
+    ],
+    [
+     "Bông",
+     "bông",
+     "봉"
+    ],
+    [
+     "ngủ",
+     "ngủ",
+     "응우"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Dạ… chắc nó hơi mệt thôi anh.",
+   "rd": "야… 짝 노 허이 멧 토이 안.",
+   "ko": "네… 좀 피곤한가 봐요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "À… chắc nó hơi mệt thôi em.",
+   "rd_f": "아… 짝 노 허이 멧 토이 엠.",
+   "ko_f": "아… 좀 피곤한가 봐요.",
+   "lemmas": [
+    [
+     "chắc",
+     "chắc",
+     "짝"
+    ],
+    [
+     "hơi",
+     "hơi",
+     "허이"
+    ],
+    [
+     "mệt",
+     "mệt",
+     "멧"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Hay là em ra đây để gặp anh?",
+   "rd": "하이 라 엠 라 더이 데 갑 안?",
+   "ko": "혹시 나 보려고 나온 거예요?",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "tl_f": "Hay là anh ra đây để gặp em?",
+   "rd_f": "하이 라 안 라 더이 데 갑 엠?",
+   "lemmas": [
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "gặp",
+     "gặp",
+     "갑"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Đừng nói lớn! Bông nghe được đó!",
+   "rd": "등 노이 런! 봉 응에 득 도!",
+   "ko": "크게 말하지 마요! 봉이 듣잖아요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "lớn",
+     "lớn",
+     "런"
+    ],
+    [
+     "Bông",
+     "bông",
+     "봉"
+    ]
+   ]
+  }
+ ],
+ "b_gender": "female",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "anh(남자 주인공)"
+ },
+ "scene_f": "공원. 그가 강아지 산책을 핑계로 매일 같은 시간에 나온다는 걸 학습자가 알게 된다",
+ "b_gender_f": "male"
+}

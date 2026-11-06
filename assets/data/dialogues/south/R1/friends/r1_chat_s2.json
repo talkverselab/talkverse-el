@@ -72,8 +72,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Ủa {name}! Bà gửi lộn vô nhóm lớp rồi!",
-   "rd_f": "우어 {name}! 바 그이 롱 보 뇸 럽 로이!",
    "lemmas": [
     [
      "gửi",
@@ -112,7 +110,9 @@
      "lớp",
      "럽"
     ]
-   ]
+   ],
+   "tl_f": "Ủa {name}! Bà gửi lộn vô nhóm lớp rồi!",
+   "rd_f": "우어 {name}! 바 그이 롱 보 뇸 럽 로이!"
   },
   {
    "num": 3,
@@ -219,8 +219,6 @@
    "note": "",
    "tags": [],
    "twist": true,
-   "tl_f": "Thầy cũng vô nhóm nữa kìa! Bà tiêu rồi!",
-   "rd_f": "터이 꿍 보 뇸 느어 끼어! 바 띠에우 로이!",
    "lemmas": [
     [
      "Thầy",
@@ -237,7 +235,9 @@
      "tiêu",
      "띠에우"
     ]
-   ]
+   ],
+   "tl_f": "Thầy cũng vô nhóm nữa kìa! Bà tiêu rồi!",
+   "rd_f": "터이 꿍 보 뇸 느어 끼어! 바 띠에우 로이!"
   },
   {
    "num": 7,
