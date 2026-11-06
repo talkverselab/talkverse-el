@@ -28,14 +28,14 @@
   "lỡ tay",
   "cái nón"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_barber_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_barber_s1_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Dạ anh cắt sao? Em cắt khéo lắm á.",
-   "rd": "야 안 깟 싸오? 엠 깟 캐오 람 아.",
+   "tl": "Dạ anh cắt sao? Em cắt đẹp lắm á.",
+   "rd": "야 안 깟 싸오? 엠 깟 뎁 람 아.",
    "ko": "어떻게 잘라 드릴까요? 저 잘 잘라요.",
    "note": "",
    "tags": [],
@@ -52,9 +52,9 @@
      "깟"
     ],
     [
-     "khéo",
-     "khéo",
-     "캐오"
+     "đẹp",
+     "đẹp",
+     "뎁"
     ],
     [
      "á",
@@ -62,28 +62,28 @@
      "아"
     ]
    ],
-   "tl_f": "Dạ chị cắt sao? Em cắt khéo lắm á.",
-   "rd_f": "야 찌 깟 싸오? 엠 깟 캐오 람 아."
+   "tl_f": "Dạ chị cắt sao? Em cắt đẹp lắm á.",
+   "rd_f": "야 찌 깟 싸오? 엠 깟 뎁 람 아."
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Ngắn một chút thôi nha em, đừng nhiều.",
-   "rd": "응안 못 쭛 토이 냐 엠, 등 니에우.",
-   "ko": "조금만 짧게요, 많이 말고요.",
+   "tl": "Cắt chút xíu thôi nha em, đừng ngắn quá.",
+   "rd": "깟 쭛 씨우 토이 냐 엠, 등 응안 꽈.",
+   "ko": "조금만 잘라요, 너무 짧게 말고요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Ngắn",
-     "ngắn",
-     "응안"
+     "Cắt",
+     "cắt",
+     "깟"
     ],
     [
-     "một chút",
-     "một chút",
-     "못 쭛"
+     "chút xíu",
+     "chút xíu",
+     "쭛 씨우"
     ],
     [
      "đừng",
@@ -91,18 +91,18 @@
      "등"
     ],
     [
-     "nhiều",
-     "nhiều",
-     "니에우"
+     "ngắn",
+     "ngắn",
+     "응안"
     ]
    ]
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Dạ để em lo hết, anh thư giãn đi.",
-   "rd": "야 데 엠 로 헷, 안 트 얀 디.",
-   "ko": "네, 제가 다 할게요. 편히 계세요.",
+   "tl": "Dạ để em lo hết, anh cứ yên tâm.",
+   "rd": "야 데 엠 로 헷, 안 끄 옌 땀.",
+   "ko": "네, 제가 다 할게요. 걱정 마세요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -113,37 +113,42 @@
      "데"
     ],
     [
-     "thư giãn",
-     "thư giãn",
-     "트 얀"
+     "cứ",
+     "cứ",
+     "끄"
+    ],
+    [
+     "yên tâm",
+     "yên tâm",
+     "옌 땀"
     ]
    ],
-   "tl_f": "Dạ để em lo hết, chị thư giãn đi.",
-   "rd_f": "야 데 엠 로 헷, 찌 트 얀 디."
+   "tl_f": "Dạ để em lo hết, chị cứ yên tâm.",
+   "rd_f": "야 데 엠 로 헷, 찌 끄 옌 땀."
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Ủa, sao đầu anh nhẹ quá vậy em?",
-   "rd": "우어, 싸오 더우 안 녜 꽈 버이 엠?",
-   "ko": "어, 머리가 왜 이렇게 가볍죠?",
+   "tl": "Ủa, sao tóc anh ngắn quá vậy em?",
+   "rd": "우어, 싸오 똑 안 응안 꽈 버이 엠?",
+   "ko": "어, 왜 머리가 이렇게 짧아요?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "đầu",
-     "đầu",
-     "더우"
+     "tóc",
+     "tóc",
+     "똑"
     ],
     [
-     "nhẹ",
-     "nhẹ",
-     "녜"
+     "ngắn",
+     "ngắn",
+     "응안"
     ]
    ],
-   "tl_f": "Ủa, sao đầu chị nhẹ quá vậy em?",
-   "rd_f": "우어, 싸오 더우 찌 녜 꽈 버이 엠?"
+   "tl_f": "Ủa, sao tóc chị ngắn quá vậy em?",
+   "rd_f": "우어, 싸오 똑 찌 응안 꽈 버이 엠?"
   },
   {
    "num": 5,

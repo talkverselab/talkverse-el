@@ -25,9 +25,9 @@
   "xuống",
   "kêu",
   "chỉ đường",
-  "cãi nhau"
+  "cãi lộn"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_bus_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_bus_s1_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
@@ -50,13 +50,18 @@
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Đi chứ em! Lên lẹ nè, xe chạy liền!",
-   "rd": "디 쯔 엠! 렌 레 네, 쎄 짜이 리엔!",
+   "tl": "Đi chớ em! Lên lẹ nè, xe chạy liền!",
+   "rd": "디 쩌 엠! 렌 레 네, 쎄 짜이 리엔!",
    "ko": "가지! 얼른 타, 바로 출발해!",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "chớ",
+     "chớ",
+     "쩌"
+    ],
     [
      "lẹ",
      "lẹ",
@@ -77,17 +82,17 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Dạ, em trả tiền cho chị nha.",
-   "rd": "야, 엠 짜 띠엔 쪼 찌 냐.",
+   "tl": "Dạ, em gửi tiền chị nha.",
+   "rd": "야, 엠 그이 띠엔 찌 냐.",
    "ko": "네, 차비 드릴게요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "trả",
-     "trả",
-     "짜"
+     "gửi",
+     "gửi",
+     "그이"
     ],
     [
      "tiền",
@@ -121,9 +126,9 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Dạ em hông biết luôn, chị kêu em nha.",
-   "rd": "야 엠 홍 비엣 루온, 찌 께우 엠 냐.",
-   "ko": "몰라요, 불러 주세요.",
+   "tl": "Dạ em hông biết luôn, tới nơi chị kêu em nha.",
+   "rd": "야 엠 홍 비엣 루온, 떠이 너이 찌 께우 엠 냐.",
+   "ko": "전혀 몰라요, 도착하면 불러 주세요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -132,6 +137,11 @@
      "biết",
      "biết",
      "비엣"
+    ],
+    [
+     "nơi",
+     "nơi",
+     "너이"
     ],
     [
      "kêu",
@@ -143,17 +153,22 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Cả xe ơi! Ai biết Bến Thành chỉ em này với!",
-   "rd": "까 쎄 어이! 아이 비엣 벤 탄 찌 엠 나이 버이!",
+   "tl": "Mọi người ơi! Ai biết Bến Thành chỉ em này với!",
+   "rd": "모이 응어이 어이! 아이 비엣 벤 탄 찌 엠 나이 버이!",
    "ko": "여러분! 벤탄 아는 분, 이 친구 좀 알려 줘요!",
    "note": "",
    "tags": [],
    "twist": true,
    "lemmas": [
     [
-     "Cả",
-     "cả",
-     "까"
+     "Mọi",
+     "mọi",
+     "모이"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
     ],
     [
      "biết",
@@ -175,22 +190,27 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Ủa, sao cả xe cãi nhau chỉ đường vậy chị?",
-   "rd": "우어, 싸오 까 쎄 까이 냐우 찌 드엉 버이 찌?",
+   "tl": "Ủa, sao mọi người cãi lộn chỉ đường vậy chị?",
+   "rd": "우어, 싸오 모이 응어이 까이 롱 찌 드엉 버이 찌?",
    "ko": "어, 왜 다들 싸우면서 길을 알려 줘요?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "cả",
-     "cả",
-     "까"
+     "mọi",
+     "mọi",
+     "모이"
     ],
     [
-     "cãi",
-     "cãi",
-     "까이"
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "cãi lộn",
+     "cãi lộn",
+     "까이 롱"
     ],
     [
      "chỉ",
@@ -209,7 +229,7 @@
    "speaker": "B",
    "tl": "Năm người chỉ năm đường, em đi đường nào cũng được!",
    "rd": "남 응어이 찌 남 드엉, 엠 디 드엉 나오 꿍 득!",
-   "ko": "다섯 명이 다섯 길을 알려 주네, 아무 데나 가!",
+   "ko": "다섯 명이 다섯 길을 알려 주네, 아무 길이나 가!",
    "note": "",
    "tags": [],
    "twist": false,

@@ -27,7 +27,7 @@
   "bán lại",
   "bao nhiêu"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_boat_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_boat_s1_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
@@ -185,8 +185,8 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Khách rớt hoài, cô vớt rồi bán lại nè.",
-   "rd": "칵 럿 호아이, 꼬 벗 로이 반 라이 네.",
+   "tl": "Khách làm rớt hoài, cô vớt rồi bán lại nè.",
+   "rd": "칵 람 럿 호아이, 꼬 벗 로이 반 라이 네.",
    "ko": "손님들이 자꾸 떨어뜨려서, 건져서 되팔지.",
    "note": "",
    "tags": [],
@@ -196,6 +196,11 @@
      "Khách",
      "khách",
      "칵"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
     ],
     [
      "rớt",

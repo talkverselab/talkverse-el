@@ -27,16 +27,16 @@
   "chúc mừng",
   "chú rể",
   "đám cưới",
-  "phong bì"
+  "bao thư"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_wedding_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_wedding_s1_gemini.md)",
  "b_gender": "male",
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Dạ chúc mừng! Con là {name}, bạn chú rể.",
-   "rd": "야 쭉 믕! 꼰 라 {name}, 반 쭈 레.",
+   "tl": "Dạ chúc mừng đám cưới! Con là {name}, bạn chú rể.",
+   "rd": "야 쭉 믕 담 끄어이! 꼰 라 {name}, 반 쭈 레.",
    "ko": "축하드려요! 저 {name}, 신랑 친구예요.",
    "note": "",
    "tags": [],
@@ -46,6 +46,11 @@
      "chúc mừng",
      "chúc mừng",
      "쭉 믕"
+    ],
+    [
+     "đám cưới",
+     "đám cưới",
+     "담 끄어이"
     ],
     [
      "chú rể",
@@ -59,7 +64,7 @@
    "speaker": "B",
    "tl": "Vui quá! Ngồi đây ăn với chú đi con.",
    "rd": "부이 꽈! 응오이 더이 안 버이 쭈 디 꼰.",
-   "ko": "반갑다! 여기 앉아서 나랑 먹자.",
+   "ko": "신난다! 여기 앉아서 나랑 먹자.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -187,8 +192,8 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Dạ… con đưa phong bì rồi chú ơi.",
-   "rd": "야… 꼰 드어 퐁 비 로이 쭈 어이.",
+   "tl": "Dạ… con đưa bao thư rồi chú ơi.",
+   "rd": "야… 꼰 드어 바오 트 로이 쭈 어이.",
    "ko": "네… 축의금도 냈는데요.",
    "note": "",
    "tags": [],
@@ -200,9 +205,9 @@
      "드어"
     ],
     [
-     "phong bì",
-     "phong bì",
-     "퐁 비"
+     "bao thư",
+     "bao thư",
+     "바오 트"
     ]
    ]
   },

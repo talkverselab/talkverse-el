@@ -24,11 +24,11 @@
  "flags": [],
  "expressions": [
   "dậy",
-  "rèm",
+  "màn",
   "rửa mặt",
   "buồn ngủ"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_chat_s7_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_chat_s7_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
@@ -102,22 +102,17 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Anh mở rèm nhìn xuống đường đi.",
-   "rd": "안 머 렘 년 쑤옹 드엉 디.",
+   "tl": "Anh mở màn nhìn xuống đường đi.",
+   "rd": "안 머 만 년 쑤옹 드엉 디.",
    "ko": "커튼 열고 아래 좀 봐요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "mở",
-     "mở",
-     "머"
-    ],
-    [
-     "rèm",
-     "rèm",
-     "렘"
+     "mở màn",
+     "mở màn",
+     "머 만"
     ],
     [
      "nhìn",
@@ -130,15 +125,15 @@
      "쑤옹 드엉"
     ]
    ],
-   "tl_f": "Em mở rèm nhìn xuống đường đi.",
-   "rd_f": "엠 머 렘 년 쑤옹 드엉 디."
+   "tl_f": "Em mở màn nhìn xuống đường đi.",
+   "rd_f": "엠 머 만 년 쑤옹 드엉 디."
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Ủa, em đứng dưới khách sạn hả?",
-   "rd": "우어, 엠 등 으어이 칵 산 하?",
-   "ko": "어, 호텔 아래 서 있어요?",
+   "tl": "Ủa, em đứng trước khách sạn hả?",
+   "rd": "우어, 엠 등 쯔억 칵 산 하?",
+   "ko": "어, 호텔 앞에 서 있어요?",
    "note": "",
    "tags": [],
    "twist": true,
@@ -149,9 +144,9 @@
      "등"
     ],
     [
-     "dưới",
-     "dưới",
-     "으어이"
+     "trước",
+     "trước",
+     "쯔억"
     ],
     [
      "khách sạn",
@@ -159,8 +154,8 @@
      "칵 산"
     ]
    ],
-   "tl_f": "Ủa, anh đứng dưới khách sạn hả?",
-   "rd_f": "우어, 안 등 으어이 칵 산 하?"
+   "tl_f": "Ủa, anh đứng trước khách sạn hả?",
+   "rd_f": "우어, 안 등 쯔억 칵 산 하?"
   },
   {
    "num": 5,
@@ -223,8 +218,8 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Em thấy rồi, anh mở rèm mà.",
-   "rd": "엠 터이 로이, 안 머 렘 마.",
+   "tl": "Em thấy rồi, anh mở màn mà.",
+   "rd": "엠 터이 로이, 안 머 만 마.",
    "ko": "봤어요, 커튼 열었잖아요.",
    "note": "",
    "tags": [],
@@ -236,18 +231,13 @@
      "터이"
     ],
     [
-     "mở",
-     "mở",
-     "머"
-    ],
-    [
-     "rèm",
-     "rèm",
-     "렘"
+     "mở màn",
+     "mở màn",
+     "머 만"
     ]
    ],
-   "tl_f": "Anh thấy rồi, em mở rèm mà.",
-   "rd_f": "안 터이 로이, 엠 머 렘 마."
+   "tl_f": "Anh thấy rồi, em mở màn mà.",
+   "rd_f": "안 터이 로이, 엠 머 만 마."
   },
   {
    "num": 8,

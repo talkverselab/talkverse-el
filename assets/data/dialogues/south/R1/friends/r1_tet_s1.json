@@ -29,7 +29,7 @@
   "cả xóm",
   "xếp hàng"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_tet_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_tet_s1_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
@@ -64,7 +64,7 @@
    "speaker": "B",
    "tl": "Cảm ơn con! Mứt đây nè, ăn đi con.",
    "rd": "깜 언 꼰! 믓 더이 네, 안 디 꼰.",
-   "ko": "고마워! 설탕 절임 여기 있어, 먹어.",
+   "ko": "고마워! 명절 다과 여기 있어, 먹어.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -116,13 +116,18 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Trời, con ngoan quá! Bé cảm ơn anh đi.",
-   "rd": "쩌이, 꼰 응오안 꽈! 배 깜 언 안 디.",
-   "ko": "어머, 착해라! 아가, 형한테 고맙다고 해.",
+   "tl": "Trời, con chu đáo quá! Bé cảm ơn anh đi.",
+   "rd": "쩌이, 꼰 쭈 다오 꽈! 배 깜 언 안 디.",
+   "ko": "어머, 세심해라! 아가, 형한테 고맙다고 해.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "chu đáo",
+     "chu đáo",
+     "쭈 다오"
+    ],
     [
      "Bé",
      "bé",
@@ -134,9 +139,9 @@
      "깜 언"
     ]
    ],
-   "tl_f": "Trời, con ngoan quá! Bé cảm ơn chị đi.",
-   "rd_f": "쩌이, 꼰 응오안 꽈! 배 깜 언 찌 디.",
-   "ko_f": "어머, 착해라! 아가, 언니한테 고맙다고 해."
+   "tl_f": "Trời, con chu đáo quá! Bé cảm ơn chị đi.",
+   "rd_f": "쩌이, 꼰 쭈 다오 꽈! 배 깜 언 찌 디.",
+   "ko_f": "어머, 세심해라! 아가, 언니한테 고맙다고 해."
   },
   {
    "num": 5,
@@ -163,8 +168,8 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Tại cả xóm biết có anh Hàn lì xì!",
-   "rd": "따이 까 쏨 비엣 꼬 안 한 리 씨!",
+   "tl": "Tại cả xóm biết có anh người Hàn lì xì!",
+   "rd": "따이 까 쏨 비엣 꼬 안 응어이 한 리 씨!",
    "ko": "한국 형이 세뱃돈 준다고 동네에 소문났어!",
    "note": "",
    "tags": [],
@@ -191,6 +196,11 @@
      "비엣"
     ],
     [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
      "Hàn lì",
      "hàn lì",
      "한 리"
@@ -201,15 +211,15 @@
      "씨"
     ]
    ],
-   "tl_f": "Tại cả xóm biết có chị Hàn lì xì!",
-   "rd_f": "따이 까 쏨 비엣 꼬 찌 한 리 씨!",
+   "tl_f": "Tại cả xóm biết có chị người Hàn lì xì!",
+   "rd_f": "따이 까 쏨 비엣 꼬 찌 응어이 한 리 씨!",
    "ko_f": "한국 언니가 세뱃돈 준다고 동네에 소문났어!"
   },
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Dạ… con còn đúng hai bao thôi cô ơi.",
-   "rd": "야… 꼰 꼰 둥 하이 바오 토이 꼬 어이.",
+   "tl": "Dạ… con còn đúng hai cái thôi cô ơi.",
+   "rd": "야… 꼰 꼰 둥 하이 까이 토이 꼬 어이.",
    "ko": "네… 봉투 딱 두 개 남았어요.",
    "note": "",
    "tags": [],

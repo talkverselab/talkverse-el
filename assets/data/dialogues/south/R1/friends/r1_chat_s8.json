@@ -28,7 +28,7 @@
   "mặn",
   "thả tim"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_chat_s8_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_chat_s8_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
@@ -68,9 +68,9 @@
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Ủa lộn gì vậy? Nói chậm coi.",
-   "rd": "우어 롱 이 버이? 노이 쩜 꼬이.",
-   "ko": "뭘 잘못 보내? 천천히 말해 봐.",
+   "tl": "Ủa lộn gì vậy? Từ từ kể nghe coi.",
+   "rd": "우어 롱 이 버이? 뜨 뜨 께 응에 꼬이.",
+   "ko": "뭘 잘못 보내? 차근차근 말해 봐.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -86,31 +86,31 @@
      "이"
     ],
     [
-     "Nói",
-     "nói",
-     "노이"
+     "Từ từ",
+     "từ từ",
+     "뜨 뜨"
     ],
     [
-     "chậm",
-     "chậm",
-     "쩜"
+     "kể",
+     "kể",
+     "께"
     ]
    ]
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Tui chê canh cô chủ nhà mặn quá.",
-   "rd": "뚜이 쩨 깐 꼬 쭈 냐 만 꽈.",
+   "tl": "Tui nói canh cô chủ nhà mặn quá.",
+   "rd": "뚜이 노이 깐 꼬 쭈 냐 만 꽈.",
    "ko": "집주인 아주머니 국이 너무 짜다고 했거든.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "chê canh",
-     "chê canh",
-     "쩨 깐"
+     "nói",
+     "nói",
+     "노이"
     ],
     [
      "chủ",
@@ -215,8 +215,8 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Cô thả tim, tối nay nấu thêm canh mặn cho tui.",
-   "rd": "꼬 타 띰, 또이 나이 너우 템 깐 만 쪼 뚜이.",
+   "tl": "Cô thả tim, nói tối nay nấu thêm canh mặn.",
+   "rd": "꼬 타 띰, 노이 또이 나이 너우 템 깐 만.",
    "ko": "하트 누르고, 오늘 밤 짠 국 더 끓여 주신대.",
    "note": "",
    "tags": [],
@@ -226,6 +226,11 @@
      "thả",
      "thả",
      "타"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
     ],
     [
      "tối",

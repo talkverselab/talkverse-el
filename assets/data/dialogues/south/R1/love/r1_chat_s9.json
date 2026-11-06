@@ -25,10 +25,10 @@
   "nhớ",
   "nhờ",
   "dấu sắc",
-  "giỡn",
+  "chọc",
   "mắc cỡ"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_chat_s9_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_chat_s9_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
@@ -181,7 +181,7 @@
    "speaker": "A",
    "tl": "Trời ơi, dấu sắc! Anh nhớ em, nhớ đó!",
    "rd": "쩌이 어이, 여우 싹! 안 녀 엠, 녀 도!",
-   "ko": "아, 성조! 보고 싶다고요, 보고 싶다!",
+   "ko": "아, 올림 성조! 보고 싶다고요, 보고 싶다!",
    "note": "",
    "tags": [],
    "twist": true,
@@ -208,8 +208,8 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Em biết rồi, em giỡn anh thôi mà.",
-   "rd": "엠 비엣 로이, 엠 연 안 토이 마.",
+   "tl": "Em biết rồi, em chọc anh thôi mà.",
+   "rd": "엠 비엣 로이, 엠 쪽 안 토이 마.",
    "ko": "알아요, 장난친 거예요.",
    "note": "",
    "tags": [],
@@ -221,20 +221,20 @@
      "비엣"
     ],
     [
-     "giỡn",
-     "giỡn",
-     "연"
+     "chọc",
+     "chọc",
+     "쪽"
     ]
    ],
-   "tl_f": "Anh biết rồi, anh giỡn em thôi mà.",
-   "rd_f": "안 비엣 로이, 안 연 엠 토이 마."
+   "tl_f": "Anh biết rồi, anh chọc em thôi mà.",
+   "rd_f": "안 비엣 로이, 안 쪽 엠 토이 마."
   },
   {
    "num": 8,
    "speaker": "A",
    "tl": "Biết mà còn làm anh mắc cỡ ghê!",
    "rd": "비엣 마 꼰 람 안 막 꺼 게!",
-   "ko": "알면서 창피하게 만들어요!",
+   "ko": "알면서 엄청 창피하게 만들어요!",
    "note": "",
    "tags": [],
    "twist": false,

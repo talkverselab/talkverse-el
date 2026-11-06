@@ -60,8 +60,6 @@
      "윰"
     ]
    ],
-   "tl_f": "Dạ xin lỗi anh, gọi tiếp tân giùm em được hông?",
-   "rd_f": "야 씬 로이 안, 고이 띠엡 떤 윰 엠 득 홍?",
    "lemmas_f": [
     [
      "xin lỗi",
@@ -83,7 +81,9 @@
      "giùm",
      "윰"
     ]
-   ]
+   ],
+   "tl_f": "Dạ xin lỗi anh, gọi tiếp tân giùm em được hông?",
+   "rd_f": "야 씬 로이 안, 고이 띠엡 떤 윰 엠 득 홍?"
   },
   {
    "num": 2,
@@ -146,8 +146,6 @@
      "어"
     ]
    ],
-   "tl_f": "Dạ cửa bị khóa, thẻ phòng ở trong rồi.",
-   "rd_f": "야 끄어 비 코아, 테 퐁 어 쫑 로이.",
    "lemmas_f": [
     [
      "cửa",
@@ -174,7 +172,9 @@
      "ở",
      "어"
     ]
-   ]
+   ],
+   "tl_f": "Dạ cửa bị khóa, thẻ phòng ở trong rồi.",
+   "rd_f": "야 끄어 비 코아, 테 퐁 어 쫑 로이."
   },
   {
    "num": 4,
@@ -231,8 +231,6 @@
      "막 꺼"
     ]
    ],
-   "tl_f": "Dạ cảm ơn anh. Mắc cỡ quá trời.",
-   "rd_f": "야 깜 언 안. 막 꺼 꽈 쩌이.",
    "lemmas_f": [
     [
      "cảm ơn",
@@ -244,7 +242,9 @@
      "mắc cỡ",
      "막 꺼"
     ]
-   ]
+   ],
+   "tl_f": "Dạ cảm ơn anh. Mắc cỡ quá trời.",
+   "rd_f": "야 깜 언 안. 막 꺼 꽈 쩌이."
   },
   {
    "num": 6,

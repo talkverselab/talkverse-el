@@ -28,7 +28,7 @@
   "trúng",
   "bao"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_lottery_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_lottery_s1_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
@@ -36,7 +36,7 @@
    "speaker": "B",
    "tl": "Mua vé số giùm cô đi con, hên lắm!",
    "rd": "무어 배 쏘 윰 꼬 디 꼰, 헨 람!",
-   "ko": "복권 하나 사 줘, 운 좋아!",
+   "ko": "복권 하나 사 줘, 대박 날 거야!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -83,9 +83,9 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Mười ngàn thôi con. Mặt con hên ghê!",
-   "rd": "므어이 응안 토이 꼰. 맛 꼰 헨 게!",
-   "ko": "만 동이야. 얼굴이 운 좋아 보여!",
+   "tl": "Mười ngàn thôi con. Nhìn con có lộc lắm!",
+   "rd": "므어이 응안 토이 꼰. 년 꼰 꼬 록 람!",
+   "ko": "만 동이야. 재물운이 있어 보여!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -96,14 +96,14 @@
      "므어이 응안"
     ],
     [
-     "Mặt",
-     "mặt",
-     "맛"
+     "Nhìn",
+     "nhìn",
+     "년"
     ],
     [
-     "hên",
-     "hên",
-     "헨"
+     "lộc",
+     "lộc",
+     "록"
     ]
    ]
   },
@@ -129,7 +129,7 @@
    "speaker": "B",
    "tl": "Ủa! Trúng rồi con ơi! Một trăm ngàn luôn!",
    "rd": "우어! 쭝 로이 꼰 어이! 못 짬 응안 루온!",
-   "ko": "어! 당첨이야! 10만 동 됐어!",
+   "ko": "어! 당첨이야! 무려 10만 동!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -171,22 +171,17 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Cả xóm ơi! Con này trúng số rồi!",
-   "rd": "까 쏨 어이! 꼰 나이 쭝 쏘 로이!",
-   "ko": "동네 사람들! 얘 복권 됐대요!",
+   "tl": "Bà con ơi! Khách này trúng số rồi!",
+   "rd": "바 꼰 어이! 칵 나이 쭝 쏘 로이!",
+   "ko": "동네 사람들! 이 손님 복권 됐대요!",
    "note": "",
    "tags": [],
    "twist": true,
    "lemmas": [
     [
-     "Cả",
-     "cả",
-     "까"
-    ],
-    [
-     "xóm",
-     "xóm",
-     "쏨"
+     "Khách",
+     "khách",
+     "칵"
     ],
     [
      "trúng",

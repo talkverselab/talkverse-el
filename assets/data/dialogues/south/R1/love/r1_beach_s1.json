@@ -26,10 +26,10 @@
  "expressions": [
   "biết bơi",
   "đua",
-  "chuột rút",
+  "vọp bẻ",
   "cả đời"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_beach_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_beach_s1_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
@@ -122,26 +122,19 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Được luôn! Thua thì anh phải làm sao?",
-   "rd": "득 루온! 투어 티 안 파이 람 싸오?",
+   "tl": "Được luôn! Thua thì tính sao?",
+   "rd": "득 루온! 투어 티 띤 싸오?",
    "ko": "좋아요! 지면 뭐 해요?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "phải",
-     "phải",
-     "파이"
-    ],
-    [
-     "làm sao",
-     "làm sao",
-     "람 싸오"
+     "tính",
+     "tính",
+     "띤"
     ]
-   ],
-   "tl_f": "Được luôn! Thua thì em phải làm sao?",
-   "rd_f": "득 루온! 투어 티 엠 파이 람 싸오?"
+   ]
   },
   {
    "num": 5,
@@ -175,27 +168,32 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Khoan! Em ơi, chân anh chuột rút, tại nhìn em!",
-   "rd": "코안! 엠 어이, 쩐 안 쭈옷 룻, 따이 년 엠!",
+   "tl": "Khoan! Chân anh bị vọp bẻ, tại nhìn em đó!",
+   "rd": "코안! 쩐 안 비 벅 배, 따이 년 엠 도!",
    "ko": "잠깐! 다리에 쥐 났어요, 그쪽 보다가요!",
    "note": "",
    "tags": [],
    "twist": true,
    "lemmas": [
     [
-     "chân",
+     "Chân",
      "chân",
      "쩐"
     ],
     [
-     "chuột",
-     "chuột",
-     "쭈옷"
+     "bị",
+     "bị",
+     "비"
     ],
     [
-     "rút",
-     "rút",
-     "룻"
+     "vọp",
+     "vọp",
+     "벅"
+    ],
+    [
+     "bẻ",
+     "bẻ",
+     "배"
     ],
     [
      "tại",
@@ -208,8 +206,8 @@
      "년"
     ]
    ],
-   "tl_f": "Khoan! Anh ơi, chân em chuột rút, tại nhìn anh!",
-   "rd_f": "코안! 안 어이, 쩐 엠 쭈옷 룻, 따이 년 안!"
+   "tl_f": "Khoan! Chân em bị vọp bẻ, tại nhìn anh đó!",
+   "rd_f": "코안! 쩐 엠 비 벅 배, 따이 년 안 도!"
   },
   {
    "num": 7,

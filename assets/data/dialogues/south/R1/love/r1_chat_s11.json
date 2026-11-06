@@ -39,8 +39,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Em nghe tin nhắn thoại của anh chưa?",
-   "rd_f": "엠 응에 띤 냑 토아이 꾸어 안 쯔어?",
    "lemmas": [
     [
      "nhắn thoại",
@@ -52,7 +50,9 @@
      "chưa",
      "쯔어"
     ]
-   ]
+   ],
+   "tl_f": "Em nghe tin nhắn thoại của anh chưa?",
+   "rd_f": "엠 응에 띤 냑 토아이 꾸어 안 쯔어?"
   },
   {
    "num": 2,
@@ -63,8 +63,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Chưa anh, em đang đi xe ôm nè.",
-   "rd_f": "쯔어 안, 엠 당 디 쎄 옴 네.",
    "lemmas": [
     [
      "Chưa",
@@ -76,7 +74,9 @@
      "xe ôm",
      "쎄 옴"
     ]
-   ]
+   ],
+   "tl_f": "Chưa anh, em đang đi xe ôm nè.",
+   "rd_f": "쯔어 안, 엠 당 디 쎄 옴 네."
   },
   {
    "num": 3,
@@ -87,8 +87,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Nghe đi! Anh nói chuyện quan trọng lắm.",
-   "rd_f": "응에 디! 안 노이 쭈옌 꽌 쫑 람.",
    "lemmas": [
     [
      "nói chuyện",
@@ -100,7 +98,9 @@
      "quan trọng",
      "꽌 쫑"
     ]
-   ]
+   ],
+   "tl_f": "Nghe đi! Anh nói chuyện quan trọng lắm.",
+   "rd_f": "응에 디! 안 노이 쭈옌 꽌 쫑 람."
   },
   {
    "num": 4,
@@ -111,15 +111,15 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Em nghe rồi, mà anh nói nhanh quá.",
-   "rd_f": "엠 응에 로이, 마 안 노이 냔 꽈.",
    "lemmas": [
     [
      "nói",
      "nói",
      "노이"
     ]
-   ]
+   ],
+   "tl_f": "Em nghe rồi, mà anh nói nhanh quá.",
+   "rd_f": "엠 응에 로이, 마 안 노이 냔 꽈."
   },
   {
    "num": 5,
@@ -130,8 +130,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Vậy em hiểu được mấy chữ?",
-   "rd_f": "버이 엠 히에우 득 머이 쯔?",
    "lemmas": [
     [
      "hiểu",
@@ -143,7 +141,9 @@
      "chữ",
      "쯔"
     ]
-   ]
+   ],
+   "tl_f": "Vậy em hiểu được mấy chữ?",
+   "rd_f": "버이 엠 히에우 득 머이 쯔?"
   },
   {
    "num": 6,
@@ -154,8 +154,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Em chỉ hiểu \"thứ bảy\" với \"mẹ anh\" thôi.",
-   "rd_f": "엠 찌 히에우 \"트 바이\" 버이 \"메 안\" 토이.",
    "lemmas": [
     [
      "chỉ",
@@ -177,7 +175,9 @@
      "mẹ",
      "메"
     ]
-   ]
+   ],
+   "tl_f": "Em chỉ hiểu \"thứ bảy\" với \"mẹ anh\" thôi.",
+   "rd_f": "엠 찌 히에우 \"트 바이\" 버이 \"메 안\" 토이."
   },
   {
    "num": 7,
@@ -188,8 +188,6 @@
    "note": "",
    "tags": [],
    "twist": true,
-   "tl_f": "Trời, thứ bảy mẹ anh muốn gặp em đó!",
-   "rd_f": "쩌이, 트 바이 메 안 무온 갑 엠 도!",
    "lemmas": [
     [
      "thứ",
@@ -211,7 +209,9 @@
      "gặp",
      "갑"
     ]
-   ]
+   ],
+   "tl_f": "Trời, thứ bảy mẹ anh muốn gặp em đó!",
+   "rd_f": "쩌이, 트 바이 메 안 무온 갑 엠 도!"
   },
   {
    "num": 8,
@@ -222,8 +222,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Khoan… để em học thêm tiếng Việt đã!",
-   "rd_f": "코안… 데 엠 혹 템 띠엥 비엣 다!",
    "lemmas": [
     [
      "để",
@@ -250,7 +248,9 @@
      "việt",
      "비엣"
     ]
-   ]
+   ],
+   "tl_f": "Khoan… để em học thêm tiếng Việt đã!",
+   "rd_f": "코안… 데 엠 혹 템 띠엥 비엣 다!"
   }
  ],
  "speakers_f": {
