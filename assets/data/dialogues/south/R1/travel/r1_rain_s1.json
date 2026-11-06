@@ -1,0 +1,210 @@
+{
+ "id": "r1_rain_s1",
+ "region": "R1",
+ "variant": "south",
+ "place": "street",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "life",
+  "travel"
+ ],
+ "title": "비 오는 날 우비",
+ "emoji": "🌧️",
+ "scene": "길가. 갑자기 비가 와서 우비를 샀는데 아저씨가 팔던 게 식탁보다",
+ "speakers": {
+  "A": "{name}",
+  "B": "chú(우비 파는 아저씨)"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "áo mưa",
+  "bao nhiêu",
+  "rẻ",
+  "che mưa"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_rain_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Chú ơi, áo mưa bao nhiêu vậy chú?",
+   "rd": "쭈 어이, 아오 므어 바오 니에우 버이 쭈?",
+   "ko": "아저씨, 우비 얼마예요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "áo mưa",
+     "áo mưa",
+     "아오 므어"
+    ],
+    [
+     "bao nhiêu",
+     "bao nhiêu",
+     "바오 니에우"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Hai chục ngàn thôi con. Rẻ lắm.",
+   "rd": "하이 쭉 응안 토이 꼰. 래 람.",
+   "ko": "2만 동이야. 엄청 싸.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chục",
+     "chục",
+     "쭉"
+    ],
+    [
+     "ngàn",
+     "ngàn",
+     "응안"
+    ],
+    [
+     "Rẻ",
+     "rẻ",
+     "래"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ, cho con một cái nha chú.",
+   "rd": "야, 쪼 꼰 못 까이 냐 쭈.",
+   "ko": "네, 하나 주세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Nè con. Mặc vô liền đi.",
+   "rd": "네 꼰. 막 보 리엔 디.",
+   "ko": "자. 바로 입어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Mặc",
+     "mặc",
+     "막"
+    ],
+    [
+     "liền",
+     "liền",
+     "리엔"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ủa, sao cái này hông có tay áo?",
+   "rd": "우어, 싸오 까이 나이 홍 꼬 따이 아오?",
+   "ko": "어, 왜 소매가 없어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tay áo",
+     "tay áo",
+     "따이 아오"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Tại đó là khăn trải bàn mà con!",
+   "rd": "따이 도 라 칸 짜이 반 마 꼰!",
+   "ko": "그거 식탁보거든!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "khăn",
+     "khăn",
+     "칸"
+    ],
+    [
+     "trải",
+     "trải",
+     "짜이"
+    ],
+    [
+     "bàn",
+     "bàn",
+     "반"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Dạ? Vậy sao chú bán cho con?",
+   "rd": "야? 버이 싸오 쭈 반 쪼 꼰?",
+   "ko": "네? 그럼 왜 저한테 파셨어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bán",
+     "bán",
+     "반"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Con đâu có hỏi. Mà che mưa được nha!",
+   "rd": "꼰 더우 꼬 호이. 마 쩨 므어 득 냐!",
+   "ko": "안 물어봤잖아. 근데 비는 가려져!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ],
+    [
+     "mưa",
+     "mưa",
+     "므어"
+    ]
+   ]
+  }
+ ],
+ "b_gender": "male"
+}

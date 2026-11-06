@@ -1,0 +1,265 @@
+{
+ "id": "r1_bank_s1",
+ "region": "R1",
+ "variant": "south",
+ "place": "bank",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "ATM 앞에서",
+ "emoji": "🏧",
+ "scene": "ATM. 학습자의 카드가 안 나오자 뒤에 줄 선 아주머니가 나서서 온 줄이 돕는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "cô(줄 선 아주머니)"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "kẹt",
+  "bấm",
+  "coi",
+  "mọi người ơi"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_bank_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Cô ơi, thẻ của con kẹt hông ra.",
+   "rd": "꼬 어이, 테 꾸어 꼰 깻 홍 라.",
+   "ko": "아주머니, 제 카드가 걸려서 안 나와요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thẻ",
+     "thẻ",
+     "테"
+    ],
+    [
+     "kẹt",
+     "kẹt",
+     "깻"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Con bấm nút xanh chưa con?",
+   "rd": "꼰 밤 눗 싼 쯔어 꼰?",
+   "ko": "파란 버튼 눌렀어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bấm",
+     "bấm",
+     "밤"
+    ],
+    [
+     "nút",
+     "nút",
+     "눗"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ bấm rồi. Máy nói gì vậy cô?",
+   "rd": "야 밤 로이. 마이 노이 이 버이 꼬?",
+   "ko": "네, 눌렀어요. 기계가 뭐라는 거예요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bấm",
+     "bấm",
+     "밤"
+    ],
+    [
+     "Máy",
+     "máy",
+     "마이"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Để cô coi. Ủa, máy tiếng Hàn hả?",
+   "rd": "데 꼬 꼬이. 우어, 마이 띠엥 한 하?",
+   "ko": "내가 볼게. 어, 기계가 한국어네?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Để",
+     "để",
+     "데"
+    ],
+    [
+     "máy",
+     "máy",
+     "마이"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "Hàn",
+     "hàn",
+     "한"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Dạ, con bấm tiếng Hàn đó cô.",
+   "rd": "야, 꼰 밤 띠엥 한 도 꼬.",
+   "ko": "네, 제가 한국어를 눌렀어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bấm",
+     "bấm",
+     "밤"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "Hàn",
+     "hàn",
+     "한"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Mọi người ơi! Ai biết tiếng Hàn hông?",
+   "rd": "모이 응어이 어이! 아이 비엣 띠엥 한 홍?",
+   "ko": "여러분! 한국어 아는 분 계세요?",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Mọi",
+     "mọi",
+     "모이"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "Hàn",
+     "hàn",
+     "한"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Dạ… sao cả hàng tới coi vậy cô?",
+   "rd": "야… 싸오 까 항 떠이 꼬이 버이 꼬?",
+   "ko": "네… 왜 줄 선 사람들이 다 보러 와요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "hàng",
+     "hàng",
+     "항"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Thẻ ra rồi nè! Cả hàng vỗ tay kìa!",
+   "rd": "테 라 로이 네! 까 항 보 따이 끼어!",
+   "ko": "카드 나왔다! 다들 박수 치네!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thẻ",
+     "thẻ",
+     "테"
+    ],
+    [
+     "Cả",
+     "cả",
+     "까"
+    ],
+    [
+     "hàng",
+     "hàng",
+     "항"
+    ],
+    [
+     "vỗ tay",
+     "vỗ tay",
+     "보 따이"
+    ]
+   ]
+  }
+ ],
+ "b_gender": "female"
+}

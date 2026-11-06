@@ -1,0 +1,239 @@
+{
+ "id": "r1_store_s1",
+ "region": "R1",
+ "variant": "south",
+ "place": "store",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "life",
+  "travel"
+ ],
+ "title": "봉투 주세요",
+ "emoji": "🏪",
+ "scene": "편의점. 학습자가 '네'만 했더니 봉투·영수증·1+1·적립 카드까지 계속 늘어난다",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(편의점 직원)"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "thêm",
+  "luôn",
+  "đổi",
+  "nãy giờ"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_store_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Dạ anh lấy bọc hông? Em gói luôn nha.",
+   "rd": "야 안 러이 벅 홍? 엠 고이 루온 냐.",
+   "ko": "봉투 드릴까요? 제가 싸 드릴게요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Dạ chị lấy bọc hông? Em gói luôn nha.",
+   "rd_f": "야 찌 러이 벅 홍? 엠 고이 루온 냐.",
+   "lemmas": [
+    [
+     "lấy",
+     "lấy",
+     "러이"
+    ],
+    [
+     "bọc",
+     "bọc",
+     "벅"
+    ],
+    [
+     "gói",
+     "gói",
+     "고이"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Cho một bọc thôi nha em.",
+   "rd": "쪼 못 벅 토이 냐 엠.",
+   "ko": "봉투 하나만 주세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bọc",
+     "bọc",
+     "벅"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Anh lấy thêm cái này hông? Mua một tặng một nè.",
+   "rd": "안 러이 템 까이 나이 홍? 무어 못 땅 못 네.",
+   "ko": "이것도 하실래요? 원플러스원이에요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Chị lấy thêm cái này hông? Mua một tặng một nè.",
+   "rd_f": "찌 러이 템 까이 나이 홍? 무어 못 땅 못 네.",
+   "lemmas": [
+    [
+     "lấy",
+     "lấy",
+     "러이"
+    ],
+    [
+     "thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "tặng",
+     "tặng",
+     "땅"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Ừm… ừm, lấy luôn đi em.",
+   "rd": "음… 음, 러이 루온 디 엠.",
+   "ko": "음… 음, 그것도 주세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ừm",
+     "ừm",
+     "음"
+    ],
+    [
+     "ừm",
+     "ừm",
+     "음"
+    ],
+    [
+     "lấy",
+     "lấy",
+     "러이"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Vậy em làm thẻ tích điểm luôn nha?",
+   "rd": "버이 엠 람 테 띡 디엠 루온 냐?",
+   "ko": "그럼 적립 카드도 만들어 드릴까요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "thẻ tích",
+     "thẻ tích",
+     "테 띡"
+    ],
+    [
+     "điểm",
+     "điểm",
+     "디엠"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Ủa em, anh chỉ mua nước thôi mà!",
+   "rd": "우어 엠, 안 찌 무어 느억 토이 마!",
+   "ko": "어, 난 물만 사러 왔는데요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Ủa em, chị chỉ mua nước thôi mà!",
+   "rd_f": "우어 엠, 찌 찌 무어 느억 토이 마!",
+   "lemmas": [
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "nước",
+     "nước",
+     "느억"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Dạ, nước hết rồi, em đổi bánh luôn nha.",
+   "rd": "야, 느억 헷 로이, 엠 도이 반 루온 냐.",
+   "ko": "네, 물은 다 나갔어요, 과자로 바꿔 드릴게요.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "nước",
+     "nước",
+     "느억"
+    ],
+    [
+     "đổi",
+     "đổi",
+     "도이"
+    ],
+    [
+     "bánh",
+     "bánh",
+     "반"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Vậy nãy giờ anh mua cái gì vậy trời?",
+   "rd": "버이 나이 여 안 무어 까이 이 버이 쩌이?",
+   "ko": "그럼 난 지금까지 뭘 산 거예요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Vậy nãy giờ chị mua cái gì vậy trời?",
+   "rd_f": "버이 나이 여 찌 무어 까이 이 버이 쩌이?",
+   "lemmas": [
+    [
+     "nãy giờ",
+     "nãy giờ",
+     "나이 여"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ]
+  }
+ ],
+ "b_gender": "female"
+}

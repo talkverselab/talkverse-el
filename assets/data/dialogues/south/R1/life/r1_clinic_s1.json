@@ -1,0 +1,270 @@
+{
+ "id": "r1_clinic_s1",
+ "region": "R1",
+ "variant": "south",
+ "place": "clinic",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "어디가 아파요",
+ "emoji": "🩺",
+ "scene": "동네 의원. 학습자가 성조를 틀려 엉뚱한 곳이 아프다고 말한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "chị(의원 간호사)"
+ },
+ "register": "polite",
+ "twist": 5,
+ "twist_type": "slip",
+ "flags": [],
+ "expressions": [
+  "đau đầu",
+  "sốt",
+  "uống thuốc",
+  "hết bệnh"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_clinic_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Em bị gì vậy? Đau chỗ nào?",
+   "rd": "엠 비 이 버이? 다우 쪼 나오?",
+   "ko": "어디가 안 좋아요? 어디 아파요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bị",
+     "bị",
+     "비"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ],
+    [
+     "Đau",
+     "đau",
+     "다우"
+    ],
+    [
+     "chỗ",
+     "chỗ",
+     "쪼"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Dạ, em đau đầu với đau cổ.",
+   "rd": "야, 엠 다우 더우 버이 다우 꼬.",
+   "ko": "머리랑 목이 아파요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đau đầu",
+     "đau đầu",
+     "다우 더우"
+    ],
+    [
+     "đau",
+     "đau",
+     "다우"
+    ],
+    [
+     "cổ",
+     "cổ",
+     "꼬"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Em có sốt hông?",
+   "rd": "엠 꼬 쏫 홍?",
+   "ko": "열 있어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "sốt",
+     "sốt",
+     "쏫"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Dạ, hôm qua em dầm mưa lâu lắm.",
+   "rd": "야, 홈 꽈 엠 염 므어 러우 람.",
+   "ko": "어제 비를 오래 맞았어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hôm qua",
+     "hôm qua",
+     "홈 꽈"
+    ],
+    [
+     "dầm",
+     "dầm",
+     "염"
+    ],
+    [
+     "mưa",
+     "mưa",
+     "므어"
+    ],
+    [
+     "lâu",
+     "lâu",
+     "러우"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Em mới nói mưa hay múa vậy?",
+   "rd": "엠 머이 노이 므어 하이 무어 버이?",
+   "ko": "'비'라고 했어요, '춤'이라고 했어요?",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "mưa",
+     "mưa",
+     "므어"
+    ],
+    [
+     "múa",
+     "múa",
+     "무어"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Dạ mưa! Em đâu có biết múa!",
+   "rd": "야 므어! 엠 더우 꼬 비엣 무어!",
+   "ko": "비요! 저 춤 못 춰요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mưa",
+     "mưa",
+     "므어"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "múa",
+     "múa",
+     "무어"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Vậy uống thuốc này đi, ngủ nhiều nha.",
+   "rd": "버이 우옹 투옥 나이 디, 응우 니에우 냐.",
+   "ko": "그럼 이 약 먹고, 많이 자요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "thuốc",
+     "thuốc",
+     "투옥"
+    ],
+    [
+     "ngủ",
+     "ngủ",
+     "응우"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Dạ. Hết bệnh em học múa cho chị coi nha!",
+   "rd": "야. 헷 벤 엠 헙 무어 쪼 찌 꼬이 냐!",
+   "ko": "네. 나으면 춤 배워서 보여 드릴게요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bệnh",
+     "bệnh",
+     "벤"
+    ],
+    [
+     "học",
+     "học",
+     "헙"
+    ],
+    [
+     "múa",
+     "múa",
+     "무어"
+    ]
+   ]
+  }
+ ],
+ "b_gender": "female"
+}

@@ -31,7 +31,7 @@
   "chút xíu",
   "khoan"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_chat_s6_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_chat_s6_grok_rewrite2.md) 검토 반영. Gemini 3.1 Pro 남부 검수 반영",
  "turns": [
   {
    "num": 1,
@@ -102,17 +102,17 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Chị đọc rồi mà sao hông trả lời?",
-   "rd": "찌 덥 로이 마 싸오 홍 짜 러이?",
-   "ko": "읽으셨는데 왜 답이 없어요?",
+   "tl": "Dạ, chị xem rồi mà chưa trả lời em…",
+   "rd": "야, 찌 쎔 로이 마 쯔어 짜 러이 엠…",
+   "ko": "읽으셨는데 아직 답이 없으시네요…",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "đọc",
-     "đọc",
-     "덥"
+     "chưa",
+     "chưa",
+     "쯔어"
     ],
     [
      "trả lời",
@@ -124,8 +124,8 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Chị xin lỗi nha. Chị bận chút xíu.",
-   "rd": "찌 씬 로이 냐. 찌 번 쭛 씨우.",
+   "tl": "Chị xin lỗi nha. Hồi nãy chị bận chút xíu.",
+   "rd": "찌 씬 로이 냐. 호이 나이 찌 번 쭛 씨우.",
    "ko": "미안해. 좀 바빴어.",
    "note": "",
    "tags": [],
@@ -135,6 +135,16 @@
      "xin lỗi",
      "xin lỗi",
      "씬 로이"
+    ],
+    [
+     "Hồi",
+     "hồi",
+     "호이"
+    ],
+    [
+     "nãy",
+     "nãy",
+     "나이"
     ],
     [
      "bận",
@@ -151,28 +161,44 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Dạ hông sao. Vậy thôi nha chị.",
-   "rd": "야 홍 싸오. 버이 토이 냐 찌.",
-   "ko": "괜찮아요. 그럼 됐어요.",
+   "tl": "Dạ hông sao. Để lần khác nha chị.",
+   "rd": "야 홍 싸오. 데 런 칵 냐 찌.",
+   "ko": "괜찮아요. 다음에 해요.",
    "note": "",
    "tags": [],
    "twist": false,
-   "lemmas": []
+   "lemmas": [
+    [
+     "Để",
+     "để",
+     "데"
+    ],
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "khác",
+     "khác",
+     "칵"
+    ]
+   ]
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Khoan! Chị viết mười lần rồi xóa hết đó!",
-   "rd": "코안! 찌 비엣 므어이 런 로이 쏘아 헷 도!",
+   "tl": "Khoan! Chị gõ mười lần rồi xóa hết đó!",
+   "rd": "코안! 찌 고 므어이 런 로이 쏘아 헷 도!",
    "ko": "잠깐! 나 열 번 썼다가 다 지웠어!",
    "note": "",
    "tags": [],
    "twist": true,
    "lemmas": [
     [
-     "viết",
-     "viết",
-     "비엣"
+     "gõ",
+     "gõ",
+     "고"
     ],
     [
      "lần",
@@ -189,22 +215,17 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Đi nha. Chị đang chọn áo rồi nè.",
-   "rd": "디 냐. 찌 당 쫀 아오 로이 네.",
+   "tl": "Đi nha. Chị đang lựa đồ rồi nè.",
+   "rd": "디 냐. 찌 당 르어 도 로이 네.",
    "ko": "가자. 나 지금 옷 고르고 있어.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "chọn",
-     "chọn",
-     "쫀"
-    ],
-    [
-     "áo",
-     "áo",
-     "아오"
+     "lựa đồ",
+     "lựa đồ",
+     "르어 도"
     ]
    ]
   }

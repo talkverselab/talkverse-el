@@ -29,14 +29,14 @@
   "nhớ mua",
   "mắt kính"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_chat_s5_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_chat_s5_grok_rewrite2.md) 검토 반영. Gemini 3.1 Pro 남부 검수 반영",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
    "tl": "Con ơi, tối nay ăn cá kho nha.",
    "rd": "꼰 어이, 또이 나이 안 까 코 냐.",
-   "ko": "얘야, 오늘 밤 생선조림 먹자.",
+   "ko": "얘야, 오늘 저녁 생선조림 먹자.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -105,18 +105,13 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Giỏi quá bà! Tối con về sớm nha.",
-   "rd": "요이 꽈 바! 또이 꼰 베 썸 냐.",
-   "ko": "대단해요 할머니! 오늘 일찍 올게요.",
+   "tl": "Dạ hay quá bà! Tối con về sớm nha.",
+   "rd": "야 하이 꽈 바! 또이 꼰 베 썸 냐.",
+   "ko": "와, 좋아요 할머니! 저녁에 일찍 올게요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
-    [
-     "Giỏi",
-     "giỏi",
-     "요이"
-    ],
     [
      "Tối",
      "tối",
@@ -210,7 +205,7 @@
    "speaker": "A",
    "tl": "Dạ… vậy tối nay ăn mắt kính hả bà?",
    "rd": "야… 버이 또이 나이 안 맛 낀 하 바?",
-   "ko": "네… 그럼 오늘 밤 안경 먹어요?",
+   "ko": "네… 그럼 오늘 저녁은 안경 먹어요?",
    "note": "",
    "tags": [],
    "twist": false,

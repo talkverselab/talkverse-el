@@ -1,0 +1,280 @@
+{
+ "id": "r1_hotel_s1",
+ "region": "R1",
+ "variant": "south",
+ "place": "hotel",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "방 키를 잃어버렸어요",
+ "emoji": "🔑",
+ "scene": "호텔 복도. 학습자가 잠옷 차림으로 잠긴 방 앞에 서 있고, 지나가던 그녀가 도와준다",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(여자 주인공)"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "emotion",
+ "flags": [],
+ "expressions": [
+  "lễ tân",
+  "thẻ phòng",
+  "cho mượn",
+  "mắc cỡ"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_hotel_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Xin lỗi em, gọi lễ tân giùm anh nha.",
+   "rd": "씬 로이 엠, 고이 레 떤 윰 안 냐.",
+   "ko": "미안한데, 프런트 좀 불러 줄래요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Xin lỗi anh, gọi lễ tân giùm em nha.",
+   "rd_f": "씬 로이 안, 고이 레 떤 윰 엠 냐.",
+   "lemmas": [
+    [
+     "Xin lỗi",
+     "xin lỗi",
+     "씬 로이"
+    ],
+    [
+     "gọi",
+     "gọi",
+     "고이"
+    ],
+    [
+     "lễ tân",
+     "lễ tân",
+     "레 떤"
+    ],
+    [
+     "giùm",
+     "giùm",
+     "윰"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Trời! Sao anh đứng ngoài này vậy?",
+   "rd": "쩌이! 싸오 안 등 응오아이 나이 버이?",
+   "ko": "헉! 왜 밖에 서 있어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Trời! Sao em đứng ngoài này vậy?",
+   "rd_f": "쩌이! 싸오 엠 등 응오아이 나이 버이?",
+   "lemmas": [
+    [
+     "đứng",
+     "đứng",
+     "등"
+    ],
+    [
+     "ngoài",
+     "ngoài",
+     "응오아이"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Cửa tự đóng, thẻ phòng ở trong rồi.",
+   "rd": "끄어 뜨 동, 테 퐁 어 쫑 로이.",
+   "ko": "문이 저절로 닫혔어요, 카드는 안에 있고요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cửa tự",
+     "cửa tự",
+     "끄어 뜨"
+    ],
+    [
+     "đóng",
+     "đóng",
+     "동"
+    ],
+    [
+     "thẻ phòng",
+     "thẻ phòng",
+     "테 퐁"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Anh đợi chút. Em cho mượn áo nha.",
+   "rd": "안 더이 쭛. 엠 쪼 므언 아오 냐.",
+   "ko": "잠깐만요. 겉옷 빌려줄게요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Em đợi chút. Anh cho mượn áo nha.",
+   "rd_f": "엠 더이 쭛. 안 쪼 므언 아오 냐.",
+   "lemmas": [
+    [
+     "đợi",
+     "đợi",
+     "더이"
+    ],
+    [
+     "chút",
+     "chút",
+     "쭛"
+    ],
+    [
+     "mượn",
+     "mượn",
+     "므언"
+    ],
+    [
+     "áo",
+     "áo",
+     "아오"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Cảm ơn em. Mắc cỡ quá trời.",
+   "rd": "깜 언 엠. 막 꺼 꽈 쩌이.",
+   "ko": "고마워요. 너무 창피해요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Cảm ơn anh. Mắc cỡ quá trời.",
+   "rd_f": "깜 언 안. 막 꺼 꽈 쩌이.",
+   "lemmas": [
+    [
+     "Cảm ơn",
+     "cảm ơn",
+     "깜 언"
+    ],
+    [
+     "Mắc cỡ",
+     "mắc cỡ",
+     "막 꺼"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Hông sao. Anh mặc áo này cũng đẹp ghê.",
+   "rd": "홍 싸오. 안 막 아오 나이 꿍 뎁 게.",
+   "ko": "괜찮아요. 그 옷 입으니까 잘 어울리네요.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "tl_f": "Hông sao. Em mặc áo này cũng đẹp ghê.",
+   "rd_f": "홍 싸오. 엠 막 아오 나이 꿍 뎁 게.",
+   "lemmas": [
+    [
+     "mặc",
+     "mặc",
+     "막"
+    ],
+    [
+     "áo",
+     "áo",
+     "아오"
+    ],
+    [
+     "đẹp",
+     "đẹp",
+     "뎁"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Hả? Em nói thiệt hả?",
+   "rd": "하? 엠 노이 티엣 하?",
+   "ko": "네? 진심이에요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Hả? Anh nói thiệt hả?",
+   "rd_f": "하? 안 노이 티엣 하?",
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "thiệt",
+     "thiệt",
+     "티엣"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Mai trả áo nha. Phòng em ở lầu năm.",
+   "rd": "마이 짜 아오 냐. 퐁 엠 어 러우 남.",
+   "ko": "내일 옷 돌려줘요. 저 5층이에요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Mai trả áo nha. Phòng anh ở lầu năm.",
+   "rd_f": "마이 짜 아오 냐. 퐁 안 어 러우 남.",
+   "lemmas": [
+    [
+     "trả",
+     "trả",
+     "짜"
+    ],
+    [
+     "áo",
+     "áo",
+     "아오"
+    ],
+    [
+     "Phòng",
+     "phòng",
+     "퐁"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "lầu",
+     "lầu",
+     "러우"
+    ]
+   ]
+  }
+ ],
+ "b_gender": "female",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "anh(남자 주인공)"
+ },
+ "scene_f": "호텔 복도. 학습자가 잠옷 차림으로 잠긴 방 앞에 서 있고, 지나가던 그가 도와준다",
+ "b_gender_f": "male"
+}

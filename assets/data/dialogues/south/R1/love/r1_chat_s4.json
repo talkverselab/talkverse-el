@@ -29,7 +29,7 @@
   "đầu tiên",
   "suốt đời"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_chat_s4_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_chat_s4_grok_rewrite2.md) 검토 반영. Gemini 3.1 Pro 남부 검수 반영",
  "turns": [
   {
    "num": 1,
@@ -97,8 +97,8 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Hông sao đâu. Anh đang làm gì đó?",
-   "rd": "홍 싸오 더우. 안 당 람 이 도?",
+   "tl": "Dạ, hông sao đâu. Anh đang làm gì đó?",
+   "rd": "야, 홍 싸오 더우. 안 당 람 이 도?",
    "ko": "괜찮아요. 뭐 하고 있어요?",
    "note": "",
    "tags": [],
@@ -208,9 +208,9 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Vậy em sửa tiếng Việt cho anh nha… tim em đập ghê.",
-   "rd": "버이 엠 스어 띠엥 비엣 쪼 안 냐… 띰 엠 덥 게.",
-   "ko": "그럼 제가 베트남어 고쳐 줄게요… 심장이 막 뛰어요.",
+   "tl": "Vậy em sửa tiếng Việt cho anh nha… em hồi hộp quá.",
+   "rd": "버이 엠 스어 띠엥 비엣 쪼 안 냐… 엠 호이 홉 꽈.",
+   "ko": "그럼 제가 베트남어 고쳐 줄게요… 너무 떨려요.",
    "note": "",
    "tags": [],
    "twist": true,
@@ -231,13 +231,13 @@
      "비엣"
     ],
     [
-     "đập",
-     "đập",
-     "덥"
+     "hồi hộp",
+     "hồi hộp",
+     "호이 홉"
     ]
    ],
-   "tl_f": "Vậy anh sửa tiếng Việt cho em nha… tim anh đập ghê.",
-   "rd_f": "버이 안 스어 띠엥 비엣 쪼 엠 냐… 띰 안 덥 게."
+   "tl_f": "Vậy anh sửa tiếng Việt cho em nha… anh hồi hộp quá.",
+   "rd_f": "버이 안 스어 띠엥 비엣 쪼 엠 냐… 안 호이 홉 꽈."
   },
   {
    "num": 8,
