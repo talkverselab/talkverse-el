@@ -1,0 +1,213 @@
+{
+ "id": "r1_chat_s6",
+ "region": "R1",
+ "variant": "south",
+ "place": "chat",
+ "draft": true,
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work",
+  "love"
+ ],
+ "title": "읽씹의 이유",
+ "emoji": "👀",
+ "scene": "채팅. 회사 선배가 학습자의 메시지를 읽고 답이 없다. 알고 보니 답을 고민하느라였다",
+ "speakers": {
+  "A": "{name}",
+  "B": "chị(회사 선배)"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [
+  "chat"
+ ],
+ "expressions": [
+  "rảnh",
+  "mời",
+  "trả lời",
+  "chút xíu",
+  "khoan"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_chat_s6_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Dạ chị ơi, mai chị rảnh hông?",
+   "rd": "야 찌 어이, 마이 찌 란 홍?",
+   "ko": "선배, 내일 시간 있어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "rảnh",
+     "rảnh",
+     "란"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Ủa, sao vậy em? Có chuyện gì hả?",
+   "rd": "우어, 싸오 버이 엠? 꼬 쭈옌 이 하?",
+   "ko": "어, 왜? 무슨 일 있어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chuyện",
+     "chuyện",
+     "쭈옌"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ, em muốn mời chị đi ăn tối.",
+   "rd": "야, 엠 무온 머이 찌 디 안 또이.",
+   "ko": "저녁 사 드리고 싶어서요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "mời",
+     "mời",
+     "머이"
+    ],
+    [
+     "ăn tối",
+     "ăn tối",
+     "안 또이"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Chị đọc rồi mà sao hông trả lời?",
+   "rd": "찌 덥 로이 마 싸오 홍 짜 러이?",
+   "ko": "읽으셨는데 왜 답이 없어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đọc",
+     "đọc",
+     "덥"
+    ],
+    [
+     "trả lời",
+     "trả lời",
+     "짜 러이"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Chị xin lỗi nha. Chị bận chút xíu.",
+   "rd": "찌 씬 로이 냐. 찌 번 쭛 씨우.",
+   "ko": "미안해. 좀 바빴어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "xin lỗi",
+     "xin lỗi",
+     "씬 로이"
+    ],
+    [
+     "bận",
+     "bận",
+     "번"
+    ],
+    [
+     "chút xíu",
+     "chút xíu",
+     "쭛 씨우"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Dạ hông sao. Vậy thôi nha chị.",
+   "rd": "야 홍 싸오. 버이 토이 냐 찌.",
+   "ko": "괜찮아요. 그럼 됐어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Khoan! Chị viết mười lần rồi xóa hết đó!",
+   "rd": "코안! 찌 비엣 므어이 런 로이 쏘아 헷 도!",
+   "ko": "잠깐! 나 열 번 썼다가 다 지웠어!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "viết",
+     "viết",
+     "비엣"
+    ],
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "xóa",
+     "xóa",
+     "쏘아"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Đi nha. Chị đang chọn áo rồi nè.",
+   "rd": "디 냐. 찌 당 쫀 아오 로이 네.",
+   "ko": "가자. 나 지금 옷 고르고 있어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chọn",
+     "chọn",
+     "쫀"
+    ],
+    [
+     "áo",
+     "áo",
+     "아오"
+    ]
+   ]
+  }
+ ],
+ "b_gender": "female"
+}

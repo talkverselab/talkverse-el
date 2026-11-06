@@ -1,0 +1,309 @@
+{
+ "id": "r1_chat_s1",
+ "region": "R1",
+ "variant": "south",
+ "place": "chat",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love",
+  "friends"
+ ],
+ "title": "잘못 보낸 사진",
+ "emoji": "📱",
+ "scene": "채팅. 학습자가 친구에게 보내려던 민망한 셀카를 어제 만난 그녀에게 잘못 보낸다. 그녀가 먼저 훅 들어온다",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(여자 주인공)"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "emotion",
+ "flags": [
+  "chat"
+ ],
+ "expressions": [
+  "nha",
+  "mắc cỡ",
+  "hình nền",
+  "thiệt",
+  "giỡn"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_chat_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Ủa, tin nhắn này hông phải gửi cho em!",
+   "rd": "우어, 띤 냑 나이 홍 파이 그이 쪼 엠!",
+   "ko": "어, 이 메시지 너한테 보낸 거 아니야!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Ủa, tin nhắn này hông phải gửi cho anh!",
+   "rd_f": "우어, 띤 냑 나이 홍 파이 그이 쪼 안!",
+   "lemmas": [
+    [
+     "tin nhắn",
+     "tin nhắn",
+     "띤 냑"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "gửi",
+     "gửi",
+     "그이"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Hình gì vậy anh? Anh mặc đồ ngủ hả?",
+   "rd": "힌 이 버이 안? 안 막 도 응우 하?",
+   "ko": "무슨 사진이에요? 잠옷 입은 거예요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Hình gì vậy em? Em mặc đồ ngủ hả?",
+   "rd_f": "힌 이 버이 엠? 엠 막 도 응우 하?",
+   "lemmas": [
+    [
+     "Hình",
+     "hình",
+     "힌"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ],
+    [
+     "mặc",
+     "mặc",
+     "막"
+    ],
+    [
+     "đồ",
+     "đồ",
+     "도"
+    ],
+    [
+     "ngủ",
+     "ngủ",
+     "응우"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Xóa đi em ơi! Mắc cỡ quá trời luôn!",
+   "rd": "쏘아 디 엠 어이! 막 꺼 꽈 쩌이 루온!",
+   "ko": "지워 줘! 너무 창피해!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Xóa đi anh ơi! Mắc cỡ quá trời luôn!",
+   "rd_f": "쏘아 디 안 어이! 막 꺼 꽈 쩌이 루온!",
+   "lemmas": [
+    [
+     "Xóa",
+     "xóa",
+     "쏘아"
+    ],
+    [
+     "Mắc cỡ",
+     "mắc cỡ",
+     "막 꺼"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Hổng xóa đâu. Em lưu làm hình nền rồi nè.",
+   "rd": "홍 쏘아 더우. 엠 르우 람 힌 넨 로이 네.",
+   "ko": "안 지울래요. 배경화면으로 저장했어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Hổng xóa đâu. Anh lưu làm hình nền rồi nè.",
+   "rd_f": "홍 쏘아 더우. 안 르우 람 힌 넨 로이 네.",
+   "lemmas": [
+    [
+     "Hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "xóa",
+     "xóa",
+     "쏘아"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "lưu",
+     "lưu",
+     "르우"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "hình",
+     "hình",
+     "힌"
+    ],
+    [
+     "nền",
+     "nền",
+     "넨"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Lưu chi vậy trời? Hình xấu lắm mà!",
+   "rd": "르우 찌 버이 쩌이? 힌 써우 람 마!",
+   "ko": "왜 저장해? 사진 엄청 못 나왔는데!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Lưu chi",
+     "lưu chi",
+     "르우 찌"
+    ],
+    [
+     "Hình",
+     "hình",
+     "힌"
+    ],
+    [
+     "xấu",
+     "xấu",
+     "써우"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Tại em muốn ngắm anh mỗi ngày nha.",
+   "rd": "따이 엠 무온 응암 안 모이 응아이 냐.",
+   "ko": "매일 보고 싶어서요.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "tl_f": "Tại anh muốn ngắm em mỗi ngày nha.",
+   "rd_f": "따이 안 무온 응암 엠 모이 응아이 냐.",
+   "lemmas": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "ngắm",
+     "ngắm",
+     "응암"
+    ],
+    [
+     "mỗi",
+     "mỗi",
+     "모이"
+    ],
+    [
+     "ngày",
+     "ngày",
+     "응아이"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Hả? Em nói thiệt hay giỡn vậy?",
+   "rd": "하? 엠 노이 티엣 하이 연 버이?",
+   "ko": "어? 진심이야 농담이야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Hả? Anh nói thiệt hay giỡn vậy?",
+   "rd_f": "하? 안 노이 티엣 하이 연 버이?",
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "thiệt",
+     "thiệt",
+     "티엣"
+    ],
+    [
+     "giỡn",
+     "giỡn",
+     "연"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Tối nay gặp đi, rồi em trả lời nha.",
+   "rd": "또이 나이 갑 디, 로이 엠 짜 러이 냐.",
+   "ko": "오늘 밤 만나요, 그럼 대답할게요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Tối nay gặp đi, rồi anh trả lời nha.",
+   "rd_f": "또이 나이 갑 디, 로이 안 짜 러이 냐.",
+   "lemmas": [
+    [
+     "Tối",
+     "tối",
+     "또이"
+    ],
+    [
+     "gặp",
+     "gặp",
+     "갑"
+    ],
+    [
+     "trả lời",
+     "trả lời",
+     "짜 러이"
+    ]
+   ]
+  }
+ ],
+ "b_gender": "female",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "anh(남자 주인공)"
+ },
+ "scene_f": "채팅. 학습자가 친구에게 보내려던 민망한 셀카를 어제 만난 그에게 잘못 보낸다. 그가 먼저 훅 들어온다",
+ "b_gender_f": "male"
+}

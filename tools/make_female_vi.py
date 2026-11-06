@@ -11,8 +11,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OV = json.loads((ROOT / 'data/female/overrides.json').read_text(encoding='utf-8'))
 AS_CHI = {'r1_cafe_s1', 'r1_cafe_s2', 'r1_home_s3', 'r1_moto_s2', 'r1_moto_s3'}  # A 를 anh 으로 부르는 편 → chị
-FRIEND_ONG = {'r1_rooftop_s1', 'r1_rooftop_s3', 'r1_rooftop_s4', 'r1_school_s2'}  # 남부 친구가 A 를 ông → bà
-LOVE = {'r1_cafe_s3', 'r1_cafe_s4', 'r1_park_s1', 'r1_park_s3'}
+FRIEND_ONG = {'r1_rooftop_s1', 'r1_rooftop_s3', 'r1_rooftop_s4', 'r1_school_s2', 'r1_chat_s2'}  # 남부 친구가 A 를 ông → bà
+LOVE = {'r1_cafe_s3', 'r1_cafe_s4', 'r1_park_s1', 'r1_park_s3', 'r1_chat_s1', 'r1_chat_s4'}
 READ = {'anh': '안', 'chị': '찌', 'em': '엠', 'ông': '옹', 'bà': '바'}
 MALE_B = ('chú', 'cán bộ', 'em(카페', 'em(퍼', 'em(호텔', 'em(공항')  # 조연 시트: 점원 em = 10대 후반 남
 P = '"\'“”().,!?…:;'
@@ -54,7 +54,7 @@ def main():
             elif eid in AS_CHI:
                 tl, rd = swap(tl, rd, {'anh': 'chị'}, skip_next=('chủ',))
             elif eid in FRIEND_ONG and var == 'south':
-                tl, rd = swap(tl, rd, {'ông': 'bà'})
+                tl, rd = swap(tl, rd, {'ông': 'bà'}, skip_next=('minh',))
             o = ov.get(str(t['num']), {})
             tl, rd = o.get('tl', tl), o.get('rd', rd)
             if tl != t['tl']:

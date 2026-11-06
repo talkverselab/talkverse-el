@@ -1,0 +1,279 @@
+{
+ "id": "r1_chat_s4",
+ "region": "R1",
+ "variant": "south",
+ "place": "chat",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "매칭 첫 메시지",
+ "emoji": "💘",
+ "scene": "데이팅 앱 매칭 직후. 그녀가 먼저 말을 걸고, 학습자의 서툰 베트남어가 오히려 그녀를 설레게 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(여자 주인공)"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "emotion",
+ "flags": [
+  "chat"
+ ],
+ "expressions": [
+  "hông sao đâu",
+  "nhắn tin",
+  "đầu tiên",
+  "suốt đời"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_chat_s4_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Chào anh! Anh người Hàn thiệt hả?",
+   "rd": "짜오 안! 안 응어이 한 티엣 하?",
+   "ko": "안녕하세요! 진짜 한국 분이에요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Chào em! Em người Hàn thiệt hả?",
+   "rd_f": "짜오 엠! 엠 응어이 한 티엣 하?",
+   "lemmas": [
+    [
+     "Chào",
+     "chào",
+     "짜오"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "Hàn thiệt",
+     "hàn thiệt",
+     "한 티엣"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Đúng rồi, anh là {name}. Tiếng Việt anh dở ghê.",
+   "rd": "둥 로이, 안 라 {name}. 띠엥 비엣 안 여 게.",
+   "ko": "맞아, 나 {name}야. 내 베트남어 진짜 못해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Đúng rồi, em là {name}. Tiếng Việt em dở ghê.",
+   "rd_f": "둥 로이, 엠 라 {name}. 띠엥 비엣 엠 여 게.",
+   "lemmas": [
+    [
+     "Đúng",
+     "đúng",
+     "둥"
+    ],
+    [
+     "Tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "Việt",
+     "việt",
+     "비엣"
+    ],
+    [
+     "dở",
+     "dở",
+     "여"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Hông sao đâu. Anh đang làm gì đó?",
+   "rd": "홍 싸오 더우. 안 당 람 이 도?",
+   "ko": "괜찮아요. 뭐 하고 있어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Hông sao đâu. Em đang làm gì đó?",
+   "rd_f": "홍 싸오 더우. 엠 당 람 이 도?",
+   "lemmas": [
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Anh đang tập nhắn tin với em đó.",
+   "rd": "안 당 떱 냑 띤 버이 엠 도.",
+   "ko": "너랑 메시지 연습 중이야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Em đang tập nhắn tin với anh đó.",
+   "rd_f": "엠 당 떱 냑 띤 버이 안 도.",
+   "lemmas": [
+    [
+     "tập",
+     "tập",
+     "떱"
+    ],
+    [
+     "nhắn tin",
+     "nhắn tin",
+     "냑 띤"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Tập với em hả? Anh tập mấy người rồi?",
+   "rd": "떱 버이 엠 하? 안 떱 머이 응어이 로이?",
+   "ko": "저랑 연습요? 몇 명이랑 연습했어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Tập với anh hả? Em tập mấy người rồi?",
+   "rd_f": "떱 버이 안 하? 엠 떱 머이 응어이 로이?",
+   "lemmas": [
+    [
+     "Tập",
+     "tập",
+     "떱"
+    ],
+    [
+     "tập",
+     "tập",
+     "떱"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Em là người đầu tiên thiệt mà.",
+   "rd": "엠 라 응어이 더우 띠엔 티엣 마.",
+   "ko": "네가 진짜 처음이야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Anh là người đầu tiên thiệt mà.",
+   "rd_f": "안 라 응어이 더우 띠엔 티엣 마.",
+   "lemmas": [
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "đầu tiên",
+     "đầu tiên",
+     "더우 띠엔"
+    ],
+    [
+     "thiệt",
+     "thiệt",
+     "티엣"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Vậy em sửa tiếng Việt cho anh nha… tim em đập ghê.",
+   "rd": "버이 엠 스어 띠엥 비엣 쪼 안 냐… 띰 엠 덥 게.",
+   "ko": "그럼 제가 베트남어 고쳐 줄게요… 심장이 막 뛰어요.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "tl_f": "Vậy anh sửa tiếng Việt cho em nha… tim anh đập ghê.",
+   "rd_f": "버이 안 스어 띠엥 비엣 쪼 엠 냐… 띰 안 덥 게.",
+   "lemmas": [
+    [
+     "sửa",
+     "sửa",
+     "스어"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "Việt",
+     "việt",
+     "비엣"
+    ],
+    [
+     "đập",
+     "đập",
+     "덥"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Sửa suốt đời được hông em?",
+   "rd": "스어 쑤옷 더이 득 홍 엠?",
+   "ko": "평생 고쳐 줄 수 있어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Sửa suốt đời được hông anh?",
+   "rd_f": "스어 쑤옷 더이 득 홍 안?",
+   "lemmas": [
+    [
+     "Sửa",
+     "sửa",
+     "스어"
+    ],
+    [
+     "suốt",
+     "suốt",
+     "쑤옷"
+    ],
+    [
+     "đời",
+     "đời",
+     "더이"
+    ]
+   ]
+  }
+ ],
+ "b_gender": "female",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "anh(남자 주인공)"
+ },
+ "scene_f": "데이팅 앱 매칭 직후. 그가 먼저 말을 걸고, 학습자의 서툰 베트남어가 오히려 그를 설레게 한다",
+ "b_gender_f": "male"
+}

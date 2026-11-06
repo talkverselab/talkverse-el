@@ -1,7 +1,7 @@
 #!/usr/bin/python3
 """Gemini(M4 Chrome, GEMINI_CDP_PORT 기본 9226 — ssh -L 터널)에 프롬프트 파일을 보내고 답을 저장한다.
   /usr/bin/python3 tools/gemini_send.py <프롬프트> <저장>
-건마다 전용 창을 열고 끝나면 닫는다 — 그래서 여러 건을 동시에 돌릴 수 있다(tools/gemini_batch.py).
+건마다 전용 백그라운드 탭을 열고 끝나면 닫는다(새 창은 M4 화면을 가린다) — 그래서 여러 건을 동시에 돌릴 수 있다(tools/gemini_batch.py).
 마지막 줄: OK <저장> | TIMEOUT | NOINPUT | NOSEND | BADMODEL <모델> | REFUSED <답 앞부분>
 모델은 Pro 여야 한다(2026-11-06: 기본 Flash-Lite 는 거절·끊긴 답이 많았다 — 화면 왼쪽 아래 선택기에서 3.1 Pro). 저장 파일 첫 줄에 모델을 남긴다.
 왜 전용 창인가(2026-11-06): 한 탭을 새 채팅으로 돌리면 옛 채팅이 남은 사이에 글을 넣었다가 화면이 바뀌며 글이 사라져, 질문 없이 5분을 기다리는 TIMEOUT 이 났다."""
@@ -66,7 +66,7 @@ def run(c):
     return 'OK ' + dst
 
 
-tid = browser('Target.createTarget', url='https://gemini.google.com/app', newWindow=True)['targetId']
+tid = browser('Target.createTarget', url='https://gemini.google.com/app', background=True)['targetId']
 try:
     r = run(g.CDP({'webSocketDebuggerUrl': f'ws://127.0.0.1:{PORT}/devtools/page/{tid}'}))
 finally:

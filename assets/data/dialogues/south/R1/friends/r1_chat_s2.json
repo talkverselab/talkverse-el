@@ -1,0 +1,318 @@
+{
+ "id": "r1_chat_s2",
+ "region": "R1",
+ "variant": "south",
+ "place": "chat",
+ "draft": true,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "단톡방 사고",
+ "emoji": "💬",
+ "scene": "단체 채팅방. 학습자가 친구 흉을 개인 메시지로 보낸다는 게 단톡방에 올린다. 온 반이 답장한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "bà(학교 친구)"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "chaos",
+ "flags": [
+  "chat"
+ ],
+ "expressions": [
+  "trời đất ơi",
+  "trễ rồi",
+  "tiêu rồi",
+  "gửi lộn"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_chat_s2_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Bà ơi, ông Minh hát dở muốn khóc luôn á.",
+   "rd": "바 어이, 옹 민 핫 여 무온 콕 루온 아.",
+   "ko": "야, 민 노래 듣고 울 뻔했어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hát",
+     "hát",
+     "핫"
+    ],
+    [
+     "dở muốn",
+     "dở muốn",
+     "여 무온"
+    ],
+    [
+     "khóc",
+     "khóc",
+     "콕"
+    ],
+    [
+     "á",
+     "á",
+     "아"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Ủa {name}! Ông gửi lộn vô nhóm lớp rồi!",
+   "rd": "우어 {name}! 옹 그이 롱 보 뇸 럽 로이!",
+   "ko": "어 {name}! 너 그거 반 단톡방에 보냈어!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "tl_f": "Ủa {name}! Bà gửi lộn vô nhóm lớp rồi!",
+   "rd_f": "우어 {name}! 바 그이 롱 보 뇸 럽 로이!",
+   "lemmas": [
+    [
+     "gửi",
+     "gửi",
+     "그이"
+    ],
+    [
+     "lộn",
+     "lộn",
+     "롱"
+    ],
+    [
+     "nhóm",
+     "nhóm",
+     "뇸"
+    ],
+    [
+     "lớp",
+     "lớp",
+     "럽"
+    ]
+   ],
+   "lemmas_f": [
+    [
+     "gửi lộn",
+     "gửi lộn",
+     "그이 롱"
+    ],
+    [
+     "nhóm",
+     "nhóm",
+     "뇸"
+    ],
+    [
+     "lớp",
+     "lớp",
+     "럽"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Trời đất ơi! Xóa giùm tui liền đi bà!",
+   "rd": "쩌이 덧 어이! 쏘아 윰 뚜이 리엔 디 바!",
+   "ko": "세상에! 빨리 지워 줘!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đất",
+     "đất",
+     "덧"
+    ],
+    [
+     "Xóa",
+     "xóa",
+     "쏘아"
+    ],
+    [
+     "giùm",
+     "giùm",
+     "윰"
+    ],
+    [
+     "liền",
+     "liền",
+     "리엔"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Trễ rồi. Minh đọc rồi, đang gõ kìa.",
+   "rd": "쩨 로이. 민 덥 로이, 당 고 끼어.",
+   "ko": "늦었어. 민이 읽고 지금 치고 있어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Trễ",
+     "trễ",
+     "쩨"
+    ],
+    [
+     "đọc",
+     "đọc",
+     "덥"
+    ],
+    [
+     "gõ",
+     "gõ",
+     "고"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ủa, sao cả lớp gửi hình cười quá trời?",
+   "rd": "우어, 싸오 까 럽 그이 힌 끄어이 꽈 쩌이?",
+   "ko": "어, 왜 온 반이 웃는 스티커를 보내?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "lớp",
+     "lớp",
+     "럽"
+    ],
+    [
+     "gửi",
+     "gửi",
+     "그이"
+    ],
+    [
+     "hình",
+     "hình",
+     "힌"
+    ],
+    [
+     "cười",
+     "cười",
+     "끄어이"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Thầy cũng vô nhóm nữa kìa! Ông tiêu rồi!",
+   "rd": "터이 꿍 보 뇸 느어 끼어! 옹 띠에우 로이!",
+   "ko": "선생님도 들어왔어! 너 큰일 났다!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "tl_f": "Thầy cũng vô nhóm nữa kìa! Bà tiêu rồi!",
+   "rd_f": "터이 꿍 보 뇸 느어 끼어! 바 띠에우 로이!",
+   "lemmas": [
+    [
+     "Thầy",
+     "thầy",
+     "터이"
+    ],
+    [
+     "vô nhóm",
+     "vô nhóm",
+     "보 뇸"
+    ],
+    [
+     "tiêu",
+     "tiêu",
+     "띠에우"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Thầy nói gì vậy bà? Tui sợ quá!",
+   "rd": "터이 노이 이 버이 바? 뚜이 써 꽈!",
+   "ko": "선생님이 뭐래? 나 무서워!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thầy",
+     "thầy",
+     "터이"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ],
+    [
+     "sợ",
+     "sợ",
+     "써"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Thầy nói: \"Đúng thiệt, Minh hát dở ghê!\"",
+   "rd": "터이 노이: \"둥 티엣, 민 핫 여 게!\"",
+   "ko": "선생님이 '맞아, 민 노래 진짜 못해!'래.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thầy",
+     "thầy",
+     "터이"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "Đúng",
+     "đúng",
+     "둥"
+    ],
+    [
+     "thiệt",
+     "thiệt",
+     "티엣"
+    ],
+    [
+     "Minh hát",
+     "minh hát",
+     "민 핫"
+    ],
+    [
+     "dở",
+     "dở",
+     "여"
+    ]
+   ]
+  }
+ ],
+ "b_gender": "female"
+}

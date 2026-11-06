@@ -1,10 +1,10 @@
 #!/usr/bin/python3
 """Gemini 검수 여러 건 동시 전송. 목록 파일 한 줄 = <프롬프트>\t<저장>.
-  /usr/bin/python3 tools/gemini_batch.py <목록> [-j 3]   건마다 최대 4번, 줄마다 OK/FAIL 출력. BADMODEL 이면 전부 멈춘다."""
+  /usr/bin/python3 tools/gemini_batch.py <목록> [-j 1]   건마다 최대 4번, 줄마다 OK/FAIL 출력. BADMODEL 이면 전부 멈춘다."""
 import subprocess, sys, threading, time
 from concurrent.futures import ThreadPoolExecutor
 jobs = [l.rstrip('\n').split('\t') for l in open(sys.argv[1], encoding='utf-8') if l.strip()]
-n = int(sys.argv[sys.argv.index('-j') + 1]) if '-j' in sys.argv else 3
+n = int(sys.argv[sys.argv.index('-j') + 1]) if '-j' in sys.argv else 1
 stop = threading.Event()
 
 
