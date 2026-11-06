@@ -264,8 +264,8 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Ít ngọt mà em! Chắc chắn là ngon rồi!",
-   "rd": "잇 응옷 마 엠! 짝 짠 라 응온 로이!",
+   "tl": "Ít ngọt mà em! Đương nhiên là ngon rồi!",
+   "rd": "잇 응옷 마 엠! 드엉 니엔 라 응온 로이!",
    "ko": "덜 달게라고요! 맛있는 건 당연하고요!",
    "note": "mà = ~라니까요(답답한 정정) · đương nhiên = 당연히 — Gemini: Ngon là được rồi 는 무례하게 들릴 수 있어 교체",
    "tags": [
@@ -284,9 +284,9 @@
      "응옷"
     ],
     [
-     "Chắc chắn",
-     "chắc chắn",
-     "짝 짠"
+     "Đương nhiên",
+     "đương nhiên",
+     "드엉 니엔"
     ]
    ]
   }

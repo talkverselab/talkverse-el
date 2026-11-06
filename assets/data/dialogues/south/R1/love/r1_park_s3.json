@@ -75,13 +75,18 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Không sao. Nó dễ thương ghê.",
-   "rd": "콩 싸오. 노 예 트엉 게.",
+   "tl": "Không sao đâu. Nó dễ thương ghê.",
+   "rd": "콩 싸오 더우. 노 예 트엉 게.",
    "ko": "괜찮아요. 엄청 귀엽네요.",
    "note": "nó = 그것·걔",
    "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
     [
      "dễ thương",
      "dễ thương",
@@ -89,7 +94,14 @@
     ]
    ],
    "tl_f": "Dạ, không sao. Nó dễ thương ghê.",
-   "rd_f": "야, 콩 싸오. 노 예 트엉 게."
+   "rd_f": "야, 콩 싸오. 노 예 트엉 게.",
+   "lemmas_f": [
+    [
+     "dễ thương",
+     "dễ thương",
+     "예 트엉"
+    ]
+   ]
   },
   {
    "num": 3,
@@ -185,7 +197,7 @@
    "speaker": "A",
    "tl": "Trời! Nó dẫn cả bầy chó tới chụp chung luôn!",
    "rd": "쩌이! 노 연 까 버이 쪼 떠이 쭙 쭝 루온!",
-   "ko": "헉! 개 떼를 데려와서 같이 찍어요!",
+   "ko": "헉! 개 떼를 데려와서 같이 찍으러 왔어요!",
    "note": "카오스: dẫn = 데려오다 · cả bầy = 무리 전체",
    "tags": [],
    "twist": true,
@@ -220,8 +232,8 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Tấm này toàn chó không à, chỉ có hai người thôi!",
-   "rd": "떰 나이 또안 쪼 콩 아, 찌 꼬 하이 응어이 토이!",
+   "tl": "Tấm này toàn chó không à, chỉ có hai đứa mình thôi!",
+   "rd": "떰 나이 또안 쪼 콩 아, 찌 꼬 하이 드어 민 토이!",
    "ko": "이 사진 온통 개예요, 사람은 둘뿐!",
    "note": "",
    "tags": [],
@@ -248,9 +260,9 @@
      "찌"
     ],
     [
-     "người",
-     "người",
-     "응어이"
+     "đứa",
+     "đứa",
+     "드어"
     ]
    ]
   },

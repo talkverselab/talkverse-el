@@ -27,7 +27,6 @@
   "làm",
   "như vầy",
   "nó",
-  "sẽ",
   "nha"
  ],
  "turns": [
@@ -156,7 +155,7 @@
    "speaker": "A",
    "tl": "Ủa, sao mọi người làm theo con vậy?",
    "rd": "우어, 싸오 모이 응어이 람 테오 꼰 버이?",
-   "ko": "어, 왜 공원 사람들이 다 저를 따라 해요?",
+   "ko": "어, 왜 사람들이 다 저를 따라 해요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -208,8 +207,8 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Trời… vậy mai con sẽ tới sớm nha bà.",
-   "rd": "쩌이… 버이 마이 꼰 쎄 떠이 썸 냐 바.",
+   "tl": "Trời… vậy mai con tới sớm nha bà.",
+   "rd": "쩌이… 버이 마이 꼰 떠이 썸 냐 바.",
    "ko": "아이고… 그럼 내일 일찍 올게요 할머니.",
    "note": "sẽ = ~할 것이다 — 다정한 끝",
    "tags": [],

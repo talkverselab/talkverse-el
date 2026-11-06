@@ -207,8 +207,8 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Trời! Thầy kêu ông lên bảng, cả lớp cười nè!",
-   "rd": "쩌이! 터이 께우 옹 렌 방, 까 럽 끄어이 네!",
+   "tl": "Trời! Thầy kêu ông lên bảng, cả lớp cười kìa!",
+   "rd": "쩌이! 터이 께우 옹 렌 방, 까 럽 끄어이 끼어!",
    "ko": "헐! 선생님이 너 칠판 앞으로 나오래, 반 전체가 웃잖아!",
    "note": "카오스: lên bảng = 칠판 앞에 나가다",
    "tags": [],
@@ -245,14 +245,14 @@
      "끄어이"
     ]
    ],
-   "tl_f": "Trời! Thầy kêu bà lên bảng, cả lớp cười nè!",
-   "rd_f": "쩌이! 터이 께우 바 렌 방, 까 럽 끄어이 네!"
+   "tl_f": "Trời! Thầy kêu bà lên bảng, cả lớp cười kìa!",
+   "rd_f": "쩌이! 터이 께우 바 렌 방, 까 럽 끄어이 끼어!"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Vậy… mình dạy tiếng Hàn cho cả lớp nha!",
-   "rd": "버이… 민 야이 띠엥 한 쪼 까 럽 냐!",
+   "tl": "Vậy… tui dạy tiếng Hàn cho cả lớp nha!",
+   "rd": "버이… 뚜이 야이 띠엥 한 쪼 까 럽 냐!",
    "ko": "그럼… 반 전체에 한국어 가르쳐 줄게!",
    "note": "",
    "tags": [],

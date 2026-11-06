@@ -38,8 +38,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Xin lỗi anh, gọi lễ tân giùm em nha.",
-   "rd_f": "씬 로이 안, 고이 레 떤 윰 엠 냐.",
    "lemmas": [
     [
      "Xin lỗi",
@@ -61,7 +59,9 @@
      "giùm",
      "윰"
     ]
-   ]
+   ],
+   "tl_f": "Xin lỗi anh, gọi lễ tân giùm em nha.",
+   "rd_f": "씬 로이 안, 고이 레 떤 윰 엠 냐."
   },
   {
    "num": 2,
@@ -72,8 +72,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Trời! Sao em đứng ngoài này vậy?",
-   "rd_f": "쩌이! 싸오 엠 등 응오아이 나이 버이?",
    "lemmas": [
     [
      "đứng",
@@ -85,7 +83,9 @@
      "ngoài",
      "응오아이"
     ]
-   ]
+   ],
+   "tl_f": "Trời! Sao em đứng ngoài này vậy?",
+   "rd_f": "쩌이! 싸오 엠 등 응오아이 나이 버이?"
   },
   {
    "num": 3,
@@ -128,8 +128,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Em đợi chút. Anh cho mượn áo nha.",
-   "rd_f": "엠 더이 쭛. 안 쪼 므언 아오 냐.",
    "lemmas": [
     [
      "đợi",
@@ -151,7 +149,9 @@
      "áo",
      "아오"
     ]
-   ]
+   ],
+   "tl_f": "Em đợi chút. Anh cho mượn áo nha.",
+   "rd_f": "엠 더이 쭛. 안 쪼 므언 아오 냐."
   },
   {
    "num": 5,
@@ -162,8 +162,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Cảm ơn anh. Mắc cỡ quá trời.",
-   "rd_f": "깜 언 안. 막 꺼 꽈 쩌이.",
    "lemmas": [
     [
      "Cảm ơn",
@@ -175,7 +173,9 @@
      "mắc cỡ",
      "막 꺼"
     ]
-   ]
+   ],
+   "tl_f": "Cảm ơn anh. Mắc cỡ quá trời.",
+   "rd_f": "깜 언 안. 막 꺼 꽈 쩌이."
   },
   {
    "num": 6,
@@ -186,8 +186,6 @@
    "note": "",
    "tags": [],
    "twist": true,
-   "tl_f": "Hông sao. Em mặc áo này cũng đẹp ghê.",
-   "rd_f": "홍 싸오. 엠 막 아오 나이 꿍 뎁 게.",
    "lemmas": [
     [
      "mặc",
@@ -204,7 +202,9 @@
      "đẹp",
      "뎁"
     ]
-   ]
+   ],
+   "tl_f": "Hông sao. Em mặc áo này cũng đẹp ghê.",
+   "rd_f": "홍 싸오. 엠 막 아오 나이 꿍 뎁 게."
   },
   {
    "num": 7,
@@ -215,8 +215,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Hả? Anh nói thiệt hả?",
-   "rd_f": "하? 안 노이 티엣 하?",
    "lemmas": [
     [
      "nói",
@@ -228,7 +226,9 @@
      "thiệt",
      "티엣"
     ]
-   ]
+   ],
+   "tl_f": "Hả? Anh nói thiệt hả?",
+   "rd_f": "하? 안 노이 티엣 하?"
   },
   {
    "num": 8,
@@ -239,8 +239,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Mai trả áo nha. Phòng anh ở lầu năm.",
-   "rd_f": "마이 짜 아오 냐. 퐁 안 어 러우 남.",
    "lemmas": [
     [
      "trả",
@@ -267,7 +265,9 @@
      "lầu",
      "러우"
     ]
-   ]
+   ],
+   "tl_f": "Mai trả áo nha. Phòng anh ở lầu năm.",
+   "rd_f": "마이 짜 아오 냐. 퐁 안 어 러우 남."
   }
  ],
  "b_gender": "female",

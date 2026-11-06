@@ -33,9 +33,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Bà ơi, cho con hỏi mật khẩu wifi nha.",
-   "rd": "바 어이, 쪼 꼰 호이 멋 커우 와이파이 냐.",
-   "ko": "할머니, 와이파이 비밀번호 좀 여쭤봐도 돼요?",
+   "tl": "Dạ bà ơi, cho con hỏi pass wifi nha.",
+   "rd": "야 바 어이, 쪼 꼰 호이 빠스 와이파이 냐.",
+   "ko": "할머니, 와이파이 비밀번호 좀 알려 주세요.",
    "note": "cho con hỏi = 여쭤봐도 될까요(공손)",
    "tags": [],
    "twist": false,
@@ -44,11 +44,6 @@
      "hỏi",
      "hỏi",
      "호이"
-    ],
-    [
-     "mật khẩu",
-     "mật khẩu",
-     "멋 커우"
     ]
    ]
   },

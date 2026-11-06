@@ -240,8 +240,8 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Ủa không phải chú ơi! Chợ Bến Thành, quay lại nha!",
-   "rd": "우어 콩 파이 쭈 어이! 쩌 벤 탄, 꽈이 라이 냐!",
+   "tl": "Dạ lộn rồi chú ơi! Chợ Bến Thành, quay lại giùm con!",
+   "rd": "야 롱 로이 쭈 어이! 쩌 벤 탄, 꽈이 라이 윰 꼰!",
    "ko": "아니에요 아저씨! 벤탄 시장이요, 돌아가 주세요!",
    "note": "quay đầu = 유턴 · giùm = ~해 주세요(남부) — 외우고 싶은 한 줄",
    "tags": [
@@ -250,9 +250,9 @@
    "twist": false,
    "lemmas": [
     [
-     "phải",
-     "phải",
-     "파이"
+     "Dạ lộn",
+     "dạ lộn",
+     "야 롱"
     ],
     [
      "Chợ",
@@ -263,6 +263,11 @@
      "Bến Thành",
      "bến thành",
      "벤 탄"
+    ],
+    [
+     "giùm",
+     "giùm",
+     "윰"
     ]
    ]
   }

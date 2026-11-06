@@ -34,18 +34,13 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Chị ơi, chị bán thuốc cho em.",
-   "rd": "찌 어이, 찌 반 투옥 쪼 엠.",
+   "tl": "Chị ơi, cho em mua thuốc.",
+   "rd": "찌 어이, 쪼 엠 무어 투옥.",
    "ko": "저기요, 약 좀 주세요.",
    "note": "muốn = 원하다 · thuốc = 약",
    "tags": [],
    "twist": false,
    "lemmas": [
-    [
-     "bán",
-     "bán",
-     "반"
-    ],
     [
      "thuốc",
      "thuốc",

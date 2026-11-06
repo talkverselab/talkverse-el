@@ -24,8 +24,6 @@
  "flags": [],
  "expressions": [
   "má",
-  "trong",
-  "không sao",
   "luôn"
  ],
  "turns": [
@@ -113,8 +111,8 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Không sao! Bà với má con ra dấu.",
-   "rd": "콩 싸오! 바 버이 마 꼰 라 여우.",
+   "tl": "Hông sao! Bà với má con ra dấu.",
+   "rd": "홍 싸오! 바 버이 마 꼰 라 여우.",
    "ko": "괜찮아! 할머니랑 엄마는 손짓으로 하면 돼.",
    "note": "và = ~와/그리고 · bằng tay = 손으로",
    "tags": [],
@@ -162,8 +160,8 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Bà cho má coi đồ ăn trong bếp nè, má khoái ghê!",
-   "rd": "바 쪼 마 꼬이 도 안 쫑 벱 네, 마 코아이 게!",
+   "tl": "Bà cho má con coi đồ ăn nè, má khoái ghê!",
+   "rd": "바 쪼 마 꼰 꼬이 도 안 네, 마 코아이 게!",
    "ko": "엄마한테 부엌 음식 보여 주는 중인데, 엄마가 완전 좋아해!",
    "note": "khoái = 좋아하다(남부 구어) — 카오스 확대",
    "tags": [],
@@ -178,11 +176,6 @@
      "đồ ăn",
      "đồ ăn",
      "도 안"
-    ],
-    [
-     "bếp",
-     "bếp",
-     "벱"
     ],
     [
      "má",

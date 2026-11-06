@@ -39,8 +39,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Dạ chị lấy bọc hông? Em gói luôn nha.",
-   "rd_f": "야 찌 러이 벅 홍? 엠 고이 루온 냐.",
    "lemmas": [
     [
      "lấy",
@@ -57,7 +55,9 @@
      "gói",
      "고이"
     ]
-   ]
+   ],
+   "tl_f": "Dạ chị lấy bọc hông? Em gói luôn nha.",
+   "rd_f": "야 찌 러이 벅 홍? 엠 고이 루온 냐."
   },
   {
    "num": 2,
@@ -85,8 +85,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Chị lấy thêm cái này hông? Mua một tặng một nè.",
-   "rd_f": "찌 러이 템 까이 나이 홍? 무어 못 땅 못 네.",
    "lemmas": [
     [
      "lấy",
@@ -103,7 +101,9 @@
      "tặng",
      "땅"
     ]
-   ]
+   ],
+   "tl_f": "Chị lấy thêm cái này hông? Mua một tặng một nè.",
+   "rd_f": "찌 러이 템 까이 나이 홍? 무어 못 땅 못 네."
   },
   {
    "num": 4,
@@ -168,8 +168,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Ủa em, chị chỉ mua nước thôi mà!",
-   "rd_f": "우어 엠, 찌 찌 무어 느억 토이 마!",
    "lemmas": [
     [
      "chỉ",
@@ -181,7 +179,9 @@
      "nước",
      "느억"
     ]
-   ]
+   ],
+   "tl_f": "Ủa em, chị chỉ mua nước thôi mà!",
+   "rd_f": "우어 엠, 찌 찌 무어 느억 토이 마!"
   },
   {
    "num": 7,
@@ -219,8 +219,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Vậy nãy giờ chị mua cái gì vậy trời?",
-   "rd_f": "버이 나이 여 찌 무어 까이 이 버이 쩌이?",
    "lemmas": [
     [
      "nãy giờ",
@@ -232,7 +230,9 @@
      "gì",
      "이"
     ]
-   ]
+   ],
+   "tl_f": "Vậy nãy giờ chị mua cái gì vậy trời?",
+   "rd_f": "버이 나이 여 찌 무어 까이 이 버이 쩌이?"
   }
  ],
  "b_gender": "female"

@@ -62,8 +62,8 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Ừm… loại nào ngon hơn em?",
-   "rd": "음… 로아이 나오 응온 헌 엠?",
+   "tl": "Ừm… cái nào ngon hơn em?",
+   "rd": "음… 까이 나오 응온 헌 엠?",
    "ko": "음… 어느 쪽이 더 맛있어요?",
    "note": "cái nào = 어느 것",
    "tags": [],
@@ -73,11 +73,6 @@
      "Ừm",
      "ừm",
      "음"
-    ],
-    [
-     "loại",
-     "loại",
-     "로아이"
     ],
     [
      "nào",
@@ -206,8 +201,8 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Ngon mà! Mai cho anh thêm một rổ nha!",
-   "rd": "응온 마! 마이 쪼 안 템 못 로 냐!",
+   "tl": "Ngon mà! Mai cho anh thêm một rổ nữa nha!",
+   "rd": "응온 마! 마이 쪼 안 템 못 로 느어 냐!",
    "ko": "맛있잖아요! 내일은 한 바구니 더 주세요!",
    "note": "rổ = 바구니 — 카오스 한 방",
    "tags": [],
@@ -224,8 +219,8 @@
      "로"
     ]
    ],
-   "tl_f": "Ngon mà! Mai cho chị thêm một rổ nha!",
-   "rd_f": "응온 마! 마이 쪼 찌 템 못 로 냐!"
+   "tl_f": "Ngon mà! Mai cho chị thêm một rổ nữa nha!",
+   "rd_f": "응온 마! 마이 쪼 찌 템 못 로 느어 냐!"
   }
  ],
  "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_cafe_s2_grok_rewrite2.md) 좋은 줄 반영. Gemini 남부 검수 반영(r1_cafe_s2_gemini.md: 점원 ạ·rau của anh·숲 비유 삭제·호칭) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",

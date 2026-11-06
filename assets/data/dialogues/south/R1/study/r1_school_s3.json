@@ -26,7 +26,6 @@
  "expressions": [
   "chúng mình",
   "tụi mình",
-  "khác gì",
   "rủ",
   "rồi"
  ],
@@ -34,8 +33,8 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Bạn ơi, \"chúng mình\" với \"tụi mình\" khác gì?",
-   "rd": "반 어이, \"쭝 민\" 버이 \"뚜이 민\" 칵 이?",
+   "tl": "Bạn ơi, \"chúng mình\" với \"tụi mình\" khác sao?",
+   "rd": "반 어이, \"쭝 민\" 버이 \"뚜이 민\" 칵 싸오?",
    "ko": "저기, '쭝민'이랑 '뚜이민'은 뭐가 달라요?",
    "note": "khác gì = 뭐가 다르다",
    "tags": [],
@@ -50,11 +49,6 @@
      "khác",
      "khác",
      "칵"
-    ],
-    [
-     "gì",
-     "gì",
-     "이"
     ]
    ]
   },
@@ -125,9 +119,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Tụi mình nói \"tụi mình\", nghe thân hơn nhiều.",
-   "rd": "뚜이 민 노이 \"뚜이 민\", 응에 턴 헌 니에우.",
-   "ko": "우리는 '뚜이민'이라고 해요, 훨씬 친근하게 들려요.",
+   "tl": "Trong này nói \"tụi mình\", nghe thân hơn nhiều.",
+   "rd": "쫑 나이 노이 \"뚜이 민\", 응에 턴 헌 니에우.",
+   "ko": "여기선 '뚜이민'이라고 해요, 훨씬 친근하게 들려요.",
    "note": "tụi mình = 우리(남부, 친근)",
    "tags": [],
    "twist": false,

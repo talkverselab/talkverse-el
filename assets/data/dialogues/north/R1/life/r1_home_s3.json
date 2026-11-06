@@ -241,8 +241,8 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Thôi không cần đổi. Hoa hồng đó… anh tự tặng anh!",
-   "rd": "토이 콩 껀 도이. 호아 홍 도… 안 뜨 땅 안!",
+   "tl": "Thôi không cần đổi. Hoa hồng đó… anh tự tặng mình!",
+   "rd": "토이 콩 껀 도이. 호아 홍 도… 안 뜨 땅 민!",
    "ko": "안 바꿔도 돼요. 그 장미는… 제가 저한테 줄게요!",
    "note": "khỏi = ~할 필요 없다(남부) — 심쿵 한 방",
    "tags": [],
@@ -274,8 +274,8 @@
      "땅"
     ]
    ],
-   "tl_f": "Thôi không cần đổi. Hoa hồng đó… chị tự tặng chị!",
-   "rd_f": "토이 콩 껀 도이. 호아 홍 도… 찌 뜨 땅 찌!"
+   "tl_f": "Thôi không cần đổi. Hoa hồng đó… chị tự tặng mình!",
+   "rd_f": "토이 콩 껀 도이. 호아 홍 도… 찌 뜨 땅 민!"
   }
  ],
  "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_home_s3_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
