@@ -27,7 +27,7 @@
   "cái nồi",
   "đổi"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_moto_s9_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_moto_s9_gemini.md)",
  "b_gender": "male",
  "turns": [
   {
@@ -35,7 +35,7 @@
    "speaker": "B",
    "tl": "Dừng lại coi con! Nón bảo hiểm đâu?",
    "rd": "융 라이 꼬이 꼰! 논 바오 히엠 더우?",
-   "ko": "멈춰 봐! 헬멧 어디 있어?",
+   "ko": "총각, 멈춰 봐! 헬멧 어디 있어?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -97,30 +97,40 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Trời ơi! Cái nồi mà con đội lên vậy!",
-   "rd": "쩌이 어이! 까이 노이 마 꼰 도이 렌 버이!",
-   "ko": "세상에! 냄비를 쓰고 있잖아!",
+   "tl": "Trời ơi! Con lấy cái nồi đội lên đầu hả?",
+   "rd": "쩌이 어이! 꼰 러이 까이 노이 도이 렌 더우 하?",
+   "ko": "세상에! 냄비를 머리에 쓴 거야?",
    "note": "",
    "tags": [],
    "twist": true,
    "lemmas": [
     [
-     "Cái nồi",
-     "cái nồi",
-     "까이 노이"
+     "lấy",
+     "lấy",
+     "러이"
     ],
     [
-     "con đội",
-     "con đội",
-     "꼰 도이"
+     "nồi",
+     "nồi",
+     "노이"
+    ],
+    [
+     "đội",
+     "đội",
+     "도이"
+    ],
+    [
+     "đầu",
+     "đầu",
+     "더우"
     ]
    ]
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Dạ? Bà chủ nhà đưa con đội tạm mà!",
-   "rd": "야? 바 쭈 냐 드어 꼰 도이 땀 마!",
+   "tl": "Dạ? Bà chủ nhà đưa cho con đội tạm.",
+   "rd": "야? 바 쭈 냐 드어 쪼 꼰 도이 땀.",
    "ko": "네? 집주인 할머니가 쓰라고 주셨는데요!",
    "note": "",
    "tags": [],
@@ -237,13 +247,18 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Dạ… vậy con trả nồi cho bà nấu canh.",
-   "rd": "야… 버이 꼰 짜 노이 쪼 바 너우 깐.",
-   "ko": "네… 그럼 냄비 돌려드려서 국 끓이시게 할게요.",
+   "tl": "Dạ… để con trả nồi, bà còn nấu canh.",
+   "rd": "야… 데 꼰 짜 노이, 바 꼰 너우 깐.",
+   "ko": "네… 냄비 돌려드릴게요, 국 끓이셔야 하니까요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "để",
+     "để",
+     "데"
+    ],
     [
      "trả",
      "trả",
@@ -253,6 +268,11 @@
      "nồi",
      "nồi",
      "노이"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
     ],
     [
      "nấu",

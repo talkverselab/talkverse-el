@@ -1,0 +1,241 @@
+{
+ "id": "r1_balut_s1",
+ "region": "R1",
+ "variant": "south",
+ "place": "street",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "life",
+  "travel"
+ ],
+ "title": "오리알",
+ "emoji": "🥚",
+ "scene": "길거리. 학습자가 달걀인 줄 알고 곤 오리알을 먹으려다 속을 보고 놀란다",
+ "speakers": {
+  "A": "{name}",
+  "B": "cô(길거리 음식 아주머니)"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [],
+ "review": "2026-11-06 초안, Grok 재작성 대기",
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Ăn hột vịt lộn hông con? Ngon lắm!",
+   "rd": "· · · · · · · ·",
+   "ko": "곤 오리알 먹을래? 맛있어!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ăn",
+     "ăn",
+     "·"
+    ],
+    [
+     "hột",
+     "hột",
+     "·"
+    ],
+    [
+     "vịt",
+     "vịt",
+     "·"
+    ],
+    [
+     "lộn",
+     "lộn",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Dạ cái gì vậy cô? Trứng hả cô?",
+   "rd": "· · · · · · · ·",
+   "ko": "그게 뭐예요? 달걀이요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "gì",
+     "gì",
+     "·"
+    ],
+    [
+     "Trứng",
+     "trứng",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Trứng vịt đó con. Bổ lắm!",
+   "rd": "· · · · · ·",
+   "ko": "오리알이야. 몸에 아주 좋아!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Trứng",
+     "trứng",
+     "·"
+    ],
+    [
+     "vịt",
+     "vịt",
+     "·"
+    ],
+    [
+     "Bổ",
+     "bổ",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Dạ con thử một hột nha.",
+   "rd": "· · · · · ·",
+   "ko": "하나 먹어 볼게요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thử",
+     "thử",
+     "·"
+    ],
+    [
+     "hột",
+     "hột",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Đập nhẹ thôi, húp nước trước nha.",
+   "rd": "· · · · · · ·",
+   "ko": "살살 깨서 국물부터 마셔.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đập",
+     "đập",
+     "·"
+    ],
+    [
+     "nhẹ",
+     "nhẹ",
+     "·"
+    ],
+    [
+     "húp",
+     "húp",
+     "·"
+    ],
+    [
+     "nước",
+     "nước",
+     "·"
+    ],
+    [
+     "trước",
+     "trước",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Ủa cô… sao trong trứng có con vịt?",
+   "rd": "· · · · · · · ·",
+   "ko": "어… 왜 알 속에 오리가 있어요?",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "trứng",
+     "trứng",
+     "·"
+    ],
+    [
+     "vịt",
+     "vịt",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Thì hột vịt lộn mà con! Ăn đi!",
+   "rd": "· · · · · · · ·",
+   "ko": "곤 오리알이잖아! 먹어!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hột",
+     "hột",
+     "·"
+    ],
+    [
+     "vịt lộn",
+     "vịt lộn",
+     "· ·"
+    ],
+    [
+     "Ăn",
+     "ăn",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Dạ… cho con nói chuyện với nó trước.",
+   "rd": "· · · · · · · ·",
+   "ko": "네… 얘랑 먼저 얘기 좀 할게요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói chuyện",
+     "nói chuyện",
+     "· ·"
+    ],
+    [
+     "trước",
+     "trước",
+     "·"
+    ]
+   ]
+  }
+ ]
+}

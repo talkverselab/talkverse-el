@@ -27,7 +27,7 @@
   "hèn chi",
   "bắt được"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_park_s5_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_park_s5_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
@@ -35,12 +35,10 @@
    "speaker": "B",
    "tl": "Anh chậm dữ vậy! Mới một vòng nè.",
    "rd": "안 쩜 여 버이! 머이 못 봉 네.",
-   "ko": "너무 느려요! 이제 한 바퀴인데요.",
+   "ko": "너무 느려요! 겨우 한 바퀴인데요.",
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Em chậm dữ vậy! Mới một vòng nè.",
-   "rd_f": "엠 쩜 여 버이! 머이 못 봉 네.",
    "lemmas": [
     [
      "chậm",
@@ -62,7 +60,9 @@
      "vòng",
      "봉"
     ]
-   ]
+   ],
+   "tl_f": "Em chậm dữ vậy! Mới một vòng nè.",
+   "rd_f": "엠 쩜 여 버이! 머이 못 봉 네."
   },
   {
    "num": 2,
@@ -73,8 +73,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Anh nhanh ghê. Em thở hông nổi.",
-   "rd_f": "안 냔 게. 엠 터 홍 노이.",
    "lemmas": [
     [
      "thở",
@@ -86,7 +84,9 @@
      "nổi",
      "노이"
     ]
-   ]
+   ],
+   "tl_f": "Anh nhanh ghê. Em thở hông nổi.",
+   "rd_f": "안 냔 게. 엠 터 홍 노이."
   },
   {
    "num": 3,
@@ -97,8 +97,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Hồi đó anh chạy thi cho trường đó.",
-   "rd_f": "호이 도 안 짜이 티 쪼 쯔엉 도.",
    "lemmas": [
     [
      "Hồi",
@@ -115,7 +113,9 @@
      "trường",
      "쯔엉"
     ]
-   ]
+   ],
+   "tl_f": "Hồi đó anh chạy thi cho trường đó.",
+   "rd_f": "호이 도 안 짜이 티 쪼 쯔엉 도."
   },
   {
    "num": 4,
@@ -126,8 +126,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Hèn chi. Đợi em với!",
-   "rd_f": "핸 찌. 더이 엠 버이!",
    "lemmas": [
     [
      "Hèn chi",
@@ -139,19 +137,19 @@
      "đợi",
      "더이"
     ]
-   ]
+   ],
+   "tl_f": "Hèn chi. Đợi em với!",
+   "rd_f": "핸 찌. 더이 엠 버이!"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Hông đợi! Bắt được em thì em mời cà phê.",
-   "rd": "홍 더이! 밧 득 엠 티 엠 머이 까 페.",
+   "tl": "Hông đợi! Bắt được em thì em bao cà phê.",
+   "rd": "홍 더이! 밧 득 엠 티 엠 바오 까 페.",
    "ko": "안 기다려요! 잡으면 커피 살게요.",
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Hông đợi! Bắt được anh thì anh mời cà phê.",
-   "rd_f": "홍 더이! 밧 득 안 티 안 머이 까 페.",
    "lemmas": [
     [
      "đợi",
@@ -164,16 +162,13 @@
      "밧"
     ],
     [
-     "mời",
-     "mời",
-     "머이"
-    ],
-    [
      "cà phê",
      "cà phê",
      "까 페"
     ]
-   ]
+   ],
+   "tl_f": "Hông đợi! Bắt được anh thì anh bao cà phê.",
+   "rd_f": "홍 더이! 밧 득 안 티 안 바오 까 페."
   },
   {
    "num": 6,
@@ -184,8 +179,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Thiệt hả? Vậy em chạy nè!",
-   "rd_f": "티엣 하? 버이 엠 짜이 네!",
    "lemmas": [
     [
      "Thiệt",
@@ -197,7 +190,9 @@
      "chạy",
      "짜이"
     ]
-   ]
+   ],
+   "tl_f": "Thiệt hả? Vậy em chạy nè!",
+   "rd_f": "티엣 하? 버이 엠 짜이 네!"
   },
   {
    "num": 7,
@@ -208,8 +203,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Ủa, sao giờ em nhanh dữ vậy?",
-   "rd_f": "우어, 싸오 여 엠 냔 여 버이?",
    "lemmas": [
     [
      "giờ",
@@ -221,19 +214,19 @@
      "dữ",
      "여"
     ]
-   ]
+   ],
+   "tl_f": "Ủa, sao giờ em nhanh dữ vậy?",
+   "rd_f": "우어, 싸오 여 엠 냔 여 버이?"
   },
   {
    "num": 8,
    "speaker": "A",
    "tl": "Tại cà phê… với có em nữa.",
    "rd": "따이 까 페… 버이 꼬 엠 느어.",
-   "ko": "커피 때문에요… 그쪽도 있고요.",
+   "ko": "커피 때문에요… 당신도 있고요.",
    "note": "",
    "tags": [],
    "twist": true,
-   "tl_f": "Tại cà phê… với có anh nữa.",
-   "rd_f": "따이 까 페… 버이 꼬 안 느어.",
    "lemmas": [
     [
      "Tại",
@@ -245,7 +238,9 @@
      "cà phê",
      "까 페"
     ]
-   ]
+   ],
+   "tl_f": "Tại cà phê… với có anh nữa.",
+   "rd_f": "따이 까 페… 버이 꼬 안 느어."
   }
  ],
  "speakers_f": {

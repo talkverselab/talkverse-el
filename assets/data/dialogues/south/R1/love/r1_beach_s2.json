@@ -1,0 +1,265 @@
+{
+ "id": "r1_beach_s2",
+ "region": "R1",
+ "variant": "south",
+ "place": "beach",
+ "draft": true,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love",
+  "travel"
+ ],
+ "title": "선크림",
+ "emoji": "🏖️",
+ "scene": "바다. 선크림을 거절한 학습자가 등이 다 타서 결국 그녀 말을 듣는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(여자 주인공)"
+ },
+ "register": "polite",
+ "twist": 5,
+ "twist_type": "emotion",
+ "flags": [],
+ "expressions": [],
+ "review": "2026-11-06 초안, Grok 재작성 대기",
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Anh bôi kem chống nắng chưa?",
+   "rd": "· · · · · ·",
+   "ko": "선크림 발랐어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bôi",
+     "bôi",
+     "·"
+    ],
+    [
+     "chống",
+     "chống",
+     "·"
+    ],
+    [
+     "nắng",
+     "nắng",
+     "·"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "·"
+    ]
+   ],
+   "tl_f": "Em bôi kem chống nắng chưa?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Chưa, anh hông sợ nắng đâu.",
+   "rd": "· · · · · ·",
+   "ko": "아니요, 나 햇볕 안 무서워요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chưa",
+     "chưa",
+     "·"
+    ],
+    [
+     "sợ",
+     "sợ",
+     "·"
+    ],
+    [
+     "nắng",
+     "nắng",
+     "·"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "·"
+    ]
+   ],
+   "tl_f": "Chưa, em hông sợ nắng đâu."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Nắng lắm đó. Để em bôi cho.",
+   "rd": "· · · · · · ·",
+   "ko": "햇볕 세요. 발라 줄게요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Nắng",
+     "nắng",
+     "·"
+    ],
+    [
+     "Để",
+     "để",
+     "·"
+    ],
+    [
+     "bôi",
+     "bôi",
+     "·"
+    ]
+   ],
+   "tl_f": "Nắng lắm đó. Để anh bôi cho."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Thôi khỏi, da anh dày lắm.",
+   "rd": "· · · · · ·",
+   "ko": "됐어요, 나 피부 두꺼워요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "khỏi",
+     "khỏi",
+     "·"
+    ],
+    [
+     "dày",
+     "dày",
+     "·"
+    ]
+   ],
+   "tl_f": "Thôi khỏi, da em dày lắm."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Ủa, sao lưng anh đỏ vậy?",
+   "rd": "· · · · · ·",
+   "ko": "어, 왜 등이 빨개요?",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "lưng",
+     "lưng",
+     "·"
+    ],
+    [
+     "đỏ",
+     "đỏ",
+     "·"
+    ]
+   ],
+   "tl_f": "Ủa, sao lưng em đỏ vậy?"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Á! Đừng đụng! Rát quá em ơi!",
+   "rd": "· · · · · · ·",
+   "ko": "악! 건드리지 마요! 너무 따가워요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Á",
+     "á",
+     "·"
+    ],
+    [
+     "Đừng",
+     "đừng",
+     "·"
+    ],
+    [
+     "đụng",
+     "đụng",
+     "·"
+    ],
+    [
+     "Rát",
+     "rát",
+     "·"
+    ]
+   ],
+   "tl_f": "Á! Đừng đụng! Rát quá anh ơi!"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Em nói rồi mà. Nằm xuống em bôi nha.",
+   "rd": "· · · · · · · · ·",
+   "ko": "말했잖아요. 누워요, 발라 줄게요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "·"
+    ],
+    [
+     "Nằm",
+     "nằm",
+     "·"
+    ],
+    [
+     "bôi",
+     "bôi",
+     "·"
+    ]
+   ],
+   "tl_f": "Anh nói rồi mà. Nằm xuống anh bôi nha."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Ừ… từ nay em nói gì anh cũng nghe.",
+   "rd": "· · · · · · · · ·",
+   "ko": "네… 이제 무슨 말이든 들을게요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "từ",
+     "từ",
+     "·"
+    ],
+    [
+     "nói",
+     "nói",
+     "·"
+    ],
+    [
+     "gì",
+     "gì",
+     "·"
+    ]
+   ],
+   "tl_f": "Ừ… từ nay anh nói gì em cũng nghe."
+  }
+ ],
+ "speakers_f": {
+  "A": "{name}",
+  "B": "anh(남자 주인공)"
+ },
+ "scene_f": "바다. 선크림을 거절한 학습자가 등이 다 타서 결국 그 말을 듣는다",
+ "b_gender_f": "male"
+}

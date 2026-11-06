@@ -24,10 +24,10 @@
  "expressions": [
   "gói",
   "đỡ nhớ",
-  "quay lại",
-  "thăm"
+  "về thăm",
+  "mật khẩu"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_home_s8_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_home_s8_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
@@ -121,8 +121,8 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Trời ơi nhiều ghê! Vali con đầy rồi bà.",
-   "rd": "쩌이 어이 니에우 게! 발리 꼰 더이 로이 바.",
+   "tl": "Dạ trời ơi nhiều ghê! Vali con đầy rồi bà.",
+   "rd": "야 쩌이 어이 니에우 게! 발리 꼰 더이 로이 바.",
    "ko": "세상에, 너무 많아요! 캐리어가 꽉 찼어요.",
    "note": "",
    "tags": [],
@@ -145,7 +145,7 @@
    "speaker": "B",
    "tl": "Đem theo đi, ăn cho đỡ nhớ bà.",
    "rd": "댐 테오 디, 안 쪼 더 녀 바.",
-   "ko": "가져가, 먹으면서 할머니 생각해.",
+   "ko": "가져가, 할머니 보고 싶을 때 먹어.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -175,8 +175,8 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Dạ… con sẽ quay lại thăm bà.",
-   "rd": "야… 꼰 쌔 꽈이 라이 탐 바.",
+   "tl": "Dạ… con sẽ về thăm bà.",
+   "rd": "야… 꼰 쌔 베 탐 바.",
    "ko": "네… 다시 뵈러 올게요.",
    "note": "",
    "tags": [],
@@ -192,22 +192,27 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Ừ, bà để wifi cho con hoài nha.",
-   "rd": "으, 바 데 와이파이 쪼 꼰 호아이 냐.",
-   "ko": "그래, 와이파이는 계속 켜 둘게.",
+   "tl": "Ừ, bà hông đổi mật khẩu wifi đâu nha.",
+   "rd": "으, 바 홍 도이 멋 커우 와이파이 더우 냐.",
+   "ko": "그래, 와이파이 비밀번호 안 바꿀게.",
    "note": "",
    "tags": [],
    "twist": true,
    "lemmas": [
     [
-     "để",
-     "để",
-     "데"
+     "đổi",
+     "đổi",
+     "도이"
     ],
     [
-     "hoài",
-     "hoài",
-     "호아이"
+     "mật khẩu",
+     "mật khẩu",
+     "멋 커우"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
     ]
    ]
   }

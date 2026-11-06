@@ -1,0 +1,265 @@
+{
+ "id": "r1_airport_s2",
+ "region": "R1",
+ "variant": "south",
+ "place": "airport",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "무게 초과",
+ "emoji": "🧳",
+ "scene": "공항 체크인. 할머니가 싸 준 음식 때문에 짐이 무거워 학습자가 옷을 겹겹이 입고 음식을 먹어 치운다",
+ "speakers": {
+  "A": "{name}",
+  "B": "chị(공항 체크인 직원)"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [],
+ "review": "2026-11-06 초안, Grok 재작성 대기",
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Vali của em nặng hơn năm ký nha.",
+   "rd": "· · · · · · · ·",
+   "ko": "캐리어가 5킬로 초과예요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nặng",
+     "nặng",
+     "·"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "·"
+    ],
+    [
+     "ký",
+     "ký",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Dạ? Toàn đồ ăn bà cho mà chị.",
+   "rd": "· · · · · · · ·",
+   "ko": "네? 할머니가 주신 음식뿐인데요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Toàn",
+     "toàn",
+     "·"
+    ],
+    [
+     "đồ ăn",
+     "đồ ăn",
+     "· ·"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Em trả thêm tiền hoặc bỏ bớt ra đi.",
+   "rd": "· · · · · · · · ·",
+   "ko": "돈을 더 내거나 좀 빼세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "trả",
+     "trả",
+     "·"
+    ],
+    [
+     "thêm",
+     "thêm",
+     "·"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "·"
+    ],
+    [
+     "hoặc",
+     "hoặc",
+     "·"
+    ],
+    [
+     "bỏ",
+     "bỏ",
+     "·"
+    ],
+    [
+     "bớt",
+     "bớt",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Dạ để em mặc thêm áo vô.",
+   "rd": "· · · · · · ·",
+   "ko": "옷을 더 껴입을게요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "để",
+     "để",
+     "·"
+    ],
+    [
+     "mặc",
+     "mặc",
+     "·"
+    ],
+    [
+     "thêm",
+     "thêm",
+     "·"
+    ],
+    [
+     "áo",
+     "áo",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Ủa, em mặc mấy cái áo rồi?",
+   "rd": "· · · · · · ·",
+   "ko": "어, 몇 벌째예요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mặc",
+     "mặc",
+     "·"
+    ],
+    [
+     "áo",
+     "áo",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Dạ năm cái… với hai cái quần.",
+   "rd": "· · · · · · ·",
+   "ko": "다섯 벌요… 바지도 두 벌요.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "quần",
+     "quần",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Đừng xỉu nha. Giờ còn dư một ký.",
+   "rd": "· · · · · · · ·",
+   "ko": "쓰러지지 마요. 아직 1킬로 남았어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đừng",
+     "đừng",
+     "·"
+    ],
+    [
+     "xỉu",
+     "xỉu",
+     "·"
+    ],
+    [
+     "Giờ",
+     "giờ",
+     "·"
+    ],
+    [
+     "còn",
+     "còn",
+     "·"
+    ],
+    [
+     "dư",
+     "dư",
+     "·"
+    ],
+    [
+     "ký",
+     "ký",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Dạ em ăn liền một ký bánh đây!",
+   "rd": "· · · · · · · ·",
+   "ko": "빵 1킬로 지금 먹을게요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ăn liền",
+     "ăn liền",
+     "· ·"
+    ],
+    [
+     "ký",
+     "ký",
+     "·"
+    ],
+    [
+     "bánh",
+     "bánh",
+     "·"
+    ],
+    [
+     "đây",
+     "đây",
+     "·"
+    ]
+   ]
+  }
+ ]
+}

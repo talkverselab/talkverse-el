@@ -1,0 +1,230 @@
+{
+ "id": "r1_chat_s18",
+ "region": "R1",
+ "variant": "south",
+ "place": "chat",
+ "draft": true,
+ "purpose": [
+  "study"
+ ],
+ "domain": [
+  "study"
+ ],
+ "title": "약해요",
+ "emoji": "💬",
+ "scene": "채팅. 학습자가 yếu(몸이 약하다)를 yêu(사랑하다)로 잘못 써서 선생님께 사랑 고백을 보낸다",
+ "speakers": {
+  "A": "{name}",
+  "B": "cô(베트남어 선생님)"
+ },
+ "register": "polite",
+ "twist": 3,
+ "twist_type": "slip",
+ "flags": [],
+ "expressions": [],
+ "review": "2026-11-06 초안, Grok 재작성 대기",
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Dạ cô ơi, hôm nay em yêu quá.",
+   "rd": "· · · · · · · ·",
+   "ko": "선생님, 오늘 너무 사랑해요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hôm nay",
+     "hôm nay",
+     "· ·"
+    ],
+    [
+     "yêu",
+     "yêu",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Ủa, em yêu ai vậy?",
+   "rd": "· · · · ·",
+   "ko": "어, 누구를 사랑해요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "yêu",
+     "yêu",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ em yêu cô, nên em nghỉ học nha.",
+   "rd": "· · · · · · · · ·",
+   "ko": "선생님을 사랑해서 수업 쉴게요.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "yêu",
+     "yêu",
+     "·"
+    ],
+    [
+     "nên",
+     "nên",
+     "·"
+    ],
+    [
+     "nghỉ",
+     "nghỉ",
+     "·"
+    ],
+    [
+     "học",
+     "học",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Trời đất! Em nói gì vậy em?",
+   "rd": "· · · · · · ·",
+   "ko": "세상에! 무슨 말이에요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đất",
+     "đất",
+     "·"
+    ],
+    [
+     "nói",
+     "nói",
+     "·"
+    ],
+    [
+     "gì",
+     "gì",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Dạ em bị sốt, em yêu lắm cô.",
+   "rd": "· · · · · · · ·",
+   "ko": "열이 나요, 많이 사랑해요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bị",
+     "bị",
+     "·"
+    ],
+    [
+     "sốt",
+     "sốt",
+     "·"
+    ],
+    [
+     "yêu",
+     "yêu",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "À, em \"yếu\" hả? Dấu sắc mà em!",
+   "rd": "· · · · · · · ·",
+   "ko": "아, 약하다고요? 성조 올려야죠!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "yếu",
+     "yếu",
+     "·"
+    ],
+    [
+     "Dấu sắc",
+     "dấu sắc",
+     "· ·"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Dạ đúng rồi! Em yếu, hông yêu!",
+   "rd": "· · · · · · ·",
+   "ko": "맞아요! 약해요, 사랑 아니고요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đúng",
+     "đúng",
+     "·"
+    ],
+    [
+     "yếu",
+     "yếu",
+     "·"
+    ],
+    [
+     "yêu",
+     "yêu",
+     "·"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Vậy nghỉ đi. Mà đừng yêu cô nha.",
+   "rd": "· · · · · · · ·",
+   "ko": "그럼 쉬어요. 근데 저 사랑하지 마요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nghỉ",
+     "nghỉ",
+     "·"
+    ],
+    [
+     "đừng",
+     "đừng",
+     "·"
+    ],
+    [
+     "yêu",
+     "yêu",
+     "·"
+    ]
+   ]
+  }
+ ]
+}

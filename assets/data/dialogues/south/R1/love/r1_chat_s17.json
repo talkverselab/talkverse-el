@@ -25,9 +25,9 @@
   "trăng tròn",
   "ban công",
   "coi chung",
-  "lén"
+  "mở hình"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_chat_s17_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_chat_s17_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
@@ -39,8 +39,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Em ngủ chưa? Ngước lên trời coi nha.",
-   "rd_f": "엠 응우 쯔어? 응으억 렌 쩌이 꼬이 냐.",
    "lemmas": [
     [
      "ngủ",
@@ -57,7 +55,9 @@
      "ngước",
      "응으억"
     ]
-   ]
+   ],
+   "tl_f": "Em ngủ chưa? Ngước lên trời coi nha.",
+   "rd_f": "엠 응우 쯔어? 응으억 렌 쩌이 꼬이 냐."
   },
   {
    "num": 2,
@@ -68,8 +68,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Ủa, trên trời có gì vậy anh?",
-   "rd_f": "우어, 쩬 쩌이 꼬 이 버이 안?",
    "lemmas": [
     [
      "trên",
@@ -81,7 +79,9 @@
      "gì",
      "이"
     ]
-   ]
+   ],
+   "tl_f": "Ủa, trên trời có gì vậy anh?",
+   "rd_f": "우어, 쩬 쩌이 꼬 이 버이 안?"
   },
   {
    "num": 3,
@@ -92,8 +92,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Trăng tròn lắm. Anh ngồi ban công coi nè.",
-   "rd_f": "짱 쫀 람. 안 응오이 반 꽁 꼬이 네.",
    "lemmas": [
     [
      "Trăng",
@@ -115,7 +113,9 @@
      "ban công",
      "반 꽁"
     ]
-   ]
+   ],
+   "tl_f": "Trăng tròn lắm. Anh ngồi ban công coi nè.",
+   "rd_f": "짱 쫀 람. 안 응오이 반 꽁 꼬이 네."
   },
   {
    "num": 4,
@@ -126,8 +126,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Em thấy rồi. Đẹp ghê luôn.",
-   "rd_f": "엠 터이 로이. 뎁 게 루온.",
    "lemmas": [
     [
      "thấy",
@@ -139,22 +137,24 @@
      "đẹp",
      "뎁"
     ]
-   ]
+   ],
+   "tl_f": "Em thấy rồi. Đẹp ghê luôn.",
+   "rd_f": "엠 터이 로이. 뎁 게 루온."
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Vậy là tụi mình coi chung một cái trăng.",
-   "rd": "버이 라 뚜이 민 꼬이 쭝 못 까이 짱.",
+   "tl": "Vậy là tụi mình coi chung một vầng trăng.",
+   "rd": "버이 라 뚜이 민 꼬이 쭝 못 벙 짱.",
    "ko": "그럼 우리 같은 달을 보는 거네요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "trăng",
-     "trăng",
-     "짱"
+     "vầng trăng",
+     "vầng trăng",
+     "벙 짱"
     ]
    ]
   },
@@ -167,8 +167,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Thiệt ra bên Hàn Quốc đang mưa anh ơi.",
-   "rd_f": "티엣 라 벤 한 꾸옥 당 므어 안 어이.",
    "lemmas": [
     [
      "Thiệt",
@@ -190,7 +188,9 @@
      "mưa",
      "므어"
     ]
-   ]
+   ],
+   "tl_f": "Thiệt ra bên Hàn Quốc đang mưa anh ơi.",
+   "rd_f": "티엣 라 벤 한 꾸옥 당 므어 안 어이."
   },
   {
    "num": 7,
@@ -201,8 +201,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Ủa, vậy hồi nãy em thấy gì?",
-   "rd_f": "우어, 버이 호이 나이 엠 터이 이?",
    "lemmas": [
     [
      "hồi",
@@ -224,25 +222,20 @@
      "gì",
      "이"
     ]
-   ]
+   ],
+   "tl_f": "Ủa, vậy hồi nãy em thấy gì?",
+   "rd_f": "우어, 버이 호이 나이 엠 터이 이?"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Anh lén mở hình em ra coi thôi.",
-   "rd": "안 렌 머 힌 엠 라 꼬이 토이.",
-   "ko": "몰래 그쪽 사진을 봤어요.",
+   "tl": "Anh mở hình em ra coi thôi.",
+   "rd": "안 머 힌 엠 라 꼬이 토이.",
+   "ko": "당신 사진을 열어 봤어요.",
    "note": "",
    "tags": [],
    "twist": true,
-   "tl_f": "Em lén mở hình anh ra coi thôi.",
-   "rd_f": "엠 렌 머 힌 안 라 꼬이 토이.",
    "lemmas": [
-    [
-     "lén",
-     "lén",
-     "렌"
-    ],
     [
      "mở",
      "mở",
@@ -253,7 +246,9 @@
      "hình",
      "힌"
     ]
-   ]
+   ],
+   "tl_f": "Em mở hình anh ra coi thôi.",
+   "rd_f": "엠 머 힌 안 라 꼬이 토이."
   }
  ],
  "speakers_f": {

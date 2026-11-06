@@ -29,7 +29,7 @@
   "đọc thử",
   "dạy"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_bookstore_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_bookstore_s1_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
@@ -41,8 +41,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Anh ơi, có sách học tiếng Việt hông?",
-   "rd_f": "안 어이, 꼬 싹 혹 띠엥 비엣 홍?",
    "lemmas": [
     [
      "sách học",
@@ -59,19 +57,19 @@
      "việt",
      "비엣"
     ]
-   ]
+   ],
+   "tl_f": "Anh ơi, có sách học tiếng Việt hông?",
+   "rd_f": "안 어이, 꼬 싹 혹 띠엥 비엣 홍?"
   },
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Dạ có anh. Anh học bao lâu rồi?",
-   "rd": "야 꼬 안. 안 혹 바오 러우 로이?",
+   "tl": "Dạ có. Anh học bao lâu rồi?",
+   "rd": "야 꼬. 안 혹 바오 러우 로이?",
    "ko": "네. 얼마나 배웠어요?",
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Có em. Em học bao lâu rồi?",
-   "rd_f": "꼬 엠. 엠 혹 바오 러우 로이?",
    "lemmas": [
     [
      "học",
@@ -83,19 +81,19 @@
      "bao lâu",
      "바오 러우"
     ]
-   ]
+   ],
+   "tl_f": "Có em. Em học bao lâu rồi?",
+   "rd_f": "꼬 엠. 엠 혹 바오 러우 로이?"
   },
   {
    "num": 3,
    "speaker": "A",
    "tl": "Ba tháng thôi. Anh đọc được sách rồi đó.",
    "rd": "바 탕 토이. 안 덥 득 싹 로이 도.",
-   "ko": "석 달요. 이제 책도 읽어요.",
+   "ko": "석 달요. 이제 책도 읽을 줄 안다니까요.",
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Ba tháng thôi. Em đọc được sách rồi đó.",
-   "rd_f": "바 탕 토이. 엠 덥 득 싹 로이 도.",
    "lemmas": [
     [
      "tháng",
@@ -112,7 +110,9 @@
      "sách",
      "싹"
     ]
-   ]
+   ],
+   "tl_f": "Ba tháng thôi. Em đọc được sách rồi đó.",
+   "rd_f": "바 탕 토이. 엠 덥 득 싹 로이 도."
   },
   {
    "num": 4,
@@ -123,8 +123,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Vậy em đọc thử cuốn này nha.",
-   "rd_f": "버이 엠 덥 트 꾸온 나이 냐.",
    "lemmas": [
     [
      "đọc",
@@ -141,7 +139,9 @@
      "cuốn",
      "꾸온"
     ]
-   ]
+   ],
+   "tl_f": "Vậy em đọc thử cuốn này nha.",
+   "rd_f": "버이 엠 덥 트 꾸온 나이 냐."
   },
   {
    "num": 5,
@@ -152,8 +152,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "\"Con mèo… đi… ăn\"… Ủa, sách gì vậy anh?",
-   "rd_f": "\"꼰 매오… 디… 안\"… 우어, 싹 이 버이 안?",
    "lemmas": [
     [
      "mèo",
@@ -175,7 +173,9 @@
      "gì",
      "이"
     ]
-   ]
+   ],
+   "tl_f": "\"Con mèo… đi… ăn\"… Ủa, sách gì vậy anh?",
+   "rd_f": "\"꼰 매오… 디… 안\"… 우어, 싹 이 버이 안?"
   },
   {
    "num": 6,
@@ -186,8 +186,6 @@
    "note": "",
    "tags": [],
    "twist": true,
-   "tl_f": "Sách cho bé ba tuổi đó em.",
-   "rd_f": "싹 쪼 배 바 뚜오이 도 엠.",
    "lemmas": [
     [
      "sách",
@@ -221,24 +219,29 @@
      "tuổi",
      "뚜오이"
     ]
-   ]
+   ],
+   "tl_f": "Sách cho bé ba tuổi đó em.",
+   "rd_f": "싹 쪼 배 바 뚜오이 도 엠."
   },
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Trời ơi! Mà anh đọc chậm hơn bé nữa!",
-   "rd": "쩌이 어이! 마 안 덥 쩜 헌 배 느어!",
-   "ko": "세상에! 근데 아이보다 더 느려요!",
+   "tl": "Trời ơi! Anh đọc còn chậm hơn bé nữa!",
+   "rd": "쩌이 어이! 안 덥 꼰 쩜 헌 배 느어!",
+   "ko": "세상에! 아이보다 더 느려요!",
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Trời ơi! Mà em đọc chậm hơn bé nữa!",
-   "rd_f": "쩌이 어이! 마 엠 덥 쩜 헌 배 느어!",
    "lemmas": [
     [
      "đọc",
      "đọc",
      "덥"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
     ],
     [
      "chậm",
@@ -255,7 +258,9 @@
      "bé",
      "배"
     ]
-   ]
+   ],
+   "tl_f": "Trời ơi! Em đọc còn chậm hơn bé nữa!",
+   "rd_f": "쩌이 어이! 엠 덥 꼰 쩜 헌 배 느어!"
   },
   {
    "num": 8,
@@ -266,8 +271,6 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "tl_f": "Mua đi em, anh dạy đọc cho.",
-   "rd_f": "무어 디 엠, 안 야이 덥 쪼.",
    "lemmas": [
     [
      "dạy",
@@ -279,7 +282,9 @@
      "đọc",
      "덥"
     ]
-   ]
+   ],
+   "tl_f": "Mua đi em, anh dạy đọc cho.",
+   "rd_f": "무어 디 엠, 안 야이 덥 쪼."
   }
  ],
  "speakers_f": {
