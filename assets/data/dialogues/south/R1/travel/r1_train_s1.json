@@ -1,0 +1,220 @@
+{
+ "id": "r1_train_s1",
+ "region": "R1",
+ "variant": "south",
+ "place": "train",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "내 자리",
+ "emoji": "🚆",
+ "scene": "기차. 학습자 자리에 아저씨의 닭이 앉아 있는데, 닭 표와 학습자 표 번호가 같다",
+ "speakers": {
+  "A": "{name}",
+  "B": "chú(기차 옆자리 아저씨)"
+ },
+ "register": "polite",
+ "twist": 4,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "ghế",
+  "cái giỏ",
+  "con gà",
+  "ngồi chung"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_train_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "b_gender": "male",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Dạ chú ơi, ghế này của con mà.",
+   "rd": "야 쭈 어이, 게 나이 꾸어 꼰 마.",
+   "ko": "아저씨, 이 자리 제 자리예요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ghế",
+     "ghế",
+     "게"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Của con hả? Để chú coi cái giỏ đã.",
+   "rd": "꾸어 꼰 하? 데 쭈 꼬이 까이 요 다.",
+   "ko": "네 자리라고? 바구니부터 볼게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Để",
+     "để",
+     "데"
+    ],
+    [
+     "giỏ",
+     "giỏ",
+     "요"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Ủa, sao giỏ chú kêu cục tác vậy?",
+   "rd": "우어, 싸오 요 쭈 께우 꾹 딱 버이?",
+   "ko": "어, 왜 바구니에서 꼬꼬 소리가 나요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "giỏ",
+     "giỏ",
+     "요"
+    ],
+    [
+     "kêu",
+     "kêu",
+     "께우"
+    ],
+    [
+     "cục tác",
+     "cục tác",
+     "꾹 딱"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Gà chú đó con. Nó ngồi ghế con.",
+   "rd": "가 쭈 도 꼰. 노 응오이 게 꼰.",
+   "ko": "내 닭이야. 얘가 네 자리에 앉았어.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Gà",
+     "gà",
+     "가"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "ghế",
+     "ghế",
+     "게"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Dạ? Con gà có vé thiệt hông chú?",
+   "rd": "야? 꼰 가 꼬 배 티엣 홍 쭈?",
+   "ko": "네? 닭도 진짜 표가 있어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "gà",
+     "gà",
+     "가"
+    ],
+    [
+     "vé",
+     "vé",
+     "배"
+    ],
+    [
+     "thiệt",
+     "thiệt",
+     "티엣"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Có chứ! Vé nó số mười hai nè.",
+   "rd": "꼬 쯔! 배 노 쏘 므어이 하이 네.",
+   "ko": "있지! 얘 표가 12번이야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Vé",
+     "vé",
+     "배"
+    ],
+    [
+     "số",
+     "số",
+     "쏘"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Trời ơi, vé con cũng số mười hai!",
+   "rd": "쩌이 어이, 배 꼰 꿍 쏘 므어이 하이!",
+   "ko": "세상에, 제 표도 12번이에요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "vé",
+     "vé",
+     "배"
+    ],
+    [
+     "số",
+     "số",
+     "쏘"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Vậy hai đứa ngồi chung đi con.",
+   "rd": "버이 하이 드어 응오이 쭝 디 꼰.",
+   "ko": "그럼 둘이 같이 앉아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đứa",
+     "đứa",
+     "드어"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ]
+   ]
+  }
+ ]
+}

@@ -86,8 +86,8 @@
      "꽌"
     ]
    ],
-   "tl_f": "Ủa, vậy anh là chủ quán hả?",
-   "rd_f": "우어, 버이 안 라 쭈 꽌 하?"
+   "tl_f": "Dạ ủa, vậy anh là chủ quán hả?",
+   "rd_f": "야 우어, 버이 안 라 쭈 꽌 하?"
   },
   {
    "num": 3,
@@ -151,8 +151,8 @@
      "니으엉 게"
     ]
    ],
-   "tl_f": "Vậy để em nhường ghế cho anh nha.",
-   "rd_f": "버이 데 엠 니으엉 게 쪼 안 냐."
+   "tl_f": "Dạ vậy để em nhường ghế cho anh nha.",
+   "rd_f": "야 버이 데 엠 니으엉 게 쪼 안 냐."
   },
   {
    "num": 5,
@@ -224,8 +224,35 @@
      "드엉"
     ]
    ],
-   "tl_f": "Đúng rồi, em tới hôm qua, còn lạc đường.",
-   "rd_f": "둥 로이, 엠 떠이 홈 꽈, 꼰 락 드엉."
+   "tl_f": "Dạ đúng rồi, em tới hôm qua, còn lạc đường.",
+   "rd_f": "야 둥 로이, 엠 떠이 홈 꽈, 꼰 락 드엉.",
+   "lemmas_f": [
+    [
+     "đúng",
+     "đúng",
+     "둥"
+    ],
+    [
+     "hôm qua",
+     "hôm qua",
+     "홈 꽈"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "lạc",
+     "lạc",
+     "락"
+    ],
+    [
+     "đường",
+     "đường",
+     "드엉"
+    ]
+   ]
   },
   {
    "num": 7,
@@ -287,8 +314,8 @@
      "반"
     ]
    ],
-   "tl_f": "Mai em tới sớm, giữ bàn cho anh nha.",
-   "rd_f": "마이 엠 떠이 썸, 여 반 쪼 안 냐."
+   "tl_f": "Dạ mai em tới sớm, giữ bàn cho anh nha.",
+   "rd_f": "야 마이 엠 떠이 썸, 여 반 쪼 안 냐."
   }
  ],
  "b_gender": "female",

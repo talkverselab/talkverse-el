@@ -22,7 +22,7 @@
  "twist_type": "reveal",
  "flags": [],
  "expressions": [
-  "dẫn",
+  "dắt",
   "đi dạo",
   "hơi mệt",
   "nói lớn"
@@ -50,23 +50,23 @@
      "여"
     ]
    ],
-   "tl_f": "Ủa, anh lại ra đây giờ này nữa hả?",
-   "rd_f": "우어, 안 라이 라 더이 여 나이 느어 하?"
+   "tl_f": "Dạ, anh lại ra đây giờ này nữa hả?",
+   "rd_f": "야, 안 라이 라 더이 여 나이 느어 하?"
   },
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Dạ, em dẫn Bông đi dạo thôi mà.",
-   "rd": "야, 엠 연 봉 디 야오 토이 마.",
+   "tl": "Dạ, em dắt Bông đi dạo thôi mà.",
+   "rd": "야, 엠 얏 봉 디 야오 토이 마.",
    "ko": "네, 봉이 산책시키는 거예요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "dẫn",
-     "dẫn",
-     "연"
+     "dắt",
+     "dắt",
+     "얏"
     ],
     [
      "Bông",
@@ -86,9 +86,9 @@
      "더우"
     ],
     [
-     "dẫn",
-     "dẫn",
-     "연"
+     "dắt",
+     "dắt",
+     "얏"
     ],
     [
      "Bông",
@@ -101,8 +101,8 @@
      "야오"
     ]
    ],
-   "tl_f": "Đâu, anh dẫn Bông đi dạo thôi mà.",
-   "rd_f": "더우, 안 연 봉 디 야오 토이 마.",
+   "tl_f": "Đâu, anh dắt Bông đi dạo thôi mà.",
+   "rd_f": "더우, 안 얏 봉 디 야오 토이 마.",
    "ko_f": "아니, 봉이 산책시키는 거예요."
   },
   {
@@ -126,8 +126,20 @@
      "여"
     ]
    ],
-   "tl_f": "Hôm qua anh cũng ra giờ này luôn.",
-   "rd_f": "홈 꽈 안 꿍 라 여 나이 루온."
+   "tl_f": "Dạ hôm qua anh cũng ra giờ này luôn.",
+   "rd_f": "야 홈 꽈 안 꿍 라 여 나이 루온.",
+   "lemmas_f": [
+    [
+     "hôm qua",
+     "hôm qua",
+     "홈 꽈"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "여"
+    ]
+   ]
   },
   {
    "num": 4,
@@ -184,8 +196,8 @@
      "응우"
     ]
    ],
-   "tl_f": "Mà Bông đang ngủ say kìa anh.",
-   "rd_f": "마 봉 당 응우 싸이 끼어 안."
+   "tl_f": "Dạ mà Bông đang ngủ say kìa anh.",
+   "rd_f": "야 마 봉 당 응우 싸이 끼어 안."
   },
   {
    "num": 6,
@@ -243,8 +255,8 @@
      "갑"
     ]
    ],
-   "tl_f": "Hay là anh ra đây để gặp em?",
-   "rd_f": "하이 라 안 라 더이 데 갑 엠?"
+   "tl_f": "Dạ hay là anh ra đây để gặp em?",
+   "rd_f": "야 하이 라 안 라 더이 데 갑 엠?"
   },
   {
    "num": 8,

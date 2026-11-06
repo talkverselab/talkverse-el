@@ -1,0 +1,256 @@
+{
+ "id": "r1_tailor_s1",
+ "region": "R1",
+ "variant": "south",
+ "place": "tailor",
+ "draft": true,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "life",
+  "travel"
+ ],
+ "title": "아오자이",
+ "emoji": "👘",
+ "scene": "양장점. 아오자이를 맞추는데 치수를 재던 아주머니가 천이 모자라다며 일이 커진다",
+ "speakers": {
+  "A": "{name}",
+  "B": "cô(양장점 아주머니)"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "may",
+  "áo dài",
+  "vải",
+  "nhịn ăn"
+ ],
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_tailor_s1_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Dạ cô ơi, con muốn may áo dài.",
+   "rd": "야 꼬 어이, 꼰 무온 마이 아오 야이.",
+   "ko": "아오자이 맞추고 싶어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "áo dài",
+     "áo dài",
+     "아오 야이"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Đứng yên cô đo nha. Eo con bao nhiêu?",
+   "rd": "등 옌 꼬 도 냐. 애오 꼰 바오 니에우?",
+   "ko": "가만히 서, 잴게. 허리가 몇이야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đứng",
+     "đứng",
+     "등"
+    ],
+    [
+     "yên",
+     "yên",
+     "옌"
+    ],
+    [
+     "đo",
+     "đo",
+     "도"
+    ],
+    [
+     "bao nhiêu",
+     "bao nhiêu",
+     "바오 니에우"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ con hông biết, chắc nhỏ lắm.",
+   "rd": "야 꼰 홍 비엣, 짝 뇨 람.",
+   "ko": "몰라요, 아마 가늘 거예요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "chắc",
+     "chắc",
+     "짝"
+    ],
+    [
+     "nhỏ",
+     "nhỏ",
+     "뇨"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Trời! Cô lấy thêm thước khác nha.",
+   "rd": "쩌이! 꼬 러이 템 트억 칵 냐.",
+   "ko": "세상에! 줄자 하나 더 가져올게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "lấy",
+     "lấy",
+     "러이"
+    ],
+    [
+     "thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "thước",
+     "thước",
+     "트억"
+    ],
+    [
+     "khác",
+     "khác",
+     "칵"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ủa, sao cô gọi thêm người vậy?",
+   "rd": "우어, 싸오 꼬 고이 템 응어이 버이?",
+   "ko": "어, 왜 사람을 더 불러요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "gọi",
+     "gọi",
+     "고이"
+    ],
+    [
+     "thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Tại vải hông đủ, cô gọi tiệm vải rồi.",
+   "rd": "따이 바이 홍 두, 꼬 고이 띠엠 바이 로이.",
+   "ko": "천이 모자라서 천 가게를 불렀어.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "vải",
+     "vải",
+     "바이"
+    ],
+    [
+     "đủ",
+     "đủ",
+     "두"
+    ],
+    [
+     "gọi",
+     "gọi",
+     "고이"
+    ],
+    [
+     "tiệm",
+     "tiệm",
+     "띠엠"
+    ],
+    [
+     "vải",
+     "vải",
+     "바이"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Dạ… mai con lấy được hông cô?",
+   "rd": "야… 마이 꼰 러이 득 홍 꼬?",
+   "ko": "네… 내일 찾을 수 있어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "lấy",
+     "lấy",
+     "러이"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Được! Mà con nhịn ăn tới mai nha.",
+   "rd": "득! 마 꼰 닌 안 떠이 마이 냐.",
+   "ko": "되지! 근데 내일까지 굶어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nhịn",
+     "nhịn",
+     "닌"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ]
+   ]
+  }
+ ]
+}
