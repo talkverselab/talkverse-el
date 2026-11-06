@@ -225,5 +225,19 @@
    "tl": "Hông sao đâu. Em đang làm gì đó?",
    "rd": "홍 싸오 더우. 엠 당 람 이 도?"
   }
+ },
+ "south:r1_cafe_s5": {
+  "1": {
+   "tl": "Em ơi, ghế này ngày nào anh cũng ngồi nè.",
+   "rd": "엠 어이, 게 나이 응아이 나오 안 꿍 응오이 네."
+  },
+  "3": {
+   "tl": "Hông phải, anh là khách quen thôi.",
+   "rd": "홍 파이, 안 라 칵 꾸엔 토이."
+  },
+  "5": {
+   "tl": "Khoan, đừng đi. Em lần đầu tới Sài Gòn hả?",
+   "rd": "코안, 등 디. 엠 런 더우 떠이 싸이 곤 하?"
+  }
  }
 }

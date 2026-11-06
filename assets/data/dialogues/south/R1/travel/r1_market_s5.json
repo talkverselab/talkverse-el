@@ -26,9 +26,9 @@
   "năm chục",
   "trái",
   "đi bộ",
-  "trễ rồi"
+  "lỡ rồi"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_market_s5_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_market_s5_gemini.md)",
  "turns": [
   {
    "num": 1,
@@ -168,17 +168,17 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Trễ rồi! Cô gói hết, xe đang chờ ngoài kia nè!",
-   "rd": "쩨 로이! 꼬 고이 헷, 쎄 당 쩌 응오아이 끼어 네!",
-   "ko": "늦었어! 다 포장했고, 차가 밖에서 기다려!",
+   "tl": "Lỡ rồi! Cô gói hết, xe đang chờ ngoài kia nè!",
+   "rd": "러 로이! 꼬 고이 헷, 쎄 당 쩌 응오아이 끼어 네!",
+   "ko": "이미 늦었어! 다 포장했고, 오토바이가 밖에서 기다려!",
    "note": "",
    "tags": [],
    "twist": true,
    "lemmas": [
     [
-     "Trễ",
-     "trễ",
-     "쩨"
+     "Lỡ",
+     "lỡ",
+     "러"
     ],
     [
      "gói",
@@ -202,7 +202,7 @@
    "speaker": "A",
    "tl": "Dạ… xe nào vậy cô? Con đi bộ mà.",
    "rd": "야… 쎄 나오 버이 꼬? 꼰 디 보 마.",
-   "ko": "네… 무슨 차요? 저 걸어왔는데요.",
+   "ko": "네… 무슨 오토바이요? 저 걸어왔는데요.",
    "note": "",
    "tags": [],
    "twist": false,

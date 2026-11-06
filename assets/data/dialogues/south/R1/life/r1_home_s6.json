@@ -27,7 +27,7 @@
   "cả xóm",
   "mát"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_home_s6_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_home_s6_gemini.md)",
  "turns": [
   {
    "num": 1,
@@ -76,8 +76,8 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Dạ… ủa, nút nào xanh vậy bà?",
-   "rd": "야… 우어, 눗 나오 싼 버이 바?",
+   "tl": "Dạ… ủa, nút nào màu xanh vậy bà?",
+   "rd": "야… 우어, 눗 나오 마우 싼 버이 바?",
    "ko": "네… 어, 어떤 게 파란 거예요?",
    "note": "",
    "tags": [],
@@ -92,6 +92,11 @@
      "nào",
      "nào",
      "나오"
+    ],
+    [
+     "màu",
+     "màu",
+     "마우"
     ]
    ]
   },

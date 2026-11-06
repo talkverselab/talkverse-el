@@ -27,7 +27,7 @@
   "hơi mệt",
   "nói lớn"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_park_s4_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_park_s4_gemini.md)",
  "turns": [
   {
    "num": 1,
@@ -166,18 +166,13 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Nhưng Bông đang ngủ ngon kìa em.",
-   "rd": "니응 봉 당 응우 응온 끼어 엠.",
+   "tl": "Mà Bông đang ngủ say kìa em.",
+   "rd": "마 봉 당 응우 싸이 끼어 엠.",
    "ko": "근데 봉이 쿨쿨 자고 있는데요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
-    [
-     "Nhưng",
-     "nhưng",
-     "니응"
-    ],
     [
      "Bông",
      "bông",
@@ -189,8 +184,8 @@
      "응우"
     ]
    ],
-   "tl_f": "Nhưng Bông đang ngủ ngon kìa anh.",
-   "rd_f": "니응 봉 당 응우 응온 끼어 안."
+   "tl_f": "Mà Bông đang ngủ say kìa anh.",
+   "rd_f": "마 봉 당 응우 싸이 끼어 안."
   },
   {
    "num": 6,
@@ -254,9 +249,9 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Đừng nói lớn! Bông nghe được đó!",
-   "rd": "등 노이 런! 봉 응에 득 도!",
-   "ko": "크게 말하지 마요! 봉이 듣잖아요!",
+   "tl": "Đừng nói lớn! Bông nó biết đó!",
+   "rd": "등 노이 런! 봉 노 비엣 도!",
+   "ko": "크게 말하지 마요! 봉이 눈치채요!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -280,6 +275,11 @@
      "Bông",
      "bông",
      "봉"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
     ]
    ]
   }

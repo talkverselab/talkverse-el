@@ -23,11 +23,11 @@
  "flags": [],
  "expressions": [
   "đừng",
-  "chậm chậm",
+  "từ từ",
   "nắm tay",
   "sợ"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_moto_s6_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_moto_s6_gemini.md)",
  "turns": [
   {
    "num": 1,
@@ -54,8 +54,8 @@
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Đừng chạy nha con. Đi chậm chậm thôi.",
-   "rd": "등 짜이 냐 꼰. 디 쩜 쩜 토이.",
+   "tl": "Đừng chạy nha con. Đi từ từ thôi.",
+   "rd": "등 짜이 냐 꼰. 디 뜨 뜨 토이.",
    "ko": "뛰지 마. 천천히 걸어.",
    "note": "",
    "tags": [],
@@ -72,14 +72,9 @@
      "짜이"
     ],
     [
-     "chậm",
-     "chậm",
-     "쩜"
-    ],
-    [
-     "chậm",
-     "chậm",
-     "쩜"
+     "từ từ",
+     "từ từ",
+     "뜨 뜨"
     ]
    ]
   },
@@ -118,9 +113,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Nắm tay bà nè. Đi đi con.",
-   "rd": "남 따이 바 네. 디 디 꼰.",
-   "ko": "할머니 손 잡아. 가자.",
+   "tl": "Nắm tay bà nè. Qua đi con.",
+   "rd": "남 따이 바 네. 꽈 디 꼰.",
+   "ko": "할머니 손 잡아. 건너자.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -179,13 +174,19 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Dạ, mai con đi với bà nữa nha.",
-   "rd": "야, 마이 꼰 디 버이 바 느어 냐.",
+   "tl": "Dạ, mai con qua đường với bà nữa nha.",
+   "rd": "야, 마이 꼰 꽈 드엉 버이 바 느어 냐.",
    "ko": "내일도 할머니랑 같이 건널래요.",
    "note": "",
    "tags": [],
    "twist": false,
-   "lemmas": []
+   "lemmas": [
+    [
+     "đường",
+     "đường",
+     "드엉"
+    ]
+   ]
   },
   {
    "num": 8,

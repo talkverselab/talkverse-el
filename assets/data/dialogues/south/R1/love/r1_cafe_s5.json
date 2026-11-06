@@ -26,16 +26,16 @@
   "khách quen",
   "nhường",
   "lạc đường",
-  "giữ ghế",
-  "mới tới"
+  "giữ bàn",
+  "lần đầu"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_cafe_s5_grok_rewrite2.md) 검토 반영. Gemini 남부 검수 대기",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_cafe_s5_gemini.md)",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Anh ơi, ghế này em ngồi mỗi ngày nè.",
-   "rd": "안 어이, 게 나이 엠 응오이 모이 응아이 네.",
+   "tl": "Dạ anh ơi, ghế này ngày nào em cũng ngồi nè.",
+   "rd": "야 안 어이, 게 나이 응아이 나오 엠 꿍 응오이 네.",
    "ko": "저기요, 이 자리 제가 매일 앉는 자리예요.",
    "note": "",
    "tags": [],
@@ -47,23 +47,23 @@
      "게"
     ],
     [
-     "ngồi",
-     "ngồi",
-     "응오이"
-    ],
-    [
-     "mỗi",
-     "mỗi",
-     "모이"
-    ],
-    [
      "ngày",
      "ngày",
      "응아이"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
     ]
    ],
-   "tl_f": "Em ơi, ghế này anh ngồi mỗi ngày nè.",
-   "rd_f": "엠 어이, 게 나이 안 응오이 모이 응아이 네."
+   "tl_f": "Em ơi, ghế này ngày nào anh cũng ngồi nè.",
+   "rd_f": "엠 어이, 게 나이 응아이 나오 안 꿍 응오이 네."
   },
   {
    "num": 2,
@@ -92,8 +92,8 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Hông phải, em là khách quen thôi.",
-   "rd": "홍 파이, 엠 라 칵 꾸엔 토이.",
+   "tl": "Dạ hông phải, em là khách quen thôi.",
+   "rd": "야 홍 파이, 엠 라 칵 꾸엔 토이.",
    "ko": "아니요, 그냥 단골이에요.",
    "note": "",
    "tags": [],
@@ -116,13 +116,18 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Vậy anh nhường ghế cho em liền.",
-   "rd": "버이 안 니으엉 게 쪼 엠 리엔.",
-   "ko": "그럼 바로 자리 비켜 드릴게요.",
+   "tl": "Vậy để anh nhường ghế cho em nha.",
+   "rd": "버이 데 안 니으엉 게 쪼 엠 냐.",
+   "ko": "그럼 자리 양보해 드릴게요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "để",
+     "để",
+     "데"
+    ],
     [
      "nhường",
      "nhường",
@@ -132,33 +137,28 @@
      "ghế",
      "ghế",
      "게"
-    ],
-    [
-     "liền",
-     "liền",
-     "리엔"
     ]
    ],
    "lemmas_f": [
     [
+     "để",
+     "để",
+     "데"
+    ],
+    [
      "nhường ghế",
      "nhường ghế",
      "니으엉 게"
-    ],
-    [
-     "liền",
-     "liền",
-     "리엔"
     ]
    ],
-   "tl_f": "Vậy em nhường ghế cho anh liền.",
-   "rd_f": "버이 엠 니으엉 게 쪼 안 리엔."
+   "tl_f": "Vậy để em nhường ghế cho anh nha.",
+   "rd_f": "버이 데 엠 니으엉 게 쪼 안 냐."
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Khoan, đừng đi. Anh mới tới Sài Gòn hả?",
-   "rd": "코안, 등 디. 안 머이 떠이 싸이 곤 하?",
+   "tl": "Dạ khoan, đừng đi. Anh lần đầu tới Sài Gòn hả?",
+   "rd": "야 코안, 등 디. 안 런 더우 떠이 싸이 곤 하?",
    "ko": "잠깐, 가지 마요. 사이공 처음이에요?",
    "note": "",
    "tags": [],
@@ -170,9 +170,14 @@
      "등"
     ],
     [
-     "mới",
-     "mới",
-     "머이"
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "đầu",
+     "đầu",
+     "더우"
     ],
     [
      "Sài Gòn",
@@ -180,8 +185,8 @@
      "싸이 곤"
     ]
    ],
-   "tl_f": "Khoan, đừng đi. Em mới tới Sài Gòn hả?",
-   "rd_f": "코안, 등 디. 엠 머이 떠이 싸이 곤 하?"
+   "tl_f": "Khoan, đừng đi. Em lần đầu tới Sài Gòn hả?",
+   "rd_f": "코안, 등 디. 엠 런 더우 떠이 싸이 곤 하?"
   },
   {
    "num": 6,
@@ -225,9 +230,9 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Vậy ngồi đi. Ghế này giờ là của hai mình.",
-   "rd": "버이 응오이 디. 게 나이 여 라 꾸어 하이 민.",
-   "ko": "그럼 앉아요. 이 자리 이제 우리 둘 거예요.",
+   "tl": "Vậy anh ngồi đi. Từ nay bàn này ngồi chung nha.",
+   "rd": "버이 안 응오이 디. 뜨 나이 반 나이 응오이 쭝 냐.",
+   "ko": "그럼 앉아요. 이제부터 이 테이블 같이 써요.",
    "note": "",
    "tags": [],
    "twist": true,
@@ -238,22 +243,29 @@
      "응오이"
     ],
     [
-     "Ghế",
-     "ghế",
-     "게"
+     "Từ",
+     "từ",
+     "뜨"
     ],
     [
-     "giờ",
-     "giờ",
-     "여"
+     "bàn",
+     "bàn",
+     "반"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
     ]
-   ]
+   ],
+   "tl_f": "Vậy em ngồi đi. Từ nay bàn này ngồi chung nha.",
+   "rd_f": "버이 엠 응오이 디. 뜨 나이 반 나이 응오이 쭝 냐."
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Mai anh tới sớm, giữ ghế cho em nha.",
-   "rd": "마이 안 떠이 썸, 여 게 쪼 엠 냐.",
+   "tl": "Mai anh tới sớm, giữ bàn cho em nha.",
+   "rd": "마이 안 떠이 썸, 여 반 쪼 엠 냐.",
    "ko": "내일 일찍 와서 자리 맡아 둘게요.",
    "note": "",
    "tags": [],
@@ -265,13 +277,18 @@
      "썸"
     ],
     [
-     "giữ ghế",
-     "giữ ghế",
-     "여 게"
+     "giữ",
+     "giữ",
+     "여"
+    ],
+    [
+     "bàn",
+     "bàn",
+     "반"
     ]
    ],
-   "tl_f": "Mai em tới sớm, giữ ghế cho anh nha.",
-   "rd_f": "마이 엠 떠이 썸, 여 게 쪼 안 냐."
+   "tl_f": "Mai em tới sớm, giữ bàn cho anh nha.",
+   "rd_f": "마이 엠 떠이 썸, 여 반 쪼 안 냐."
   }
  ],
  "b_gender": "female",
