@@ -1,12 +1,15 @@
 # 회화 음성 감정 계획 작성법 (베트남어)
 
+**새 회화는 손으로 쓰지 않는다**: 회화 파일 턴의 `emotion`·`segs`(여자판 `emotion_f`·`segs_f`)에서 `python3 tools/tts/make_plan.py` 가 계획을 만든다. 아래는 그 결과 형식이다.
+
 편마다 `data/tts/plan/<편id>.json` 한 파일을 **남부·북부가 함께** 쓴다. 본문은 그 방언의 편 파일에서 도구가 읽으므로 계획에 적지 않는다. 검사 `python3 tools/tts/check_plan.py --lang vi` · `--lang vin`.
 
 ```json
 {"ep":"r1_x_s1",
  "cast":{"B":"thu"},
  "cast_f":{"B":"khoa"},
- "turns":{"1":["polite"],"2":["neutral","gentle"]}}
+ "turns":{"1":["polite"],"2":["neutral","gentle"]},
+ "turns_f":{"2":["shy"]}}
 ```
 
 - **turns**: 턴마다 문장 차례대로 감정. 문장이 더 많으면 마지막 감정을 이어 쓰고, 이웃한 같은 감정은 한 조각으로 합친다. 말줄임 뒤는 다음 글자가 대문자일 때만 문장 경계다.

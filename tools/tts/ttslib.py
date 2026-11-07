@@ -56,9 +56,10 @@ def turns(ep):
     P = json.load(open(f'{R}/data/tts/plan/{ep}.json', encoding='utf-8')); d = json.load(open(EP[ep], encoding='utf-8'))
     out = []
     for t in d['turns']:
-        row = {'num': t['num'], 'speaker': t['speaker']}; emos = P['turns'][str(t['num'])]
+        row = {'num': t['num'], 'speaker': t['speaker']}
         for g in 'mf':
             fx = '_f' if g == 'f' else ''
+            emos = (P.get('turns_f', {}).get(str(t['num'])) if g == 'f' else None) or P['turns'][str(t['num'])]
             tl = fill(t.get('tl' + fx) or t['tl'], 'tl')
             cast = P.get('cast_f', P['cast']) if g == 'f' else P['cast']
             row[g] = {'voice': ('am' if g == 'm' else 'af') if t['speaker'] == 'A' else cast[t['speaker']], 'text': tl, 'reading': '',
