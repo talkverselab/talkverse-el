@@ -78,7 +78,7 @@ AU.onended=()=>{if(Q.length)setTimeout(nx,350);else stop();};
 (async()=>{fill(ld());try{const r=await fetch(API);if(r.ok)fill(await r.json());}catch(e){}})();"""
 ids = sys.argv[1:] or sorted(set(AUD['vi']) | set(AUD['vin']))
 head = f"<!doctype html><html lang=ko><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>베트남어 회화 리뷰</title><style>{css}</style></head><body>"
-parts = [head, f"<h1>베트남어 회화 리뷰</h1><div class=meta>갱신 {datetime.datetime.now():%Y-%m-%d %H:%M} · 편마다 남부판 다음에 북부판 · 음성 시험: 억양이 남부·북부로 구분되는지, 목소리·감정·속도를 들어 주세요</div><div class=nav>"]
+parts = [head, f"<h1>베트남어 회화 리뷰</h1><div class=meta>갱신 {datetime.datetime.now():%Y-%m-%d %H:%M} · 편마다 남부판 다음에 북부판 · 음성 시험: 억양이 남부·북부로 구분되는지, 목소리·감정·속도를 들어 주세요</div>{('<div class=aubox>' + esc(os.environ['REVIEW_NOTE']) + '</div>') if os.environ.get('REVIEW_NOTE') else ''}<div class=nav>"]
 eps = [(i, load('south', i), load('north', i)) for i in ids]
 parts += [f"<a href='#{i}'>{esc((s or n)['title'])}</a>" for i, s, n in eps] + ['</div>']
 for i, s, n in eps:

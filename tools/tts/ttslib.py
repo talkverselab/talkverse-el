@@ -39,10 +39,13 @@ def split(tl, emos):
             parts[-1] += ' ' + x
         elif x:
             parts.append(x)
+    carry = ''                                         # 두 음절 이하 조각은 뒤에 헛소리가 붙는다(시험 2026-11-07) — 앞뒤 문장에 합친다
     for i, s in enumerate(parts):
-        e = emos[min(i, len(emos) - 1)]
-        if out and (out[-1][0] == e or len(s.split()) < 2):
+        e = emos[min(i, len(emos) - 1)]; s = (carry + ' ' + s).strip(); carry = ''
+        if out and (out[-1][0] == e or len(s.split()) <= 2):
             out[-1] = (out[-1][0], out[-1][1] + ' ' + s)
+        elif len(s.split()) <= 2 and i < len(parts) - 1:
+            carry = s
         else:
             out.append((e, s))
     return [(e, spoken(s)) for e, s in out]
