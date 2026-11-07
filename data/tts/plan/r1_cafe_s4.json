@@ -1,0 +1,37 @@
+{
+ "ep": "r1_cafe_s4",
+ "cast": {
+  "B": "thu"
+ },
+ "cast_f": {
+  "B": "khoa"
+ },
+ "turns": {
+  "1": [
+   "surprised"
+  ],
+  "2": [
+   "cheerful"
+  ],
+  "3": [
+   "polite",
+   "cheerful"
+  ],
+  "4": [
+   "neutral"
+  ],
+  "5": [
+   "surprised"
+  ],
+  "6": [
+   "shy"
+  ],
+  "7": [
+   "teasing"
+  ],
+  "8": [
+   "flustered",
+   "shy"
+  ]
+ }
+}

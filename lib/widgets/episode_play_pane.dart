@@ -2,10 +2,10 @@ import 'package:flutter/material.dart';
 
 import '../core/app_prefs.dart';
 import '../core/platform.dart';
-import '../core/speech_service.dart';
 import '../core/theme.dart';
 import '../data/models/dialogue.dart';
 import '../services/art_service.dart';
+import '../services/dialogue_audio.dart';
 import '../services/content_sync.dart';
 import 'learner_setup_dialog.dart';
 import 'lemma_chips.dart';
@@ -63,7 +63,7 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
     AppPrefs.showRead.removeListener(_rebuild);
     AppPrefs.learnerName.removeListener(_rebuild);
     AppPrefs.learnerGender.removeListener(_rebuild);
-    SpeechService.instance.stop();
+    DialogueAudio.instance.stop();
     super.dispose();
   }
 
@@ -71,15 +71,13 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
     if (mounted) setState(() {});
   }
 
-  Gender _gender(DialogueLine l) => l.maleVoice ? Gender.male : Gender.female;
-
   Future<void> _play() async {
     final my = ++_session;
     setState(() => _playing = true);
     while (mounted && my == _session && _i < d.lines.length) {
       final l = d.lines[_i];
       _scrollTo(_i);
-      await SpeechService.instance.speakAndWait(l.viText, gender: _gender(l), rate: _rate);
+      await speakLine(l, rate: _rate);
       if (!mounted || my != _session) return;
       await Future.delayed(Duration(milliseconds: (650 / _rate).round())); // 턴 사이 숨
       if (!mounted || my != _session) return;
@@ -95,14 +93,14 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
 
   void _pause() {
     _session++;
-    SpeechService.instance.stop();
+    DialogueAudio.instance.stop();
     setState(() => _playing = false);
   }
 
   void _goto(int n, {bool play = false}) {
     n = n.clamp(0, d.lines.length - 1);
     _session++;
-    SpeechService.instance.stop();
+    DialogueAudio.instance.stop();
     setState(() {
       _i = n;
       _playing = false;
@@ -115,7 +113,7 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
   void _speakOne(DialogueLine l) {
     _session++;
     setState(() => _playing = false);
-    SpeechService.instance.speakAndWait(l.viText, gender: _gender(l), rate: _rate);
+    speakLine(l, rate: _rate);
   }
 
   void _scrollTo(int i) {

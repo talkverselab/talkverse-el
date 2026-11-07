@@ -3,9 +3,9 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 
 import '../core/app_prefs.dart';
-import '../core/speech_service.dart';
 import '../core/theme.dart';
 import '../data/models/dialogue.dart';
+import '../services/dialogue_audio.dart';
 import '../widgets/dialect_toggle.dart';
 import '../widgets/dream_sky.dart';
 
@@ -40,14 +40,14 @@ class _DialogueFlashcardScreenState extends State<DialogueFlashcardScreen>
   @override
   void dispose() {
     _ttsTimer?.cancel();
-    SpeechService.instance.stop();
+    DialogueAudio.instance.stop();
     _flip.dispose();
     super.dispose();
   }
 
   void _stopAudio() {
     _ttsTimer?.cancel();
-    SpeechService.instance.stop();
+    DialogueAudio.instance.stop();
   }
 
   DialogueLine get _cur => _deck[_idx];
@@ -56,8 +56,7 @@ class _DialogueFlashcardScreenState extends State<DialogueFlashcardScreen>
     _ttsTimer?.cancel();
     final l = _cur;
     _ttsTimer = Timer(const Duration(seconds: 1), () {
-      SpeechService.instance
-          .speak(l.viText, gender: l.maleVoice ? Gender.male : Gender.female);
+      speakLine(l);
     });
   }
 
@@ -284,8 +283,7 @@ class _DialogueFlashcardScreenState extends State<DialogueFlashcardScreen>
           _roundBtn(Icons.chevron_left_rounded, () => _go(-1)),
           _roundBtn(Icons.volume_up_rounded, () {
             final l = _cur;
-            SpeechService.instance
-                .speak(l.viText, gender: l.maleVoice ? Gender.male : Gender.female);
+            speakLine(l);
           }),
           _roundBtn(Icons.chevron_right_rounded, () => _go(1), primary: true),
         ],

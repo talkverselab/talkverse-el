@@ -17,6 +17,17 @@ import 'package:shared_preferences/shared_preferences.dart';
 /// - 파일은 앱 지원 폴더 `art/<키>` 에 두고, 색인 `art/index.json`(키 → v) 으로 관리한다.
 /// - 그림을 그리는 쪽은 `artProvider(url)` 로 — 기기에 있으면 파일, 없으면 네트워크.
 /// - 베트남어앱은 회화·단어를 번들 JSON 에서 바로 읽어 DB 버전 번호가 필요 없다.
+/// - 회화 음성(mp4, 2026-11-07): 남부 `/art/vi/audio/manifest`, 북부 `/art/vin/audio/manifest`. 재생은 `DialogueAudio`.
+///   둘 다 색인에 넣고, 내려받기는 지금 방언·학습자 성별 판만 한다(다른 판은 주소로 바로 재생).
+
+/// 회화 음성 한 줄. key 는 `?v=` 포함, text = 그 음성이 읽는 본문, rd = 한글 독음, ko = 한국어 뜻.
+class AudioLine {
+  final String key;
+  final int ms;
+  final String text, rd, ko;
+  const AudioLine(this.key, this.ms, this.text, this.rd, this.ko);
+}
+
 class SyncProgress {
   final String phase; // idle | manifest | download | done | offline
   final int done, total;
@@ -31,6 +42,12 @@ class ContentSync {
 
   static const wordsManifestUrl = 'https://auth.talkverse.uk/art/vi/manifest';
   static const sceneManifestUrl = 'https://auth.talkverse.uk/art/vi/scene/manifest';
+  /// 회화 음성: 방언 → 주소. 아직 없거나 실패해도 그림 동기화는 그대로 간다.
+  static const audioManifestUrls = {
+    'south': 'https://auth.talkverse.uk/art/vi/audio/manifest',
+    'north': 'https://auth.talkverse.uk/art/vin/audio/manifest',
+  };
+  static const _prefAudio = 'art_audio_manifest_v1_'; // + 방언
   static const _prefVersion = 'art_version_v1';
   static const _prefScene = 'art_scene_manifest_v1';
   static const _concurrency = 6;
@@ -43,12 +60,17 @@ class ContentSync {
   String? _wantedVersion;
   bool _large = false;
   bool _cancel = false;
+  String _region = 'south';
+  bool _female = false;
+  Map<String, Map<String, Map<int, Map<String, AudioLine>>>> audioIndex = {}; // 방언 → 편id → {턴 → {m|f → 음성}}
   Map<String, Map<int, String>> sceneIndex = {}; // 편id → {컷 → 키(?v 포함)} — ArtService 가 네트워크 전에 본다
   String get base => _base;
 
   /// 시작 때 한 번. 색인을 읽고 매니페스트를 받아 "받을 게 있는지"를 돌려준다(오프라인이면 false).
-  Future<bool> init({bool large = false}) async {
+  Future<bool> init({bool large = false, String region = 'south', bool female = false}) async {
     _large = large;
+    _region = region;
+    _female = female;
     try {
       _dir = Directory('${(await getApplicationSupportDirectory()).path}/art');
       if (!await _dir!.exists()) await _dir!.create(recursive: true);
@@ -61,6 +83,10 @@ class ContentSync {
     // 저장된 장면 매니페스트가 있으면 먼저 색인으로(오프라인 대비)
     final cachedScene = prefs.getString(_prefScene);
     if (cachedScene != null) _applyScene(cachedScene);
+    for (final r in audioManifestUrls.keys) {
+      final c = prefs.getString('$_prefAudio$r');
+      if (c != null) _applyAudio(r, c);
+    }
     progress.value = const SyncProgress('manifest', 0, 0, true);
     final ok = await _fetchManifests(prefs);
     if (!ok) {
@@ -89,11 +115,48 @@ class ContentSync {
       }
       _applyScene(s);
       await prefs.setString(_prefScene, s);
+      for (final e in audioManifestUrls.entries) {
+        String? a;
+        try {
+          a = await _get(e.value);
+        } catch (err) {
+          debugPrint('ContentSync: 음성 매니페스트 없음 ${e.key} $err');
+        }
+        if (a != null && _applyAudio(e.key, a)) {
+          await prefs.setString('$_prefAudio${e.key}', a);
+        } else {
+          final old = prefs.getString('$_prefAudio${e.key}');
+          if (old != null) _applyAudio(e.key, old); // _wanted 를 비웠으니 저장본으로 다시 채운다
+        }
+      }
       final keys = _wanted.entries.map((e) => '${e.key}@${e.value}').toList()..sort();
       _wantedVersion = sha1.convert(utf8.encode(keys.join('\n'))).toString().substring(0, 16);
       return true;
     } catch (e) {
       debugPrint('ContentSync: 매니페스트 실패 $e');
+      return false;
+    }
+  }
+
+  /// 음성 매니페스트 → 색인 + 받을 목록(지금 방언·학습자 성별 판만).
+  bool _applyAudio(String region, String body) {
+    try {
+      final aj = json.decode(body) as Map<String, dynamic>;
+      final mine = _female ? 'f' : 'm';
+      final idx = <String, Map<int, Map<String, AudioLine>>>{};
+      for (final it in (aj['items'] as List? ?? const [])) {
+        final m = it as Map<String, dynamic>;
+        final ep = m['episode'] as String?, k = m['key'] as String?, voice = m['voice'] as String?;
+        final turn = m['turn'];
+        if (ep == null || k == null || voice == null || turn is! int) continue;
+        String s(String f) => m[f] is String ? m[f] as String : '';
+        idx.putIfAbsent(ep, () => {}).putIfAbsent(turn, () => {})[voice] = AudioLine(k, (m['ms'] as num?)?.toInt() ?? 0, s('text'), s('rd'), s('ko'));
+        if (region == _region && voice == mine) _put(k);
+      }
+      audioIndex[region] = idx;
+      return true;
+    } catch (e) {
+      debugPrint('ContentSync: 음성 매니페스트 해석 실패 $e');
       return false;
     }
   }
@@ -228,7 +291,8 @@ class ContentSync {
   (int, int) get estimate {
     final n = _wanted.length;
     final cuts = _wanted.keys.where((k) => k.startsWith('scene/')).length;
-    final mb = (cuts * (_large ? 120 : 44) + (n - cuts) * 27) ~/ 1024;
+    final aud = _wanted.keys.where((k) => k.startsWith('audio/')).length;
+    final mb = (cuts * (_large ? 120 : 44) + aud * 42 + (n - cuts - aud) * 27) ~/ 1024;
     return (n, mb);
   }
 }

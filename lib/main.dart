@@ -20,7 +20,7 @@ void main() async {
   // 그림(장면 컷·단어 그림) 기기 내려받기: 그림 버전이 다르면 로딩 화면에서 받고 시작(사용자 지시 2026-11-04)
   final v = PlatformDispatcher.instance.views.first;
   final large = (v.physicalSize / v.devicePixelRatio).shortestSide >= 600; // 태블릿 = 큰 컷(1168)
-  final needSync = await ContentSync.instance.init(large: large);
+  final needSync = await ContentSync.instance.init(large: large, region: AppPrefs.regionKey, female: AppPrefs.isFemale);
   runApp(TalkverseApp(syncFirst: needSync));
 }
 

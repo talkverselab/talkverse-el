@@ -1,0 +1,39 @@
+{
+ "ep": "r1_cafe_s3",
+ "cast": {
+  "B": "thu"
+ },
+ "cast_f": {
+  "B": "khoa"
+ },
+ "turns": {
+  "1": [
+   "polite"
+  ],
+  "2": [
+   "neutral",
+   "gentle"
+  ],
+  "3": [
+   "cheerful"
+  ],
+  "4": [
+   "neutral",
+   "surprised"
+  ],
+  "5": [
+   "teasing"
+  ],
+  "6": [
+   "flustered",
+   "tsukkomi"
+  ],
+  "7": [
+   "gentle",
+   "teasing"
+  ],
+  "8": [
+   "shy"
+  ]
+ }
+}
