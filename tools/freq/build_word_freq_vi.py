@@ -33,7 +33,7 @@ def main(freq_csv, manifest):
     for e in json.load(open('assets/data/words/vi_conv_words.json', encoding='utf-8'))['entries']:
         w = e['word'].lower()
         if e.get('ko'): gloss.setdefault(w, e['ko'])
-        if e.get('reading'): reading.setdefault(w, e['reading'])
+        if e.get('reading'): reading[w] = e['reading']  # 번들 독음은 남부식으로 고친 것
 
     # 회화 전 편: 독음 표 + 레마 등장 횟수
     idx = json.load(open('assets/data/dialogues/south/index.json', encoding='utf-8'))['episodes']

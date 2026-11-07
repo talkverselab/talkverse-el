@@ -92,12 +92,15 @@ class ArtService {
     await _ensure();
     final w = base.toLowerCase();
     final key = _byWord[w];
+    final c = (await _convWords())[w];
     if (key == null) {
-      final c = (await _convWords())[w];
       return c == null ? null : WordArt(w, c.ko, c.reading, null);
     }
+    // 그림 DB 는 뜻이 빈 항목이 많고 독음에 북부식이 섞여 있어 번들 값을 먼저 쓴다
     final g = _glossByWord[w];
-    return WordArt(w, g?.ko ?? '', g?.reading ?? '', _base.isEmpty ? null : _url(key));
+    final ko = (g?.ko.isNotEmpty ?? false) ? g!.ko : (c?.ko ?? '');
+    final reading = (c?.reading.isNotEmpty ?? false) ? c!.reading : (g?.reading ?? '');
+    return WordArt(w, ko, reading, _base.isEmpty ? null : _url(key));
   }
 
   /// 편의 장면 컷(턴 번호 1부터 → 컷 (num+1)~/2). 아직 vi 장면 컷이 없으면 null.
