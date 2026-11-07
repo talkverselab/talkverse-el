@@ -1,0 +1,37 @@
+{
+ "ep": "r1_market_s8",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": [
+   "excited",
+   "excited"
+  ],
+  "2": [
+   "surprised"
+  ],
+  "3": [
+   "excited",
+   "teasing"
+  ],
+  "4": [
+   "shout",
+   "worried"
+  ],
+  "5": [
+   "shout",
+   "gentle"
+  ],
+  "6": [
+   "shout",
+   "worried"
+  ],
+  "7": [
+   "shout"
+  ],
+  "8": [
+   "flustered"
+  ]
+ }
+}

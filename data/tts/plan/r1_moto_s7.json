@@ -1,0 +1,38 @@
+{
+ "ep": "r1_moto_s7",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": [
+   "polite"
+  ],
+  "2": [
+   "neutral",
+   "neutral"
+  ],
+  "3": [
+   "worried",
+   "shout"
+  ],
+  "4": [
+   "surprised",
+   "excited"
+  ],
+  "5": [
+   "shout",
+   "surprised"
+  ],
+  "6": [
+   "annoyed",
+   "shout"
+  ],
+  "7": [
+   "cheerful",
+   "excited"
+  ],
+  "8": [
+   "surprised"
+  ]
+ }
+}

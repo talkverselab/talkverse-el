@@ -1,0 +1,35 @@
+{
+ "ep": "r1_home_s1",
+ "cast": {
+  "B": "woman_o"
+ },
+ "turns": {
+  "1": [
+   "gentle"
+  ],
+  "2": [
+   "cheerful",
+   "shy"
+  ],
+  "3": [
+   "gentle"
+  ],
+  "4": [
+   "shy"
+  ],
+  "5": [
+   "annoyed",
+   "gentle"
+  ],
+  "6": [
+   "shy"
+  ],
+  "7": [
+   "excited"
+  ],
+  "8": [
+   "surprised",
+   "tsukkomi"
+  ]
+ }
+}

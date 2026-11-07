@@ -1,0 +1,35 @@
+{
+ "ep": "r1_chat_s3",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": [
+   "cheerful",
+   "neutral"
+  ],
+  "2": [
+   "polite"
+  ],
+  "3": [
+   "surprised"
+  ],
+  "4": [
+   "flustered"
+  ],
+  "5": [
+   "neutral",
+   "worried"
+  ],
+  "6": [
+   "flustered"
+  ],
+  "7": [
+   "surprised",
+   "amused"
+  ],
+  "8": [
+   "flustered"
+  ]
+ }
+}

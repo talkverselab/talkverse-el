@@ -1,0 +1,32 @@
+{
+ "ep": "r1_park_s2",
+ "cast": {
+  "B": "woman_o"
+ },
+ "turns": {
+  "1": [
+   "gentle"
+  ],
+  "2": [
+   "shy"
+  ],
+  "3": [
+   "cheerful"
+  ],
+  "4": [
+   "worried"
+  ],
+  "5": [
+   "excited"
+  ],
+  "6": [
+   "surprised"
+  ],
+  "7": [
+   "teasing"
+  ],
+  "8": [
+   "flustered"
+  ]
+ }
+}

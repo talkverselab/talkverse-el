@@ -1,0 +1,34 @@
+{
+ "ep": "r1_moto_s6",
+ "cast": {
+  "B": "woman_o"
+ },
+ "turns": {
+  "1": [
+   "flustered",
+   "worried"
+  ],
+  "2": [
+   "gentle"
+  ],
+  "3": [
+   "worried"
+  ],
+  "4": [
+   "gentle"
+  ],
+  "5": [
+   "surprised"
+  ],
+  "6": [
+   "excited",
+   "amused"
+  ],
+  "7": [
+   "gentle"
+  ],
+  "8": [
+   "amused"
+  ]
+ }
+}

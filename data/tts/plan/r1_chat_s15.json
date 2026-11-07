@@ -1,0 +1,36 @@
+{
+ "ep": "r1_chat_s15",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": [
+   "neutral"
+  ],
+  "2": [
+   "surprised"
+  ],
+  "3": [
+   "surprised",
+   "tsukkomi"
+  ],
+  "4": [
+   "teasing"
+  ],
+  "5": [
+   "shout",
+   "flustered",
+   "shout"
+  ],
+  "6": [
+   "amused"
+  ],
+  "7": [
+   "tsukkomi"
+  ],
+  "8": [
+   "teasing",
+   "cheerful"
+  ]
+ }
+}

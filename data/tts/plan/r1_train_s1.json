@@ -1,0 +1,35 @@
+{
+ "ep": "r1_train_s1",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": [
+   "polite"
+  ],
+  "2": [
+   "neutral",
+   "neutral"
+  ],
+  "3": [
+   "surprised"
+  ],
+  "4": [
+   "amused"
+  ],
+  "5": [
+   "surprised",
+   "neutral"
+  ],
+  "6": [
+   "cheerful",
+   "amused"
+  ],
+  "7": [
+   "surprised"
+  ],
+  "8": [
+   "cheerful"
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "ep": "r1_chat_s16",
+ "cast": {
+  "B": "thu"
+ },
+ "cast_f": {
+  "B": "khoa"
+ },
+ "turns": {
+  "1": [
+   "sad"
+  ],
+  "2": [
+   "neutral",
+   "sad"
+  ],
+  "3": [
+   "gentle"
+  ],
+  "4": [
+   "neutral"
+  ],
+  "5": [
+   "gentle"
+  ],
+  "6": [
+   "surprised"
+  ],
+  "7": [
+   "shy",
+   "gentle"
+  ],
+  "8": [
+   "sad",
+   "gentle"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "ep": "r1_tet_s1",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": [
+   "polite"
+  ],
+  "2": [
+   "cheerful",
+   "gentle"
+  ],
+  "3": [
+   "polite"
+  ],
+  "4": [
+   "surprised",
+   "gentle"
+  ],
+  "5": [
+   "surprised"
+  ],
+  "6": [
+   "amused"
+  ],
+  "7": [
+   "flustered"
+  ],
+  "8": [
+   "amused"
+  ]
+ }
+}

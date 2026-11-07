@@ -1,0 +1,39 @@
+{
+ "ep": "r1_hotel_s1",
+ "cast": {
+  "B": "thu"
+ },
+ "cast_f": {
+  "B": "khoa"
+ },
+ "turns": {
+  "1": [
+   "flustered"
+  ],
+  "2": [
+   "surprised"
+  ],
+  "3": [
+   "worried"
+  ],
+  "4": [
+   "gentle",
+   "gentle"
+  ],
+  "5": [
+   "cheerful",
+   "shy"
+  ],
+  "6": [
+   "gentle",
+   "shy"
+  ],
+  "7": [
+   "surprised"
+  ],
+  "8": [
+   "cheerful",
+   "shy"
+  ]
+ }
+}

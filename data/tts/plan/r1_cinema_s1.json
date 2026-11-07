@@ -1,0 +1,37 @@
+{
+ "ep": "r1_cinema_s1",
+ "cast": {
+  "B": "woman_y"
+ },
+ "cast_f": {
+  "B": "khoa"
+ },
+ "turns": {
+  "1": [
+   "polite"
+  ],
+  "2": [
+   "polite"
+  ],
+  "3": [
+   "surprised",
+   "neutral"
+  ],
+  "4": [
+   "polite"
+  ],
+  "5": [
+   "surprised"
+  ],
+  "6": [
+   "polite"
+  ],
+  "7": [
+   "neutral"
+  ],
+  "8": [
+   "shy",
+   "teasing"
+  ]
+ }
+}

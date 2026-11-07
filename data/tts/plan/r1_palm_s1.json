@@ -1,0 +1,35 @@
+{
+ "ep": "r1_palm_s1",
+ "cast": {
+  "B": "woman_o"
+ },
+ "turns": {
+  "1": [
+   "gentle"
+  ],
+  "2": [
+   "polite"
+  ],
+  "3": [
+   "gentle"
+  ],
+  "4": [
+   "excited",
+   "surprised"
+  ],
+  "5": [
+   "excited"
+  ],
+  "6": [
+   "surprised",
+   "tsukkomi"
+  ],
+  "7": [
+   "excited",
+   "excited"
+  ],
+  "8": [
+   "flustered"
+  ]
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "ep": "r1_home_s7",
+ "cast": {
+  "B": "woman_o"
+ },
+ "turns": {
+  "1": [
+   "amused"
+  ],
+  "2": [
+   "shy"
+  ],
+  "3": [
+   "excited",
+   "surprised"
+  ],
+  "4": [
+   "shy"
+  ],
+  "5": [
+   "teasing",
+   "excited"
+  ],
+  "6": [
+   "shout",
+   "flustered"
+  ],
+  "7": [
+   "shout"
+  ],
+  "8": [
+   "flustered"
+  ]
+ }
+}

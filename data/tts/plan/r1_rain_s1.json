@@ -1,0 +1,36 @@
+{
+ "ep": "r1_rain_s1",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": [
+   "polite"
+  ],
+  "2": [
+   "cheerful",
+   "cheerful"
+  ],
+  "3": [
+   "polite"
+  ],
+  "4": [
+   "neutral",
+   "gentle"
+  ],
+  "5": [
+   "surprised"
+  ],
+  "6": [
+   "amused"
+  ],
+  "7": [
+   "surprised",
+   "annoyed"
+  ],
+  "8": [
+   "tsukkomi",
+   "cheerful"
+  ]
+ }
+}

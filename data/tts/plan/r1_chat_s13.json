@@ -1,0 +1,39 @@
+{
+ "ep": "r1_chat_s13",
+ "cast": {
+  "B": "thu"
+ },
+ "cast_f": {
+  "B": "khoa"
+ },
+ "turns": {
+  "1": [
+   "neutral"
+  ],
+  "2": [
+   "neutral",
+   "worried"
+  ],
+  "3": [
+   "cheerful"
+  ],
+  "4": [
+   "neutral",
+   "worried"
+  ],
+  "5": [
+   "excited",
+   "surprised"
+  ],
+  "6": [
+   "surprised"
+  ],
+  "7": [
+   "worried"
+  ],
+  "8": [
+   "surprised",
+   "worried"
+  ]
+ }
+}

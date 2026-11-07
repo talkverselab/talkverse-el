@@ -1,0 +1,35 @@
+{
+ "ep": "r1_sim_s1",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": [
+   "polite"
+  ],
+  "2": [
+   "polite",
+   "cheerful"
+  ],
+  "3": [
+   "surprised"
+  ],
+  "4": [
+   "polite",
+   "excited"
+  ],
+  "5": [
+   "surprised",
+   "annoyed"
+  ],
+  "6": [
+   "polite"
+  ],
+  "7": [
+   "neutral"
+  ],
+  "8": [
+   "amused"
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "ep": "r1_home_s6",
+ "cast": {
+  "B": "woman_o"
+ },
+ "turns": {
+  "1": [
+   "annoyed"
+  ],
+  "2": [
+   "gentle"
+  ],
+  "3": [
+   "surprised"
+  ],
+  "4": [
+   "gentle"
+  ],
+  "5": [
+   "shout"
+  ],
+  "6": [
+   "surprised",
+   "worried"
+  ],
+  "7": [
+   "shout"
+  ],
+  "8": [
+   "gentle"
+  ]
+ }
+}

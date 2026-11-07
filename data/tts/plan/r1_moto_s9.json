@@ -1,0 +1,36 @@
+{
+ "ep": "r1_moto_s9",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": [
+   "shout",
+   "stiff"
+  ],
+  "2": [
+   "polite"
+  ],
+  "3": [
+   "surprised",
+   "tsukkomi"
+  ],
+  "4": [
+   "surprised",
+   "flustered"
+  ],
+  "5": [
+   "surprised",
+   "amused"
+  ],
+  "6": [
+   "shy"
+  ],
+  "7": [
+   "gentle"
+  ],
+  "8": [
+   "shy"
+  ]
+ }
+}

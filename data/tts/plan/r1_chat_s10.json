@@ -1,0 +1,40 @@
+{
+ "ep": "r1_chat_s10",
+ "cast": {
+  "B": "thu"
+ },
+ "cast_f": {
+  "B": "khoa"
+ },
+ "turns": {
+  "1": [
+   "surprised"
+  ],
+  "2": [
+   "cheerful",
+   "teasing"
+  ],
+  "3": [
+   "surprised"
+  ],
+  "4": [
+   "teasing",
+   "surprised"
+  ],
+  "5": [
+   "surprised",
+   "neutral"
+  ],
+  "6": [
+   "teasing",
+   "amused"
+  ],
+  "7": [
+   "neutral"
+  ],
+  "8": [
+   "shy",
+   "teasing"
+  ]
+ }
+}

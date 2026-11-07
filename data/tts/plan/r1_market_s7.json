@@ -1,0 +1,39 @@
+{
+ "ep": "r1_market_s7",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": [
+   "polite"
+  ],
+  "2": [
+   "neutral",
+   "teasing"
+  ],
+  "3": [
+   "shy",
+   "neutral"
+  ],
+  "4": [
+   "surprised",
+   "cheerful"
+  ],
+  "5": [
+   "shy"
+  ],
+  "6": [
+   "surprised",
+   "excited",
+   "excited"
+  ],
+  "7": [
+   "surprised",
+   "flustered"
+  ],
+  "8": [
+   "excited",
+   "cheerful"
+  ]
+ }
+}

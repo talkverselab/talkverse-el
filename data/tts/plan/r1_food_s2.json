@@ -1,0 +1,38 @@
+{
+ "ep": "r1_food_s2",
+ "cast": {
+  "B": "thu"
+ },
+ "cast_f": {
+  "B": "khoa"
+ },
+ "turns": {
+  "1": [
+   "neutral"
+  ],
+  "2": [
+   "annoyed",
+   "teasing"
+  ],
+  "3": [
+   "neutral"
+  ],
+  "4": [
+   "teasing"
+  ],
+  "5": [
+   "surprised",
+   "cheerful"
+  ],
+  "6": [
+   "cheerful",
+   "teasing"
+  ],
+  "7": [
+   "shy"
+  ],
+  "8": [
+   "teasing"
+  ]
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "ep": "r1_coconut_s1",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": [
+   "polite"
+  ],
+  "2": [
+   "cheerful",
+   "neutral"
+  ],
+  "3": [
+   "neutral",
+   "surprised"
+  ],
+  "4": [
+   "neutral"
+  ],
+  "5": [
+   "flustered"
+  ],
+  "6": [
+   "cheerful"
+  ],
+  "7": [
+   "tsukkomi",
+   "surprised"
+  ],
+  "8": [
+   "amused"
+  ]
+ }
+}

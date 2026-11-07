@@ -1,0 +1,37 @@
+{
+ "ep": "r1_chat_s6",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": [
+   "shy"
+  ],
+  "2": [
+   "surprised",
+   "gentle"
+  ],
+  "3": [
+   "shy"
+  ],
+  "4": [
+   "sad"
+  ],
+  "5": [
+   "gentle",
+   "gentle"
+  ],
+  "6": [
+   "shy",
+   "sad"
+  ],
+  "7": [
+   "shout",
+   "flustered"
+  ],
+  "8": [
+   "gentle",
+   "shy"
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "ep": "r1_store_s1",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": [
+   "polite"
+  ],
+  "2": [
+   "neutral"
+  ],
+  "3": [
+   "polite",
+   "cheerful"
+  ],
+  "4": [
+   "flustered"
+  ],
+  "5": [
+   "polite"
+  ],
+  "6": [
+   "surprised"
+  ],
+  "7": [
+   "polite"
+  ],
+  "8": [
+   "tsukkomi"
+  ]
+ }
+}

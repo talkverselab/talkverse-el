@@ -1,0 +1,36 @@
+{
+ "ep": "r1_office_s1",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": [
+   "polite"
+  ],
+  "2": [
+   "polite"
+  ],
+  "3": [
+   "polite",
+   "neutral"
+  ],
+  "4": [
+   "surprised"
+  ],
+  "5": [
+   "surprised",
+   "flustered"
+  ],
+  "6": [
+   "surprised",
+   "flustered"
+  ],
+  "7": [
+   "flustered"
+  ],
+  "8": [
+   "flustered",
+   "cheerful"
+  ]
+ }
+}

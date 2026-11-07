@@ -1,0 +1,36 @@
+{
+ "ep": "r1_park_s4",
+ "cast": {
+  "B": "thu"
+ },
+ "cast_f": {
+  "B": "khoa"
+ },
+ "turns": {
+  "1": [
+   "teasing"
+  ],
+  "2": [
+   "shy"
+  ],
+  "3": [
+   "neutral"
+  ],
+  "4": [
+   "shy"
+  ],
+  "5": [
+   "teasing"
+  ],
+  "6": [
+   "flustered"
+  ],
+  "7": [
+   "teasing"
+  ],
+  "8": [
+   "teasing",
+   "flustered"
+  ]
+ }
+}

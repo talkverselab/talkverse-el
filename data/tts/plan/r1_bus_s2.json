@@ -1,0 +1,33 @@
+{
+ "ep": "r1_bus_s2",
+ "cast": {
+  "B": "woman_o"
+ },
+ "turns": {
+  "1": [
+   "gentle"
+  ],
+  "2": [
+   "amused"
+  ],
+  "3": [
+   "gentle"
+  ],
+  "4": [
+   "surprised",
+   "excited"
+  ],
+  "5": [
+   "worried"
+  ],
+  "6": [
+   "gentle"
+  ],
+  "7": [
+   "surprised"
+  ],
+  "8": [
+   "excited"
+  ]
+ }
+}

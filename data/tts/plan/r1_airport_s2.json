@@ -1,0 +1,33 @@
+{
+ "ep": "r1_airport_s2",
+ "cast": {
+  "B": "khoa"
+ },
+ "turns": {
+  "1": [
+   "polite"
+  ],
+  "2": [
+   "tsukkomi"
+  ],
+  "3": [
+   "polite"
+  ],
+  "4": [
+   "cheerful"
+  ],
+  "5": [
+   "surprised"
+  ],
+  "6": [
+   "cheerful"
+  ],
+  "7": [
+   "surprised",
+   "worried"
+  ],
+  "8": [
+   "excited"
+  ]
+ }
+}

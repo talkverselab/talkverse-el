@@ -1,0 +1,34 @@
+{
+ "ep": "r1_bakery_s1",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": [
+   "polite"
+  ],
+  "2": [
+   "neutral"
+  ],
+  "3": [
+   "surprised"
+  ],
+  "4": [
+   "flustered"
+  ],
+  "5": [
+   "surprised",
+   "worried"
+  ],
+  "6": [
+   "flustered"
+  ],
+  "7": [
+   "surprised",
+   "amused"
+  ],
+  "8": [
+   "shy"
+  ]
+ }
+}

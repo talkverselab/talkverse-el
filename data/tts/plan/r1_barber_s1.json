@@ -1,0 +1,34 @@
+{
+ "ep": "r1_barber_s1",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": [
+   "cheerful",
+   "polite"
+  ],
+  "2": [
+   "neutral"
+  ],
+  "3": [
+   "gentle"
+  ],
+  "4": [
+   "surprised"
+  ],
+  "5": [
+   "flustered"
+  ],
+  "6": [
+   "shout",
+   "surprised"
+  ],
+  "7": [
+   "polite"
+  ],
+  "8": [
+   "annoyed"
+  ]
+ }
+}

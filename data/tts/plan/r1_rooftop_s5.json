@@ -1,0 +1,39 @@
+{
+ "ep": "r1_rooftop_s5",
+ "cast": {
+  "B": "thu"
+ },
+ "cast_f": {
+  "B": "khoa"
+ },
+ "turns": {
+  "1": [
+   "excited"
+  ],
+  "2": [
+   "excited",
+   "cheerful"
+  ],
+  "3": [
+   "cheerful",
+   "teasing"
+  ],
+  "4": [
+   "teasing"
+  ],
+  "5": [
+   "shy",
+   "shy"
+  ],
+  "6": [
+   "surprised"
+  ],
+  "7": [
+   "tsukkomi",
+   "shy"
+  ],
+  "8": [
+   "shy"
+  ]
+ }
+}

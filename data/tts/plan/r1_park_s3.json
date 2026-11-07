@@ -1,0 +1,39 @@
+{
+ "ep": "r1_park_s3",
+ "cast": {
+  "B": "thu"
+ },
+ "cast_f": {
+  "B": "khoa"
+ },
+ "turns": {
+  "1": [
+   "flustered"
+  ],
+  "2": [
+   "gentle"
+  ],
+  "3": [
+   "cheerful",
+   "gentle"
+  ],
+  "4": [
+   "cheerful"
+  ],
+  "5": [
+   "excited",
+   "surprised"
+  ],
+  "6": [
+   "surprised",
+   "excited"
+  ],
+  "7": [
+   "amused"
+  ],
+  "8": [
+   "cheerful",
+   "gentle"
+  ]
+ }
+}

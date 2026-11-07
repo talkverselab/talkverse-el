@@ -1,0 +1,34 @@
+{
+ "ep": "r1_parking_s1",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": [
+   "stiff",
+   "neutral"
+  ],
+  "2": [
+   "shy"
+  ],
+  "3": [
+   "surprised",
+   "neutral"
+  ],
+  "4": [
+   "neutral"
+  ],
+  "5": [
+   "annoyed"
+  ],
+  "6": [
+   "neutral"
+  ],
+  "7": [
+   "surprised"
+  ],
+  "8": [
+   "flustered"
+  ]
+ }
+}

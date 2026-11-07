@@ -1,0 +1,38 @@
+{
+ "ep": "r1_park_s1",
+ "cast": {
+  "B": "thu"
+ },
+ "cast_f": {
+  "B": "khoa"
+ },
+ "turns": {
+  "1": [
+   "polite"
+  ],
+  "2": [
+   "polite",
+   "neutral"
+  ],
+  "3": [
+   "polite"
+  ],
+  "4": [
+   "cheerful"
+  ],
+  "5": [
+   "surprised",
+   "surprised"
+  ],
+  "6": [
+   "teasing",
+   "shy"
+  ],
+  "7": [
+   "shy"
+  ],
+  "8": [
+   "shy"
+  ]
+ }
+}

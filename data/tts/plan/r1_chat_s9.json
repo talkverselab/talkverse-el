@@ -1,0 +1,39 @@
+{
+ "ep": "r1_chat_s9",
+ "cast": {
+  "B": "thu"
+ },
+ "cast_f": {
+  "B": "khoa"
+ },
+ "turns": {
+  "1": [
+   "cheerful"
+  ],
+  "2": [
+   "neutral",
+   "shy"
+  ],
+  "3": [
+   "surprised",
+   "neutral"
+  ],
+  "4": [
+   "flustered",
+   "shy"
+  ],
+  "5": [
+   "teasing"
+  ],
+  "6": [
+   "shout",
+   "shy"
+  ],
+  "7": [
+   "teasing"
+  ],
+  "8": [
+   "tsukkomi"
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "ep": "r1_cafe_s5",
+ "cast": {
+  "B": "thu"
+ },
+ "cast_f": {
+  "B": "khoa"
+ },
+ "turns": {
+  "1": [
+   "shy"
+  ],
+  "2": [
+   "surprised"
+  ],
+  "3": [
+   "shy"
+  ],
+  "4": [
+   "gentle"
+  ],
+  "5": [
+   "surprised",
+   "shy"
+  ],
+  "6": [
+   "flustered"
+  ],
+  "7": [
+   "shy"
+  ],
+  "8": [
+   "gentle"
+  ]
+ }
+}

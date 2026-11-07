@@ -1,0 +1,38 @@
+{
+ "ep": "r1_rain_s2",
+ "cast": {
+  "B": "thu"
+ },
+ "cast_f": {
+  "B": "khoa"
+ },
+ "turns": {
+  "1": [
+   "polite"
+  ],
+  "2": [
+   "surprised"
+  ],
+  "3": [
+   "neutral",
+   "cheerful"
+  ],
+  "4": [
+   "polite"
+  ],
+  "5": [
+   "excited",
+   "surprised"
+  ],
+  "6": [
+   "surprised"
+  ],
+  "7": [
+   "flustered"
+  ],
+  "8": [
+   "surprised",
+   "worried"
+  ]
+ }
+}
