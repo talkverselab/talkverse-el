@@ -1,7 +1,5 @@
 import 'package:flutter/material.dart';
 
-import 'update_screen.dart';
-
 import '../core/app_prefs.dart';
 import '../core/theme.dart';
 import '../widgets/account_section.dart';
@@ -11,6 +9,7 @@ import '../widgets/learner_setup_dialog.dart';
 import '../widgets/today_cut.dart';
 import '../widgets/dream_sky.dart';
 import '../data/repositories/dialogue_repository.dart';
+import 'about_screen.dart';
 import 'alphabet_screen.dart';
 import 'chat_list_screen.dart';
 import 'dialect_select_screen.dart';
@@ -18,9 +17,10 @@ import 'flashcard_screen.dart';
 import 'function_word_screen.dart';
 import 'particle_screen.dart';
 import 'scene_flashcard_screen.dart';
+import 'word_freq_screen.dart';
 
 /// 메인 셸 — daydream 종이톤 (en 프로토타입 이식).
-/// 홈(인사+히어로+기능 타일 그리드) · 회화(챗 목록 푸시) · 나(리듬+통계) 탭.
+/// 홈(기초·문법·회화·단어) · 회화(챗 목록 푸시) · 프로필 탭. 넓은 화면은 왼쪽 레일.
 class HomeShellScreen extends StatefulWidget {
   const HomeShellScreen({super.key});
 
@@ -29,7 +29,7 @@ class HomeShellScreen extends StatefulWidget {
 }
 
 class _HomeShellScreenState extends State<HomeShellScreen> {
-  int _tab = 0; // 0=홈, 1=나
+  int _tab = 0; // 0=홈, 1=프로필
 
   void _push(Widget screen) {
     Navigator.of(context)
@@ -60,16 +60,52 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
 
   @override
   Widget build(BuildContext context) {
+    final wide = MediaQuery.sizeOf(context).width >= 720;
+    // 홈 상단 = talkverse.uk 파스텔 메시
+    final body = DreamSky(
+      child: SafeArea(
+        bottom: false,
+        child: _tab == 0 ? _home() : _me(),
+      ),
+    );
     return Scaffold(
       backgroundColor: AppTheme.washed,
-      // 홈 상단 = talkverse.uk 파스텔 메시
-      body: DreamSky(
-        child: SafeArea(
-          bottom: false,
-          child: _tab == 0 ? _home() : _me(),
+      body: wide ? Row(children: [_rail(), Expanded(child: body)]) : body,
+      bottomNavigationBar: wide ? null : _tabBar(),
+    );
+  }
+
+  /// 넓은 화면(720↑) 왼쪽 레일. 맨 아래에 앱 소개.
+  Widget _rail() {
+    return NavigationRail(
+      selectedIndex: _tab == 0 ? 0 : 2,
+      labelType: NavigationRailLabelType.all,
+      backgroundColor: AppTheme.paper,
+      onDestinationSelected: (i) {
+        if (i == 1) {
+          _push(const ChatListScreen());
+        } else {
+          setState(() => _tab = i == 0 ? 0 : 1);
+        }
+      },
+      destinations: const [
+        NavigationRailDestination(icon: Text('🏠', style: TextStyle(fontSize: 20)), label: Text('홈')),
+        NavigationRailDestination(icon: Text('💬', style: TextStyle(fontSize: 20)), label: Text('회화')),
+        NavigationRailDestination(icon: Text('👤', style: TextStyle(fontSize: 20)), label: Text('프로필')),
+      ],
+      trailing: Expanded(
+        child: Align(
+          alignment: Alignment.bottomCenter,
+          child: Padding(
+            padding: const EdgeInsets.only(bottom: 16),
+            child: TextButton.icon(
+              onPressed: () => _push(const AboutScreen()),
+              icon: const Icon(Icons.info_outline, size: 18, color: AppTheme.muted),
+              label: const Text('앱 소개', style: TextStyle(color: AppTheme.muted, fontSize: 12)),
+            ),
+          ),
         ),
       ),
-      bottomNavigationBar: _tabBar(),
     );
   }
 
@@ -131,7 +167,6 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
           child: ListView(
             padding: const EdgeInsets.fromLTRB(20, 4, 20, 24),
             children: [
-              const UpdateEntryTile(),
               // 인사
               const Padding(
                 padding: EdgeInsets.fromLTRB(2, 6, 2, 16),
@@ -154,50 +189,43 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
                   ],
                 ),
               ),
+              _sec('기초', 'basics'),
+              _tileLg('🔤', AppTheme.blue, '알파벳·발음', '문자와 성조부터',
+                  onTap: () => _push(const AlphabetScreen())),
+              _sec('문법', 'grammar'),
+              _grid([
+                _tile('✨', AppTheme.purple, '종결사', 'nhé·nha·đó… 말맛',
+                    onTap: () => _push(const ParticleScreen())),
+                _tile('🧩', AppTheme.green2, '기능어', 'được·cho·mà… 작은 단어들',
+                    onTap: () => _push(const FunctionWordScreen())),
+              ]),
               // 우리 동네 지도(Grok UX 시안 03 길거리 지도형) — 장소 핀 = 주제
-              _sec('우리 동네', '8 places'),
+              _sec('회화', 'conversation'),
               const HomeMap(),
               const SizedBox(height: 14),
               // 「오늘의 컷 / 이어서 읽기」(Grok UX 시안 01)
               const TodayCut(),
               const SizedBox(height: 14),
-              _hero(),
-              _sec('학습 루프', '4 steps'),
               _grid([
-                _tile('🗣️', AppTheme.orange, '기초 회화', '상황별 8줄 대화 10개',
-                    step: 1,
-                    onTap: () => _push(ChatListScreen(
-                          repository: DialogueRepository.r1,
-                          title: '기초 회화',
-                          isBasics: true,
-                        ))),
-                _tile('🃏', AppTheme.sky, '표현 암기', '첫인사·칭찬·질문·데이트 카드',
-                    step: 2, onTap: () => _push(const FlashcardScreen())),
                 _tile('💘', AppTheme.pink, '플러팅 팩', '클럽·카페·데이트 대화 10개',
-                    step: 3,
                     onTap: () => _push(ChatListScreen(
                           repository: DialogueRepository.flirt,
                           title: '플러팅 팩',
                           isBasics: true,
                         ))),
                 _tile('💬', AppTheme.green, '챗 대화', '데이팅앱 첫접촉 20세트',
-                    step: 4, onTap: () => _push(const ChatListScreen())),
+                    onTap: () => _push(const ChatListScreen())),
               ]),
               const SizedBox(height: 12),
               _tileLg('🍸', AppTheme.pink, '카페·펍·클럽 회화',
                   '자주 쓰는 200문장 · 한글 보고 말하기',
                   onTap: () => _push(const SceneFlashcardScreen())),
-              _sec('기초 다지기', 'basics'),
-              _grid([
-                _tile('🔤', AppTheme.blue, '알파벳·발음', '문자와 성조부터',
-                    onTap: () => _push(const AlphabetScreen())),
-                _tile('✨', AppTheme.purple, '종결사', 'nhé·nha·đó… 말맛',
-                    onTap: () => _push(const ParticleScreen())),
-              ]),
+              _sec('단어', 'words'),
+              _tileLg('⛰️', AppTheme.orange, '절벽 단어',
+                  'R1~R5 · 회화 빈도 2,000위 · 20어 단원',
+                  onTap: () => _push(const WordFreqScreen())),
               const SizedBox(height: 12),
-              _tileLg('🧩', AppTheme.green2, '기능어',
-                  'được·cho·mà… 문장을 움직이는 작은 단어들',
-                  onTap: () => _push(const FunctionWordScreen())),
+              _hero(),
             ],
           ),
         ),
@@ -412,13 +440,12 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
     return GestureDetector(onTap: onTap, child: child);
   }
 
-  // ───────────────────────── 나 탭 ─────────────────────────
+  // ───────────────────────── 프로필 탭 ─────────────────────────
 
   Widget _me() {
     return Column(
       children: [
-        _topBar('나의 리듬',
-            trailing: const SizedBox(width: 38)),
+        _topBar('프로필', trailing: const SizedBox(width: 38)),
         Expanded(
           child: ListView(
             padding: const EdgeInsets.fromLTRB(20, 4, 20, 24),
@@ -427,125 +454,17 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
               const AccountSection(),
               const SizedBox(height: 4),
               const LearnerTile(), // 회화 속 이름·성별(2026-11-04)
-              const SizedBox(height: 12),
-              // 리듬 카드
-              Container(
-                padding: const EdgeInsets.all(20),
-                decoration: BoxDecoration(
-                  borderRadius: BorderRadius.circular(AppTheme.rXl),
-                  gradient: const LinearGradient(
-                    begin: Alignment.topLeft,
-                    end: Alignment.bottomRight,
-                    colors: [AppTheme.orange, AppTheme.pink],
-                  ),
-                  boxShadow: AppTheme.shadow,
-                ),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    const Text('🔥 매일 5분, 좁게 반복',
-                        style: TextStyle(
-                            color: AppTheme.ink,
-                            fontSize: 17,
-                            fontWeight: FontWeight.w800,
-                            letterSpacing: -0.3)),
-                    const SizedBox(height: 4),
-                    const Text('같은 문장을 좁게 반복할수록 입에 붙어요.\n암기가 아니라 익숙해지기예요.',
-                        style: TextStyle(
-                            color: AppTheme.ink2,
-                            fontSize: 13,
-                            fontWeight: FontWeight.w500,
-                            height: 1.5)),
-                    const SizedBox(height: 14),
-                    SizedBox(
-                      height: 46,
-                      child: Row(
-                        crossAxisAlignment: CrossAxisAlignment.end,
-                        children: [
-                          for (final h in [1.0, 1.0, 1.0, 0.6, 0.3, 0.45, 0.2])
-                            Expanded(
-                              child: Padding(
-                                padding:
-                                    const EdgeInsets.symmetric(horizontal: 3),
-                                child: FractionallySizedBox(
-                                  heightFactor: h,
-                                  child: Container(
-                                    decoration: BoxDecoration(
-                                      color: h == 1.0
-                                          ? AppTheme.ink
-                                          : AppTheme.ink
-                                              .withValues(alpha: 0.18),
-                                      borderRadius: BorderRadius.circular(4),
-                                    ),
-                                  ),
-                                ),
-                              ),
-                            ),
-                        ],
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-              const SizedBox(height: 16),
-              // 통계
-              GridView.count(
-                crossAxisCount: 2,
-                shrinkWrap: true,
-                physics: const NeverScrollableScrollPhysics(),
-                mainAxisSpacing: 12,
-                crossAxisSpacing: 12,
-                childAspectRatio: 2.1,
-                children: [
-                  _stat('3', '연속 학습일'),
-                  _stat('299', '회화 문장'),
-                  _stat('20', '챗 대화 세트'),
-                  _stat(AppPrefs.label, '방언'),
-                ],
-              ),
-              _sec('두 축', 'method'),
-              _listRow('🗣️', AppTheme.green, '호칭 · 관계',
-                  'anh·em·chị — 누가 말하냐가 문장을 바꿔요'),
-              _listRow('🎵', AppTheme.purple, '성조 · 발음',
-                  '남부 5성 — 음이 곧 의미예요'),
-              const SizedBox(height: 4),
+              _sec('설정', 'settings'),
               _listRow('🌏', AppTheme.blue, '방언 전환',
                   '지금: ${AppPrefs.label} — 탭해서 변경',
                   onTap: _reselectDialect),
+              _sec('정보', 'about'),
+              _listRow('ℹ️', AppTheme.green, '앱 소개', '절벽구간 — 단어를 나누는 기준',
+                  onTap: () => _push(const AboutScreen())),
             ],
           ),
         ),
       ],
-    );
-  }
-
-  Widget _stat(String n, String label) {
-    return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
-      decoration: BoxDecoration(
-        color: AppTheme.paper,
-        borderRadius: BorderRadius.circular(AppTheme.rLg),
-        border: Border.all(color: AppTheme.line),
-        boxShadow: AppTheme.shadow,
-      ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        mainAxisAlignment: MainAxisAlignment.center,
-        children: [
-          Text(n,
-              style: const TextStyle(
-                  color: AppTheme.ink,
-                  fontSize: 24,
-                  fontWeight: FontWeight.w800,
-                  letterSpacing: -1)),
-          const SizedBox(height: 1),
-          Text(label,
-              style: const TextStyle(
-                  color: AppTheme.muted,
-                  fontSize: 12,
-                  fontWeight: FontWeight.w600)),
-        ],
-      ),
     );
   }
 
@@ -619,7 +538,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
           // en 프로토타입처럼 '회화' 탭은 화면 전환이 아니라 푸시.
           _tabBtn('💬', '회화', active: false,
               onTap: () => _push(const ChatListScreen())),
-          _tabBtn('🔥', '나', active: _tab == 1,
+          _tabBtn('👤', '프로필', active: _tab == 1,
               onTap: () => setState(() => _tab = 1)),
         ],
       ),
