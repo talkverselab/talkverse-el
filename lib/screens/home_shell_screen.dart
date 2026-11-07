@@ -458,6 +458,12 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
               _listRow('🌏', AppTheme.blue, '방언 전환',
                   '지금: ${AppPrefs.label} — 탭해서 변경',
                   onTap: _reselectDialect),
+              ValueListenableBuilder<bool>(
+                valueListenable: AppPrefs.showRead,
+                builder: (context, on, _) => _listRow('🔤', AppTheme.purple, '한글 독음',
+                    on ? '표시 중 — 탭해서 끄기' : '꺼짐 — 탭해서 켜기',
+                    onTap: AppPrefs.toggleShowRead),
+              ),
               _sec('정보', 'about'),
               _listRow('ℹ️', AppTheme.green, '앱 소개', '절벽구간 — 단어를 나누는 기준',
                   onTap: () => _push(const AboutScreen())),

@@ -1,4 +1,4 @@
-import 'package:flutter/foundation.dart';
+import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// 방언 — 모든 화면은 공통, 콘텐츠(DB)만 이 값으로 북/남 열을 골라 참조한다.
@@ -16,13 +16,22 @@ class AppPrefs {
   static bool dialectChosen = false;
 
   static const _key = 'dialect';
-  static const _readKey = 'show_ko_reading';
+  // 2026-11-07 기본값을 미표시로 바꾸면서 키도 새로 뒀다(옛 저장값 true 를 끌고 오지 않게)
+  static const _readKey = 'show_ko_reading_v2';
 
   /// 한글독음 표시 여부 — 모든 화면 공용 (토글 시 즉시 반영).
-  static final ValueNotifier<bool> showRead = ValueNotifier<bool>(true);
+  static final ValueNotifier<bool> showRead = ValueNotifier<bool>(false);
+
+  /// 어느 화면의 토글이든 같은 안내를 띄우려고 MaterialApp 에 건다.
+  static final messengerKey = GlobalKey<ScaffoldMessengerState>();
 
   static Future<void> toggleShowRead() async {
     showRead.value = !showRead.value;
+    if (showRead.value) {
+      messengerKey.currentState
+        ?..hideCurrentSnackBar()
+        ..showSnackBar(const SnackBar(content: Text('힘들어도 독음을 보지 않고 익혀보세요')));
+    }
     final p = await SharedPreferences.getInstance();
     await p.setBool(_readKey, showRead.value);
   }
@@ -30,7 +39,7 @@ class AppPrefs {
   /// 앱 시작 시 1회 로드 (main에서 runApp 전에 호출).
   static Future<void> load() async {
     final p = await SharedPreferences.getInstance();
-    showRead.value = p.getBool(_readKey) ?? true;
+    showRead.value = p.getBool(_readKey) ?? false;
     final v = p.getString(_key);
     if (v == 'north') {
       dialect = Dialect.north;

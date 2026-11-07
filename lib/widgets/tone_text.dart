@@ -3,16 +3,22 @@ import 'package:flutter/material.dart';
 import '../core/speech_service.dart';
 import '../core/theme.dart';
 import '../data/models/alphabet.dart';
+import '../data/models/dialogue.dart';
 import '../data/repositories/alphabet_repository.dart';
+import '../services/art_service.dart';
+import 'lemma_chips.dart' show showWordSheet;
 
 /// 베트남어 문장에서 **성조가 붙은 글자·특수 글자(ă â đ ê ô ơ ư)** 를 탭하면 작은 팝업으로 성조 이름·설명이 뜬다
 /// — Grok UX 시안 01 「성조 팝업」(일본어앱 한자 팝업 자리). 데이터는 `vi_alphabet.json` 의 tones·letters 를 그대로 쓴다.
+/// [lemmas] 를 주면 문장을 레마 단위로 쪼갠다: 탭 = 단어창, 길게 누름 = 성조 팝업(2026-11-07 공통 개편 §6).
+/// 단어장에 없는 레마는 탭해도 성조 팝업이 뜬다.
 class ToneText extends StatelessWidget {
   final String text;
   final TextStyle style;
   final TextAlign textAlign;
   final int? maxLines;
-  const ToneText({super.key, required this.text, required this.style, this.textAlign = TextAlign.start, this.maxLines});
+  final List<Lemma> lemmas;
+  const ToneText({super.key, required this.text, required this.style, this.textAlign = TextAlign.start, this.maxLines, this.lemmas = const []});
 
   // 성조 부호(결합) → tones[].name
   static const _marks = {'̀': 'huyền', '́': 'sắc', '̉': 'hỏi', '̃': 'ngã', '̣': 'nặng'};
@@ -50,9 +56,33 @@ class ToneText extends StatelessWidget {
 
   static String _stripTone(String ch) => _decompose(ch).replaceAll(RegExp('[̣̀́̉̃]'), '');
 
-  @override
-  Widget build(BuildContext context) {
-    final spans = <InlineSpan>[];
+  static final _letter = RegExp(r'[\p{L}\p{N}]', unicode: true);
+
+  /// 문장 속 레마 자리. 띄어 쓴 조각마다 한 칸(복합어도 줄바꿈되게). 앞에서부터 차례로 찾는다.
+  List<({int start, int end, String base})> _lemmaRanges() {
+    final low = text.toLowerCase();
+    final out = <({int start, int end, String base})>[];
+    var from = 0;
+    bool edge(int i) => i < 0 || i >= low.length || !_letter.hasMatch(low[i]);
+    for (final l in lemmas) {
+      final sf = l.surface.toLowerCase();
+      if (sf.isEmpty) continue;
+      var i = low.indexOf(sf, from);
+      while (i >= 0 && !(edge(i - 1) && edge(i + sf.length))) {
+        i = low.indexOf(sf, i + 1);
+      }
+      if (i < 0) continue;
+      var p = i;
+      for (final part in sf.split(' ')) {
+        out.add((start: p, end: p + part.length, base: l.base));
+        p += part.length + 1;
+      }
+      from = i + sf.length;
+    }
+    return out;
+  }
+
+  void _addChars(BuildContext context, String part, List<InlineSpan> spans) {
     final buf = StringBuffer();
     void flush() {
       if (buf.isNotEmpty) {
@@ -61,7 +91,7 @@ class ToneText extends StatelessWidget {
       }
     }
 
-    for (final ch in text.characters) {
+    for (final ch in part.characters) {
       final tone = toneOf(ch);
       if (tone == null && !isSpecial(ch)) {
         buf.write(ch);
@@ -84,6 +114,45 @@ class ToneText extends StatelessWidget {
       ));
     }
     flush();
+  }
+
+  /// 조각에서 성조 팝업에 띄울 글자: 성조 글자 → 특수 글자 → 없으면 null.
+  String? _popupChar(String token) {
+    String? special;
+    for (final ch in token.characters) {
+      if (toneOf(ch) != null) return ch;
+      if (isSpecial(ch)) special ??= ch;
+    }
+    return special;
+  }
+
+  void _tonePopup(BuildContext context, String token) {
+    final ch = _popupChar(token);
+    if (ch != null) _showPopup(context, ch, toneOf(ch));
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final spans = <InlineSpan>[];
+    var at = 0;
+    for (final r in _lemmaRanges()) {
+      if (r.start < at) continue;
+      _addChars(context, text.substring(at, r.start), spans);
+      final token = text.substring(r.start, r.end);
+      spans.add(WidgetSpan(
+        alignment: PlaceholderAlignment.baseline,
+        baseline: TextBaseline.alphabetic,
+        child: _LemmaToken(
+          token: token,
+          base: r.base,
+          style: style,
+          onMissing: () => _tonePopup(context, token),
+          onLongPress: () => _tonePopup(context, token),
+        ),
+      ));
+      at = r.end;
+    }
+    _addChars(context, text.substring(at), spans);
     return Text.rich(TextSpan(style: style, children: spans), textAlign: textAlign, maxLines: maxLines, overflow: maxLines == null ? TextOverflow.clip : TextOverflow.ellipsis);
   }
 
@@ -104,6 +173,34 @@ class ToneText extends StatelessWidget {
     showDialog<void>(
       context: context,
       builder: (c) => _TonePopup(ch: ch, tone: t, letter: letter),
+    );
+  }
+}
+
+/// 레마 한 조각. 단어장에 있으면 밑줄 색이 진하다.
+class _LemmaToken extends StatelessWidget {
+  final String token, base;
+  final TextStyle style;
+  final VoidCallback onMissing, onLongPress;
+  const _LemmaToken({required this.token, required this.base, required this.style, required this.onMissing, required this.onLongPress});
+
+  @override
+  Widget build(BuildContext context) {
+    return FutureBuilder<WordArt?>(
+      future: ArtService.instance.word(base),
+      builder: (context, s) {
+        final w = s.data;
+        return GestureDetector(
+          behavior: HitTestBehavior.opaque,
+          onTap: () => w == null ? onMissing() : showWordSheet(context, w),
+          onLongPress: onLongPress,
+          child: Text(token,
+              style: style.copyWith(
+                  decoration: TextDecoration.underline,
+                  decorationColor: w == null ? AppTheme.line : AppTheme.accent,
+                  decorationThickness: 1.5)),
+        );
+      },
     );
   }
 }

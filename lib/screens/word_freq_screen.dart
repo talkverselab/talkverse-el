@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show rootBundle;
 
+import '../core/app_prefs.dart';
 import '../core/speech_service.dart';
 import '../core/theme.dart';
 import '../services/art_service.dart';
@@ -108,6 +109,15 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
         backgroundColor: AppTheme.washed,
         foregroundColor: AppTheme.ink,
         elevation: 0,
+        actions: [
+          ValueListenableBuilder<bool>(
+            valueListenable: AppPrefs.showRead,
+            builder: (context, on, _) => TextButton(
+              onPressed: AppPrefs.toggleShowRead,
+              child: Text('독음', style: TextStyle(color: on ? AppTheme.accent : AppTheme.muted, fontWeight: FontWeight.w700)),
+            ),
+          ),
+        ],
         title: const Column(
           mainAxisSize: MainAxisSize.min,
           children: [
@@ -286,8 +296,11 @@ class _Tile extends StatelessWidget {
                   style: TextStyle(fontSize: 9, color: color, fontWeight: FontWeight.w800)),
               const Spacer(),
               Flexible(
-                child: Text(w.reading,
-                    maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 9, color: AppTheme.muted)),
+                child: ValueListenableBuilder<bool>(
+                  valueListenable: AppPrefs.showRead,
+                  builder: (context, on, _) => Text(on ? w.reading : '',
+                      maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 9, color: AppTheme.muted)),
+                ),
               ),
             ]),
             Expanded(

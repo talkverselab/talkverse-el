@@ -32,6 +32,7 @@ class TalkverseApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       title: '베트남어 유니버스',
+      scaffoldMessengerKey: AppPrefs.messengerKey,
       debugShowCheckedModeBanner: false,
       theme: AppTheme.light(),
       themeMode: ThemeMode.light,
