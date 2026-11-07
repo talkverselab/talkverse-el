@@ -100,7 +100,9 @@
     ]
    ],
    "tl_f": "Dạ còn. Mời anh ngồi.",
-   "rd_f": "야 꼰. 머이 안 응오이."
+   "rd_f": "야 꼰. 머이 안 응오이.",
+   "emoji": "😌",
+   "emoji_f": ""
   },
   {
    "num": 3,
@@ -129,7 +131,8 @@
     ]
    ],
    "tl_f": "Em là người Hàn đúng hông?",
-   "rd_f": "엠 라 응어이 한 둥 홍?"
+   "rd_f": "엠 라 응어이 한 둥 홍?",
+   "emoji": "😊"
   },
   {
    "num": 4,
@@ -165,7 +168,8 @@
     ]
    ],
    "tl_f": "Dạ đúng. Sao anh biết hay vậy?",
-   "rd_f": "야 둥. 싸오 안 비엣 하이 버이?"
+   "rd_f": "야 둥. 싸오 안 비엣 하이 버이?",
+   "emoji": "😮"
   },
   {
    "num": 5,
@@ -287,7 +291,8 @@
     ]
    ],
    "tl_f": "Anh biết. Nhưng mà em khóc nhìn dễ thương ghê.",
-   "rd_f": "안 비엣. 니응 마 엠 콕 닌 예 트엉 게."
+   "rd_f": "안 비엣. 니응 마 엠 콕 닌 예 트엉 게.",
+   "emoji": "😏"
   },
   {
    "num": 8,
@@ -309,7 +314,8 @@
      "bánh mì",
      "반 미"
     ]
-   ]
+   ],
+   "emoji": "😳"
   }
  ],
  "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_cafe_s3_grok_rewrite2.md): 초안과 거의 같아 말끝만 참고. Gemini 남부 검수 반영(data/review/dialogues/r1_cafe_s3_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",

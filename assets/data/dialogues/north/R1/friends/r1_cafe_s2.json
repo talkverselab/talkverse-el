@@ -57,7 +57,8 @@
     ]
    ],
    "tl_f": "Chị ăn phở tái hay chín ạ?",
-   "rd_f": "찌 안 퍼 따이 하이 찐 아?"
+   "rd_f": "찌 안 퍼 따이 하이 찐 아?",
+   "emoji": "😊"
   },
   {
    "num": 2,
@@ -142,7 +143,8 @@
     ]
    ],
    "tl_f": "Thế cho chị phở tái nhé.",
-   "rd_f": "테 쪼 찌 퍼 따이 녜."
+   "rd_f": "테 쪼 찌 퍼 따이 녜.",
+   "emoji": "🙂"
   },
   {
    "num": 5,
@@ -161,7 +163,8 @@
     ]
    ],
    "tl_f": "Rau của chị đây ạ.",
-   "rd_f": "자우 꾸어 찌 더이 아."
+   "rd_f": "자우 꾸어 찌 더이 아.",
+   "emoji": "🙏"
   },
   {
    "num": 6,
@@ -197,7 +200,8 @@
     ]
    ],
    "tl_f": "Ơ, chị cho hết vào rồi à? Nhiều thế!",
-   "rd_f": "어, 찌 쪼 헷 바오 조이 아? 니에우 테!"
+   "rd_f": "어, 찌 쪼 헷 바오 조이 아? 니에우 테!",
+   "emoji": "😂"
   },
   {
    "num": 8,
@@ -221,7 +225,8 @@
     ]
    ],
    "tl_f": "Ngon mà! Mai cho chị thêm một rổ nhé!",
-   "rd_f": "응온 마! 마이 쪼 찌 템 못 조 녜!"
+   "rd_f": "응온 마! 마이 쪼 찌 템 못 조 녜!",
+   "emoji": "😜"
   }
  ],
  "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_cafe_s2_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",

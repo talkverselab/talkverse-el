@@ -57,7 +57,9 @@
     ]
    ],
    "tl_f": "Em ơi, bàn này còn trống không em?",
-   "rd_f": "엠 어이, 반 나이 꼰 쫑 콩 엠?"
+   "rd_f": "엠 어이, 반 나이 꼰 쫑 콩 엠?",
+   "emoji": "😊",
+   "emoji_f": ""
   },
   {
    "num": 2,
@@ -132,7 +134,9 @@
     ]
    ],
    "tl_f": "Em là người Hàn đúng không?",
-   "rd_f": "엠 라 응어이 한 둥 콩?"
+   "rd_f": "엠 라 응어이 한 둥 콩?",
+   "emoji": "😊",
+   "emoji_f": ""
   },
   {
    "num": 4,
@@ -163,7 +167,8 @@
     ]
    ],
    "tl_f": "Vâng ạ. Sao anh biết hay thế?",
-   "rd_f": "벙 아. 싸오 안 비엣 하이 테?"
+   "rd_f": "벙 아. 싸오 안 비엣 하이 테?",
+   "emoji": "😮"
   },
   {
    "num": 5,
@@ -202,7 +207,9 @@
     ]
    ],
    "tl_f": "Hôm qua anh thấy em khóc ở xe bánh mì.",
-   "rd_f": "홈 꽈 안 터이 엠 콕 어 쎄 반 미."
+   "rd_f": "홈 꽈 안 터이 엠 콕 어 쎄 반 미.",
+   "emoji": "😏",
+   "emoji_f": ""
   },
   {
    "num": 6,
@@ -329,7 +336,8 @@
      "bánh mì",
      "반 미"
     ]
-   ]
+   ],
+   "emoji": "😳"
   }
  ],
  "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_cafe_s3_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-06 Gemini 3.1 Pro 재검수 반영",

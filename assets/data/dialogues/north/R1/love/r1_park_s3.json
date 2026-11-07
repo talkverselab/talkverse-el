@@ -111,7 +111,9 @@
     ]
    ],
    "tl_f": "Không sao đâu ạ. Nó đáng yêu quá.",
-   "rd_f": "콩 싸오 더우 아. 노 당 이에우 꽈."
+   "rd_f": "콩 싸오 더우 아. 노 당 이에우 꽈.",
+   "emoji": "😌",
+   "emoji_f": ""
   },
   {
    "num": 3,
@@ -146,7 +148,8 @@
    ],
    "tl_f": "Nó tên Bông. Nó thích em thật rồi đấy.",
    "rd_f": "노 뗀 봉. 노 틱 엠 텃 조이 더이.",
-   "ko_f": "이름은 봉이에요. 그쪽을 진짜 좋아하나 봐요."
+   "ko_f": "이름은 봉이에요. 그쪽을 진짜 좋아하나 봐요.",
+   "emoji": "😌"
   },
   {
    "num": 4,
@@ -175,7 +178,9 @@
     ]
    ],
    "tl_f": "Thế chụp ảnh chung với Bông nhé anh?",
-   "rd_f": "테 쭙 아인 쭝 버이 봉 녜 안?"
+   "rd_f": "테 쭙 아인 쭝 버이 봉 녜 안?",
+   "emoji": "😄",
+   "emoji_f": ""
   },
   {
    "num": 5,
@@ -318,7 +323,8 @@
     ]
    ],
    "tl_f": "Ảnh đẹp nhất đời em đấy. Anh gửi cho em nhé ạ?",
-   "rd_f": "아인 뎁 녓 더이 엠 더이. 안 그이 쪼 엠 녜 아?"
+   "rd_f": "아인 뎁 녓 더이 엠 더이. 안 그이 쪼 엠 녜 아?",
+   "emoji": "🥰"
   }
  ],
  "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_park_s3_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_park_s3_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-06 Gemini 3.1 Pro 재검수 반영",

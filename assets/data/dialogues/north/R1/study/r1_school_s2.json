@@ -60,7 +60,8 @@
      "việt",
      "비엣"
     ]
-   ]
+   ],
+   "emoji": "😄"
   },
   {
    "num": 2,
@@ -87,7 +88,8 @@
      "phía",
      "피어"
     ]
-   ]
+   ],
+   "emoji": "☺️"
   },
   {
    "num": 3,
@@ -151,7 +153,8 @@
      "nhìn",
      "닌"
     ]
-   ]
+   ],
+   "emoji": "😟"
   },
   {
    "num": 5,
@@ -205,7 +208,8 @@
      "phải",
      "파이"
     ]
-   ]
+   ],
+   "emoji": "😅"
   },
   {
    "num": 7,
@@ -284,7 +288,8 @@
      "lớp",
      "럽"
     ]
-   ]
+   ],
+   "emoji": "😄"
   }
  ],
  "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_school_s2_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_school_s2_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",

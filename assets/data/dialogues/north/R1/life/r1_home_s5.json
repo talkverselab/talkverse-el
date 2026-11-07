@@ -141,7 +141,8 @@
      "nhà",
      "냐"
     ]
-   ]
+   ],
+   "emoji": "☺️"
   },
   {
    "num": 5,
@@ -168,7 +169,8 @@
      "thức ăn",
      "특 안"
     ]
-   ]
+   ],
+   "emoji": "😌"
   },
   {
    "num": 6,
@@ -254,7 +256,8 @@
      "núi",
      "누이"
     ]
-   ]
+   ],
+   "emoji": "😊"
   }
  ],
  "review": "2026-11-04 남부판(Grok 반영본)에서 북부식으로 옮김. Gemini 남부·북부 검수 대기 · Gemini 북부 검수 반영(data/review/dialogues/r1_home_s5_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",

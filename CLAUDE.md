@@ -121,7 +121,7 @@ adb -s R3CY20HDN2K install --user 0 -r <apk>
 
 **남녀 두 벌(2026-11-07 사용자 결정, 아래 11-04 자동 치환보다 우선)**: 한 편에 같은 장면·반전으로 남자판·여자판 대사를 따로 쓴다(`tl`·`tl_f`). 두 판 다 Grok·Gemini 를 거친다. 친구 `ông(` 편의 B 는 남자 학습자판 남자, 여자 학습자판 여자(`bà`).
 
-**R1 회화 여자판(2026-11-04 사용자 결정 "호칭만 자동 치환" + "연애편 B 를 남자 캐릭터로")**: `python3 tools/make_female_vi.py` 가 턴마다 `tl_f`·`rd_f`(·`ko_f`)를 남자판과 다를 때만 넣는다 — 점원·직원·심사관 편은 A 를 가리키는 anh→chị(제3자 anh chủ 제외), 남부 친구 ông→bà, 연애편 4개(cafe_s3·s4, park_s1·s3)는 anh↔em 맞바꿈 + B = 남자 주인공(`speakers_f`·`scene_f`·`b_gender_f`). 성별이 드러나는 낱말·손질 줄은 `data/female/overrides.json`. 대사를 고치면 이 도구 → `tools/add_lemmas_vi.py`(lemmas_f) 순으로 다시 돌린다. 앱은 학습자가 여자면 `*_f` 를 먼저 쓰고, 목소리는 A = 학습자 성별·B = `b_gender(_f)`.
+**R1 회화 여자판(2026-11-04 사용자 결정 "호칭만 자동 치환" + "연애편 B 를 남자 캐릭터로")**: `python3 tools/make_female_vi.py` 가 턴마다 `tl_f`·`rd_f`(·`ko_f`)를 남자판과 다를 때만 넣는다 — 점원·직원·심사관 편은 A 를 가리키는 anh→chị(제3자 anh chủ 제외), 남부 친구 ông→bà, 연애편 4개(cafe_s3·s4, park_s1·s3)는 anh↔em 맞바꿈 + B = 남자 주인공(`speakers_f`·`scene_f`·`b_gender_f`). 성별이 드러나는 낱말·손질 줄은 `data/female/overrides.json`. 대사를 고치면 이 도구 → `tools/add_lemmas_vi.py`(lemmas_f) → `tools/add_emoji_vi.py`(어조사 이모지) 순으로 다시 돌린다. 앱은 학습자가 여자면 `*_f` 를 먼저 쓰고, 목소리는 A = 학습자 성별·B = `b_gender(_f)`.
 
 ---
 

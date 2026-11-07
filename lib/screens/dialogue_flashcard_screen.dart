@@ -240,7 +240,7 @@ class _DialogueFlashcardScreenState extends State<DialogueFlashcardScreen>
                     fontSize: 12,
                     fontWeight: FontWeight.w800)),
             const SizedBox(height: 12),
-            Text(l.viText,
+            Text(l.viShow,
                 textAlign: TextAlign.center,
                 style: const TextStyle(
                     color: AppTheme.washed,

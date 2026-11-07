@@ -218,7 +218,7 @@ class _Script extends StatelessWidget {
                     const SizedBox(width: 8),
                     Expanded(
                       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                        ToneText(text: l.viText, lemmas: l.lemmas, style: TextStyle(fontSize: on ? 16.5 : 15, fontWeight: FontWeight.w800, color: AppTheme.ink, height: 1.35)),
+                        ToneText(text: l.viShow, lemmas: l.lemmas, style: TextStyle(fontSize: on ? 16.5 : 15, fontWeight: FontWeight.w800, color: AppTheme.ink, height: 1.35)),
                         if (showRead && l.read.isNotEmpty) Text(l.readText, style: const TextStyle(fontSize: 11.5, color: AppTheme.muted)),
                         if (showKo) Text(l.koText, style: const TextStyle(fontSize: 12.5, color: AppTheme.ink2, height: 1.35)),
                       ]),
@@ -307,7 +307,7 @@ class _Caption extends StatelessWidget {
         child: Row(crossAxisAlignment: CrossAxisAlignment.center, children: [
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              ToneText(text: line.viText, lemmas: line.lemmas, style: TextStyle(fontSize: wide ? 20 : 17, fontWeight: FontWeight.w800, color: AppTheme.ink, height: 1.35)),
+              ToneText(text: line.viShow, lemmas: line.lemmas, style: TextStyle(fontSize: wide ? 20 : 17, fontWeight: FontWeight.w800, color: AppTheme.ink, height: 1.35)),
               if (showRead && line.read.isNotEmpty) Text(line.readText, style: const TextStyle(fontSize: 12.5, color: AppTheme.muted)),
               if (showKo) Padding(padding: const EdgeInsets.only(top: 2), child: Text(line.koText, style: const TextStyle(fontSize: 13.5, color: AppTheme.ink2, height: 1.35))),
               // 문장 내용어 → 단어장(2026-11-04)
@@ -454,7 +454,7 @@ class SceneCut extends StatelessWidget {
               child: bubble
                   ? Column(children: [
                       Expanded(child: pic),
-                      _LineStrip(speaker: me ? 'A · 나' : 'B', me: me, text: line.viText, small: c.maxHeight < 220),
+                      _LineStrip(speaker: me ? 'A · 나' : 'B', me: me, text: line.viShow, small: c.maxHeight < 220),
                     ])
                   : pic,
             ),

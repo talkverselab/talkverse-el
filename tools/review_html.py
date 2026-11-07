@@ -43,8 +43,8 @@ def block(g, dialect, label, pre, e):
     for t in e['turns']:
         n = t['num']; alt = ''
         if t.get('tl_f') and t['tl_f'] != t['tl']:
-            alt = f"<div class=fv>여자판: {esc(t['tl_f'])}<br><span class=rd>{esc(t.get('rd_f', ''))}</span>{'<br>' + esc(t['ko_f']) if t.get('ko_f') else ''}</div>"
-        o.append(f"<div class='t {t['speaker']}'><div class=sp>{n} {t['speaker']}</div><div class=tl>{esc(t['tl'])}</div><div class=rd>{esc(t.get('rd', ''))}</div><div class=ko>{esc(t.get('ko', ''))}</div>{alt}{play(g, eid, n)}{box(f'{eid}:{pre}{n}')}</div>")
+            alt = f"<div class=fv>여자판: {esc(t['tl_f'])} {t.get('emoji_f', t.get('emoji', ''))}<br><span class=rd>{esc(t.get('rd_f', ''))}</span>{'<br>' + esc(t['ko_f']) if t.get('ko_f') else ''}</div>"
+        o.append(f"<div class='t {t['speaker']}'><div class=sp>{n} {t['speaker']}</div><div class=tl>{esc(t['tl'])} {t.get('emoji', '')}</div><div class=rd>{esc(t.get('rd', ''))}</div><div class=ko>{esc(t.get('ko', ''))}</div>{alt}{play(g, eid, n)}{box(f'{eid}:{pre}{n}')}</div>")
     o.append('</section>')
     return ''.join(o)
 

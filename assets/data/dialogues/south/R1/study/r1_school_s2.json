@@ -62,7 +62,8 @@
     ]
    ],
    "tl_f": "Hôm nay bà vô lớp tiếng Việt với tui nha?",
-   "rd_f": "홈 나이 바 보 럽 띠엥 비엣 버이 뚜이 냐?"
+   "rd_f": "홈 나이 바 보 럽 띠엥 비엣 버이 뚜이 냐?",
+   "emoji": "😄"
   },
   {
    "num": 2,
@@ -89,7 +90,8 @@
      "im đằng",
      "임 당"
     ]
-   ]
+   ],
+   "emoji": "☺️"
   },
   {
    "num": 3,
@@ -126,7 +128,8 @@
      "khó",
      "코"
     ]
-   ]
+   ],
+   "emoji": "😟"
   },
   {
    "num": 4,
@@ -148,7 +151,8 @@
      "nhìn",
      "닌"
     ]
-   ]
+   ],
+   "emoji": "😟"
   },
   {
    "num": 5,
@@ -180,7 +184,8 @@
      "mới",
      "머이"
     ]
-   ]
+   ],
+   "emoji": "🙂"
   },
   {
    "num": 6,
@@ -283,7 +288,8 @@
      "lớp",
      "럽"
     ]
-   ]
+   ],
+   "emoji": "😄"
   }
  ],
  "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_school_s2_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 Grok 주간 한도(11/9 초기화)로 Grok 재작성 생략 — 한도 풀리면 1회. Gemini 남부 검수 반영(data/review/dialogues/r1_school_s2_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",

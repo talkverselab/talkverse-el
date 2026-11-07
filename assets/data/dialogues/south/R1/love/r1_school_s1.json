@@ -50,7 +50,8 @@
      "hàn",
      "한"
     ]
-   ]
+   ],
+   "emoji": "😲"
   },
   {
    "num": 2,
@@ -72,7 +73,8 @@
      "biết",
      "비엣"
     ]
-   ]
+   ],
+   "emoji": "😲"
   },
   {
    "num": 3,
@@ -168,7 +170,8 @@
      "hàn",
      "한"
     ]
-   ]
+   ],
+   "emoji": "😄"
   },
   {
    "num": 6,
@@ -264,7 +267,8 @@
      "liền",
      "리엔"
     ]
-   ]
+   ],
+   "emoji": "😳"
   }
  ],
  "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_school_s1_grok_rewrite2.md) 좋은 줄 반영. Gemini 남부 검수 반영(r1_school_s1_gemini.md: lớn·chỉ·호칭·끝줄) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",

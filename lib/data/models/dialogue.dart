@@ -20,6 +20,9 @@ class DialogueLine {
   final String? viF, koF, readF;
   final List<Lemma>? lemmasF;
 
+  /// 문장 끝 어조사에 맞춘 이모지(`tools/add_emoji_vi.py`). 화면에만 쓴다 — 음성·단어 조회에는 [viText].
+  final String? emojiM, emojiF;
+
   /// B 음성 성별(남자판·여자판). A 는 학습자 성별을 따른다.
   final bool bMale, bMaleF;
 
@@ -38,6 +41,8 @@ class DialogueLine {
     this.koF,
     this.readF,
     this.lemmasF,
+    this.emojiM,
+    this.emojiF,
     this.bMale = false,
     bool? bMaleF,
   })  : lemmasM = lemmas,
@@ -47,6 +52,11 @@ class DialogueLine {
   bool get isA => sp == 'A';
   bool get hasName => DialogueAudio.line(ep, num) == null && (vi.contains('{name}') || ko.contains('{name}'));
   String get viText => DialogueAudio.line(ep, num)?.text ?? AppPrefs.fill(_f ? (viF ?? vi) : vi);
+  String get viShow {
+    final e = _f ? (emojiF ?? emojiM) : emojiM;
+    return e == null || e.isEmpty ? viText : '$viText $e';
+  }
+
   String get koText => DialogueAudio.line(ep, num)?.ko ?? AppPrefs.fill(_f ? (koF ?? ko) : ko, hangul: true);
   String get readText => DialogueAudio.line(ep, num)?.rd ?? AppPrefs.fill(_f ? (readF ?? read) : read, hangul: true);
   List<Lemma> get lemmas => _f ? (lemmasF ?? lemmasM) : lemmasM;
@@ -129,6 +139,8 @@ class Dialogue {
             koF: t['ko_f'] as String?,
             readF: t['rd_f'] as String?,
             lemmasF: _lemmas(t['lemmas_f']),
+            emojiM: t['emoji'] as String?,
+            emojiF: t['emoji_f'] as String?,
             bMale: j['b_gender'] == 'male',
             bMaleF: j['b_gender_f'] == null ? null : j['b_gender_f'] == 'male',
           ),

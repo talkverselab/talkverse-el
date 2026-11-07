@@ -150,7 +150,8 @@
    "twist": false,
    "lemmas": [],
    "tl_f": "Rau của chị nè.",
-   "rd_f": "라우 꾸어 찌 네."
+   "rd_f": "라우 꾸어 찌 네.",
+   "emoji": "🙏"
   },
   {
    "num": 6,
@@ -220,7 +221,8 @@
     ]
    ],
    "tl_f": "Ngon mà! Mai cho chị thêm một rổ nữa nha!",
-   "rd_f": "응온 마! 마이 쪼 찌 템 못 로 느어 냐!"
+   "rd_f": "응온 마! 마이 쪼 찌 템 못 로 느어 냐!",
+   "emoji": "😜"
   }
  ],
  "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_cafe_s2_grok_rewrite2.md) 좋은 줄 반영. Gemini 남부 검수 반영(r1_cafe_s2_gemini.md: 점원 ạ·rau của anh·숲 비유 삭제·호칭) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
