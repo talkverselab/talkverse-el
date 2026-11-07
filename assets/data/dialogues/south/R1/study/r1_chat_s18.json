@@ -18,19 +18,24 @@
   "B": "cô(베트남어 선생님)"
  },
  "register": "polite",
- "twist": 3,
+ "twist": 6,
  "twist_type": "slip",
  "flags": [],
- "expressions": [],
- "review": "2026-11-06 초안, Grok 재작성 대기",
+ "expressions": [
+  "yếu",
+  "nghỉ học",
+  "sốt",
+  "dấu sắc"
+ ],
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_chat_s18_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Dạ cô ơi, hôm nay em yêu quá.",
-   "rd": "· · · · · · · ·",
-   "ko": "선생님, 오늘 너무 사랑해요.",
+   "tl": "Dạ cô ơi, hôm nay em yêu quá cô.",
+   "rd": "야 꼬 어이, 홈 나이 엠 이에우 꽈 꼬.",
+   "ko": "선생님, 오늘 저 너무 사랑해요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -38,12 +43,12 @@
     [
      "hôm nay",
      "hôm nay",
-     "· ·"
+     "홈 나이"
     ],
     [
      "yêu",
      "yêu",
-     "·"
+     "이에우"
     ]
    ]
   },
@@ -51,7 +56,7 @@
    "num": 2,
    "speaker": "B",
    "tl": "Ủa, em yêu ai vậy?",
-   "rd": "· · · · ·",
+   "rd": "우어, 엠 이에우 아이 버이?",
    "ko": "어, 누구를 사랑해요?",
    "note": "",
    "tags": [],
@@ -60,124 +65,109 @@
     [
      "yêu",
      "yêu",
-     "·"
+     "이에우"
     ]
    ]
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Dạ em yêu cô, nên em nghỉ học nha.",
-   "rd": "· · · · · · · · ·",
-   "ko": "선생님을 사랑해서 수업 쉴게요.",
+   "tl": "Dạ em yêu cô ghê, cho em nghỉ học nha cô.",
+   "rd": "야 엠 이에우 꼬 게, 쪼 엠 응이 혹 냐 꼬.",
+   "ko": "선생님을 너무 사랑해서요, 수업 쉬게 해 주세요.",
    "note": "",
    "tags": [],
-   "twist": true,
+   "twist": false,
    "lemmas": [
     [
      "yêu",
      "yêu",
-     "·"
-    ],
-    [
-     "nên",
-     "nên",
-     "·"
+     "이에우"
     ],
     [
      "nghỉ",
      "nghỉ",
-     "·"
+     "응이"
     ],
     [
      "học",
      "học",
-     "·"
+     "혹"
     ]
    ]
   },
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Trời đất! Em nói gì vậy em?",
-   "rd": "· · · · · · ·",
-   "ko": "세상에! 무슨 말이에요?",
+   "tl": "Trời ơi em! Ủa… em nói gì vậy?",
+   "rd": "쩌이 어이 엠! 우어… 엠 노이 이 버이?",
+   "ko": "세상에! 어… 무슨 말이에요?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "đất",
-     "đất",
-     "·"
-    ],
-    [
      "nói",
      "nói",
-     "·"
+     "노이"
     ],
     [
      "gì",
      "gì",
-     "·"
+     "이"
     ]
    ]
   },
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Dạ em bị sốt, em yêu lắm cô.",
-   "rd": "· · · · · · · ·",
-   "ko": "열이 나요, 많이 사랑해요.",
+   "tl": "Dạ em sốt cao lắm, em yêu ghê cô ơi.",
+   "rd": "야 엠 쏫 까오 람, 엠 이에우 게 꼬 어이.",
+   "ko": "열이 많이 나요, 너무 사랑해요, 선생님.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "bị",
-     "bị",
-     "·"
-    ],
-    [
      "sốt",
      "sốt",
-     "·"
+     "쏫"
     ],
     [
      "yêu",
      "yêu",
-     "·"
+     "이에우"
     ]
    ]
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "À, em \"yếu\" hả? Dấu sắc mà em!",
-   "rd": "· · · · · · · ·",
-   "ko": "아, 약하다고요? 성조 올려야죠!",
+   "tl": "À, em \"yếu\" hả? Lên dấu sắc nha em!",
+   "rd": "아, 엠 \"이에우\" 하? 렌 여우 싹 냐 엠!",
+   "ko": "아, 약하다고요? 성조를 올려야죠!",
    "note": "",
    "tags": [],
-   "twist": false,
+   "twist": true,
    "lemmas": [
     [
      "yếu",
      "yếu",
-     "·"
+     "이에우"
     ],
     [
-     "Dấu sắc",
      "dấu sắc",
-     "· ·"
+     "dấu sắc",
+     "여우 싹"
     ]
    ]
   },
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Dạ đúng rồi! Em yếu, hông yêu!",
-   "rd": "· · · · · · ·",
-   "ko": "맞아요! 약해요, 사랑 아니고요!",
+   "tl": "Dạ đúng rồi! Em yếu, hông phải yêu đâu cô.",
+   "rd": "야 둥 로이! 엠 이에우, 홍 파이 이에우 더우 꼬.",
+   "ko": "맞아요! 약해요, 사랑이 아니라요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -185,44 +175,49 @@
     [
      "đúng",
      "đúng",
-     "·"
+     "둥"
     ],
     [
      "yếu",
      "yếu",
-     "·"
+     "이에우"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
     ],
     [
      "yêu",
      "yêu",
-     "·"
+     "이에우"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
     ]
    ]
   },
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Vậy nghỉ đi. Mà đừng yêu cô nha.",
-   "rd": "· · · · · · · ·",
-   "ko": "그럼 쉬어요. 근데 저 사랑하지 마요.",
+   "tl": "Nghỉ đi em. Cô cũng yếu tim luôn.",
+   "rd": "응이 디 엠. 꼬 꿍 이에우 띰 루온.",
+   "ko": "쉬어요. 선생님 심장 떨어질 뻔했어요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
+     "Nghỉ",
      "nghỉ",
-     "nghỉ",
-     "·"
+     "응이"
     ],
     [
-     "đừng",
-     "đừng",
-     "·"
-    ],
-    [
-     "yêu",
-     "yêu",
-     "·"
+     "yếu",
+     "yếu",
+     "이에우"
     ]
    ]
   }

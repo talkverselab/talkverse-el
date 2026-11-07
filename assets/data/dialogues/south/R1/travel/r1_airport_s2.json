@@ -15,112 +15,106 @@
  "scene": "공항 체크인. 할머니가 싸 준 음식 때문에 짐이 무거워 학습자가 옷을 겹겹이 입고 음식을 먹어 치운다",
  "speakers": {
   "A": "{name}",
-  "B": "chị(공항 체크인 직원)"
+  "B": "em(공항 직원)"
  },
  "register": "polite",
  "twist": 6,
  "twist_type": "chaos",
  "flags": [],
- "expressions": [],
- "review": "2026-11-06 초안, Grok 재작성 대기",
- "b_gender": "female",
+ "expressions": [
+  "vali",
+  "ký",
+  "mặc thêm",
+  "áo khoác"
+ ],
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_airport_s2_gemini.md)",
+ "b_gender": "male",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Vali của em nặng hơn năm ký nha.",
-   "rd": "· · · · · · · ·",
+   "tl": "Dạ vali của anh quá năm ký rồi đó.",
+   "rd": "야 발리 꾸어 안 꽈 남 끼 로이 도.",
    "ko": "캐리어가 5킬로 초과예요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "nặng",
-     "nặng",
-     "·"
-    ],
-    [
-     "hơn",
-     "hơn",
-     "·"
-    ],
-    [
      "ký",
      "ký",
-     "·"
+     "끼"
     ]
-   ]
+   ],
+   "tl_f": "Dạ vali của chị quá năm ký rồi đó.",
+   "rd_f": "야 발리 꾸어 찌 꽈 남 끼 로이 도."
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Dạ? Toàn đồ ăn bà cho mà chị.",
-   "rd": "· · · · · · · ·",
-   "ko": "네? 할머니가 주신 음식뿐인데요.",
+   "tl": "Trời, toàn đồ ăn bà cho mà em.",
+   "rd": "쩌이, 또안 도 안 바 쪼 마 엠.",
+   "ko": "세상에, 할머니가 주신 음식뿐인데요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Toàn",
      "toàn",
-     "·"
+     "toàn",
+     "또안"
     ],
     [
      "đồ ăn",
      "đồ ăn",
-     "· ·"
+     "도 안"
     ]
    ]
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Em trả thêm tiền hoặc bỏ bớt ra đi.",
-   "rd": "· · · · · · · · ·",
+   "tl": "Dạ anh đóng thêm tiền hay bỏ bớt ra nha.",
+   "rd": "야 안 동 템 띠엔 하이 보 벗 라 냐.",
    "ko": "돈을 더 내거나 좀 빼세요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "trả",
-     "trả",
-     "·"
+     "đóng",
+     "đóng",
+     "동"
     ],
     [
      "thêm",
      "thêm",
-     "·"
+     "템"
     ],
     [
      "tiền",
      "tiền",
-     "·"
-    ],
-    [
-     "hoặc",
-     "hoặc",
-     "·"
+     "띠엔"
     ],
     [
      "bỏ",
      "bỏ",
-     "·"
+     "보"
     ],
     [
      "bớt",
      "bớt",
-     "·"
+     "벗"
     ]
-   ]
+   ],
+   "tl_f": "Dạ chị đóng thêm tiền hay bỏ bớt ra nha.",
+   "rd_f": "야 찌 동 템 띠엔 하이 보 벗 라 냐."
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Dạ để em mặc thêm áo vô.",
-   "rd": "· · · · · · ·",
+   "tl": "Vậy để anh mặc thêm áo vô luôn.",
+   "rd": "버이 데 안 막 템 아오 보 루온.",
    "ko": "옷을 더 껴입을게요.",
    "note": "",
    "tags": [],
@@ -129,31 +123,33 @@
     [
      "để",
      "để",
-     "·"
+     "데"
     ],
     [
      "mặc",
      "mặc",
-     "·"
+     "막"
     ],
     [
      "thêm",
      "thêm",
-     "·"
+     "템"
     ],
     [
      "áo",
      "áo",
-     "·"
+     "아오"
     ]
-   ]
+   ],
+   "tl_f": "Vậy để chị mặc thêm áo vô luôn.",
+   "rd_f": "버이 데 찌 막 템 아오 보 루온."
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Ủa, em mặc mấy cái áo rồi?",
-   "rd": "· · · · · · ·",
-   "ko": "어, 몇 벌째예요?",
+   "tl": "Ủa, anh mặc mấy lớp rồi vậy?",
+   "rd": "우어, 안 막 머이 럽 로이 버이?",
+   "ko": "어, 몇 겹째예요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -161,79 +157,86 @@
     [
      "mặc",
      "mặc",
-     "·"
+     "막"
     ],
     [
-     "áo",
-     "áo",
-     "·"
+     "lớp",
+     "lớp",
+     "럽"
     ]
-   ]
+   ],
+   "tl_f": "Ủa, chị mặc mấy lớp rồi vậy?",
+   "rd_f": "우어, 찌 막 머이 럽 로이 버이?"
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Dạ năm cái… với hai cái quần.",
-   "rd": "· · · · · · ·",
-   "ko": "다섯 벌요… 바지도 두 벌요.",
+   "tl": "Năm cái áo, hai cái quần, ba cái áo khoác.",
+   "rd": "남 까이 아오, 하이 까이 꾸언, 바 까이 아오 코악.",
+   "ko": "윗옷 다섯, 바지 둘, 외투 셋이요.",
    "note": "",
    "tags": [],
    "twist": true,
    "lemmas": [
     [
+     "áo",
+     "áo",
+     "아오"
+    ],
+    [
      "quần",
      "quần",
-     "·"
+     "꾸언"
+    ],
+    [
+     "áo khoác",
+     "áo khoác",
+     "아오 코악"
     ]
    ]
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Đừng xỉu nha. Giờ còn dư một ký.",
-   "rd": "· · · · · · · ·",
-   "ko": "쓰러지지 마요. 아직 1킬로 남았어요.",
+   "tl": "Trời ơi đừng xỉu nha! Còn dư một ký.",
+   "rd": "쩌이 어이 등 씨우 냐! 꼰 여 못 끼.",
+   "ko": "세상에, 쓰러지지 마요! 아직 1킬로 넘어요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Đừng",
      "đừng",
-     "·"
+     "đừng",
+     "등"
     ],
     [
      "xỉu",
      "xỉu",
-     "·"
+     "씨우"
     ],
     [
-     "Giờ",
-     "giờ",
-     "·"
-    ],
-    [
+     "Còn",
      "còn",
-     "còn",
-     "·"
+     "꼰"
     ],
     [
      "dư",
      "dư",
-     "·"
+     "여"
     ],
     [
      "ký",
      "ký",
-     "·"
+     "끼"
     ]
    ]
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Dạ em ăn liền một ký bánh đây!",
-   "rd": "· · · · · · · ·",
+   "tl": "Vậy anh ăn liền một ký bánh nè!",
+   "rd": "버이 안 안 리엔 못 끼 반 네!",
    "ko": "빵 1킬로 지금 먹을게요!",
    "note": "",
    "tags": [],
@@ -242,24 +245,21 @@
     [
      "ăn liền",
      "ăn liền",
-     "· ·"
+     "안 리엔"
     ],
     [
      "ký",
      "ký",
-     "·"
+     "끼"
     ],
     [
      "bánh",
      "bánh",
-     "·"
-    ],
-    [
-     "đây",
-     "đây",
-     "·"
+     "반"
     ]
-   ]
+   ],
+   "tl_f": "Vậy chị ăn liền một ký bánh nè!",
+   "rd_f": "버이 찌 안 리엔 못 끼 반 네!"
   }
  ]
 }

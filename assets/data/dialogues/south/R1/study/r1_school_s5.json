@@ -18,18 +18,23 @@
   "B": "bạn(학교 친구)"
  },
  "register": "polite",
- "twist": 6,
+ "twist": 8,
  "twist_type": "slip",
  "flags": [],
- "expressions": [],
- "review": "2026-11-06 초안, Grok 재작성 대기",
+ "expressions": [
+  "sẽ",
+  "sau lưng",
+  "chỉ bài",
+  "thi lại"
+ ],
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_school_s5_gemini.md)",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Bạn ơi, câu ba viết \"sẽ\" hay \"và\"?",
-   "rd": "· · · · · · · ·",
+   "tl": "Bà ơi, câu ba ghi \"sẽ\" hay \"và\" vậy?",
+   "rd": "바 어이, 꺼우 바 기 \"쌔\" 하이 \"바\" 버이?",
    "ko": "3번에 sẽ 써, và 써?",
    "note": "",
    "tags": [],
@@ -38,20 +43,15 @@
     [
      "câu",
      "câu",
-     "·"
-    ],
-    [
-     "viết",
-     "viết",
-     "·"
+     "꺼우"
     ]
    ]
   },
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Suỵt! Cô đang đứng sau lưng bạn kìa.",
-   "rd": "· · · · · · · ·",
+   "tl": "Suỵt! Cô đang đứng sau lưng ông kìa.",
+   "rd": "쑤잇! 꼬 당 등 싸우 릉 옹 끼어.",
    "ko": "쉿! 선생님이 네 뒤에 계셔.",
    "note": "",
    "tags": [],
@@ -60,26 +60,28 @@
     [
      "Suỵt",
      "suỵt",
-     "·"
+     "쑤잇"
     ],
     [
      "đứng",
      "đứng",
-     "·"
+     "등"
     ],
     [
      "lưng",
      "lưng",
-     "·"
+     "릉"
     ]
-   ]
+   ],
+   "tl_f": "Suỵt! Cô đang đứng sau lưng bà kìa.",
+   "rd_f": "쑤잇! 꼬 당 등 싸우 릉 바 끼어."
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Sau lưng hả? Mình đâu có thấy gì.",
-   "rd": "· · · · · · · ·",
-   "ko": "뒤에? 아무것도 안 보이는데.",
+   "tl": "Ủa, sau lưng hả? Tui hông thấy gì hết.",
+   "rd": "우어, 싸우 릉 하? 뚜이 홍 터이 이 헷.",
+   "ko": "어, 뒤에? 아무것도 안 보이는데.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -87,53 +89,58 @@
     [
      "lưng",
      "lưng",
-     "·"
-    ],
-    [
-     "đâu",
-     "đâu",
-     "·"
+     "릉"
     ],
     [
      "thấy",
      "thấy",
-     "·"
+     "터이"
     ],
     [
      "gì",
      "gì",
-     "·"
+     "이"
     ]
    ]
   },
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Bạn quay lại đi, chậm chậm thôi.",
-   "rd": "· · · · · · ·",
-   "ko": "돌아봐, 천천히.",
+   "tl": "Quay từ từ thôi nha, đừng để cô thấy.",
+   "rd": "꽈이 뜨 뜨 토이 냐, 등 데 꼬 터이.",
+   "ko": "천천히 돌아봐, 들키지 말고.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "chậm",
-     "chậm",
-     "·"
+     "từ từ",
+     "từ từ",
+     "뜨 뜨"
     ],
     [
-     "chậm",
-     "chậm",
-     "·"
+     "đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "터이"
     ]
    ]
   },
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Dạ… em chào cô. Cô khỏe hông?",
-   "rd": "· · · · · · ·",
-   "ko": "네… 안녕하세요, 선생님. 잘 지내세요?",
+   "tl": "Dạ em chào cô. Cô khỏe hông cô?",
+   "rd": "야 엠 짜오 꼬. 꼬 코에 홍 꼬?",
+   "ko": "안녕하세요, 선생님. 잘 지내세요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -141,21 +148,77 @@
     [
      "chào",
      "chào",
-     "·"
+     "짜오"
     ],
     [
      "khỏe",
      "khỏe",
-     "·"
+     "코에"
     ]
    ]
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Cô nói bạn viết \"sẽ\" rồi nộp bài đi.",
-   "rd": "· · · · · · · · ·",
+   "tl": "Cô nói ông ghi \"sẽ\" rồi nộp bài đi.",
+   "rd": "꼬 노이 옹 기 \"쌔\" 로이 놉 바이 디.",
    "ko": "선생님이 sẽ 쓰고 내래.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "nộp",
+     "nộp",
+     "놉"
+    ],
+    [
+     "bài",
+     "bài",
+     "바이"
+    ]
+   ],
+   "tl_f": "Cô nói bà ghi \"sẽ\" rồi nộp bài đi.",
+   "rd_f": "꼬 노이 바 기 \"쌔\" 로이 놉 바이 디."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Ủa thiệt hả? Cô chỉ bài cho tui luôn hả?",
+   "rd": "우어 티엣 하? 꼬 찌 바이 쪼 뚜이 루온 하?",
+   "ko": "어, 진짜? 선생님이 아예 답을 알려 주신 거야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thiệt",
+     "thiệt",
+     "티엣"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "bài",
+     "bài",
+     "바이"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Hông! Cô nói tuần sau ông thi lại nha.",
+   "rd": "홍! 꼬 노이 뚜언 싸우 옹 티 라이 냐.",
+   "ko": "아니! 다음 주에 재시험 보래.",
    "note": "",
    "tags": [],
    "twist": true,
@@ -163,68 +226,16 @@
     [
      "nói",
      "nói",
-     "·"
-    ],
-    [
-     "viết",
-     "viết",
-     "·"
-    ],
-    [
-     "nộp",
-     "nộp",
-     "·"
-    ],
-    [
-     "bài",
-     "bài",
-     "·"
-    ]
-   ]
-  },
-  {
-   "num": 7,
-   "speaker": "A",
-   "tl": "Ủa, cô chỉ bài cho mình hả?",
-   "rd": "· · · · · · ·",
-   "ko": "어, 선생님이 답을 알려 주셨어?",
-   "note": "",
-   "tags": [],
-   "twist": false,
-   "lemmas": [
-    [
-     "chỉ",
-     "chỉ",
-     "·"
-    ],
-    [
-     "bài",
-     "bài",
-     "·"
-    ]
-   ]
-  },
-  {
-   "num": 8,
-   "speaker": "B",
-   "tl": "Hông, cô nói bạn sẽ thi lại tuần sau.",
-   "rd": "· · · · · · · · ·",
-   "ko": "아니, 다음 주에 재시험 본다고.",
-   "note": "",
-   "tags": [],
-   "twist": false,
-   "lemmas": [
-    [
-     "nói",
-     "nói",
-     "·"
+     "노이"
     ],
     [
      "tuần",
      "tuần",
-     "·"
+     "뚜언"
     ]
-   ]
+   ],
+   "tl_f": "Hông! Cô nói tuần sau bà thi lại nha.",
+   "rd_f": "홍! 꼬 노이 뚜언 싸우 바 티 라이 냐."
   }
  ]
 }
