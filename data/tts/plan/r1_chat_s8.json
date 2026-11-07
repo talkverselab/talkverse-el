@@ -1,6 +1,9 @@
 {
  "ep": "r1_chat_s8",
  "cast": {
+  "B": "man_y"
+ },
+ "cast_f": {
   "B": "woman_y"
  },
  "turns": {

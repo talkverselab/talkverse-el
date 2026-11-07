@@ -14,7 +14,7 @@ AS_CHI = {'r1_airport_s2', 'r1_cafe_s1', 'r1_cafe_s2', 'r1_home_s3', 'r1_moto_s2
 FRIEND_ONG = {'r1_school_s5', 'r1_rooftop_s1', 'r1_rooftop_s3', 'r1_rooftop_s4', 'r1_school_s2', 'r1_chat_s2', 'r1_chat_s8', 'r1_karaoke_s1', 'r1_chat_s15'}  # 남부 친구가 A 를 ông → bà
 LOVE = {'r1_cafe_s3', 'r1_cafe_s4', 'r1_park_s1', 'r1_park_s3', 'r1_chat_s1', 'r1_chat_s4', 'r1_cafe_s5', 'r1_park_s4', 'r1_hotel_s1', 'r1_chat_s7', 'r1_chat_s9', 'r1_beach_s1', 'r1_chat_s10', 'r1_chat_s11', 'r1_food_s2', 'r1_rain_s2', 'r1_rooftop_s5', 'r1_chat_s13', 'r1_moto_s8', 'r1_chat_s16', 'r1_cinema_s1', 'r1_chat_s17', 'r1_park_s5', 'r1_bookstore_s1', 'r1_beach_s2', 'r1_grab_s1'}
 READ = {'anh': '안', 'chị': '찌', 'em': '엠', 'ông': '옹', 'bà': '바'}
-MALE_B = ('chú', 'cán bộ', 'em(카페', 'em(퍼', 'em(호텔', 'em(공항')  # 조연 시트: 점원 em = 10대 후반 남
+MALE_B = ('chú', 'cán bộ', 'ông(', 'em(카페', 'em(퍼', 'em(호텔', 'em(공항')  # 조연 시트: 점원 em = 10대 후반 남
 P = '"\'“”().,!?…:;'
 
 
@@ -69,6 +69,9 @@ def main():
             d['speakers_f'] = {'A': '{name}', 'B': 'anh(남자 주인공)'}
             d['scene_f'] = ov.get('scene') or d['scene'].replace('그녀', '그')
             d['b_gender_f'] = 'male'
+        if bsp.startswith('ông('):  # 남자 학습자의 남자 친구 ↔ 여자 학습자의 여자 친구(bà)
+            d['speakers_f'] = {'A': '{name}', 'B': bsp.replace('ông(', 'bà(', 1)}
+            d['b_gender_f'] = 'female'
         out = json.dumps(d, ensure_ascii=False, indent=1) + '\n'
         if out != open(f, encoding='utf-8').read():
             open(f, 'w', encoding='utf-8').write(out); n += 1

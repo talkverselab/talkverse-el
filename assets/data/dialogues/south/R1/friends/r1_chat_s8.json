@@ -29,7 +29,7 @@
   "thả tim"
  ],
  "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_chat_s8_gemini.md)",
- "b_gender": "female",
+ "b_gender": "male",
  "turns": [
   {
    "num": 1,
@@ -293,5 +293,10 @@
    "tl_f": "Tiêu rồi bà ơi! Tối nay uống nước nhiều nha.",
    "rd_f": "띠에우 로이 바 어이! 또이 나이 우옹 느억 니에우 냐."
   }
- ]
+ ],
+ "speakers_f": {
+  "A": "{name}",
+  "B": "bà(베트남 친구)"
+ },
+ "b_gender_f": "female"
 }

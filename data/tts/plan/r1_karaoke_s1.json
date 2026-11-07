@@ -1,6 +1,9 @@
 {
  "ep": "r1_karaoke_s1",
  "cast": {
+  "B": "man_y"
+ },
+ "cast_f": {
   "B": "woman_y"
  },
  "turns": {
