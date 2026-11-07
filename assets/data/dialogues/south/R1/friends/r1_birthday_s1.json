@@ -33,7 +33,14 @@
    "ko": "이리 와서 이것 좀 봐.",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "đây",
+     "đây",
+     "·"
+    ]
+   ]
   },
   {
    "num": 2,
@@ -43,7 +50,24 @@
    "ko": "뭐야? 왜 불을 껐어?",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Gì",
+     "gì",
+     "·"
+    ],
+    [
+     "Sao tắt",
+     "sao tắt",
+     "· ·"
+    ],
+    [
+     "đèn",
+     "đèn",
+     "·"
+    ]
+   ]
   },
   {
    "num": 3,
@@ -53,7 +77,29 @@
    "ko": "생일 축하해! 놀랐지?",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Chúc mừng",
+     "chúc mừng",
+     "· ·"
+    ],
+    [
+     "sinh nhật",
+     "sinh nhật",
+     "· ·"
+    ],
+    [
+     "Bất ngờ",
+     "bất ngờ",
+     "· ·"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "·"
+    ]
+   ]
   },
   {
    "num": 4,
@@ -63,7 +109,19 @@
    "ko": "세상에, 기억했어? 너무 감동이야.",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "nhớ",
+     "nhớ",
+     "·"
+    ],
+    [
+     "cảm động",
+     "cảm động",
+     "· ·"
+    ]
+   ]
   },
   {
    "num": 5,
@@ -73,7 +131,29 @@
    "ko": "촛불 불어, 우리가 케이크 주문했어.",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Thổi",
+     "thổi",
+     "·"
+    ],
+    [
+     "nến",
+     "nến",
+     "·"
+    ],
+    [
+     "đặt",
+     "đặt",
+     "·"
+    ],
+    [
+     "bánh",
+     "bánh",
+     "·"
+    ]
+   ]
   },
   {
    "num": 6,
@@ -83,7 +163,29 @@
    "ko": "근데 케이크에 뭐라고 쓴 거야?",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "chữ",
+     "chữ",
+     "·"
+    ],
+    [
+     "trên",
+     "trên",
+     "·"
+    ],
+    [
+     "bánh",
+     "bánh",
+     "·"
+    ],
+    [
+     "gì",
+     "gì",
+     "·"
+    ]
+   ]
   },
   {
    "num": 7,
@@ -93,7 +195,24 @@
    "ko": "'김치 생일 축하해'야.",
    "note": "",
    "tags": [],
-   "twist": true
+   "twist": true,
+   "lemmas": [
+    [
+     "Chúc mừng",
+     "chúc mừng",
+     "· ·"
+    ],
+    [
+     "sinh nhật",
+     "sinh nhật",
+     "· ·"
+    ],
+    [
+     "Kim Chi",
+     "kim chi",
+     "· ·"
+    ]
+   ]
   },
   {
    "num": 8,
@@ -103,7 +222,34 @@
    "ko": "내 이름은 김치가 아니야!",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Tên",
+     "tên",
+     "·"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "·"
+    ],
+    [
+     "phải",
+     "phải",
+     "·"
+    ],
+    [
+     "Kim Chi",
+     "kim chi",
+     "· ·"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "·"
+    ]
+   ]
   }
  ]
 }

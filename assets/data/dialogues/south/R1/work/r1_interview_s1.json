@@ -33,7 +33,24 @@
    "ko": "앉으세요. 소개해 보세요.",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Mời",
+     "mời",
+     "·"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "·"
+    ],
+    [
+     "giới thiệu",
+     "giới thiệu",
+     "· ·"
+    ]
+   ]
   },
   {
    "num": 2,
@@ -43,7 +60,29 @@
    "ko": "네, 저는 한국인이고 서른 살입니다.",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "người",
+     "người",
+     "·"
+    ],
+    [
+     "Hàn Quốc",
+     "hàn quốc",
+     "· ·"
+    ],
+    [
+     "ba mươi",
+     "ba mươi",
+     "· ·"
+    ],
+    [
+     "tuổi",
+     "tuổi",
+     "·"
+    ]
+   ]
   },
   {
    "num": 3,
@@ -53,7 +92,29 @@
    "ko": "베트남어는 잘하세요?",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "·"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "·"
+    ],
+    [
+     "Việt",
+     "việt",
+     "·"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "·"
+    ]
+   ]
   },
   {
    "num": 4,
@@ -63,7 +124,24 @@
    "ko": "네. 어제는 말싸움까지 했어요.",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Hôm qua",
+     "hôm qua",
+     "· ·"
+    ],
+    [
+     "còn",
+     "còn",
+     "·"
+    ],
+    [
+     "cãi lộn",
+     "cãi lộn",
+     "· ·"
+    ]
+   ]
   },
   {
    "num": 5,
@@ -73,7 +151,14 @@
    "ko": "누구랑요?",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Cãi",
+     "cãi",
+     "·"
+    ]
+   ]
   },
   {
    "num": 6,
@@ -83,7 +168,24 @@
    "ko": "주차 자리를 뺏은 어떤 분이요.",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "giành",
+     "giành",
+     "·"
+    ],
+    [
+     "chỗ",
+     "chỗ",
+     "·"
+    ],
+    [
+     "đậu",
+     "đậu",
+     "·"
+    ]
+   ]
   },
   {
    "num": 7,
@@ -93,7 +195,29 @@
    "ko": "그 사람, 빨간 옷 입었죠?",
    "note": "",
    "tags": [],
-   "twist": true
+   "twist": true,
+   "lemmas": [
+    [
+     "mặc",
+     "mặc",
+     "·"
+    ],
+    [
+     "áo",
+     "áo",
+     "·"
+    ],
+    [
+     "đỏ",
+     "đỏ",
+     "·"
+    ],
+    [
+     "phải",
+     "phải",
+     "·"
+    ]
+   ]
   },
   {
    "num": 8,
@@ -103,7 +227,14 @@
    "ko": "네, 맞… 어… 혹시?",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "đúng",
+     "đúng",
+     "·"
+    ]
+   ]
   }
  ]
 }

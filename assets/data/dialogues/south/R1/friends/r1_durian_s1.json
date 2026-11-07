@@ -33,7 +33,29 @@
    "ko": "두리안 먹어 봐, 맛있어.",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "ăn",
+     "ăn",
+     "·"
+    ],
+    [
+     "thử",
+     "thử",
+     "·"
+    ],
+    [
+     "sầu",
+     "sầu",
+     "·"
+    ],
+    [
+     "riêng",
+     "riêng",
+     "·"
+    ]
+   ]
   },
   {
    "num": 2,
@@ -43,7 +65,24 @@
    "ko": "무슨 냄새야? 가스 샜어?",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Mùi",
+     "mùi",
+     "·"
+    ],
+    [
+     "gì",
+     "gì",
+     "·"
+    ],
+    [
+     "Xì",
+     "xì",
+     "·"
+    ]
+   ]
   },
   {
    "num": 3,
@@ -53,7 +92,29 @@
    "ko": "향긋한 거야. 눈 감고 먹어.",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Mùi",
+     "mùi",
+     "·"
+    ],
+    [
+     "thơm",
+     "thơm",
+     "·"
+    ],
+    [
+     "Nhắm mắt",
+     "nhắm mắt",
+     "· ·"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "·"
+    ]
+   ]
   },
   {
    "num": 4,
@@ -63,7 +124,19 @@
    "ko": "어… 엄청 달다. 한 조각 더 줘.",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "ngọt",
+     "ngọt",
+     "·"
+    ],
+    [
+     "miếng",
+     "miếng",
+     "·"
+    ]
+   ]
   },
   {
    "num": 5,
@@ -73,7 +146,24 @@
    "ko": "거봐, 내가 말했지.",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Thấy",
+     "thấy",
+     "·"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "·"
+    ],
+    [
+     "nói",
+     "nói",
+     "·"
+    ]
+   ]
   },
   {
    "num": 6,
@@ -83,7 +173,24 @@
    "ko": "그럼 호텔 가져가서 먹자.",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "đem",
+     "đem",
+     "·"
+    ],
+    [
+     "khách sạn",
+     "khách sạn",
+     "· ·"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "·"
+    ]
+   ]
   },
   {
    "num": 7,
@@ -93,7 +200,24 @@
    "ko": "안 돼! 호텔은 두리안 금지야.",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Khách sạn",
+     "khách sạn",
+     "· ·"
+    ],
+    [
+     "cấm",
+     "cấm",
+     "·"
+    ],
+    [
+     "sầu riêng",
+     "sầu riêng",
+     "· ·"
+    ]
+   ]
   },
   {
    "num": 8,
@@ -103,7 +227,24 @@
    "ko": "늦었어. 내 배낭에 두 통 있어.",
    "note": "",
    "tags": [],
-   "twist": true
+   "twist": true,
+   "lemmas": [
+    [
+     "Trễ",
+     "trễ",
+     "·"
+    ],
+    [
+     "lô",
+     "lô",
+     "·"
+    ],
+    [
+     "trái",
+     "trái",
+     "·"
+    ]
+   ]
   }
  ]
 }

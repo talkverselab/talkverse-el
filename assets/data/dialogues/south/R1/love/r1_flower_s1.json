@@ -33,7 +33,24 @@
    "ko": "어떤 꽃이 제일 좋아요?",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "thích",
+     "thích",
+     "·"
+    ],
+    [
+     "nào",
+     "nào",
+     "·"
+    ],
+    [
+     "nhất",
+     "nhất",
+     "·"
+    ]
+   ]
   },
   {
    "num": 2,
@@ -43,7 +60,24 @@
    "ko": "노란 장미요. 누구한테 주실 거예요?",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "hoa hồng",
+     "hoa hồng",
+     "· ·"
+    ],
+    [
+     "vàng",
+     "vàng",
+     "·"
+    ],
+    [
+     "tặng",
+     "tặng",
+     "·"
+    ]
+   ]
   },
   {
    "num": 3,
@@ -53,7 +87,29 @@
    "ko": "얼마 전에 만난 사람이요.",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Tặng",
+     "tặng",
+     "·"
+    ],
+    [
+     "người",
+     "người",
+     "·"
+    ],
+    [
+     "mới",
+     "mới",
+     "·"
+    ],
+    [
+     "gặp",
+     "gặp",
+     "·"
+    ]
+   ]
   },
   {
    "num": 4,
@@ -63,7 +119,19 @@
    "ko": "그분 정말 좋아하겠네요.",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "người",
+     "người",
+     "·"
+    ],
+    [
+     "chắc",
+     "chắc",
+     "·"
+    ]
+   ]
   },
   {
    "num": 5,
@@ -73,7 +141,24 @@
    "ko": "그럼 한 다발 포장해 주세요.",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "gói",
+     "gói",
+     "·"
+    ],
+    [
+     "giùm",
+     "giùm",
+     "·"
+    ],
+    [
+     "bó",
+     "bó",
+     "·"
+    ]
+   ]
   },
   {
    "num": 6,
@@ -83,7 +168,8 @@
    "ko": "다 됐어요, 여기요.",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": []
   },
   {
    "num": 7,
@@ -93,7 +179,19 @@
    "ko": "이거 받아요. 그 사람이 바로 너예요.",
    "note": "",
    "tags": [],
-   "twist": true
+   "twist": true,
+   "lemmas": [
+    [
+     "tặng",
+     "tặng",
+     "·"
+    ],
+    [
+     "Người",
+     "người",
+     "·"
+    ]
+   ]
   },
   {
    "num": 8,
@@ -103,7 +201,29 @@
    "ko": "고마워요, 근데 아직 계산 안 하셨어요.",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "cảm ơn",
+     "cảm ơn",
+     "· ·"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "·"
+    ],
+    [
+     "trả",
+     "trả",
+     "·"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "·"
+    ]
+   ]
   }
  ]
 }

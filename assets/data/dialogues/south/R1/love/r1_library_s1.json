@@ -35,7 +35,19 @@
    "ko": "여기 자리 있어요?",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "chỗ",
+     "chỗ",
+     "·"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "·"
+    ]
+   ]
   },
   {
    "num": 2,
@@ -45,7 +57,24 @@
    "ko": "쉿! 작게 말해요.",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Suỵt",
+     "suỵt",
+     "·"
+    ],
+    [
+     "nói",
+     "nói",
+     "·"
+    ],
+    [
+     "nhỏ nhỏ",
+     "nhỏ nhỏ",
+     "· ·"
+    ]
+   ]
   },
   {
    "num": 3,
@@ -55,7 +84,24 @@
    "ko": "미안해요. 쪽지로 쓸게요.",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Xin lỗi",
+     "xin lỗi",
+     "· ·"
+    ],
+    [
+     "viết",
+     "viết",
+     "·"
+    ],
+    [
+     "giấy",
+     "giấy",
+     "·"
+    ]
+   ]
   },
   {
    "num": 4,
@@ -65,7 +111,19 @@
    "ko": "써요. 근데 틀렸어요.",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Viết",
+     "viết",
+     "·"
+    ],
+    [
+     "viết",
+     "viết",
+     "·"
+    ]
+   ]
   },
   {
    "num": 5,
@@ -75,7 +133,19 @@
    "ko": "어느 글자요?",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "chữ",
+     "chữ",
+     "·"
+    ],
+    [
+     "nào",
+     "nào",
+     "·"
+    ]
+   ]
   },
   {
    "num": 6,
@@ -85,7 +155,24 @@
    "ko": "'chỗ'지 'chó'가 아니에요.",
    "note": "",
    "tags": [],
-   "twist": true
+   "twist": true,
+   "lemmas": [
+    [
+     "Chỗ",
+     "chỗ",
+     "·"
+    ],
+    [
+     "phải",
+     "phải",
+     "·"
+    ],
+    [
+     "chó",
+     "chó",
+     "·"
+    ]
+   ]
   },
   {
    "num": 7,
@@ -95,7 +182,29 @@
    "ko": "세상에! 여기 개가 앉았냐고 물었어요?",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "hỏi",
+     "hỏi",
+     "·"
+    ],
+    [
+     "chó",
+     "chó",
+     "·"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "·"
+    ],
+    [
+     "đây",
+     "đây",
+     "·"
+    ]
+   ]
   },
   {
    "num": 8,
@@ -105,7 +214,24 @@
    "ko": "네, 근데 제 옆자리는 비었어요.",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "chỗ",
+     "chỗ",
+     "·"
+    ],
+    [
+     "kế",
+     "kế",
+     "·"
+    ],
+    [
+     "trống",
+     "trống",
+     "·"
+    ]
+   ]
   }
  ]
 }

@@ -33,7 +33,24 @@
    "ko": "이 엽서 보낼게요.",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "gửi",
+     "gửi",
+     "·"
+    ],
+    [
+     "tấm",
+     "tấm",
+     "·"
+    ],
+    [
+     "bưu thiếp",
+     "bưu thiếp",
+     "· ·"
+    ]
+   ]
   },
   {
    "num": 2,
@@ -43,7 +60,19 @@
    "ko": "어디로 보내니?",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Gửi",
+     "gửi",
+     "·"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "·"
+    ]
+   ]
   },
   {
    "num": 3,
@@ -53,7 +82,19 @@
    "ko": "한국으로요.",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "gửi",
+     "gửi",
+     "·"
+    ],
+    [
+     "Hàn Quốc",
+     "hàn quốc",
+     "· ·"
+    ]
+   ]
   },
   {
    "num": 4,
@@ -63,7 +104,29 @@
    "ko": "어, 받는 사람이 네 이름이랑 같네.",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "người",
+     "người",
+     "·"
+    ],
+    [
+     "nhận",
+     "nhận",
+     "·"
+    ],
+    [
+     "trùng",
+     "trùng",
+     "·"
+    ],
+    [
+     "tên",
+     "tên",
+     "·"
+    ]
+   ]
   },
   {
    "num": 5,
@@ -73,7 +136,14 @@
    "ko": "네, 저한테 보내는 거예요.",
    "note": "",
    "tags": [],
-   "twist": true
+   "twist": true,
+   "lemmas": [
+    [
+     "gửi",
+     "gửi",
+     "·"
+    ]
+   ]
   },
   {
    "num": 6,
@@ -83,7 +153,14 @@
    "ko": "왜 자기한테 보내?",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "Gửi",
+     "gửi",
+     "·"
+    ]
+   ]
   },
   {
    "num": 7,
@@ -93,7 +170,24 @@
    "ko": "나중에 사이공이 그리울 때 보려고요.",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "để",
+     "để",
+     "·"
+    ],
+    [
+     "nhớ",
+     "nhớ",
+     "·"
+    ],
+    [
+     "Sài Gòn",
+     "sài gòn",
+     "· ·"
+    ]
+   ]
   },
   {
    "num": 8,
@@ -103,7 +197,24 @@
    "ko": "그럼 예쁜 우표 하나 더 붙여 줄게.",
    "note": "",
    "tags": [],
-   "twist": false
+   "twist": false,
+   "lemmas": [
+    [
+     "dán",
+     "dán",
+     "·"
+    ],
+    [
+     "thêm",
+     "thêm",
+     "·"
+    ],
+    [
+     "đẹp",
+     "đẹp",
+     "·"
+    ]
+   ]
   }
  ]
 }
