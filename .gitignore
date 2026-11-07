@@ -66,3 +66,4 @@ android/app/signing-key.jks
 
 # 분석 작업용 말뭉치 (로컬 전용 — 저장소에 올리지 않는다)
 corpus/
+.wrangler/
