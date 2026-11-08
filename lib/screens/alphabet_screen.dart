@@ -1,61 +1,77 @@
 import 'package:flutter/material.dart';
 
-import '../core/speech_service.dart';
+import '../core/app_prefs.dart';
 import '../core/theme.dart';
 import '../data/models/alphabet.dart';
 import '../data/repositories/alphabet_repository.dart';
+import '../widgets/sound_sheet.dart';
 
+/// 알파벳·발음 — 일본어앱 「50음도와 발음」과 같은 틀(2026-11-08 공통 §5-3).
+/// 묶음 칩(모음·자음·겹자음·끝소리·성조) + 남부/북부 + 한글 근사/IPA 토글, 칸 탭 = 발음 시트(1초 뒤 자동 재생).
 class AlphabetScreen extends StatefulWidget {
   const AlphabetScreen({super.key});
-
   @override
   State<AlphabetScreen> createState() => _AlphabetScreenState();
 }
 
 class _AlphabetScreenState extends State<AlphabetScreen> {
-  late final Future<AlphabetData> _future;
-
-  @override
-  void initState() {
-    super.initState();
-    _future = AlphabetRepository.instance.load();
-  }
+  final _future = AlphabetRepository.instance.sounds();
+  String _group = 'vowel';
+  bool _south = AppPrefs.isSouth;
+  bool _ipa = false;
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: AppTheme.washed,
-      appBar: AppBar(
-        title: const Text('알파벳 · Quốc ngữ',
-            style: TextStyle(fontWeight: FontWeight.w800, letterSpacing: -0.4)),
-      ),
-      body: FutureBuilder<AlphabetData>(
+      appBar: AppBar(title: const Text('알파벳·발음', style: TextStyle(fontWeight: FontWeight.w800, letterSpacing: -0.4))),
+      body: FutureBuilder<(List<(String, String)>, List<SoundUnit>)>(
         future: _future,
         builder: (context, snap) {
-          if (snap.connectionState != ConnectionState.done) {
-            return const Center(child: CircularProgressIndicator());
+          if (!snap.hasData) {
+            return Center(child: snap.hasError ? Text('데이터를 불러오지 못했어요\n${snap.error}') : const CircularProgressIndicator());
           }
-          if (snap.hasError || !snap.hasData) {
-            return Center(child: Text('데이터를 불러오지 못했어요\n${snap.error ?? ''}'));
-          }
-          final data = snap.data!;
+          final (groups, units) = snap.data!;
+          final list = units.where((u) => u.group == _group).toList();
+          final cols = _group == 'tone' ? 3 : 4;
           return ListView(
-            padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
+            padding: const EdgeInsets.fromLTRB(16, 8, 16, 28),
             children: [
-              const _SectionHeader('모음 (Nguyên âm)', '12자'),
-              _LetterGrid(letters: data.vowels),
-              const SizedBox(height: 20),
-              _SectionHeader('자음 (Phụ âm)', '${data.consonants.length}자'),
-              _LetterGrid(letters: data.consonants),
-              const SizedBox(height: 24),
-              const _SectionHeader('성조 (Thanh điệu)', '6개'),
-              _ToneList(tones: data.tones),
+              Wrap(spacing: 8, runSpacing: 8, children: [
+                for (final (id, label) in groups)
+                  ChoiceChip(label: Text(label), selected: _group == id, showCheckmark: false, onSelected: (_) => setState(() => _group = id)),
+              ]),
               const SizedBox(height: 12),
+              Row(children: [
+                Expanded(
+                  child: SegmentedButton<bool>(
+                    segments: const [ButtonSegment(value: true, label: Text('남부')), ButtonSegment(value: false, label: Text('북부'))],
+                    selected: {_south},
+                    showSelectedIcon: false,
+                    onSelectionChanged: (s) => setState(() => _south = s.first),
+                  ),
+                ),
+                const SizedBox(width: 10),
+                FilterChip(label: const Text('IPA'), selected: _ipa, onSelected: (v) => setState(() => _ipa = v)),
+              ]),
+              const SizedBox(height: 14),
+              GridView.count(
+                crossAxisCount: cols,
+                shrinkWrap: true,
+                physics: const NeverScrollableScrollPhysics(),
+                mainAxisSpacing: 10,
+                crossAxisSpacing: 10,
+                childAspectRatio: cols == 3 ? 1.0 : 0.86,
+                children: [for (final u in list) _Cell(u: u, south: _south, ipa: _ipa)],
+              ),
+              const SizedBox(height: 14),
               Text(
-                '※ 발음은 남부(호치민) 기준 근사 표기입니다. 오디오는 추후 추가됩니다.',
-                style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                      color: AppTheme.muted,
-                    ),
+                _group == 'final'
+                    ? '※ 끝소리는 남부에서 합쳐지는 것이 많습니다(-n·-ng, -t·-c). 점 표시 = 남부·북부 발음이 다름.'
+                    : _group == 'tone'
+                        ? '※ 남부는 hỏi 와 ngã 를 같은 소리로 냅니다. 점 표시 = 남부·북부 발음이 다름.'
+                        : '※ 칸을 누르면 1초 뒤 소리가 나요. 점 표시 = 남부·북부 발음이 다름.',
+                style: const TextStyle(fontSize: 12.5, color: AppTheme.muted, height: 1.5),
               ),
             ],
           );
@@ -65,207 +81,36 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
   }
 }
 
-class _SectionHeader extends StatelessWidget {
-  final String title;
-  final String trailing;
-  const _SectionHeader(this.title, this.trailing);
+class _Cell extends StatelessWidget {
+  final SoundUnit u;
+  final bool south, ipa;
+  const _Cell({required this.u, required this.south, required this.ipa});
 
   @override
   Widget build(BuildContext context) {
-    return Padding(
-      padding: const EdgeInsets.symmetric(vertical: 10),
-      child: Row(
-        children: [
-          Container(width: 4, height: 18, color: AppTheme.ink),
-          const SizedBox(width: 8),
-          Text(title,
-              style: Theme.of(context)
-                  .textTheme
-                  .titleMedium
-                  ?.copyWith(fontWeight: FontWeight.w800)),
-          const Spacer(),
-          Text(trailing,
-              style: Theme.of(context)
-                  .textTheme
-                  .bodySmall
-                  ?.copyWith(color: AppTheme.muted)),
-        ],
-      ),
-    );
-  }
-}
-
-class _LetterGrid extends StatelessWidget {
-  final List<AlphabetLetter> letters;
-  const _LetterGrid({required this.letters});
-
-  @override
-  Widget build(BuildContext context) {
-    return GridView.count(
-      crossAxisCount: 4,
-      shrinkWrap: true,
-      physics: const NeverScrollableScrollPhysics(),
-      mainAxisSpacing: 10,
-      crossAxisSpacing: 10,
-      childAspectRatio: 0.82,
-      children: [for (final l in letters) _LetterCard(letter: l)],
-    );
-  }
-}
-
-class _LetterCard extends StatelessWidget {
-  final AlphabetLetter letter;
-  const _LetterCard({required this.letter});
-
-  @override
-  Widget build(BuildContext context) {
-    // 모음=파스텔 블루, 자음=종이 카드 (daydream 타일 톤).
+    final vowel = u.group == 'vowel' || u.group == 'tone';
+    final sub = ipa ? '[${u.ipa(south)}]' : (u.group == 'tone' ? u.koSim : u.koSim.replaceAll(RegExp(r'^남부 |·.*$'), ''));
     return Material(
-      color: letter.isVowel ? AppTheme.blue : AppTheme.paper,
+      color: vowel ? AppTheme.blue : AppTheme.paper,
       borderRadius: BorderRadius.circular(AppTheme.rLg),
-      elevation: 0,
       child: InkWell(
         borderRadius: BorderRadius.circular(AppTheme.rLg),
-        onTap: () => _showDetail(context, letter),
+        onTap: () => showSoundSheet(context, u, south: south),
         child: Container(
-          decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(AppTheme.rLg),
-            border: Border.all(
-                color: letter.isVowel
-                    ? Colors.transparent
-                    : AppTheme.line),
-          ),
-          child: Column(
-            mainAxisAlignment: MainAxisAlignment.center,
-            children: [
-              Text(
-                '${letter.upper} ${letter.lower}',
-                style: const TextStyle(
-                  fontSize: 20,
-                  fontWeight: FontWeight.w800,
-                  color: AppTheme.ink,
-                ),
-              ),
-              const SizedBox(height: 4),
-              Text(letter.ko,
-                  style: const TextStyle(
-                      fontSize: 12, color: AppTheme.ink2)),
-            ],
-          ),
+          decoration: BoxDecoration(borderRadius: BorderRadius.circular(AppTheme.rLg), border: Border.all(color: vowel ? Colors.transparent : AppTheme.line)),
+          padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 6),
+          child: Stack(children: [
+            Center(
+              child: Column(mainAxisSize: MainAxisSize.min, children: [
+                FittedBox(child: Text(u.glyph, style: const TextStyle(fontSize: 24, fontWeight: FontWeight.w800, color: AppTheme.ink))),
+                const SizedBox(height: 3),
+                FittedBox(child: Text(sub, maxLines: 1, style: TextStyle(fontSize: 12, color: AppTheme.ink2, fontFamily: ipa ? AppTheme.mono : null))),
+              ]),
+            ),
+            if (u.differs) const Positioned(right: 2, top: 2, child: CircleAvatar(radius: 3.5, backgroundColor: AppTheme.accent)),
+          ]),
         ),
       ),
-    );
-  }
-}
-
-void _showDetail(BuildContext context, AlphabetLetter l) {
-  showModalBottomSheet<void>(
-    context: context,
-    backgroundColor: AppTheme.paper,
-    shape: const RoundedRectangleBorder(
-      borderRadius: BorderRadius.vertical(top: Radius.circular(24)),
-    ),
-    builder: (ctx) => Padding(
-      padding: const EdgeInsets.fromLTRB(24, 20, 24, 32),
-      child: Column(
-        mainAxisSize: MainAxisSize.min,
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Center(
-            child: Text('${l.upper} ${l.lower}',
-                style: const TextStyle(
-                    fontSize: 56,
-                    fontWeight: FontWeight.w900,
-                    color: AppTheme.ink)),
-          ),
-          Center(
-            child: Text('글자 이름: ${l.name}',
-                style: const TextStyle(color: AppTheme.muted)),
-          ),
-          const SizedBox(height: 20),
-          _DetailRow('발음 (한국어 근사)', l.ko),
-          _DetailRow('분류', l.isVowel ? '모음' : '자음'),
-          _DetailRow('예시 단어', '${l.example}  ·  ${l.exampleKo}'),
-          const SizedBox(height: 16),
-          SizedBox(
-            width: double.infinity,
-            child: FilledButton.icon(
-              style: FilledButton.styleFrom(
-                  backgroundColor: AppTheme.ink,
-                  foregroundColor: AppTheme.washed),
-              onPressed: () =>
-                  SpeechService.instance.speak('${l.name}. ${l.example}'),
-              icon: const Icon(Icons.volume_up_rounded),
-              label: const Text('발음 듣기'),
-            ),
-          ),
-        ],
-      ),
-    ),
-  );
-}
-
-class _DetailRow extends StatelessWidget {
-  final String label;
-  final String value;
-  const _DetailRow(this.label, this.value);
-
-  @override
-  Widget build(BuildContext context) {
-    return Padding(
-      padding: const EdgeInsets.symmetric(vertical: 6),
-      child: Row(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          SizedBox(
-            width: 130,
-            child: Text(label,
-                style: const TextStyle(color: AppTheme.muted, fontSize: 13)),
-          ),
-          Expanded(
-            child: Text(value,
-                style: const TextStyle(
-                    fontWeight: FontWeight.w600, fontSize: 15)),
-          ),
-        ],
-      ),
-    );
-  }
-}
-
-class _ToneList extends StatelessWidget {
-  final List<ToneMark> tones;
-  const _ToneList({required this.tones});
-
-  @override
-  Widget build(BuildContext context) {
-    return Column(
-      children: [
-        for (final t in tones)
-          Card(
-            margin: const EdgeInsets.only(bottom: 8),
-            elevation: 0,
-            color: AppTheme.paper,
-            shape: RoundedRectangleBorder(
-                borderRadius: BorderRadius.circular(AppTheme.rLg),
-                side: const BorderSide(color: AppTheme.line)),
-            child: ListTile(
-              leading: CircleAvatar(
-                backgroundColor: AppTheme.orange,
-                child: Text(t.sample,
-                    style: const TextStyle(
-                        fontWeight: FontWeight.w800,
-                        color: AppTheme.ink)),
-              ),
-              title: Text('${t.name}  (${t.descShort})',
-                  style: const TextStyle(fontWeight: FontWeight.w700)),
-              subtitle: Text(t.desc),
-              trailing: Text(t.ko,
-                  style: const TextStyle(
-                      color: AppTheme.muted, fontWeight: FontWeight.w600)),
-            ),
-          ),
-      ],
     );
   }
 }

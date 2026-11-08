@@ -81,6 +81,9 @@ flutter:
   assets:
     # 콘텐츠 데이터 (JSON 직접 로딩)
     - assets/data/alphabet/
+    - assets/audio/alpha/south/
+    - assets/audio/alpha/north/
+    - assets/images/ipa/
     - assets/data/particles/
     - assets/data/functionwords/
     - assets/data/sentences/

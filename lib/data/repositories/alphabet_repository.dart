@@ -35,4 +35,13 @@ class AlphabetRepository {
     _cache = data;
     return data;
   }
+
+  /// 알파벳·발음 메뉴 데이터: (묶음 [(id, 이름)], 칸 목록).
+  Future<(List<(String, String)>, List<SoundUnit>)>? _sounds;
+  Future<(List<(String, String)>, List<SoundUnit>)> sounds() => _sounds ??= () async {
+        final m = json.decode(await rootBundle.loadString('assets/data/alphabet/vi_sounds.json')) as Map<String, dynamic>;
+        final groups = [for (final g in (m['meta']['groups'] as List)) ((g as Map)['id'] as String, g['label'] as String)];
+        final units = [for (final u in (m['units'] as List)) SoundUnit.fromJson(u as Map<String, dynamic>)];
+        return (groups, units);
+      }();
 }

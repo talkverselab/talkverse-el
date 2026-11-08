@@ -77,3 +77,21 @@ class AlphabetData {
   List<AlphabetLetter> get consonants =>
       letters.where((l) => !l.isVowel).toList(growable: false);
 }
+
+/// 알파벳·발음 메뉴 한 칸(`vi_sounds.json`) — 모음·자음·겹자음·끝소리·성조.
+/// ipaS·ipaN = 남부·북부 대표 발음, dialect = 남북 차이 한 줄(같으면 빈 값), place = 조음 위치.
+class SoundUnit {
+  final String key, group, glyph, name, example, exampleKo, ipaS, ipaN, place, koSim, koDiff, dialect;
+  const SoundUnit({required this.key, required this.group, required this.glyph, required this.name, required this.example, required this.exampleKo,
+      required this.ipaS, required this.ipaN, required this.place, required this.koSim, required this.koDiff, required this.dialect});
+
+  factory SoundUnit.fromJson(Map<String, dynamic> j) {
+    String s(String k) => j[k] as String? ?? '';
+    return SoundUnit(key: s('key'), group: s('group'), glyph: s('glyph'), name: s('name'), example: s('example'), exampleKo: s('exampleKo'),
+        ipaS: s('ipaS'), ipaN: s('ipaN'), place: s('place'), koSim: s('koSim'), koDiff: s('koDiff'), dialect: s('dialect'));
+  }
+
+  bool get differs => ipaS != ipaN;
+  String ipa(bool south) => south ? ipaS : ipaN;
+  String audio(bool south) => 'audio/alpha/${south ? 'south' : 'north'}/$key.mp3';
+}
