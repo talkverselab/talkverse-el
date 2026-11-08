@@ -102,7 +102,7 @@ adb -s R3CY20HDN2K install --user 0 -r <apk>
 - 아래는 베트남어만의 규칙이다.
 
 **기본 변이 = 남부(호치민) 구어.** 남부형 우선(vậy·nha·hông·thiệt·qua), 북부색 종결사(nhé·nhỉ·thế·đấy·cơ)는 쓰지 않는다.
-음성도 남부만(vbee `sg_male_minhhoang` / `sg_female_thaotrinh`). 북부판을 만들면 별도 파일로 둔다.
+음성: 회화 생성 음성은 남부 = VieNeu-TTS 남부 프리셋(`tools/tts/vieneu_make.py`, 2026-11-08 결정 — MOSS 남부 억양 실패), 북부 = MOSS(`tools/tts/run_all.py --lang vin`). 옛 문장 음성은 vbee(`sg_male_minhhoang` / `sg_female_thaotrinh`, 키 Doppler `VBEE_TOKEN`·`VBEE_APP_ID`). 북부판 대사는 별도 파일로 둔다.
 
 **한글 독음(`read`)**: 줄마다 필수. 단어 단위로 공백을 맞춰 적고(vi 단어 수 = read 토큰 수), 남부 발음으로 적는다.
 `tool/viet_read_south.py` 가 북부식 초성을 남부식으로 고친다:
