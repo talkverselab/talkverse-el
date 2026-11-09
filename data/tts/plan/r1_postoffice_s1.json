@@ -1,0 +1,43 @@
+{
+ "ep": "r1_postoffice_s1",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": [
+   "polite"
+  ],
+  "2": [
+   "polite"
+  ],
+  "3": [
+   "cheerful"
+  ],
+  "4": [
+   "surprised"
+  ],
+  "5": [
+   "shy"
+  ],
+  "6": [
+   "amused"
+  ],
+  "7": [
+   "gentle"
+  ],
+  "8": [
+   "cheerful"
+  ]
+ },
+ "turns_f": {
+  "2": [
+   "cheerful"
+  ],
+  "3": [
+   "polite"
+  ],
+  "8": [
+   "gentle"
+  ]
+ }
+}
