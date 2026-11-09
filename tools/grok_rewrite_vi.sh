@@ -19,7 +19,11 @@ for id in "$@"; do
   out=data/review/dialogues/${id}_grok_rewrite2.md; tmp=$(mktemp -d)
   for g in m f; do
     python3 tools/vi_dialogue.py prompt_$g "$f" > "$tmp/p_$g"
-    one "$tmp/p_$g" "$tmp/o_$g"; sleep 20
+    for try in 1 2 3; do  # 답이 중간에 잘리면(8줄·킥이 없으면) 새 채팅으로 다시
+      one "$tmp/p_$g" "$tmp/o_$g"; sleep 20
+      [ "$(grep -cE '^[1-8] [AB] ' "$tmp/o_$g" 2>/dev/null)" -ge 8 ] && grep -q '^킥' "$tmp/o_$g" && break
+      echo "RETRY $id $g $try"
+    done
   done
   { echo '[남자판]'; sed '/^\[남자판\]$/d' "$tmp/o_m"; echo; echo '[여자판]'; sed '/^\[여자판\]$/d' "$tmp/o_f"; } > "$out"
   rm -rf "$tmp"
