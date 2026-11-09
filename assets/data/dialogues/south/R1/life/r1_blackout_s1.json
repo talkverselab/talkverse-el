@@ -22,15 +22,15 @@
  "twist_type": "reveal",
  "flags": [],
  "expressions": [],
- "review": "2026-11-06 초안, Grok 재작성 대기",
+ "review": "2026-11-06 초안, Grok 재작성 대기 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Em ơi, nhà em cúp điện hông?",
-   "rd": "· · · · · · ·",
-   "ko": "그쪽 집도 정전이에요?",
+   "tl": "Em ơi, nhà em cũng cúp điện hả?",
+   "rd": "엠 어이, 냐 엠 꿍 꿉 디엔 하?",
+   "ko": "저기요, 그쪽 집도 정전이에요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -38,26 +38,28 @@
     [
      "nhà",
      "nhà",
-     "·"
+     "냐"
     ],
     [
      "cúp",
      "cúp",
-     "·"
+     "꿉"
     ],
     [
      "điện",
      "điện",
-     "·"
+     "디엔"
     ]
-   ]
+   ],
+   "emotion": "worried",
+   "emoji": "😟"
   },
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Dạ hông. Nhà em có điện mà.",
-   "rd": "· · · · · · ·",
-   "ko": "아니요. 우리 집은 전기 들어와요.",
+   "tl": "Dạ hông. Nhà em vẫn có điện bình thường.",
+   "rd": "야 홍. 냐 엠 번 꼬 디엔 빈 트엉.",
+   "ko": "아니요. 우리 집은 전기 잘 들어와요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -65,44 +67,92 @@
     [
      "Nhà",
      "nhà",
-     "·"
+     "냐"
+    ],
+    [
+     "vẫn",
+     "vẫn",
+     "번"
     ],
     [
      "điện",
      "điện",
-     "·"
+     "디엔"
+    ],
+    [
+     "bình thường",
+     "bình thường",
+     "빈 트엉"
     ]
-   ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Dạ hông. Nhà em vẫn có điện mà.",
+   "rd_f": "야 홍. 냐 엠 번 꼬 디엔 마.",
+   "ko_f": "아니요. 우리 집은 전기 들어와요.",
+   "emotion_f": "polite",
+   "lemmas_f": [
+    [
+     "Nhà",
+     "nhà",
+     "냐"
+    ],
+    [
+     "vẫn",
+     "vẫn",
+     "번"
+    ],
+    [
+     "điện",
+     "điện",
+     "디엔"
+    ]
+   ],
+   "emoji_f": "😊"
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Ủa, sao nhà anh cúp vậy?",
-   "rd": "· · · · · ·",
-   "ko": "어, 왜 우리 집만 나갔죠?",
+   "tl": "Ủa, sao mỗi nhà anh cúp điện vậy?",
+   "rd": "우어, 싸오 모이 냐 안 꿉 디엔 버이?",
+   "ko": "어, 왜 우리 집만 불이 나갔죠?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
+     "mỗi",
+     "mỗi",
+     "모이"
+    ],
+    [
      "nhà",
      "nhà",
-     "·"
+     "냐"
     ],
     [
      "cúp",
      "cúp",
-     "·"
+     "꿉"
+    ],
+    [
+     "điện",
+     "điện",
+     "디엔"
     ]
    ],
-   "tl_f": "Ủa, sao nhà chị cúp vậy?"
+   "emotion": "surprised",
+   "tl_f": "Ủa, sao mỗi nhà chị cúp điện vậy ta?",
+   "rd_f": "우어, 싸오 모이 냐 찌 꿉 디엔 버이 따?",
+   "ko_f": "어, 왜 우리 집만 나갔지?",
+   "emoji": "😲",
+   "emoji_f": ""
   },
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Dạ anh đóng tiền điện chưa?",
-   "rd": "· · · · · ·",
-   "ko": "전기세 냈어요?",
+   "tl": "Anh đóng tiền điện tháng này chưa vậy?",
+   "rd": "안 동 띠엔 디엔 탕 나이 쯔어 버이?",
+   "ko": "이번 달 전기세 냈어요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -110,32 +160,41 @@
     [
      "đóng",
      "đóng",
-     "·"
+     "동"
     ],
     [
      "tiền",
      "tiền",
-     "·"
+     "띠엔"
     ],
     [
      "điện",
      "điện",
-     "·"
+     "디엔"
+    ],
+    [
+     "tháng",
+     "tháng",
+     "탕"
     ],
     [
      "chưa",
      "chưa",
-     "·"
+     "쯔어"
     ]
    ],
-   "tl_f": "Dạ chị đóng tiền điện chưa?"
+   "emotion": "polite",
+   "tl_f": "Chị đóng tiền điện tháng này chưa?",
+   "rd_f": "찌 동 띠엔 디엔 탕 나이 쯔어?",
+   "emoji": "😊",
+   "emoji_f": ""
   },
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Tiền điện? Đóng ở đâu vậy em?",
-   "rd": "· · · · · · ·",
-   "ko": "전기세요? 어디서 내요?",
+   "tl": "Tiền điện hả? Đóng ở đâu vậy em?",
+   "rd": "띠엔 디엔 하? 동 어 더우 버이 엠?",
+   "ko": "전기세요? 어디서 내는 거예요?",
    "note": "",
    "tags": [],
    "twist": true,
@@ -143,35 +202,38 @@
     [
      "Tiền",
      "tiền",
-     "·"
+     "띠엔"
     ],
     [
      "điện",
      "điện",
-     "·"
+     "디엔"
     ],
     [
      "Đóng",
      "đóng",
-     "·"
+     "동"
     ],
     [
      "ở",
      "ở",
-     "·"
+     "어"
     ],
     [
      "đâu",
      "đâu",
-     "·"
+     "더우"
     ]
-   ]
+   ],
+   "emotion": "flustered",
+   "ko_f": "전기세요? 어디서 내요?",
+   "emotion_f": "surprised"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Trời! Anh ở đây mấy tháng rồi?",
-   "rd": "· · · · · · ·",
+   "tl": "Trời ơi! Anh ở đây mấy tháng rồi?",
+   "rd": "쩌이 어이! 안 어 더이 머이 탕 로이?",
    "ko": "세상에! 여기 몇 달 살았어요?",
    "note": "",
    "tags": [],
@@ -180,27 +242,30 @@
     [
      "ở",
      "ở",
-     "·"
+     "어"
     ],
     [
      "đây",
      "đây",
-     "·"
+     "더이"
     ],
     [
      "tháng",
      "tháng",
-     "·"
+     "탕"
     ]
    ],
-   "tl_f": "Trời! Chị ở đây mấy tháng rồi?"
+   "emotion": "surprised",
+   "tl_f": "Trời ơi! Chị ở đây mấy tháng rồi?",
+   "rd_f": "쩌이 어이! 찌 어 더이 머이 탕 로이?",
+   "emotion_f": "shout"
   },
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Bốn tháng rồi. Ở Hàn là tự trừ mà.",
-   "rd": "· · · · · · · · ·",
-   "ko": "넉 달요. 한국은 자동으로 빠지는데요.",
+   "tl": "Bốn tháng rồi. Ở Hàn là tự trừ tiền mà.",
+   "rd": "본 탕 로이. 어 한 라 뜨 쯔 띠엔 마.",
+   "ko": "넉 달요. 한국은 자동으로 빠지는데.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -208,30 +273,68 @@
     [
      "tháng",
      "tháng",
-     "·"
+     "탕"
     ],
     [
      "Ở",
      "ở",
-     "·"
+     "어"
     ],
     [
      "Hàn",
      "hàn",
-     "·"
+     "한"
     ],
     [
      "tự trừ",
      "tự trừ",
-     "· ·"
+     "뜨 쯔"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
     ]
-   ]
+   ],
+   "emotion": "shy",
+   "tl_f": "Bốn tháng rồi. Ở Hàn tự trừ tiền mà.",
+   "rd_f": "본 탕 로이. 어 한 뜨 쯔 띠엔 마.",
+   "ko_f": "넉 달이요. 한국은 자동으로 빠지는데요.",
+   "emotion_f": "flustered",
+   "lemmas_f": [
+    [
+     "tháng",
+     "tháng",
+     "탕"
+    ],
+    [
+     "Ở",
+     "ở",
+     "어"
+    ],
+    [
+     "Hàn tự",
+     "hàn tự",
+     "한 뜨"
+    ],
+    [
+     "trừ",
+     "trừ",
+     "쯔"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
+    ]
+   ],
+   "emoji": "☺️"
   },
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Thôi qua nhà em sạc điện thoại đi.",
-   "rd": "· · · · · · · ·",
+   "tl": "Thôi anh qua nhà em sạc điện thoại đi nha.",
+   "rd": "토이 안 꽈 냐 엠 싹 디엔 토아이 디 냐.",
    "ko": "일단 우리 집에서 폰 충전해요.",
    "note": "",
    "tags": [],
@@ -240,19 +343,24 @@
     [
      "nhà",
      "nhà",
-     "·"
+     "냐"
     ],
     [
      "sạc",
      "sạc",
-     "·"
+     "싹"
     ],
     [
      "điện thoại",
      "điện thoại",
-     "· ·"
+     "디엔 토아이"
     ]
-   ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Thôi chị qua nhà em sạc điện thoại đi nha.",
+   "rd_f": "토이 찌 꽈 냐 엠 싹 디엔 토아이 디 냐.",
+   "emoji": "😌"
   }
- ]
+ ],
+ "f_written": true
 }

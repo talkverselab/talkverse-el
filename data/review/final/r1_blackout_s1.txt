@@ -1,0 +1,20 @@
+twist 5
+read cúp=꿉 trừ=쯔 vẫn=번 mỗi=모이
+[m]
+1 A worried | Em ơi, nhà em cũng cúp điện hả? | 저기요, 그쪽 집도 정전이에요?
+2 B cheerful | Dạ hông. Nhà em vẫn có điện bình thường. | 아니요. 우리 집은 전기 잘 들어와요.
+3 A surprised | Ủa, sao mỗi nhà anh cúp điện vậy? | 어, 왜 우리 집만 불이 나갔죠?
+4 B polite | Anh đóng tiền điện tháng này chưa vậy? | 이번 달 전기세 냈어요?
+5 A flustered | Tiền điện hả? Đóng ở đâu vậy em? | 전기세요? 어디서 내는 거예요?
+6 B surprised | Trời ơi! Anh ở đây mấy tháng rồi? | 세상에! 여기 몇 달 살았어요?
+7 A shy | Bốn tháng rồi. Ở Hàn là tự trừ tiền mà. | 넉 달요. 한국은 자동으로 빠지는데.
+8 B gentle | Thôi anh qua nhà em sạc điện thoại đi nha. | 일단 우리 집에서 폰 충전해요.
+[f]
+1 A worried | Em ơi, nhà em cũng cúp điện hả? | 저기요, 그쪽 집도 정전이에요?
+2 B polite | Dạ hông. Nhà em vẫn có điện mà. | 아니요. 우리 집은 전기 들어와요.
+3 A surprised | Ủa, sao mỗi nhà chị cúp điện vậy ta? | 어, 왜 우리 집만 나갔지?
+4 B polite | Chị đóng tiền điện tháng này chưa? | 이번 달 전기세 냈어요?
+5 A surprised | Tiền điện hả? Đóng ở đâu vậy em? | 전기세요? 어디서 내요?
+6 B shout | Trời ơi! Chị ở đây mấy tháng rồi? | 세상에! 여기 몇 달 살았어요?
+7 A flustered | Bốn tháng rồi. Ở Hàn tự trừ tiền mà. | 넉 달이요. 한국은 자동으로 빠지는데요.
+8 B gentle | Thôi chị qua nhà em sạc điện thoại đi nha. | 일단 우리 집에서 폰 충전해요.

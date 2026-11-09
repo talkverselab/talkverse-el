@@ -1,0 +1,46 @@
+{
+ "ep": "r1_blackout_s1",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": [
+   "worried"
+  ],
+  "2": [
+   "cheerful"
+  ],
+  "3": [
+   "surprised"
+  ],
+  "4": [
+   "polite"
+  ],
+  "5": [
+   "flustered"
+  ],
+  "6": [
+   "surprised"
+  ],
+  "7": [
+   "shy"
+  ],
+  "8": [
+   "gentle"
+  ]
+ },
+ "turns_f": {
+  "2": [
+   "polite"
+  ],
+  "5": [
+   "surprised"
+  ],
+  "6": [
+   "shout"
+  ],
+  "7": [
+   "flustered"
+  ]
+ }
+}
