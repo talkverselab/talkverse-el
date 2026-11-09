@@ -1,0 +1,32 @@
+{
+ "ep": "r1_birthday_s1",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": [
+   "cheerful"
+  ],
+  "2": [
+   "surprised"
+  ],
+  "3": [
+   "excited"
+  ],
+  "4": [
+   "gentle"
+  ],
+  "5": [
+   "cheerful"
+  ],
+  "6": [
+   "surprised"
+  ],
+  "7": [
+   "amused"
+  ],
+  "8": [
+   "tsukkomi"
+  ]
+ }
+}
