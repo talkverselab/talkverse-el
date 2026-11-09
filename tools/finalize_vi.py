@@ -124,7 +124,9 @@ def main():
             d['expressions'] = S['expr']
         lost = [x for x in d['expressions'] if not any(x.lower() in t['tl'].lower() for t in d['turns'])]
         d['f_written'] = True
-        d['review'] = (d.get('review', '') + ' / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정').strip(' /')
+        note = '2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정'
+        if note not in d.get('review', ''):
+            d['review'] = (d.get('review', '') + ' / ' + note).strip(' /')
         open(f, 'w', encoding='utf-8').write(json.dumps(d, ensure_ascii=False, indent=1) + '\n')
         print(d['id'], '확정', '· 표현 없음 ' + ','.join(lost) if lost else '')
 
