@@ -22,15 +22,15 @@
  "twist_type": "chaos",
  "flags": [],
  "expressions": [],
- "review": "2026-11-06 초안, Grok 재작성 대기",
+ "review": "2026-11-06 초안, Grok 재작성 대기 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Anh ơi, tắt mic đi anh!",
-   "rd": "· · · · · ·",
-   "ko": "마이크 꺼요!",
+   "tl": "Anh ơi, tắt mic đi nha anh!",
+   "rd": "안 어이, 딱 믹 디 냐 안!",
+   "ko": "선배, 마이크 좀 꺼요!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -38,17 +38,21 @@
     [
      "tắt",
      "tắt",
-     "·"
+     "딱"
     ]
    ],
-   "tl_f": "Chị ơi, tắt mic đi chị!"
+   "emotion": "worried",
+   "tl_f": "Chị ơi, tắt mic đi nha!",
+   "rd_f": "찌 어이, 딱 믹 디 냐!",
+   "emotion_f": "teasing",
+   "emoji_f": "😟"
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Ủa, sao vậy em? Anh đang ăn mà.",
-   "rd": "· · · · · · · ·",
-   "ko": "왜요? 밥 먹고 있는데요.",
+   "tl": "Ủa sao vậy em? Anh đang ăn cơm nè.",
+   "rd": "우어 싸오 버이 엠? 안 당 안 껌 네.",
+   "ko": "어? 왜? 나 밥 먹고 있는데.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -56,17 +60,32 @@
     [
      "ăn",
      "ăn",
-     "·"
+     "안"
+    ],
+    [
+     "cơm",
+     "cơm",
+     "껌"
     ]
    ],
-   "tl_f": "Ủa, sao vậy em? Chị đang ăn mà."
+   "emotion": "surprised",
+   "tl_f": "Ủa, sao vậy em? Chị đang ăn nè.",
+   "rd_f": "우어, 싸오 버이 엠? 찌 당 안 네.",
+   "lemmas_f": [
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ]
+   ],
+   "emoji": "😮"
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Cả công ty nghe anh nhai đó.",
-   "rd": "· · · · · · ·",
-   "ko": "회사 전체가 씹는 소리를 듣고 있어요.",
+   "tl": "Cả công ty nghe anh nhai rõ luôn đó.",
+   "rd": "까 꽁 띠 응에 안 냐이 로 루온 도.",
+   "ko": "회사 전체가 씹는 소리 똑똑히 듣고 있어요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -74,55 +93,82 @@
     [
      "Cả",
      "cả",
-     "·"
+     "까"
     ],
     [
      "công ty",
      "công ty",
-     "· ·"
+     "꽁 띠"
+    ],
+    [
+     "rõ",
+     "rõ",
+     "로"
     ]
    ],
-   "tl_f": "Cả công ty nghe chị nhai đó."
+   "emotion": "teasing",
+   "tl_f": "Mọi người nghe chị nhai hết rồi đó.",
+   "rd_f": "모이 응어이 응에 찌 냐이 헷 로이 도.",
+   "ko_f": "다들 씹는 소리 다 들었어요.",
+   "emotion_f": "amused",
+   "lemmas_f": [
+    [
+     "Mọi",
+     "mọi",
+     "모이"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ]
+   ],
+   "emoji": "😜"
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Trời ơi! Vậy hồi nãy anh nói gì?",
-   "rd": "· · · · · · · ·",
-   "ko": "세상에! 그럼 아까 내가 뭐라고 했죠?",
+   "tl": "Trời ơi! Vậy nãy giờ mọi người nghe hết hả em?",
+   "rd": "쩌이 어이! 버이 나이 여 모이 응어이 응에 헷 하 엠?",
+   "ko": "세상에! 그럼 아까부터 다 들었다고?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "hồi",
-     "hồi",
-     "·"
+     "nãy giờ",
+     "nãy giờ",
+     "나이 여"
     ],
     [
-     "nãy",
-     "nãy",
-     "·"
+     "mọi",
+     "mọi",
+     "모이"
     ],
     [
-     "nói",
-     "nói",
-     "·"
-    ],
-    [
-     "gì",
-     "gì",
-     "·"
+     "người",
+     "người",
+     "응어이"
     ]
    ],
-   "tl_f": "Trời ơi! Vậy hồi nãy chị nói gì?"
+   "emotion": "flustered",
+   "tl_f": "Trời ơi! Vậy nãy giờ nghe hết hả em?",
+   "rd_f": "쩌이 어이! 버이 나이 여 응에 헷 하 엠?",
+   "emotion_f": "surprised",
+   "lemmas_f": [
+    [
+     "nãy giờ",
+     "nãy giờ",
+     "나이 여"
+    ]
+   ]
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Anh nói sếp nói dài như phim.",
-   "rd": "· · · · · · ·",
-   "ko": "사장님 말이 드라마처럼 길다고요.",
+   "tl": "Anh nói sếp nói dài như phim bộ đó.",
+   "rd": "안 노이 쎕 노이 야이 느 핌 보 도.",
+   "ko": "사장님 말이 드라마처럼 길다고 했어요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -130,37 +176,83 @@
     [
      "nói",
      "nói",
-     "·"
+     "노이"
     ],
     [
      "sếp",
      "sếp",
-     "·"
+     "쎕"
     ],
     [
      "nói",
      "nói",
-     "·"
+     "노이"
     ],
     [
      "dài",
      "dài",
-     "·"
+     "야이"
     ],
     [
      "như",
      "như",
-     "·"
+     "느"
+    ],
+    [
+     "phim bộ",
+     "phim bộ",
+     "핌 보"
     ]
    ],
-   "tl_f": "Chị nói sếp nói dài như phim."
+   "emotion": "amused",
+   "tl_f": "Chị nói sếp nói dài như phim bộ á.",
+   "rd_f": "찌 노이 쎕 노이 야이 느 핌 보 아.",
+   "emotion_f": "teasing",
+   "lemmas_f": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "sếp",
+     "sếp",
+     "쎕"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "dài",
+     "dài",
+     "야이"
+    ],
+    [
+     "như",
+     "như",
+     "느"
+    ],
+    [
+     "bộ",
+     "bộ",
+     "보"
+    ],
+    [
+     "á",
+     "á",
+     "아"
+    ]
+   ],
+   "emoji": "😂"
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Chết rồi! Sếp có nghe hông em?",
-   "rd": "· · · · · · ·",
-   "ko": "큰일 났네! 사장님이 들었어요?",
+   "tl": "Chết anh rồi! Sếp có nghe hông vậy?",
+   "rd": "쩻 안 로이! 쎕 꼬 응에 홍 버이?",
+   "ko": "큰일 났다! 사장님이 들으셨어?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -168,21 +260,43 @@
     [
      "Chết",
      "chết",
-     "·"
+     "쩻"
     ],
     [
      "Sếp",
      "sếp",
-     "·"
+     "쎕"
     ]
-   ]
+   ],
+   "emotion": "worried",
+   "tl_f": "Chết thiệt rồi! Sếp có nghe hông?",
+   "rd_f": "쩻 티엣 로이! 쎕 꼬 응에 홍?",
+   "ko_f": "진짜 큰일이다! 사장님이 들으셨어?",
+   "lemmas_f": [
+    [
+     "Chết",
+     "chết",
+     "쩻"
+    ],
+    [
+     "thiệt",
+     "thiệt",
+     "티엣"
+    ],
+    [
+     "Sếp",
+     "sếp",
+     "쎕"
+    ]
+   ],
+   "emoji": "😟"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Sếp cười rồi. Sếp nói họp thêm một tiếng.",
-   "rd": "· · · · · · · · ·",
-   "ko": "웃으셨어요. 한 시간 더 회의한대요.",
+   "tl": "Sếp cười rồi nha. Sếp kêu họp thêm một tiếng nữa.",
+   "rd": "쎕 끄어이 로이 냐. 쎕 께우 헙 템 못 띠엥 느어.",
+   "ko": "웃으셨어요. 회의 한 시간 더 하신대요.",
    "note": "",
    "tags": [],
    "twist": true,
@@ -190,46 +304,50 @@
     [
      "Sếp",
      "sếp",
-     "·"
+     "쎕"
     ],
     [
      "cười",
      "cười",
-     "·"
+     "끄어이"
     ],
     [
      "Sếp",
      "sếp",
-     "·"
+     "쎕"
     ],
     [
-     "nói",
-     "nói",
-     "·"
+     "kêu",
+     "kêu",
+     "께우"
     ],
     [
      "họp",
      "họp",
-     "·"
+     "헙"
     ],
     [
      "thêm",
      "thêm",
-     "·"
+     "템"
     ],
     [
      "tiếng",
      "tiếng",
-     "·"
+     "띠엥"
     ]
-   ]
+   ],
+   "emotion": "amused",
+   "tl_f": "Sếp cười rồi nè chị. Sếp kêu họp thêm một tiếng.",
+   "rd_f": "쎕 끄어이 로이 네 찌. 쎕 께우 헙 템 못 띠엥.",
+   "ko_f": "웃으셨어요. 한 시간 더 하자고 하세요."
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Anh xin lỗi cả công ty luôn.",
-   "rd": "· · · · · · ·",
-   "ko": "회사 전체에 사과할게요.",
+   "tl": "Anh xin lỗi nha, anh tắt mic liền.",
+   "rd": "안 씬 로이 냐, 안 딱 믹 리엔.",
+   "ko": "미안, 바로 마이크 끌게.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -237,20 +355,24 @@
     [
      "xin lỗi",
      "xin lỗi",
-     "· ·"
+     "씬 로이"
     ],
     [
-     "cả",
-     "cả",
-     "·"
+     "tắt",
+     "tắt",
+     "딱"
     ],
     [
-     "công ty",
-     "công ty",
-     "· ·"
+     "liền",
+     "liền",
+     "리엔"
     ]
    ],
-   "tl_f": "Chị xin lỗi cả công ty luôn."
+   "emotion": "shy",
+   "tl_f": "Chị xin lỗi nha, chị tắt mic liền.",
+   "rd_f": "찌 씬 로이 냐, 찌 딱 믹 리엔.",
+   "emotion_f": "flustered"
   }
- ]
+ ],
+ "f_written": true
 }

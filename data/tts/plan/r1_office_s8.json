@@ -1,0 +1,49 @@
+{
+ "ep": "r1_office_s8",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": [
+   "worried"
+  ],
+  "2": [
+   "surprised"
+  ],
+  "3": [
+   "teasing"
+  ],
+  "4": [
+   "flustered"
+  ],
+  "5": [
+   "amused"
+  ],
+  "6": [
+   "worried"
+  ],
+  "7": [
+   "amused"
+  ],
+  "8": [
+   "shy"
+  ]
+ },
+ "turns_f": {
+  "1": [
+   "teasing"
+  ],
+  "3": [
+   "amused"
+  ],
+  "4": [
+   "surprised"
+  ],
+  "5": [
+   "teasing"
+  ],
+  "8": [
+   "flustered"
+  ]
+ }
+}
