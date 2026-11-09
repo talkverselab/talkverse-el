@@ -1,0 +1,52 @@
+{
+ "ep": "r1_tutor_s1",
+ "cast": {
+  "B": "woman_y"
+ },
+ "cast_f": {
+  "B": "khoa"
+ },
+ "turns": {
+  "1": [
+   "cheerful"
+  ],
+  "2": [
+   "surprised"
+  ],
+  "3": [
+   "teasing"
+  ],
+  "4": [
+   "tsukkomi"
+  ],
+  "5": [
+   "amused"
+  ],
+  "6": [
+   "flustered"
+  ],
+  "7": [
+   "shy"
+  ],
+  "8": [
+   "excited"
+  ]
+ },
+ "turns_f": {
+  "2": [
+   "polite"
+  ],
+  "3": [
+   "amused"
+  ],
+  "5": [
+   "teasing"
+  ],
+  "7": [
+   "gentle"
+  ],
+  "8": [
+   "shy"
+  ]
+ }
+}
