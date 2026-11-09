@@ -5,15 +5,16 @@ import os
 sys.path.insert(0, '/Users/talkverse/Hanja/tools'); import grok_cdp as g
 g.BASE = 'http://127.0.0.1:' + os.environ.get('GROK_CDP_PORT', '9226')  # 이 세션 전용 Chrome(프로필 ~/chrome-grok-vi, 사용자 지시 2026-11-02) — 공용 9222 를 쓰려면 GROK_CDP_PORT=9222
 frag, want, limit = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]) if len(sys.argv) > 3 else 240
-t0 = time.time(); reloaded = False
+t0 = time.time(); reloaded = False; stable = 0; prev = None
 while time.time() - t0 < limit:
     c = g.CDP(g.tab(frag))
     els = c.ev("[...document.querySelectorAll('.response-content-markdown')].map(e=>e.innerText.length)")
-    busy = c.ev("document.body.innerText.includes('작업 중') || !![...document.querySelectorAll('button')].find(e=>(e.getAttribute('aria-label')||'')==='응답 중지')")
-    if len(els) >= 2 * want and not busy:
+    busy = c.ev("document.body.innerText.includes('작업 중') || !![...document.querySelectorAll('button')].find(e=>['응답 중지','중지','Stop'].includes(e.getAttribute('aria-label')||''))")
+    stable = stable + 1 if els == prev else 0; prev = els  # 길이가 30초(3회) 그대로여야 끝(2026-11-09 화면 변경)
+    if len(els) >= 2 * want and not busy and stable >= 3:
         if els[2 * want - 1] > 200:
             print('READY', els); sys.exit(0)
-        if not reloaded:
+        if not reloaded and stable >= 9:
             c.call('Page.reload'); reloaded = True; time.sleep(8); continue
     time.sleep(10)
 print('TIMEOUT', els); sys.exit(1)

@@ -35,14 +35,14 @@ if attach:
     print('attached', len(attach))
 c.ev("document.querySelector('.ProseMirror').focus()")
 c.call('Input.insertText', text=text); time.sleep(1)
-c.ev("(()=>{const b=[...document.querySelectorAll('button')].find(e=>(e.getAttribute('aria-label')||'')==='제출');if(b)b.click()})()")
+c.ev("(()=>{const b=[...document.querySelectorAll('button')].find(e=>['제출','보내기'].includes(e.getAttribute('aria-label')||''));if(b)b.click()})()")
 time.sleep(3)
 left = c.ev("document.querySelector('.ProseMirror').innerText.trim().length")
 if left > 5:
     for typ in ('keyDown', 'keyUp'):
         c.call('Input.dispatchKeyEvent', type=typ, key='Enter', code='Enter', windowsVirtualKeyCode=13, nativeVirtualKeyCode=13)
     time.sleep(3)
-t0 = time.time(); reloaded = False
+t0 = time.time(); reloaded = False; stable = 0; prev = None
 while time.time() - t0 < wait:
     body = c.ev("document.body.innerText")
     tail = body[-1500:]
@@ -50,12 +50,15 @@ while time.time() - t0 < wait:
         m = TIME_RE.search(tail[tail.lower().find('한도') if '한도' in tail else 0:])
         print('LIMIT', m.group(0) if m else '?', '|', re.sub(r'\s+', ' ', tail[-300:]))
         sys.exit(3)
-    busy = '작업 중' in body or c.ev("!![...document.querySelectorAll('button')].find(e=>(e.getAttribute('aria-label')||'')==='응답 중지')")
+    busy = '작업 중' in body or c.ev("!![...document.querySelectorAll('button')].find(e=>['응답 중지','중지','Stop'].includes(e.getAttribute('aria-label')||''))")
     els = answers(c)
-    if not busy and els and not els[-1].startswith('[J') and not els[-1].startswith('[G'):
+    # 2026-11-09: Grok 화면이 바뀌어 '응답 중지' 단추로 진행 중을 못 잡는다 → 답 길이가 20초(3회) 그대로일 때만 끝난 것으로 본다
+    cur = els[-1] if els else ''
+    stable = stable + 1 if cur == prev else 0; prev = cur
+    if not busy and stable >= 3 and els and not els[-1].startswith('[J') and not els[-1].startswith('[G'):
         if len(els[-1]) > 150 and els[-1] != last_answer:
             open(dst, 'w', encoding='utf-8').write(els[-1]); print('OK', dst); sys.exit(0)
-        if not reloaded and len(els[-1]) <= 150:
+        if not reloaded and len(els[-1]) <= 150 and stable >= 12:
             c.call('Page.reload'); reloaded = True; time.sleep(9); c = g.CDP(g.tab(frag)); continue
     time.sleep(8)
 print('TIMEOUT'); sys.exit(1)
