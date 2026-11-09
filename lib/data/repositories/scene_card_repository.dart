@@ -1,8 +1,8 @@
 import 'dart:convert';
 
-import 'package:flutter/services.dart' show rootBundle;
 
 import '../models/scene_card.dart';
+import '../../core/embed_env.dart';
 
 /// 카페·펍·클럽 회화 카드 JSON을 한 번 로드해 캐싱.
 class SceneCardRepository {
@@ -21,7 +21,7 @@ class SceneCardRepository {
   }
 
   Future<SceneDeck> _load() async {
-    final raw = await rootBundle.loadString(_assetPath);
+    final raw = await loadAssetString(_assetPath);
     final map = json.decode(raw) as Map<String, dynamic>;
     final cats = ((map['cats'] as List<dynamic>?) ?? const [])
         .map((e) => SceneCat.fromJson(e as Map<String, dynamic>))

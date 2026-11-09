@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'embed_env.dart';
 
 /// talkverse.uk 톤(2026-10-26) — 흰 바탕 + 남색 글자 + 인디고 포인트 하나.
 /// 이름(ink·washed·paper…)은 옛 Daydream 종이톤에서 온 것이라 화면 코드가 그대로 쓰고,
@@ -40,10 +41,10 @@ class AppTheme {
   static const rXl = 18.0;
 
   /// 제목·본문 = Be Vietnam Pro(베트남어 전용 설계, 2026-11-02). 한국어는 폴백(Noto)이 처리.
-  static const fontFamily = 'BeVietnamPro';
+  static String get fontFamily => fontName('BeVietnamPro');
 
   /// 모노 강조(키커·카운트·칩) = Source Code Pro.
-  static const mono = 'SourceCodePro';
+  static String get mono => fontName('SourceCodePro');
 
   static const _fontFallback = <String>[
     'Noto Sans KR',
@@ -118,7 +119,7 @@ class AppTheme {
     );
     return base.copyWith(
       textTheme: base.textTheme.apply(bodyColor: ink2, displayColor: ink),
-      appBarTheme: const AppBarTheme(
+      appBarTheme: AppBarTheme(
         backgroundColor: washed,
         surfaceTintColor: Colors.transparent,
         foregroundColor: ink,

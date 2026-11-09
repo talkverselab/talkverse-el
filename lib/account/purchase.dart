@@ -8,6 +8,7 @@ import 'package:in_app_purchase/in_app_purchase.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'account.dart';
+import '../core/embed_env.dart';
 
 /// 판매 상품 하나(가격은 스토어가 정한다 — [krw] 는 스토어 가격을 못 받았을 때의 참고가).
 /// 가격·상품 ID 규칙 = Talkverse 공통(2026-11-09 사용자 결정): 언어 1개 `lang_<코드>_1m`·`_3m`·`_1y`(자동 갱신 구독)·`_life`(비소모성),
@@ -55,13 +56,14 @@ class Purchase {
     lang = code;
     plans = list;
     final p = await SharedPreferences.getInstance();
-    final raw = p.getString('iap_owned2');
+    final raw = p.getString(pk('iap_owned2'));
     final m = <String, int>{if (raw != null) ...(jsonDecode(raw) as Map).map((k, v) => MapEntry('$k', (v as num).toInt()))};
-    if ((p.getStringList('iap_owned') ?? const []).contains(code)) m['lang_${code}_life'] = 0; // 옛 저장 방식(평생 하나)
+    if ((p.getStringList(pk('iap_owned')) ?? const []).contains(code)) m['lang_${code}_life'] = 0; // 옛 저장 방식(평생 하나)
     owned.value = m;
     Account.user.addListener(_onAccount);
     if (kIsWeb || !(Platform.isIOS || Platform.isAndroid)) return;
-    _sub ??= InAppPurchase.instance.purchaseStream.listen(_onUpdates, onError: (_) => status.value = 'error');
+    // 통합 앱에서는 구매 스트림을 통합 앱 하나만 듣고 [onUpdates] 로 넘겨준다(EMBED_GUIDE §5)
+    if (!Embed.embedded) _sub ??= InAppPurchase.instance.purchaseStream.listen(_onUpdates, onError: (_) => status.value = 'error');
     try {
       if (!await InAppPurchase.instance.isAvailable()) return;
       final r = await InAppPurchase.instance.queryProductDetails({for (final x in list) x.id});
@@ -103,6 +105,16 @@ class Purchase {
     return plan(id) != null || id.startsWith('lang_') || id.startsWith('all_') ? id : null;
   }
 
+  /// 통합 앱의 공용 결제가 받은 구매 갱신을 넘기는 입구(이 언어 상품만 처리된다).
+  static Future<void> onUpdates(List<PurchaseDetails> list) => _onUpdates(list);
+  static Future<void> onPurchaseUpdates(List<PurchaseDetails> list) => _onUpdates(list);
+
+  /// 단독 앱 구매 스트림 수신을 끊는다.
+  static Future<void> detachStream() async {
+    await _sub?.cancel();
+    _sub = null;
+  }
+
   static Future<void> _onUpdates(List<PurchaseDetails> list) async {
     for (final pd in list) {
       final id = _known(pd.productID);
@@ -122,7 +134,7 @@ class Purchase {
             if (_restoring) _restoring = false;
           }
       }
-      if (pd.pendingCompletePurchase) await InAppPurchase.instance.completePurchase(pd);
+      if (pd.pendingCompletePurchase && !Embed.embedded) await InAppPurchase.instance.completePurchase(pd); // 통합 앱이면 완료 처리는 통합 앱이
     }
   }
 
@@ -139,7 +151,7 @@ class Purchase {
     final keep = cur != null && (cur == 0 || (exp != 0 && cur > exp)); // 더 긴 기한이 있으면 유지
     if (!keep) owned.value = {...owned.value, id: exp};
     final p = await SharedPreferences.getInstance();
-    await p.setString('iap_owned2', jsonEncode(owned.value));
+    await p.setString(pk('iap_owned2'), jsonEncode(owned.value));
     // 서버로 보낼 영수증 — 로그인 전이면 쌓아 두었다가 로그인 때 보낸다
     final rec = {
       'platform': Platform.isIOS ? 'ios' : 'android',
@@ -147,7 +159,7 @@ class Purchase {
       if (Platform.isIOS) 'transaction_id': pd.purchaseID,
       if (Platform.isAndroid) 'purchase_token': pd.verificationData.serverVerificationData,
     };
-    await p.setStringList('iap_pending', {...?p.getStringList('iap_pending'), jsonEncode(rec)}.toList());
+    await p.setStringList(pk('iap_pending'), {...?p.getStringList(pk('iap_pending')), jsonEncode(rec)}.toList());
     await _flush();
   }
 
@@ -162,7 +174,7 @@ class Purchase {
     final p = await SharedPreferences.getInstance();
     final left = <String>[];
     var sent = false;
-    for (final s in [...?p.getStringList('iap_pending')]) {
+    for (final s in [...?p.getStringList(pk('iap_pending'))]) {
       try {
         final r = await http.post(Uri.parse('${Account.base}/me/purchases'),
             headers: {'Authorization': 'Bearer $at', 'Content-Type': 'application/json'},
@@ -176,7 +188,7 @@ class Purchase {
         left.add(s);
       }
     }
-    await p.setStringList('iap_pending', left);
+    await p.setStringList(pk('iap_pending'), left);
     if (sent) await Account.refresh(); // 이용권 다시 받기
   }
 }

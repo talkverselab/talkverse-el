@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'embed_env.dart';
 
 /// 방언 — 모든 화면은 공통, 콘텐츠(DB)만 이 값으로 북/남 열을 골라 참조한다.
 enum Dialect { south, north }
@@ -15,9 +16,9 @@ class AppPrefs {
       ValueNotifier<Dialect>(Dialect.south);
   static bool dialectChosen = false;
 
-  static const _key = 'dialect';
+  static final _key = pk('dialect');
   // 2026-11-07 기본값을 미표시로 바꾸면서 키도 새로 뒀다(옛 저장값 true 를 끌고 오지 않게)
-  static const _readKey = 'show_ko_reading_v2';
+  static final _readKey = pk('show_ko_reading_v2');
 
   /// 한글독음 표시 여부 — 모든 화면 공용 (토글 시 즉시 반영).
   static final ValueNotifier<bool> showRead = ValueNotifier<bool>(false);
@@ -64,7 +65,7 @@ class AppPrefs {
   }
 
   // 마지막으로 연 편(회화) — 홈 「이어서 읽기」용. 값 = '<저장소키>:<id>'
-  static const _lastKey = 'last_episode';
+  static final _lastKey = pk('last_episode');
   static final ValueNotifier<String?> lastEpisode = ValueNotifier<String?>(null);
 
   static Future<void> setLastEpisode(String repoKey, String id) async {
@@ -74,7 +75,7 @@ class AppPrefs {
   }
 
   // 끝까지 들은 편 — 지도 핀 위 완주 표시('<저장소키>:<id>')
-  static const _doneKey = 'done_episodes';
+  static final _doneKey = pk('done_episodes');
   static final ValueNotifier<Set<String>> doneEpisodes = ValueNotifier<Set<String>>(const {});
 
   static Future<void> markDone(String repoKey, String id) async {

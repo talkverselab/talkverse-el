@@ -1,9 +1,9 @@
 import 'dart:convert';
 
-import 'package:flutter/services.dart' show rootBundle;
 
 import '../../core/app_prefs.dart';
 import '../models/dialogue.dart';
+import '../../core/embed_env.dart';
 
 /// 8줄 다이얼로그 JSON을 에셋에서 한 번 로드해 캐싱.
 /// R1(기초회화 상황 다이얼로그)·R2(챗 첫접촉)를 각각의 인스턴스로 제공.
@@ -73,20 +73,20 @@ class DialogueRepository {
     var base = 'assets/data/dialogues/south/';
     try {
       if (d == Dialect.north) {
-        raw = await rootBundle.loadString('assets/data/dialogues/north/index.json');
+        raw = await loadAssetString('assets/data/dialogues/north/index.json');
         base = 'assets/data/dialogues/north/';
       } else {
-        raw = await rootBundle.loadString(_assetPath);
+        raw = await loadAssetString(_assetPath);
       }
       northMissing = false;
     } catch (_) {
-      raw = await rootBundle.loadString(_assetPath);
+      raw = await loadAssetString(_assetPath);
       northMissing = d == Dialect.north;
     }
     final files = ((json.decode(raw) as Map<String, dynamic>)['episodes'] as List<dynamic>).cast<String>();
     final out = <Dialogue>[];
     for (var i = 0; i < files.length; i++) {
-      final e = json.decode(await rootBundle.loadString('$base${files[i]}')) as Map<String, dynamic>;
+      final e = json.decode(await loadAssetString('$base${files[i]}')) as Map<String, dynamic>;
       out.add(Dialogue.fromEpisode(e, i + 1));
     }
     _cache[d] = out;
@@ -98,14 +98,14 @@ class DialogueRepository {
     String raw;
     if (d == Dialect.north) {
       try {
-        raw = await rootBundle.loadString(_northPath);
+        raw = await loadAssetString(_northPath);
         northMissing = false;
       } catch (_) {
-        raw = await rootBundle.loadString(_assetPath);
+        raw = await loadAssetString(_assetPath);
         northMissing = true;
       }
     } else {
-      raw = await rootBundle.loadString(_assetPath);
+      raw = await loadAssetString(_assetPath);
     }
     final map = json.decode(raw) as Map<String, dynamic>;
     final list = ((map['dialogues'] as List<dynamic>?) ?? const [])

@@ -1,13 +1,13 @@
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart' show rootBundle;
 
 import '../core/app_prefs.dart';
 import '../core/speech_service.dart';
 import '../core/theme.dart';
 import '../services/art_service.dart';
 import '../services/content_sync.dart';
+import '../core/embed_env.dart';
 
 /// 절벽 단어 — 회화 빈도 1~2,000위를 절벽구간(R1~R5)별 20어 단원으로, 낱말은 네모 타일로 보여 준다(2026-11-07 공통 개편).
 /// 「회화 단어 포함」이면 회화 레마 중 2,000위 밖이고 단어 DB 에 있는 것이 「회화」 구간으로 뒤에 붙는다.
@@ -59,7 +59,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
   }
 
   Future<List<Map<String, dynamic>>> _read(String name) async {
-    final j = jsonDecode(await rootBundle.loadString('assets/data/freq/$name.json')) as Map<String, dynamic>;
+    final j = jsonDecode(await loadAssetString('assets/data/freq/$name.json')) as Map<String, dynamic>;
     return (j['words'] as List).cast<Map<String, dynamic>>();
   }
 

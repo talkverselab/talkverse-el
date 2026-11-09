@@ -2,12 +2,12 @@ import 'dart:async';
 import 'dart:convert';
 
 import 'package:flutter/foundation.dart' show debugPrint;
-import 'package:flutter/services.dart' show rootBundle;
 import 'package:http/http.dart' as http;
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../core/app_prefs.dart';
 import 'content_sync.dart';
+import '../core/embed_env.dart';
 
 /// 단어 그림 — talkverse.uk 공용 그림 저장소(2026-11-02 개통, 일본어앱 `art_service.dart` 와 같은 구조).
 ///
@@ -22,8 +22,8 @@ class ArtService {
 
   static const manifestUrl = 'https://auth.talkverse.uk/art/vi/manifest';
   static const sceneManifestUrl = 'https://auth.talkverse.uk/art/vi/scene/manifest';
-  static const _prefKey = 'art_manifest_vi_v1';
-  static const _prefAt = 'art_manifest_vi_at';
+  static final _prefKey = pk('art_manifest_vi_v1');
+  static final _prefAt = pk('art_manifest_vi_at');
   static const _ttl = Duration(hours: 24);
 
   String _base = '';
@@ -76,7 +76,7 @@ class ArtService {
     if (_conv != null) return _conv!;
     final m = <String, ({String ko, String reading})>{};
     try {
-      final j = jsonDecode(await rootBundle.loadString('assets/data/words/vi_conv_words.json')) as Map<String, dynamic>;
+      final j = jsonDecode(await loadAssetString('assets/data/words/vi_conv_words.json')) as Map<String, dynamic>;
       for (final e in (j['entries'] as List? ?? const [])) {
         final x = e as Map<String, dynamic>;
         m[(x['word'] as String).toLowerCase()] = (ko: x['ko'] as String? ?? '', reading: x['reading'] as String? ?? '');

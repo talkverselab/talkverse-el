@@ -1,8 +1,8 @@
 import 'dart:convert';
 
-import 'package:flutter/services.dart' show rootBundle;
 
 import '../models/sentence.dart';
+import '../../core/embed_env.dart';
 
 /// R1 회화 문장 JSON을 에셋에서 한 번 로드해 캐싱.
 class SentenceRepository {
@@ -21,7 +21,7 @@ class SentenceRepository {
   }
 
   Future<List<Sentence>> _load() async {
-    final raw = await rootBundle.loadString(_assetPath);
+    final raw = await loadAssetString(_assetPath);
     final map = json.decode(raw) as Map<String, dynamic>;
     final list = (map['sentences'] as List<dynamic>)
         .map((e) => Sentence.fromJson(e as Map<String, dynamic>))

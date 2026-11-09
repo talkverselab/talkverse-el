@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:vietnamese_universe/main.dart';
+import 'package:vietnamese_universe/embed.dart';
 import 'package:vietnamese_universe/screens/splash_screen.dart';
 
 void main() {

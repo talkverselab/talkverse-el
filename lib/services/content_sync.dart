@@ -6,6 +6,7 @@ import 'package:crypto/crypto.dart';
 import 'package:flutter/widgets.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import '../core/embed_env.dart';
 
 /// 그림(장면 컷·단어 그림) 기기 내려받기 + 버전 관리 — 사용자 지시 2026-11-04(일본어앱 `content_sync.dart` 를 베트남어로 옮김)
 /// "앱 시작할 때 로딩하면서 다운로드 받고, 업데이트 번호가 다르면 갱신".
@@ -47,9 +48,9 @@ class ContentSync {
     'south': 'https://auth.talkverse.uk/art/vi/audio/manifest',
     'north': 'https://auth.talkverse.uk/art/vin/audio/manifest',
   };
-  static const _prefAudio = 'art_audio_manifest_v1_'; // + 방언
-  static const _prefVersion = 'art_version_v1';
-  static const _prefScene = 'art_scene_manifest_v1';
+  static final _prefAudio = pk('art_audio_manifest_v1_'); // + 방언
+  static final _prefVersion = pk('art_version_v1');
+  static final _prefScene = pk('art_scene_manifest_v1');
   static const _concurrency = 6;
 
   final ValueNotifier<SyncProgress> progress = ValueNotifier(const SyncProgress('idle', 0, 0, false));
@@ -72,7 +73,7 @@ class ContentSync {
     _region = region;
     _female = female;
     try {
-      _dir = Directory('${(await getApplicationSupportDirectory()).path}/art');
+      _dir = Directory('${(await getApplicationSupportDirectory()).path}/${pk('art')}');
       if (!await _dir!.exists()) await _dir!.create(recursive: true);
       final f = File('${_dir!.path}/index.json');
       if (await f.exists()) _index.addAll((json.decode(await f.readAsString()) as Map).cast<String, String>());

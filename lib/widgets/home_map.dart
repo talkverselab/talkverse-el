@@ -1,7 +1,6 @@
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart' show rootBundle;
 
 import '../core/app_prefs.dart';
 import '../core/platform.dart';
@@ -10,6 +9,7 @@ import '../data/models/dialogue.dart';
 import '../data/repositories/dialogue_repository.dart';
 import '../screens/episode_screen.dart';
 import 'today_cut.dart';
+import '../core/embed_env.dart';
 
 /// 홈 지도 — Grok UX 시안 03 「길거리 지도형」(사용자 선택 2026-11-02, `data/review/uxui/sian_03.md`).
 /// 점토 미니어처 동네 그림(`assets/images/home_map.jpg`, 글자·핀 없음) 위에 장소 핀 8개(= 주제 8개)를 얹는다.
@@ -32,7 +32,7 @@ class MapPlace {
       );
 
   static Future<List<MapPlace>>? _cache;
-  static Future<List<MapPlace>> load() => _cache ??= rootBundle.loadString('assets/data/map_places.json').then(
+  static Future<List<MapPlace>> load() => _cache ??= loadAssetString('assets/data/map_places.json').then(
         (raw) => [for (final p in (json.decode(raw)['places'] as List)) MapPlace.fromJson(p as Map<String, dynamic>)],
       );
 }
@@ -109,7 +109,7 @@ class _MapCanvas extends StatelessWidget {
             valueListenable: AppPrefs.doneEpisodes,
             builder: (context, done, _) => Stack(children: [
               Positioned.fill(
-                child: Image.asset('assets/images/home_map.jpg', fit: BoxFit.cover,
+                child: Image.asset('assets/images/home_map.jpg', package: assetPackage, fit: BoxFit.cover,
                     errorBuilder: (_, _, _) => const DecoratedBox(decoration: BoxDecoration(gradient: LinearGradient(colors: [AppTheme.pink, AppTheme.sky, AppTheme.green2])))),
               ),
               for (final p in places)

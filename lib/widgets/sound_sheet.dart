@@ -7,6 +7,7 @@ import '../core/platform.dart';
 import '../core/speech_service.dart';
 import '../core/theme.dart';
 import '../data/models/alphabet.dart';
+import '../core/embed_env.dart';
 
 /// 알파벳·발음 칸 탭 → 발음 상세 시트(일본어앱 `kana_sound_sheet.dart` 와 같은 틀, 2026-11-08).
 /// 열리면 1초 뒤 자동 재생, 다시 듣기, 남부·북부 IPA, 조음 위치·모음 위치 그림, 한국어 화자 비교.
@@ -37,7 +38,7 @@ class _SoundSheet extends StatefulWidget {
 }
 
 class _SoundSheetState extends State<_SoundSheet> {
-  final _player = AudioPlayer();
+  final _player = AudioPlayer()..audioCache = AudioCache(prefix: audioPrefix);
   Timer? _auto;
   late bool _south = widget.south;
   bool _showPic = false;
@@ -131,7 +132,7 @@ class _SoundSheetState extends State<_SoundSheet> {
                   child: Container(
                     color: Colors.white,
                     padding: const EdgeInsets.all(8),
-                    child: Image.asset(vowel ? 'assets/images/ipa/ipa_vowel_chart.png' : 'assets/images/ipa/places_of_articulation.png', fit: BoxFit.contain),
+                    child: Image.asset(vowel ? 'assets/images/ipa/ipa_vowel_chart.png' : 'assets/images/ipa/places_of_articulation.png', package: assetPackage, fit: BoxFit.contain),
                   ),
                 ),
             ],

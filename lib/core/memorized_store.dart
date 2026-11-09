@@ -1,10 +1,11 @@
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'embed_env.dart';
 
 /// 외운 단어·문장 저장소 (베트남어 원문 키, SharedPreferences 영구 저장).
 class MemorizedStore {
   MemorizedStore._();
-  static const _key = 'memorized_words';
+  static final _key = pk('memorized_words');
   static final Set<String> _set = {};
   static final ValueNotifier<int> version = ValueNotifier(0);
   static bool _loaded = false;

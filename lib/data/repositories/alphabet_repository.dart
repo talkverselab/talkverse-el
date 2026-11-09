@@ -1,8 +1,8 @@
 import 'dart:convert';
 
-import 'package:flutter/services.dart' show rootBundle;
 
 import '../models/alphabet.dart';
+import '../../core/embed_env.dart';
 
 /// 알파벳 JSON을 에셋에서 한 번 로드해 캐싱.
 class AlphabetRepository {
@@ -21,7 +21,7 @@ class AlphabetRepository {
   }
 
   Future<AlphabetData> _load() async {
-    final raw = await rootBundle.loadString(_assetPath);
+    final raw = await loadAssetString(_assetPath);
     final map = json.decode(raw) as Map<String, dynamic>;
 
     final letters = (map['letters'] as List<dynamic>)
@@ -39,7 +39,7 @@ class AlphabetRepository {
   /// 알파벳·발음 메뉴 데이터: (묶음 [(id, 이름)], 칸 목록).
   Future<(List<(String, String)>, List<SoundUnit>)>? _sounds;
   Future<(List<(String, String)>, List<SoundUnit>)> sounds() => _sounds ??= () async {
-        final m = json.decode(await rootBundle.loadString('assets/data/alphabet/vi_sounds.json')) as Map<String, dynamic>;
+        final m = json.decode(await loadAssetString('assets/data/alphabet/vi_sounds.json')) as Map<String, dynamic>;
         final groups = [for (final g in (m['meta']['groups'] as List)) ((g as Map)['id'] as String, g['label'] as String)];
         final units = [for (final u in (m['units'] as List)) SoundUnit.fromJson(u as Map<String, dynamic>)];
         return (groups, units);

@@ -18,6 +18,7 @@ import 'function_word_screen.dart';
 import 'particle_screen.dart';
 import 'scene_flashcard_screen.dart';
 import 'word_freq_screen.dart';
+import '../core/embed_env.dart';
 
 /// 메인 셸 — daydream 종이톤 (en 프로토타입 이식).
 /// 홈(기초·문법·회화·단어) · 회화(챗 목록 푸시) · 프로필 탭. 넓은 화면은 왼쪽 레일.
@@ -455,6 +456,9 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
               const SizedBox(height: 4),
               const LearnerTile(), // 회화 속 이름·성별(2026-11-04)
               _sec('설정', 'settings'),
+              if (Embed.onSwitchLanguage != null)
+                _listRow('🌐', AppTheme.green, '다른 언어 배우기', 'Talkverse 언어 목록으로',
+                    onTap: Embed.onSwitchLanguage!),
               _listRow('🌏', AppTheme.blue, '방언 전환',
                   '지금: ${AppPrefs.label} — 탭해서 변경',
                   onTap: _reselectDialect),

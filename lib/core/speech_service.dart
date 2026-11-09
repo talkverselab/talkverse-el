@@ -1,8 +1,8 @@
 import 'package:audioplayers/audioplayers.dart';
-import 'package:flutter/services.dart' show rootBundle;
 import 'package:flutter_tts/flutter_tts.dart';
 
 import 'app_prefs.dart';
+import '../core/embed_env.dart';
 
 /// 화자 성별 — 오디오는 남/여 따로 보관. R1은 모두 여성.
 enum Gender { female, male }
@@ -19,7 +19,7 @@ class SpeechService {
   SpeechService._();
   static final SpeechService instance = SpeechService._();
 
-  final AudioPlayer _player = AudioPlayer();
+  final AudioPlayer _player = AudioPlayer()..audioCache = AudioCache(prefix: audioPrefix);
   final FlutterTts _tts = FlutterTts();
   bool _ttsReady = false;
 
@@ -43,7 +43,7 @@ class SpeechService {
 
   Future<bool> _hasAsset(String fullPath) async {
     try {
-      await rootBundle.load(fullPath);
+      await loadAssetBytes(fullPath);
       return true;
     } catch (_) {
       return false;

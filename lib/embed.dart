@@ -1,0 +1,105 @@
+import 'dart:io';
+import 'dart:ui' show PlatformDispatcher;
+
+import 'package:flutter/material.dart';
+import 'package:path_provider/path_provider.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+import 'account/account.dart';
+import 'account/purchase.dart';
+import 'core/app_prefs.dart';
+import 'core/embed_env.dart';
+import 'core/theme.dart';
+import 'screens/splash_screen.dart';
+import 'screens/sync_screen.dart';
+import 'services/content_sync.dart';
+
+/// 임베드 약속(~/talkverse/talkverse-app/EMBED_GUIDE.md, 2026-11-09) — 단독 앱 main() 과 통합 앱이 같은 두 함수를 쓴다.
+/// 통합 앱: `await embedInit(embedded: true); … embedApp(onSwitchLanguage: …)`. 단독: main.dart.
+bool _syncFirst = false;
+Future<void>? _init;
+
+/// 가격표 = ~/talkverse/PRICING.md(사용자 확정 2026-11-09) — 앱 할인가(30%)·앱 정가. 스토어 등록은 사용자.
+const plans = [
+  Plan('lang_vi_1m', 1, 3900, 5500),
+  Plan('lang_vi_3m', 3, 9000, 12900),
+  Plan('lang_vi_1y', 12, 19900, 28500),
+  Plan('lang_vi_life', 0, 49000, 69900),
+  Plan('all_1y', 12, 79000, 112900, bundle: true),
+  Plan('all_life', 0, 329000, 469000, bundle: true),
+];
+
+/// 지금까지의 main() 초기화 전부(runApp 제외). 두 번 불러도 한 번만 돈다.
+Future<void> embedInit({bool embedded = false}) => _init ??= _doInit(embedded);
+
+Future<void> _doInit(bool embedded) async {
+  WidgetsFlutterBinding.ensureInitialized();
+  Embed.embedded = embedded;
+  if (!embedded) await migrateStorage();
+  await AppPrefs.load();
+  Account.load(); // 저장된 로그인 표시 + 뒤에서 토큰 갱신(기다리지 않음)
+  Purchase.configure(Embed.code, plans);
+  // 그림(장면 컷·단어 그림)·회화 음성 기기 내려받기: 버전이 다르면 로딩 화면에서 받고 시작(사용자 지시 2026-11-04)
+  final v = PlatformDispatcher.instance.views.first;
+  final large = (v.physicalSize / v.devicePixelRatio).shortestSide >= 600; // 태블릿 = 큰 컷(1168)
+  try {
+    _syncFirst = await ContentSync.instance.init(large: large, region: AppPrefs.regionKey, female: AppPrefs.isFemale).timeout(const Duration(seconds: 15));
+  } catch (_) {}
+}
+
+/// runApp 에 넘기는 위젯. onSwitchLanguage 가 있으면 프로필 설정 맨 위에 「다른 언어 배우기」.
+Widget embedApp({VoidCallback? onSwitchLanguage}) {
+  Embed.onSwitchLanguage = onSwitchLanguage;
+  return TalkverseApp(syncFirst: _syncFirst);
+}
+
+/// 설계 문서 이름(init/app)으로도 부를 수 있게.
+Future<void> init() => embedInit(embedded: true);
+Widget app({VoidCallback? onSwitchLanguage}) => embedApp(onSwitchLanguage: onSwitchLanguage);
+
+class TalkverseApp extends StatelessWidget {
+  final bool syncFirst;
+  const TalkverseApp({super.key, this.syncFirst = false});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: '베트남어 유니버스',
+      scaffoldMessengerKey: AppPrefs.messengerKey,
+      debugShowCheckedModeBanner: false,
+      theme: AppTheme.light(),
+      themeMode: ThemeMode.light,
+      // 흐름: 스플래시 → 로그인 → 방언 선택 → 홈(daydream 셸)
+      home: syncFirst ? const SyncScreen(next: SplashScreen()) : const SplashScreen(),
+    );
+  }
+}
+
+/// 단독 앱만: 옛 저장 이름(접두 없음) → `vi_` 접두로 한 번 옮긴다(SharedPreferences 키·그림 폴더).
+/// 학습자 이름·성별(learner_*)·로그인(보안 저장소 tv_*)은 언어 공통이라 그대로.
+Future<void> migrateStorage() async {
+  final p = await SharedPreferences.getInstance();
+  if (p.getBool(pk('storage_migrated_v1')) ?? false) return;
+  final keys = ['dialect', 'show_ko_reading_v2', 'last_episode', 'done_episodes', 'memorized_words', 'art_manifest_vi_v1', 'art_manifest_vi_at',
+    'art_version_v1', 'art_scene_manifest_v1', 'art_audio_manifest_v1_south', 'art_audio_manifest_v1_north', 'iap_owned2', 'iap_owned', 'iap_pending'];
+  for (final k in keys) {
+    final v = p.get(k);
+    if (v == null || p.containsKey(pk(k))) continue;
+    switch (v) {
+      case String s: await p.setString(pk(k), s);
+      case bool b: await p.setBool(pk(k), b);
+      case int i: await p.setInt(pk(k), i);
+      case double d: await p.setDouble(pk(k), d);
+      case List l: await p.setStringList(pk(k), l.cast<String>());
+    }
+    await p.remove(k);
+  }
+  try {
+    final sup = (await getApplicationSupportDirectory()).path;
+    final art = Directory('$sup/art'), artn = Directory('$sup/${pk('art')}');
+    if (await art.exists() && !await artn.exists()) await art.rename(artn.path);
+  } catch (e) {
+    debugPrint('migrateStorage: $e');
+  }
+  await p.setBool(pk('storage_migrated_v1'), true);
+}
