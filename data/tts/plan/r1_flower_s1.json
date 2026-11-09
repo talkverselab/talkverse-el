@@ -1,0 +1,52 @@
+{
+ "ep": "r1_flower_s1",
+ "cast": {
+  "B": "woman_y"
+ },
+ "cast_f": {
+  "B": "khoa"
+ },
+ "turns": {
+  "1": [
+   "cheerful"
+  ],
+  "2": [
+   "cheerful"
+  ],
+  "3": [
+   "gentle"
+  ],
+  "4": [
+   "amused"
+  ],
+  "5": [
+   "polite"
+  ],
+  "6": [
+   "cheerful"
+  ],
+  "7": [
+   "shy"
+  ],
+  "8": [
+   "tsukkomi"
+  ]
+ },
+ "turns_f": {
+  "1": [
+   "polite"
+  ],
+  "3": [
+   "shy"
+  ],
+  "6": [
+   "gentle"
+  ],
+  "7": [
+   "flustered"
+  ],
+  "8": [
+   "surprised"
+  ]
+ }
+}

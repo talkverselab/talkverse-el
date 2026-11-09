@@ -1,5 +1,5 @@
 lemma,reading,count,example,variant
-gì,지,56,Ốc là gì thế? Ngon không?,north
+gì,지,57,Ốc là gì thế? Ngon không?,north
 ở,어,47,Thế… mai tớ mở lớp thể dục ở đây luôn!,north
 chỉ,찌,34,"Thế… từ giờ tớ chỉ ""chạm cốc"" thôi!",north
 tại,따이,33,"Giời… tại ớt chứ, có phải tại anh đâu!",north
@@ -10,9 +10,9 @@ hàn,한,26,Thế thì tớ hát bài tiếng Hàn nhé.,north
 hơn,헌,17,Ừm… loại nào ngon hơn em?,north
 việt,비엣,17,Vâng… nhưng mẹ cháu không biết tiếng Việt ạ.,north
 cảm ơn,깜 언,16,Cảm ơn em. Mưa ở đây lúc nào cũng thế à?,north
+bông,봉,16,Nó tên Bông. Nó thích anh thật rồi đấy.,north
 trăm,짬,15,Zô là trăm phần trăm đấy! Cậu buồn cười thế.,north
 xóm,쏨,14,"Giỏi! Mai bà nấu gấp đôi, gọi cả xóm sang nhé.",north
-bông,봉,14,Nó tên Bông. Nó thích anh thật rồi đấy.,north
 hôm qua,홈 꽈,13,Hôm qua em thấy anh khóc ở xe bánh mì ạ.,north
 chục,쭉,13,Ba chục người. Tối nay ông tới ăn nha!,south
 mặc,막,13,"Dạ chút gì cô, áo này em bé mặc được luôn!",south
@@ -113,6 +113,7 @@ muỗng,무옹,4,"Em cho đường vô đi, một muỗng thôi.",south
 đo,도,4,Đứng yên cô đo nha. Eo con bao nhiêu?,south
 trả lời,짜 러이,4,"Tối nay gặp nha, rồi em trả lời.",south
 nhờ,녀,4,Anh đang ở khách sạn. Anh nhờ em quá.,south
+bó,보,4,Vậy gói giùm anh một bó nha.,south
 chặt,짯,4,"Trời ơi, eo nè! Ôm chặt, té bây giờ!",south
 ước,으억,4,Đẹp ghê! Em ước lẹ đi.,south
 ăn ốc,안 옥,3,Tối nay đi ăn ốc không?,north
@@ -162,7 +163,6 @@ dậy,여이,3,Xin lỗi em nhiều nha. Sao hông kêu anh dậy?,south
 trạm,짬,3,Mà em xuống trạm nào vậy?,south
 vẫy,버이,3,Nhiều người áo đỏ ghê. Em vẫy tay mạnh lên đi.,south
 cỡ,꺼,3,Biết mà còn làm anh mắc cỡ ghê!,south
-bó,·,3,Vậy gói giùm anh một bó nha.,south
 thở,터,3,Em nhanh ghê. Anh thở hông nổi.,south
 thẳng,·,3,"Anh đứng thẳng lên, em đo vai nha.",south
 nuôi,누오이,3,Em đâu có nuôi chó đâu?,south
@@ -500,7 +500,8 @@ suốt,쑤옷,1,Sửa suốt đời được hông em?,south
 xuống đường,쑤옹 드엉,1,Anh kéo màn nhìn xuống đường đi.,south
 rối,로이,1,"Trời ơi, anh chưa rửa mặt, tóc rối ghê luôn!",south
 chọc,쪽,1,"Em biết rồi, em chọc anh thôi mà.",south
-vàng,·,1,Dạ hoa hồng vàng. Anh mua tặng ai?,south
+vàng,방,1,Dạ bông hồng vàng. Anh mua tặng ai vậy?,south
+dạ bó,야 보,1,Dạ bó này tặng anh. Người đó là anh đó.,south
 bàn hồi,반 호이,1,"Dạ được, em đặt bàn hồi hôm qua rồi.",south
 chấm,쩜,1,Dạ anh chấm năm sao giúp em nha.,south
 êm,엠,1,"Được chứ, em chạy êm ghê luôn á.",south

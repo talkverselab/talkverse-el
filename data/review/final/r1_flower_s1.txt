@@ -1,0 +1,20 @@
+twist 7
+read chính=찐 vàng=방 bông=봉
+[m]
+1 A cheerful | Em ơi, em thích bông gì nhất vậy? | 저기요, 무슨 꽃을 제일 좋아해요?
+2 B cheerful | Dạ bông hồng vàng. Anh mua tặng ai vậy? | 노란 장미요. 누구한테 선물하시게요?
+3 A gentle | Tặng một người anh mới quen nè. | 얼마 전에 알게 된 사람한테요.
+4 B amused | Chắc người đó vui ghê luôn á. | 그 사람 진짜 좋아하겠네요.
+5 A polite | Vậy gói giùm anh một bó nha. | 그럼 한 다발 포장해 주세요.
+6 B cheerful | Dạ xong rồi nè, của anh đây. | 다 됐어요, 여기요.
+7 A shy | Bó này tặng em. Người đó là em đó. | 이 꽃, 그쪽 주려고 산 거예요. 그 사람이 바로 그쪽이에요.
+8 B tsukkomi | Dạ cảm ơn anh, mà anh chưa trả tiền nè. | 고마워요, 근데 아직 계산 안 하셨어요.
+[f]
+1 A polite | Anh ơi, anh thích bông gì nhất vậy? | 저기요, 무슨 꽃을 제일 좋아해요?
+2 B cheerful | Dạ bông hồng vàng. Em mua tặng ai vậy? | 노란 장미요. 누구한테 선물하시게요?
+3 A shy | Tặng một người em mới quen thôi. | 얼마 전에 알게 된 사람이요.
+4 B amused | Người đó chắc vui ghê đó nha. | 그분 진짜 좋아하겠네요.
+5 A polite | Vậy gói giùm em một bó nha. | 그럼 한 다발 포장해 주세요.
+6 B gentle | Dạ xong rồi nè, của em nè. | 다 됐어요, 여기요.
+7 A flustered | Dạ bó này tặng anh. Người đó là anh đó. | 이 꽃, 그쪽 주려고 산 거예요. 그 사람이 바로 그쪽이에요.
+8 B surprised | Cảm ơn em nha, mà em chưa trả tiền nè. | 고마워요, 근데 아직 계산 안 하셨어요.
