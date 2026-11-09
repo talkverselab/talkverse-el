@@ -1,17 +1,27 @@
 #!/bin/bash
-# 각 단계는 alarm 으로 상한(2026-11-03 밤 Chrome 멈춤 → 전송 단계 4시간 대기 사고).
-# 편마다 새 대화방에서 Grok 재작성(중국어앱 GROK_PROMPT_GUIDE: 한 방에 여러 편 → 답 순서 꼬임). 끝나면 탭 닫음.
-#   bash tools/grok_rewrite_vi.sh <편id> ...   (M4 Chrome 9226 터널, 방 「베트남어 회화 검수」 project/d73988ce)
+# 편마다 Grok 재작성 — 남자판·여자판을 새 대화방 두 개로 따로 받는다(2026-11-09: 옛 계정 Grok 은 두 벌을 한 답으로 주면 중간에 자른다).
+# 각 단계는 alarm 으로 상한(2026-11-03 밤 Chrome 멈춤 → 전송 단계 4시간 대기 사고). 끝나면 탭 닫음.
+#   bash tools/grok_rewrite_vi.sh <편id> ...   (M4 Chrome 9226 터널, 방 「베트남어 회화 검수」 — ROOM)
+# 결과 data/review/dialogues/<id>_grok_rewrite2.md = [남자판] … [여자판] …
 cd "$(dirname "$0")/.."
-ROOM=https://grok.com/project/d73988ce-2373-4df9-a63d-243bdd71eb3d
+# 방은 계정마다 다르다(옛 계정 Tina King 8d79a6f8 = 2026-11-09 재로그인 뒤, 11-03~11-09 계정 d73988ce). GROK_ROOM 으로 바꾼다.
+ROOM=${GROK_ROOM:-https://grok.com/project/8d79a6f8-378b-47cb-b594-49e70fd70c0d}
+FRAG=project/${ROOM##*/project/}; FRAG=${FRAG:0:16}
+one() {  # $1 = 프롬프트 파일, $2 = 저장 파일
+  tid=$(curl -s -X PUT "http://127.0.0.1:9226/json/new?$ROOM" | /usr/bin/python3 -c 'import json,sys;print(json.load(sys.stdin)["id"])'); sleep 9
+  GROK_CDP_PORT=9226 perl -e "alarm 720; exec @ARGV" /usr/bin/python3 tools/grok_send.py "$1" "$2" --tab "$FRAG" --wait 600 | tail -1
+  GROK_CDP_PORT=9226 perl -e "alarm 720; exec @ARGV" /usr/bin/python3 tools/grok_wait.py "$FRAG" 1 600 | tail -1
+  sleep 20; GROK_CDP_PORT=9226 perl -e "alarm 120; exec @ARGV" /usr/bin/python3 tools/grok_fetch.py "$FRAG" "$2" -1 | tail -1
+  curl -s "http://127.0.0.1:9226/json/close/$tid" >/dev/null
+}
 for id in "$@"; do
   f=$(ls assets/data/dialogues/south/R1/*/$id.json) || continue
-  p=$(mktemp); python3 tools/vi_dialogue.py prompt "$f" > "$p"
-  tid=$(curl -s -X PUT "http://127.0.0.1:9226/json/new?$ROOM" | /usr/bin/python3 -c 'import json,sys;print(json.load(sys.stdin)["id"])'); sleep 9
-  out=data/review/dialogues/${id}_grok_rewrite2.md
-  GROK_CDP_PORT=9226 perl -e "alarm 420; exec @ARGV" /usr/bin/python3 tools/grok_send.py "$p" "$out" --tab project/d73988ce --wait 300 | tail -1
-  GROK_CDP_PORT=9226 perl -e "alarm 420; exec @ARGV" /usr/bin/python3 tools/grok_wait.py project/d73988ce 1 300 | tail -1
-  sleep 30; GROK_CDP_PORT=9226 perl -e "alarm 120; exec @ARGV" /usr/bin/python3 tools/grok_fetch.py project/d73988ce "$out" -1 | tail -1
-  curl -s "http://127.0.0.1:9226/json/close/$tid" >/dev/null; rm -f "$p"
+  out=data/review/dialogues/${id}_grok_rewrite2.md; tmp=$(mktemp -d)
+  for g in m f; do
+    python3 tools/vi_dialogue.py prompt_$g "$f" > "$tmp/p_$g"
+    one "$tmp/p_$g" "$tmp/o_$g"; sleep 20
+  done
+  { echo '[남자판]'; sed '/^\[남자판\]$/d' "$tmp/o_m"; echo; echo '[여자판]'; sed '/^\[여자판\]$/d' "$tmp/o_f"; } > "$out"
+  rm -rf "$tmp"
   echo "DONE $id"
 done

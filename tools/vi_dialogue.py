@@ -25,6 +25,19 @@ def prompt(e, name):
             .replace('{register}', e['register']).replace('{twist}', str(e['twist']))
             .replace('{twist_type}', e.get('twist_type','chaos')).replace('{targets}', '·'.join(e['expressions'])).replace('{lines_f}', lines(e, f=True)).replace('{lines}', lines(e)).replace('{{name}}', '{name}'))
 
+def short(e, g):
+    """짧은 요청(사용자 지시 2026-11-09 "프롬프터 최소화") — 규칙은 방 지시 사항에 있고 여기엔 편 정보만."""
+    f = g == 'f'
+    return (f"[{e['id']}] {'여자' if f else '남자'} 학습자판 재작성(방 지시 사항 규칙대로). 인물: {roles(e, f)}. 장면: {e['scene']}. "
+            f"말투 {e['register']}. 반전 {e['twist']}턴({e.get('twist_type', 'chaos')}). 표현: {'·'.join(e['expressions']) or '-'}.\n초안:\n{lines(e, f=f)}")
+
+def half(s, g):
+    """두 벌 프롬프트를 한 판만 받는 프롬프트로(g = m|f)."""
+    s = s.replace('`[남자판]` 한 줄 뒤 8줄, `[여자판]` 한 줄 뒤 8줄.', ('이번에는 **남자 학습자판만** 8줄.' if g == 'm' else '이번에는 **여자 학습자판만** 8줄.'))
+    s = s.replace('⑨ **남자 학습자판과 여자 학습자판을 따로 써 주세요.**', '⑨ 남자 학습자판·여자 학습자판을 따로 받습니다(이번 답은 한 판만).')
+    i, j = s.find('초안(남자판):'), s.find('초안(여자판):')
+    return (s[:j].rstrip() if g == 'm' else s[:i] + s[j:]).rstrip()
+
 def check(e):
     errs = []
     if not 6 <= len(e['turns']) <= 8: errs.append(f"턴 수 {len(e['turns'])}")
@@ -60,6 +73,8 @@ if __name__ == '__main__':
     for f in files:
         e = load(f)
         if cmd == 'prompt': print(prompt(e, 'rewrite_grok_vi.md'))
+        elif cmd in ('prompt_m', 'prompt_f'):  # 2026-11-09: 판마다 따로 짧게 — 규칙은 Grok 방 「지시 사항」(tools/prompts/grok_project_instructions_vi.md)에 한 번
+            print(short(e, cmd[-1]))
         elif cmd == 'gemini': print(prompt(e, 'review_gemini_vi_north.md' if e.get('variant') == 'north' else 'review_gemini_vi.md'))
         elif cmd == 'check':
             errs = check(e)
