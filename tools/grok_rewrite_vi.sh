@@ -9,9 +9,10 @@ ROOM=${GROK_ROOM:-https://grok.com/project/8d79a6f8-378b-47cb-b594-49e70fd70c0d}
 FRAG=project/${ROOM##*/project/}; FRAG=${FRAG:0:16}
 one() {  # $1 = 프롬프트 파일, $2 = 저장 파일
   tid=$(curl -s -X PUT "http://127.0.0.1:9226/json/new?$ROOM" | /usr/bin/python3 -c 'import json,sys;print(json.load(sys.stdin)["id"])'); sleep 9
-  GROK_CDP_PORT=9226 perl -e "alarm 720; exec @ARGV" /usr/bin/python3 tools/grok_send.py "$1" "$2" --tab "$FRAG" --wait 600 | tail -1
-  GROK_CDP_PORT=9226 perl -e "alarm 720; exec @ARGV" /usr/bin/python3 tools/grok_wait.py "$FRAG" 1 600 | tail -1
-  sleep 20; GROK_CDP_PORT=9226 perl -e "alarm 120; exec @ARGV" /usr/bin/python3 tools/grok_fetch.py "$FRAG" "$2" -1 | tail -1
+  # 답은 3분까지만 기다린다 — 넘으면 생성 중지(사용자 지시 2026-11-10, 토큰 낭비 방지). 잘린 답은 아래 재시도가 처리.
+  r=$(GROK_CDP_PORT=9226 perl -e "alarm 240; exec @ARGV" /usr/bin/python3 tools/grok_send.py "$1" "$2" --tab "$FRAG" --wait 180 | tail -1); echo "$r"
+  case "$r" in OK*) ;; *) GROK_CDP_PORT=9226 perl -e "alarm 30; exec @ARGV" /usr/bin/python3 tools/grok_stop.py "$FRAG"
+    GROK_CDP_PORT=9226 perl -e "alarm 60; exec @ARGV" /usr/bin/python3 tools/grok_fetch.py "$FRAG" "$2" -1 | tail -1;; esac
   curl -s "http://127.0.0.1:9226/json/close/$tid" >/dev/null
 }
 for id in "$@"; do
