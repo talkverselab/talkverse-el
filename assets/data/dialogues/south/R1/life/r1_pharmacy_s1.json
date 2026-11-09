@@ -22,15 +22,15 @@
  "twist_type": "chaos",
  "flags": [],
  "expressions": [],
- "review": "2026-11-06 초안, Grok 재작성 대기",
+ "review": "2026-11-06 초안, Grok 재작성 대기 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Em ơi, có thuốc đau bụng hông?",
-   "rd": "· · · · · · ·",
-   "ko": "배 아픈 데 먹는 약 있어요?",
+   "tl": "Em ơi, có thuốc đau bụng hông? Anh đau quá.",
+   "rd": "엠 어이, 꼬 투옥 다우 붕 홍? 안 다우 꽈.",
+   "ko": "저기요, 배 아픈 약 있어요? 너무 아파요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -38,26 +38,35 @@
     [
      "thuốc",
      "thuốc",
-     "·"
+     "투옥"
     ],
     [
      "đau",
      "đau",
-     "·"
+     "다우"
     ],
     [
      "bụng",
      "bụng",
-     "·"
+     "붕"
+    ],
+    [
+     "đau",
+     "đau",
+     "다우"
     ]
-   ]
+   ],
+   "emotion": "worried",
+   "tl_f": "Em ơi, có thuốc đau bụng hông? Chị đau quá trời.",
+   "rd_f": "엠 어이, 꼬 투옥 다우 붕 홍? 찌 다우 꽈 쩌이.",
+   "ko_f": "저기요, 배 아픈 약 있어요? 너무너무 아파요."
   },
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Dạ có. Anh đau từ khi nào?",
-   "rd": "· · · · · · ·",
-   "ko": "네. 언제부터 아팠어요?",
+   "tl": "Dạ có anh. Anh đau từ lúc nào vậy?",
+   "rd": "야 꼬 안. 안 다우 뜨 룩 나오 버이?",
+   "ko": "네, 있어요. 언제부터 아프셨어요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -65,27 +74,30 @@
     [
      "đau",
      "đau",
-     "·"
+     "다우"
     ],
     [
      "từ",
      "từ",
-     "·"
+     "뜨"
     ],
     [
-     "nào",
-     "nào",
-     "·"
+     "lúc nào",
+     "lúc nào",
+     "룩 나오"
     ]
    ],
-   "tl_f": "Dạ có. Chị đau từ khi nào?"
+   "emotion": "polite",
+   "tl_f": "Dạ có chị. Chị đau từ lúc nào vậy?",
+   "rd_f": "야 꼬 찌. 찌 다우 뜨 룩 나오 버이?",
+   "emoji": "😊"
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Từ trưa. Bụng anh to lên nữa.",
-   "rd": "· · · · · · ·",
-   "ko": "점심부터요. 배도 커졌어요.",
+   "tl": "Từ trưa nè. Bụng anh căng ghê luôn.",
+   "rd": "뜨 쯔어 네. 붕 안 깡 게 루온.",
+   "ko": "점심부터요. 배가 엄청 빵빵해요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -93,27 +105,34 @@
     [
      "Từ",
      "từ",
-     "·"
+     "뜨"
     ],
     [
      "trưa",
      "trưa",
-     "·"
+     "쯔어"
     ],
     [
      "Bụng",
      "bụng",
-     "·"
+     "붕"
+    ],
+    [
+     "căng",
+     "căng",
+     "깡"
     ]
    ],
-   "tl_f": "Từ trưa. Bụng chị to lên nữa."
+   "emotion": "worried",
+   "tl_f": "Từ trưa nè. Bụng chị căng ghê luôn.",
+   "rd_f": "뜨 쯔어 네. 붕 찌 깡 게 루온."
   },
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Dạ trưa nay anh ăn gì?",
-   "rd": "· · · · · ·",
-   "ko": "점심에 뭐 드셨어요?",
+   "tl": "Dạ, trưa nay anh ăn món gì vậy anh?",
+   "rd": "야, 쯔어 나이 안 안 먼 이 버이 안?",
+   "ko": "오늘 점심에 뭐 드셨어요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -121,27 +140,51 @@
     [
      "trưa",
      "trưa",
-     "·"
+     "쯔어"
     ],
     [
      "ăn",
      "ăn",
-     "·"
+     "안"
+    ],
+    [
+     "món",
+     "món",
+     "먼"
     ],
     [
      "gì",
      "gì",
-     "·"
+     "이"
     ]
    ],
-   "tl_f": "Dạ trưa nay chị ăn gì?"
+   "emotion": "polite",
+   "tl_f": "Dạ, trưa nay chị ăn món gì vậy chị?",
+   "rd_f": "야, 쯔어 나이 찌 안 먼 이 버이 찌?",
+   "lemmas_f": [
+    [
+     "trưa",
+     "trưa",
+     "쯔어"
+    ],
+    [
+     "ăn món",
+     "ăn món",
+     "안 먼"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ]
   },
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Anh ăn ba tô bún thôi.",
-   "rd": "· · · · · ·",
-   "ko": "국수 세 그릇만요.",
+   "tl": "Anh ăn có ba tô bún thôi.",
+   "rd": "안 안 꼬 바 또 분 토이.",
+   "ko": "국수 세 그릇밖에 안 먹었어요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -149,86 +192,100 @@
     [
      "ăn",
      "ăn",
-     "·"
+     "안"
     ],
     [
      "tô bún",
      "tô bún",
-     "· ·"
+     "또 분"
     ]
    ],
-   "tl_f": "Chị ăn ba tô bún thôi."
+   "emotion": "cheerful",
+   "tl_f": "Chị ăn có ba tô bún thôi.",
+   "rd_f": "찌 안 꼬 바 또 분 토이.",
+   "emotion_f": "shy"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Ba tô? Rồi còn ăn gì nữa?",
-   "rd": "· · · · · · ·",
-   "ko": "세 그릇요? 또 뭐 드셨어요?",
+   "tl": "Dạ, ba tô thiệt hả anh? Rồi còn gì nữa hông?",
+   "rd": "야, 바 또 티엣 하 안? 로이 꼰 이 느어 홍?",
+   "ko": "세 그릇이요, 진짜요? 또 뭐 드셨어요?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Ba tô",
-     "ba tô",
-     "· ·"
+     "tô",
+     "tô",
+     "또"
+    ],
+    [
+     "thiệt",
+     "thiệt",
+     "티엣"
     ],
     [
      "còn",
      "còn",
-     "·"
-    ],
-    [
-     "ăn",
-     "ăn",
-     "·"
+     "꼰"
     ],
     [
      "gì",
      "gì",
-     "·"
+     "이"
     ]
-   ]
+   ],
+   "emotion": "surprised",
+   "tl_f": "Dạ, ba tô thiệt hả chị? Rồi còn gì nữa hông?",
+   "rd_f": "야, 바 또 티엣 하 찌? 로이 꼰 이 느어 홍?",
+   "emoji": "😮"
   },
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Thêm chè với hai ổ bánh mì.",
-   "rd": "· · · · · · ·",
-   "ko": "쩨랑 반미 두 개요.",
+   "tl": "Ăn thêm chè với hai ổ bánh mì nữa.",
+   "rd": "안 템 쩨 버이 하이 오 반 미 느어.",
+   "ko": "쩨랑 반미 두 개도 더 먹었어요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Thêm",
+     "Ăn",
+     "ăn",
+     "안"
+    ],
+    [
      "thêm",
-     "·"
+     "thêm",
+     "템"
     ],
     [
      "chè",
      "chè",
-     "·"
+     "쩨"
     ],
     [
      "ổ",
      "ổ",
-     "·"
+     "오"
     ],
     [
      "bánh mì",
      "bánh mì",
-     "· ·"
+     "반 미"
     ]
-   ]
+   ],
+   "emotion": "cheerful",
+   "emotion_f": "excited"
   },
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Dạ cái này hông phải bệnh, anh no thôi.",
-   "rd": "· · · · · · · · ·",
-   "ko": "이건 병이 아니에요, 배부른 거예요.",
+   "tl": "Dạ, cái này hông phải bệnh đâu, anh no quá thôi.",
+   "rd": "야, 까이 나이 홍 파이 벤 더우, 안 노 꽈 토이.",
+   "ko": "이거 병 아니에요, 그냥 너무 배부른 거예요.",
    "note": "",
    "tags": [],
    "twist": true,
@@ -236,15 +293,25 @@
     [
      "phải",
      "phải",
-     "·"
+     "파이"
     ],
     [
      "bệnh",
      "bệnh",
-     "·"
+     "벤"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
     ]
    ],
-   "tl_f": "Dạ cái này hông phải bệnh, chị no thôi."
+   "emotion": "amused",
+   "tl_f": "Dạ, cái này hông phải bệnh đâu, chị no quá đó.",
+   "rd_f": "야, 까이 나이 홍 파이 벤 더우, 찌 노 꽈 도.",
+   "ko_f": "이건 병이 아니에요, 그냥 너무 배부른 거예요.",
+   "emoji_f": "😂"
   }
- ]
+ ],
+ "f_written": true
 }

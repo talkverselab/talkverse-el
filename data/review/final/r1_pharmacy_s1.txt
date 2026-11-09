@@ -1,0 +1,20 @@
+twist 8
+read phình=핑 to=또 trưa=쯔어 căng=깡 món=먼
+[m]
+1 A worried | Em ơi, có thuốc đau bụng hông? Anh đau quá. | 저기요, 배 아픈 약 있어요? 너무 아파요.
+2 B polite | Dạ có anh. Anh đau từ lúc nào vậy? | 네, 있어요. 언제부터 아프셨어요?
+3 A worried | Từ trưa nè. Bụng anh căng ghê luôn. | 점심부터요. 배가 엄청 빵빵해요.
+4 B polite | Dạ, trưa nay anh ăn món gì vậy anh? | 오늘 점심에 뭐 드셨어요?
+5 A cheerful | Anh ăn có ba tô bún thôi. | 국수 세 그릇밖에 안 먹었어요.
+6 B surprised | Dạ, ba tô thiệt hả anh? Rồi còn gì nữa hông? | 세 그릇이요, 진짜요? 또 뭐 드셨어요?
+7 A cheerful | Ăn thêm chè với hai ổ bánh mì nữa. | 쩨랑 반미 두 개도 더 먹었어요.
+8 B amused | Dạ, cái này hông phải bệnh đâu, anh no quá thôi. | 이거 병 아니에요, 그냥 너무 배부른 거예요.
+[f]
+1 A worried | Em ơi, có thuốc đau bụng hông? Chị đau quá trời. | 저기요, 배 아픈 약 있어요? 너무너무 아파요.
+2 B polite | Dạ có chị. Chị đau từ lúc nào vậy? | 네, 있어요. 언제부터 아프셨어요?
+3 A worried | Từ trưa nè. Bụng chị căng ghê luôn. | 점심부터요. 배가 엄청 빵빵해요.
+4 B polite | Dạ, trưa nay chị ăn món gì vậy chị? | 오늘 점심에 뭐 드셨어요?
+5 A shy | Chị ăn có ba tô bún thôi. | 국수 세 그릇밖에 안 먹었어요.
+6 B surprised | Dạ, ba tô thiệt hả chị? Rồi còn gì nữa hông? | 세 그릇이요, 진짜요? 또 뭐 드셨어요?
+7 A excited | Ăn thêm chè với hai ổ bánh mì nữa. | 쩨랑 반미 두 개도 더 먹었어요.
+8 B amused | Dạ, cái này hông phải bệnh đâu, chị no quá đó. | 이건 병이 아니에요, 그냥 너무 배부른 거예요.

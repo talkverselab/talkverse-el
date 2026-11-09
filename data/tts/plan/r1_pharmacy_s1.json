@@ -1,0 +1,40 @@
+{
+ "ep": "r1_pharmacy_s1",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": [
+   "worried"
+  ],
+  "2": [
+   "polite"
+  ],
+  "3": [
+   "worried"
+  ],
+  "4": [
+   "polite"
+  ],
+  "5": [
+   "cheerful"
+  ],
+  "6": [
+   "surprised"
+  ],
+  "7": [
+   "cheerful"
+  ],
+  "8": [
+   "amused"
+  ]
+ },
+ "turns_f": {
+  "5": [
+   "shy"
+  ],
+  "7": [
+   "excited"
+  ]
+ }
+}
