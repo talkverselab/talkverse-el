@@ -1,0 +1,32 @@
+{
+ "ep": "r1_lixi_s1",
+ "cast": {
+  "B": "kid"
+ },
+ "turns": {
+  "1": [
+   "cheerful"
+  ],
+  "2": [
+   "gentle"
+  ],
+  "3": [
+   "teasing"
+  ],
+  "4": [
+   "gentle"
+  ],
+  "5": [
+   "excited"
+  ],
+  "6": [
+   "surprised"
+  ],
+  "7": [
+   "polite"
+  ],
+  "8": [
+   "tsukkomi"
+  ]
+ }
+}

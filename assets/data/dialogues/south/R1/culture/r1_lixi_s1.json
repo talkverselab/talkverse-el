@@ -12,7 +12,7 @@
  ],
  "title": "세뱃돈",
  "emoji": "🧧",
- "scene": "설날 골목. 학습자가 아이 하나에게 세뱃돈을 줬더니 동네 아이들이 문 앞에 줄을 선다",
+ "scene": "설날 골목. 학습자가 아이에게 세뱃돈을 주자, 조금 뒤 같은 아이가 쌍둥이라며 다시 오는데 손에 아까 그 봉투를 들고 있다",
  "speakers": {
   "A": "{name}",
   "B": "bé(골목 아이)"
@@ -22,38 +22,45 @@
  "twist_type": "chaos",
  "flags": [],
  "expressions": [],
- "review": "2026-11-06 초안, Grok 재작성 대기",
+ "review": "2026-11-06 초안, Grok 재작성 대기 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Anh ơi, chúc mừng năm mới!",
-   "rd": "· · · · · ·",
+   "tl": "Dạ, em chúc anh năm mới vui vẻ!",
+   "rd": "야, 엠 쭉 안 남 머이 부이 배!",
    "ko": "새해 복 많이 받으세요!",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "chúc mừng",
-     "chúc mừng",
-     "· ·"
+     "chúc",
+     "chúc",
+     "쭉"
     ],
     [
      "mới",
      "mới",
-     "·"
+     "머이"
+    ],
+    [
+     "vui vẻ",
+     "vui vẻ",
+     "부이 배"
     ]
    ],
-   "tl_f": "Chị ơi, chúc mừng năm mới!"
+   "emotion": "cheerful",
+   "tl_f": "Dạ, em chúc chị năm mới vui vẻ!",
+   "rd_f": "야, 엠 쭉 찌 남 머이 부이 배!"
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Cảm ơn bé. Năm mới vui nha.",
-   "rd": "· · · · · · ·",
-   "ko": "고마워. 새해 즐겁게 보내.",
+   "tl": "Cảm ơn bé. Chúc bé năm mới học giỏi nha.",
+   "rd": "깜 언 배. 쭉 배 남 머이 혹 요이 냐.",
+   "ko": "고마워. 새해엔 공부 잘하렴.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -61,25 +68,47 @@
     [
      "Cảm ơn",
      "cảm ơn",
-     "· ·"
+     "깜 언"
     ],
     [
      "bé",
      "bé",
-     "·"
+     "배"
+    ],
+    [
+     "Chúc",
+     "chúc",
+     "쭉"
+    ],
+    [
+     "bé",
+     "bé",
+     "배"
     ],
     [
      "mới",
      "mới",
-     "·"
+     "머이"
+    ],
+    [
+     "học",
+     "học",
+     "혹"
+    ],
+    [
+     "giỏi",
+     "giỏi",
+     "요이"
     ]
-   ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Anh có lì xì cho em hông?",
-   "rd": "· · · · · · ·",
+   "tl": "Anh có lì xì cho em hông vậy?",
+   "rd": "안 꼬 리 씨 쪼 엠 홍 버이?",
    "ko": "세뱃돈 주실 거예요?",
    "note": "",
    "tags": [],
@@ -88,146 +117,157 @@
     [
      "lì xì",
      "lì xì",
-     "· ·"
+     "리 씨"
     ]
    ],
-   "tl_f": "Chị có lì xì cho em hông?"
+   "emotion": "teasing",
+   "tl_f": "Chị có lì xì cho em hông vậy?",
+   "rd_f": "찌 꼬 리 씨 쪼 엠 홍 버이?",
+   "emoji": "😏"
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Lì xì hả? À, nè, cho bé nè.",
-   "rd": "· · · · · · · ·",
-   "ko": "세뱃돈? 아, 여기 있어.",
+   "tl": "Có chứ. Nè, lì xì cho bé nè.",
+   "rd": "꼬 쯔. 네, 리 씨 쪼 배 네.",
+   "ko": "당연하지. 자, 세뱃돈.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Lì xì",
      "lì xì",
-     "· ·"
+     "lì xì",
+     "리 씨"
     ],
     [
      "bé",
      "bé",
-     "·"
+     "배"
     ]
-   ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Hay quá! Để em kêu mấy đứa bạn.",
-   "rd": "· · · · · · · ·",
-   "ko": "좋아요! 친구들 부를게요.",
+   "tl": "Dạ cảm ơn anh! Chúc anh năm mới phát tài!",
+   "rd": "야 깜 언 안! 쭉 안 남 머이 팟 따이!",
+   "ko": "고마워요! 새해 부자 되세요!",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Để",
-     "để",
-     "·"
+     "cảm ơn",
+     "cảm ơn",
+     "깜 언"
     ],
     [
-     "kêu",
-     "kêu",
-     "·"
+     "Chúc",
+     "chúc",
+     "쭉"
     ],
     [
-     "đứa",
-     "đứa",
-     "·"
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "phát tài",
+     "phát tài",
+     "팟 따이"
     ]
-   ]
+   ],
+   "emotion": "excited",
+   "tl_f": "Dạ cảm ơn chị! Chúc chị năm mới phát tài!",
+   "rd_f": "야 깜 언 찌! 쭉 찌 남 머이 팟 따이!"
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Ủa, kêu bạn chi vậy bé?",
-   "rd": "· · · · · ·",
-   "ko": "어, 친구는 왜?",
+   "tl": "Ủa, bé lại tới nữa hả?",
+   "rd": "우어, 배 라이 떠이 느어 하?",
+   "ko": "어, 너 또 왔어?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "kêu",
-     "kêu",
-     "·"
-    ],
-    [
      "bé",
      "bé",
-     "·"
+     "배"
     ]
-   ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😮"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Cả xóm đang xếp hàng trước cửa đó!",
-   "rd": "· · · · · · · ·",
-   "ko": "동네 아이들이 문 앞에 줄 서 있어요!",
+   "tl": "Dạ hông, em là đứa sinh đôi với nó đó.",
+   "rd": "야 홍, 엠 라 드어 씬 도이 버이 노 도.",
+   "ko": "아니요, 저는 걔 쌍둥이예요.",
    "note": "",
    "tags": [],
    "twist": true,
    "lemmas": [
     [
-     "Cả",
-     "cả",
-     "·"
+     "đứa",
+     "đứa",
+     "드어"
     ],
     [
-     "xóm",
-     "xóm",
-     "·"
-    ],
-    [
-     "xếp hàng",
-     "xếp hàng",
-     "· ·"
-    ],
-    [
-     "trước",
-     "trước",
-     "·"
-    ],
-    [
-     "cửa",
-     "cửa",
-     "·"
+     "sinh đôi",
+     "sinh đôi",
+     "씬 도이"
     ]
-   ]
+   ],
+   "emotion": "polite",
+   "emoji": "😊"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Trời ơi! Bé cho anh mượn lại tiền nha.",
-   "rd": "· · · · · · · · ·",
-   "ko": "세상에! 그 돈 좀 다시 빌려줘.",
+   "tl": "Vậy sao bé cầm bao lì xì anh mới lì xì vậy?",
+   "rd": "버이 싸오 배 껌 바오 리 씨 안 머이 리 씨 버이?",
+   "ko": "그럼 왜 내가 방금 준 봉투를 들고 있어?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Bé",
      "bé",
-     "·"
+     "bé",
+     "배"
     ],
     [
-     "mượn",
-     "mượn",
-     "·"
+     "cầm",
+     "cầm",
+     "껌"
     ],
     [
-     "tiền",
-     "tiền",
-     "·"
+     "lì xì",
+     "lì xì",
+     "리 씨"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "lì xì",
+     "lì xì",
+     "리 씨"
     ]
    ],
-   "tl_f": "Trời ơi! Bé cho chị mượn lại tiền nha."
+   "emotion": "tsukkomi",
+   "tl_f": "Vậy sao bé cầm bao lì xì chị mới lì xì vậy?",
+   "rd_f": "버이 싸오 배 껌 바오 리 씨 찌 머이 리 씨 버이?",
+   "emoji": "🙄"
   }
- ]
+ ],
+ "f_written": true
 }

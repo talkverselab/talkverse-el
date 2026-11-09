@@ -1,0 +1,20 @@
+twist 7
+read phát=팟 vẻ=배
+[m]
+1 B cheerful | Dạ, em chúc anh năm mới vui vẻ! | 새해 복 많이 받으세요!
+2 A gentle | Cảm ơn bé. Chúc bé năm mới học giỏi nha. | 고마워. 새해엔 공부 잘하렴.
+3 B teasing | Anh có lì xì cho em hông vậy? | 세뱃돈 주실 거예요?
+4 A gentle | Có chứ. Nè, lì xì cho bé nè. | 당연하지. 자, 세뱃돈.
+5 B excited | Dạ cảm ơn anh! Chúc anh năm mới phát tài! | 고마워요! 새해 부자 되세요!
+6 A surprised | Ủa, bé lại tới nữa hả? | 어, 너 또 왔어?
+7 B polite | Dạ hông, em là đứa sinh đôi với nó đó. | 아니요, 저는 걔 쌍둥이예요.
+8 A tsukkomi | Vậy sao bé cầm bao lì xì anh mới lì xì vậy? | 그럼 왜 내가 방금 준 봉투를 들고 있어?
+[f]
+1 B cheerful | Dạ, em chúc chị năm mới vui vẻ! | 새해 복 많이 받으세요!
+2 A gentle | Cảm ơn bé. Chúc bé năm mới học giỏi nha. | 고마워. 새해엔 공부 잘하렴.
+3 B teasing | Chị có lì xì cho em hông vậy? | 세뱃돈 주실 거예요?
+4 A gentle | Có chứ. Nè, lì xì cho bé nè. | 당연하지. 자, 세뱃돈.
+5 B excited | Dạ cảm ơn chị! Chúc chị năm mới phát tài! | 고마워요! 새해 부자 되세요!
+6 A surprised | Ủa, bé lại tới nữa hả? | 어, 너 또 왔어?
+7 B polite | Dạ hông, em là đứa sinh đôi với nó đó. | 아니요, 저는 걔 쌍둥이예요.
+8 A tsukkomi | Vậy sao bé cầm bao lì xì chị mới lì xì vậy? | 그럼 왜 내가 방금 준 봉투를 들고 있어?
