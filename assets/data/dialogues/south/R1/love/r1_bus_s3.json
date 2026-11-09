@@ -50,7 +50,8 @@
      "quên",
      "·"
     ]
-   ]
+   ],
+   "tl_f": "Ủa, tới đâu rồi anh? Em ngủ quên."
   },
   {
    "num": 2,
@@ -72,7 +73,8 @@
      "cuối",
      "·"
     ]
-   ]
+   ],
+   "tl_f": "Tới bến cuối rồi em ơi."
   },
   {
    "num": 3,
@@ -89,7 +91,8 @@
      "dựa",
      "·"
     ]
-   ]
+   ],
+   "tl_f": "Trời ơi! Em dựa vai anh hả?"
   },
   {
    "num": 4,
@@ -138,7 +141,8 @@
      "kêu",
      "·"
     ]
-   ]
+   ],
+   "tl_f": "Xin lỗi anh. Sao anh hông kêu em?"
   },
   {
    "num": 6,
@@ -160,7 +164,8 @@
      "ngủ",
      "·"
     ]
-   ]
+   ],
+   "tl_f": "Tại em ngủ ngon quá mà."
   },
   {
    "num": 7,
@@ -182,7 +187,8 @@
      "nào",
      "·"
     ]
-   ]
+   ],
+   "tl_f": "Mà anh xuống trạm nào vậy?"
   },
   {
    "num": 8,
@@ -209,7 +215,14 @@
      "lâu",
      "·"
     ]
-   ]
+   ],
+   "tl_f": "Anh qua trạm nhà anh lâu rồi."
   }
- ]
+ ],
+ "speakers_f": {
+  "A": "{name}",
+  "B": "anh(남자 주인공)"
+ },
+ "scene_f": "시내버스. 졸던 학습자가 옆자리 그의 어깨에 기대 잠들었다가 종점에서 깬다. 그는 자기 정류장을 일부러 지나쳤다",
+ "b_gender_f": "male"
 }

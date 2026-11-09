@@ -47,7 +47,8 @@
      "ngồi",
      "·"
     ]
-   ]
+   ],
+   "tl_f": "Anh ơi, chỗ này có ai ngồi hông?"
   },
   {
    "num": 2,
@@ -74,7 +75,8 @@
      "nhỏ nhỏ",
      "· ·"
     ]
-   ]
+   ],
+   "tl_f": "Suỵt! Em nói nhỏ nhỏ thôi."
   },
   {
    "num": 3,
@@ -101,7 +103,8 @@
      "giấy",
      "·"
     ]
-   ]
+   ],
+   "tl_f": "Xin lỗi. Em viết giấy cho anh nha."
   },
   {
    "num": 4,
@@ -123,7 +126,8 @@
      "viết",
      "·"
     ]
-   ]
+   ],
+   "tl_f": "Viết đi. Mà em viết sai rồi."
   },
   {
    "num": 5,
@@ -145,7 +149,8 @@
      "nào",
      "·"
     ]
-   ]
+   ],
+   "tl_f": "Sai chữ nào vậy anh?"
   },
   {
    "num": 6,
@@ -172,7 +177,8 @@
      "chó",
      "·"
     ]
-   ]
+   ],
+   "tl_f": "\"Chỗ\" chứ hông phải \"chó\" nha em."
   },
   {
    "num": 7,
@@ -204,7 +210,8 @@
      "đây",
      "·"
     ]
-   ]
+   ],
+   "tl_f": "Trời! Em hỏi có chó ngồi đây hả?"
   },
   {
    "num": 8,
@@ -231,7 +238,14 @@
      "trống",
      "·"
     ]
-   ]
+   ],
+   "tl_f": "Ừa, mà chỗ kế anh trống đó."
   }
- ]
+ ],
+ "speakers_f": {
+  "A": "{name}",
+  "B": "anh(남자 주인공)"
+ },
+ "scene_f": "도서관. 조용히 해야 해서 쪽지로 자리를 묻는데 chỗ를 chó로 써서 '여기 개가 앉았냐'고 묻게 된다",
+ "b_gender_f": "male"
 }

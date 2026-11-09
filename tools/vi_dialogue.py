@@ -28,7 +28,7 @@ def prompt(e, name):
 def short(e, g):
     """짧은 요청(사용자 지시 2026-11-09 "프롬프터 최소화") — 규칙은 방 지시 사항에 있고 여기엔 편 정보만."""
     f = g == 'f'
-    return (f"[{e['id']}] {'여자' if f else '남자'} 학습자판 재작성(방 지시 사항 규칙대로). 인물: {roles(e, f)}. 장면: {e['scene']}. "
+    return (f"[{e['id']}] {'여자' if f else '남자'} 학습자판 재작성(방 지시 사항 규칙대로). 인물: {roles(e, f)}. 장면: {(e.get('scene_f') or e['scene']) if f else e['scene']}. "
             f"말투 {e['register']}. 반전 {e['twist']}턴({e.get('twist_type', 'chaos')}). 표현: {'·'.join(e['expressions']) or '-'}.\n초안:\n{lines(e, f=f)}")
 
 def half(s, g):

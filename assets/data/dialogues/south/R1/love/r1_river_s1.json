@@ -50,7 +50,8 @@
      "cuối",
      "·"
     ]
-   ]
+   ],
+   "tl_f": "Mai em đi rồi, anh dạy em chữ cuối nha."
   },
   {
    "num": 2,
@@ -77,7 +78,8 @@
      "khó",
      "·"
     ]
-   ]
+   ],
+   "tl_f": "Chữ gì vậy anh? Khó hông?"
   },
   {
    "num": 3,
@@ -131,7 +133,8 @@
      "đúng",
      "·"
     ]
-   ]
+   ],
+   "tl_f": "\"Ở lại\". Em đọc đúng hông anh?"
   },
   {
    "num": 5,
@@ -163,7 +166,8 @@
      "câu",
      "·"
     ]
-   ]
+   ],
+   "tl_f": "Đúng rồi. Giờ đặt câu đi em."
   },
   {
    "num": 6,
@@ -180,7 +184,8 @@
      "ở",
      "·"
     ]
-   ]
+   ],
+   "tl_f": "\"Em ở lại…\" Rồi sao nữa anh?"
   },
   {
    "num": 7,
@@ -202,7 +207,8 @@
      "bài",
      "·"
     ]
-   ]
+   ],
+   "tl_f": "\"Em ở lại với anh.\" Hết bài rồi."
   },
   {
    "num": 8,
@@ -234,7 +240,14 @@
      "thiệt",
      "·"
     ]
-   ]
+   ],
+   "tl_f": "Bài tập này… em làm thiệt được hông?"
   }
- ]
+ ],
+ "speakers_f": {
+  "A": "{name}",
+  "B": "anh(남자 주인공)"
+ },
+ "scene_f": "강변, 귀국 전날 밤. 그가 마지막 단어로 ở lại를 가르치고 문장을 만들어 보라고 한다",
+ "b_gender_f": "male"
 }
