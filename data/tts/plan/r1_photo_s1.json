@@ -1,0 +1,40 @@
+{
+ "ep": "r1_photo_s1",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": [
+   "excited"
+  ],
+  "2": [
+   "cheerful"
+  ],
+  "3": [
+   "cheerful"
+  ],
+  "4": [
+   "surprised"
+  ],
+  "5": [
+   "flustered"
+  ],
+  "6": [
+   "tsukkomi"
+  ],
+  "7": [
+   "amused"
+  ],
+  "8": [
+   "amused"
+  ]
+ },
+ "turns_f": {
+  "1": [
+   "cheerful"
+  ],
+  "3": [
+   "excited"
+  ]
+ }
+}
