@@ -56,7 +56,12 @@ def emo_fields(e, tl):
     if bad:
         raise SystemExit(f'없는 감정 {bad} — {tl}')
     if len(es) > 1:
-        parts = [p for p in re.split(r'(?<=[.?!…])\s+', tl) if p]
+        parts = []
+        for x in re.split(r'(?<=[.?!…])\s+', tl):  # 말줄임 뒤 소문자는 같은 문장(ttslib 와 같은 규칙)
+            if parts and x[:1].islower():
+                parts[-1] += ' ' + x
+            elif x:
+                parts.append(x)
         if len(parts) >= 2:
             return {'segs': [[es[0], parts[0]], [es[1], ' '.join(parts[1:])]]}
     return {'emotion': es[0]}

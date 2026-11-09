@@ -25,7 +25,7 @@
   "kìa",
   "trời ơi"
  ],
- "review": "2026-11-06 초안, Grok 재작성 대기 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
+ "review": "2026-11-06 초안, Grok 재작성 대기 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
@@ -389,16 +389,7 @@
      "가"
     ]
    ],
-   "segs": [
-    [
-     "flustered",
-     "Dạ…"
-    ],
-    [
-     "shy",
-     "bà mời cả công ty ăn cơm, còn làm gà nữa!"
-    ]
-   ]
+   "emotion": "flustered"
   }
  ],
  "f_written": true

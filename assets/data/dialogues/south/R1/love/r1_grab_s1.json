@@ -27,7 +27,7 @@
   "gặp lại",
   "viết"
  ],
- "review": "2026-11-06 초안, Grok 재작성 대기 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
+ "review": "2026-11-06 초안, Grok 재작성 대기 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
@@ -203,7 +203,7 @@
    ],
    "emotion": "amused",
    "tl_f": "Dạ viết gì bây giờ anh? “Chạy giỏi” hả?",
-   "rd_f": "야 비엣 이 버이 여 안? “짜이 요이” 하?",
+   "rd_f": "야 비엣 이 버이 여 안? “짜이 여이” 하?",
    "ko_f": "뭐라고 쓸까요? “운전 잘해요”?",
    "lemmas_f": [
     [
@@ -224,7 +224,7 @@
     [
      "Chạy giỏi",
      "chạy giỏi",
-     "짜이 요이"
+     "짜이 여이"
     ]
    ],
    "emoji": "😆"
@@ -349,29 +349,10 @@
      "갑"
     ]
    ],
-   "segs": [
-    [
-     "flustered",
-     "Dạ bấm có đi anh…"
-    ],
-    [
-     "shy",
-     "em cũng muốn gặp lại."
-    ]
-   ],
+   "emotion": "flustered",
    "tl_f": "Bấm có đi em… anh cũng muốn gặp lại.",
    "rd_f": "밤 꼬 디 엠… 안 꿍 무온 갑 라이.",
    "ko_f": "‘예’ 눌러요… 나도 다시 만나고 싶어요.",
-   "segs_f": [
-    [
-     "flustered",
-     "Bấm có đi em…"
-    ],
-    [
-     "shy",
-     "anh cũng muốn gặp lại."
-    ]
-   ],
    "lemmas_f": [
     [
      "Bấm",
