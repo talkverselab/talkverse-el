@@ -1,0 +1,45 @@
+{
+ "ep": "r1_grab_s1",
+ "cast": {
+  "B": "woman_y"
+ },
+ "cast_f": {
+  "B": "khoa"
+ },
+ "turns": {
+  "1": [
+   "cheerful"
+  ],
+  "2": [
+   "polite"
+  ],
+  "3": [
+   "amused"
+  ],
+  "4": [
+   "teasing"
+  ],
+  "5": [
+   "amused"
+  ],
+  "6": [
+   "shy"
+  ],
+  "7": [
+   "surprised"
+  ],
+  "8": [
+   "flustered",
+   "shy"
+  ]
+ },
+ "turns_f": {
+  "6": [
+   "teasing"
+  ],
+  "8": [
+   "flustered",
+   "shy"
+  ]
+ }
+}

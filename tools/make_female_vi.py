@@ -45,7 +45,8 @@ def main():
         bsp = d['speakers'].get('B', '')
         d['b_gender'] = 'male' if bsp.startswith(MALE_B) else 'female'
         ov = OV.get(f'{var}:{eid}', {})
-        for t in d['turns']:
+        # 남녀 두 벌로 따로 쓴 편(2026-11-07 사용자 결정, tools/finalize_vi.py 가 f_written 표시)은 대사 *_f 를 건드리지 않는다
+        for t in ([] if d.get('f_written') else d['turns']):
             for k in ('tl_f', 'rd_f', 'ko_f'):
                 t.pop(k, None)
             tl, rd = t['tl'], t.get('rd', '')
@@ -64,12 +65,15 @@ def main():
             if 'ko' in o and o['ko'] != t['ko']:
                 t['ko_f'] = o['ko']
         for k in ('speakers_f', 'scene_f', 'b_gender_f'):
-            d.pop(k, None)
-        if eid in LOVE:
+            if not d.get('f_written'):
+                d.pop(k, None)
+        if d.get('f_written'):
+            pass
+        elif eid in LOVE:
             d['speakers_f'] = {'A': '{name}', 'B': 'anh(남자 주인공)'}
             d['scene_f'] = ov.get('scene') or d['scene'].replace('그녀', '그')
             d['b_gender_f'] = 'male'
-        if bsp.startswith('ông('):  # 남자 학습자의 남자 친구 ↔ 여자 학습자의 여자 친구(bà)
+        if bsp.startswith('ông(') and not d.get('f_written'):  # 남자 학습자의 남자 친구 ↔ 여자 학습자의 여자 친구(bà)
             d['speakers_f'] = {'A': '{name}', 'B': bsp.replace('ông(', 'bà(', 1)}
             d['b_gender_f'] = 'female'
         out = json.dumps(d, ensure_ascii=False, indent=1) + '\n'

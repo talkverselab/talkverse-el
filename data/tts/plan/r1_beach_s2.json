@@ -1,0 +1,47 @@
+{
+ "ep": "r1_beach_s2",
+ "cast": {
+  "B": "thu"
+ },
+ "cast_f": {
+  "B": "khoa"
+ },
+ "turns": {
+  "1": [
+   "cheerful"
+  ],
+  "2": [
+   "stiff"
+  ],
+  "3": [
+   "teasing"
+  ],
+  "4": [
+   "amused"
+  ],
+  "5": [
+   "surprised",
+   "flustered"
+  ],
+  "6": [
+   "shout"
+  ],
+  "7": [
+   "gentle",
+   "shy"
+  ],
+  "8": [
+   "shy"
+  ]
+ },
+ "turns_f": {
+  "5": [
+   "surprised",
+   "worried"
+  ],
+  "7": [
+   "gentle",
+   "shy"
+  ]
+ }
+}

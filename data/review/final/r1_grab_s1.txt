@@ -1,0 +1,21 @@
+twist 7
+expr gặp lại|viết
+read chấm=쩜 giúp=윱 êm=엠
+[m]
+1 A cheerful | Em ơi, tới rồi hả? Cảm ơn em nhiều nha. | 도착했어요? 정말 고마워요.
+2 B polite | Dạ anh chấm năm sao giúp em nha. | 네, 별 다섯 개 눌러 주세요.
+3 A amused | Được chứ, em chạy êm ghê luôn á. | 그럼요, 진짜 부드럽게 잘 달리던데요.
+4 B teasing | Vậy anh viết khen em xíu đi nha. | 그럼 칭찬도 한 줄 써 주세요.
+5 A amused | Viết gì giờ em? “Chạy tốt” hả? | 뭐라고 쓸까요? “잘 달려요”?
+6 B shy | Hông, viết “tài xế đẹp” đi anh, em thích lắm. | 아니요, “기사님 예뻐요”라고 써 주세요. 그게 좋아요.
+7 A surprised | Rồi nè. Ủa, app hỏi có muốn gặp lại hông á? | 썼어요. 어, 앱이 다시 만나고 싶냐고 묻는데요?
+8 B flustered>shy | Dạ bấm có đi anh… em cũng muốn gặp lại. | 그럼 ‘예’ 눌러 주세요… 저도 다시 만나고 싶어요.
+[f]
+1 A cheerful | Dạ tới rồi hả anh? Cảm ơn anh nhiều nha. | 도착했어요? 정말 고마워요.
+2 B polite | Em nhớ chấm năm sao cho anh nha. | 별 다섯 개 꼭 눌러 주세요.
+3 A amused | Dạ, anh chạy êm ghê luôn á. | 네, 진짜 부드럽게 잘 달리시더라고요.
+4 B teasing | Vậy em viết khen anh một câu đi nha. | 그럼 칭찬도 한 줄 써 주세요.
+5 A amused | Dạ viết gì bây giờ anh? “Chạy giỏi” hả? | 뭐라고 쓸까요? “운전 잘해요”?
+6 B teasing | Viết “tài xế đẹp trai” đi em, anh thích vậy. | “기사님 잘생겼어요”라고 써 주세요. 그게 좋아요.
+7 A surprised | Rồi nè. Ủa, app hỏi có muốn gặp lại hông á? | 썼어요. 어, 앱이 다시 만나고 싶냐고 묻는데요?
+8 B flustered>shy | Bấm có đi em… anh cũng muốn gặp lại. | ‘예’ 눌러요… 나도 다시 만나고 싶어요.

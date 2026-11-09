@@ -12,15 +12,18 @@ def tmpl(name):
     t = (ROOT / 'tools/prompts' / name).read_text(encoding='utf-8')
     return t.split('```', 2)[1].strip('\n')
 
-def lines(e, ko=True):
-    return '\n'.join(f"{t['num']} {t['speaker']}: {t['tl']}" + (f" / {t['ko']}" if ko else '') for t in e['turns'])
+def lines(e, ko=True, f=False):
+    g = lambda t, k: (t.get(k + '_f') or t[k]) if f else t[k]
+    return '\n'.join(f"{t['num']} {t['speaker']}: {g(t, 'tl')}" + (f" / {g(t, 'ko')}" if ko else '') for t in e['turns'])
 
-def roles(e): return ', '.join(f"{k} = {v}" for k, v in e['speakers'].items()).replace('{name}', '학습자(한국인 남성 20대, 이름 변수 {name})')
+def roles(e, f=False):
+    sp = (e.get('speakers_f') or e['speakers']) if f else e['speakers']
+    return ', '.join(f"{k} = {v}" for k, v in sp.items()).replace('{name}', f"학습자(한국인 {'여성' if f else '남성'} 20대, 이름 변수 {{name}})")
 
 def prompt(e, name):
-    return (tmpl(name).replace('{code}', e['id']).replace('{roles}', roles(e)).replace('{scene}', e['scene'])
+    return (tmpl(name).replace('{code}', e['id']).replace('{roles_f}', roles(e, True)).replace('{roles}', roles(e)).replace('{scene}', e['scene'])
             .replace('{register}', e['register']).replace('{twist}', str(e['twist']))
-            .replace('{twist_type}', e.get('twist_type','chaos')).replace('{targets}', '·'.join(e['expressions'])).replace('{lines}', lines(e)).replace('{{name}}', '{name}'))
+            .replace('{twist_type}', e.get('twist_type','chaos')).replace('{targets}', '·'.join(e['expressions'])).replace('{lines_f}', lines(e, f=True)).replace('{lines}', lines(e)).replace('{{name}}', '{name}'))
 
 def check(e):
     errs = []

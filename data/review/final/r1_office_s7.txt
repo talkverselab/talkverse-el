@@ -1,0 +1,21 @@
+twist 5
+expr kìa|trời ơi
+read bật=벗 gáy=가이 mic=믹 tĩnh=띤
+[m]
+1 B cheerful | Em ơi bật mic lên nha, sếp hỏi kìa. | 마이크 켜, 사장님이 물어보셔.
+2 A polite | Dạ em bật rồi chị, nghe rõ hông? | 네, 켰어요 선배. 잘 들려요?
+3 B amused | Nghe rồi. Mà sao có tiếng gà vậy? | 들려. 근데 웬 닭 소리야?
+4 A worried | Dạ bà chủ nhà nuôi gà sau nhà em. | 집주인 할머니가 집 뒤에서 닭을 키우셔서요.
+5 B surprised | Ủa, ai đang đi sau lưng em kìa? | 어, 네 뒤로 누가 지나가?
+6 A surprised>flustered | Dạ? Trời ơi, bà mặc đồ ngủ luôn! | 네? 세상에, 할머니가 잠옷 바람이에요!
+7 B amused>gentle | Bà vẫy tay chào cả công ty, em đừng lo nha. | 온 회사에 손 흔드시네. 걱정 마.
+8 A flustered>shy | Dạ… bà mời cả công ty ăn cơm, còn làm gà nữa! | 네… 온 회사를 밥 먹으러 오래요. 닭까지 잡으신대요!
+[f]
+1 B cheerful | Em bật mic lên đi nha, sếp đang hỏi kìa. | 마이크 켜 봐, 사장님이 물어보셔.
+2 A polite | Dạ em bật rồi chị, chị nghe hông? | 네, 켰어요 선배. 들려요?
+3 B amused | Nghe rồi. Sao có tiếng gà gáy vậy? | 들려. 근데 웬 닭 울음소리야?
+4 A worried | Dạ tại bà chủ nhà nuôi gà sau nhà em đó chị. | 집주인 할머니가 집 뒤에서 닭을 키우셔서 그래요.
+5 B surprised | Ủa, ai đi sau lưng em kìa? | 어, 네 뒤로 누가 지나가?
+6 A surprised>flustered | Dạ? Trời ơi, bà mặc đồ ngủ kìa! | 네? 세상에, 할머니가 잠옷 바람이에요!
+7 B amused>gentle | Bà vẫy tay chào cả công ty luôn, em bình tĩnh nha. | 온 회사에 손 흔드시네. 진정해.
+8 A flustered>shy | Dạ… bà mời cả công ty ăn cơm, còn làm gà nữa! | 네… 온 회사를 밥 먹으러 오래요. 닭까지 잡으신대요!

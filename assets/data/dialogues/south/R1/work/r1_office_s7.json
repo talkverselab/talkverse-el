@@ -21,16 +21,19 @@
  "twist": 5,
  "twist_type": "chaos",
  "flags": [],
- "expressions": [],
- "review": "2026-11-06 초안, Grok 재작성 대기",
+ "expressions": [
+  "kìa",
+  "trời ơi"
+ ],
+ "review": "2026-11-06 초안, Grok 재작성 대기 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Em bật mic lên, sếp đang hỏi kìa.",
-   "rd": "· · · · · · · ·",
-   "ko": "마이크 켜, 사장님이 물으셔.",
+   "tl": "Em ơi bật mic lên nha, sếp hỏi kìa.",
+   "rd": "엠 어이 벗 믹 렌 냐, 쎕 호이 끼어.",
+   "ko": "마이크 켜, 사장님이 물어보셔.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -38,26 +41,30 @@
     [
      "bật",
      "bật",
-     "·"
+     "벗"
     ],
     [
      "sếp",
      "sếp",
-     "·"
+     "쎕"
     ],
     [
      "hỏi",
      "hỏi",
-     "·"
+     "호이"
     ]
-   ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Em bật mic lên đi nha, sếp đang hỏi kìa.",
+   "rd_f": "엠 벗 믹 렌 디 냐, 쎕 당 호이 끼어.",
+   "ko_f": "마이크 켜 봐, 사장님이 물어보셔."
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Dạ em bật rồi, chị nghe hông?",
-   "rd": "· · · · · · ·",
-   "ko": "켰어요, 들려요?",
+   "tl": "Dạ em bật rồi chị, nghe rõ hông?",
+   "rd": "야 엠 벗 로이 찌, 응에 로 홍?",
+   "ko": "네, 켰어요 선배. 잘 들려요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -65,16 +72,33 @@
     [
      "bật",
      "bật",
-     "·"
+     "벗"
+    ],
+    [
+     "rõ",
+     "rõ",
+     "로"
     ]
-   ]
+   ],
+   "emotion": "polite",
+   "tl_f": "Dạ em bật rồi chị, chị nghe hông?",
+   "rd_f": "야 엠 벗 로이 찌, 찌 응에 홍?",
+   "ko_f": "네, 켰어요 선배. 들려요?",
+   "lemmas_f": [
+    [
+     "bật",
+     "bật",
+     "벗"
+    ]
+   ],
+   "emoji": "😊"
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Nghe rồi. Mà sao có tiếng gà?",
-   "rd": "· · · · · · ·",
-   "ko": "들려. 근데 왜 닭 소리가 나?",
+   "tl": "Nghe rồi. Mà sao có tiếng gà vậy?",
+   "rd": "응에 로이. 마 싸오 꼬 띠엥 가 버이?",
+   "ko": "들려. 근데 웬 닭 소리야?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -82,54 +106,107 @@
     [
      "tiếng",
      "tiếng",
-     "·"
+     "띠엥"
     ],
     [
      "gà",
      "gà",
-     "·"
+     "가"
     ]
-   ]
+   ],
+   "emotion": "amused",
+   "tl_f": "Nghe rồi. Sao có tiếng gà gáy vậy?",
+   "rd_f": "응에 로이. 싸오 꼬 띠엥 가 가이 버이?",
+   "ko_f": "들려. 근데 웬 닭 울음소리야?",
+   "lemmas_f": [
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "gà",
+     "gà",
+     "가"
+    ],
+    [
+     "gáy",
+     "gáy",
+     "가이"
+    ]
+   ],
+   "emoji": "😂"
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Dạ tại bà chủ nhà nuôi gà sau nhà.",
-   "rd": "· · · · · · · · ·",
-   "ko": "집주인 할머니가 뒤에서 닭을 키워요.",
+   "tl": "Dạ bà chủ nhà nuôi gà sau nhà em.",
+   "rd": "야 바 쭈 냐 누오이 가 싸우 냐 엠.",
+   "ko": "집주인 할머니가 집 뒤에서 닭을 키우셔서요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "tại",
-     "tại",
-     "·"
-    ],
-    [
      "chủ",
      "chủ",
-     "·"
+     "쭈"
     ],
     [
      "nhà",
      "nhà",
-     "·"
+     "냐"
     ],
     [
      "nuôi",
      "nuôi",
-     "·"
+     "누오이"
     ],
     [
      "gà",
      "gà",
-     "·"
+     "가"
     ],
     [
      "nhà",
      "nhà",
-     "·"
+     "냐"
+    ]
+   ],
+   "emotion": "worried",
+   "tl_f": "Dạ tại bà chủ nhà nuôi gà sau nhà em đó chị.",
+   "rd_f": "야 따이 바 쭈 냐 누오이 가 싸우 냐 엠 도 찌.",
+   "ko_f": "집주인 할머니가 집 뒤에서 닭을 키우셔서 그래요.",
+   "lemmas_f": [
+    [
+     "tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "chủ",
+     "chủ",
+     "쭈"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ],
+    [
+     "nuôi",
+     "nuôi",
+     "누오이"
+    ],
+    [
+     "gà",
+     "gà",
+     "가"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
     ]
    ]
   },
@@ -137,7 +214,7 @@
    "num": 5,
    "speaker": "B",
    "tl": "Ủa, ai đang đi sau lưng em kìa?",
-   "rd": "· · · · · · · ·",
+   "rd": "우어, 아이 당 디 싸우 릉 엠 끼어?",
    "ko": "어, 네 뒤로 누가 지나가?",
    "note": "",
    "tags": [],
@@ -146,16 +223,19 @@
     [
      "lưng",
      "lưng",
-     "·"
+     "릉"
     ]
-   ]
+   ],
+   "emotion": "surprised",
+   "tl_f": "Ủa, ai đi sau lưng em kìa?",
+   "rd_f": "우어, 아이 디 싸우 릉 엠 끼어?"
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Dạ? Trời ơi, bà mặc đồ ngủ!",
-   "rd": "· · · · · · ·",
-   "ko": "네? 세상에, 할머니가 잠옷 차림이에요!",
+   "tl": "Dạ? Trời ơi, bà mặc đồ ngủ luôn!",
+   "rd": "야? 쩌이 어이, 바 막 도 응우 루온!",
+   "ko": "네? 세상에, 할머니가 잠옷 바람이에요!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -163,26 +243,48 @@
     [
      "mặc",
      "mặc",
-     "·"
+     "막"
     ],
     [
      "đồ",
      "đồ",
-     "·"
+     "도"
     ],
     [
      "ngủ",
      "ngủ",
-     "·"
+     "응우"
+    ]
+   ],
+   "segs": [
+    [
+     "surprised",
+     "Dạ?"
+    ],
+    [
+     "flustered",
+     "Trời ơi, bà mặc đồ ngủ luôn!"
+    ]
+   ],
+   "tl_f": "Dạ? Trời ơi, bà mặc đồ ngủ kìa!",
+   "rd_f": "야? 쩌이 어이, 바 막 도 응우 끼어!",
+   "segs_f": [
+    [
+     "surprised",
+     "Dạ?"
+    ],
+    [
+     "flustered",
+     "Trời ơi, bà mặc đồ ngủ kìa!"
     ]
    ]
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Bà đang vẫy tay chào cả công ty!",
-   "rd": "· · · · · · · ·",
-   "ko": "온 회사에 손을 흔드셔!",
+   "tl": "Bà vẫy tay chào cả công ty, em đừng lo nha.",
+   "rd": "바 버이 따이 짜오 까 꽁 띠, 엠 등 로 냐.",
+   "ko": "온 회사에 손 흔드시네. 걱정 마.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -190,26 +292,58 @@
     [
      "vẫy",
      "vẫy",
-     "·"
+     "버이"
     ],
     [
      "chào cả",
      "chào cả",
-     "· ·"
+     "짜오 까"
     ],
     [
      "công ty",
      "công ty",
-     "· ·"
+     "꽁 띠"
+    ],
+    [
+     "đừng",
+     "đừng",
+     "등"
     ]
-   ]
+   ],
+   "emotion": "amused",
+   "tl_f": "Bà vẫy tay chào cả công ty luôn, em bình tĩnh nha.",
+   "rd_f": "바 버이 따이 짜오 까 꽁 띠 루온, 엠 빈 띤 냐.",
+   "ko_f": "온 회사에 손 흔드시네. 진정해.",
+   "lemmas_f": [
+    [
+     "vẫy",
+     "vẫy",
+     "버이"
+    ],
+    [
+     "chào cả",
+     "chào cả",
+     "짜오 까"
+    ],
+    [
+     "công ty",
+     "công ty",
+     "꽁 띠"
+    ],
+    [
+     "bình tĩnh",
+     "bình tĩnh",
+     "빈 띤"
+    ]
+   ],
+   "emoji": "😆"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Dạ… bà mời cả công ty ăn cơm.",
-   "rd": "· · · · · · · ·",
-   "ko": "네… 온 회사에 밥 먹으러 오시래요.",
+   "tl": "Dạ… bà mời cả công ty ăn cơm, còn làm gà nữa!",
+   "rd": "야… 바 머이 까 꽁 띠 안 껌, 꼰 람 가 느어!",
+   "ko": "네… 온 회사를 밥 먹으러 오래요. 닭까지 잡으신대요!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -217,29 +351,55 @@
     [
      "mời",
      "mời",
-     "·"
+     "머이"
     ],
     [
      "cả",
      "cả",
-     "·"
+     "까"
     ],
     [
      "công ty",
      "công ty",
-     "· ·"
+     "꽁 띠"
     ],
     [
      "ăn",
      "ăn",
-     "·"
+     "안"
     ],
     [
      "cơm",
      "cơm",
-     "·"
+     "껌"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "gà",
+     "gà",
+     "가"
+    ]
+   ],
+   "segs": [
+    [
+     "flustered",
+     "Dạ…"
+    ],
+    [
+     "shy",
+     "bà mời cả công ty ăn cơm, còn làm gà nữa!"
     ]
    ]
   }
- ]
+ ],
+ "f_written": true
 }

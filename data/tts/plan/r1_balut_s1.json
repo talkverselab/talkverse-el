@@ -1,0 +1,44 @@
+{
+ "ep": "r1_balut_s1",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": [
+   "cheerful"
+  ],
+  "2": [
+   "surprised"
+  ],
+  "3": [
+   "amused"
+  ],
+  "4": [
+   "polite"
+  ],
+  "5": [
+   "gentle"
+  ],
+  "6": [
+   "surprised",
+   "shout"
+  ],
+  "7": [
+   "teasing"
+  ],
+  "8": [
+   "flustered",
+   "shy"
+  ]
+ },
+ "turns_f": {
+  "6": [
+   "surprised",
+   "shout"
+  ],
+  "8": [
+   "flustered",
+   "shy"
+  ]
+ }
+}
