@@ -22,15 +22,15 @@
  "twist_type": "emotion",
  "flags": [],
  "expressions": [],
- "review": "2026-11-06 초안, Grok 재작성 대기",
+ "review": "2026-11-06 초안, Grok 재작성 대기 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Mai anh đi rồi, em dạy anh chữ cuối nha.",
-   "rd": "· · · · · · · · · ·",
-   "ko": "내일 가니까 마지막 단어 가르쳐 줄게요.",
+   "tl": "Mai anh đi rồi nè, em dạy anh từ cuối nha.",
+   "rd": "마이 안 디 로이 네, 엠 야이 안 뜨 꾸오이 냐.",
+   "ko": "내일 떠나니까 마지막 단어 하나 가르쳐 줄게.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -38,55 +38,81 @@
     [
      "dạy",
      "dạy",
-     "·"
+     "야이"
     ],
     [
-     "chữ",
-     "chữ",
-     "·"
+     "từ",
+     "từ",
+     "뜨"
     ],
     [
      "cuối",
      "cuối",
-     "·"
+     "꾸오이"
     ]
    ],
-   "tl_f": "Mai em đi rồi, anh dạy em chữ cuối nha."
+   "emotion": "cheerful",
+   "tl_f": "Mai em đi rồi đó, anh dạy em từ cuối nha.",
+   "rd_f": "마이 엠 디 로이 도, 안 야이 엠 뜨 꾸오이 냐.",
+   "ko_f": "내일 떠나니까 마지막 단어 하나 알려 줄게.",
+   "emotion_f": "gentle",
+   "emoji": "😊"
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Chữ gì vậy em? Khó hông?",
-   "rd": "· · · · · ·",
-   "ko": "무슨 단어요? 어려워요?",
+   "tl": "Ủa từ gì vậy em? Khó hông?",
+   "rd": "우어 뜨 이 버이 엠? 코 홍?",
+   "ko": "어, 무슨 단어야? 어려워?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Chữ",
-     "chữ",
-     "·"
+     "từ",
+     "từ",
+     "뜨"
     ],
     [
      "gì",
      "gì",
-     "·"
+     "이"
     ],
     [
      "Khó",
      "khó",
-     "·"
+     "코"
     ]
    ],
-   "tl_f": "Chữ gì vậy anh? Khó hông?"
+   "emotion": "surprised",
+   "tl_f": "Từ gì vậy anh? Có khó hông?",
+   "rd_f": "뜨 이 버이 안? 꼬 코 홍?",
+   "ko_f": "무슨 단어야? 어려워?",
+   "lemmas_f": [
+    [
+     "Từ",
+     "từ",
+     "뜨"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ],
+    [
+     "khó",
+     "khó",
+     "코"
+    ]
+   ],
+   "emoji": "😲"
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Dễ lắm. \"Ở lại\" nghĩa là hông đi.",
-   "rd": "· · · · · · · ·",
-   "ko": "쉬워요. 'ở lại'는 안 간다는 뜻이에요.",
+   "tl": "Dễ ợt. \"Ở lại\" là hông đi nữa đó.",
+   "rd": "예 엇. \"어 라이\" 라 홍 디 느어 도.",
+   "ko": "엄청 쉬워. 'ở lại'는 안 간다는 뜻이야.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -94,26 +120,45 @@
     [
      "Dễ",
      "dễ",
-     "·"
+     "예"
+    ],
+    [
+     "ợt",
+     "ợt",
+     "엇"
     ],
     [
      "Ở",
      "ở",
-     "·"
+     "어"
+    ]
+   ],
+   "emotion": "teasing",
+   "tl_f": "Dễ lắm nha. \"Ở lại\" là hông đi.",
+   "rd_f": "예 람 냐. \"어 라이\" 라 홍 디.",
+   "ko_f": "쉬워. 'ở lại'는 안 간다는 뜻이야.",
+   "emotion_f": "cheerful",
+   "lemmas_f": [
+    [
+     "Dễ",
+     "dễ",
+     "예"
     ],
     [
-     "nghĩa",
-     "nghĩa",
-     "·"
+     "Ở",
+     "ở",
+     "어"
     ]
-   ]
+   ],
+   "emoji": "😏",
+   "emoji_f": ""
   },
   {
    "num": 4,
    "speaker": "A",
    "tl": "\"Ở lại\". Anh đọc đúng hông em?",
-   "rd": "· · · · · · ·",
-   "ko": "'ở lại'. 맞게 읽었어요?",
+   "rd": "\"어 라이\". 안 덥 둥 홍 엠?",
+   "ko": "'ở lại'. 맞게 읽었어?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -121,27 +166,30 @@
     [
      "Ở",
      "ở",
-     "·"
+     "어"
     ],
     [
      "đọc",
      "đọc",
-     "·"
+     "덥"
     ],
     [
      "đúng",
      "đúng",
-     "·"
+     "둥"
     ]
    ],
-   "tl_f": "\"Ở lại\". Em đọc đúng hông anh?"
+   "emotion": "polite",
+   "tl_f": "\"Ở lại\". Em đọc đúng hông anh?",
+   "rd_f": "\"어 라이\". 엠 덥 둥 홍 안?",
+   "emotion_f": "shy"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Đúng rồi. Giờ đặt câu đi anh.",
-   "rd": "· · · · · · ·",
-   "ko": "맞아요. 이제 문장 만들어 봐요.",
+   "tl": "Đúng rồi đó. Giờ đặt câu đi anh.",
+   "rd": "둥 로이 도. 여 닷 꺼우 디 안.",
+   "ko": "맞았어. 이제 문장 하나 만들어 봐.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -149,32 +197,37 @@
     [
      "Đúng",
      "đúng",
-     "·"
+     "둥"
     ],
     [
      "Giờ",
      "giờ",
-     "·"
+     "여"
     ],
     [
      "đặt",
      "đặt",
-     "·"
+     "닷"
     ],
     [
      "câu",
      "câu",
-     "·"
+     "꺼우"
     ]
    ],
-   "tl_f": "Đúng rồi. Giờ đặt câu đi em."
+   "emotion": "amused",
+   "tl_f": "Đúng rồi em. Giờ đặt câu đi nha.",
+   "rd_f": "둥 로이 엠. 여 닷 꺼우 디 냐.",
+   "ko_f": "맞아. 이제 문장 만들어 봐.",
+   "emotion_f": "gentle",
+   "emoji_f": "😆"
   },
   {
    "num": 6,
    "speaker": "A",
    "tl": "\"Anh ở lại…\" Rồi sao nữa em?",
-   "rd": "· · · · · · ·",
-   "ko": "'내가 남아서…' 그다음은요?",
+   "rd": "\"안 어 라이…\" 로이 싸오 느어 엠?",
+   "ko": "'내가 남아서…' 그다음은?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -182,17 +235,19 @@
     [
      "ở",
      "ở",
-     "·"
+     "어"
     ]
    ],
-   "tl_f": "\"Em ở lại…\" Rồi sao nữa anh?"
+   "emotion": "shy",
+   "tl_f": "\"Em ở lại…\" Rồi sao nữa anh?",
+   "rd_f": "\"엠 어 라이…\" 로이 싸오 느어 안?"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "\"Anh ở lại với em.\" Hết bài rồi.",
-   "rd": "· · · · · · · ·",
-   "ko": "'나랑 같이 남아요.' 수업 끝이에요.",
+   "tl": "\"Anh ở lại với em.\" Hết bài rồi nha.",
+   "rd": "\"안 어 라이 버이 엠.\" 헷 바이 로이 냐.",
+   "ko": "'오빠는 나랑 같이 남는다.' 수업 끝이야.",
    "note": "",
    "tags": [],
    "twist": true,
@@ -200,22 +255,27 @@
     [
      "ở",
      "ở",
-     "·"
+     "어"
     ],
     [
      "bài",
      "bài",
-     "·"
+     "바이"
     ]
    ],
-   "tl_f": "\"Em ở lại với anh.\" Hết bài rồi."
+   "emotion": "shy",
+   "tl_f": "\"Em ở lại với anh.\" Hết bài rồi nha.",
+   "rd_f": "\"엠 어 라이 버이 안.\" 헷 바이 로이 냐.",
+   "ko_f": "'너는 나랑 같이 남는다.' 수업 끝이야.",
+   "emotion_f": "gentle",
+   "emoji": "☺️"
   },
   {
    "num": 8,
    "speaker": "A",
    "tl": "Bài tập này… anh làm thiệt được hông?",
-   "rd": "· · · · · · · ·",
-   "ko": "이 숙제… 진짜로 해도 돼요?",
+   "rd": "바이 떱 나이… 안 람 티엣 득 홍?",
+   "ko": "이 숙제… 진짜로 해도 돼?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -223,25 +283,29 @@
     [
      "Bài",
      "bài",
-     "·"
+     "바이"
     ],
     [
      "tập",
      "tập",
-     "·"
+     "떱"
     ],
     [
      "làm",
      "làm",
-     "·"
+     "람"
     ],
     [
      "thiệt",
      "thiệt",
-     "·"
+     "티엣"
     ]
    ],
-   "tl_f": "Bài tập này… em làm thiệt được hông?"
+   "emotion": "flustered",
+   "tl_f": "Bài tập này… em làm thiệt được hông?",
+   "rd_f": "바이 떱 나이… 엠 람 티엣 득 홍?",
+   "ko_f": "이 숙제… 진짜 해도 돼?",
+   "emoji": "😅"
   }
  ],
  "speakers_f": {
@@ -249,5 +313,6 @@
   "B": "anh(남자 주인공)"
  },
  "scene_f": "강변, 귀국 전날 밤. 그가 마지막 단어로 ở lại를 가르치고 문장을 만들어 보라고 한다",
- "b_gender_f": "male"
+ "b_gender_f": "male",
+ "f_written": true
 }

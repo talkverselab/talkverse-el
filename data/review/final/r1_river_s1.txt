@@ -1,0 +1,19 @@
+twist 7
+[m]
+1 B cheerful | Mai anh đi rồi nè, em dạy anh từ cuối nha. | 내일 떠나니까 마지막 단어 하나 가르쳐 줄게.
+2 A surprised | Ủa từ gì vậy em? Khó hông? | 어, 무슨 단어야? 어려워?
+3 B teasing | Dễ ợt. "Ở lại" là hông đi nữa đó. | 엄청 쉬워. 'ở lại'는 안 간다는 뜻이야.
+4 A polite | "Ở lại". Anh đọc đúng hông em? | 'ở lại'. 맞게 읽었어?
+5 B amused | Đúng rồi đó. Giờ đặt câu đi anh. | 맞았어. 이제 문장 하나 만들어 봐.
+6 A shy | "Anh ở lại…" Rồi sao nữa em? | '내가 남아서…' 그다음은?
+7 B shy | "Anh ở lại với em." Hết bài rồi nha. | '오빠는 나랑 같이 남는다.' 수업 끝이야.
+8 A flustered | Bài tập này… anh làm thiệt được hông? | 이 숙제… 진짜로 해도 돼?
+[f]
+1 B gentle | Mai em đi rồi đó, anh dạy em từ cuối nha. | 내일 떠나니까 마지막 단어 하나 알려 줄게.
+2 A surprised | Từ gì vậy anh? Có khó hông? | 무슨 단어야? 어려워?
+3 B cheerful | Dễ lắm nha. "Ở lại" là hông đi. | 쉬워. 'ở lại'는 안 간다는 뜻이야.
+4 A shy | "Ở lại". Em đọc đúng hông anh? | 'ở lại'. 맞게 읽었어?
+5 B gentle | Đúng rồi em. Giờ đặt câu đi nha. | 맞아. 이제 문장 만들어 봐.
+6 A shy | "Em ở lại…" Rồi sao nữa anh? | '내가 남아서…' 그다음은?
+7 B gentle | "Em ở lại với anh." Hết bài rồi nha. | '너는 나랑 같이 남는다.' 수업 끝이야.
+8 A flustered | Bài tập này… em làm thiệt được hông? | 이 숙제… 진짜 해도 돼?

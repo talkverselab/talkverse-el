@@ -29,11 +29,11 @@ bài,바이,10,Thế thì tớ hát bài tiếng Hàn nhé.,north
 đổi,도이,10,"À, đổi rồi! Giờ là ""baquychaunhieu"".",north
 đặt,닷,10,"Anh có đặt phòng, tên {name} nhé.",north
 đỏ,도,10,"Vâng… ơ, sao đỏ hết thế cô?",north
-chữ,쯔,9,"Thế chắc của chị rồi. Ơ, có chữ trên cốc này.",north
 mắc,막,9,"Dạ, mắc quá cô ơi. Một trăm được hông?",south
 bánh,반,9,"Thổi đèn cầy đi ông, tụi tui đặt bánh đó.",south
 đọc,덥,9,"Trễ rồi. Minh đọc rồi, đang gõ kìa.",south
 chắc,짝,9,"Hột vịt lộn con ơi! Bổ lắm, ăn cho chắc bụng nha.",south
+từ,뜨,8,"Thế… từ giờ tớ chỉ ""chạm cốc"" thôi!",north
 ngọt,응옷,8,Anh uống bình thường hay ít ngọt ạ?,north
 gần,건,8,Được chứ. Bạn đứng gần hồ nhé.,north
 xin lỗi,씬 로이,8,"Ơ! Xin lỗi anh ạ, chó nhà em chạy lung tung quá.",north
@@ -47,11 +47,11 @@ ký,끼,7,"Thế tớ ký luôn nhé, rồi hát tiếp!",north
 ừm,음,7,Ừm… ít ngon nhé.,north
 bớt,벗,7,"Ôi, đắt quá cô ạ! Cô bớt cho cháu một tí ạ.",north
 toàn,또안,7,Cảm ơn nhé! Ơ… sao toàn ảnh bạn thế?,north
+chữ,쯔,7,"Thế chắc của chị rồi. Ơ, có chữ trên cốc này.",north
 hàn quốc,한 꾸옥,7,Dạ thôi bà ơi… con về Hàn Quốc liền!,south
 gà,가,7,Con nhớ mua con gà cho bà nghe.,south
 hoài,호아이,7,Tại hàng xóm xài ké hoài à.,south
 mạnh,만,7,"Cái trên cùng á, bấm mạnh lên.",south
-từ,뜨,6,"Thế… từ giờ tớ chỉ ""chạm cốc"" thôi!",north
 dẫn,전,6,Vì cháu khéo miệng. Mai dẫn bạn đến mua nhé!,north
 tái,따이,6,Anh ăn phở tái hay chín ạ?,north
 đồ ăn,도 안,6,"Bà cho mẹ xem đồ ăn trong bếp này, mẹ thích lắm!",north
@@ -249,6 +249,7 @@ sốt,쏫,2,Em có sốt hông?,south
 hũ,후,2,"Ủa, em lấy hũ nào vậy?",south
 trắng,짱,2,Dạ hũ trắng này nè chị.,south
 nâng,넝,2,Anh thử nâng cái này coi nè.,south
+ợt,엇,2,Dễ ợt em ơi. Hồi đó anh tập dữ lắm.,south
 tạ,따,2,"Ủa, sao tạ hông nhúc nhích vậy?",south
 hèn chi,핸 찌,2,Hèn chi! Anh tưởng anh yếu thiệt.,south
 mất tiêu,멋 띠에우,2,"Trời! Bà nói cho cả xóm rồi, quên mất tiêu!",south
@@ -415,7 +416,6 @@ muối,무오이,1,"Trời ơi, muối đó! Em cho mấy muỗng rồi?",south
 nếm,넴,1,"Thôi, cả lớp nếm thử đi.",south
 bò,보,1,"Chú ơi, cho con một tô bún bò nha.",south
 miễn phí,미엔 피,1,"Ăn hết tô này, chú cho miễn phí luôn!",south
-ợt,엇,1,Dễ ợt em ơi. Hồi đó anh tập dữ lắm.,south
 nhúc nhích,눅 닉,1,"Ủa, sao tạ hông nhúc nhích vậy?",south
 gắn,간,1,"Anh ơi, tạ đó gắn dưới sàn mà.",south
 sàn,산,1,"Anh ơi, tạ đó gắn dưới sàn mà.",south

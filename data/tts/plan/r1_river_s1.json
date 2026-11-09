@@ -1,0 +1,52 @@
+{
+ "ep": "r1_river_s1",
+ "cast": {
+  "B": "thu"
+ },
+ "cast_f": {
+  "B": "khoa"
+ },
+ "turns": {
+  "1": [
+   "cheerful"
+  ],
+  "2": [
+   "surprised"
+  ],
+  "3": [
+   "teasing"
+  ],
+  "4": [
+   "polite"
+  ],
+  "5": [
+   "amused"
+  ],
+  "6": [
+   "shy"
+  ],
+  "7": [
+   "shy"
+  ],
+  "8": [
+   "flustered"
+  ]
+ },
+ "turns_f": {
+  "1": [
+   "gentle"
+  ],
+  "3": [
+   "cheerful"
+  ],
+  "4": [
+   "shy"
+  ],
+  "5": [
+   "gentle"
+  ],
+  "7": [
+   "gentle"
+  ]
+ }
+}
