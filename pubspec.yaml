@@ -19,6 +19,7 @@ dependencies:
   crypto: ^3.0.8
   in_app_purchase: ^3.3.1
   in_app_purchase_storekit: ^0.4.16
+  url_launcher: ^6.3.3
   cupertino_icons: ^1.0.8
 
   # Audio (회화/발음 재생 — vbee.ai 합성 mp3 우선, 없으면 기기 TTS 폴백)

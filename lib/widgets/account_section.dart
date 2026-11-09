@@ -57,7 +57,7 @@ class AccountSection extends StatelessWidget {
           leading: Icon(
               Entitlement.premium ? Icons.verified : Icons.workspace_premium,
               color: AppTheme.langVi),
-          title: Text(Entitlement.premium ? '평생 이용권 사용 중' : '평생 이용권'),
+          title: Text(Entitlement.premium ? '이용권 사용 중' : '이용권'),
           trailing: Entitlement.premium ? null : const Icon(Icons.chevron_right),
           onTap: Entitlement.premium
               ? null
@@ -75,7 +75,7 @@ class AccountSection extends StatelessWidget {
                 'pending' => '확인 중…',
                 'restored' => '복원했습니다',
                 'nothing' => '복원할 구매가 없습니다',
-                _ => '이전에 산 평생 이용권을 이 기기에서 다시 엽니다',
+                _ => '이전에 산 이용권을 이 기기에서 다시 엽니다',
               },
               style: const TextStyle(fontSize: 12)),
         ),
