@@ -155,7 +155,8 @@ trúng,쭝,3,Ủa! Trúng rồi con ơi! Một trăm ngàn luôn!,south
 bôi,보이,3,"Anh ơi, kem chống nắng bôi chưa vậy?",south
 sách,싹,3,Ba tháng thôi. Anh đọc được sách rồi đó.,south
 chậm,쩜,3,Trời ơi! Anh đọc còn chậm hơn bé nữa!,south
-trạm,·,3,Mà em xuống trạm nào vậy?,south
+dậy,여이,3,Xin lỗi em nhiều nha. Sao hông kêu anh dậy?,south
+trạm,짬,3,Mà em xuống trạm nào vậy?,south
 vẫy,버이,3,Nhiều người áo đỏ ghê. Em vẫy tay mạnh lên đi.,south
 cỡ,꺼,3,Biết mà còn làm anh mắc cỡ ghê!,south
 bó,·,3,Vậy gói giùm anh một bó nha.,south
@@ -213,8 +214,9 @@ mốt,못,2,"Chết, chị nói nhầm! Tầng hai mốt!",north
 bàn số,반 쏘,2,Bàn số năm là bàn của em mà! Thật à chị?,north
 xếp hàng,· ·,2,Cả xóm đang xếp hàng trước cửa đó!,south
 đèn,·,2,"Anh ơi, cầm lồng đèn đi với tụi em!",south
-quẻ,·,2,"Dạ bà ơi, quẻ này nghĩa là gì vậy?",south
-đậu,·,2,Cháu gái bà đang đậu xe ngoài cổng đó.,south
+quẻ,꿰,2,"Dạ bà ơi, quẻ này nghĩa là sao vậy bà?",south
+duyên,유이엔,2,Để bà coi nè. Năm nay con có duyên đó.,south
+đậu,더우,2,Cháu gái bà đang đậu xe ngoài cổng kìa.,south
 nhậu,녀우,2,Tối nay đi nhậu ốc hông bà?,south
 sinh nhật,· ·,2,Chúc mừng sinh nhật! Bất ngờ chưa?,south
 kim chi,· ·,2,"""Chúc mừng sinh nhật Kim Chi"" đó.",south
@@ -249,6 +251,7 @@ tô,또,2,"Chú ơi, cho con một tô bún bò nha.",south
 nâng,넝,2,Anh thử nâng cái này coi nè.,south
 tạ,따,2,"Ủa, sao tạ hông nhúc nhích vậy?",south
 hèn chi,핸 찌,2,Hèn chi! Anh tưởng anh yếu thiệt.,south
+mất tiêu,멋 띠에우,2,"Trời! Bà nói cho cả xóm rồi, quên mất tiêu!",south
 nóng,농,2,"Bà ơi, phòng con nóng quá bà.",south
 ổ,오,2,"Cô ơi, cho con một ổ bánh mì nha.",south
 ăn cay,안 까이,2,Có liền! Con ăn cay được hông?,south
@@ -263,13 +266,12 @@ trâu,쩌우,2,"Thôi khỏi đi, da anh dày như da trâu mà.",south
 chịu,찌우,2,"Thôi khỏi anh ơi, da em chịu nắng giỏi lắm.",south
 nhắc,냑,2,"Em nhắc rồi mà… Nằm xuống đi, em bôi nhẹ thôi nha.",south
 tuổi,뚜오이,2,Dạ sách cho bé ba tuổi đó anh.,south
-dựa,·,2,Trời ơi! Anh dựa vai em hả?,south
+dựa,으어,2,Trời ơi! Anh dựa vai em hồi nào vậy?,south
 mắc cỡ,막 꺼,2,Xóa đi em ơi! Mắc cỡ quá trời luôn!,south
 xấu,써우,2,Lưu chi vậy trời? Hình xấu lắm mà!,south
 giày,야이,2,"Anh coi lại đi, coi trong giày nữa.",south
 đầu tiên,더우 띠엔,2,Em là người đầu tiên anh nhắn đó.,south
 sửa,스어,2,Vậy em sửa tiếng Việt cho anh nha… em hồi hộp quá.,south
-dậy,여이,2,"Anh ơi, anh dậy chưa? Em chờ nè.",south
 màn,만,2,Anh kéo màn nhìn xuống đường đi.,south
 rửa,르어,2,"Trời ơi, anh chưa rửa mặt, tóc rối ghê luôn!",south
 dấu sắc,여우 싹,2,"Trời ơi, dấu sắc! Anh nhớ em đó!",south
@@ -336,9 +338,7 @@ thế chắc,테 짝,1,"Thế chắc của chị rồi. Ơ, có chữ trên cố
 xinh đẹp,씬 뎁,1,"""Chị xinh đẹp bàn số năm.""",north
 lồng,·,1,"Anh ơi, cầm lồng đèn đi với tụi em!",south
 bánh trung thu,· · ·,1,Vậy sao má em cho anh bánh trung thu?,south
-duyên,·,1,Để bà coi. Năm nay con có duyên.,south
-dạ duyên,· ·,1,Dạ duyên là sao vậy bà?,south
-người thương,· ·,1,Là sắp gặp người thương đó con.,south
+người thương,응어이 트엉,1,Là sắp gặp người thương đó.,south
 nhậu ốc,녀우 옥,1,Tối nay đi nhậu ốc hông ông?,south
 cạn ly,깐 리,1,"Dô! …Ủa, sao bà cạn ly luôn vậy?",south
 sao tắt,· ·,1,Gì vậy bà? Sao tắt đèn vậy?,south
@@ -413,7 +413,6 @@ gắn,간,1,"Anh ơi, tạ đó gắn dưới sàn mà.",south
 sàn,산,1,"Anh ơi, tạ đó gắn dưới sàn mà.",south
 tạ kia,따 끼어,1,Dạ anh yếu thiệt. Tạ kia của bé năm tuổi.,south
 năm tuổi,남 뚜오이,1,Dạ anh yếu thiệt. Tạ kia của bé năm tuổi.,south
-mất tiêu,멋 띠에우,1,"Trời! Bà nói cho cả xóm rồi, quên mất tiêu!",south
 xếp lộn,쎕 롱,1,"Chết, em xếp lộn anh vô phòng trăng mật!",south
 vô phòng,보 퐁,1,"Chết, em xếp lộn anh vô phòng trăng mật!",south
 chào má,짜오 마,1,Ừ! Cho bà chào má con với.,south
@@ -468,7 +467,7 @@ rát,랏,1,"Á đau! Đừng đụng em ơi, cát dính rát ghê!",south
 sách học,싹 혹,1,"Em ơi, có sách học tiếng Việt hông?",south
 cuốn,꾸온,1,Dạ vậy anh đọc thử cuốn này nha.,south
 mèo,매오,1,"""Con mèo… đi… ăn""… Ủa, sách gì vậy em?",south
-bến,·,1,Tới bến cuối rồi anh ơi.,south
+bến,벤,1,Tới bến cuối rồi anh ơi.,south
 nhường,니으엉,1,Vậy để anh nhường ghế cho em nha.,south
 nhường ghế,니으엉 게,1,Dạ vậy để em nhường ghế cho anh nha.,south
 lạc,락,1,"Đúng rồi, anh tới hôm qua, còn lạc đường.",south

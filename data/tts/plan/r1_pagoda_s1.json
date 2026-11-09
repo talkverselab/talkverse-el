@@ -1,0 +1,49 @@
+{
+ "ep": "r1_pagoda_s1",
+ "cast": {
+  "B": "woman_o"
+ },
+ "turns": {
+  "1": [
+   "polite"
+  ],
+  "2": [
+   "cheerful"
+  ],
+  "3": [
+   "polite"
+  ],
+  "4": [
+   "teasing"
+  ],
+  "5": [
+   "excited"
+  ],
+  "6": [
+   "gentle"
+  ],
+  "7": [
+   "surprised"
+  ],
+  "8": [
+   "amused"
+  ]
+ },
+ "turns_f": {
+  "2": [
+   "gentle"
+  ],
+  "3": [
+   "surprised"
+  ],
+  "4": [
+   "amused"
+  ],
+  "6": [
+   "teasing"
+  ],
+  "8": [
+   "cheerful"
+  ]
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "ep": "r1_bus_s3",
+ "cast": {
+  "B": "thu"
+ },
+ "cast_f": {
+  "B": "khoa"
+ },
+ "turns": {
+  "1": [
+   "surprised"
+  ],
+  "2": [
+   "polite"
+  ],
+  "3": [
+   "shout"
+  ],
+  "4": [
+   "amused"
+  ],
+  "5": [
+   "flustered"
+  ],
+  "6": [
+   "gentle"
+  ],
+  "7": [
+   "polite"
+  ],
+  "8": [
+   "shy"
+  ]
+ },
+ "turns_f": {
+  "2": [
+   "gentle"
+  ],
+  "3": [
+   "flustered"
+  ],
+  "5": [
+   "shy"
+  ],
+  "7": [
+   "surprised"
+  ]
+ }
+}
