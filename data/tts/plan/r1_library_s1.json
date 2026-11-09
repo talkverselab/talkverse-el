@@ -1,0 +1,49 @@
+{
+ "ep": "r1_library_s1",
+ "cast": {
+  "B": "woman_y"
+ },
+ "cast_f": {
+  "B": "khoa"
+ },
+ "turns": {
+  "1": [
+   "polite"
+  ],
+  "2": [
+   "polite"
+  ],
+  "3": [
+   "flustered"
+  ],
+  "4": [
+   "amused"
+  ],
+  "5": [
+   "surprised"
+  ],
+  "6": [
+   "teasing"
+  ],
+  "7": [
+   "flustered"
+  ],
+  "8": [
+   "gentle"
+  ]
+ },
+ "turns_f": {
+  "2": [
+   "tsukkomi"
+  ],
+  "3": [
+   "shy"
+  ],
+  "4": [
+   "teasing"
+  ],
+  "6": [
+   "amused"
+  ]
+ }
+}

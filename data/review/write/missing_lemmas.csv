@@ -1,9 +1,9 @@
 lemma,reading,count,example,variant
 gì,지,56,Ốc là gì thế? Ngon không?,north
-ở,어,47,Thế… mai tớ mở lớp thể dục ở đây luôn!,north
+ở,어,48,Thế… mai tớ mở lớp thể dục ở đây luôn!,north
 chỉ,찌,34,"Thế… từ giờ tớ chỉ ""chạm cốc"" thôi!",north
+để,데,33,Anh bảo ít ngon á? Để em hỏi anh chủ ạ.,north
 tại,따이,33,"Giời… tại ớt chứ, có phải tại anh đâu!",north
-để,데,32,Anh bảo ít ngon á? Để em hỏi anh chủ ạ.,north
 chưa,쯔어,31,Cháu về rồi à? Ăn cơm chưa?,north
 phải,파이,30,Ít ngọt mà em! Ngon thì tất nhiên phải ngon rồi!,north
 hàn,한,26,Thế thì tớ hát bài tiếng Hàn nhé.,north
@@ -278,7 +278,7 @@ dấu sắc,여우 싹,2,"Trời ơi, dấu sắc! Anh nhớ em đó!",south
 mà còn,마 꼰,2,Biết mà còn làm anh mắc cỡ ghê!,south
 ngày mai,응아이 마이,2,Ừm… ngày mai được hông em?,south
 tài xế,따이 쎄,2,"Hông, viết “tài xế đẹp” đi anh, em thích lắm.",south
-suỵt,·,2,Suỵt! Anh nói nhỏ nhỏ thôi.,south
+suỵt,쑤잇,2,Suỵt! Anh nói nhỏ nhỏ thôi nha.,south
 té,떼,2,"Trời ơi, eo nè! Ôm chặt, té bây giờ!",south
 chật,쩟,2,"Ủa, nón bảo hiểm chật hả anh?",south
 như vầy,느 버이,2,"Dạ… một, hai, ba, bốn… như vầy hả bà?",south
@@ -508,8 +508,8 @@ chấm,쩜,1,Dạ anh chấm năm sao giúp em nha.,south
 êm,엠,1,"Được chứ, em chạy êm ghê luôn á.",south
 xíu,씨우,1,Vậy anh viết khen em xíu đi nha.,south
 chạy giỏi,짜이 여이,1,Dạ viết gì bây giờ anh? “Chạy giỏi” hả?,south
-nhỏ nhỏ,· ·,1,Suỵt! Anh nói nhỏ nhỏ thôi.,south
-giấy,·,1,Xin lỗi. Anh viết giấy cho em nha.,south
+nhỏ nhỏ,뇨 뇨,1,Suỵt! Anh nói nhỏ nhỏ thôi nha.,south
+giấy,여이,1,Xin lỗi em. Để anh ghi ra giấy hỏi nha.,south
 con định,꼰 딘,1,Dạ chưa phải bạn gái. Con định tỏ tình.,south
 tỏ tình,또 띤,1,Dạ chưa phải bạn gái. Con định tỏ tình.,south
 hẻm,헴,1,"Dạ tên Linh, bán cà phê đầu hẻm.",south

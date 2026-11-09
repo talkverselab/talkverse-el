@@ -24,15 +24,15 @@
  "twist_type": "slip",
  "flags": [],
  "expressions": [],
- "review": "2026-11-06 초안, Grok 재작성 대기",
+ "review": "2026-11-06 초안, Grok 재작성 대기 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Em ơi, chỗ này có ai ngồi hông?",
-   "rd": "· · · · · · · ·",
-   "ko": "여기 자리 있어요?",
+   "tl": "Em ơi, chỗ này có ai ngồi hông em?",
+   "rd": "엠 어이, 쪼 나이 꼬 아이 응오이 홍 엠?",
+   "ko": "저기요, 이 자리 누구 있어요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -40,22 +40,24 @@
     [
      "chỗ",
      "chỗ",
-     "·"
+     "쪼"
     ],
     [
      "ngồi",
      "ngồi",
-     "·"
+     "응오이"
     ]
    ],
-   "tl_f": "Anh ơi, chỗ này có ai ngồi hông?"
+   "emotion": "polite",
+   "tl_f": "Dạ anh ơi, chỗ này có ai ngồi hông anh?",
+   "rd_f": "야 안 어이, 쪼 나이 꼬 아이 응오이 홍 안?"
   },
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Suỵt! Anh nói nhỏ nhỏ thôi.",
-   "rd": "· · · · · ·",
-   "ko": "쉿! 작게 말해요.",
+   "tl": "Suỵt! Anh nói nhỏ nhỏ thôi nha.",
+   "rd": "쑤잇! 안 노이 뇨 뇨 토이 냐.",
+   "ko": "쉿! 좀 작게 말해 주세요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -63,27 +65,50 @@
     [
      "Suỵt",
      "suỵt",
-     "·"
+     "쑤잇"
     ],
     [
      "nói",
      "nói",
-     "·"
+     "노이"
     ],
     [
      "nhỏ nhỏ",
      "nhỏ nhỏ",
-     "· ·"
+     "뇨 뇨"
     ]
    ],
-   "tl_f": "Suỵt! Em nói nhỏ nhỏ thôi."
+   "emotion": "polite",
+   "tl_f": "Suỵt! Nói nhỏ nhỏ thôi nha em.",
+   "rd_f": "쑤잇! 노이 뇨 뇨 토이 냐 엠.",
+   "ko_f": "쉿! 작게 말해요.",
+   "emotion_f": "tsukkomi",
+   "lemmas_f": [
+    [
+     "Suỵt",
+     "suỵt",
+     "쑤잇"
+    ],
+    [
+     "Nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "nhỏ nhỏ",
+     "nhỏ nhỏ",
+     "뇨 뇨"
+    ]
+   ],
+   "emoji": "🙏",
+   "emoji_f": ""
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Xin lỗi. Anh viết giấy cho em nha.",
-   "rd": "· · · · · · · ·",
-   "ko": "미안해요. 쪽지로 쓸게요.",
+   "tl": "Xin lỗi em. Để anh ghi ra giấy hỏi nha.",
+   "rd": "씬 로이 엠. 데 안 기 라 여이 호이 냐.",
+   "ko": "미안해요. 쪽지로 물어볼게요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -91,50 +116,59 @@
     [
      "Xin lỗi",
      "xin lỗi",
-     "· ·"
+     "씬 로이"
     ],
     [
-     "viết",
-     "viết",
-     "·"
+     "Để",
+     "để",
+     "데"
     ],
     [
      "giấy",
      "giấy",
-     "·"
+     "여이"
+    ],
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
     ]
    ],
-   "tl_f": "Xin lỗi. Em viết giấy cho anh nha."
+   "emotion": "flustered",
+   "tl_f": "Xin lỗi anh. Để em ghi ra giấy hỏi nha.",
+   "rd_f": "씬 로이 안. 데 엠 기 라 여이 호이 냐.",
+   "emotion_f": "shy",
+   "emoji": "😳"
   },
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Viết đi. Mà anh viết sai rồi.",
-   "rd": "· · · · · · ·",
-   "ko": "써요. 근데 틀렸어요.",
+   "tl": "Ủa, mà anh viết sai rồi nè.",
+   "rd": "우어, 마 안 비엣 싸이 로이 네.",
+   "ko": "어, 근데 틀리게 쓰셨어요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Viết",
-     "viết",
-     "·"
-    ],
-    [
      "viết",
      "viết",
-     "·"
+     "비엣"
     ]
    ],
-   "tl_f": "Viết đi. Mà em viết sai rồi."
+   "emotion": "amused",
+   "tl_f": "Ủa, mà em viết sai rồi đó.",
+   "rd_f": "우어, 마 엠 비엣 싸이 로이 도.",
+   "ko_f": "어, 근데 틀리게 썼어요.",
+   "emotion_f": "teasing",
+   "emoji": "😂"
   },
   {
    "num": 5,
    "speaker": "A",
    "tl": "Sai chữ nào vậy em?",
-   "rd": "· · · · ·",
-   "ko": "어느 글자요?",
+   "rd": "싸이 쯔 나오 버이 엠?",
+   "ko": "어느 글자가 틀렸어요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -142,22 +176,24 @@
     [
      "chữ",
      "chữ",
-     "·"
+     "쯔"
     ],
     [
      "nào",
      "nào",
-     "·"
+     "나오"
     ]
    ],
-   "tl_f": "Sai chữ nào vậy anh?"
+   "emotion": "surprised",
+   "tl_f": "Sai chữ nào vậy anh?",
+   "rd_f": "싸이 쯔 나오 버이 안?"
   },
   {
    "num": 6,
    "speaker": "B",
    "tl": "\"Chỗ\" chứ hông phải \"chó\" nha anh.",
-   "rd": "· · · · · · ·",
-   "ko": "'chỗ'지 'chó'가 아니에요.",
+   "rd": "\"쪼\" 쯔 홍 파이 \"쪼\" 냐 안.",
+   "ko": "'chỗ(자리)'예요, 'chó(개)'가 아니라.",
    "note": "",
    "tags": [],
    "twist": true,
@@ -165,60 +201,76 @@
     [
      "Chỗ",
      "chỗ",
-     "·"
+     "쪼"
     ],
     [
      "phải",
      "phải",
-     "·"
+     "파이"
     ],
     [
      "chó",
      "chó",
-     "·"
+     "쪼"
     ]
    ],
-   "tl_f": "\"Chỗ\" chứ hông phải \"chó\" nha em."
+   "emotion": "teasing",
+   "tl_f": "\"Chỗ\" chứ hông phải \"chó\" nha em.",
+   "rd_f": "\"쪼\" 쯔 홍 파이 \"쪼\" 냐 엠.",
+   "emotion_f": "amused"
   },
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Trời! Anh hỏi có chó ngồi đây hả?",
-   "rd": "· · · · · · · ·",
-   "ko": "세상에! 여기 개가 앉았냐고 물었어요?",
+   "tl": "Trời ơi! Anh mới hỏi có chó ngồi ở đây hả?",
+   "rd": "쩌이 어이! 안 머이 호이 꼬 쪼 응오이 어 더이 하?",
+   "ko": "세상에! 여기 개가 앉아 있냐고 물은 거예요?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
      "hỏi",
      "hỏi",
-     "·"
+     "호이"
     ],
     [
      "chó",
      "chó",
-     "·"
+     "쪼"
     ],
     [
      "ngồi",
      "ngồi",
-     "·"
+     "응오이"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
     ],
     [
      "đây",
      "đây",
-     "·"
+     "더이"
     ]
    ],
-   "tl_f": "Trời! Em hỏi có chó ngồi đây hả?"
+   "emotion": "flustered",
+   "tl_f": "Trời ơi! Em mới hỏi có chó ngồi ở đây hả?",
+   "rd_f": "쩌이 어이! 엠 머이 호이 꼬 쪼 응오이 어 더이 하?",
+   "emoji": "😳"
   },
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Ừa, mà chỗ kế em trống đó.",
-   "rd": "· · · · · · ·",
-   "ko": "네, 근데 제 옆자리는 비었어요.",
+   "tl": "Dạ, mà chỗ kế bên em trống đó.",
+   "rd": "야, 마 쪼 께 벤 엠 쫑 도.",
+   "ko": "네, 근데 제 옆자리는 비어 있어요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -226,20 +278,45 @@
     [
      "chỗ",
      "chỗ",
-     "·"
+     "쪼"
     ],
     [
      "kế",
      "kế",
-     "·"
+     "께"
+    ],
+    [
+     "bên",
+     "bên",
+     "벤"
     ],
     [
      "trống",
      "trống",
-     "·"
+     "쫑"
     ]
    ],
-   "tl_f": "Ừa, mà chỗ kế anh trống đó."
+   "emotion": "gentle",
+   "tl_f": "Ừa, mà chỗ kế anh trống đó nha.",
+   "rd_f": "으어, 마 쪼 께 안 쫑 도 냐.",
+   "lemmas_f": [
+    [
+     "chỗ",
+     "chỗ",
+     "쪼"
+    ],
+    [
+     "kế",
+     "kế",
+     "께"
+    ],
+    [
+     "trống",
+     "trống",
+     "쫑"
+    ]
+   ],
+   "emoji": "😌"
   }
  ],
  "speakers_f": {
@@ -247,5 +324,6 @@
   "B": "anh(남자 주인공)"
  },
  "scene_f": "도서관. 조용히 해야 해서 쪽지로 자리를 묻는데 chỗ를 chó로 써서 '여기 개가 앉았냐'고 묻게 된다",
- "b_gender_f": "male"
+ "b_gender_f": "male",
+ "f_written": true
 }
