@@ -27,14 +27,14 @@
   "nhanh",
   "thứ bảy"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_chat_s11_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_chat_s11_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Anh nghe tin nhắn voice của em chưa?",
-   "rd": "안 응에 띤 냑 보이스 꾸어 엠 쯔어?",
+   "tl": "Anh nghe tin nhắn voice của em chưa vậy?",
+   "rd": "안 응에 띤 냑 보이스 꾸어 엠 쯔어 버이?",
    "ko": "제 음성 메시지 들었어요?",
    "note": "",
    "tags": [],
@@ -51,9 +51,11 @@
      "쯔어"
     ]
    ],
-   "tl_f": "Em nghe tin nhắn voice của anh chưa?",
-   "rd_f": "엠 응에 띤 냑 보이스 꾸어 안 쯔어?",
-   "ko_f": "내 음성 메시지 들었어?"
+   "emotion": "cheerful",
+   "tl_f": "Em nghe tin nhắn voice của anh chưa vậy?",
+   "rd_f": "엠 응에 띤 냑 보이스 꾸어 안 쯔어 버이?",
+   "ko_f": "내 음성 메시지 들었어?",
+   "emoji": "😄"
   },
   {
    "num": 2,
@@ -76,6 +78,9 @@
      "쎄 옴"
     ]
    ],
+   "emotion": "polite",
+   "tl_f": "Dạ chưa anh, em đang đi xe ôm nè.",
+   "rd_f": "야 쯔어 안, 엠 당 디 쎄 옴 네.",
    "lemmas_f": [
     [
      "chưa",
@@ -88,9 +93,7 @@
      "쎄 옴"
     ]
    ],
-   "tl_f": "Dạ chưa anh, em đang đi xe ôm nè.",
-   "rd_f": "야 쯔어 안, 엠 당 디 쎄 옴 네.",
-   "emoji": "🙂"
+   "emoji": "😊"
   },
   {
    "num": 3,
@@ -113,6 +116,7 @@
      "꽌 쫑"
     ]
    ],
+   "emotion": "excited",
    "tl_f": "Nghe đi em! Anh có chuyện quan trọng lắm.",
    "rd_f": "응에 디 엠! 안 꼬 쭈옌 꽌 쫑 람.",
    "ko_f": "들어 봐! 중요한 얘기야."
@@ -133,6 +137,7 @@
      "노이"
     ]
    ],
+   "emotion": "flustered",
    "tl_f": "Dạ em nghe rồi, mà anh nói nhanh quá.",
    "rd_f": "야 엠 응에 로이, 마 안 노이 냔 꽈."
   },
@@ -152,6 +157,7 @@
      "쯔"
     ]
    ],
+   "emotion": "surprised",
    "tl_f": "Vậy em nghe được mấy chữ?",
    "rd_f": "버이 엠 응에 득 머이 쯔?",
    "ko_f": "그럼 몇 단어나 들었어?"
@@ -182,6 +188,7 @@
      "메"
     ]
    ],
+   "emotion": "shy",
    "tl_f": "Dạ em chỉ nghe được \"thứ bảy\" với \"mẹ anh\" thôi.",
    "rd_f": "야 엠 찌 응에 득 \"트 바이\" 버이 \"메 안\" 토이."
   },
@@ -216,6 +223,7 @@
      "갑"
     ]
    ],
+   "emotion": "surprised",
    "tl_f": "Trời ơi, thứ bảy mẹ anh muốn gặp em đó!",
    "rd_f": "쩌이 어이, 트 바이 메 안 무온 갑 엠 도!",
    "ko_f": "세상에, 토요일에 엄마가 너 보고 싶대!",
@@ -257,6 +265,7 @@
      "비엣"
     ]
    ],
+   "emotion": "flustered",
    "tl_f": "Khoan… để em học thêm tiếng Việt cái đã!",
    "rd_f": "코안… 데 엠 혹 템 띠엥 비엣 까이 다!"
   }
@@ -266,5 +275,6 @@
   "B": "anh(남자 주인공)"
  },
  "scene_f": "채팅. 그의 음성 메시지를 학습자가 두 단어만 알아듣는데, 토요일에 엄마를 만나자는 말이었다",
- "b_gender_f": "male"
+ "b_gender_f": "male",
+ "f_written": true
 }

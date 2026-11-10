@@ -8,12 +8,10 @@
  },
  "turns": {
   "1": [
-   "gentle",
    "cheerful"
   ],
   "2": [
-   "neutral",
-   "surprised"
+   "worried"
   ],
   "3": [
    "teasing"
@@ -22,7 +20,7 @@
    "surprised"
   ],
   "5": [
-   "cheerful"
+   "gentle"
   ],
   "6": [
    "flustered"

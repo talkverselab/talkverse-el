@@ -32,8 +32,8 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Cô ơi, trái này là trái gì vậy cô?",
-   "rd": "꼬 어이, 짜이 나이 라 짜이 이 버이 꼬?",
+   "tl": "Cô ơi trái này là trái gì vậy cô?",
+   "rd": "꼬 어이 짜이 나이 라 짜이 이 버이 꼬?",
    "ko": "아주머니, 이 과일 뭐예요?",
    "note": "trái = 과일·열매(남부)",
    "tags": [],
@@ -54,7 +54,8 @@
      "gì",
      "이"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 2,
@@ -77,13 +78,14 @@
      "텀"
     ]
    ],
-   "emoji": "🤩"
+   "emotion": "cheerful",
+   "emoji": "😄"
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Thơm hả cô? Con thấy… hơi lạ lạ.",
-   "rd": "텀 하 꼬? 꼰 터이… 허이 라 라.",
+   "tl": "Thơm hả cô? Con thấy hơi lạ lạ.",
+   "rd": "텀 하 꼬? 꼰 터이 허이 라 라.",
    "ko": "향긋해요? 제 생각엔… 좀 이상한데요.",
    "note": "lạ lạ = 좀 이상한",
    "tags": [],
@@ -109,7 +111,8 @@
      "lạ lạ",
      "라 라"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 4,
@@ -141,7 +144,8 @@
      "liền",
      "리엔"
     ]
-   ]
+   ],
+   "emotion": "teasing"
   },
   {
    "num": 5,
@@ -173,13 +177,14 @@
      "khách sạn",
      "칵 산"
     ]
-   ]
+   ],
+   "emotion": "excited"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Trời ơi, khách sạn đâu có cho đem sầu riêng! Cấm luôn!",
-   "rd": "쩌이 어이, 칵 산 더우 꼬 쪼 뎀 써우 리엥! 껌 루온!",
+   "tl": "Trời ơi khách sạn đâu có cho đem sầu riêng! Cấm luôn!",
+   "rd": "쩌이 어이 칵 산 더우 꼬 쪼 뎀 써우 리엥! 껌 루온!",
    "ko": "헉, 호텔엔 두리안 못 가지고 들어가! 완전 금지야!",
    "note": "반전: 냄새 때문에 반입 금지 · đem = 가져가다(남부)",
    "tags": [],
@@ -210,13 +215,14 @@
      "cấm",
      "껌"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Dạ… vậy con ăn hết ở đây luôn hả cô?",
-   "rd": "야… 버이 꼰 안 헷 어 더이 루온 하 꼬?",
+   "tl": "Dạ vậy con ăn hết ở đây luôn hả cô?",
+   "rd": "야 버이 꼰 안 헷 어 더이 루온 하 꼬?",
    "ko": "어… 그럼 여기서 다 먹어야 해요?",
    "note": "",
    "tags": [],
@@ -237,13 +243,14 @@
      "đây",
      "더이"
     ]
-   ]
+   ],
+   "emotion": "flustered"
   },
   {
    "num": 8,
    "speaker": "B",
    "tl": "Ừa! Cô lấy ghế cho con. Nhìn mà thèm ghê!",
-   "rd": "으어! 꼬 러이 게 쪼 꼰. 닌 마 템 게!",
+   "rd": "으어! 꼬 러이 게 쪼 꼰. 년 마 템 게!",
    "ko": "응! 의자 갖다 줄게. 보기만 해도 군침 도네!",
    "note": "다정한 끝",
    "tags": [],
@@ -262,7 +269,7 @@
     [
      "Nhìn",
      "nhìn",
-     "닌"
+     "년"
     ],
     [
      "thèm",
@@ -270,9 +277,11 @@
      "템"
     ]
    ],
+   "emotion": "amused",
    "emoji": "😂"
   }
  ],
- "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_market_s4_grok_rewrite2.md) 반영. Gemini 남부 검수 대기 · Gemini 남부 검수 반영(data/review/dialogues/r1_market_s4_gemini.md) · 북부 검수의 한국어 뜻 손질 함께 / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
- "b_gender": "female"
+ "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_market_s4_grok_rewrite2.md) 반영. Gemini 남부 검수 대기 · Gemini 남부 검수 반영(data/review/dialogues/r1_market_s4_gemini.md) · 북부 검수의 한국어 뜻 손질 함께 / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
+ "b_gender": "female",
+ "f_written": true
 }

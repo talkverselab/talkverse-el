@@ -29,14 +29,14 @@
   "đọc thử",
   "dạy"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_bookstore_s1_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_bookstore_s1_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Em ơi, có sách học tiếng Việt hông?",
-   "rd": "엠 어이, 꼬 싹 혹 띠엥 비엣 홍?",
+   "tl": "Em ơi, có sách học tiếng Việt hông em?",
+   "rd": "엠 어이, 꼬 싹 혹 띠엥 비엣 홍 엠?",
    "ko": "베트남어 공부 책 있어요?",
    "note": "",
    "tags": [],
@@ -58,15 +58,15 @@
      "비엣"
     ]
    ],
-   "tl_f": "Anh ơi, có sách học tiếng Việt hông?",
-   "rd_f": "안 어이, 꼬 싹 혹 띠엥 비엣 홍?",
-   "emoji": "🙏"
+   "emotion": "polite",
+   "tl_f": "Anh ơi, có sách học tiếng Việt hông anh?",
+   "rd_f": "안 어이, 꼬 싹 혹 띠엥 비엣 홍 안?"
   },
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Dạ có. Anh học bao lâu rồi?",
-   "rd": "야 꼬. 안 혹 바오 러우 로이?",
+   "tl": "Dạ có. Anh học bao lâu rồi vậy?",
+   "rd": "야 꼬. 안 혹 바오 러우 로이 버이?",
    "ko": "네. 얼마나 배웠어요?",
    "note": "",
    "tags": [],
@@ -83,8 +83,11 @@
      "바오 러우"
     ]
    ],
-   "tl_f": "Có em. Em học bao lâu rồi?",
-   "rd_f": "꼬 엠. 엠 혹 바오 러우 로이?"
+   "emotion": "cheerful",
+   "tl_f": "Có em. Em học bao lâu rồi vậy?",
+   "rd_f": "꼬 엠. 엠 혹 바오 러우 로이 버이?",
+   "ko_f": "있어요. 얼마나 배웠어요?",
+   "emoji": "😊"
   },
   {
    "num": 3,
@@ -112,9 +115,10 @@
      "싹"
     ]
    ],
+   "emotion": "neutral",
    "tl_f": "Dạ ba tháng thôi. Em đọc được sách rồi đó.",
    "rd_f": "야 바 탕 토이. 엠 덥 득 싹 로이 도.",
-   "emoji": "😄"
+   "emoji": "🙂"
   },
   {
    "num": 4,
@@ -142,9 +146,10 @@
      "꾸온"
     ]
    ],
+   "emotion": "teasing",
    "tl_f": "Vậy em đọc thử cuốn này nha.",
    "rd_f": "버이 엠 덥 트 꾸온 나이 냐.",
-   "emoji": "😊"
+   "emoji": "😏"
   },
   {
    "num": 5,
@@ -177,6 +182,7 @@
      "이"
     ]
    ],
+   "emotion": "flustered",
    "tl_f": "\"Con mèo… đi… ăn\"… Ủa, sách gì vậy anh?",
    "rd_f": "\"꼰 매오… 디… 안\"… 우어, 싹 이 버이 안?"
   },
@@ -206,6 +212,9 @@
      "뚜오이"
     ]
    ],
+   "emotion": "amused",
+   "tl_f": "Sách cho bé ba tuổi đó em.",
+   "rd_f": "싹 쪼 배 바 뚜오이 도 엠.",
    "lemmas_f": [
     [
      "Sách",
@@ -222,9 +231,7 @@
      "tuổi",
      "뚜오이"
     ]
-   ],
-   "tl_f": "Sách cho bé ba tuổi đó em.",
-   "rd_f": "싹 쪼 배 바 뚜오이 도 엠."
+   ]
   },
   {
    "num": 7,
@@ -262,14 +269,15 @@
      "배"
     ]
    ],
+   "emotion": "surprised",
    "tl_f": "Trời ơi! Em đọc còn chậm hơn bé nữa!",
    "rd_f": "쩌이 어이! 엠 덥 꼰 쩜 헌 배 느어!"
   },
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Dạ mua đi anh, em dạy đọc cho.",
-   "rd": "야 무어 디 안, 엠 야이 덥 쪼.",
+   "tl": "Dạ mua đi anh, em dạy đọc cho nha.",
+   "rd": "야 무어 디 안, 엠 야이 덥 쪼 냐.",
    "ko": "사세요, 제가 읽는 법 가르쳐 드릴게요.",
    "note": "",
    "tags": [],
@@ -286,9 +294,11 @@
      "덥"
     ]
    ],
-   "tl_f": "Mua đi em, anh dạy đọc cho.",
-   "rd_f": "무어 디 엠, 안 야이 덥 쪼.",
-   "ko_f": "사요, 내가 읽는 법 가르쳐 줄게요."
+   "emotion": "gentle",
+   "tl_f": "Mua đi em, anh dạy đọc cho nha.",
+   "rd_f": "무어 디 엠, 안 야이 덥 쪼 냐.",
+   "ko_f": "사요, 내가 읽는 법 가르쳐 줄게요.",
+   "emoji": "😌"
   }
  ],
  "speakers_f": {
@@ -296,5 +306,6 @@
   "B": "anh(남자 주인공)"
  },
  "scene_f": "서점. 베트남어 책을 찾는 학습자에게 직원이 세 살 아이 책을 권하고, 대신 읽는 법을 가르쳐 주겠다고 한다",
- "b_gender_f": "male"
+ "b_gender_f": "male",
+ "f_written": true
 }

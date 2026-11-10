@@ -1,9 +1,20 @@
-1 B: Dạ anh lấy bọc nha? Em gói luôn cho anh. / 봉투 드릴까요? 제가 싸 드릴게요.
-2 A: Dạ, một bọc thôi là được em. / 네, 봉투 하나면 돼요.
-3 B: Anh lấy thêm cái này hông? Đang 1+1 nè. / 이거 하나 더 사실래요? 원플러스원이에요.
-4 A: Dạ… dạ lấy luôn đi. / 네… 네 가져갈게요.
-5 B: Vậy em làm thẻ tích điểm luôn nha? / 그럼 적립 카드도 만들어 드릴까요?
-6 A: Ủa em ơi, anh chỉ mua nước thôi mà! / 어, 난 물만 사려고 했는데요!
-7 B: Hết nước rồi anh, em đổi snack luôn. Anh dễ thương quá… / 물 다 나갔어요, 과자로 바꿔 드릴게요. 오빠 너무 귀여워서…
-8 A: Vậy anh mua hết cửa hàng luôn hả? / 그럼 난 가게 통째로 산 거야?
-킥: 「네」만 연발했더니 봉투·1+1·적립카드·대체 과자까지 눈덩이처럼 불어나 결국 가게를 통째로 산 줄 아는 카오스.
+[남자판]
+1 B (cheerful): Anh cần túi hông nha? Em bỏ đồ vô luôn. / 봉투 필요하세요? 물건 담아 드릴게요.
+2 A (polite): Túi một cái thôi nha em. / 봉투 하나만 주세요.
+3 B (teasing): Thêm món này luôn hông anh? Đang mua một tặng một nè. / 이것도 추가하실래요? 원플러스원 중이네요.
+4 A (flustered): À lấy luôn đi em. / 아 그럼 그것도 주세요.
+5 B (cheerful): Vậy làm thẻ tích điểm luôn nha? / 그럼 적립카드도 만들어 드릴까요?
+6 A (surprised): Ủa thiệt hả? Anh mua nước thôi mà em! / 어 진짜요? 전 물만 사러 왔는데요!
+7 B (amused): Nước hết sạch rồi anh ơi. Lấy bánh ngọt luôn nha? / 물은 완전히 다 나갔어요. 과자로 하실래요?
+8 A (tsukkomi): Vậy nãy giờ anh mua cái gì vậy trời ơi? / 그럼 지금까지 뭘 산 거예요?
+킥: 봉투부터 1+1, 적립카드까지 계속 쌓이다가 물은 품절이라 과자 추천하는 혼란, 결국 뭘 샀는지 모르게 되는 상황.
+[여자판]
+1 B (cheerful): Chị cần túi hông nha? Em bỏ đồ vô luôn. / 봉투 필요하세요? 물건 담아 드릴게요.
+2 A (polite): Túi một cái thôi nha em. / 봉투 하나만 주세요.
+3 B (teasing): Thêm món này luôn hông chị? Đang mua một tặng một nè. / 이것도 추가하실래요? 원플러스원 중이네요.
+4 A (flustered): À lấy luôn đi em. / 아 그럼 그것도 주세요.
+5 B (cheerful): Vậy làm thẻ tích điểm luôn nha chị? / 그럼 적립카드도 만들어 드릴까요?
+6 A (surprised): Ủa thiệt hả? Chị mua nước thôi mà em! / 어 진짜요? 전 물만 사러 왔는데요!
+7 B (amused): Nước hết sạch rồi chị ơi. Lấy bánh ngọt luôn nha? / 물은 완전히 다 나갔어요. 과자로 하실래요?
+8 A (tsukkomi): Vậy nãy giờ chị mua cái gì vậy trời ơi? / 그럼 지금까지 뭘 산 거예요?
+킥: 봉투부터 1+1, 적립카드까지 계속 쌓이다가 물은 품절이라 과자 추천하는 혼란, 결국 뭘 샀는지 모르게 되는 상황.

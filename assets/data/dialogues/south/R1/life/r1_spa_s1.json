@@ -29,7 +29,7 @@
   "đau",
   "qua phụ"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_spa_s1_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_spa_s1_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
@@ -62,7 +62,8 @@
      "nhẹ",
      "녜"
     ]
-   ]
+   ],
+   "emotion": "cheerful"
   },
   {
    "num": 2,
@@ -84,7 +85,8 @@
      "chút xíu",
      "쭛 씨우"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 3,
@@ -111,13 +113,14 @@
      "thả lỏng",
      "타 롱"
     ]
-   ]
+   ],
+   "emotion": "cheerful"
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Á! Chị ơi, nhẹ nhẹ thôi chị!",
-   "rd": "아! 찌 어이, 녜 녜 토이 찌!",
+   "tl": "Á! Chị ơi nhẹ nhẹ thôi chị!",
+   "rd": "아! 찌 어이 녜 녜 토이 찌!",
    "ko": "악! 살살요!",
    "note": "",
    "tags": [],
@@ -138,7 +141,8 @@
      "nhẹ",
      "녜"
     ]
-   ]
+   ],
+   "emotion": "shout"
   },
   {
    "num": 5,
@@ -160,7 +164,8 @@
      "hơn",
      "헌"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 6,
@@ -182,7 +187,8 @@
      "đau",
      "다우"
     ]
-   ]
+   ],
+   "emotion": "shout"
   },
   {
    "num": 7,
@@ -210,7 +216,8 @@
      "코에"
     ]
    ],
-   "emoji": "😆"
+   "emotion": "shout",
+   "emoji": "😱"
   },
   {
    "num": 8,
@@ -232,7 +239,9 @@
      "người",
      "응어이"
     ]
-   ]
+   ],
+   "emotion": "flustered"
   }
- ]
+ ],
+ "f_written": true
 }

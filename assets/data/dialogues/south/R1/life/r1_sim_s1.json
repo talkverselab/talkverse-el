@@ -28,14 +28,14 @@
   "hên",
   "chủ nợ"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_sim_s1_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_sim_s1_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Em ơi, bán cho anh một cái sim.",
-   "rd": "엠 어이, 반 쪼 안 못 까이 씸.",
+   "tl": "Em ơi bán cho anh một cái sim nha.",
+   "rd": "엠 어이 반 쪼 안 못 까이 씸 냐.",
    "ko": "유심 하나 주세요.",
    "note": "",
    "tags": [],
@@ -47,8 +47,10 @@
      "반"
     ]
    ],
-   "tl_f": "Em ơi, bán cho chị một cái sim.",
-   "rd_f": "엠 어이, 반 쪼 찌 못 까이 씸."
+   "emotion": "polite",
+   "tl_f": "Em ơi bán cho chị một cái sim nha.",
+   "rd_f": "엠 어이 반 쪼 찌 못 까이 씸 냐.",
+   "emoji": "🙏"
   },
   {
    "num": 2,
@@ -81,6 +83,7 @@
      "뎁"
     ]
    ],
+   "emotion": "cheerful",
    "tl_f": "Dạ chị chọn số đi. Số này đẹp nè.",
    "rd_f": "야 찌 쫀 쏘 디. 쏘 나이 뎁 네.",
    "emoji": "😊"
@@ -106,7 +109,8 @@
      "바오 니에우"
     ]
    ],
-   "emoji": "😲"
+   "emotion": "polite",
+   "emoji": "🙏"
   },
   {
    "num": 4,
@@ -134,14 +138,15 @@
      "쏘"
     ]
    ],
+   "emotion": "amused",
    "tl_f": "Dạ năm triệu thôi chị. Toàn số tám.",
    "rd_f": "야 남 찌에우 토이 찌. 또안 쏘 땀."
   },
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Trời ơi, mắc ghê! Anh chỉ cần gọi thôi mà.",
-   "rd": "쩌이 어이, 막 게! 안 찌 껀 고이 토이 마.",
+   "tl": "Trời ơi mắc ghê! Anh chỉ cần gọi thôi mà.",
+   "rd": "쩌이 어이 막 게! 안 찌 껀 고이 토이 마.",
    "ko": "세상에, 비싸네요! 전화만 되면 되는데요.",
    "note": "",
    "tags": [],
@@ -168,9 +173,10 @@
      "고이"
     ]
    ],
-   "tl_f": "Trời ơi, mắc ghê! Chị chỉ cần gọi thôi mà.",
-   "rd_f": "쩌이 어이, 막 게! 찌 찌 껀 고이 토이 마.",
-   "emoji": "😤"
+   "emotion": "surprised",
+   "tl_f": "Trời ơi mắc ghê! Chị chỉ cần gọi thôi mà.",
+   "rd_f": "쩌이 어이 막 게! 찌 찌 껀 고이 토이 마.",
+   "emoji": "😲"
   },
   {
    "num": 6,
@@ -193,6 +199,7 @@
      "헨"
     ]
    ],
+   "emotion": "teasing",
    "tl_f": "Dạ số này hên lắm đó chị.",
    "rd_f": "야 쏘 나이 헨 람 도 찌."
   },
@@ -231,7 +238,8 @@
      "nào",
      "나오"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 8,
@@ -263,7 +271,9 @@
      "hoài",
      "호아이"
     ]
-   ]
+   ],
+   "emotion": "amused"
   }
- ]
+ ],
+ "f_written": true
 }

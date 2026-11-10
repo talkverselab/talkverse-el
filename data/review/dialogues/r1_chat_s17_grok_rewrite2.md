@@ -1,9 +1,20 @@
-1 B: Anh {name} ơi, ngủ chưa vậy? Ngước lên trời coi nha. / {name} 오빠, 자요? 얼굴 들어서 하늘 좀 봐요.
-2 A: Ủa, trời có gì vậy em? Anh đang nằm đây. / 어, 하늘에 뭐가 있어요? 저 누워있는데요.
-3 B: Trăng tròn ơi là tròn. Em ngồi ban công coi nè. / 달이 완전 둥글어요. 저 발코니에 앉아서 보고 있어요.
-4 A: Anh đứng dậy thấy rồi. Đẹp ghê luôn nha. / 일어나서 봤어요. 진짜 예쁘네요.
-5 B: Vậy là tụi mình ngắm chung một cái trăng. / 그럼 우리 같은 달을 보는 거네요.
-6 A: Thiệt ra bên Hàn mưa to ướt hết em ơi. / 사실 한국은 비 와서 다 젖었어요.
-7 B: Ủa vậy hồi nãy anh nhìn thấy gì hả? / 어 그럼 아까 뭘 봤어요?
-8 A: Anh lén mở hình em ra coi thôi. / 몰래 그쪽 사진 열어서 봤어요.
-킥: 달 봤다고 해놓고 비 오는 방에서 사진만 보다 들킴
+[남자판]
+1 B (gentle): Anh ngủ chưa vậy? Nhìn lên trời coi nha. / 자요? 하늘 좀 봐요.
+2 A (surprised): Ủa trên trời có gì vậy em? / 어 하늘에 뭐가 있어요?
+3 B (cheerful): Trăng tròn lắm nè. Em ngồi ban công coi. / 달이 아주 둥글어요. 발코니에서 보고 있어요.
+4 A (cheerful): Anh thấy rồi nè. Đẹp ghê luôn. / 봤어요. 정말 예쁘네요.
+5 B (gentle): Vậy tụi mình coi chung một vầng trăng. / 그럼 우리 같은 달을 보는 거네요.
+6 A (sad): Thiệt ra bên Hàn Quốc đang mưa em ơi. / 사실 한국은 지금 비가 와요.
+7 B (surprised): Ủa vậy hồi nãy anh thấy gì vậy? / 어 그럼 아까 뭘 봤어요?
+8 A (shy): Anh mở hình em ra coi thôi. / 네 사진을 열어 봤어요.
+킥: 비가 오는데 달을 봤다고 하다가 사실 사진을 보고 있었던 반전.
+[여자판]
+1 B (gentle): Em ngủ chưa vậy? Nhìn lên trời coi nha. / 자요? 하늘 좀 봐요.
+2 A (surprised): Ủa trên trời có gì vậy anh? / 어 하늘에 뭐가 있어요?
+3 B (cheerful): Trăng tròn lắm nè. Anh ngồi ban công coi. / 달이 아주 둥글어요. 발코니에서 보고 있어요.
+4 A (cheerful): Em thấy rồi nè. Đẹp ghê luôn. / 봤어요. 정말 예쁘네요.
+5 B (gentle): Vậy tụi mình coi chung một vầng trăng. / 그럼 우리 같은 달을 보는 거네요.
+6 A (sad): Thiệt ra bên Hàn Quốc đang mưa anh ơi. / 사실 한국은 지금 비가 와요.
+7 B (surprised): Ủa vậy hồi nãy em thấy gì vậy? / 어 그럼 아까 뭘 봤어요?
+8 A (shy): Em mở hình anh ra coi thôi. / 오빠 사진을 열어 봤어요.
+킥: 비가 오는데 달을 봤다고 하다가 사실 사진을 보고 있었던 반전.

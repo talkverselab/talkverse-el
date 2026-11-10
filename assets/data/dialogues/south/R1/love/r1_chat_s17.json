@@ -27,14 +27,14 @@
   "coi chung",
   "mở hình"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_chat_s17_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_chat_s17_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Anh ngủ chưa? Nhìn lên trời coi nha.",
-   "rd": "안 응우 쯔어? 년 렌 쩌이 꼬이 냐.",
+   "tl": "Anh ngủ chưa vậy? Nhìn lên trời coi nha.",
+   "rd": "안 응우 쯔어 버이? 년 렌 쩌이 꼬이 냐.",
    "ko": "자요? 하늘 좀 봐요.",
    "note": "",
    "tags": [],
@@ -56,17 +56,17 @@
      "년"
     ]
    ],
-   "tl_f": "Em ngủ chưa? Nhìn lên trời coi nha.",
-   "rd_f": "엠 응우 쯔어? 년 렌 쩌이 꼬이 냐.",
-   "ko_f": "자? 하늘 좀 봐.",
+   "emotion": "gentle",
+   "tl_f": "Em ngủ chưa vậy? Nhìn lên trời coi nha.",
+   "rd_f": "엠 응우 쯔어 버이? 년 렌 쩌이 꼬이 냐.",
    "emoji": "🥰"
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Ủa, trên trời có gì vậy em?",
-   "rd": "우어, 쩬 쩌이 꼬 이 버이 엠?",
-   "ko": "어, 하늘에 뭐가 있어요?",
+   "tl": "Ủa trên trời có gì vậy em?",
+   "rd": "우어 쩬 쩌이 꼬 이 버이 엠?",
+   "ko": "어 하늘에 뭐가 있어요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -82,14 +82,15 @@
      "이"
     ]
    ],
-   "tl_f": "Ủa, trên trời có gì vậy anh?",
-   "rd_f": "우어, 쩬 쩌이 꼬 이 버이 안?"
+   "emotion": "surprised",
+   "tl_f": "Ủa trên trời có gì vậy anh?",
+   "rd_f": "우어 쩬 쩌이 꼬 이 버이 안?"
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Trăng tròn lắm. Em ngồi ban công coi nè.",
-   "rd": "짱 쫀 람. 엠 응오이 반 꽁 꼬이 네.",
+   "tl": "Trăng tròn lắm nè. Em ngồi ban công coi.",
+   "rd": "짱 쫀 람 네. 엠 응오이 반 꽁 꼬이.",
    "ko": "달이 아주 둥글어요. 발코니에서 보고 있어요.",
    "note": "",
    "tags": [],
@@ -111,21 +112,20 @@
      "응오이"
     ],
     [
-     "ban công",
-     "ban công",
-     "반 꽁"
+     "công coi",
+     "công coi",
+     "꽁 꼬이"
     ]
    ],
-   "tl_f": "Trăng tròn lắm. Anh ngồi ban công coi nè.",
-   "rd_f": "짱 쫀 람. 안 응오이 반 꽁 꼬이 네.",
-   "ko_f": "달이 아주 둥글어. 발코니에서 보고 있어.",
-   "emoji": "😄"
+   "emotion": "cheerful",
+   "tl_f": "Trăng tròn lắm nè. Anh ngồi ban công coi.",
+   "rd_f": "짱 쫀 람 네. 안 응오이 반 꽁 꼬이."
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Anh thấy rồi. Đẹp ghê luôn.",
-   "rd": "안 터이 로이. 뎁 게 루온.",
+   "tl": "Anh thấy rồi nè. Đẹp ghê luôn.",
+   "rd": "안 터이 로이 네. 뎁 게 루온.",
    "ko": "봤어요. 정말 예쁘네요.",
    "note": "",
    "tags": [],
@@ -142,14 +142,15 @@
      "뎁"
     ]
    ],
-   "tl_f": "Em thấy rồi. Đẹp ghê luôn.",
-   "rd_f": "엠 터이 로이. 뎁 게 루온."
+   "emotion": "cheerful",
+   "tl_f": "Em thấy rồi nè. Đẹp ghê luôn.",
+   "rd_f": "엠 터이 로이 네. 뎁 게 루온."
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Vậy là tụi mình coi chung một vầng trăng.",
-   "rd": "버이 라 뚜이 민 꼬이 쭝 못 벙 짱.",
+   "tl": "Vậy tụi mình coi chung một vầng trăng.",
+   "rd": "버이 뚜이 민 꼬이 쭝 못 벙 짱.",
    "ko": "그럼 우리 같은 달을 보는 거네요.",
    "note": "",
    "tags": [],
@@ -161,7 +162,7 @@
      "벙 짱"
     ]
    ],
-   "ko_f": "그럼 우리 같은 달을 보는 거네."
+   "emotion": "gentle"
   },
   {
    "num": 6,
@@ -194,15 +195,16 @@
      "므어"
     ]
    ],
+   "emotion": "sad",
    "tl_f": "Thiệt ra bên Hàn Quốc đang mưa anh ơi.",
    "rd_f": "티엣 라 벤 한 꾸옥 당 므어 안 어이."
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Ủa, vậy hồi nãy anh thấy gì?",
-   "rd": "우어, 버이 호이 나이 안 터이 이?",
-   "ko": "어, 그럼 아까 뭘 봤어요?",
+   "tl": "Ủa vậy hồi nãy anh thấy gì vậy?",
+   "rd": "우어 버이 호이 나이 안 터이 이 버이?",
+   "ko": "어 그럼 아까 뭘 봤어요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -228,16 +230,17 @@
      "이"
     ]
    ],
-   "tl_f": "Ủa, vậy hồi nãy em thấy gì?",
-   "rd_f": "우어, 버이 호이 나이 엠 터이 이?",
-   "ko_f": "어, 그럼 아까 뭘 봤어?"
+   "emotion": "surprised",
+   "tl_f": "Ủa vậy hồi nãy em thấy gì vậy?",
+   "rd_f": "우어 버이 호이 나이 엠 터이 이 버이?",
+   "emoji": "😲"
   },
   {
    "num": 8,
    "speaker": "A",
    "tl": "Anh mở hình em ra coi thôi.",
    "rd": "안 머 힌 엠 라 꼬이 토이.",
-   "ko": "네 사진을 열어 봤어요.",
+   "ko": "그쪽 사진 열어 본 거예요.",
    "note": "",
    "tags": [],
    "twist": true,
@@ -253,6 +256,7 @@
      "힌"
     ]
    ],
+   "emotion": "shy",
    "tl_f": "Em mở hình anh ra coi thôi.",
    "rd_f": "엠 머 힌 안 라 꼬이 토이.",
    "ko_f": "오빠 사진을 열어 봤어요."
@@ -263,5 +267,6 @@
   "B": "anh(남자 주인공)"
  },
  "scene_f": "채팅. 귀국한 학습자에게 그가 같은 달을 보자고 하는데, 한국은 비가 와서 학습자는 그 사진을 보고 있었다",
- "b_gender_f": "male"
+ "b_gender_f": "male",
+ "f_written": true
 }

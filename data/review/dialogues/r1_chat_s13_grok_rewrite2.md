@@ -1,9 +1,20 @@
-1 B: Anh tới chưa vậy? Em đứng trước rạp chờ nè, đông ghê. / 왔어? 영화관 앞에서 기다리고 있어, 사람 많아.
-2 A: Tới rồi anh ơi. Mà hông thấy em đâu hết luôn. / 왔어. 근데 너 안 보여, 사람 너무 많아.
-3 B: Em mặc áo đỏ, đứng kế cột nè. Anh nhìn kỹ coi. / 나 빨간 옷 입고 기둥 옆에 서 있어. 잘 봐.
-4 A: Áo đỏ nhiều ghê luôn. Em vẫy tay mạnh lên đi. / 빨간 옷 진짜 많아. 손 세게 흔들어 봐.
-5 B: Vẫy rồi nè! Anh thấy em dễ thương hông vậy? / 흔들었어! 나 귀여워 보여?
-6 A: Ủa... cô kia vẫy lại anh, nhìn già ghê. Em đó hả? / 어... 저 아주머니가 나한테 손 흔들어, 되게 나이 들어 보이는데. 너야?
-7 B: Khoan đã anh ơi, anh đang ở quận mấy vậy? / 잠깐만, 너 몇 군에 있어?
-8 A: Quận Bảy nè. Ủa em ở quận Một hả? Thiệt luôn trời! / 7군이야. 어... 너 1군이야? 진짜야!
-킥: 서로 다른 구에서 손 흔들다 아주머니를 em으로 착각한 카오스
+[남자판]
+1 B (cheerful): Em chờ trước rạp phim nè anh. Anh tới chưa vậy? / 영화관 앞에서 기다리고 있어요. 왔어요?
+2 A (worried): Tới rồi nè. Hông thấy em đâu hết luôn. / 왔어요. 근데 전혀 안 보여요.
+3 B (gentle): Em mặc áo đỏ đứng kế cây cột nè. / 빨간 옷 입고 기둥 옆에 서 있어요.
+4 A (amused): Áo đỏ nhiều ghê. Em vẫy tay mạnh lên đi nha. / 빨간 옷 많아요. 손 세게 흔들어 봐요.
+5 B (excited): Em vẫy mạnh rồi nè. Anh thấy chưa vậy? / 세게 흔들었어요. 보여요?
+6 A (surprised): Ủa… có chị kia vẫy tay với anh nè. / 어… 저 여자가 나한테 손을 흔들어 주네요.
+7 B (surprised): Khoan, anh đang ở quận nào vậy? / 잠깐, 어느 군에 있어요?
+8 A (surprised): Quận Bảy nè. Ủa em ở quận Nhất thiệt hả? / 7군이에요. 어 1군에 있어요?
+킥: 다른 여자가 손 흔드는 오해와 서로 다른 군 영화관에 있다는 반전.
+[여자판]
+1 B (cheerful): Em tới chưa vậy? Anh chờ trước rạp phim nè. / 왔어? 영화관 앞에서 기다리고 있어.
+2 A (worried): Dạ tới rồi anh ơi. Mà hông thấy anh đâu nè. / 왔어요. 근데 안 보여요.
+3 B (gentle): Anh mặc áo đỏ đứng kế cây cột nè em. / 빨간 옷 입고 기둥 옆에 서 있어.
+4 A (amused): Áo đỏ nhiều ghê. Anh vẫy tay mạnh lên đi nha. / 빨간 옷 많아요. 손 세게 흔들어 봐요.
+5 B (excited): Anh vẫy mạnh rồi nè. Em thấy chưa vậy? / 세게 흔들었어. 보여?
+6 A (surprised): Ủa… sao có chị kia vẫy tay với em vậy? / 어… 왜 저 여자가 나한테 손을 흔들어 줘요?
+7 B (surprised): Khoan em ơi, em đang ở quận nào vậy? / 잠깐, 너 어느 군에 있어?
+8 A (surprised): Dạ quận Bảy nè. Ủa anh ở quận Nhất hả? / 7군이에요. 어 1군에 있어요?
+킥: 다른 여자가 손 흔드는 오해와 서로 다른 군 영화관에 있다는 반전.

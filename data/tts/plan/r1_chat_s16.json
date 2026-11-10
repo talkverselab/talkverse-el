@@ -11,14 +11,13 @@
    "sad"
   ],
   "2": [
-   "neutral",
    "sad"
   ],
   "3": [
-   "gentle"
+   "worried"
   ],
   "4": [
-   "neutral"
+   "polite"
   ],
   "5": [
    "gentle"
@@ -27,12 +26,10 @@
    "surprised"
   ],
   "7": [
-   "shy",
-   "gentle"
+   "shy"
   ],
   "8": [
-   "sad",
-   "gentle"
+   "flustered"
   ]
  }
 }

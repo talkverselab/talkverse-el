@@ -8,19 +8,16 @@
    "polite"
   ],
   "2": [
-   "cheerful",
-   "excited"
+   "cheerful"
   ],
   "3": [
-   "worried",
-   "surprised"
+   "polite"
   ],
   "4": [
-   "excited"
+   "teasing"
   ],
   "5": [
-   "excited",
-   "cheerful"
+   "excited"
   ],
   "6": [
    "surprised"
@@ -29,8 +26,6 @@
    "flustered"
   ],
   "8": [
-   "cheerful",
-   "cheerful",
    "amused"
   ]
  }

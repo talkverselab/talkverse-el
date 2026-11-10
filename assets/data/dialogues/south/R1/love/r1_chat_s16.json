@@ -27,14 +27,14 @@
   "lá thư",
   "đừng đi"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_chat_s16_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_chat_s16_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Mai anh về Hàn Quốc rồi hả?",
-   "rd": "마이 안 베 한 꾸옥 로이 하?",
+   "tl": "Mai anh về Hàn Quốc rồi vậy?",
+   "rd": "마이 안 베 한 꾸옥 로이 버이?",
    "ko": "내일 한국 가는 거예요?",
    "note": "",
    "tags": [],
@@ -46,17 +46,18 @@
      "한 꾸옥"
     ]
    ],
-   "tl_f": "Mai em về Hàn Quốc rồi hả?",
-   "rd_f": "마이 엠 베 한 꾸옥 로이 하?",
+   "emotion": "sad",
+   "tl_f": "Mai em về Hàn Quốc rồi vậy?",
+   "rd_f": "마이 엠 베 한 꾸옥 로이 버이?",
    "ko_f": "내일 한국 가는 거야?",
    "emoji": "😢"
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Ừ, sáng mai anh bay. Anh cũng buồn lắm.",
-   "rd": "으, 쌍 마이 안 바이. 안 꿍 부온 람.",
-   "ko": "응, 내일 아침에 가요. 나도 슬퍼요.",
+   "tl": "Ừ sáng mai anh bay nè. Anh cũng buồn lắm.",
+   "rd": "으 쌍 마이 안 바이 네. 안 꿍 부온 람.",
+   "ko": "응, 내일 아침 비행기야. 나도 너무 슬퍼.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -72,9 +73,10 @@
      "부온"
     ]
    ],
-   "tl_f": "Dạ, sáng mai em bay. Em cũng buồn lắm.",
-   "rd_f": "야, 쌍 마이 엠 바이. 엠 꿍 부온 람.",
-   "ko_f": "네, 내일 아침에 가요. 나도 슬퍼요."
+   "emotion": "sad",
+   "tl_f": "Dạ sáng mai em bay nè. Em cũng buồn lắm.",
+   "rd_f": "야 쌍 마이 엠 바이 네. 엠 꿍 부온 람.",
+   "ko_f": "네 내일 아침 비행기예요. 저도 슬퍼요."
   },
   {
    "num": 3,
@@ -107,30 +109,33 @@
      "더이"
     ]
    ],
+   "emotion": "worried",
    "tl_f": "Em có quên gì ở đây hông?",
    "rd_f": "엠 꼬 꾸엔 이 어 더이 홍?",
-   "ko_f": "여기 두고 가는 거 없어?",
-   "emoji": "🥰"
+   "emoji": "😟"
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Hông, anh coi vali rồi.",
-   "rd": "홍, 안 꼬이 발리 로이.",
-   "ko": "아니요, 캐리어 다 확인했어요.",
+   "tl": "Hông, anh coi vali rồi nè.",
+   "rd": "홍, 안 꼬이 발리 로이 네.",
+   "ko": "아니, 캐리어 확인했어.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [],
-   "tl_f": "Dạ hông, em coi vali rồi.",
-   "rd_f": "야 홍, 엠 꼬이 발리 로이."
+   "emotion": "polite",
+   "tl_f": "Dạ hông, em coi vali rồi nè.",
+   "rd_f": "야 홍, 엠 꼬이 발리 로이 네.",
+   "ko_f": "아니요 캐리어 확인했어요.",
+   "emoji": "🙏"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Anh coi lại đi, coi trong giày nữa.",
-   "rd": "안 꼬이 라이 디, 꼬이 쫑 야이 느어.",
-   "ko": "다시 봐요, 신발 안도요.",
+   "tl": "Anh coi lại đi nha. Coi trong giày nữa.",
+   "rd": "안 꼬이 라이 디 냐. 꼬이 쫑 야이 느어.",
+   "ko": "다시 봐요. 신발 안도요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -141,16 +146,16 @@
      "야이"
     ]
    ],
-   "tl_f": "Em coi lại đi, coi trong giày nữa.",
-   "rd_f": "엠 꼬이 라이 디, 꼬이 쫑 야이 느어.",
-   "ko_f": "다시 봐, 신발 안도."
+   "emotion": "gentle",
+   "tl_f": "Em coi lại đi nha. Coi trong giày nữa.",
+   "rd_f": "엠 꼬이 라이 디 냐. 꼬이 쫑 야이 느어."
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Ủa, sao trong giày anh có lá thư?",
-   "rd": "우어, 싸오 쫑 야이 안 꼬 라 트?",
-   "ko": "어, 왜 신발 안에 편지가 있어요?",
+   "tl": "Ủa sao trong giày có lá thư vậy?",
+   "rd": "우어 싸오 쫑 야이 꼬 라 트 버이?",
+   "ko": "어 왜 신발 안에 편지가 있어요?",
    "note": "",
    "tags": [],
    "twist": true,
@@ -171,15 +176,17 @@
      "트"
     ]
    ],
-   "tl_f": "Ủa, sao trong giày em có lá thư?",
-   "rd_f": "우어, 싸오 쫑 야이 엠 꼬 라 트?"
+   "emotion": "surprised",
+   "tl_f": "Ủa sao trong giày em có lá thư vậy?",
+   "rd_f": "우어 싸오 쫑 야이 엠 꼬 라 트 버이?",
+   "emoji": "😲"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Em viết vài chữ thôi. Đọc đi, đừng cười nha.",
-   "rd": "엠 비엣 바이 쯔 토이. 덥 디, 등 끄어이 냐.",
-   "ko": "몇 글자만 썼어요. 읽어 봐요, 웃지 말고요.",
+   "tl": "Em viết vài chữ thôi. Đọc đi đừng cười nha.",
+   "rd": "엠 비엣 바이 쯔 토이. 덥 디 등 끄어이 냐.",
+   "ko": "몇 글자만 썼어요. 읽어 봐요 웃지 말고요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -215,17 +222,18 @@
      "끄어이"
     ]
    ],
-   "tl_f": "Anh viết vài chữ thôi. Đọc đi, đừng cười nha.",
-   "rd_f": "안 비엣 바이 쯔 토이. 덥 디, 등 끄어이 냐.",
-   "ko_f": "몇 글자만 썼어. 읽어 봐, 웃지 말고.",
-   "emoji": "😌"
+   "emotion": "shy",
+   "tl_f": "Anh viết vài chữ thôi. Đọc đi đừng cười nha.",
+   "rd_f": "안 비엣 바이 쯔 토이. 덥 디 등 끄어이 냐.",
+   "ko_f": "몇 글자만 썼어. 읽어 봐 웃지 말고.",
+   "emoji": "😳"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Anh đọc hông hiểu! Chắc là \"đừng đi\" hả em?",
-   "rd": "안 덥 홍 히에우! 짝 라 \"등 디\" 하 엠?",
-   "ko": "읽어도 모르겠어요! 아마 \"가지 마요\" 맞죠?",
+   "tl": "Anh đọc hông hiểu! Chắc là đừng đi hả em?",
+   "rd": "안 덥 홍 히에우! 짝 라 등 디 하 엠?",
+   "ko": "읽어도 모르겠어요! 아마 가지 마요 맞죠?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -251,8 +259,9 @@
      "등"
     ]
    ],
-   "tl_f": "Em đọc hông hiểu! Chắc là \"đừng đi\" hả anh?",
-   "rd_f": "엠 덥 홍 히에우! 짝 라 \"등 디\" 하 안?"
+   "emotion": "flustered",
+   "tl_f": "Em đọc hông hiểu! Chắc là đừng đi hả anh?",
+   "rd_f": "엠 덥 홍 히에우! 짝 라 등 디 하 안?"
   }
  ],
  "speakers_f": {
@@ -260,5 +269,6 @@
   "B": "anh(남자 주인공)"
  },
  "scene_f": "채팅. 귀국 전날 밤, 그가 학습자 신발 속에 편지를 숨겨 두었는데 베트남어가 어려워 못 읽는다",
- "b_gender_f": "male"
+ "b_gender_f": "male",
+ "f_written": true
 }

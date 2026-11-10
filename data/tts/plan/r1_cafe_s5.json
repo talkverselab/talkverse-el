@@ -8,26 +8,25 @@
  },
  "turns": {
   "1": [
-   "shy"
+   "polite"
   ],
   "2": [
    "surprised"
   ],
   "3": [
-   "shy"
+   "amused"
   ],
   "4": [
-   "gentle"
+   "polite"
   ],
   "5": [
-   "surprised",
-   "shy"
+   "gentle"
   ],
   "6": [
-   "flustered"
+   "shy"
   ],
   "7": [
-   "shy"
+   "cheerful"
   ],
   "8": [
    "gentle"

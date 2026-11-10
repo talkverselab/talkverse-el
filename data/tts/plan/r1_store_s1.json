@@ -5,26 +5,25 @@
  },
  "turns": {
   "1": [
-   "polite"
+   "cheerful"
   ],
   "2": [
-   "neutral"
+   "polite"
   ],
   "3": [
-   "polite",
-   "cheerful"
+   "teasing"
   ],
   "4": [
    "flustered"
   ],
   "5": [
-   "polite"
+   "cheerful"
   ],
   "6": [
    "surprised"
   ],
   "7": [
-   "polite"
+   "amused"
   ],
   "8": [
    "tsukkomi"

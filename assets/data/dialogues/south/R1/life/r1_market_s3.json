@@ -34,8 +34,8 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Chị ơi, cho em mua thuốc.",
-   "rd": "찌 어이, 쪼 엠 무어 투옥.",
+   "tl": "Chị ơi cho em mua thuốc nha.",
+   "rd": "찌 어이 쪼 엠 무어 투옥 냐.",
    "ko": "저기요, 약 좀 주세요.",
    "note": "muốn = 원하다 · thuốc = 약",
    "tags": [],
@@ -46,13 +46,15 @@
      "thuốc",
      "투옥"
     ]
-   ]
+   ],
+   "emotion": "polite",
+   "emoji": "🙏"
   },
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Em bị sao vậy? Nói chị nghe.",
-   "rd": "엠 비 싸오 버이? 노이 찌 응에.",
+   "tl": "Em bị sao vậy? Nói chị nghe nè.",
+   "rd": "엠 비 싸오 버이? 노이 찌 응에 네.",
    "ko": "어디가 안 좋아요? 말해 봐요.",
    "note": "nói … nghe = 말해 봐(남부)",
    "tags": [],
@@ -68,13 +70,15 @@
      "nói",
      "노이"
     ]
-   ]
+   ],
+   "emotion": "polite",
+   "emoji": "😊"
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Dạ, hôm qua em ăn nhiều quá.",
-   "rd": "야, 홈 꽈 엠 안 니에우 꽈.",
+   "tl": "Dạ hôm qua em ăn nhiều quá.",
+   "rd": "야 홈 꽈 엠 안 니에우 꽈.",
    "ko": "어제 너무 많이 먹었어요.",
    "note": "",
    "tags": [],
@@ -95,13 +99,14 @@
      "nhiều",
      "니에우"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Rồi bây giờ đau chỗ nào?",
-   "rd": "로이 버이 여 다우 쪼 나오?",
+   "tl": "Rồi bây giờ đau chỗ nào vậy?",
+   "rd": "로이 버이 여 다우 쪼 나오 버이?",
    "ko": "그래서 지금 어디가 아파요?",
    "note": "bây giờ = 지금",
    "tags": [],
@@ -127,13 +132,15 @@
      "nào",
      "나오"
     ]
-   ]
+   ],
+   "emotion": "polite",
+   "emoji": "😊"
   },
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Dạ… em đau bún. Bún nhiều lắm.",
-   "rd": "야… 엠 다우 분. 분 니에우 람.",
+   "tl": "Dạ em đau bún. Bún nhiều lắm.",
+   "rd": "야 엠 다우 분. 분 니에우 람.",
    "ko": "저… 분이 아파요. 분이 많이요.",
    "note": "반전: bụng(배)을 bún(쌀국수)으로 잘못 말함 — 성조·받침 차이",
    "tags": [],
@@ -154,7 +161,8 @@
      "nhiều",
      "니에우"
     ]
-   ]
+   ],
+   "emotion": "flustered"
   },
   {
    "num": 6,
@@ -187,13 +195,14 @@
      "안 분"
     ]
    ],
+   "emotion": "surprised",
    "emoji": "😮"
   },
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Dạ không! Bụng! Cái bụng nè chị!",
-   "rd": "야 콩! 붕! 까이 붕 네 찌!",
+   "tl": "Dạ hông! Bụng! Cái bụng nè chị!",
+   "rd": "야 홍! 붕! 까이 붕 네 찌!",
    "ko": "아니요! 배요! 이 배요!",
    "note": "bụng = 배",
    "tags": [],
@@ -209,13 +218,14 @@
      "bụng",
      "붕"
     ]
-   ]
+   ],
+   "emotion": "shout"
   },
   {
    "num": 8,
    "speaker": "B",
-   "tl": "À, đau bụng. Uống thuốc này đi, đừng ăn bún nữa nha!",
-   "rd": "아, 다우 붕. 우옹 투옥 나이 디, 등 안 분 느어 냐!",
+   "tl": "À đau bụng. Uống thuốc này đi, đừng ăn bún nữa nha!",
+   "rd": "아 다우 붕. 우옹 투옥 나이 디, 등 안 분 느어 냐!",
    "ko": "아, 배가 아프구나. 이 약 먹고, 분은 그만 먹어요!",
    "note": "đừng = ~하지 마 — 외우고 싶은 한 줄",
    "tags": [],
@@ -252,9 +262,11 @@
      "안 분"
     ]
    ],
+   "emotion": "amused",
    "emoji": "😂"
   }
  ],
- "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_market_s3_grok_rewrite2.md): 초안과 거의 같아 말끝만 참고. Gemini 남부 검수 반영(data/review/dialogues/r1_market_s3_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
- "b_gender": "female"
+ "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_market_s3_grok_rewrite2.md): 초안과 거의 같아 말끝만 참고. Gemini 남부 검수 반영(data/review/dialogues/r1_market_s3_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
+ "b_gender": "female",
+ "f_written": true
 }
