@@ -1,19 +1,19 @@
 twist 6
 [m]
 1 B cheerful | Tối nay đi ăn ốc với tớ không? | 오늘 밤 나랑 고둥 먹으러 갈래?
-2 A surprised | Ốc là cái gì thế? Ăn được không? | 옥이 뭐야? 먹을 수 있어?
+2 A surprised | Ốc là cái gì thế? Ăn được không? | 고둥이 뭐야? 먹을 수 있는 거야?
 3 B excited | Ngon cực! Ốc với bia là nhất đấy. | 진짜 맛있어! 고둥에 맥주가 최고야.
 4 A cheerful | Ừ đi, nhưng tớ uống ít thôi nhé. | 응 가자, 근데 나는 조금만 마실게.
-5 B shout | Một hai ba, dô! | 하나 둘 셋, 건배!
-6 A surprised | Dô! Ơ sao cậu cạn cốc luôn thế? | 건배! 어 왜 잔을 다 비워?
+5 B shout | Một hai ba, dô! | 하나 둘 셋, 요!
+6 A surprised | Dô! Ơ sao cậu cạn cốc luôn thế? | 요! 어 왜 잔을 다 비워?
 7 B teasing | Đến lượt cậu đấy, trăm phần trăm nhé! | 네 차례야, 원샷이야!
 8 A amused | Thế từ giờ tớ chỉ "cụng ly" thôi! | 그럼 이제부터 나는 '잔 부딪치기'만 할게!
 [f]
 1 B cheerful | Tối nay đi ăn ốc với tớ không? | 오늘 밤 나랑 고둥 먹으러 갈래?
-2 A surprised | Ốc là cái gì thế? Ăn được không? | 옥이 뭐야? 먹을 수 있어?
+2 A surprised | Ốc là cái gì thế? Ăn được không? | 고둥이 뭐야? 먹을 수 있는 거야?
 3 B excited | Ngon cực! Ốc với bia là nhất đấy. | 진짜 맛있어! 고둥에 맥주가 최고야.
 4 A cheerful | Ừ đi, nhưng tớ uống ít thôi nhé. | 응 가자, 근데 나는 조금만 마실게.
-5 B shout | Một hai ba, dô! | 하나 둘 셋, 건배!
-6 A surprised | Dô! Ơ sao cậu cạn cốc luôn thế? | 건배! 어 왜 잔을 다 비워?
+5 B shout | Một hai ba, dô! | 하나 둘 셋, 요!
+6 A surprised | Dô! Ơ sao cậu cạn cốc luôn thế? | 요! 어 왜 잔을 다 비워?
 7 B teasing | Đến lượt cậu đấy, trăm phần trăm nhé! | 네 차례야, 원샷이야!
 8 A amused | Thế từ giờ tớ chỉ "cụng ly" thôi! | 그럼 이제부터 나는 '잔 부딪치기'만 할게!

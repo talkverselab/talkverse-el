@@ -5,7 +5,7 @@ twist 7
 3 A gentle | Dạ… nhưng mẹ cháu không biết tiếng Việt đâu. | 근데 엄마는 베트남어 몰라요.
 4 B amused | Không sao! Bà với mẹ cháu ra hiệu là được. | 괜찮아! 할머니랑 엄마는 손짓으로 하면 돼.
 5 A surprised | Ơ… sao hai người cứ cười mãi thế bà? | 어… 왜 두 분이 계속 웃고 계세요?
-6 B excited | Bà cho mẹ cháu xem đồ ăn, mẹ thích lắm! | 엄마한테 음식 보여 주는 중인데, 엄마가 완전 좋아해!
+6 B excited | Bà cho mẹ cháu xem đồ ăn, bà ấy thích lắm! | 엄마한테 음식 보여 주는 중인데, 엄마가 완전 좋아해!
 7 A tsukkomi | Mẹ ơi? Mẹ… mẹ quên con rồi à? | 엄마? 엄마… 저 잊으셨어요?
 8 B teasing | Mẹ cháu bảo: "Ở đấy luôn đi, khỏi về!" | 엄마가 ‘거기서 그냥 살아, 오지 마!’래.
 [f]
@@ -14,6 +14,6 @@ twist 7
 3 A gentle | Dạ… nhưng mẹ cháu không biết tiếng Việt đâu. | 근데 엄마는 베트남어 몰라요.
 4 B amused | Không sao! Bà với mẹ cháu ra hiệu là được. | 괜찮아! 할머니랑 엄마는 손짓으로 하면 돼.
 5 A surprised | Ơ… sao hai người cứ cười mãi thế bà? | 어… 왜 두 분이 계속 웃고 계세요?
-6 B excited | Bà cho mẹ cháu xem đồ ăn, mẹ thích lắm! | 엄마한테 음식 보여 주는 중인데, 엄마가 완전 좋아해!
+6 B excited | Bà cho mẹ cháu xem đồ ăn, bà ấy thích lắm! | 엄마한테 음식 보여 주는 중인데, 엄마가 완전 좋아해!
 7 A tsukkomi | Mẹ ơi? Mẹ… mẹ quên con rồi à? | 엄마? 엄마… 저 잊으셨어요?
 8 B teasing | Mẹ cháu bảo: "Ở đấy luôn đi, khỏi về!" | 엄마가 ‘거기서 그냥 살아, 오지 마!’래.

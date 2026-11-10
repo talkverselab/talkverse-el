@@ -1,19 +1,19 @@
 twist 5
 [m]
 1 B polite | Anh ơi, bàn này còn trống không ạ? | 저기요, 이 테이블 비었어요?
-2 A gentle | Còn đấy. Em ngồi đi. | 네, 비었어요. 앉으세요.
+2 A gentle | Còn trống. Mời em ngồi. | 네, 비었어요. 앉으세요.
 3 B cheerful | Anh là người Hàn phải không? | 한국 분 맞죠?
 4 A surprised | Đúng rồi. Sao em biết hay thế? | 네. 어떻게 그렇게 잘 아세요?
 5 B teasing | Hôm qua em thấy anh khóc ở xe bánh mì. | 어제 반미 수레 앞에서 우시는 거 봤어요.
-6 A flustered | Trời… tại ớt chứ, anh có muốn khóc đâu! | 아이고… 고추 때문이지, 울고 싶어서 운 게 아니에요!
+6 A flustered | Trời… tại ớt chứ, anh có muốn khóc đâu! | 아이고… 고추 때문이지, 제 탓 아니에요!
 7 B gentle | Em biết. Nhưng anh khóc trông đáng yêu lắm. | 알아요. 근데 우는 모습 귀여웠어요.
 8 A shy | Thế… mai mình đi ăn bánh mì cùng nhé? | 그럼… 내일 같이 반미 먹으러 갈래요?
 [f]
-1 B polite | Em ơi, bàn này còn trống không? | 저기요, 이 테이블 비었어요?
+1 B polite | Xin lỗi, bàn này còn trống không em? | 저기요, 이 테이블 비었어요?
 2 A polite | Dạ còn. Anh ngồi đi ạ. | 네, 비었어요. 앉으세요.
 3 B cheerful | Em là người Hàn phải không? | 한국 분 맞죠?
 4 A surprised | Dạ đúng. Sao anh biết hay thế? | 네. 어떻게 그렇게 잘 아세요?
 5 B teasing | Hôm qua anh thấy em khóc ở xe bánh mì. | 어제 반미 수레 앞에서 우시는 거 봤어요.
-6 A flustered | Trời… tại ớt chứ, em có muốn khóc đâu! | 아이고… 고추 때문이지, 울고 싶어서 운 게 아니에요!
+6 A flustered | Trời… tại ớt chứ, em có muốn khóc đâu! | 아이고… 고추 때문이지, 제 탓 아니에요!
 7 B gentle | Anh biết. Nhưng em khóc trông đáng yêu lắm. | 알아요. 근데 우는 모습 귀여웠어요.
 8 A shy | Thế… mai mình đi ăn bánh mì cùng nhé? | 그럼… 내일 같이 반미 먹으러 갈래요?
