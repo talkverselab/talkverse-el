@@ -1,9 +1,20 @@
-1 A: Dạ chú ơi, ghế này của con mà nha. / 아저씨, 이 자리 제 거예요.
-2 B: Ủa của con hả? Để chú xem giỏ cái đã. / 어, 네 거? 잠깐 바구니부터 볼게.
-3 A: Sao giỏ chú kêu cục tác vậy chú ơi? / 왜 아저씨 바구니에서 꼬꼬 소리가 나요?
-4 B: Gà chú đó con. Nó chiếm ghế con, vé mười hai luôn nè. / 내 닭이야. 네 자리 차지했어, 표도 12번이야.
-5 A: Hả? Con gà có vé thiệt hông chú? / 네? 닭이 표가 진짜 있어요?
-6 B: Có chứ! Vé y chang chỗ con luôn đó nha. / 있지! 네 자리랑 완전 똑같아.
-7 A: Trời ơi, vé con cũng mười hai luôn ạ! / 세상에, 제 표도 12번이에요!
-8 B: Vậy ngồi chung đi. Gà thấy con dễ thương, đỏ mặt luôn nè. / 그럼 같이 앉아. 닭이 널 귀엽다고 얼굴 빨개졌어.
-킥: 표 번호까지 똑같은 닭이 자리를 차지한 채 학습자를 보고 수줍어한다.
+[남자판]
+1 A (polite): Dạ chú ơi, ghế này của con mà. / 아저씨, 이 자리 제 자리예요.
+2 B (gentle): Của con hả? Để chú coi giỏ cái đã. / 네 자리라고? 바구니부터 볼게.
+3 A (surprised): Ủa, sao trong giỏ kêu cục tác vậy chú? / 어, 왜 바구니에서 꼬꼬 소리가 나요?
+4 B (amused): Gà chú đó con. Nó ngồi ghế con. / 내 닭이야. 얘가 네 자리에 앉았어.
+5 A (surprised): Hả? Con gà có vé thiệt hông chú? / 네? 닭도 진짜 표가 있어요?
+6 B (cheerful): Có chứ! Vé nó số mười hai nè. / 있지! 얘 표가 12번이야.
+7 A (shout): Trời ơi chú, vé con cũng số mười hai! / 세상에, 제 표도 12번이에요!
+8 B (teasing): Vậy hai đứa ngồi chung đi con. / 그럼 둘이 같이 앉아.
+킥: 닭이 자리에 앉은 것도 웃기고, 표 번호가 같아서 같이 앉아야 하는 것도 웃김.
+[여자판]
+1 A (polite): Dạ chú ơi, ghế này của con mà. / 아저씨, 이 자리 제 자리예요.
+2 B (gentle): Của con hả? Để chú coi giỏ cái đã. / 네 자리라고? 바구니부터 볼게.
+3 A (surprised): Ủa, sao trong giỏ kêu cục tác vậy chú? / 어, 왜 바구니에서 꼬꼬 소리가 나요?
+4 B (amused): Gà chú đó con. Nó ngồi ghế con. / 내 닭이야. 얘가 네 자리에 앉았어.
+5 A (surprised): Hả? Con gà có vé thiệt hông chú? / 네? 닭도 진짜 표가 있어요?
+6 B (cheerful): Có chứ! Vé nó số mười hai nè. / 있지! 얘 표가 12번이야.
+7 A (shout): Trời ơi chú, vé con cũng số mười hai! / 세상에, 제 표도 12번이에요!
+8 B (teasing): Vậy hai đứa ngồi chung đi con. / 그럼 둘이 같이 앉아.
+킥: 닭이 자리에 앉은 것도 웃기고, 표 번호가 같아서 같이 앉아야 하는 것도 웃김.

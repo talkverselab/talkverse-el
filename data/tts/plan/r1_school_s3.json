@@ -5,30 +5,27 @@
  },
  "turns": {
   "1": [
-   "neutral"
+   "polite"
   ],
   "2": [
-   "gentle",
-   "neutral"
+   "cheerful"
   ],
   "3": [
-   "neutral"
+   "surprised"
   ],
   "4": [
-   "cheerful"
+   "teasing"
   ],
   "5": [
-   "cheerful"
+   "polite"
   ],
   "6": [
-   "surprised",
-   "shy"
+   "excited"
   ],
   "7": [
    "flustered"
   ],
   "8": [
-   "teasing",
    "cheerful"
   ]
  }

@@ -27,14 +27,14 @@
   "chặt",
   "cơm dừa"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_coconut_s1_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_coconut_s1_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "male",
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Chú ơi, cho con một trái dừa nha.",
-   "rd": "쭈 어이, 쪼 꼰 못 짜이 여어 냐.",
+   "tl": "Chú ơi cho con một trái dừa nha.",
+   "rd": "쭈 어이 쪼 꼰 못 짜이 여어 냐.",
    "ko": "코코넛 하나 주세요.",
    "note": "",
    "tags": [],
@@ -51,6 +51,7 @@
      "여어"
     ]
    ],
+   "emotion": "polite",
    "emoji": "😊"
   },
   {
@@ -79,13 +80,14 @@
      "더이"
     ]
    ],
-   "emoji": "🙂"
+   "emotion": "cheerful",
+   "emoji": "😄"
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Dạ. Ủa, ống hút đâu rồi chú?",
-   "rd": "야. 우어, 옹 훗 더우 로이 쭈?",
+   "tl": "Dạ. Ủa ống hút đâu rồi chú?",
+   "rd": "야. 우어 옹 훗 더우 로이 쭈?",
    "ko": "네. 어, 빨대는요?",
    "note": "",
    "tags": [],
@@ -106,7 +108,8 @@
      "đâu",
      "더우"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 4,
@@ -133,13 +136,14 @@
      "thẳng",
      "탕"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Dạ… trời ơi, nước đổ hết lên áo con!",
-   "rd": "야… 쩌이 어이, 느억 도 헷 렌 아오 꼰!",
+   "tl": "Dạ trời ơi nước đổ hết lên áo con!",
+   "rd": "야 쩌이 어이 느억 도 헷 렌 아오 꼰!",
    "ko": "네… 세상에, 옷에 다 쏟았어요!",
    "note": "",
    "tags": [],
@@ -160,13 +164,14 @@
      "áo",
      "아오"
     ]
-   ]
+   ],
+   "emotion": "flustered"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Để chú chặt bự ra cho dễ uống.",
-   "rd": "데 쭈 짯 브 라 쪼 예 우옹.",
+   "tl": "Để chú chặt bự ra cho dễ uống nha.",
+   "rd": "데 쭈 짯 브 라 쪼 예 우옹 냐.",
    "ko": "입구를 더 넓게 잘라 줄게.",
    "note": "",
    "tags": [],
@@ -197,7 +202,9 @@
      "uống",
      "우옹"
     ]
-   ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
   },
   {
    "num": 7,
@@ -219,13 +226,14 @@
      "trái",
      "짜이"
     ]
-   ]
+   ],
+   "emotion": "shout"
   },
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Vậy ăn cơm dừa đi, khỏi uống!",
-   "rd": "버이 안 껌 여어 디, 코이 우옹!",
+   "tl": "Vậy ăn cơm dừa đi, khỏi uống nè!",
+   "rd": "버이 안 껌 여어 디, 코이 우옹 네!",
    "ko": "그럼 과육 먹어, 마실 필요 없어!",
    "note": "",
    "tags": [],
@@ -256,7 +264,10 @@
      "uống",
      "우옹"
     ]
-   ]
+   ],
+   "emotion": "amused",
+   "emoji": "😆"
   }
- ]
+ ],
+ "f_written": true
 }

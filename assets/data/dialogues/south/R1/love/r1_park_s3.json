@@ -25,7 +25,7 @@
  "flags": [],
  "expressions": [
   "xin lỗi",
-  "không sao",
+  "hông sao",
   "nó",
   "chung",
   "đâu rồi",
@@ -68,6 +68,7 @@
      "티엣"
     ]
    ],
+   "emotion": "worried",
    "tl_f": "Ui, xin lỗi em nha, chó anh chạy lung tung thiệt.",
    "rd_f": "우이, 씬 로이 엠 냐, 쪼 안 짜이 룽 뚱 티엣.",
    "ko_f": "앗, 죄송해요, 제 강아지가 진짜 막 뛰어다녀서요."
@@ -75,8 +76,8 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Không sao đâu. Nó dễ thương ghê.",
-   "rd": "콩 싸오 더우. 노 예 트엉 게.",
+   "tl": "Hông sao đâu. Nó dễ thương ghê.",
+   "rd": "홍 싸오 더우. 노 예 트엉 게.",
    "ko": "괜찮아요. 엄청 귀엽네요.",
    "note": "nó = 그것·걔",
    "tags": [],
@@ -93,6 +94,9 @@
      "예 트엉"
     ]
    ],
+   "emotion": "cheerful",
+   "tl_f": "Dạ, hông sao. Nó dễ thương ghê.",
+   "rd_f": "야, 홍 싸오. 노 예 트엉 게.",
    "lemmas_f": [
     [
      "dễ thương",
@@ -100,9 +104,7 @@
      "예 트엉"
     ]
    ],
-   "tl_f": "Dạ, không sao. Nó dễ thương ghê.",
-   "rd_f": "야, 콩 싸오. 노 예 트엉 게.",
-   "emoji": "😌"
+   "emoji": "😊"
   },
   {
    "num": 3,
@@ -135,6 +137,7 @@
      "티엣"
     ]
    ],
+   "emotion": "gentle",
    "tl_f": "Nó tên Bông nè. Nó thích em thiệt rồi đó.",
    "rd_f": "노 뗀 봉 네. 노 틱 엠 티엣 로이 도.",
    "ko_f": "이름은 봉이에요. 그쪽을 진짜 좋아하나 봐요.",
@@ -166,9 +169,10 @@
      "봉"
     ]
    ],
+   "emotion": "shy",
    "tl_f": "Vậy chụp hình chung với Bông nha anh?",
    "rd_f": "버이 쭙 힌 쭝 버이 봉 냐 안?",
-   "emoji": "😄",
+   "emoji": "☺️",
    "emoji_f": ""
   },
   {
@@ -192,6 +196,7 @@
      "더우"
     ]
    ],
+   "emotion": "cheerful",
    "tl_f": "Được! Một, hai, ba… ủa, Bông đâu rồi?",
    "rd_f": "득! 못, 하이, 바… 우어, 봉 더우 로이?",
    "ko_f": "좋아요! 하나, 둘, 셋… 어, 봉 어디 갔지?"
@@ -231,14 +236,15 @@
      "chụp",
      "쭙"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Tấm này toàn chó không à, chỉ có hai đứa mình thôi!",
-   "rd": "떰 나이 또안 쪼 콩 아, 찌 꼬 하이 드어 민 토이!",
-   "ko": "이 사진 온통 개예요, 사람은 둘뿐!",
+   "tl": "Tấm này toàn chó hông à, có hai đứa mình thôi!",
+   "rd": "떰 나이 또안 쪼 홍 아, 꼬 하이 드어 민 토이!",
+   "ko": "이 사진 온통 개예요, 사람은 우리 둘뿐!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -259,16 +265,12 @@
      "쪼"
     ],
     [
-     "chỉ",
-     "chỉ",
-     "찌"
-    ],
-    [
      "đứa",
      "đứa",
      "드어"
     ]
-   ]
+   ],
+   "emotion": "amused"
   },
   {
    "num": 8,
@@ -301,17 +303,19 @@
      "그이"
     ]
    ],
+   "emotion": "cheerful",
    "tl_f": "Hình để đời của em đó. Anh gửi cho em nha?",
    "rd_f": "힌 데 더이 꾸어 엠 도. 안 그이 쪼 엠 냐?",
-   "emoji": "🥰"
+   "emoji": "😄"
   }
  ],
- "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_park_s3_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 Grok 주간 한도(11/9 초기화)로 Grok 재작성 생략 — 한도 풀리면 1회. Gemini 남부 검수 반영(data/review/dialogues/r1_park_s3_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
+ "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_park_s3_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 Grok 주간 한도(11/9 초기화)로 Grok 재작성 생략 — 한도 풀리면 1회. Gemini 남부 검수 반영(data/review/dialogues/r1_park_s3_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "speakers_f": {
   "A": "{name}",
   "B": "anh(남자 주인공)"
  },
  "scene_f": "공원. 그의 강아지가 학습자에게 달려오고, 같이 셀카를 찍으려는데 강아지가 동네 개들을 다 데려온다",
- "b_gender_f": "male"
+ "b_gender_f": "male",
+ "f_written": true
 }

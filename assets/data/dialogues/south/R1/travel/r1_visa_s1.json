@@ -27,15 +27,15 @@
   "mập",
   "y chang"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_visa_s1_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_visa_s1_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Dạ chị ơi, em muốn gia hạn visa.",
-   "rd": "야 찌 어이, 엠 무온 야 한 비자.",
-   "ko": "비자 연장하고 싶어요.",
+   "tl": "Dạ chị ơi, em muốn gia hạn visa nha.",
+   "rd": "야 찌 어이, 엠 무온 야 한 비자 냐.",
+   "ko": "누나, 비자 연장하고 싶어요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -50,18 +50,26 @@
      "gia hạn",
      "야 한"
     ]
-   ]
+   ],
+   "emotion": "polite",
+   "ko_f": "언니, 비자 연장하고 싶어요.",
+   "emoji": "🙏"
   },
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Cho chị coi hộ chiếu. Ủa, hình này là em hả?",
-   "rd": "쪼 찌 꼬이 호 찌에우. 우어, 힌 나이 라 엠 하?",
-   "ko": "여권 주세요. 어, 이 사진이 본인이에요?",
+   "tl": "Đưa hộ chiếu chị coi. Ủa, hình này em thiệt hả?",
+   "rd": "드어 호 찌에우 찌 꼬이. 우어, 힌 나이 엠 티엣 하?",
+   "ko": "여권 좀 볼게요. 어, 이 사진 본인 맞아요?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "Đưa",
+     "đưa",
+     "드어"
+    ],
     [
      "hộ chiếu",
      "hộ chiếu",
@@ -71,16 +79,22 @@
      "hình",
      "hình",
      "힌"
+    ],
+    [
+     "thiệt",
+     "thiệt",
+     "티엣"
     ]
    ],
+   "emotion": "surprised",
    "emoji": "😮"
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Dạ, hồi đó em mập hơn.",
-   "rd": "야, 호이 도 엠 멉 헌.",
-   "ko": "네, 그때는 더 뚱뚱했어요.",
+   "tl": "Dạ, hồi đó em mập hơn nhiều nè.",
+   "rd": "야, 호이 도 엠 멉 헌 니에우 네.",
+   "ko": "네, 그때는 훨씬 더 뚱뚱했어요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -99,15 +113,22 @@
      "hơn",
      "hơn",
      "헌"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
     ]
-   ]
+   ],
+   "emotion": "polite",
+   "emoji": "😊"
   },
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Mập hơn nhiều! Hai người khác nhau luôn.",
-   "rd": "멉 헌 니에우! 하이 응어이 칵 냐우 루온.",
-   "ko": "훨씬요! 완전히 다른 사람이에요.",
+   "tl": "Mập ghê! Như hai người khác nhau luôn.",
+   "rd": "멉 게! 느 하이 응어이 칵 냐우 루온.",
+   "ko": "엄청 뚱뚱했네요! 완전 다른 사람 같아요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -118,14 +139,9 @@
      "멉"
     ],
     [
-     "hơn",
-     "hơn",
-     "헌"
-    ],
-    [
-     "nhiều",
-     "nhiều",
-     "니에우"
+     "Như",
+     "như",
+     "느"
     ],
     [
      "người",
@@ -137,13 +153,14 @@
      "khác",
      "칵"
     ]
-   ]
+   ],
+   "emotion": "amused"
   },
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Dạ tại qua đây em đi bộ nhiều.",
-   "rd": "야 따이 꽈 더이 엠 디 보 니에우.",
+   "tl": "Dạ tại qua đây em đi bộ nhiều quá.",
+   "rd": "야 따이 꽈 더이 엠 디 보 니에우 꽈.",
    "ko": "여기 와서 많이 걸어서요.",
    "note": "",
    "tags": [],
@@ -169,13 +186,14 @@
      "nhiều",
      "니에우"
     ]
-   ]
+   ],
+   "emotion": "cheerful"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Thôi, em cười giống trong hình coi.",
-   "rd": "토이, 엠 끄어이 용 쫑 힌 꼬이.",
+   "tl": "Thôi, em cười giống trong hình coi nha.",
+   "rd": "토이, 엠 끄어이 용 쫑 힌 꼬이 냐.",
    "ko": "자, 사진처럼 웃어 보세요.",
    "note": "",
    "tags": [],
@@ -196,7 +214,9 @@
      "hình",
      "힌"
     ]
-   ]
+   ],
+   "emotion": "teasing",
+   "emoji": "😏"
   },
   {
    "num": 7,
@@ -213,14 +233,15 @@
      "như vầy",
      "느 버이"
     ]
-   ]
+   ],
+   "emotion": "flustered"
   },
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Giống rồi! Cười xấu y chang!",
-   "rd": "용 로이! 끄어이 써우 이 짱!",
-   "ko": "똑같네요! 못생기게 웃는 게 똑같아요!",
+   "tl": "Giống rồi! Cười xấu y chang luôn!",
+   "rd": "용 로이! 끄어이 써우 이 짱 루온!",
+   "ko": "똑같네요! 못생기게 웃는 게 완전 똑같아요!",
    "note": "",
    "tags": [],
    "twist": true,
@@ -245,7 +266,9 @@
      "y chang",
      "이 짱"
     ]
-   ]
+   ],
+   "emotion": "amused"
   }
- ]
+ ],
+ "f_written": true
 }

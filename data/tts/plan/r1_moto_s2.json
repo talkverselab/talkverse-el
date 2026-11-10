@@ -1,35 +1,32 @@
 {
  "ep": "r1_moto_s2",
  "cast": {
-  "B": "khoa"
+  "B": "man_y"
  },
  "turns": {
   "1": [
-   "polite"
+   "cheerful"
   ],
   "2": [
    "polite"
   ],
   "3": [
-   "polite"
+   "cheerful"
   ],
   "4": [
    "polite"
   ],
   "5": [
-   "polite"
+   "amused"
   ],
   "6": [
-   "flustered",
    "surprised"
   ],
   "7": [
-   "amused",
-   "polite"
+   "teasing"
   ],
   "8": [
-   "surprised",
-   "annoyed"
+   "flustered"
   ]
  }
 }

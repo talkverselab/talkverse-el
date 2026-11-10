@@ -1,9 +1,22 @@
-1 A: Dạ chào chị! Em là {name}, mới vô làm nha. / 안녕하세요! 저 {name}, 오늘부터 신입이에요.
-2 B: Chào em. Em bám theo chị nha, đừng lạc. / 안녕. 나 꼭 따라와, 길 잃지 마.
-3 A: Dạ. Ủa, anh trẻ kia là ai vậy chị? / 네. 어, 저 젊은 분은 누구예요?
-4 B: Em tự tới chào đi cho vui nha. / 직접 가서 인사해 봐, 재미로.
-5 A: Ê bạn trẻ! Mới vô hả? Mình chỉ bạn nha! / 야 젊은이! 너도 신입이야? 내가 알려줄게!
-6 B: Trời đất ơi! Đó là sếp em ơi! Em vừa chỉ sếp! / 세상에! 저분 사장님이야! 네가 사장님을 알려주겠다고!
-7 A: Dạ… giờ em nói sao đây chị ơi? / 네… 이제 뭐라고 말해요 선배?
-8 B: Sếp cười kìa. Nhìn em dễ thương quá, mai em làm trợ lý nha. / 사장님 웃고 계셔. 너 너무 귀여워, 내일부터 비서래.
-킥: 사장님을 신입으로 착각하고 투어 시키겠다고 했다가 비서가 되어버림.
+[남자판]
+1 A (polite): Dạ chào chị! Em là {name}, mới vô làm. / 안녕하세요! 저 {name}, 신입이에요.
+2 B (polite): Chào em. Em đi theo chị nha. / 안녕. 나 따라와.
+3 A (curious): Dạ. Ủa, bạn kia là ai vậy chị? / 네. 어, 저분은 누구예요?
+4 B (teasing): Em tự tới chào đi nha. / 직접 가서 인사해 봐.
+5 A (cheerful): Chào bạn! Mới vô làm hả? Mình chỉ bạn nha! / 안녕! 너도 신입이야? 내가 알려 줄게!
+6 B (surprised): Trời đất ơi! Đó là sếp đó em! / 세상에! 저분 사장님이야!
+7 A (flustered): Dạ… giờ em nói sao đây chị? / 네… 이제 뭐라고 말해요?
+8 B (amused): Sếp cười rồi. Sếp nói mai em làm trợ lý. / 사장님이 웃으셨어. 내일부터 비서래.
+
+킥: 사장님을 신입으로 착각하고 인사했다가 비서가 되는 황당한 반전.
+[여자판]
+1 A (polite): Dạ chào chị! Em là {name}, mới vô làm. / 안녕하세요! 저 {name}, 신입이에요.
+2 B (polite): Chào em. Em đi theo chị nha. / 안녕. 나 따라와.
+3 A (curious): Dạ. Ủa, bạn kia là ai vậy chị? / 네. 어, 저분은 누구예요?
+4 B (teasing): Em tự tới chào đi nha. / 직접 가서 인사해 봐.
+5 A (cheerful): Chào bạn! Mới vô làm hả? Mình chỉ bạn nha! / 안녕! 너도 신입이야? 내가 알려 줄게!
+6 B (surprised): Trời đất ơi! Đó là sếp đó em! / 세상에! 저분 사장님이야!
+7 A (flustered): Dạ… giờ em nói sao đây chị? / 네… 이제 뭐라고 말해요?
+8 B (amused): Sếp cười rồi. Sếp nói mai em làm trợ lý. / 사장님이 웃으셨어. 내일부터 비서래.
+
+킥: 사장님을 신입으로 착각하고 인사했다가 비서가 되는 황당한 반전.

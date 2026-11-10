@@ -30,13 +30,13 @@
   "đợi con chút",
   "liền"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_chat_s3_grok_rewrite2.md) 검토 반영. Gemini 3.1 Pro 남부 검수 반영",
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_chat_s3_grok_rewrite2.md) 검토 반영. Gemini 3.1 Pro 남부 검수 반영 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Con ơi, chú tới rồi nè. Con ở đâu vậy?",
-   "rd": "꼰 어이, 쭈 떠이 로이 네. 꼰 어 더우 버이?",
+   "tl": "Con ơi chú tới rồi nè. Con ở đâu vậy?",
+   "rd": "꼰 어이 쭈 떠이 로이 네. 꼰 어 더우 버이?",
    "ko": "학생, 나 도착했어. 어디야?",
    "note": "",
    "tags": [],
@@ -53,13 +53,14 @@
      "더우"
     ]
    ],
-   "emoji": "🙂"
+   "emotion": "polite",
+   "emoji": "🙏"
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Dạ chú ơi, con ở khách sạn, lầu ba nha.",
-   "rd": "야 쭈 어이, 꼰 어 칵 산, 러우 바 냐.",
+   "tl": "Dạ chú ơi con ở khách sạn lầu ba nha.",
+   "rd": "야 쭈 어이 꼰 어 칵 산 러우 바 냐.",
    "ko": "네 아저씨, 호텔 3층이에요.",
    "note": "",
    "tags": [],
@@ -81,13 +82,14 @@
      "러우"
     ]
    ],
+   "emotion": "polite",
    "emoji": "😊"
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Ủa, đây là nhà thuốc mà con!",
-   "rd": "우어, 더이 라 냐 투옥 마 꼰!",
+   "tl": "Ủa đây là nhà thuốc mà con!",
+   "rd": "우어 더이 라 냐 투옥 마 꼰!",
    "ko": "어? 여긴 약국인데!",
    "note": "",
    "tags": [],
@@ -103,13 +105,14 @@
      "nhà thuốc",
      "냐 투옥"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Trời ơi, con ghi lộn địa chỉ rồi chú.",
-   "rd": "쩌이 어이, 꼰 기 롱 디어 찌 로이 쭈.",
+   "tl": "Trời ơi con ghi lộn địa chỉ rồi chú.",
+   "rd": "쩌이 어이 꼰 기 롱 디어 찌 로이 쭈.",
    "ko": "세상에, 주소를 잘못 적었어요 아저씨.",
    "note": "",
    "tags": [],
@@ -125,20 +128,21 @@
      "địa chỉ",
      "디어 찌"
     ]
-   ]
+   ],
+   "emotion": "flustered"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Ừa. Giờ chú để đồ ăn ở đâu con?",
-   "rd": "으어. 여 쭈 데 도 안 어 더우 꼰?",
+   "tl": "Ừa giờ chú để đồ ăn ở đâu con?",
+   "rd": "으어 여 쭈 데 도 안 어 더우 꼰?",
    "ko": "응. 이제 음식 어디 두지?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Giờ",
+     "giờ",
      "giờ",
      "여"
     ],
@@ -162,7 +166,8 @@
      "đâu",
      "더우"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 6,
@@ -194,13 +199,14 @@
      "liền",
      "리엔"
     ]
-   ]
+   ],
+   "emotion": "flustered"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Trễ rồi con! Cô bán thuốc ăn hết rồi, khen ngon ghê!",
-   "rd": "쩨 로이 꼰! 꼬 반 투옥 안 헷 로이, 캔 응온 게!",
+   "tl": "Trễ rồi con! Cô bán thuốc ăn hết, khen ngon ghê!",
+   "rd": "쩨 로이 꼰! 꼬 반 투옥 안 헷, 캔 응온 게!",
    "ko": "늦었어! 약국 아주머니가 다 드시고 맛있다고 칭찬까지 했어!",
    "note": "",
    "tags": [],
@@ -227,13 +233,14 @@
      "안"
     ]
    ],
+   "emotion": "amused",
    "emoji": "😆"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Dạ… vậy cô có bán thuốc đói hông chú?",
-   "rd": "야… 버이 꼬 꼬 반 투옥 도이 홍 쭈?",
+   "tl": "Dạ vậy cô có bán thuốc đói hông chú?",
+   "rd": "야 버이 꼬 꼬 반 투옥 도이 홍 쭈?",
    "ko": "네… 그럼 그분이 배고픔 약도 파시나요?",
    "note": "",
    "tags": [],
@@ -254,8 +261,10 @@
      "đói",
      "도이"
     ]
-   ]
+   ],
+   "emotion": "teasing"
   }
  ],
- "b_gender": "male"
+ "b_gender": "male",
+ "f_written": true
 }

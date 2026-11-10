@@ -45,6 +45,7 @@
      "유 릭"
     ]
    ],
+   "emotion": "cheerful",
    "tl_f": "Chị ơi, mua sim du lịch hông chị?",
    "rd_f": "찌 어이, 무어 씸 유 릭 홍 찌?"
   },
@@ -58,6 +59,7 @@
    "tags": [],
    "twist": false,
    "lemmas": [],
+   "emotion": "polite",
    "tl_f": "Dạ, cho một cái sim nha.",
    "rd_f": "야, 쪼 못 까이 씸 냐.",
    "emoji": "🙏"
@@ -88,6 +90,7 @@
      "탕"
     ]
    ],
+   "emotion": "cheerful",
    "tl_f": "Chị lấy gói một tháng nha chị?",
    "rd_f": "찌 러이 고이 못 탕 냐 찌?"
   },
@@ -100,7 +103,8 @@
    "note": "dạ 연발 — 한국인의 '네' 습관 패러디(의도). được 만 쓰면 거만하게 들릴 수 있어 dạ 와 함께",
    "tags": [],
    "twist": false,
-   "lemmas": []
+   "lemmas": [],
+   "emotion": "polite"
   },
   {
    "num": 5,
@@ -143,6 +147,7 @@
      "힌"
     ]
    ],
+   "emotion": "amused",
    "tl_f": "Thêm cục sạc với gậy chụp hình nha chị?",
    "rd_f": "템 꿉 싹 버이 거이 쭙 힌 냐 찌?"
   },
@@ -167,27 +172,23 @@
      "도"
     ]
    ],
+   "emotion": "surprised",
    "emoji": "😲"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Anh dạ hoài dễ thương ghê! Hết một triệu nha anh.",
-   "rd": "안 야 호아이 예 트엉 게! 헷 못 찌에우 냐 안.",
-   "ko": "계속 '네' 하시는 거 귀엽네요! 전부 100만 동이에요.",
+   "tl": "Anh dạ hoài thiệt! Hết một triệu nha anh.",
+   "rd": "안 야 호아이 티엣! 헷 못 찌에우 냐 안.",
+   "ko": "계속 '네' 하시네요! 전부 100만 동이에요.",
    "note": "카오스+심쿵. hoài = 계속(남부)",
    "tags": [],
    "twist": true,
    "lemmas": [
     [
-     "dạ hoài",
-     "dạ hoài",
-     "야 호아이"
-    ],
-    [
-     "dễ thương",
-     "dễ thương",
-     "예 트엉"
+     "hoài thiệt",
+     "hoài thiệt",
+     "호아이 티엣"
     ],
     [
      "một triệu",
@@ -195,8 +196,9 @@
      "못 찌에우"
     ]
    ],
-   "tl_f": "Chị dạ hoài dễ thương ghê! Hết một triệu nha chị.",
-   "rd_f": "찌 야 호아이 예 트엉 게! 헷 못 찌에우 냐 찌."
+   "emotion": "teasing",
+   "tl_f": "Chị dạ hoài thiệt! Hết một triệu nha chị.",
+   "rd_f": "찌 야 호아이 티엣! 헷 못 찌에우 냐 찌."
   },
   {
    "num": 8,
@@ -224,10 +226,12 @@
      "껀"
     ]
    ],
+   "emotion": "flustered",
    "tl_f": "Một triệu?! Thôi, chỉ cần cái sim thôi!",
    "rd_f": "못 찌에우?! 토이, 찌 껀 까이 씸 토이!"
   }
  ],
- "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_moto_s2_grok_rewrite2.md) 좋은 줄 반영. Gemini 남부 검수 반영(r1_moto_s2_gemini.md: gói·가격 안내 호칭·thôi 완화) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
- "b_gender": "male"
+ "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_moto_s2_grok_rewrite2.md) 좋은 줄 반영. Gemini 남부 검수 반영(r1_moto_s2_gemini.md: gói·가격 안내 호칭·thôi 완화) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
+ "b_gender": "male",
+ "f_written": true
 }

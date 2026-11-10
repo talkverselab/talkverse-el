@@ -27,7 +27,7 @@
   "hơi mệt",
   "nói lớn"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_park_s4_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_park_s4_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "turns": [
   {
    "num": 1,
@@ -50,9 +50,10 @@
      "여"
     ]
    ],
-   "tl_f": "Dạ, anh lại ra đây giờ này nữa hả?",
-   "rd_f": "야, 안 라이 라 더이 여 나이 느어 하?",
-   "emoji": "😜"
+   "emotion": "surprised",
+   "tl_f": "Ủa, anh lại ra đây giờ này nữa hả?",
+   "rd_f": "우어, 안 라이 라 더이 여 나이 느어 하?",
+   "emoji": "😲"
   },
   {
    "num": 2,
@@ -80,6 +81,10 @@
      "야오"
     ]
    ],
+   "emotion": "polite",
+   "tl_f": "Đâu, anh dắt Bông đi dạo thôi mà.",
+   "rd_f": "더우, 안 얏 봉 디 야오 토이 마.",
+   "ko_f": "아니, 봉이 산책시키는 거예요.",
    "lemmas_f": [
     [
      "Đâu",
@@ -102,16 +107,13 @@
      "야오"
     ]
    ],
-   "tl_f": "Đâu, anh dắt Bông đi dạo thôi mà.",
-   "rd_f": "더우, 안 얏 봉 디 야오 토이 마.",
-   "ko_f": "아니, 봉이 산책시키는 거예요.",
-   "emoji": "☺️"
+   "emoji": "😊"
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Hôm qua em cũng ra giờ này luôn.",
-   "rd": "홈 꽈 엠 꿍 라 여 나이 루온.",
+   "tl": "Hôm qua em cũng ra giờ này luôn đó.",
+   "rd": "홈 꽈 엠 꿍 라 여 나이 루온 도.",
    "ko": "어제도 이 시간에 나왔잖아요.",
    "note": "",
    "tags": [],
@@ -128,6 +130,9 @@
      "여"
     ]
    ],
+   "emotion": "surprised",
+   "tl_f": "Dạ hôm qua anh cũng ra giờ này luôn.",
+   "rd_f": "야 홈 꽈 안 꿍 라 여 나이 루온.",
    "lemmas_f": [
     [
      "hôm qua",
@@ -140,8 +145,8 @@
      "여"
     ]
    ],
-   "tl_f": "Dạ hôm qua anh cũng ra giờ này luôn.",
-   "rd_f": "야 홈 꽈 안 꿍 라 여 나이 루온."
+   "emoji": "😮",
+   "emoji_f": ""
   },
   {
    "num": 4,
@@ -174,6 +179,7 @@
      "여"
     ]
    ],
+   "emotion": "gentle",
    "tl_f": "Tại Bông thích giờ này đó em.",
    "rd_f": "따이 봉 틱 여 나이 도 엠."
   },
@@ -198,8 +204,9 @@
      "응우"
     ]
    ],
-   "tl_f": "Dạ mà Bông đang ngủ say kìa anh.",
-   "rd_f": "야 마 봉 당 응우 싸이 끼어 안."
+   "emotion": "amused",
+   "tl_f": "Mà Bông đang ngủ say kìa anh.",
+   "rd_f": "마 봉 당 응우 싸이 끼어 안."
   },
   {
    "num": 6,
@@ -227,6 +234,7 @@
      "멧"
     ]
    ],
+   "emotion": "flustered",
    "tl_f": "À… chắc nó hơi mệt thôi em.",
    "rd_f": "아… 짝 노 허이 멧 토이 엠.",
    "ko_f": "아… 좀 피곤한가 봐요."
@@ -257,8 +265,9 @@
      "갑"
     ]
    ],
-   "tl_f": "Dạ hay là anh ra đây để gặp em?",
-   "rd_f": "야 하이 라 안 라 더이 데 갑 엠?"
+   "emotion": "teasing",
+   "tl_f": "Hay là anh ra đây để gặp em?",
+   "rd_f": "하이 라 안 라 더이 데 갑 엠?"
   },
   {
    "num": 8,
@@ -296,7 +305,8 @@
      "비엣"
     ]
    ],
-   "emoji": "😅"
+   "emotion": "shy",
+   "emoji": "😳"
   }
  ],
  "b_gender": "female",
@@ -305,5 +315,6 @@
   "B": "anh(남자 주인공)"
  },
  "scene_f": "공원. 그가 강아지 산책을 핑계로 매일 같은 시간에 나온다는 걸 학습자가 알게 된다",
- "b_gender_f": "male"
+ "b_gender_f": "male",
+ "f_written": true
 }

@@ -46,13 +46,14 @@
      "떱 테 육"
     ]
    ],
-   "emoji": "🥰"
+   "emotion": "cheerful",
+   "emoji": "😄"
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Dạ, con chưa biết tập sao nữa.",
-   "rd": "야, 꼰 쯔어 비엣 떱 싸오 느어.",
+   "tl": "Dạ, con chưa biết tập sao nữa bà.",
+   "rd": "야, 꼰 쯔어 비엣 떱 싸오 느어 바.",
    "ko": "저 아직 어떻게 하는지 몰라요.",
    "note": "",
    "tags": [],
@@ -73,13 +74,14 @@
      "tập",
      "떱"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 3,
    "speaker": "B",
    "tl": "Dễ lắm! Làm giống bà nè.",
-   "rd": "예 람! 람 영 바 네.",
+   "rd": "예 람! 람 용 바 네.",
    "ko": "쉬워! 할머니처럼 해 봐.",
    "note": "làm giống = 똑같이 하다",
    "tags": [],
@@ -98,9 +100,10 @@
     [
      "giống",
      "giống",
-     "영"
+     "용"
     ]
    ],
+   "emotion": "cheerful",
    "emoji": "😊"
   },
   {
@@ -118,7 +121,8 @@
      "như vầy",
      "느 버이"
     ]
-   ]
+   ],
+   "emotion": "flustered"
   },
   {
    "num": 5,
@@ -151,6 +155,7 @@
      "람"
     ]
    ],
+   "emotion": "excited",
    "emoji": "🤩"
   },
   {
@@ -179,13 +184,14 @@
      "람"
     ]
    ],
+   "emotion": "surprised",
    "emoji": "😲"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Tại con là thầy mới của mấy bà rồi!",
-   "rd": "따이 꼰 라 터이 머이 꾸어 머이 바 로이!",
+   "tl": "Tại con là thầy mới của mấy bà rồi nha!",
+   "rd": "따이 꼰 라 터이 머이 꾸어 머이 바 로이 냐!",
    "ko": "네가 우리 새 선생님이 됐으니까!",
    "note": "thầy = 선생님",
    "tags": [],
@@ -206,7 +212,28 @@
      "mới",
      "머이"
     ]
-   ]
+   ],
+   "emotion": "amused",
+   "tl_f": "Tại con là cô giáo mới của mấy bà rồi nha!",
+   "rd_f": "따이 꼰 라 꼬 야오 머이 꾸어 머이 바 로이 냐!",
+   "lemmas_f": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "cô giáo",
+     "cô giáo",
+     "꼬 야오"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ]
+   ],
+   "emoji": "😆"
   },
   {
    "num": 8,
@@ -223,9 +250,11 @@
      "sớm",
      "썸"
     ]
-   ]
+   ],
+   "emotion": "shy"
   }
  ],
- "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_park_s2_grok_rewrite2.md): 초안과 거의 같아 말끝만 참고. Gemini 남부 검수 반영(data/review/dialogues/r1_park_s2_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
- "b_gender": "female"
+ "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_park_s2_grok_rewrite2.md): 초안과 거의 같아 말끝만 참고. Gemini 남부 검수 반영(data/review/dialogues/r1_park_s2_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
+ "b_gender": "female",
+ "f_written": true
 }

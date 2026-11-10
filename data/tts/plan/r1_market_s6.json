@@ -8,27 +8,24 @@
    "polite"
   ],
   "2": [
-   "cheerful",
-   "polite"
-  ],
-  "3": [
-   "neutral"
-  ],
-  "4": [
-   "surprised",
-   "neutral"
-  ],
-  "5": [
-   "annoyed"
-  ],
-  "6": [
    "cheerful"
   ],
-  "7": [
+  "3": [
+   "polite"
+  ],
+  "4": [
+   "surprised"
+  ],
+  "5": [
    "flustered"
   ],
+  "6": [
+   "amused"
+  ],
+  "7": [
+   "shout"
+  ],
   "8": [
-   "amused",
    "teasing"
   ]
  }

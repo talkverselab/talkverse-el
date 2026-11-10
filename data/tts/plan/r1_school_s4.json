@@ -5,7 +5,7 @@
  },
  "turns": {
   "1": [
-   "stiff"
+   "polite"
   ],
   "2": [
    "flustered"
@@ -14,16 +14,16 @@
    "surprised"
   ],
   "4": [
-   "shy"
+   "polite"
   ],
   "5": [
-   "annoyed"
+   "amused"
   ],
   "6": [
    "flustered"
   ],
   "7": [
-   "tsukkomi"
+   "teasing"
   ],
   "8": [
    "flustered"

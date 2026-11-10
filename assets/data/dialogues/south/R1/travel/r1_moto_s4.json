@@ -23,7 +23,7 @@
  "twist_type": "chaos",
  "flags": [],
  "expressions": [
-  "chứ",
+  "chớ",
   "đâu có",
   "hông",
   "ai",
@@ -50,24 +50,31 @@
      "bến thành",
      "벤 탄"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Đi chứ con! Lên nha, bảy ngàn thôi.",
-   "rd": "디 쯔 꼰! 렌 냐, 바이 응안 토이.",
+   "tl": "Đi chớ con! Lên nha, bảy ngàn thôi.",
+   "rd": "디 쩌 꼰! 렌 냐, 바이 응안 토이.",
    "ko": "가지! 타, 7천 동밖에 안 해.",
    "note": "chứ = 당연하지(강조)",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
+     "chớ",
+     "chớ",
+     "쩌"
+    ],
+    [
      "ngàn",
      "ngàn",
      "응안"
     ]
-   ]
+   ],
+   "emotion": "cheerful"
   },
   {
    "num": 3,
@@ -94,7 +101,8 @@
      "trăm ngàn",
      "짬 응안"
     ]
-   ]
+   ],
+   "emotion": "flustered"
   },
   {
    "num": 4,
@@ -131,7 +139,8 @@
      "đâu",
      "더우"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 5,
@@ -142,7 +151,8 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "lemmas": []
+   "lemmas": [],
+   "emotion": "worried"
   },
   {
    "num": 6,
@@ -169,7 +179,8 @@
      "giùm",
      "윰"
     ]
-   ]
+   ],
+   "emotion": "shout"
   },
   {
    "num": 7,
@@ -206,7 +217,8 @@
      "giùm",
      "윰"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 8,
@@ -248,9 +260,11 @@
      "tiền",
      "띠엔"
     ]
-   ]
+   ],
+   "emotion": "gentle"
   }
  ],
- "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_moto_s4_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 Grok 주간 한도(11/9 초기화)로 Grok 재작성 생략 — 한도 풀리면 1회. Gemini 남부 검수 반영(data/review/dialogues/r1_moto_s4_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
- "b_gender": "male"
+ "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_moto_s4_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 Grok 주간 한도(11/9 초기화)로 Grok 재작성 생략 — 한도 풀리면 1회. Gemini 남부 검수 반영(data/review/dialogues/r1_moto_s4_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
+ "b_gender": "male",
+ "f_written": true
 }

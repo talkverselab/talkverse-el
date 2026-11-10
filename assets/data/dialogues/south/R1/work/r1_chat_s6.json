@@ -31,7 +31,7 @@
   "chút xíu",
   "khoan"
  ],
- "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_chat_s6_grok_rewrite2.md) 검토 반영. Gemini 3.1 Pro 남부 검수 반영",
+ "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_chat_s6_grok_rewrite2.md) 검토 반영. Gemini 3.1 Pro 남부 검수 반영 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "turns": [
   {
    "num": 1,
@@ -49,7 +49,9 @@
      "란"
     ]
    ],
-   "emoji": "☺️"
+   "emotion": "polite",
+   "ko_f": "언니, 내일 시간 있어요?",
+   "emoji": "😊"
   },
   {
    "num": 2,
@@ -72,13 +74,14 @@
      "이"
     ]
    ],
-   "emoji": "😌"
+   "emotion": "surprised",
+   "emoji": "😲"
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Dạ, em muốn mời chị đi ăn tối.",
-   "rd": "야, 엠 무온 머이 찌 디 안 또이.",
+   "tl": "Dạ, em muốn mời chị đi ăn tối nha.",
+   "rd": "야, 엠 무온 머이 찌 디 안 또이 냐.",
    "ko": "저녁 사 드리고 싶어서요.",
    "note": "",
    "tags": [],
@@ -95,17 +98,24 @@
      "머이"
     ],
     [
-     "ăn tối",
-     "ăn tối",
-     "안 또이"
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "tối",
+     "tối",
+     "또이"
     ]
-   ]
+   ],
+   "emotion": "shy",
+   "emoji": "😳"
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Dạ, chị xem rồi mà chưa trả lời em…",
-   "rd": "야, 찌 쎔 로이 마 쯔어 짜 러이 엠…",
+   "tl": "Dạ, chị xem rồi mà chưa trả lời em nè…",
+   "rd": "야, 찌 쎔 로이 마 쯔어 짜 러이 엠 네…",
    "ko": "읽으셨는데 아직 답이 없으시네요…",
    "note": "",
    "tags": [],
@@ -121,7 +131,9 @@
      "trả lời",
      "짜 러이"
     ]
-   ]
+   ],
+   "emotion": "worried",
+   "emoji": "😟"
   },
   {
    "num": 5,
@@ -158,7 +170,8 @@
      "chút xíu",
      "쭛 씨우"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 6,
@@ -185,7 +198,8 @@
      "khác",
      "칵"
     ]
-   ]
+   ],
+   "emotion": "gentle"
   },
   {
    "num": 7,
@@ -213,6 +227,7 @@
      "쏘아"
     ]
    ],
+   "emotion": "flustered",
    "emoji": "😳"
   },
   {
@@ -231,8 +246,10 @@
      "르어 도"
     ]
    ],
-   "emoji": "☺️"
+   "emotion": "cheerful",
+   "emoji": "😄"
   }
  ],
- "b_gender": "female"
+ "b_gender": "female",
+ "f_written": true
 }

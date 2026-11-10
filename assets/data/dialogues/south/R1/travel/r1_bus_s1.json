@@ -27,14 +27,14 @@
   "chỉ đường",
   "cãi lộn"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_bus_s1_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_bus_s1_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Dạ chị ơi, xe này đi Bến Thành hông?",
-   "rd": "야 찌 어이, 쎄 나이 디 벤 탄 홍?",
+   "tl": "Dạ chị ơi xe này đi Bến Thành hông?",
+   "rd": "야 찌 어이 쎄 나이 디 벤 탄 홍?",
    "ko": "벤탄 시장 가는 버스예요?",
    "note": "",
    "tags": [],
@@ -46,6 +46,7 @@
      "벤 탄"
     ]
    ],
+   "emotion": "polite",
    "emoji": "😊"
   },
   {
@@ -78,13 +79,14 @@
      "liền",
      "리엔"
     ]
-   ]
+   ],
+   "emotion": "cheerful"
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Dạ, em gửi tiền chị nha.",
-   "rd": "야, 엠 그이 띠엔 찌 냐.",
+   "tl": "Dạ em gửi tiền chị nha.",
+   "rd": "야 엠 그이 띠엔 찌 냐.",
    "ko": "네, 차비 드릴게요.",
    "note": "",
    "tags": [],
@@ -101,6 +103,7 @@
      "띠엔"
     ]
    ],
+   "emotion": "polite",
    "emoji": "🙏"
   },
   {
@@ -124,7 +127,8 @@
      "더우"
     ]
    ],
-   "emoji": "🙂"
+   "emotion": "polite",
+   "emoji": "😊"
   },
   {
    "num": 5,
@@ -152,13 +156,14 @@
      "께우"
     ]
    ],
-   "emoji": "☺️"
+   "emotion": "flustered",
+   "emoji": "😳"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Mọi người ơi! Ai biết Bến Thành chỉ em này với!",
-   "rd": "모이 응어이 어이! 아이 비엣 벤 탄 찌 엠 나이 버이!",
+   "tl": "Mọi người ơi! Ai biết Bến Thành chỉ giùm em này với!",
+   "rd": "모이 응어이 어이! 아이 비엣 벤 탄 찌 윰 엠 나이 버이!",
    "ko": "여러분! 벤탄 아는 분, 이 친구 좀 알려 줘요!",
    "note": "",
    "tags": [],
@@ -188,14 +193,20 @@
      "chỉ",
      "chỉ",
      "찌"
+    ],
+    [
+     "giùm",
+     "giùm",
+     "윰"
     ]
-   ]
+   ],
+   "emotion": "shout"
   },
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Ủa, sao mọi người cãi lộn chỉ đường vậy chị?",
-   "rd": "우어, 싸오 모이 응어이 까이 롱 찌 드엉 버이 찌?",
+   "tl": "Ủa sao mọi người cãi lộn chỉ đường vậy chị?",
+   "rd": "우어 싸오 모이 응어이 까이 롱 찌 드엉 버이 찌?",
    "ko": "어, 왜 다들 싸우면서 길을 알려 줘요?",
    "note": "",
    "tags": [],
@@ -226,13 +237,14 @@
      "đường",
      "드엉"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Năm người chỉ năm đường, em đi đường nào cũng được!",
-   "rd": "남 응어이 찌 남 드엉, 엠 디 드엉 나오 꿍 득!",
+   "tl": "Năm người chỉ năm đường, em đi đường nào cũng được nè!",
+   "rd": "남 응어이 찌 남 드엉, 엠 디 드엉 나오 꿍 득 네!",
    "ko": "다섯 명이 다섯 길을 알려 주네, 아무 길이나 가!",
    "note": "",
    "tags": [],
@@ -263,7 +275,10 @@
      "nào",
      "나오"
     ]
-   ]
+   ],
+   "emotion": "amused",
+   "emoji": "😆"
   }
- ]
+ ],
+ "f_written": true
 }

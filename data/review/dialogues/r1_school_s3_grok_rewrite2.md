@@ -1,9 +1,20 @@
-1 A: Bạn ơi, chúng mình với tụi mình khác gì vậy? / 친구야, '쭝민'이랑 '뚜이민' 뭐가 다른 거야?
-2 B: Giống nhau nha. Bắc hay nói chúng mình. / 똑같아. 북부는 쭝민을 많이 써.
-3 A: Vậy Sài Gòn thì sao hả? / 그럼 사이공은 어떻게 해?
-4 B: Tụi mình nói tụi mình, thân hơn ghê. / 우리는 뚜이민이라고 해, 훨씬 친근해.
-5 A: Mình thử nè: Tụi mình đi ăn đi! / 한번 해 볼게: 우리 밥 먹으러 가자!
-6 B: Ủa bạn rủ mình đi ăn hả? Tim đập ghê nè! / 어, 너 나랑 밥 먹자고? 심장이 두근거리네!
-7 A: Ờ... mình tập thôi mà! / 어... 그냥 연습한 건데!
-8 B: Trễ rồi, mình đồng ý rồi đó! / 늦었어, 나 이미 좋다고 했어!
-킥: 말 연습이 진짜 데이트 신청이 돼 버려서 심쿵까지
+[남자판]
+1 A (polite): Bạn ơi, "chúng mình" với "tụi mình" khác sao? / 저기, '쭝민'이랑 '뚜이민'은 뭐가 달라요?
+2 B (cheerful): Giống nhau đó. Người Bắc hay nói "chúng mình". / 같은 뜻이에요. 북부 사람들은 '쭝민'을 자주 써요.
+3 A (curious): Còn người Sài Gòn thì sao? / 그럼 사이공 사람들은요?
+4 B (teasing): Trong này nói "tụi mình", nghe thân hơn nhiều. / 여기선 '뚜이민'이라고 해요, 훨씬 친근하게 들려요.
+5 A (polite): Vậy mình nói thử nha: "Tụi mình đi ăn đi!" / 그럼 해 볼게요: '우리 밥 먹으러 가자!'
+6 B (excited): Ủa… bạn rủ mình đi ăn hả? Tim mình đập thình thịch nè! / 어… 저한테 밥 먹자고 한 거예요? 심장이 콩닥콩닥해요!
+7 A (flustered): Ủa, mình chỉ tập nói thôi mà! / 어… 그냥 말 연습한 건데요!
+8 B (cheerful): Trễ rồi. Mình chốt rồi đó! / 늦었어요. 전 벌써 콜이에요!
+킥: 연습 문장이 밥 먹자는 제안이 된 심쿵 순간
+[여자판]
+1 A (polite): Bạn ơi, "chúng mình" với "tụi mình" khác sao? / 저기, '쭝민'이랑 '뚜이민'은 뭐가 달라요?
+2 B (cheerful): Giống nhau đó. Người Bắc hay nói "chúng mình". / 같은 뜻이에요. 북부 사람들은 '쭝민'을 자주 써요.
+3 A (curious): Còn người Sài Gòn thì sao? / 그럼 사이공 사람들은요?
+4 B (teasing): Trong này nói "tụi mình", nghe thân hơn nhiều. / 여기선 '뚜이민'이라고 해요, 훨씬 친근하게 들려요.
+5 A (polite): Vậy mình nói thử nha: "Tụi mình đi ăn đi!" / 그럼 해 볼게요: '우리 밥 먹으러 가자!'
+6 B (excited): Ủa… bạn rủ mình đi ăn hả? Tim mình đập thình thịch nè! / 어… 저한테 밥 먹자고 한 거예요? 심장이 콩닥콩닥해요!
+7 A (flustered): Ủa, mình chỉ tập nói thôi mà! / 어… 그냥 말 연습한 건데요!
+8 B (cheerful): Trễ rồi. Mình chốt rồi đó! / 늦었어요. 전 벌써 콜이에요!
+킥: 연습 문장이 밥 먹자는 제안이 된 심쿵 순간

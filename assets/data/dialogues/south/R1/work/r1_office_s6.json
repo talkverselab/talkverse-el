@@ -27,7 +27,7 @@
   "trăm phần trăm",
   "nước lọc"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_office_s6_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_office_s6_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
@@ -56,7 +56,8 @@
      "녀우"
     ]
    ],
-   "emoji": "😊"
+   "emotion": "polite",
+   "emoji": "🙏"
   },
   {
    "num": 2,
@@ -78,7 +79,8 @@
      "yếu",
      "이에우"
     ]
-   ]
+   ],
+   "emotion": "worried"
   },
   {
    "num": 3,
@@ -111,7 +113,8 @@
      "니에우"
     ]
    ],
-   "emoji": "🥰"
+   "emotion": "cheerful",
+   "emoji": "😄"
   },
   {
    "num": 4,
@@ -144,6 +147,7 @@
      "우옹"
     ]
    ],
+   "emotion": "surprised",
    "emoji": "😮"
   },
   {
@@ -176,7 +180,8 @@
      "phần trăm",
      "펀 짬"
     ]
-   ]
+   ],
+   "emotion": "teasing"
   },
   {
    "num": 6,
@@ -203,7 +208,8 @@
      "gì",
      "이"
     ]
-   ]
+   ],
+   "emotion": "flustered"
   },
   {
    "num": 7,
@@ -246,6 +252,7 @@
      "띤"
     ]
    ],
+   "emotion": "surprised",
    "emoji": "😲"
   },
   {
@@ -278,7 +285,9 @@
      "nãy giờ",
      "나이 여"
     ]
-   ]
+   ],
+   "emotion": "shy"
   }
- ]
+ ],
+ "f_written": true
 }

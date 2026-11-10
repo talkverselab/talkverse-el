@@ -27,14 +27,14 @@
   "chỉ bài",
   "thi lại"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_school_s5_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_school_s5_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Bà ơi, câu ba ghi \"sẽ\" hay \"và\" vậy?",
-   "rd": "바 어이, 꺼우 바 기 \"쌔\" 하이 \"바\" 버이?",
+   "tl": "Ông ơi, câu ba ghi \"sẽ\" hay \"và\" vậy?",
+   "rd": "옹 어이, 꺼우 바 기 \"쌔\" 하이 \"바\" 버이?",
    "ko": "3번에 sẽ 써, và 써?",
    "note": "",
    "tags": [],
@@ -46,7 +46,10 @@
      "꺼우"
     ]
    ],
-   "emoji": "🙂"
+   "emotion": "polite",
+   "tl_f": "Bà ơi, câu ba ghi \"sẽ\" hay \"và\" vậy?",
+   "rd_f": "바 어이, 꺼우 바 기 \"쌔\" 하이 \"바\" 버이?",
+   "emoji": "🙏"
   },
   {
    "num": 2,
@@ -74,6 +77,7 @@
      "릉"
     ]
    ],
+   "emotion": "worried",
    "tl_f": "Suỵt! Cô đang đứng sau lưng bà kìa.",
    "rd_f": "쑤잇! 꼬 당 등 싸우 릉 바 끼어."
   },
@@ -102,7 +106,8 @@
      "gì",
      "이"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 4,
@@ -134,7 +139,8 @@
      "thấy",
      "터이"
     ]
-   ]
+   ],
+   "emotion": "worried"
   },
   {
    "num": 5,
@@ -156,7 +162,8 @@
      "khỏe",
      "코에"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 6,
@@ -184,6 +191,7 @@
      "바이"
     ]
    ],
+   "emotion": "amused",
    "tl_f": "Cô nói bà ghi \"sẽ\" rồi nộp bài đi.",
    "rd_f": "꼬 노이 바 기 \"쌔\" 로이 놉 바이 디."
   },
@@ -213,7 +221,8 @@
      "바이"
     ]
    ],
-   "emoji": "🤩"
+   "emotion": "surprised",
+   "emoji": "😮"
   },
   {
    "num": 8,
@@ -236,9 +245,11 @@
      "뚜언"
     ]
    ],
+   "emotion": "teasing",
    "tl_f": "Hông! Cô nói tuần sau bà thi lại nha.",
    "rd_f": "홍! 꼬 노이 뚜언 싸우 바 티 라이 냐.",
    "emoji": "😜"
   }
- ]
+ ],
+ "f_written": true
 }

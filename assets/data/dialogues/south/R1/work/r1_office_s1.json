@@ -65,7 +65,9 @@
      "đâu",
      "더우"
     ]
-   ]
+   ],
+   "emotion": "polite",
+   "ko_f": "언니, 옥상 카페가 어디예요?"
   },
   {
    "num": 2,
@@ -93,6 +95,7 @@
      "당"
     ]
    ],
+   "emotion": "polite",
    "emoji": "🙏"
   },
   {
@@ -115,7 +118,8 @@
      "lầu",
      "러우"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 4,
@@ -143,6 +147,7 @@
      "꽁 띠"
     ]
    ],
+   "emotion": "surprised",
    "emoji": "😲"
   },
   {
@@ -170,7 +175,8 @@
      "lầu",
      "러우"
     ]
-   ]
+   ],
+   "emotion": "flustered"
   },
   {
    "num": 6,
@@ -202,7 +208,8 @@
      "mốt",
      "못"
     ]
-   ]
+   ],
+   "emotion": "flustered"
   },
   {
    "num": 7,
@@ -234,7 +241,8 @@
      "họp",
      "헙"
     ]
-   ]
+   ],
+   "emotion": "amused"
   },
   {
    "num": 8,
@@ -257,9 +265,11 @@
      "까 페"
     ]
    ],
+   "emotion": "cheerful",
    "emoji": "😊"
   }
  ],
- "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_office_s1_grok_rewrite2.md) 좋은 줄 반영. Gemini 남부 검수 반영(r1_office_s1_gemini.md: 공손 표지·đằng đó·tưởng·한국어 존댓말 통일) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
- "b_gender": "female"
+ "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_office_s1_grok_rewrite2.md) 좋은 줄 반영. Gemini 남부 검수 반영(r1_office_s1_gemini.md: 공손 표지·đằng đó·tưởng·한국어 존댓말 통일) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
+ "b_gender": "female",
+ "f_written": true
 }

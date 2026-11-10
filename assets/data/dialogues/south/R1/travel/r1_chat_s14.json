@@ -27,24 +27,19 @@
   "lộn nhà",
   "nuôi chó"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_chat_s14_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_chat_s14_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Em ơi, anh tới nhà rồi mà cửa khóa.",
-   "rd": "엠 어이, 안 떠이 냐 로이 마 끄어 코아.",
+   "tl": "Em ơi anh tới rồi mà cửa khóa nè.",
+   "rd": "엠 어이 안 떠이 로이 마 끄어 코아 네.",
    "ko": "집에 왔는데 문이 잠겼어요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
-    [
-     "nhà",
-     "nhà",
-     "냐"
-    ],
     [
      "cửa",
      "cửa",
@@ -56,8 +51,10 @@
      "코아"
     ]
    ],
-   "tl_f": "Em ơi, chị tới nhà rồi mà cửa khóa.",
-   "rd_f": "엠 어이, 찌 떠이 냐 로이 마 끄어 코아."
+   "emotion": "worried",
+   "tl_f": "Em ơi chị tới rồi mà cửa khóa nè.",
+   "rd_f": "엠 어이 찌 떠이 로이 마 끄어 코아 네.",
+   "emoji": "😟"
   },
   {
    "num": 2,
@@ -75,6 +72,7 @@
      "밤"
     ]
    ],
+   "emotion": "polite",
    "tl_f": "Dạ chị bấm một hai ba bốn nha.",
    "rd_f": "야 찌 밤 못 하이 바 본 냐.",
    "emoji": "🙏"
@@ -82,9 +80,9 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Bấm hông được. Mà chó sủa quá trời.",
-   "rd": "밤 홍 득. 마 쪼 쑤어 꽈 쩌이.",
-   "ko": "안 열려요. 근데 개가 엄청 짖어요.",
+   "tl": "Bấm hông được. Chó sủa quá trời vậy.",
+   "rd": "밤 홍 득. 쪼 쑤어 꽈 쩌이 버이.",
+   "ko": "안 열려요. 개가 엄청 짖어요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -95,7 +93,7 @@
      "밤"
     ],
     [
-     "chó",
+     "Chó",
      "chó",
      "쪼"
     ],
@@ -104,13 +102,15 @@
      "sủa",
      "쑤어"
     ]
-   ]
+   ],
+   "emotion": "flustered",
+   "emoji": "😅"
   },
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Ủa, nhà em đâu có nuôi chó.",
-   "rd": "우어, 냐 엠 더우 꼬 누오이 쪼.",
+   "tl": "Ủa nhà em đâu có nuôi chó.",
+   "rd": "우어 냐 엠 더우 꼬 누오이 쪼.",
    "ko": "어, 저희 집엔 개가 없는데요.",
    "note": "",
    "tags": [],
@@ -136,7 +136,8 @@
      "chó",
      "쪼"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 5,
@@ -159,14 +160,15 @@
      "년"
     ]
    ],
+   "emotion": "surprised",
    "tl_f": "Có chú nào đi ra nhìn chị kìa.",
    "rd_f": "꼬 쭈 나오 디 라 년 찌 끼어."
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Anh đang đứng số mấy? Nhà em số mười bảy.",
-   "rd": "안 당 등 쏘 머이? 냐 엠 쏘 므어이 바이.",
+   "tl": "Anh đứng số mấy vậy? Nhà em số mười bảy.",
+   "rd": "안 등 쏘 머이 버이? 냐 엠 쏘 므어이 바이.",
    "ko": "몇 번지에 계세요? 저희는 17번지예요.",
    "note": "",
    "tags": [],
@@ -193,14 +195,15 @@
      "쏘"
     ]
    ],
-   "tl_f": "Chị đang đứng số mấy? Nhà em số mười bảy.",
-   "rd_f": "찌 당 등 쏘 머이? 냐 엠 쏘 므어이 바이."
+   "emotion": "polite",
+   "tl_f": "Chị đứng số mấy vậy? Nhà em số mười bảy.",
+   "rd_f": "찌 등 쏘 머이 버이? 냐 엠 쏘 므어이 바이."
   },
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Số mười một. Trời ơi, anh bấm lộn nhà rồi!",
-   "rd": "쏘 므어이 못. 쩌이 어이, 안 밤 롱 냐 로이!",
+   "tl": "Số mười một. Trời ơi anh bấm lộn nhà rồi!",
+   "rd": "쏘 므어이 못. 쩌이 어이 안 밤 롱 냐 로이!",
    "ko": "11번지요. 세상에, 다른 집을 눌렀어요!",
    "note": "",
    "tags": [],
@@ -227,6 +230,9 @@
      "냐"
     ]
    ],
+   "emotion": "flustered",
+   "tl_f": "Số mười một. Trời ơi chị bấm lộn nhà rồi!",
+   "rd_f": "쏘 므어이 못. 쩌이 어이 찌 밤 롱 냐 로이!",
    "lemmas_f": [
     [
      "Số",
@@ -243,16 +249,14 @@
      "nhà",
      "냐"
     ]
-   ],
-   "tl_f": "Số mười một. Trời ơi, chị bấm lộn nhà rồi!",
-   "rd_f": "쏘 므어이 못. 쩌이 어이, 찌 밤 롱 냐 로이!"
+   ]
   },
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Dạ… nhà đó nhà ba em, ba đang gọi em nè!",
-   "rd": "야… 냐 도 냐 바 엠, 바 당 고이 엠 네!",
-   "ko": "네… 거기 우리 아빠 집이에요, 아빠한테 전화 오네요!",
+   "tl": "Dạ nhà đó nhà ba em, ba đang gọi em nè!",
+   "rd": "야 냐 도 냐 바 엠, 바 당 고이 엠 네!",
+   "ko": "네, 거기 우리 아빠 집이에요, 아빠한테 전화 오네요!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -273,7 +277,9 @@
      "고이"
     ]
    ],
-   "emoji": "😳"
+   "emotion": "amused",
+   "emoji": "😆"
   }
- ]
+ ],
+ "f_written": true
 }

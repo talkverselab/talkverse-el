@@ -8,14 +8,12 @@
    "polite"
   ],
   "2": [
-   "cheerful",
    "cheerful"
   ],
   "3": [
    "polite"
   ],
   "4": [
-   "neutral",
    "gentle"
   ],
   "5": [
@@ -25,12 +23,10 @@
    "amused"
   ],
   "7": [
-   "surprised",
-   "annoyed"
+   "flustered"
   ],
   "8": [
-   "tsukkomi",
-   "cheerful"
+   "teasing"
   ]
  }
 }

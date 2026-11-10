@@ -27,14 +27,14 @@
   "nắm tay",
   "sợ"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_moto_s6_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_moto_s6_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Trời ơi, xe đông quá! Con đi sao đây bà?",
-   "rd": "쩌이 어이, 쎄 동 꽈! 꼰 디 싸오 더이 바?",
-   "ko": "아이고, 차가 너무 많아요! 어떻게 건너요 할머니?",
+   "tl": "Trời ơi, xe đông dữ vậy bà! Con đi sao đây?",
+   "rd": "쩌이 어이, 쎄 동 여 버이 바! 꼰 디 싸오 더이?",
+   "ko": "아이고, 차가 엄청 많아요 할머니! 저 어떻게 건너요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -45,18 +45,24 @@
      "동"
     ],
     [
+     "dữ",
+     "dữ",
+     "여"
+    ],
+    [
      "đây",
      "đây",
      "더이"
     ]
-   ]
+   ],
+   "emotion": "worried"
   },
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Đừng chạy nha con. Đi từ từ thôi.",
-   "rd": "등 짜이 냐 꼰. 디 뜨 뜨 토이.",
-   "ko": "뛰지 마. 천천히 걸어.",
+   "tl": "Đừng có chạy nha con. Đi từ từ thôi.",
+   "rd": "등 꼬 짜이 냐 꼰. 디 뜨 뜨 토이.",
+   "ko": "뛰지 말거라. 천천히 가.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -76,23 +82,19 @@
      "từ từ",
      "뜨 뜨"
     ]
-   ]
+   ],
+   "emotion": "gentle"
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Dạ… nhưng xe đâu chịu dừng!",
-   "rd": "야… 니응 쎄 더우 찌우 융!",
-   "ko": "네… 근데 차가 안 서요!",
+   "tl": "Dạ… xe đâu chịu dừng gì hết bà!",
+   "rd": "야… 쎄 더우 찌우 융 이 헷 바!",
+   "ko": "네… 차가 하나도 안 서요 할머니!",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
-    [
-     "nhưng",
-     "nhưng",
-     "니응"
-    ],
     [
      "đâu",
      "đâu",
@@ -107,14 +109,20 @@
      "dừng",
      "dừng",
      "융"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
     ]
-   ]
+   ],
+   "emotion": "worried"
   },
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Nắm tay bà nè. Qua đi con.",
-   "rd": "남 따이 바 네. 꽈 디 꼰.",
+   "tl": "Nắm tay bà nè con. Qua đi.",
+   "rd": "남 따이 바 네 꼰. 꽈 디.",
    "ko": "할머니 손 잡아. 건너자.",
    "note": "",
    "tags": [],
@@ -125,14 +133,15 @@
      "nắm",
      "남"
     ]
-   ]
+   ],
+   "emotion": "cheerful"
   },
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Ủa, sao xe tránh mình hết vậy bà?",
-   "rd": "우어, 싸오 쎄 짠 민 헷 버이 바?",
-   "ko": "어, 왜 차들이 다 비켜 가요 할머니?",
+   "tl": "Ủa, sao xe tránh hết mình vậy bà?",
+   "rd": "우어, 싸오 쎄 짠 헷 민 버이 바?",
+   "ko": "어, 왜 차들이 다 우리 비켜 가요 할머니?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -142,14 +151,15 @@
      "tránh",
      "짠"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Tại ai cũng sợ bà mà! Bà la lớn lắm.",
-   "rd": "따이 아이 꿍 써 바 마! 바 라 런 람.",
-   "ko": "다들 할머니를 무서워하거든! 할머니 목소리가 엄청 커.",
+   "tl": "Tại tụi nó sợ bà hết mà! Bà la lớn lắm nha.",
+   "rd": "따이 뚜이 노 써 바 헷 마! 바 라 런 람 냐.",
+   "ko": "걔네들이 다 할머니 무서워서지! 할머니 목소리가 엄청 커.",
    "note": "",
    "tags": [],
    "twist": true,
@@ -169,14 +179,16 @@
      "lớn",
      "런"
     ]
-   ]
+   ],
+   "emotion": "amused",
+   "emoji": "😆"
   },
   {
    "num": 7,
    "speaker": "A",
    "tl": "Dạ, mai con qua đường với bà nữa nha.",
    "rd": "야, 마이 꼰 꽈 드엉 버이 바 느어 냐.",
-   "ko": "내일도 할머니랑 같이 건널래요.",
+   "ko": "네, 내일도 할머니랑 같이 건널래요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -187,7 +199,8 @@
      "드엉"
     ]
    ],
-   "emoji": "🥰"
+   "emotion": "cheerful",
+   "emoji": "😄"
   },
   {
    "num": 8,
@@ -214,8 +227,10 @@
      "lần",
      "런"
     ]
-   ]
+   ],
+   "emotion": "teasing"
   }
  ],
- "b_gender": "female"
+ "b_gender": "female",
+ "f_written": true
 }

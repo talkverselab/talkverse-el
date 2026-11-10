@@ -28,7 +28,7 @@
   "nón bảo hiểm",
   "chạy chậm"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_moto_s8_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_moto_s8_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
@@ -47,6 +47,7 @@
      "쩌"
     ]
    ],
+   "emotion": "cheerful",
    "tl_f": "Em lên xe đi, anh chở nha.",
    "rd_f": "엠 렌 쎄 디, 안 쩌 냐.",
    "ko_f": "타, 내가 태워 줄게.",
@@ -55,8 +56,8 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Em chở anh hả? Anh nặng lắm đó.",
-   "rd": "엠 쩌 안 하? 안 낭 람 도.",
+   "tl": "Em chở anh hả? Anh nặng lắm đó em.",
+   "rd": "엠 쩌 안 하? 안 낭 람 도 엠.",
    "ko": "나를요? 나 무거운데요.",
    "note": "",
    "tags": [],
@@ -73,15 +74,15 @@
      "낭"
     ]
    ],
-   "tl_f": "Anh chở em hả? Em nặng lắm đó.",
-   "rd_f": "안 쩌 엠 하? 엠 낭 람 도.",
-   "emoji": "😅"
+   "emotion": "worried",
+   "tl_f": "Anh chở em hả? Em nặng lắm đó anh.",
+   "rd_f": "안 쩌 엠 하? 엠 낭 람 도 안."
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Em chở bao gạo hoài mà. Ôm eo em đi.",
-   "rd": "엠 쩌 바오 가오 호아이 마. 옴 애오 엠 디.",
+   "tl": "Em chở bao gạo hoài mà. Ôm eo em đi anh.",
+   "rd": "엠 쩌 바오 가오 호아이 마. 옴 애오 엠 디 안.",
    "ko": "쌀자루도 맨날 실어요. 허리 잡아요.",
    "note": "",
    "tags": [],
@@ -108,27 +109,23 @@
      "옴"
     ]
    ],
-   "tl_f": "Anh chở bao gạo hoài mà. Ôm eo anh đi.",
-   "rd_f": "안 쩌 바오 가오 호아이 마. 옴 애오 안 디.",
+   "emotion": "teasing",
+   "tl_f": "Anh chở bao gạo hoài mà. Ôm eo anh đi em.",
+   "rd_f": "안 쩌 바오 가오 호아이 마. 옴 애오 안 디 엠.",
    "ko_f": "쌀자루도 맨날 실어. 허리 잡아."
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Ôm… ôm chỗ nào vậy em?",
-   "rd": "옴… 옴 쪼 나오 버이 엠?",
-   "ko": "어… 어디를 잡아요?",
+   "tl": "Ôm chỗ nào vậy em? Anh hông biết.",
+   "rd": "옴 쪼 나오 버이 엠? 안 홍 비엣.",
+   "ko": "어디를 잡아요? 모르겠어요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
      "Ôm",
-     "ôm",
-     "옴"
-    ],
-    [
-     "ôm",
      "ôm",
      "옴"
     ],
@@ -141,16 +138,22 @@
      "nào",
      "nào",
      "나오"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
     ]
    ],
-   "tl_f": "Ôm… ôm chỗ nào vậy anh?",
-   "rd_f": "옴… 옴 쪼 나오 버이 안?"
+   "emotion": "flustered",
+   "tl_f": "Ôm chỗ nào vậy anh? Em hông biết.",
+   "rd_f": "옴 쪼 나오 버이 안? 엠 홍 비엣."
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Trời ơi, eo nè! Ôm chặt, té bây giờ!",
-   "rd": "쩌이 어이, 애오 네! 옴 짯, 떼 버이 여!",
+   "tl": "Trời ơi, eo nè! Ôm chặt nha, té bây giờ!",
+   "rd": "쩌이 어이, 애오 네! 옴 짯 냐, 떼 버이 여!",
    "ko": "세상에, 허리요! 꽉 잡아요, 떨어져요!",
    "note": "",
    "tags": [],
@@ -177,14 +180,15 @@
      "버이 여"
     ]
    ],
+   "emotion": "amused",
    "ko_f": "세상에, 허리! 꽉 잡아, 그러다 떨어져!"
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Ừ… ôm rồi. Anh đỏ mặt ghê.",
-   "rd": "으… 옴 로이. 안 도 맛 게.",
-   "ko": "네… 잡았어요. 얼굴이 빨개져요.",
+   "tl": "Ừ ôm rồi nha. Anh đỏ mặt ghê.",
+   "rd": "으 옴 로이 냐. 안 도 맛 게.",
+   "ko": "잡았어요. 얼굴이 빨개져요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -205,9 +209,11 @@
      "맛"
     ]
    ],
-   "tl_f": "Dạ… ôm rồi. Em đỏ mặt ghê.",
-   "rd_f": "야… 옴 로이. 엠 도 맛 게.",
-   "emoji": "😅"
+   "emotion": "shy",
+   "tl_f": "Dạ ôm rồi nha. Em đỏ mặt ghê.",
+   "rd_f": "야 옴 로이 냐. 엠 도 맛 게.",
+   "ko_f": "네 잡았어요. 얼굴이 빨개져요.",
+   "emoji": "😳"
   },
   {
    "num": 7,
@@ -230,6 +236,7 @@
      "쩟"
     ]
    ],
+   "emotion": "teasing",
    "tl_f": "Ủa, nón bảo hiểm chật hả em?",
    "rd_f": "우어, 논 바오 히엠 쩟 하 엠?",
    "ko_f": "어, 헬멧이 꽉 껴?"
@@ -239,7 +246,7 @@
    "speaker": "A",
    "tl": "Hông, tại em đó. Chạy chậm chút nha.",
    "rd": "홍, 따이 엠 도. 짜이 쩜 쭛 냐.",
-   "ko": "아니요, 너 때문이에요. 천천히 가요.",
+   "ko": "아니요, 그쪽 때문이에요. 천천히 가요.",
    "note": "",
    "tags": [],
    "twist": true,
@@ -265,10 +272,11 @@
      "쭛"
     ]
    ],
+   "emotion": "shy",
    "tl_f": "Hông, tại anh đó. Chạy chậm chút nha.",
    "rd_f": "홍, 따이 안 도. 짜이 쩜 쭛 냐.",
    "ko_f": "아니요, 오빠 때문이에요. 천천히 가요.",
-   "emoji": "😌"
+   "emoji": "😳"
   }
  ],
  "speakers_f": {
@@ -276,5 +284,6 @@
   "B": "anh(남자 주인공)"
  },
  "scene_f": "오토바이. 그가 학습자를 태우는데 어디를 잡아야 할지 몰라 허둥대다 심장이 뛴다",
- "b_gender_f": "male"
+ "b_gender_f": "male",
+ "f_written": true
 }

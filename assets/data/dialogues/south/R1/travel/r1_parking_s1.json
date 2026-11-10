@@ -27,14 +27,14 @@
   "chìa khóa",
   "nguyên bãi"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_parking_s1_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_parking_s1_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "male",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Vé xe đâu con? Đưa chú coi.",
-   "rd": "배 쎄 더우 꼰? 드어 쭈 꼬이.",
+   "tl": "Vé xe đâu con? Đưa chú coi nha.",
+   "rd": "배 쎄 더우 꼰? 드어 쭈 꼬이 냐.",
    "ko": "주차표 어디 있어? 보여 줘.",
    "note": "",
    "tags": [],
@@ -55,14 +55,16 @@
      "đưa",
      "드어"
     ]
-   ]
+   ],
+   "emotion": "polite",
+   "emoji": "🙏"
   },
   {
    "num": 2,
    "speaker": "A",
    "tl": "Dạ… con làm mất vé rồi chú.",
    "rd": "야… 꼰 람 멋 배 로이 쭈.",
-   "ko": "네… 표를 잃어버렸어요.",
+   "ko": "네… 표를 잃어버렸어요 아저씨.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -82,13 +84,14 @@
      "vé",
      "배"
     ]
-   ]
+   ],
+   "emotion": "flustered"
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Mất vé hả? Xe con xe gì, màu gì?",
-   "rd": "멋 배 하? 쎄 꼰 쎄 이, 마우 이?",
+   "tl": "Mất vé hả? Xe con xe gì, màu gì vậy?",
+   "rd": "멋 배 하? 쎄 꼰 쎄 이, 마우 이 버이?",
    "ko": "표를 잃어버렸어? 무슨 오토바이야, 무슨 색이야?",
    "note": "",
    "tags": [],
@@ -119,7 +122,9 @@
      "gì",
      "이"
     ]
-   ]
+   ],
+   "emotion": "annoyed",
+   "emoji": "😒"
   },
   {
    "num": 4,
@@ -146,7 +151,8 @@
      "thuê",
      "투에"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 5,
@@ -183,7 +189,8 @@
      "đen",
      "댄"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 6,
@@ -221,7 +228,8 @@
      "트"
     ]
    ],
-   "emoji": "🙂"
+   "emotion": "cheerful",
+   "emoji": "😊"
   },
   {
    "num": 7,
@@ -254,6 +262,7 @@
      "띳"
     ]
    ],
+   "emotion": "surprised",
    "emoji": "😮"
   },
   {
@@ -286,7 +295,9 @@
      "chìa",
      "찌어"
     ]
-   ]
+   ],
+   "emotion": "amused"
   }
- ]
+ ],
+ "f_written": true
 }

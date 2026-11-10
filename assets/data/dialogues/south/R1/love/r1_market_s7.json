@@ -28,7 +28,7 @@
   "đầu hẻm",
   "nửa giá"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_market_s7_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_market_s7_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
@@ -36,7 +36,7 @@
    "speaker": "A",
    "tl": "Cô ơi, bó hoa này bao nhiêu vậy cô?",
    "rd": "꼬 어이, 보 호아 나이 바오 니에우 버이 꼬?",
-   "ko": "이 꽃다발 얼마예요?",
+   "ko": "아줌마, 이 꽃다발 얼마예요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -51,27 +51,42 @@
      "bao nhiêu",
      "바오 니에우"
     ]
+   ],
+   "emotion": "polite",
+   "tl_f": "Cô ơi, bó hoa này giá bao nhiêu vậy cô?",
+   "rd_f": "꼬 어이, 보 호아 나이 야 바오 니에우 버이 꼬?",
+   "lemmas_f": [
+    [
+     "bó",
+     "bó",
+     "보"
+    ],
+    [
+     "giá",
+     "giá",
+     "야"
+    ],
+    [
+     "bao nhiêu",
+     "bao nhiêu",
+     "바오 니에우"
+    ]
    ]
   },
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Hai trăm ngàn. Mua cho bạn gái hả con?",
-   "rd": "하이 짬 응안. 무어 쪼 반 가이 하 꼰?",
-   "ko": "20만 동. 여자친구 주려고?",
+   "tl": "Hai trăm ngàn nha. Mua cho bạn gái hả con?",
+   "rd": "하이 짬 응안 냐. 무어 쪼 반 가이 하 꼰?",
+   "ko": "이십만 동이야. 여자친구 주려고?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "trăm",
-     "trăm",
-     "짬"
-    ],
-    [
-     "ngàn",
-     "ngàn",
-     "응안"
+     "trăm ngàn",
+     "trăm ngàn",
+     "짬 응안"
     ],
     [
      "gái",
@@ -79,27 +94,28 @@
      "가이"
     ]
    ],
+   "emotion": "teasing",
+   "tl_f": "Hai trăm ngàn nha. Tặng bạn trai hả con?",
+   "rd_f": "하이 짬 응안 냐. 땅 반 짜이 하 꼰?",
+   "ko_f": "이십만 동이야. 남자친구 주려고?",
    "lemmas_f": [
     [
-     "trăm",
-     "trăm",
-     "짬"
+     "trăm ngàn",
+     "trăm ngàn",
+     "짬 응안"
     ],
     [
-     "ngàn",
-     "ngàn",
-     "응안"
+     "Tặng",
+     "tặng",
+     "땅"
     ]
-   ],
-   "tl_f": "Hai trăm ngàn. Mua cho bạn trai hả con?",
-   "rd_f": "하이 짬 응안. 무어 쪼 반 짜이 하 꼰?",
-   "ko_f": "20만 동. 남자친구 주려고?"
+   ]
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Dạ chưa phải bạn gái. Con định tỏ tình.",
-   "rd": "야 쯔어 파이 반 가이. 꼰 딘 또 띤.",
+   "tl": "Dạ chưa phải bạn gái. Con định tỏ tình thôi cô.",
+   "rd": "야 쯔어 파이 반 가이. 꼰 딘 또 띤 토이 꼬.",
    "ko": "아직 여자친구는 아니에요. 고백하려고요.",
    "note": "",
    "tags": [],
@@ -131,6 +147,10 @@
      "또 띤"
     ]
    ],
+   "emotion": "shy",
+   "tl_f": "Dạ chưa phải bạn trai cô. Con định tỏ tình thôi.",
+   "rd_f": "야 쯔어 파이 반 짜이 꼬. 꼰 딘 또 띤 토이.",
+   "ko_f": "아직 남자친구는 아니에요. 고백하려고요.",
    "lemmas_f": [
     [
      "chưa",
@@ -152,17 +172,14 @@
      "tỏ tình",
      "또 띤"
     ]
-   ],
-   "tl_f": "Dạ chưa phải bạn trai. Con định tỏ tình.",
-   "rd_f": "야 쯔어 파이 반 짜이. 꼰 딘 또 띤.",
-   "ko_f": "아직 남자친구는 아니에요. 고백하려고요."
+   ]
   },
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Ủa tên gì vậy? Cô biết hết xóm này á.",
-   "rd": "우어 뗀 이 버이? 꼬 비엣 헷 쏨 나이 아.",
-   "ko": "어머, 이름이 뭐야? 이 동네 다 알아.",
+   "tl": "Ủa tên gì vậy con? Cô biết hết xóm này nè.",
+   "rd": "우어 뗀 이 버이 꼰? 꼬 비엣 헷 쏨 나이 네.",
+   "ko": "어머, 이름이 뭐니? 이 동네 다 알아.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -186,20 +203,16 @@
      "xóm",
      "xóm",
      "쏨"
-    ],
-    [
-     "á",
-     "á",
-     "아"
     ]
    ],
-   "emoji": "😊"
+   "emotion": "amused",
+   "emoji": "😂"
   },
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Dạ tên Linh, bán cà phê đầu hẻm.",
-   "rd": "야 뗀 린, 반 까 페 더우 헴.",
+   "tl": "Dạ tên Linh, bán cà phê đầu hẻm á.",
+   "rd": "야 뗀 린, 반 까 페 더우 헴 아.",
    "ko": "링이요, 골목 입구에서 커피 팔아요.",
    "note": "",
    "tags": [],
@@ -229,18 +242,26 @@
      "hẻm",
      "hẻm",
      "헴"
+    ],
+    [
+     "á",
+     "á",
+     "아"
     ]
    ],
-   "tl_f": "Dạ tên Minh, bán cà phê đầu hẻm.",
-   "rd_f": "야 뗀 민, 반 까 페 더우 헴.",
-   "ko_f": "민이요, 골목 입구에서 커피 팔아요."
+   "emotion": "shy",
+   "tl_f": "Dạ tên Minh, bán cà phê đầu hẻm á cô.",
+   "rd_f": "야 뗀 민, 반 까 페 더우 헴 아 꼬.",
+   "ko_f": "민이요, 골목 입구에서 커피 팔아요.",
+   "emoji": "😳",
+   "emoji_f": ""
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Linh hả? Con gái cô đó! Nó hay nhắc con á!",
-   "rd": "린 하? 꼰 가이 꼬 도! 노 하이 냑 꼰 아!",
-   "ko": "링? 내 딸이야! 걔가 네 얘기 자주 해!",
+   "tl": "Linh hả? Con gái cô đó nè! Nó nhắc con hoài á!",
+   "rd": "린 하? 꼰 가이 꼬 도 네! 노 냑 꼰 호아이 아!",
+   "ko": "링? 내 딸이야! 걔가 네 얘기 맨날 해!",
    "note": "",
    "tags": [],
    "twist": true,
@@ -256,11 +277,15 @@
      "냑"
     ],
     [
-     "á",
-     "á",
-     "아"
+     "hoài á",
+     "hoài á",
+     "호아이 아"
     ]
    ],
+   "emotion": "surprised",
+   "tl_f": "Minh hả? Con trai cô nè! Nó hay nhắc con lắm á!",
+   "rd_f": "민 하? 꼰 짜이 꼬 네! 노 하이 냑 꼰 람 아!",
+   "ko_f": "민? 내 아들이야! 걔가 네 얘기 맨날 해!",
    "lemmas_f": [
     [
      "nhắc",
@@ -273,17 +298,14 @@
      "아"
     ]
    ],
-   "tl_f": "Minh hả? Con trai cô đó! Nó hay nhắc con á!",
-   "rd_f": "민 하? 꼰 짜이 꼬 도! 노 하이 냑 꼰 아!",
-   "ko_f": "민? 내 아들이야! 걔가 네 얘기 자주 해!",
-   "emoji": "😆"
+   "emoji": "😲"
   },
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Dạ?! Vậy… con mua bó lớn hơn nha cô.",
-   "rd": "야?! 버이… 꼰 무어 보 런 헌 냐 꼬.",
-   "ko": "네?! 그럼… 더 큰 걸로 살게요.",
+   "tl": "Dạ?! Vậy con mua bó lớn hơn nha cô.",
+   "rd": "야?! 버이 꼰 무어 보 런 헌 냐 꼬.",
+   "ko": "네?! 그럼 더 큰 걸로 살게요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -303,13 +325,14 @@
      "hơn",
      "헌"
     ]
-   ]
+   ],
+   "emotion": "flustered"
   },
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Khỏi! Cô bớt nửa giá, mai qua nhà ăn cơm nha!",
-   "rd": "코이! 꼬 벗 느어 야, 마이 꽈 냐 안 껌 냐!",
+   "tl": "Khỏi nha! Cô bớt nửa giá, mai qua nhà ăn cơm nha!",
+   "rd": "코이 냐! 꼬 벗 느어 야, 마이 꽈 냐 안 껌 냐!",
    "ko": "됐어! 반값에 줄게, 내일 집에 밥 먹으러 와!",
    "note": "",
    "tags": [],
@@ -341,7 +364,9 @@
      "껌"
     ]
    ],
+   "emotion": "cheerful",
    "emoji": "😊"
   }
- ]
+ ],
+ "f_written": true
 }

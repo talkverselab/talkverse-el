@@ -27,7 +27,7 @@
   "điện thoại",
   "chủ nhà"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_school_s4_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_school_s4_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
@@ -55,7 +55,8 @@
      "đâu",
      "더우"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 2,
@@ -87,7 +88,8 @@
      "tiêu bài",
      "띠에우 바이"
     ]
-   ]
+   ],
+   "emotion": "flustered"
   },
   {
    "num": 3,
@@ -119,7 +121,8 @@
      "đâu",
      "더우"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 4,
@@ -146,7 +149,8 @@
      "nhà",
      "냐"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 5,
@@ -178,7 +182,8 @@
      "điện thoại",
      "디엔 토아이"
     ]
-   ]
+   ],
+   "emotion": "amused"
   },
   {
    "num": 6,
@@ -200,7 +205,8 @@
      "điện thoại",
      "디엔 토아이"
     ]
-   ]
+   ],
+   "emotion": "flustered"
   },
   {
    "num": 7,
@@ -223,7 +229,8 @@
      "이"
     ]
    ],
-   "emoji": "😅"
+   "emotion": "teasing",
+   "emoji": "😜"
   },
   {
    "num": 8,
@@ -240,7 +247,9 @@
      "chó",
      "쪼"
     ]
-   ]
+   ],
+   "emotion": "flustered"
   }
- ]
+ ],
+ "f_written": true
 }

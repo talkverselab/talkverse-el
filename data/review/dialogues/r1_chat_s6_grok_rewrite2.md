@@ -1,9 +1,22 @@
-1 A: Dạ chị ơi, mai chị rảnh hông ạ? / 선배, 내일 시간 되세요?
-2 B: Ủa sao vậy em? Có chuyện gì hả nè? / 어? 왜 그래? 무슨 일 있어?
-3 A: Dạ em {name} muốn mời chị đi ăn tối nha. / 저 {name}가 저녁 사드리고 싶어서요.
-4 A: Chị đọc rồi mà sao hông trả lời vậy? / 읽으셨는데 왜 답 없어요?
-5 B: Chị xin lỗi nha. Chị đang bận chút xíu. / 미안해. 좀 바빴어.
-6 A: Dạ hông sao. Vậy thôi nha chị. / 괜찮아요. 그럼 됐어요.
-7 B: Khoan đã! Chị viết mười lần hỏi bạn xóa hết đó. / 잠깐! 나 열 번 쓰고 친구한테 물어보고 다 지웠어.
-8 B: Đi nha. Mà em mời thiệt hả? Chị đang chọn áo đây. / 가자. 근데 진짜야? 나 지금 옷 고르고 있어.
-킥: 답장 고민하다 친구까지 물어보고 이미 옷 고르는 선배
+[남자판]
+1 A (polite): Dạ chị ơi, mai chị rảnh hông? / 선배, 내일 시간 있어요?
+2 B (surprised): Ủa, sao vậy em? Có chuyện gì hả? / 어, 왜? 무슨 일 있어?
+3 A (shy): Dạ, em muốn mời chị đi ăn tối nha. / 저녁 사 드리고 싶어서요.
+4 A (worried): Dạ, chị xem rồi mà chưa trả lời em nè… / 읽으셨는데 아직 답이 없으시네요…
+5 B (polite): Chị xin lỗi nha. Hồi nãy chị bận chút xíu. / 미안해. 좀 바빴어.
+6 A (gentle): Dạ hông sao. Để lần khác nha chị. / 괜찮아요. 다음에 해요.
+7 B (flustered): Khoan! Chị gõ mười lần rồi xóa hết đó! / 잠깐! 나 열 번 썼다가 다 지웠어!
+8 B (cheerful): Đi nha. Chị đang lựa đồ rồi nè. / 가자. 나 지금 옷 고르고 있어.
+
+킥: 바쁘다는 핑계였는데 알고 보니 답장 고민하느라 열 번 썼다 지우고, 옷까지 고르고 있어서 심쿵.
+[여자판]
+1 A (polite): Dạ chị ơi, mai chị rảnh hông? / 언니, 내일 시간 있어요?
+2 B (surprised): Ủa, sao vậy em? Có chuyện gì hả? / 어, 왜? 무슨 일 있어?
+3 A (shy): Dạ, em muốn mời chị đi ăn tối nha. / 저녁 사 드리고 싶어서요.
+4 A (worried): Dạ, chị xem rồi mà chưa trả lời em nè… / 읽으셨는데 아직 답이 없으시네요…
+5 B (polite): Chị xin lỗi nha. Hồi nãy chị bận chút xíu. / 미안해. 좀 바빴어.
+6 A (gentle): Dạ hông sao. Để lần khác nha chị. / 괜찮아요. 다음에 해요.
+7 B (flustered): Khoan! Chị gõ mười lần rồi xóa hết đó! / 잠깐! 나 열 번 썼다가 다 지웠어!
+8 B (cheerful): Đi nha. Chị đang lựa đồ rồi nè. / 가자. 나 지금 옷 고르고 있어.
+
+킥: 바쁘다는 핑계였는데 알고 보니 답장 고민하느라 열 번 썼다 지우고, 옷까지 고르고 있어서 심쿵.

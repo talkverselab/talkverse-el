@@ -51,7 +51,8 @@
      "한"
     ]
    ],
-   "emoji": "😲"
+   "emotion": "cheerful",
+   "emoji": "😊"
   },
   {
    "num": 2,
@@ -74,13 +75,14 @@
      "비엣"
     ]
    ],
+   "emotion": "surprised",
    "emoji": "😲"
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Tại bạn đọc lớn tiếng quá trời.",
-   "rd": "따이 반 덥 런 띠엥 꽈 쩌이.",
+   "tl": "Tại bạn đọc lớn tiếng quá trời nè.",
+   "rd": "따이 반 덥 런 띠엥 꽈 쩌이 네.",
    "ko": "베트남어를 엄청 크게 소리 내 읽어서요.",
    "note": "lớn = (소리가) 크다(남부)",
    "tags": [],
@@ -101,13 +103,15 @@
      "lớn tiếng",
      "런 띠엥"
     ]
-   ]
+   ],
+   "emotion": "amused",
+   "emoji": "😆"
   },
   {
    "num": 4,
    "speaker": "A",
    "tl": "Trời, mắc cỡ quá… mình đang học.",
-   "rd": "쩌이, 막 꺼 꽈… 민 당 헙.",
+   "rd": "쩌이, 막 꺼 꽈… 민 당 혹.",
    "ko": "헐, 창피해라… 공부 중이에요.",
    "note": "mắc cỡ = 창피하다(남부)",
    "tags": [],
@@ -126,9 +130,10 @@
     [
      "học",
      "học",
-     "헙"
+     "혹"
     ]
-   ]
+   ],
+   "emotion": "flustered"
   },
   {
    "num": 5,
@@ -171,13 +176,14 @@
      "한"
     ]
    ],
-   "emoji": "😄"
+   "emotion": "teasing",
+   "emoji": "😏"
   },
   {
    "num": 6,
    "speaker": "A",
    "tl": "Được hông? Vậy… mình học câu nào trước?",
-   "rd": "득 홍? 버이… 민 헙 꺼우 나오 쯔억?",
+   "rd": "득 홍? 버이… 민 혹 꺼우 나오 쯔억?",
    "ko": "그래도 돼요? 그럼… 어떤 말부터 배울까요?",
    "note": "",
    "tags": [],
@@ -186,7 +192,7 @@
     [
      "học",
      "học",
-     "헙"
+     "혹"
     ],
     [
      "câu",
@@ -203,7 +209,8 @@
      "trước",
      "쯔억"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 7,
@@ -235,7 +242,8 @@
      "trước",
      "쯔억"
     ]
-   ]
+   ],
+   "emotion": "shy"
   },
   {
    "num": 8,
@@ -268,9 +276,11 @@
      "리엔"
     ]
    ],
+   "emotion": "flustered",
    "emoji": "😳"
   }
  ],
- "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_school_s1_grok_rewrite2.md) 좋은 줄 반영. Gemini 남부 검수 반영(r1_school_s1_gemini.md: lớn·chỉ·호칭·끝줄) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
- "b_gender": "female"
+ "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_school_s1_grok_rewrite2.md) 좋은 줄 반영. Gemini 남부 검수 반영(r1_school_s1_gemini.md: lớn·chỉ·호칭·끝줄) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
+ "b_gender": "female",
+ "f_written": true
 }

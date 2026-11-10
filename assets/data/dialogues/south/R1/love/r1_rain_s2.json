@@ -28,7 +28,7 @@
   "bạn gái",
   "tưởng"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_rain_s2_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_rain_s2_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
@@ -57,6 +57,7 @@
      "녓"
     ]
    ],
+   "emotion": "polite",
    "tl_f": "Em ơi, em gọi xe về quận Nhất hả?",
    "rd_f": "엠 어이, 엠 고이 쎄 베 꾸언 녓 하?",
    "emoji": "😊"
@@ -77,6 +78,9 @@
      "둥"
     ]
    ],
+   "emotion": "surprised",
+   "tl_f": "Dạ đúng rồi, mà xin lỗi, anh là ai vậy?",
+   "rd_f": "야 둥 로이, 마 씬 로이, 안 라 아이 버이?",
    "lemmas_f": [
     [
      "đúng",
@@ -89,8 +93,6 @@
      "씬 로이"
     ]
    ],
-   "tl_f": "Dạ đúng rồi, mà xin lỗi, anh là ai vậy?",
-   "rd_f": "야 둥 로이, 마 씬 로이, 안 라 아이 버이?",
    "emoji": "😲"
   },
   {
@@ -119,6 +121,7 @@
      "깨"
     ]
    ],
+   "emotion": "cheerful",
    "tl_f": "Anh cũng về quận Nhất. Cho anh đi ké nha!",
    "rd_f": "안 꿍 베 꾸언 녓. 쪼 안 디 깨 냐!",
    "emoji": "😄"
@@ -139,6 +142,7 @@
      "쯔어"
     ]
    ],
+   "emotion": "polite",
    "tl_f": "Dạ được, xe tới chưa vậy anh?",
    "rd_f": "야 득, 쎄 떠이 쯔어 버이 안?",
    "ko_f": "네, 그러세요. 차는 왔어요?",
@@ -166,6 +170,7 @@
      "호이"
     ]
    ],
+   "emotion": "excited",
    "tl_f": "Tới rồi nè! Chú tài xế hỏi anh là ai.",
    "rd_f": "떠이 로이 네! 쭈 따이 쎄 호이 안 라 아이."
   },
@@ -185,6 +190,7 @@
      "노이"
     ]
    ],
+   "emotion": "surprised",
    "tl_f": "Ủa, rồi anh nói sao?",
    "rd_f": "우어, 로이 안 노이 싸오?"
   },
@@ -219,6 +225,10 @@
      "가이"
     ]
    ],
+   "emotion": "flustered",
+   "tl_f": "Anh hoảng quá, nói đại là bạn trai em.",
+   "rd_f": "안 호앙 꽈, 노이 다이 라 반 짜이 엠.",
+   "ko_f": "당황해서 그냥 남자친구라고 해 버렸어요.",
    "lemmas_f": [
     [
      "hoảng",
@@ -235,10 +245,7 @@
      "đại",
      "다이"
     ]
-   ],
-   "tl_f": "Anh hoảng quá, nói đại là bạn trai em.",
-   "rd_f": "안 호앙 꽈, 노이 다이 라 반 짜이 엠.",
-   "ko_f": "당황해서 그냥 남자친구라고 해 버렸어요."
+   ]
   },
   {
    "num": 8,
@@ -266,6 +273,7 @@
      "티엣"
     ]
    ],
+   "emotion": "surprised",
    "tl_f": "Trời! Giờ chú tưởng thiệt rồi đó anh.",
    "rd_f": "쩌이! 여 쭈 뜨엉 티엣 로이 도 안."
   }
@@ -275,5 +283,6 @@
   "B": "anh(남자 주인공)"
  },
  "scene_f": "비 오는 날 차량 호출. 그가 합승을 청하더니 기사에게 학습자 여자친구라고 말해 버린다",
- "b_gender_f": "male"
+ "b_gender_f": "male",
+ "f_written": true
 }

@@ -28,14 +28,14 @@
   "chui",
   "phụ"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_market_s8_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_market_s8_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Cá tươi nè em! Mua một con đi!",
-   "rd": "까 뜨어이 네 엠! 무어 못 꼰 디!",
+   "tl": "Cá tươi nè em! Mua một con đi nha!",
+   "rd": "까 뜨어이 네 엠! 무어 못 꼰 디 냐!",
    "ko": "싱싱한 생선이야! 한 마리 사!",
    "note": "",
    "tags": [],
@@ -51,7 +51,9 @@
      "tươi",
      "뜨어이"
     ]
-   ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
   },
   {
    "num": 2,
@@ -79,6 +81,7 @@
      "티엣"
     ]
    ],
+   "emotion": "surprised",
    "emoji": "😲"
   },
   {
@@ -111,7 +114,8 @@
      "thử",
      "트"
     ]
-   ]
+   ],
+   "emotion": "amused"
   },
   {
    "num": 4,
@@ -138,7 +142,8 @@
      "áo",
      "아오"
     ]
-   ]
+   ],
+   "emotion": "shout"
   },
   {
    "num": 5,
@@ -165,7 +170,8 @@
      "móc",
      "목"
     ]
-   ]
+   ],
+   "emotion": "worried"
   },
   {
    "num": 6,
@@ -182,7 +188,8 @@
      "lưng",
      "릉"
     ]
-   ]
+   ],
+   "emotion": "flustered"
   },
   {
    "num": 7,
@@ -209,7 +216,8 @@
      "giùm",
      "윰"
     ]
-   ]
+   ],
+   "emotion": "shout"
   },
   {
    "num": 8,
@@ -221,7 +229,9 @@
    "tags": [],
    "twist": false,
    "lemmas": [],
-   "emoji": "😅"
+   "emotion": "amused",
+   "emoji": "😂"
   }
- ]
+ ],
+ "f_written": true
 }

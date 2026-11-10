@@ -27,7 +27,7 @@
   "kẹt xe",
   "ngày mai"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_moto_s7_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_moto_s7_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
@@ -35,7 +35,7 @@
    "speaker": "A",
    "tl": "Dạ chị ơi, tới sân bay bao lâu vậy chị?",
    "rd": "야 찌 어이, 떠이 썬 바이 바오 러우 버이 찌?",
-   "ko": "공항까지 얼마나 걸려요?",
+   "ko": "공항까지 얼마나 걸려요 언니?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -50,14 +50,15 @@
      "bao lâu",
      "바오 러우"
     ]
-   ]
+   ],
+   "emotion": "worried"
   },
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Hai chục phút. Mấy giờ em bay?",
-   "rd": "하이 쭉 풋. 머이 여 엠 바이?",
-   "ko": "20분. 몇 시 비행기야?",
+   "tl": "Hai chục phút thôi. Mấy giờ em bay vậy?",
+   "rd": "하이 쭉 풋 토이. 머이 여 엠 바이 버이?",
+   "ko": "이십 분 정도. 몇 시 비행기야?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -77,14 +78,16 @@
      "giờ",
      "여"
     ]
-   ]
+   ],
+   "emotion": "polite",
+   "emoji": "🙏"
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Dạ ba giờ! Giờ hai giờ rưỡi rồi!",
-   "rd": "야 바 여! 여 하이 여 르어이 로이!",
-   "ko": "세 시요! 지금 두 시 반이에요!",
+   "tl": "Dạ ba giờ! Giờ hai giờ rưỡi rồi chị ơi!",
+   "rd": "야 바 여! 여 하이 여 르어이 로이 찌 어이!",
+   "ko": "세 시요! 지금 두 시 반이에요 언니!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -109,14 +112,15 @@
      "rưỡi",
      "르어이"
     ]
-   ]
+   ],
+   "emotion": "worried"
   },
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Trời! Ôm chặt nha, chị chạy lẹ!",
-   "rd": "쩌이! 옴 짯 냐, 찌 짜이 레!",
-   "ko": "세상에! 꽉 잡아, 빨리 달릴게!",
+   "tl": "Trời ơi! Ôm chặt nha, chị chạy lẹ đây!",
+   "rd": "쩌이 어이! 옴 짯 냐, 찌 짜이 레 더이!",
+   "ko": "세상에! 꽉 잡아, 언니가 빨리 달릴게!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -140,15 +144,21 @@
      "lẹ",
      "lẹ",
      "레"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
     ]
-   ]
+   ],
+   "emotion": "shout"
   },
   {
    "num": 5,
    "speaker": "A",
    "tl": "Chị ơi! Sao chạy trên lề vậy chị?",
    "rd": "찌 어이! 싸오 짜이 쩬 레 버이 찌?",
-   "ko": "왜 인도로 달려요?",
+   "ko": "언니! 왜 인도로 달려요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -168,13 +178,14 @@
      "lề",
      "레"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Kẹt xe mà! Ngồi yên, đừng la!",
-   "rd": "깻 쎄 마! 응오이 옌, 등 라!",
+   "tl": "Kẹt xe mà! Ngồi yên nha, đừng la!",
+   "rd": "깻 쎄 마! 응오이 옌 냐, 등 라!",
    "ko": "길이 막히잖아! 가만히 앉아, 소리치지 마!",
    "note": "",
    "tags": [],
@@ -186,23 +197,29 @@
      "깻"
     ],
     [
-     "Ngồi yên",
-     "ngồi yên",
-     "응오이 옌"
+     "Ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "yên",
+     "yên",
+     "옌"
     ],
     [
      "đừng",
      "đừng",
      "등"
     ]
-   ]
+   ],
+   "emotion": "amused"
   },
   {
    "num": 7,
    "speaker": "A",
-   "tl": "May quá! Còn mười phút nữa, cảm ơn chị!",
-   "rd": "마이 꽈! 꼰 므어이 풋 느어, 깜 언 찌!",
-   "ko": "다행이다! 10분 남았어요, 고마워요!",
+   "tl": "May quá! Còn mười phút nữa, cảm ơn chị nhiều!",
+   "rd": "마이 꽈! 꼰 므어이 풋 느어, 깜 언 찌 니에우!",
+   "ko": "다행이다! 십 분 남았어요, 고마워요 언니!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -221,14 +238,20 @@
      "cảm ơn",
      "cảm ơn",
      "깜 언"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
     ]
-   ]
+   ],
+   "emotion": "cheerful"
   },
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Ủa, đưa vé chị coi… bay ngày mai mà em!",
-   "rd": "우어, 드어 배 찌 꼬이… 바이 응아이 마이 마 엠!",
+   "tl": "Ủa, đưa vé chị coi nè… bay ngày mai mà em!",
+   "rd": "우어, 드어 배 찌 꼬이 네… 바이 응아이 마이 마 엠!",
    "ko": "어, 표 좀 보자… 내일 비행기잖아!",
    "note": "",
    "tags": [],
@@ -249,7 +272,9 @@
      "ngày mai",
      "응아이 마이"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   }
- ]
+ ],
+ "f_written": true
 }

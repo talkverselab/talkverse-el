@@ -58,7 +58,8 @@
      "논"
     ]
    ],
-   "emoji": "🙏"
+   "emotion": "cheerful",
+   "emoji": "😊"
   },
   {
    "num": 2,
@@ -93,7 +94,8 @@
      "nhỏ",
      "뇨"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 3,
@@ -133,7 +135,8 @@
      "đâu",
      "더우"
     ]
-   ]
+   ],
+   "emotion": "amused"
   },
   {
    "num": 4,
@@ -162,7 +165,8 @@
      "bến tre",
      "벤 쩨"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 5,
@@ -187,7 +191,8 @@
      "trăm ngàn",
      "짬 응안"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 6,
@@ -206,7 +211,8 @@
      "cầu",
      "꺼우"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 7,
@@ -237,7 +243,8 @@
      "꺼우"
     ]
    ],
-   "emoji": "😂"
+   "emotion": "teasing",
+   "emoji": "😜"
   },
   {
    "num": 8,
@@ -271,10 +278,12 @@
      "giùm",
      "윰"
     ]
-   ]
+   ],
+   "emotion": "flustered"
   }
  ],
  "twist_type": "chaos",
- "review": "2026-11-03 Grok v2(카오스·심쿵, data/review/dialogues/r1_moto_s1_grok_rewrite2.md) 좋은 줄 반영 + 카오스 보강. Gemini 남부 검수 반영(r1_moto_s1_gemini.md: bự·ạ 빼기·앱 목적지·요금·호칭·끝줄 공손) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
- "b_gender": "male"
+ "review": "2026-11-03 Grok v2(카오스·심쿵, data/review/dialogues/r1_moto_s1_grok_rewrite2.md) 좋은 줄 반영 + 카오스 보강. Gemini 남부 검수 반영(r1_moto_s1_gemini.md: bự·ạ 빼기·앱 목적지·요금·호칭·끝줄 공손) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
+ "b_gender": "male",
+ "f_written": true
 }

@@ -14,15 +14,13 @@
    "surprised"
   ],
   "3": [
-   "neutral",
    "cheerful"
   ],
   "4": [
    "polite"
   ],
   "5": [
-   "excited",
-   "surprised"
+   "excited"
   ],
   "6": [
    "surprised"
@@ -31,8 +29,7 @@
    "flustered"
   ],
   "8": [
-   "surprised",
-   "worried"
+   "surprised"
   ]
  }
 }

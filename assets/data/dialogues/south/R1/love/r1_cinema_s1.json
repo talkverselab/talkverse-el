@@ -29,14 +29,14 @@
   "gấp đôi",
   "hết ca"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_cinema_s1_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_cinema_s1_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Em ơi, cho anh một vé coi phim.",
-   "rd": "엠 어이, 쪼 안 못 배 꼬이 핌.",
+   "tl": "Em ơi cho anh một vé coi phim nha.",
+   "rd": "엠 어이 쪼 안 못 배 꼬이 핌 냐.",
    "ko": "영화표 한 장 주세요.",
    "note": "",
    "tags": [],
@@ -48,8 +48,10 @@
      "배"
     ]
    ],
-   "tl_f": "Anh ơi, cho em một vé coi phim.",
-   "rd_f": "안 어이, 쪼 엠 못 배 꼬이 핌."
+   "emotion": "polite",
+   "tl_f": "Anh ơi cho em một vé coi phim nha.",
+   "rd_f": "안 어이 쪼 엠 못 배 꼬이 핌 냐.",
+   "emoji": "🙏"
   },
   {
    "num": 2,
@@ -77,6 +79,9 @@
      "도이"
     ]
    ],
+   "emotion": "polite",
+   "tl_f": "Còn ghế đôi thôi em.",
+   "rd_f": "꼰 게 도이 토이 엠.",
    "lemmas_f": [
     [
      "Còn",
@@ -93,16 +98,14 @@
      "đôi",
      "도이"
     ]
-   ],
-   "tl_f": "Còn ghế đôi thôi em.",
-   "rd_f": "꼰 게 도이 토이 엠."
+   ]
   },
   {
    "num": 3,
    "speaker": "A",
    "tl": "Ủa ghế đôi hả? Anh đi một mình nè.",
    "rd": "우어 게 도이 하? 안 디 못 민 네.",
-   "ko": "어, 커플석요? 혼자 왔는데요.",
+   "ko": "어 커플석요? 혼자 왔는데요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -118,9 +121,10 @@
      "도이"
     ]
    ],
+   "emotion": "surprised",
    "tl_f": "Ủa ghế đôi hả? Em đi một mình nè.",
    "rd_f": "우어 게 도이 하? 엠 디 못 민 네.",
-   "emoji": "🙂"
+   "emoji": "😮"
   },
   {
    "num": 4,
@@ -138,22 +142,23 @@
      "응오이"
     ]
    ],
+   "emotion": "gentle",
+   "tl_f": "Ngồi một mình cũng được mà em.",
+   "rd_f": "응오이 못 민 꿍 득 마 엠.",
    "lemmas_f": [
     [
      "Ngồi",
      "ngồi",
      "응오이"
     ]
-   ],
-   "tl_f": "Ngồi một mình cũng được mà em.",
-   "rd_f": "응오이 못 민 꿍 득 마 엠."
+   ]
   },
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Ủa, sao mắc gấp đôi vậy em?",
-   "rd": "우어, 싸오 막 갑 도이 버이 엠?",
-   "ko": "어, 왜 가격이 두 배예요?",
+   "tl": "Ủa sao mắc gấp đôi vậy em?",
+   "rd": "우어 싸오 막 갑 도이 버이 엠?",
+   "ko": "어 왜 가격이 두 배예요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -174,8 +179,9 @@
      "도이"
     ]
    ],
-   "tl_f": "Ủa, sao mắc gấp đôi vậy anh?",
-   "rd_f": "우어, 싸오 막 갑 도이 버이 안?"
+   "emotion": "surprised",
+   "tl_f": "Ủa sao mắc gấp đôi vậy anh?",
+   "rd_f": "우어 싸오 막 갑 도이 버이 안?"
   },
   {
    "num": 6,
@@ -203,6 +209,9 @@
      "도이"
     ]
    ],
+   "emotion": "polite",
+   "tl_f": "Tại ghế đôi mà em.",
+   "rd_f": "따이 게 도이 마 엠.",
    "lemmas_f": [
     [
      "Tại",
@@ -219,9 +228,7 @@
      "đôi",
      "도이"
     ]
-   ],
-   "tl_f": "Tại ghế đôi mà em.",
-   "rd_f": "따이 게 도이 마 엠."
+   ]
   },
   {
    "num": 7,
@@ -254,6 +261,7 @@
      "쫑"
     ]
    ],
+   "emotion": "worried",
    "tl_f": "Vậy ghế kế bên trống hông anh?",
    "rd_f": "버이 게 께 벤 쫑 홍 안?"
   },
@@ -273,6 +281,7 @@
      "쪼"
     ]
    ],
+   "emotion": "shy",
    "tl_f": "Hông, chỗ đó của anh. Anh hết ca rồi.",
    "rd_f": "홍, 쪼 도 꾸어 안. 안 헷 까 로이."
   }
@@ -282,5 +291,6 @@
   "B": "anh(남자 주인공)"
  },
  "scene_f": "영화관. 혼자 온 학습자에게 커플석만 남았는데, 옆자리는 교대를 마친 직원이 앉는다",
- "b_gender_f": "male"
+ "b_gender_f": "male",
+ "f_written": true
 }

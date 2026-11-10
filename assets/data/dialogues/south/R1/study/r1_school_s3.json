@@ -50,13 +50,14 @@
      "khác",
      "칵"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 2,
    "speaker": "B",
    "tl": "Giống nhau đó. Người Bắc hay nói \"chúng mình\".",
-   "rd": "영 냐우 도. 응어이 박 하이 노이 \"쭝 민\".",
+   "rd": "용 냐우 도. 응어이 박 하이 노이 \"쭝 민\".",
    "ko": "같은 뜻이에요. 북부 사람들은 '쭝민'을 자주 써요.",
    "note": "chúng mình = 우리(북부에서 흔함)",
    "tags": [],
@@ -65,7 +66,7 @@
     [
      "Giống",
      "giống",
-     "영"
+     "용"
     ],
     [
      "Người",
@@ -87,7 +88,8 @@
      "chúng",
      "쭝"
     ]
-   ]
+   ],
+   "emotion": "cheerful"
   },
   {
    "num": 3,
@@ -114,7 +116,8 @@
      "sài gòn",
      "싸이 곤"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 4,
@@ -146,7 +149,8 @@
      "nhiều",
      "니에우"
     ]
-   ]
+   ],
+   "emotion": "teasing"
   },
   {
    "num": 5,
@@ -173,13 +177,14 @@
      "ăn",
      "안"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Ủa… bạn rủ mình đi ăn hả? Tim mình đập thình thịch nè!",
-   "rd": "우어… 반 루 민 디 안 하? 띰 민 덥 틴 틱 네!",
+   "tl": "Ủa… bạn rủ mình đi ăn hả? Tim mình đập thình thịch!",
+   "rd": "우어… 반 루 민 디 안 하? 띰 민 덥 틴 틱!",
    "ko": "어… 저한테 밥 먹자고 한 거예요? 심장이 콩닥콩닥해요!",
    "note": "rủ = 권하다·꼬시다 · tim đập = 심장이 뛰다 — 심쿵",
    "tags": [],
@@ -206,7 +211,7 @@
      "틴 틱"
     ]
    ],
-   "emoji": "😳"
+   "emotion": "excited"
   },
   {
    "num": 7,
@@ -234,6 +239,7 @@
      "노이"
     ]
    ],
+   "emotion": "flustered",
    "emoji": "😅"
   },
   {
@@ -257,9 +263,11 @@
      "쫏"
     ]
    ],
+   "emotion": "cheerful",
    "emoji": "😊"
   }
  ],
- "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_school_s3_grok_rewrite2.md) 반영. Gemini 남부 검수 대기 · Gemini 남부 검수 반영(data/review/dialogues/r1_school_s3_gemini.md) · 북부 검수의 한국어 뜻 손질 함께 / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
- "b_gender": "female"
+ "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_school_s3_grok_rewrite2.md) 반영. Gemini 남부 검수 대기 · Gemini 남부 검수 반영(data/review/dialogues/r1_school_s3_gemini.md) · 북부 검수의 한국어 뜻 손질 함께 / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
+ "b_gender": "female",
+ "f_written": true
 }

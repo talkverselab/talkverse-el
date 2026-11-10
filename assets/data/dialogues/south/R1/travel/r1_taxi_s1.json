@@ -27,7 +27,7 @@
   "quẹo",
   "đi thẳng"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_taxi_s1_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_taxi_s1_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "male",
  "turns": [
   {
@@ -51,6 +51,7 @@
      "쩌"
     ]
    ],
+   "emotion": "cheerful",
    "emoji": "😄"
   },
   {
@@ -58,7 +59,7 @@
    "speaker": "A",
    "tl": "Dạ con đi chợ Bình Tây nha chú.",
    "rd": "야 꼰 디 쩌 빈 떠이 냐 쭈.",
-   "ko": "빈떠이 시장 가요.",
+   "ko": "빈떠이 시장 가요 아저씨.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -73,7 +74,8 @@
      "bình tây",
      "빈 떠이"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 3,
@@ -95,13 +97,14 @@
      "rành",
      "란"
     ]
-   ]
+   ],
+   "emotion": "worried"
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Dạ để con mở bản đồ cho chú coi.",
-   "rd": "야 데 꼰 머 반 도 쪼 쭈 꼬이.",
+   "tl": "Dạ để con mở bản đồ cho chú coi nha.",
+   "rd": "야 데 꼰 머 반 도 쪼 쭈 꼬이 냐.",
    "ko": "제가 지도를 열어 드릴게요.",
    "note": "",
    "tags": [],
@@ -122,7 +125,9 @@
      "bản đồ",
      "반 도"
     ]
-   ]
+   ],
+   "emotion": "neutral",
+   "emoji": "🙂"
   },
   {
    "num": 5,
@@ -164,7 +169,8 @@
      "phải",
      "파이"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 6,
@@ -192,7 +198,8 @@
      "탕"
     ]
    ],
-   "emoji": "🙂"
+   "emotion": "polite",
+   "emoji": "🙏"
   },
   {
    "num": 7,
@@ -229,7 +236,8 @@
      "tiền",
      "띠엔"
     ]
-   ]
+   ],
+   "emotion": "amused"
   },
   {
    "num": 8,
@@ -251,7 +259,9 @@
      "chạy",
      "짜이"
     ]
-   ]
+   ],
+   "emotion": "excited"
   }
- ]
+ ],
+ "f_written": true
 }

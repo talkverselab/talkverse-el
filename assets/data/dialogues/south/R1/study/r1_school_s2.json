@@ -61,6 +61,7 @@
      "비엣"
     ]
    ],
+   "emotion": "cheerful",
    "tl_f": "Hôm nay bà vô lớp tiếng Việt với tui nha?",
    "rd_f": "홈 나이 바 보 럽 띠엥 비엣 버이 뚜이 냐?",
    "emoji": "😄"
@@ -91,7 +92,8 @@
      "임 당"
     ]
    ],
-   "emoji": "☺️"
+   "emotion": "polite",
+   "emoji": "😊"
   },
   {
    "num": 3,
@@ -129,13 +131,14 @@
      "코"
     ]
    ],
-   "emoji": "😟"
+   "emotion": "teasing",
+   "emoji": "😏"
   },
   {
    "num": 4,
    "speaker": "A",
    "tl": "Ủa… sao thầy nhìn tui vậy?",
-   "rd": "우어… 싸오 터이 닌 뚜이 버이?",
+   "rd": "우어… 싸오 터이 년 뚜이 버이?",
    "ko": "어… 왜 선생님이 날 봐?",
    "note": "",
    "tags": [],
@@ -149,10 +152,11 @@
     [
      "nhìn",
      "nhìn",
-     "닌"
+     "년"
     ]
    ],
-   "emoji": "😟"
+   "emotion": "surprised",
+   "emoji": "😮"
   },
   {
    "num": 5,
@@ -185,7 +189,8 @@
      "머이"
     ]
    ],
-   "emoji": "🙂"
+   "emotion": "amused",
+   "emoji": "😂"
   },
   {
    "num": 6,
@@ -207,7 +212,8 @@
      "phải",
      "파이"
     ]
-   ]
+   ],
+   "emotion": "flustered"
   },
   {
    "num": 7,
@@ -250,6 +256,7 @@
      "끄어이"
     ]
    ],
+   "emotion": "shout",
    "tl_f": "Trời! Thầy kêu bà lên bảng, cả lớp cười kìa!",
    "rd_f": "쩌이! 터이 께우 바 렌 방, 까 럽 끄어이 끼어!"
   },
@@ -289,9 +296,11 @@
      "럽"
     ]
    ],
-   "emoji": "😄"
+   "emotion": "amused",
+   "emoji": "😆"
   }
  ],
- "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_school_s2_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 Grok 주간 한도(11/9 초기화)로 Grok 재작성 생략 — 한도 풀리면 1회. Gemini 남부 검수 반영(data/review/dialogues/r1_school_s2_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
- "b_gender": "female"
+ "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_school_s2_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 Grok 주간 한도(11/9 초기화)로 Grok 재작성 생략 — 한도 풀리면 1회. Gemini 남부 검수 반영(data/review/dialogues/r1_school_s2_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
+ "b_gender": "female",
+ "f_written": true
 }

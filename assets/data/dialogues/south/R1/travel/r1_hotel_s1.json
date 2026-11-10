@@ -27,7 +27,7 @@
   "cho mượn",
   "mắc cỡ"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_hotel_s1_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_hotel_s1_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "turns": [
   {
    "num": 1,
@@ -60,6 +60,9 @@
      "윰"
     ]
    ],
+   "emotion": "flustered",
+   "tl_f": "Dạ xin lỗi anh, gọi tiếp tân giùm em được hông?",
+   "rd_f": "야 씬 로이 안, 고이 띠엡 떤 윰 엠 득 홍?",
    "lemmas_f": [
     [
      "xin lỗi",
@@ -82,16 +85,14 @@
      "윰"
     ]
    ],
-   "tl_f": "Dạ xin lỗi anh, gọi tiếp tân giùm em được hông?",
-   "rd_f": "야 씬 로이 안, 고이 띠엡 떤 윰 엠 득 홍?",
    "emoji": "😳"
   },
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Dạ? Sao anh đứng ngoài này vậy?",
-   "rd": "야? 싸오 안 등 응오아이 나이 버이?",
-   "ko": "네? 왜 밖에 서 있어요?",
+   "tl": "Ủa sao anh đứng ngoài này vậy?",
+   "rd": "우어 싸오 안 등 응오아이 나이 버이?",
+   "ko": "어? 왜 밖에 서 있어요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -107,16 +108,16 @@
      "응오아이"
     ]
    ],
-   "tl_f": "Ủa? Sao em đứng ngoài này vậy?",
-   "rd_f": "우어? 싸오 엠 등 응오아이 나이 버이?",
-   "ko_f": "어? 왜 밖에 서 있어요?",
+   "emotion": "surprised",
+   "tl_f": "Ủa sao em đứng ngoài này vậy?",
+   "rd_f": "우어 싸오 엠 등 응오아이 나이 버이?",
    "emoji": "😮"
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Cửa bị khóa, thẻ phòng ở trong rồi.",
-   "rd": "끄어 비 코아, 테 퐁 어 쫑 로이.",
+   "tl": "Cửa bị khóa, thẻ phòng ở trong rồi nè.",
+   "rd": "끄어 비 코아, 테 퐁 어 쫑 로이 네.",
    "ko": "문이 잠겼어요, 카드는 안에 있고요.",
    "note": "",
    "tags": [],
@@ -148,6 +149,9 @@
      "어"
     ]
    ],
+   "emotion": "flustered",
+   "tl_f": "Dạ cửa bị khóa, thẻ phòng ở trong rồi nè.",
+   "rd_f": "야 끄어 비 코아, 테 퐁 어 쫑 로이 네.",
    "lemmas_f": [
     [
      "cửa",
@@ -175,8 +179,7 @@
      "어"
     ]
    ],
-   "tl_f": "Dạ cửa bị khóa, thẻ phòng ở trong rồi.",
-   "rd_f": "야 끄어 비 코아, 테 퐁 어 쫑 로이."
+   "emoji": "😳"
   },
   {
    "num": 4,
@@ -209,6 +212,7 @@
      "아오 코악"
     ]
    ],
+   "emotion": "gentle",
    "tl_f": "Em đợi chút. Anh cho mượn áo khoác nha.",
    "rd_f": "엠 더이 쭛. 안 쪼 므언 아오 코악 냐.",
    "emoji": "🥰"
@@ -216,8 +220,8 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Cảm ơn em. Mắc cỡ quá trời.",
-   "rd": "깜 언 엠. 막 꺼 꽈 쩌이.",
+   "tl": "Cảm ơn em. Mắc cỡ quá trời vậy.",
+   "rd": "깜 언 엠. 막 꺼 꽈 쩌이 버이.",
    "ko": "고마워요. 너무 창피해요.",
    "note": "",
    "tags": [],
@@ -234,6 +238,9 @@
      "막 꺼"
     ]
    ],
+   "emotion": "shy",
+   "tl_f": "Dạ cảm ơn anh. Mắc cỡ quá trời vậy.",
+   "rd_f": "야 깜 언 안. 막 꺼 꽈 쩌이 버이.",
    "lemmas_f": [
     [
      "cảm ơn",
@@ -246,8 +253,7 @@
      "막 꺼"
     ]
    ],
-   "tl_f": "Dạ cảm ơn anh. Mắc cỡ quá trời.",
-   "rd_f": "야 깜 언 안. 막 꺼 꽈 쩌이."
+   "emoji": "😳"
   },
   {
    "num": 6,
@@ -275,15 +281,16 @@
      "뎁"
     ]
    ],
+   "emotion": "gentle",
    "tl_f": "Hông sao. Em mặc áo này cũng đẹp ghê.",
    "rd_f": "홍 싸오. 엠 막 아오 나이 꿍 뎁 게.",
-   "emoji": "😳"
+   "emoji": "😌"
   },
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Ủa, em nói thiệt hông?",
-   "rd": "우어, 엠 노이 티엣 홍?",
+   "tl": "Ủa em nói thiệt hông?",
+   "rd": "우어 엠 노이 티엣 홍?",
    "ko": "어, 진심이에요?",
    "note": "",
    "tags": [],
@@ -300,8 +307,9 @@
      "티엣"
     ]
    ],
-   "tl_f": "Dạ, anh nói thiệt hông?",
-   "rd_f": "야, 안 노이 티엣 홍?",
+   "emotion": "surprised",
+   "tl_f": "Dạ anh nói thiệt hông?",
+   "rd_f": "야 안 노이 티엣 홍?",
    "emoji": "😲"
   },
   {
@@ -340,6 +348,7 @@
      "러우"
     ]
    ],
+   "emotion": "shy",
    "tl_f": "Mai trả áo nha. Phòng anh ở lầu năm.",
    "rd_f": "마이 짜 아오 냐. 퐁 안 어 러우 남."
   }
@@ -350,5 +359,6 @@
   "B": "anh(남자 주인공)"
  },
  "scene_f": "호텔 복도. 학습자가 잠옷 차림으로 잠긴 방 앞에 서 있고, 지나가던 그가 도와준다",
- "b_gender_f": "male"
+ "b_gender_f": "male",
+ "f_written": true
 }

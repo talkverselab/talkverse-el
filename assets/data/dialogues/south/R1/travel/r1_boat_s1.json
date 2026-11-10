@@ -27,14 +27,14 @@
   "bán lại",
   "bao nhiêu"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_boat_s1_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_boat_s1_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Ngồi yên giữa ghe đi con, gió mạnh nha.",
-   "rd": "응오이 옌 여어 게 디 꼰, 여 만 냐.",
+   "tl": "Ngồi yên giữa ghe nha con, gió mạnh ghê.",
+   "rd": "응오이 옌 여어 게 냐 꼰, 여 만 게.",
    "ko": "가운데 가만히 앉아, 바람 세다.",
    "note": "",
    "tags": [],
@@ -66,13 +66,14 @@
      "만"
     ]
    ],
-   "emoji": "🥰"
+   "emotion": "polite",
+   "emoji": "😊"
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Dạ, con chụp một tấm thôi cô.",
-   "rd": "야, 꼰 쭙 못 떰 토이 꼬.",
+   "tl": "Dạ con chụp một tấm thôi cô.",
+   "rd": "야 꼰 쭙 못 떰 토이 꼬.",
    "ko": "네, 사진 한 장만 찍을게요.",
    "note": "",
    "tags": [],
@@ -88,7 +89,8 @@
      "tấm",
      "떰"
     ]
-   ]
+   ],
+   "emotion": "cheerful"
   },
   {
    "num": 3,
@@ -110,22 +112,23 @@
      "nón",
      "논"
     ]
-   ]
+   ],
+   "emotion": "shout"
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Trời ơi, nón con mới mua đó!",
-   "rd": "쩌이 어이, 논 꼰 머이 무어 도!",
+   "tl": "Trời ơi nón con mới mua đó cô!",
+   "rd": "쩌이 어이 논 꼰 머이 무어 도 꼬!",
    "ko": "세상에, 방금 산 모자인데!",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "nón",
-     "nón",
-     "논"
+     "ơi nón",
+     "ơi nón",
+     "어이 논"
     ],
     [
      "mới",
@@ -133,13 +136,13 @@
      "머이"
     ]
    ],
-   "emoji": "😲"
+   "emotion": "worried"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Khỏi lo, cô vớt lên cho con liền.",
-   "rd": "코이 로, 꼬 벗 렌 쪼 꼰 리엔.",
+   "tl": "Khỏi lo nha, cô vớt lên cho con liền.",
+   "rd": "코이 로 냐, 꼬 벗 렌 쪼 꼰 리엔.",
    "ko": "걱정 마, 바로 건져 줄게.",
    "note": "",
    "tags": [],
@@ -160,13 +163,14 @@
      "liền",
      "리엔"
     ]
-   ]
+   ],
+   "emotion": "gentle"
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Ủa, sao ghe cô nhiều nón vậy?",
-   "rd": "우어, 싸오 게 꼬 니에우 논 버이?",
+   "tl": "Ủa sao ghe cô nhiều nón vậy?",
+   "rd": "우어 싸오 게 꼬 니에우 논 버이?",
    "ko": "어, 배에 모자가 왜 이렇게 많아요?",
    "note": "",
    "tags": [],
@@ -183,14 +187,15 @@
      "논"
     ]
    ],
+   "emotion": "surprised",
    "emoji": "😮"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Khách làm rớt hoài, cô vớt rồi bán lại nè.",
-   "rd": "칵 람 럿 호아이, 꼬 벗 로이 반 라이 네.",
-   "ko": "손님들이 자꾸 떨어뜨려서, 건져서 되팔지.",
+   "tl": "Khách rớt hoài, cô vớt rồi bán lại nè.",
+   "rd": "칵 럿 호아이, 꼬 벗 로이 반 라이 네.",
+   "ko": "손님들이 자꾸 떨어뜨려서 건져서 되팔지.",
    "note": "",
    "tags": [],
    "twist": true,
@@ -199,11 +204,6 @@
      "Khách",
      "khách",
      "칵"
-    ],
-    [
-     "làm",
-     "làm",
-     "람"
     ],
     [
      "rớt",
@@ -226,6 +226,7 @@
      "반"
     ]
    ],
+   "emotion": "amused",
    "emoji": "😂"
   },
   {
@@ -248,7 +249,9 @@
      "bao nhiêu",
      "바오 니에우"
     ]
-   ]
+   ],
+   "emotion": "flustered"
   }
- ]
+ ],
+ "f_written": true
 }

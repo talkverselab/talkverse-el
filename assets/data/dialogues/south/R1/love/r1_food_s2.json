@@ -27,7 +27,7 @@
   "lần sau",
   "đặt bàn"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_food_s2_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_food_s2_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
@@ -56,6 +56,9 @@
      "띠엔"
     ]
    ],
+   "emotion": "polite",
+   "tl_f": "Dạ để em trả tiền nha anh.",
+   "rd_f": "야 데 엠 짜 띠엔 냐 안.",
    "lemmas_f": [
     [
      "để",
@@ -72,16 +75,14 @@
      "tiền",
      "띠엔"
     ]
-   ],
-   "tl_f": "Dạ để em trả tiền nha anh.",
-   "rd_f": "야 데 엠 짜 띠엔 냐 안."
+   ]
   },
   {
    "num": 2,
    "speaker": "B",
    "tl": "Hông, em trả. Em bao anh mà.",
    "rd": "홍, 엠 짜. 엠 바오 안 마.",
-   "ko": "아니요, 제가 내요. 제가 초대했잖아요.",
+   "ko": "아니요, 제가 내요. 제가 사기로 했잖아요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -92,16 +93,17 @@
      "짜"
     ]
    ],
+   "emotion": "cheerful",
    "tl_f": "Hông, anh trả. Anh bao em mà.",
    "rd_f": "홍, 안 짜. 안 바오 엠 마.",
    "ko_f": "아니, 내가 낼게. 내가 사기로 했잖아.",
-   "emoji": "😏"
+   "emoji": "😄"
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Anh lớn hơn, để anh lo cho.",
-   "rd": "안 런 헌, 데 안 로 쪼.",
+   "tl": "Anh lớn hơn để anh lo cho nha.",
+   "rd": "안 런 헌 데 안 로 쪼 냐.",
    "ko": "내가 나이가 많으니 낼게요.",
    "note": "",
    "tags": [],
@@ -123,6 +125,10 @@
      "데"
     ]
    ],
+   "emotion": "gentle",
+   "tl_f": "Anh mời hoài để em trả cho nha.",
+   "rd_f": "안 머이 호아이 데 엠 짜 쪼 냐.",
+   "ko_f": "오빠가 맨날 사잖아요 제가 낼게요.",
    "lemmas_f": [
     [
      "mời",
@@ -145,16 +151,14 @@
      "짜"
     ]
    ],
-   "tl_f": "Anh mời hoài, để em trả cho.",
-   "rd_f": "안 머이 호아이, 데 엠 짜 쪼.",
-   "ko_f": "오빠가 맨날 사잖아요, 제가 낼게요."
+   "emoji": "🥰"
   },
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Thôi, em trả rồi, hồi anh đi rửa tay.",
-   "rd": "토이, 엠 짜 로이, 호이 안 디 르어 따이.",
-   "ko": "이미 냈어요, 손 씻으러 갔을 때요.",
+   "tl": "Thôi em trả rồi. Hồi anh đi rửa tay.",
+   "rd": "토이 엠 짜 로이. 호이 안 디 르어 따이.",
+   "ko": "이미 냈어요. 손 씻으러 갔을 때요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -165,7 +169,7 @@
      "짜"
     ],
     [
-     "hồi",
+     "Hồi",
      "hồi",
      "호이"
     ],
@@ -175,16 +179,17 @@
      "르어"
     ]
    ],
-   "tl_f": "Thôi, anh trả rồi, hồi em đi rửa tay.",
-   "rd_f": "토이, 안 짜 로이, 호이 엠 디 르어 따이.",
-   "ko_f": "벌써 냈어, 네가 손 씻으러 갔을 때."
+   "emotion": "amused",
+   "tl_f": "Thôi anh trả rồi. Hồi em đi rửa tay.",
+   "rd_f": "토이 안 짜 로이. 호이 엠 디 르어 따이.",
+   "ko_f": "벌써 냈어. 네가 손 씻으러 갔을 때."
   },
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Ủa, lẹ vậy? Vậy lần sau anh mời nha.",
-   "rd": "우어, 레 버이? 버이 런 싸우 안 머이 냐.",
-   "ko": "어, 그렇게 빨리요? 그럼 다음엔 제가 살게요.",
+   "tl": "Ủa lẹ vậy? Vậy lần sau anh mời nha.",
+   "rd": "우어 레 버이? 버이 런 싸우 안 머이 냐.",
+   "ko": "어 그렇게 빨리요? 그럼 다음엔 제가 살게요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -205,9 +210,10 @@
      "머이"
     ]
    ],
-   "tl_f": "Dạ ủa, lẹ vậy? Vậy lần sau em mời nha.",
-   "rd_f": "야 우어, 레 버이? 버이 런 싸우 엠 머이 냐.",
-   "emoji": "😄"
+   "emotion": "surprised",
+   "tl_f": "Dạ ủa lẹ vậy? Vậy lần sau em mời nha.",
+   "rd_f": "야 우어 레 버이? 버이 런 싸우 엠 머이 냐.",
+   "emoji": "😮"
   },
   {
    "num": 6,
@@ -230,6 +236,7 @@
      "나오"
     ]
    ],
+   "emotion": "teasing",
    "tl_f": "Ừ được. Mà lần sau là khi nào?",
    "rd_f": "으 득. 마 런 싸우 라 키 나오?",
    "ko_f": "그래. 근데 다음이 언제야?"
@@ -237,9 +244,9 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Ừm… ngày mai được hông em?",
-   "rd": "음… 응아이 마이 득 홍 엠?",
-   "ko": "음… 내일 어때요?",
+   "tl": "Ừm ngày mai được hông em?",
+   "rd": "음 응아이 마이 득 홍 엠?",
+   "ko": "음 내일 어때요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -255,22 +262,23 @@
      "응아이 마이"
     ]
    ],
+   "emotion": "shy",
+   "tl_f": "Dạ ngày mai được hông anh?",
+   "rd_f": "야 응아이 마이 득 홍 안?",
    "lemmas_f": [
     [
      "ngày mai",
      "ngày mai",
      "응아이 마이"
     ]
-   ],
-   "tl_f": "Dạ… ngày mai được hông anh?",
-   "rd_f": "야… 응아이 마이 득 홍 안?"
+   ]
   },
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Dạ được, em đặt bàn hồi hôm qua rồi.",
-   "rd": "야 득, 엠 닷 반 호이 홈 꽈 로이.",
-   "ko": "좋아요, 어제 예약해 뒀어요.",
+   "tl": "Dạ được, em đặt bàn từ hôm qua rồi.",
+   "rd": "야 득, 엠 닷 반 뜨 홈 꽈 로이.",
+   "ko": "좋아요, 어제 벌써 예약해 뒀어요.",
    "note": "",
    "tags": [],
    "twist": true,
@@ -281,9 +289,14 @@
      "닷"
     ],
     [
-     "bàn hồi",
-     "bàn hồi",
-     "반 호이"
+     "bàn",
+     "bàn",
+     "반"
+    ],
+    [
+     "từ",
+     "từ",
+     "뜨"
     ],
     [
      "hôm qua",
@@ -291,9 +304,10 @@
      "홈 꽈"
     ]
    ],
-   "tl_f": "Được, anh đặt bàn hồi hôm qua rồi.",
-   "rd_f": "득, 안 닷 반 호이 홈 꽈 로이.",
-   "ko_f": "좋아, 어제 예약해 뒀어."
+   "emotion": "shy",
+   "tl_f": "Được, anh đặt bàn từ hôm qua rồi.",
+   "rd_f": "득, 안 닷 반 뜨 홈 꽈 로이.",
+   "ko_f": "좋아, 어제 벌써 예약해 뒀어."
   }
  ],
  "speakers_f": {
@@ -301,5 +315,6 @@
   "B": "anh(남자 주인공)"
  },
  "scene_f": "식당. 서로 계산하겠다고 다투는데 그가 이미 냈고, 다음 약속 자리까지 어제 예약해 두었다",
- "b_gender_f": "male"
+ "b_gender_f": "male",
+ "f_written": true
 }

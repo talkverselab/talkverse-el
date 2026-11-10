@@ -1,9 +1,22 @@
-1 A: Dạ chị ơi, mai em xin nghỉ việc đi Đà Lạt nha. / 내일 퇴사하고 달랏 갈게요.
-2 B: Ủa thiệt hông? Em mới vào có một tuần mà! / 어 진짜야? 들어온 지 일주일인데!
-3 A: Dạ em chỉ muốn đi chơi hai ngày thôi chị. / 그냥 이틀만 놀러 가고 싶어요.
-4 B: Trời ơi! Nghỉ việc là bỏ luôn đó em nè! / 세상에! 퇴사는 아예 그만둔다는 말이야!
-5 A: Hết rồi chị ơi! Em nói sếp rồi, sếp buồn ghê! / 끝났어요! 사장님께 말했더니 엄청 서운해 하셨어요!
-6 B: Sếp nói sao vậy? Chị lo cho em ghê... / 사장님이 뭐래? 언니가 너 걱정돼서...
-7 A: Dạ sếp mua bánh to, kêu tụi em ăn tiệc tiễn. / 네 큰 케이크 사시고 우리 팀 송별 파티 하자 하셨어요.
-8 B: Đi lẹ nói lại! Nghỉ phép nha em! / 얼른 가서 다시 말해! 휴가라고!
-킥: 일주일 차 신입이 “퇴사”라고 한 마디에 사장이 팀 전체 송별 케이크 파티를 준비해 버린 눈덩이 카오스
+[남자판]
+1 A (polite): Dạ chị ơi, mai em xin nghỉ việc nha. / 내일 퇴사하겠습니다.
+2 B (surprised): Hả? Em mới vô có một tuần mà! / 뭐? 들어온 지 일주일인데!
+3 A (cheerful): Dạ em tính đi Đà Lạt hai ngày thôi. / 달랏에 이틀만 다녀오려고요.
+4 B (flustered): Trời ơi! Nghỉ việc là bỏ luôn đó em! / 세상에! 그건 아예 그만둔다는 말이야!
+5 A (worried): Chết! Em nói với sếp rồi chị ơi! / 큰일 났다! 사장님께 이미 말했어요!
+6 B (curious): Rồi sếp nói sao? / 그래서 사장님이 뭐래?
+7 A (sad): Dạ sếp buồn, mua bánh chia tay em luôn. / 서운하다고 송별 케이크를 사셨어요.
+8 B (tsukkomi): Đi nói lại lẹ đi! Nghỉ phép nha em! / 얼른 다시 말해! 휴가라고!
+
+킥: 휴가를 퇴사로 잘못 말해서 사장님이 송별 케이크까지 사 버린 황당한 실수.
+[여자판]
+1 A (polite): Dạ chị ơi, mai em xin nghỉ việc nha. / 내일 퇴사하겠습니다.
+2 B (surprised): Hả? Em mới vô có một tuần mà! / 뭐? 들어온 지 일주일인데!
+3 A (cheerful): Dạ em tính đi Đà Lạt hai ngày thôi. / 달랏에 이틀만 다녀오려고요.
+4 B (flustered): Trời ơi! Nghỉ việc là bỏ luôn đó em! / 세상에! 그건 아예 그만둔다는 말이야!
+5 A (worried): Chết! Em nói với sếp rồi chị ơi! / 큰일 났다! 사장님께 이미 말했어요!
+6 B (curious): Rồi sếp nói sao? / 그래서 사장님이 뭐래?
+7 A (sad): Dạ sếp buồn, mua bánh chia tay em luôn. / 서운하다고 송별 케이크를 사셨어요.
+8 B (tsukkomi): Đi nói lại lẹ đi! Nghỉ phép nha em! / 얼른 다시 말해! 휴가라고!
+
+킥: 휴가를 퇴사로 잘못 말해서 사장님이 송별 케이크까지 사 버린 황당한 실수.

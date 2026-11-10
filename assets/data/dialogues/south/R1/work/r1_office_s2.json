@@ -52,13 +52,14 @@
      "스어"
     ]
    ],
-   "emoji": "🙂"
+   "emotion": "polite",
+   "emoji": "🙏"
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Dạ không, em gọi cà phê đen mà chị.",
-   "rd": "야 콩, 엠 고이 까 페 댄 마 찌.",
+   "tl": "Dạ hông, em gọi cà phê đen mà chị.",
+   "rd": "야 홍, 엠 고이 까 페 댄 마 찌.",
    "ko": "아니요, 저는 블랙커피 시켰는데요.",
    "note": "gọi = 주문하다",
    "tags": [],
@@ -79,7 +80,8 @@
      "đen",
      "댄"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 3,
@@ -107,13 +109,14 @@
      "쩬"
     ]
    ],
+   "emotion": "surprised",
    "emoji": "😲"
   },
   {
    "num": 4,
    "speaker": "A",
    "tl": "Chữ gì vậy chị? Em nhìn hông rõ.",
-   "rd": "쯔 이 버이 찌? 엠 닌 홍 로.",
+   "rd": "쯔 이 버이 찌? 엠 년 홍 로.",
    "ko": "뭐라고 써 있어요? 잘 안 보여요.",
    "note": "",
    "tags": [],
@@ -132,14 +135,15 @@
     [
      "nhìn",
      "nhìn",
-     "닌"
+     "년"
     ],
     [
      "rõ",
      "rõ",
      "로"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 5,
@@ -167,6 +171,10 @@
      "쏘"
     ]
    ],
+   "emotion": "teasing",
+   "tl_f": "\"Chị xinh đẹp bàn số năm.\"",
+   "rd_f": "\"찌 씬 뎁 반 쏘 남.\"",
+   "ko_f": "'5번 테이블 예쁜 언니'래.",
    "lemmas_f": [
     [
      "xinh đẹp",
@@ -183,10 +191,7 @@
      "số",
      "쏘"
     ]
-   ],
-   "tl_f": "\"Chị xinh đẹp bàn số năm.\"",
-   "rd_f": "\"찌 씬 뎁 반 쏘 남.\"",
-   "ko_f": "'5번 테이블 예쁜 언니'래."
+   ]
   },
   {
    "num": 6,
@@ -213,7 +218,8 @@
      "thiệt",
      "티엣"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 7,
@@ -251,6 +257,7 @@
      "트엉"
     ]
    ],
+   "emotion": "amused",
    "ko_f": "직원이 너 좋아하는 거네! 언니도 너 귀엽다고 생각해.",
    "emoji": "😆"
   },
@@ -280,10 +287,12 @@
      "응아이"
     ]
    ],
+   "emotion": "flustered",
    "ko_f": "아이고 언니, 그거 마시지 마세요! 너무 부끄러워요.",
-   "emoji": "☺️"
+   "emoji": "😳"
   }
  ],
- "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_office_s2_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 Grok 주간 한도(11/9 초기화)로 Grok 재작성 생략 — 한도 풀리면 1회. Gemini 남부 검수 반영(data/review/dialogues/r1_office_s2_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
- "b_gender": "female"
+ "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_office_s2_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 Grok 주간 한도(11/9 초기화)로 Grok 재작성 생략 — 한도 풀리면 1회. Gemini 남부 검수 반영(data/review/dialogues/r1_office_s2_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
+ "b_gender": "female",
+ "f_written": true
 }

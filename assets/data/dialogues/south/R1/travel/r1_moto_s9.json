@@ -27,14 +27,14 @@
   "cái nồi",
   "đổi"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_moto_s9_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_moto_s9_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "male",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Dừng lại coi con! Nón bảo hiểm đâu?",
-   "rd": "융 라이 꼬이 꼰! 논 바오 히엠 더우?",
+   "tl": "Dừng lại coi con! Nón bảo hiểm đâu vậy?",
+   "rd": "융 라이 꼬이 꼰! 논 바오 히엠 더우 버이?",
    "ko": "총각, 멈춰 봐! 헬멧 어디 있어?",
    "note": "",
    "tags": [],
@@ -60,14 +60,17 @@
      "đâu",
      "더우"
     ]
-   ]
+   ],
+   "emotion": "annoyed",
+   "ko_f": "아가씨, 멈춰 봐! 헬멧 어디 있어?",
+   "emoji": "😒"
   },
   {
    "num": 2,
    "speaker": "A",
    "tl": "Dạ, con đội trên đầu đây chú.",
    "rd": "야, 꼰 도이 쩬 더우 더이 쭈.",
-   "ko": "네, 머리에 쓰고 있어요.",
+   "ko": "네, 머리에 쓰고 있어요 아저씨.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -92,7 +95,8 @@
      "đây",
      "더이"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 3,
@@ -125,14 +129,15 @@
      "더우"
     ]
    ],
-   "emoji": "🙄"
+   "emotion": "surprised",
+   "emoji": "😮"
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Dạ? Bà chủ nhà đưa cho con đội tạm.",
-   "rd": "야? 바 쭈 냐 드어 쪼 꼰 도이 땀.",
-   "ko": "네? 집주인 할머니가 쓰라고 주셨는데요!",
+   "tl": "Dạ, bà chủ nhà đưa con đội đỡ đó chú!",
+   "rd": "야, 바 쭈 냐 드어 꼰 도이 더 도 쭈!",
+   "ko": "네, 집주인 할머니가 임시로 쓰라고 주셨어요!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -158,11 +163,12 @@
      "꼰 도이"
     ],
     [
-     "tạm",
-     "tạm",
-     "땀"
+     "đỡ",
+     "đỡ",
+     "더"
     ]
-   ]
+   ],
+   "emotion": "flustered"
   },
   {
    "num": 5,
@@ -189,13 +195,14 @@
      "nấu",
      "너우"
     ]
-   ]
+   ],
+   "emotion": "amused"
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Dạ, bà nói đội cho an toàn.",
-   "rd": "야, 바 노이 도이 쪼 안 또안.",
+   "tl": "Dạ, bà nói đội vô cho an toàn.",
+   "rd": "야, 바 노이 도이 보 쪼 안 또안.",
    "ko": "네, 안전하게 쓰라고 하셨어요.",
    "note": "",
    "tags": [],
@@ -216,7 +223,8 @@
      "an toàn",
      "안 또안"
     ]
-   ]
+   ],
+   "emotion": "shy"
   },
   {
    "num": 7,
@@ -243,13 +251,14 @@
      "nón",
      "논"
     ]
-   ]
+   ],
+   "emotion": "gentle"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Dạ… để con trả nồi, bà còn nấu canh.",
-   "rd": "야… 데 꼰 짜 노이, 바 꼰 너우 깐.",
+   "tl": "Dạ… để con đem nồi về, bà còn nấu canh.",
+   "rd": "야… 데 꼰 뎀 노이 베, 바 꼰 너우 깐.",
    "ko": "네… 냄비 돌려드릴게요, 국 끓이셔야 하니까요.",
    "note": "",
    "tags": [],
@@ -261,9 +270,9 @@
      "데"
     ],
     [
-     "trả",
-     "trả",
-     "짜"
+     "đem",
+     "đem",
+     "뎀"
     ],
     [
      "nồi",
@@ -280,7 +289,9 @@
      "nấu",
      "너우"
     ]
-   ]
+   ],
+   "emotion": "worried"
   }
- ]
+ ],
+ "f_written": true
 }

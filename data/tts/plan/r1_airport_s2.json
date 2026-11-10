@@ -1,14 +1,14 @@
 {
  "ep": "r1_airport_s2",
  "cast": {
-  "B": "khoa"
+  "B": "man_y"
  },
  "turns": {
   "1": [
-   "polite"
+   "surprised"
   ],
   "2": [
-   "tsukkomi"
+   "flustered"
   ],
   "3": [
    "polite"
@@ -20,10 +20,9 @@
    "surprised"
   ],
   "6": [
-   "cheerful"
+   "amused"
   ],
   "7": [
-   "surprised",
    "worried"
   ],
   "8": [

@@ -27,15 +27,15 @@
   "đoán",
   "kế bên"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_rooftop_s5_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_rooftop_s5_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Anh ơi nhìn kìa, pháo bông sắp bắn rồi!",
-   "rd": "안 어이 년 끼어, 파오 봉 쌉 반 로이!",
-   "ko": "저기 봐요, 불꽃놀이 곧 시작해요!",
+   "tl": "Anh ơi nhìn kìa, pháo bông sắp bắn rồi đó!",
+   "rd": "안 어이 년 끼어, 파오 봉 쌉 반 로이 도!",
+   "ko": "저기 봐요, 불꽃놀이 곧 터져요!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -66,16 +66,17 @@
      "반"
     ]
    ],
-   "tl_f": "Em ơi nhìn kìa, pháo bông sắp bắn rồi!",
-   "rd_f": "엠 어이 년 끼어, 파오 봉 쌉 반 로이!",
-   "ko_f": "저기 봐, 불꽃놀이 곧 시작해!"
+   "emotion": "cheerful",
+   "tl_f": "Em ơi nhìn kìa, pháo bông sắp bắn rồi đó!",
+   "rd_f": "엠 어이 년 끼어, 파오 봉 쌉 반 로이 도!",
+   "emoji": "😄"
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Đẹp ghê! Em ước lẹ đi.",
-   "rd": "뎁 게! 엠 으억 레 디.",
-   "ko": "예쁘다! 얼른 소원 빌어요.",
+   "tl": "Đẹp ghê! Em ước lẹ đi nha.",
+   "rd": "뎁 게! 엠 으억 레 디 냐.",
+   "ko": "진짜 예쁘네요! 얼른 소원 빌어요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -86,25 +87,22 @@
      "뎁"
     ],
     [
-     "ước",
-     "ước",
-     "으억"
-    ],
-    [
-     "lẹ",
-     "lẹ",
-     "레"
+     "ước lẹ",
+     "ước lẹ",
+     "으억 레"
     ]
    ],
-   "tl_f": "Đẹp ghê! Anh ước lẹ đi.",
-   "rd_f": "뎁 게! 안 으억 레 디."
+   "emotion": "excited",
+   "tl_f": "Đẹp ghê! Anh ước lẹ đi nha.",
+   "rd_f": "뎁 게! 안 으억 레 디 냐.",
+   "emoji": "😆"
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Em ước xong rồi. Anh đoán thử đi.",
-   "rd": "엠 으억 쏭 로이. 안 도안 트 디.",
-   "ko": "다 빌었어요. 맞혀 봐요.",
+   "tl": "Em ước xong rồi. Anh đoán thử coi nè.",
+   "rd": "엠 으억 쏭 로이. 안 도안 트 꼬이 네.",
+   "ko": "다 빌었어요. 맞춰 봐요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -125,16 +123,17 @@
      "트"
     ]
    ],
-   "tl_f": "Anh ước xong rồi. Em đoán thử đi.",
-   "rd_f": "안 으억 쏭 로이. 엠 도안 트 디.",
-   "ko_f": "다 빌었어. 맞혀 봐."
+   "emotion": "teasing",
+   "tl_f": "Anh ước xong rồi. Em đoán thử coi nè.",
+   "rd_f": "안 으억 쏭 로이. 엠 도안 트 꼬이 네.",
+   "emoji": "😜"
   },
   {
    "num": 4,
    "speaker": "A",
    "tl": "Chắc em ước trúng số hả?",
    "rd": "짝 엠 으억 쭝 쏘 하?",
-   "ko": "복권 당첨 빌었어요?",
+   "ko": "복권 당첨 빌었나 봐요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -160,20 +159,26 @@
      "쏘"
     ]
    ],
+   "emotion": "amused",
    "tl_f": "Chắc anh ước trúng số hả?",
    "rd_f": "짝 안 으억 쭝 쏘 하?",
-   "emoji": "😜"
+   "emoji": "😂"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Dạ hông. Em ước người kế bên em thương em.",
-   "rd": "야 홍. 엠 으억 응어이 께 벤 엠 트엉 엠.",
-   "ko": "아니요. 제 옆 사람이 저를 좋아하게 해 달라고요.",
+   "tl": "Dạ hông đâu. Em ước người kế bên em thương em.",
+   "rd": "야 홍 더우. 엠 으억 응어이 께 벤 엠 트엉 엠.",
+   "ko": "아니요. 제 옆에 있는 사람이 저를 좋아하게 해 달라고요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
     [
      "ước",
      "ước",
@@ -200,7 +205,16 @@
      "트엉"
     ]
    ],
+   "emotion": "shy",
+   "tl_f": "Hông đâu. Anh ước người kế bên anh thương anh.",
+   "rd_f": "홍 더우. 안 으억 응어이 께 벤 안 트엉 안.",
+   "ko_f": "아니에요. 제 옆에 있는 사람이 저를 좋아하게 해 달라고요.",
    "lemmas_f": [
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
     [
      "Anh ước",
      "anh ước",
@@ -226,16 +240,13 @@
      "thương",
      "트엉"
     ]
-   ],
-   "tl_f": "Hông. Anh ước người kế bên anh thương anh.",
-   "rd_f": "홍. 안 으억 응어이 께 벤 안 트엉 안.",
-   "ko_f": "아니. 내 옆 사람이 날 좋아하게 해 달라고."
+   ]
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Ủa, vậy chú kia hả? Để anh chào chú!",
-   "rd": "우어, 버이 쭈 끼어 하? 데 안 짜오 쭈!",
+   "tl": "Ủa, vậy chú kia hả? Để anh chào chú nha!",
+   "rd": "우어, 버이 쭈 끼어 하? 데 안 짜오 쭈 냐!",
    "ko": "어, 그럼 저 아저씨요? 인사할게요!",
    "note": "",
    "tags": [],
@@ -252,15 +263,17 @@
      "짜오"
     ]
    ],
-   "tl_f": "Ủa, vậy chú kia hả? Để em chào chú!",
-   "rd_f": "우어, 버이 쭈 끼어 하? 데 엠 짜오 쭈!"
+   "emotion": "surprised",
+   "tl_f": "Ủa, vậy chú kia hả? Để em chào chú nha!",
+   "rd_f": "우어, 버이 쭈 끼어 하? 데 엠 짜오 쭈 냐!",
+   "emoji": "😮"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Trời ơi! Bên này nè, là anh đó.",
-   "rd": "쩌이 어이! 벤 나이 네, 라 안 도.",
-   "ko": "아유, 정말! 이쪽이요, 그쪽이라고요.",
+   "tl": "Trời ơi! Bên này nè, là anh đó!",
+   "rd": "쩌이 어이! 벤 나이 네, 라 안 도!",
+   "ko": "아유 정말! 이쪽이요, 그쪽이라고요!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -271,10 +284,11 @@
      "벤"
     ]
    ],
-   "tl_f": "Trời ơi! Bên này nè, là em đó.",
-   "rd_f": "쩌이 어이! 벤 나이 네, 라 엠 도.",
-   "ko_f": "아유! 이쪽이야, 바로 너라고.",
-   "emoji": "☺️"
+   "emotion": "flustered",
+   "tl_f": "Trời ơi! Bên này nè, là em đó!",
+   "rd_f": "쩌이 어이! 벤 나이 네, 라 엠 도!",
+   "ko_f": "아유 정말! 이쪽이에요, 그쪽이라고요!",
+   "emoji": "😳"
   },
   {
    "num": 8,
@@ -302,6 +316,7 @@
      "헌"
     ]
    ],
+   "emotion": "shy",
    "tl_f": "À… vậy em đứng sát anh hơn nha.",
    "rd_f": "아… 버이 엠 등 쌋 안 헌 냐.",
    "emoji": "☺️"
@@ -312,5 +327,6 @@
   "B": "anh(남자 주인공)"
  },
  "scene_f": "옥상 불꽃놀이. 그가 옆에 선 사람을 소원으로 빌었다는데 학습자는 옆의 아저씨인 줄 안다",
- "b_gender_f": "male"
+ "b_gender_f": "male",
+ "f_written": true
 }

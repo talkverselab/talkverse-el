@@ -27,7 +27,7 @@
   "phần mềm",
   "được nhận"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_office_s5_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_office_s5_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
@@ -55,7 +55,8 @@
      "chưa",
      "쯔어"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 2,
@@ -82,7 +83,8 @@
      "gói",
      "고이"
     ]
-   ]
+   ],
+   "emotion": "cheerful"
   },
   {
    "num": 3,
@@ -109,7 +111,8 @@
      "phần mềm",
      "펀 멤"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 4,
@@ -136,7 +139,8 @@
      "mỏi",
      "모이"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 5,
@@ -158,13 +162,14 @@
      "tiếng",
      "띠엥"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 6,
    "speaker": "A",
    "tl": "Dạ tám tiếng, nếu có cà phê sữa đá.",
-   "rd": "야 땀 띠엥, 네우 꼬 까 페 쓰어 다.",
+   "rd": "야 땀 띠엥, 네우 꼬 까 페 스어 다.",
    "ko": "여덟 시간요, 연유 커피가 있으면요.",
    "note": "",
    "tags": [],
@@ -188,14 +193,15 @@
     [
      "sữa",
      "sữa",
-     "쓰어"
+     "스어"
     ],
     [
      "đá",
      "đá",
      "다"
     ]
-   ]
+   ],
+   "emotion": "cheerful"
   },
   {
    "num": 7,
@@ -227,7 +233,8 @@
      "thiệt",
      "티엣"
     ]
-   ]
+   ],
+   "emotion": "amused"
   },
   {
    "num": 8,
@@ -244,7 +251,9 @@
      "nhận",
      "년"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   }
- ]
+ ],
+ "f_written": true
 }

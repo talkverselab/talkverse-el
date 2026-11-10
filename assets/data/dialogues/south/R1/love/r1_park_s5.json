@@ -27,7 +27,7 @@
   "hèn chi",
   "bắt được"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_park_s5_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_park_s5_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
@@ -61,10 +61,11 @@
      "봉"
     ]
    ],
+   "emotion": "teasing",
    "tl_f": "Em chậm dữ vậy! Mới một vòng nè.",
    "rd_f": "엠 쩜 여 버이! 머이 못 봉 네.",
    "ko_f": "너무 느리다! 겨우 한 바퀴인데.",
-   "emoji": "😂"
+   "emoji": "😜"
   },
   {
    "num": 2,
@@ -87,6 +88,7 @@
      "노이"
     ]
    ],
+   "emotion": "worried",
    "tl_f": "Anh nhanh ghê. Em thở hông nổi.",
    "rd_f": "안 냔 게. 엠 터 홍 노이."
   },
@@ -116,6 +118,7 @@
      "쯔엉"
     ]
    ],
+   "emotion": "cheerful",
    "tl_f": "Hồi đó anh chạy thi cho trường đó.",
    "rd_f": "호이 도 안 짜이 티 쪼 쯔엉 도.",
    "ko_f": "예전에 학교 대표로 뛰었어.",
@@ -124,8 +127,8 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Hèn chi. Đợi anh với!",
-   "rd": "핸 찌. 더이 안 버이!",
+   "tl": "Hèn chi. Đợi anh với nha!",
+   "rd": "핸 찌. 더이 안 버이 냐!",
    "ko": "어쩐지. 같이 가요!",
    "note": "",
    "tags": [],
@@ -142,8 +145,10 @@
      "더이"
     ]
    ],
-   "tl_f": "Hèn chi. Đợi em với!",
-   "rd_f": "핸 찌. 더이 엠 버이!"
+   "emotion": "amused",
+   "tl_f": "Hèn chi. Đợi em với nha!",
+   "rd_f": "핸 찌. 더이 엠 버이 냐!",
+   "emoji": "😂"
   },
   {
    "num": 5,
@@ -171,6 +176,7 @@
      "까 페"
     ]
    ],
+   "emotion": "teasing",
    "tl_f": "Hông đợi! Bắt được anh thì anh bao cà phê.",
    "rd_f": "홍 더이! 밧 득 안 티 안 바오 까 페.",
    "ko_f": "안 기다려! 잡으면 커피 살게."
@@ -196,6 +202,7 @@
      "짜이"
     ]
    ],
+   "emotion": "excited",
    "tl_f": "Thiệt hả? Vậy em chạy nè!",
    "rd_f": "티엣 하? 버이 엠 짜이 네!",
    "emoji": "😆"
@@ -221,6 +228,7 @@
      "여"
     ]
    ],
+   "emotion": "surprised",
    "tl_f": "Ủa, sao giờ em nhanh dữ vậy?",
    "rd_f": "우어, 싸오 여 엠 냔 여 버이?",
    "ko_f": "어, 왜 갑자기 빨라졌어?",
@@ -231,7 +239,7 @@
    "speaker": "A",
    "tl": "Tại cà phê… với có em nữa.",
    "rd": "따이 까 페… 버이 꼬 엠 느어.",
-   "ko": "커피 때문에요… 너도 있고요.",
+   "ko": "커피 때문에요… 그쪽도 있고요.",
    "note": "",
    "tags": [],
    "twist": true,
@@ -247,6 +255,7 @@
      "까 페"
     ]
    ],
+   "emotion": "shy",
    "tl_f": "Tại cà phê… với có anh nữa.",
    "rd_f": "따이 까 페… 버이 꼬 안 느어.",
    "ko_f": "커피 때문에요… 오빠도 있고요."
@@ -257,5 +266,6 @@
   "B": "anh(남자 주인공)"
  },
  "scene_f": "공원. 달리기가 빠른 그가 잡으면 커피를 사겠다고 하자 학습자가 갑자기 빨라진다",
- "b_gender_f": "male"
+ "b_gender_f": "male",
+ "f_written": true
 }

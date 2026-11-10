@@ -27,7 +27,7 @@
   "tự",
   "sếp"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_office_s3_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_office_s3_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "turns": [
   {
    "num": 1,
@@ -54,7 +54,8 @@
      "làm",
      "람"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 2,
@@ -72,7 +73,8 @@
      "짜오"
     ]
    ],
-   "emoji": "🙂"
+   "emotion": "polite",
+   "emoji": "😊"
   },
   {
    "num": 3,
@@ -83,7 +85,8 @@
    "note": "",
    "tags": [],
    "twist": false,
-   "lemmas": []
+   "lemmas": [],
+   "emotion": "surprised"
   },
   {
    "num": 4,
@@ -106,6 +109,7 @@
      "짜오"
     ]
    ],
+   "emotion": "teasing",
    "emoji": "😏"
   },
   {
@@ -139,7 +143,8 @@
      "찌"
     ]
    ],
-   "emoji": "😆"
+   "emotion": "cheerful",
+   "emoji": "😊"
   },
   {
    "num": 6,
@@ -161,7 +166,8 @@
      "sếp",
      "쎕"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 7,
@@ -188,7 +194,8 @@
      "đây",
      "더이"
     ]
-   ]
+   ],
+   "emotion": "flustered"
   },
   {
    "num": 8,
@@ -230,8 +237,10 @@
      "trợ lý",
      "쩌 리"
     ]
-   ]
+   ],
+   "emotion": "amused"
   }
  ],
- "b_gender": "female"
+ "b_gender": "female",
+ "f_written": true
 }

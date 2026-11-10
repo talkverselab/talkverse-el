@@ -5,19 +5,18 @@
  },
  "turns": {
   "1": [
-   "stiff"
+   "polite"
   ],
   "2": [
    "polite"
   ],
   "3": [
-   "stiff"
+   "polite"
   ],
   "4": [
    "flustered"
   ],
   "5": [
-   "stiff",
    "stiff"
   ],
   "6": [
@@ -27,8 +26,7 @@
    "amused"
   ],
   "8": [
-   "excited",
-   "polite"
+   "gentle"
   ]
  }
 }

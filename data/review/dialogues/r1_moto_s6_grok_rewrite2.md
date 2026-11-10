@@ -1,9 +1,20 @@
-1 A: Trời ơi, xe đông dữ quá! Con biết đi sao đây bà? / 아이고, 차가 엄청 많아요! 어떻게 건너요 할머니?
-2 B: Đừng chạy nha con. Đi chậm chậm thôi. / 뛰지 마. 천천히만 걸어.
-3 A: Dạ… nhưng xe đâu chịu dừng! / 네… 근데 차가 안 서요!
-4 B: Nắm tay bà nè. Đi đi con ơi. / 할머니 손 잡아. 가자, 얘야.
-5 A: Ủa, sao xe tránh mình hết vậy? Ghê thiệt bà! / 어, 왜 차들이 다 비켜 가요? 대박이네요 할머니!
-6 B: Tại ai cũng sợ bà mà! Bà la to lắm. / 다들 할머니 무서워하거든! 나 크게 혼내.
-7 A: Dạ, mai con đi với bà nữa nha. Con thích bà ghê. / 내일도 할머니랑 같이 건널래요. 할머니 진짜 좋아해요.
-8 B: Được, năm chục ngàn một lần nha. Có la hộ luôn. / 좋아, 한 번에 5만 동. 혼내기까지 포함.
-킥: 할머니 무서워 차들이 멈추고, 유료 횡단+혼내기 패키지까지 제안하는 카오스.
+[남자판]
+1 A (worried): Trời ơi, xe đông dữ vậy bà! Con đi sao đây? / 아이고, 차가 엄청 많아요 할머니! 저 어떻게 건너요?
+2 B (gentle): Đừng có chạy nha con. Đi từ từ thôi. / 뛰지 말거라. 천천히 가.
+3 A (worried): Dạ… xe đâu chịu dừng gì hết bà! / 네… 차가 하나도 안 서요 할머니!
+4 B (cheerful): Nắm tay bà nè con. Qua đi. / 할머니 손 잡아. 건너자.
+5 A (surprised): Ủa, sao xe tránh hết mình vậy bà? / 어, 왜 차들이 다 우리 비켜 가요 할머니?
+6 B (amused): Tại tụi nó sợ bà hết mà! Bà la lớn lắm nha. / 걔네들이 다 할머니 무서워서지! 할머니 목소리가 엄청 커.
+7 A (cheerful): Dạ, mai con qua đường với bà nữa nha. / 네, 내일도 할머니랑 같이 건널래요.
+8 B (teasing): Được, năm chục ngàn một lần nha con. / 좋아, 한 번에 5만 동이야.
+킥: 할머니 목소리에 차들이 다 멈춘 것도 웃기고, 그 길로 통행료 받는 것도 웃김.
+[여자판]
+1 A (worried): Trời ơi, xe đông dữ vậy bà! Con đi sao đây? / 아이고, 차가 엄청 많아요 할머니! 저 어떻게 건너요?
+2 B (gentle): Đừng có chạy nha con. Đi từ từ thôi. / 뛰지 말거라. 천천히 가.
+3 A (worried): Dạ… xe đâu chịu dừng gì hết bà! / 네… 차가 하나도 안 서요 할머니!
+4 B (cheerful): Nắm tay bà nè con. Qua đi. / 할머니 손 잡아. 건너자.
+5 A (surprised): Ủa, sao xe tránh hết mình vậy bà? / 어, 왜 차들이 다 우리 비켜 가요 할머니?
+6 B (amused): Tại tụi nó sợ bà hết mà! Bà la lớn lắm nha. / 걔네들이 다 할머니 무서워서지! 할머니 목소리가 엄청 커.
+7 A (cheerful): Dạ, mai con qua đường với bà nữa nha. / 네, 내일도 할머니랑 같이 건널래요.
+8 B (teasing): Được, năm chục ngàn một lần nha con. / 좋아, 한 번에 5만 동이야.
+킥: 할머니 목소리에 차들이 다 멈춘 것도 웃기고, 그 길로 통행료 받는 것도 웃김.

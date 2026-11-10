@@ -8,29 +8,25 @@
    "polite"
   ],
   "2": [
-   "surprised",
-   "annoyed"
+   "surprised"
   ],
   "3": [
-   "neutral"
+   "cheerful"
   ],
   "4": [
-   "shout",
-   "annoyed"
+   "flustered"
   ],
   "5": [
-   "shout",
    "worried"
   ],
   "6": [
-   "worried"
+   "surprised"
   ],
   "7": [
    "sad"
   ],
   "8": [
-   "shout",
-   "annoyed"
+   "tsukkomi"
   ]
  }
 }

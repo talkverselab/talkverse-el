@@ -1,9 +1,22 @@
-1 B: Tối nay tụi công ty đi nhậu, em đi chung hông nè? / 오늘 밤 회사 사람들 회식하는데 같이 갈래?
-2 A: Dạ đi chị, mà em uống yếu lắm sợ say đó. / 네 갈게요 선배, 근데 술이 약해서 취할까 봐 걱정돼요.
-3 B: Hông sao đâu, sếp uống nhiều ghê luôn mà. / 괜찮아, 사장님이 엄청 많이 마시니까.
-4 A: Ủa vậy sếp uống thì em phải uống theo hả? / 어 그럼 사장님이 마시면 저도 따라 마셔야 해요?
-5 B: Ừ, cụng ly là phải cạn sạch nha, mất mặt đó. / 응, 잔 부딪치면 다 비워야 해, 안 그러면 창피야.
-6 A: Trời ơi chị ơi, em đói meo chưa ăn gì hết! / 세상에 선배, 배고파 죽겠어요 아직 아무것도 못 먹었어요!
-7 B: Ủa sếp gục mất tiêu rồi! Em còn tỉnh, dễ thương quá. / 어 사장님 완전히 쓰러졌네! 너는 멀쩡해서 귀엽다.
-8 A: Dạ… em uống nước lọc nãy giờ thôi chị. / 네… 아까부터 생수만 마셨어요 선배.
-킥: 끝까지 멀쩡해서 선배가 귀엽다 했는데 알고 보니 생수만 마시고 있었다.
+[남자판]
+1 B (polite): Tối nay công ty đi nhậu, em đi hông? / 오늘 밤 회식인데 갈 거야?
+2 A (worried): Dạ đi chị, mà đô em yếu lắm. / 네, 근데 주량이 약해요.
+3 B (cheerful): Hông sao đâu, sếp uống nhiều mà. / 괜찮아, 사장님이 많이 마시니까.
+4 A (surprised): Ủa, sếp uống thì em phải uống theo hả? / 어, 사장님이 마시면 저도 마셔야 해요?
+5 B (teasing): Ừ, cụng ly là phải trăm phần trăm nha em. / 응, 잔 부딪치면 비워야 해.
+6 A (flustered): Trời ơi chị ơi, em chưa ăn gì hết! / 세상에, 아직 아무것도 못 먹었어요!
+7 B (surprised): Ủa, sếp gục mất tiêu rồi! Em còn tỉnh hả? / 어, 사장님 쓰러졌다! 넌 멀쩡해?
+8 A (shy): Dạ… em uống nước lọc nãy giờ mà chị. / 네… 아까부터 물 마셨거든요.
+
+킥: 술 약하다고 했는데 끝까지 멀쩡한 이유가 계속 물만 마셔서라는 반전.
+[여자판]
+1 B (polite): Tối nay công ty đi nhậu, em đi hông? / 오늘 밤 회식인데 갈 거야?
+2 A (worried): Dạ đi chị, mà đô em yếu lắm. / 네, 근데 주량이 약해요.
+3 B (cheerful): Hông sao đâu, sếp uống nhiều mà. / 괜찮아, 사장님이 많이 마시니까.
+4 A (surprised): Ủa, sếp uống thì em phải uống theo hả? / 어, 사장님이 마시면 저도 마셔야 해요?
+5 B (teasing): Ừ, cụng ly là phải trăm phần trăm nha em. / 응, 잔 부딪치면 비워야 해.
+6 A (flustered): Trời ơi chị ơi, em chưa ăn gì hết! / 세상에, 아직 아무것도 못 먹었어요!
+7 B (surprised): Ủa, sếp gục mất tiêu rồi! Em còn tỉnh hả? / 어, 사장님 쓰러졌다! 넌 멀쩡해?
+8 A (shy): Dạ… em uống nước lọc nãy giờ mà chị. / 네… 아까부터 물 마셨거든요.
+
+킥: 술 약하다고 했는데 끝까지 멀쩡한 이유가 계속 물만 마셔서라는 반전.

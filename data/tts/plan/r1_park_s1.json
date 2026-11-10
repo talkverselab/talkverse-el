@@ -11,8 +11,7 @@
    "polite"
   ],
   "2": [
-   "polite",
-   "neutral"
+   "cheerful"
   ],
   "3": [
    "polite"
@@ -21,18 +20,21 @@
    "cheerful"
   ],
   "5": [
-   "surprised",
    "surprised"
   ],
   "6": [
-   "teasing",
    "shy"
   ],
   "7": [
    "shy"
   ],
   "8": [
-   "shy"
+   "gentle"
+  ]
+ },
+ "turns_f": {
+  "6": [
+   "teasing"
   ]
  }
 }

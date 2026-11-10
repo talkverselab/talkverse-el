@@ -1,9 +1,20 @@
-1 A: Xin lỗi em, gọi lễ tân giùm anh nha. / 미안한데, 프런트 좀 불러 줄래?
-2 B: Ủa thiệt? Sao anh đứng ngoài mặc mỗi khăn vậy? / 헐 진짜? 왜 밖에 수건만 두르고 서 있어?
-3 A: Cửa tự sập, thẻ phòng để trong. Anh hết cách. / 문이 저절로 닫혔어, 카드는 안에 있고. 방법이 없어.
-4 B: Đợi chút nha. Em cho mượn áo. Mặc tạm đi. / 잠깐만. 겉옷 빌려줄게. 입어 봐.
-5 A: Cảm ơn em. Anh mắc cỡ quá trời luôn. / 고마워. 너무 창피해.
-6 B: Hông sao. Anh mặc cái này cũng đẹp ghê nha. / 괜찮아. 이거 입으니까 잘 어울려.
-7 A: Hả? Em nói thiệt hả? Anh nghe nhầm rồi. / 뭐? 진짜로 그렇게 말한 거야? 내가 잘못 들은 거야.
-8 B: Mai trả áo nha. Phòng em tầng năm. Em... / 내일 옷 돌려줘. 나는 5층이야. 나...
-킥: 수건만 입고 갇힌 남자한테 옷 빌려주며 "잘 어울려"라고 했다가 본인이 더 당황하는 장면.
+[남자판]
+1 A (flustered): Xin lỗi em, gọi tiếp tân giùm anh được hông? / 미안한데, 프런트 좀 불러 줄래요?
+2 B (surprised): Dạ sao anh đứng ngoài này vậy? / 네? 왜 밖에 서 있어요?
+3 A (flustered): Cửa bị khóa, thẻ phòng ở trong rồi nè. / 문이 잠겼어요, 카드는 안에 있고요.
+4 B (gentle): Dạ anh đợi chút. Em cho mượn áo khoác nha. / 잠깐만요. 겉옷 빌려줄게요.
+5 A (shy): Cảm ơn em. Mắc cỡ quá trời vậy. / 고마워요. 너무 창피해요.
+6 B (gentle): Dạ hông sao. Anh mặc áo này cũng đẹp ghê. / 괜찮아요. 이 옷 입으니까 잘 어울리네요.
+7 A (surprised): Ủa em nói thiệt hông? / 어, 진심이에요?
+8 B (shy): Dạ mai trả áo nha. Phòng em ở lầu năm. / 내일 옷 돌려줘요. 저 5층이에요.
+킥: 잠옷 차림으로 잠긴 방 앞에 서 있던 중 그녀가 겉옷을 빌려주고 잘 어울린다고 하는 설렘.
+[여자판]
+1 A (flustered): Dạ xin lỗi anh, gọi tiếp tân giùm em được hông? / 미안한데, 프런트 좀 불러 줄래요?
+2 B (surprised): Ủa sao em đứng ngoài này vậy? / 어? 왜 밖에 서 있어요?
+3 A (flustered): Dạ cửa bị khóa, thẻ phòng ở trong rồi nè. / 문이 잠겼어요, 카드는 안에 있고요.
+4 B (gentle): Em đợi chút. Anh cho mượn áo khoác nha. / 잠깐만요. 겉옷 빌려줄게요.
+5 A (shy): Dạ cảm ơn anh. Mắc cỡ quá trời vậy. / 고마워요. 너무 창피해요.
+6 B (gentle): Hông sao. Em mặc áo này cũng đẹp ghê. / 괜찮아요. 이 옷 입으니까 잘 어울리네요.
+7 A (surprised): Dạ anh nói thiệt hông? / 어, 진심이에요?
+8 B (shy): Mai trả áo nha. Phòng anh ở lầu năm. / 내일 옷 돌려줘요. 저 5층이에요.
+킥: 잠옷 차림으로 잠긴 방 앞에 서 있던 중 그가 겉옷을 빌려주고 잘 어울린다고 하는 설렘.

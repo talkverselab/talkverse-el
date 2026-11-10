@@ -28,7 +28,7 @@
   "đi bộ",
   "lỡ rồi"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_market_s5_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_market_s5_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "turns": [
   {
    "num": 1,
@@ -56,14 +56,15 @@
      "쏘아이"
     ]
    ],
+   "emotion": "polite",
    "emoji": "🙏"
   },
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Năm chục trái? Con mở quán hả con?",
-   "rd": "남 쭉 짜이? 꼰 머 꽌 하 꼰?",
-   "ko": "50개? 가게 여니?",
+   "tl": "Năm chục trái luôn? Con mở quán hả?",
+   "rd": "남 쭉 짜이 루온? 꼰 머 꽌 하?",
+   "ko": "50개나? 가게라도 차려?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -88,13 +89,15 @@
      "quán",
      "꽌"
     ]
-   ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😮"
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Dạ không cô, con ăn một mình thôi.",
-   "rd": "야 콩 꼬, 꼰 안 못 민 토이.",
+   "tl": "Dạ hông cô, con ăn một mình thôi.",
+   "rd": "야 홍 꼬, 꼰 안 못 민 토이.",
    "ko": "아니요, 혼자 먹을 거예요.",
    "note": "",
    "tags": [],
@@ -105,20 +108,21 @@
      "ăn",
      "안"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Trời ơi! Ăn một mình năm chục trái thiệt hả?",
-   "rd": "쩌이 어이! 안 못 민 남 쭉 짜이 티엣 하?",
-   "ko": "세상에! 혼자 50개를 진짜로?",
+   "tl": "Trời ơi! Một mình ăn năm chục trái thiệt hả?",
+   "rd": "쩌이 어이! 못 민 안 남 쭉 짜이 티엣 하?",
+   "ko": "세상에! 혼자 50개 진짜로 먹을 거야?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Ăn",
+     "ăn",
      "ăn",
      "안"
     ],
@@ -138,7 +142,8 @@
      "티엣"
     ]
    ],
-   "emoji": "😮"
+   "emotion": "shout",
+   "emoji": "😱"
   },
   {
    "num": 5,
@@ -166,14 +171,15 @@
      "둥"
     ]
    ],
-   "emoji": "😟"
+   "emotion": "surprised",
+   "emoji": "😮"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Lỡ rồi! Cô gói hết, xe đang chờ ngoài kia nè!",
-   "rd": "러 로이! 꼬 고이 헷, 쎄 당 쩌 응오아이 끼어 네!",
-   "ko": "이미 늦었어! 다 포장했고, 오토바이가 밖에서 기다려!",
+   "tl": "Lỡ rồi! Cô gói hết, xe chờ ngoài kia nè!",
+   "rd": "러 로이! 꼬 고이 헷, 쎄 쩌 응오아이 끼어 네!",
+   "ko": "이미 늦었어! 다 포장했고 오토바이 밖에서 기다려!",
    "note": "",
    "tags": [],
    "twist": true,
@@ -199,13 +205,14 @@
      "응오아이"
     ]
    ],
-   "emoji": "😆"
+   "emotion": "amused",
+   "emoji": "😂"
   },
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Dạ… xe nào vậy cô? Con đi bộ mà.",
-   "rd": "야… 쎄 나오 버이 꼬? 꼰 디 보 마.",
+   "tl": "Dạ xe nào vậy cô? Con đi bộ tới mà.",
+   "rd": "야 쎄 나오 버이 꼬? 꼰 디 보 떠이 마.",
    "ko": "네… 무슨 오토바이요? 저 걸어왔는데요.",
    "note": "",
    "tags": [],
@@ -222,13 +229,14 @@
      "보"
     ]
    ],
+   "emotion": "flustered",
    "emoji": "😳"
   },
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Thôi, ngồi đây bán xoài với cô đi con.",
-   "rd": "토이, 응오이 더이 반 쏘아이 버이 꼬 디 꼰.",
+   "tl": "Thôi ngồi đây bán xoài với cô đi con.",
+   "rd": "토이 응오이 더이 반 쏘아이 버이 꼬 디 꼰.",
    "ko": "됐다, 여기 앉아서 나랑 망고 팔자.",
    "note": "",
    "tags": [],
@@ -249,8 +257,10 @@
      "bán xoài",
      "반 쏘아이"
     ]
-   ]
+   ],
+   "emotion": "teasing"
   }
  ],
- "b_gender": "female"
+ "b_gender": "female",
+ "f_written": true
 }

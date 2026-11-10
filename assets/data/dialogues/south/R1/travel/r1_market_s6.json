@@ -28,14 +28,14 @@
   "chật",
   "thở"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_market_s6_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_market_s6_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Dạ chị ơi, áo này có size lớn hông?",
-   "rd": "야 찌 어이, 아오 나이 꼬 싸이 런 홍?",
+   "tl": "Dạ chị ơi, áo này có size lớn hông chị?",
+   "rd": "야 찌 어이, 아오 나이 꼬 싸이 런 홍 찌?",
    "ko": "이 옷 큰 사이즈 있어요?",
    "note": "",
    "tags": [],
@@ -52,14 +52,14 @@
      "런"
     ]
    ],
-   "emoji": "😊"
+   "emotion": "polite"
   },
   {
    "num": 2,
    "speaker": "B",
    "tl": "Có nè! Em mặc size nào vậy?",
    "rd": "꼬 네! 엠 막 싸이 나오 버이?",
-   "ko": "있어요! 뭐 입으세요?",
+   "ko": "있어요! 사이즈 뭐 입으세요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -75,13 +75,14 @@
      "나오"
     ]
    ],
-   "emoji": "🙏"
+   "emotion": "cheerful",
+   "emoji": "😊"
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Dạ bên Hàn em mặc size M.",
-   "rd": "야 벤 한 엠 막 싸이 엠.",
+   "tl": "Dạ bên Hàn em mặc size M thôi.",
+   "rd": "야 벤 한 엠 막 싸이 엠 토이.",
    "ko": "한국에서는 M 입어요.",
    "note": "",
    "tags": [],
@@ -101,13 +102,9 @@
      "mặc",
      "mặc",
      "막"
-    ],
-    [
-     "size M",
-     "size m",
-     "싸이 엠"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 4,
@@ -140,7 +137,8 @@
      "막"
     ]
    ],
-   "emoji": "🙂"
+   "emotion": "surprised",
+   "emoji": "😮"
   },
   {
    "num": 5,
@@ -162,7 +160,8 @@
      "đâu",
      "더우"
     ]
-   ]
+   ],
+   "emotion": "flustered"
   },
   {
    "num": 6,
@@ -199,7 +198,8 @@
      "thử",
      "트"
     ]
-   ]
+   ],
+   "emotion": "amused"
   },
   {
    "num": 7,
@@ -226,7 +226,8 @@
      "nổi",
      "노이"
     ]
-   ]
+   ],
+   "emotion": "shout"
   },
   {
    "num": 8,
@@ -253,7 +254,9 @@
      "thở",
      "터"
     ]
-   ]
+   ],
+   "emotion": "teasing"
   }
- ]
+ ],
+ "f_written": true
 }

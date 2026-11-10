@@ -27,7 +27,7 @@
   "con gà",
   "ngồi chung"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_train_s1_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_train_s1_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "male",
  "turns": [
   {
@@ -46,13 +46,14 @@
      "게"
     ]
    ],
+   "emotion": "polite",
    "emoji": "😊"
   },
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Của con hả? Để chú coi giỏ cái đã.",
-   "rd": "꾸어 꼰 하? 데 쭈 꼬이 요 까이 다.",
+   "tl": "Của con hả? Để chú coi cái giỏ đã.",
+   "rd": "꾸어 꼰 하? 데 쭈 꼬이 까이 요 다.",
    "ko": "네 자리라고? 바구니부터 볼게.",
    "note": "",
    "tags": [],
@@ -68,13 +69,14 @@
      "giỏ",
      "요"
     ]
-   ]
+   ],
+   "emotion": "gentle"
   },
   {
    "num": 3,
    "speaker": "A",
    "tl": "Ủa, sao trong giỏ kêu cục tác vậy chú?",
-   "rd": "우어, 싸오 쫑 요 께우 꾹 딱 버이 쭈?",
+   "rd": "우어, 싸오 쫑 요 께우 꿉 딱 버이 쭈?",
    "ko": "어, 왜 바구니에서 꼬꼬 소리가 나요?",
    "note": "",
    "tags": [],
@@ -93,9 +95,10 @@
     [
      "cục tác",
      "cục tác",
-     "꾹 딱"
+     "꿉 딱"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 4,
@@ -122,7 +125,8 @@
      "ghế",
      "게"
     ]
-   ]
+   ],
+   "emotion": "amused"
   },
   {
    "num": 5,
@@ -149,18 +153,24 @@
      "thiệt",
      "티엣"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Có chứ! Vé nó số mười hai nè.",
-   "rd": "꼬 쯔! 배 노 쏘 므어이 하이 네.",
+   "tl": "Có chớ! Vé nó số mười hai nè.",
+   "rd": "꼬 쩌! 배 노 쏘 므어이 하이 네.",
    "ko": "있지! 얘 표가 12번이야.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "chớ",
+     "chớ",
+     "쩌"
+    ],
     [
      "Vé",
      "vé",
@@ -172,7 +182,8 @@
      "쏘"
     ]
    ],
-   "emoji": "😆"
+   "emotion": "cheerful",
+   "emoji": "😄"
   },
   {
    "num": 7,
@@ -194,7 +205,8 @@
      "số",
      "쏘"
     ]
-   ]
+   ],
+   "emotion": "shout"
   },
   {
    "num": 8,
@@ -216,7 +228,9 @@
      "ngồi",
      "응오이"
     ]
-   ]
+   ],
+   "emotion": "teasing"
   }
- ]
+ ],
+ "f_written": true
 }

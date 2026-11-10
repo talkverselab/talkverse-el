@@ -8,19 +8,19 @@
  },
  "turns": {
   "1": [
-   "teasing"
+   "surprised"
   ],
   "2": [
-   "shy"
+   "polite"
   ],
   "3": [
-   "neutral"
+   "surprised"
   ],
   "4": [
-   "shy"
+   "gentle"
   ],
   "5": [
-   "teasing"
+   "amused"
   ],
   "6": [
    "flustered"
@@ -29,8 +29,7 @@
    "teasing"
   ],
   "8": [
-   "teasing",
-   "flustered"
+   "shy"
   ]
  }
 }

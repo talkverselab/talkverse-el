@@ -32,8 +32,8 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Anh đến Việt Nam làm gì?",
-   "rd": "안 덴 비엣 남 람 이?",
+   "tl": "Anh đến Việt Nam làm gì vậy?",
+   "rd": "안 덴 비엣 남 람 이 버이?",
    "ko": "베트남에 무슨 일로 오셨어요?",
    "note": "làm gì = 무엇을 하러",
    "tags": [],
@@ -55,8 +55,10 @@
      "이"
     ]
    ],
-   "tl_f": "Chị đến Việt Nam làm gì?",
-   "rd_f": "찌 덴 비엣 남 람 이?"
+   "emotion": "polite",
+   "tl_f": "Chị đến Việt Nam làm gì vậy?",
+   "rd_f": "찌 덴 비엣 남 람 이 버이?",
+   "emoji": "😊"
   },
   {
    "num": 2,
@@ -73,7 +75,8 @@
      "du lịch",
      "유 릭"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 3,
@@ -96,14 +99,15 @@
      "바오 러우"
     ]
    ],
+   "emotion": "polite",
    "tl_f": "Chị ở lại bao lâu?",
    "rd_f": "찌 어 라이 바오 러우?"
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Dạ, một tuần. Ủa không, một tháng!",
-   "rd": "야, 못 뚜언. 우어 콩, 못 탕!",
+   "tl": "Dạ, một tuần. À không, một tháng!",
+   "rd": "야, 못 뚜언. 아 콩, 못 탕!",
    "ko": "일주일이요. 아, 아니, 한 달이요!",
    "note": "",
    "tags": [],
@@ -119,7 +123,8 @@
      "tháng",
      "탕"
     ]
-   ]
+   ],
+   "emotion": "flustered"
   },
   {
    "num": 5,
@@ -152,14 +157,15 @@
      "윰"
     ]
    ],
+   "emotion": "stiff",
    "tl_f": "Một tuần hay một tháng? Chị nói lại giùm tôi.",
    "rd_f": "못 뚜언 하이 못 탕? 찌 노이 라이 윰 또이."
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Dạ… tôi đã muốn ở lâu hơn rồi.",
-   "rd": "야… 또이 다 무온 어 러우 헌 로이.",
+   "tl": "Dạ… tôi muốn ở lâu hơn rồi.",
+   "rd": "야… 또이 무온 어 러우 헌 로이.",
    "ko": "저… 벌써 더 오래 있고 싶어져서요.",
    "note": "반전·심쿵: 도착하자마자 베트남이 좋아짐. muốn = 원하다",
    "tags": [],
@@ -185,7 +191,8 @@
      "hơn",
      "헌"
     ]
-   ]
+   ],
+   "emotion": "shy"
   },
   {
    "num": 7,
@@ -218,6 +225,7 @@
      "비엣 남"
     ]
    ],
+   "emotion": "amused",
    "emoji": "😂"
   },
   {
@@ -241,9 +249,11 @@
      "탕"
     ]
    ],
-   "emoji": "🙏"
+   "emotion": "gentle",
+   "emoji": "😌"
   }
  ],
- "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_moto_s3_grok_rewrite2.md): 초안과 거의 같아 말끝만 참고. Gemini 남부 검수 반영(data/review/dialogues/r1_moto_s3_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
- "b_gender": "male"
+ "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_moto_s3_grok_rewrite2.md): 초안과 거의 같아 말끝만 참고. Gemini 남부 검수 반영(data/review/dialogues/r1_moto_s3_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
+ "b_gender": "male",
+ "f_written": true
 }
