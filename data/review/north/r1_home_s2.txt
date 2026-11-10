@@ -1,0 +1,19 @@
+twist 7
+[m]
+1 A polite | Bà ơi, cho cháu xin mật khẩu wifi ạ. | 할머니, 와이파이 비밀번호 좀 알려 주세요.
+2 B gentle | Viết liền "bathuongchau", không dấu nhé cháu. | ‘바트엉짜우’ 붙여 써, 부호 없이 해.
+3 A surprised | Dạ bathuongchau. Ơ, không vào được bà ạ. | 네, 바트엉짜우. 어, 안 들어가져요.
+4 B amused | À bà đổi rồi! Giờ là "bathuongchaunhieu". | 아, 바꿨지! 이제 ‘바트엉짜우니에우’야.
+5 A surprised | Dạ được rồi ạ! Sao bà lại đổi thế? | 네, 됐어요! 왜 바꾸셨어요?
+6 B teasing | Tại hàng xóm dùng ké suốt ấy mà. | 이웃들이 자꾸 얹혀 써서.
+7 A surprised | Ơ, sao có tận hai mươi người dùng thế bà? | 어, 왜 스무 명이나 쓰고 있어요?
+8 B flustered | Chết! Bà bảo cả xóm rồi, quên mất! | 어머! 동네방네 다 알려 줬지, 깜빡했네!
+[f]
+1 A polite | Bà ơi, cho cháu xin mật khẩu wifi ạ. | 할머니, 와이파이 비밀번호 좀 알려 주세요.
+2 B gentle | Viết liền "bathuongchau", không dấu nhé cháu. | ‘바트엉짜우’ 붙여 써, 부호 없이 해.
+3 A surprised | Dạ bathuongchau. Ơ, không vào được bà ạ. | 네, 바트엉짜우. 어, 안 들어가져요.
+4 B amused | À bà đổi rồi! Giờ là "bathuongchaunhieu". | 아, 바꿨지! 이제 ‘바트엉짜우니에우’야.
+5 A surprised | Dạ được rồi ạ! Sao bà lại đổi thế? | 네, 됐어요! 왜 바꾸셨어요?
+6 B teasing | Tại hàng xóm dùng ké suốt ấy mà. | 이웃들이 자꾸 얹혀 써서.
+7 A surprised | Ơ, sao có tận hai mươi người dùng thế bà? | 어, 왜 스무 명이나 쓰고 있어요?
+8 B flustered | Chết! Bà bảo cả xóm rồi, quên mất! | 어머! 동네방네 다 알려 줬지, 깜빡했네!

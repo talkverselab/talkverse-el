@@ -83,13 +83,18 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Đi hết xóm, vừa đi vừa hát nha!",
-   "rd": "디 헷 쏨, 브어 디 브어 핫 냐!",
+   "tl": "Dạ, đi vòng vòng xóm, vừa đi vừa hát!",
+   "rd": "야, 디 봉 봉 쏨, 브어 디 브어 핫!",
    "ko": "동네 한 바퀴요, 노래하면서요!",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "vòng vòng",
+     "vòng vòng",
+     "봉 봉"
+    ],
     [
      "xóm",
      "xóm",
@@ -111,8 +116,7 @@
      "핫"
     ]
    ],
-   "emotion": "cheerful",
-   "emoji": "😊"
+   "emotion": "cheerful"
   },
   {
    "num": 4,
@@ -158,15 +162,15 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Dễ lắm! Anh cứ hát theo tụi em.",
-   "rd": "예 람! 안 끄 핫 테오 뚜이 엠.",
+   "tl": "Dạ dễ lắm! Anh cứ hát theo tụi em.",
+   "rd": "야 예 람! 안 끄 핫 테오 뚜이 엠.",
    "ko": "쉬워요! 우리 따라 부르면 돼요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Dễ",
+     "dễ",
      "dễ",
      "예"
     ],
@@ -182,8 +186,8 @@
     ]
    ],
    "emotion": "cheerful",
-   "tl_f": "Dễ lắm! Chị cứ hát theo tụi em.",
-   "rd_f": "예 람! 찌 끄 핫 테오 뚜이 엠."
+   "tl_f": "Dạ dễ lắm! Chị cứ hát theo tụi em.",
+   "rd_f": "야 예 람! 찌 끄 핫 테오 뚜이 엠."
   },
   {
    "num": 6,
@@ -210,8 +214,8 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Anh hát to nhất xóm luôn đó! Má em ra kìa.",
-   "rd": "안 핫 또 녓 쏨 루온 도! 마 엠 라 끼어.",
+   "tl": "Anh hát lớn nhất xóm luôn đó! Má em ra kìa.",
+   "rd": "안 핫 런 녓 쏨 루온 도! 마 엠 라 끼어.",
    "ko": "형 동네에서 제일 크게 불러요! 엄마 나왔다.",
    "note": "",
    "tags": [],
@@ -221,6 +225,11 @@
      "hát",
      "hát",
      "핫"
+    ],
+    [
+     "lớn",
+     "lớn",
+     "런"
     ],
     [
      "nhất",
@@ -239,16 +248,16 @@
     ]
    ],
    "emotion": "teasing",
-   "tl_f": "Chị hát to nhất xóm luôn đó! Má em ra kìa.",
-   "rd_f": "찌 핫 또 녓 쏨 루온 도! 마 엠 라 끼어.",
+   "tl_f": "Chị hát lớn nhất xóm luôn đó! Má em ra kìa.",
+   "rd_f": "찌 핫 런 녓 쏨 루온 도! 마 엠 라 끼어.",
    "ko_f": "누나 동네에서 제일 크게 불러요! 엄마 나왔다."
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Má em cho anh bánh trung thu… rồi biểu anh hát nhỏ lại.",
-   "rd": "마 엠 쪼 안 반 쭝 투… 로이 비에우 안 핫 뇨 라이.",
-   "ko": "너희 엄마가 월병을 주시면서… 좀 작게 부르래.",
+   "tl": "Má em đưa bánh trung thu… biểu anh hát nhỏ lại.",
+   "rd": "마 엠 드어 반 쭝 투… 비에우 안 핫 뇨 라이.",
+   "ko": "너희 엄마가 월병 주시면서… 좀 작게 부르래.",
    "note": "",
    "tags": [],
    "twist": true,
@@ -257,6 +266,11 @@
      "Má",
      "má",
      "마"
+    ],
+    [
+     "đưa",
+     "đưa",
+     "드어"
     ],
     [
      "bánh trung thu",
@@ -280,8 +294,8 @@
     ]
    ],
    "emotion": "flustered",
-   "tl_f": "Má em cho chị bánh trung thu… rồi biểu chị hát nhỏ lại.",
-   "rd_f": "마 엠 쪼 찌 반 쭝 투… 로이 비에우 찌 핫 뇨 라이."
+   "tl_f": "Má em đưa bánh trung thu… biểu chị hát nhỏ lại.",
+   "rd_f": "마 엠 드어 반 쭝 투… 비에우 찌 핫 뇨 라이."
   }
  ],
  "f_written": true

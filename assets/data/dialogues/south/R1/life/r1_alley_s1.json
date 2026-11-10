@@ -83,8 +83,8 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Sao bà biết con đi làm vậy?",
-   "rd": "싸오 바 비엣 꼰 디 람 버이?",
+   "tl": "Dạ, sao bà biết con đi làm vậy?",
+   "rd": "야, 싸오 바 비엣 꼰 디 람 버이?",
    "ko": "제가 일하는 건 어떻게 아세요?",
    "note": "",
    "tags": [],
@@ -102,8 +102,8 @@
     ]
    ],
    "emotion": "surprised",
-   "tl_f": "Ủa, sao bà biết con đi làm?",
-   "rd_f": "우어, 싸오 바 비엣 꼰 디 람?",
+   "tl_f": "Dạ, sao bà biết con đi làm?",
+   "rd_f": "야, 싸오 바 비엣 꼰 디 람?",
    "ko_f": "어, 제가 일하는 건 어떻게 아세요?",
    "emoji": "😮",
    "emoji_f": ""
@@ -111,8 +111,8 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Ngày nào con cũng ngang đây lúc tám giờ.",
-   "rd": "응아이 나오 꼰 꿍 응앙 더이 룩 땀 여.",
+   "tl": "Ngày nào con cũng đi ngang đây lúc tám giờ.",
+   "rd": "응아이 나오 꼰 꿍 디 응앙 더이 룩 땀 여.",
    "ko": "매일 여덟 시에 여기 지나가잖아.",
    "note": "",
    "tags": [],
@@ -149,8 +149,8 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Bà nhớ con luôn hả?",
-   "rd": "바 녀 꼰 루온 하?",
+   "tl": "Dạ, bà nhớ con luôn hả?",
+   "rd": "야, 바 녀 꼰 루온 하?",
    "ko": "저를 기억하세요?",
    "note": "",
    "tags": [],
@@ -163,17 +163,17 @@
     ]
    ],
    "emotion": "surprised",
-   "tl_f": "Bà nhớ con luôn hả bà?",
-   "rd_f": "바 녀 꼰 루온 하 바?",
+   "tl_f": "Dạ, bà nhớ con luôn hả bà?",
+   "rd_f": "야, 바 녀 꼰 루온 하 바?",
    "emoji": "😲",
    "emoji_f": ""
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Nhớ chứ. Con còn quên trả tiền ba bữa nữa.",
-   "rd": "녀 쯔. 꼰 꼰 꾸엔 짜 띠엔 바 브어 느어.",
-   "ko": "기억하지. 사흘 치 커피값도 안 냈잖니.",
+   "tl": "Nhớ chứ. Con còn nợ bà ba ly đó.",
+   "rd": "녀 쯔. 꼰 꼰 너 바 바 리 도.",
+   "ko": "기억하지. 커피 세 잔 값도 아직 안 냈잖니.",
    "note": "",
    "tags": [],
    "twist": true,
@@ -189,42 +189,28 @@
      "꼰"
     ],
     [
-     "quên",
-     "quên",
-     "꾸엔"
-    ],
-    [
-     "trả",
-     "trả",
-     "짜"
-    ],
-    [
-     "tiền",
-     "tiền",
-     "띠엔"
-    ],
-    [
-     "bữa",
-     "bữa",
-     "브어"
+     "nợ",
+     "nợ",
+     "너"
     ]
    ],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "emoji": "😏"
   },
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Trời ơi! Sao bà hông nói con?",
-   "rd": "쩌이 어이! 싸오 바 홍 노이 꼰?",
+   "tl": "Trời ơi! Dạ sao bà hông nhắc con?",
+   "rd": "쩌이 어이! 야 싸오 바 홍 냑 꼰?",
    "ko": "세상에! 왜 말씀 안 하셨어요?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "nói",
-     "nói",
-     "노이"
+     "nhắc",
+     "nhắc",
+     "냑"
     ]
    ],
    "emotion": "flustered"

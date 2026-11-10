@@ -1,0 +1,19 @@
+twist 6
+[m]
+1 A polite | Cô ơi, áo này bao nhiêu ạ? | 아주머니, 이 셔츠 얼마예요?
+2 B cheerful | Trăm rưởi thôi cháu. Đẹp lắm đấy! | 십오만 동이야. 엄청 예뻐!
+3 A polite | Đắt quá cô ơi. Một trăm được không ạ? | 너무 비싸요. 십만 동 돼요?
+4 B gentle | Một trăm thì cô cho thêm cái mũ nhé. | 십만 동이면 모자도 하나 얹어 줄게.
+5 A flustered | Dạ… nhưng cháu đâu cần mũ cô. | 저… 모자는 필요 없는데요.
+6 B excited | Thế thêm cái quần với đôi dép nữa! | 그럼 바지랑 슬리퍼까지 얹어 줄게!
+7 A surprised | Ơ cô, mặc cả mà lại được thêm đồ ạ? | 어 아주머니, 깎았는데 물건을 더 받아요?
+8 B amused | Tại cô quý cháu. Mai dẫn bạn đến nhé! | 아주머니가 너를 좋아해서. 내일 친구들 데리고 와!
+[f]
+1 A polite | Cô ơi, áo này bao nhiêu ạ? | 아주머니, 이 셔츠 얼마예요?
+2 B cheerful | Trăm rưởi thôi cháu. Đẹp lắm đấy! | 십오만 동이야. 엄청 예뻐!
+3 A polite | Đắt quá cô ơi. Một trăm được không ạ? | 너무 비싸요. 십만 동 돼요?
+4 B gentle | Một trăm thì cô cho thêm cái mũ nhé. | 십만 동이면 모자도 하나 얹어 줄게.
+5 A flustered | Dạ… nhưng cháu đâu cần mũ cô. | 저… 모자는 필요 없는데요.
+6 B excited | Thế thêm cái quần với đôi dép nữa! | 그럼 바지랑 슬리퍼까지 얹어 줄게!
+7 A surprised | Ơ cô, mặc cả mà lại được thêm đồ ạ? | 어 아주머니, 깎았는데 물건을 더 받아요?
+8 B amused | Tại cô quý cháu. Mai dẫn bạn đến nhé! | 아주머니가 너를 좋아해서. 내일 친구들 데리고 와!

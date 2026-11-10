@@ -28,8 +28,8 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Anh đứng thẳng lên đi, em đo vai nha.",
-   "rd": "안 등 탕 렌 디, 엠 도 바이 냐.",
+   "tl": "Dạ anh đứng thẳng lên giùm em, em đo vai nha.",
+   "rd": "야 안 등 탕 렌 윰 엠, 엠 도 바이 냐.",
    "ko": "똑바로 서 보세요, 어깨 잴게요.",
    "note": "",
    "tags": [],
@@ -46,46 +46,51 @@
      "탕"
     ],
     [
+     "giùm",
+     "giùm",
+     "윰"
+    ],
+    [
      "đo",
      "đo",
      "도"
     ]
    ],
    "emotion": "cheerful",
-   "tl_f": "Em đứng thẳng lên đi, anh đo vai nha.",
-   "rd_f": "엠 등 탕 렌 디, 안 도 바이 냐.",
+   "tl_f": "Em đứng thẳng lên giùm anh, anh đo vai nha.",
+   "rd_f": "엠 등 탕 렌 윰 안, 안 도 바이 냐.",
    "ko_f": "똑바로 서 봐요, 어깨 잴게요.",
    "emoji": "😄"
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Đo gì mà lâu vậy em?",
-   "rd": "도 이 마 러우 버이 엠?",
-   "ko": "뭘 그렇게 오래 재요?",
+   "tl": "Lâu quá ha em, đo xong chưa?",
+   "rd": "러우 꽈 하 엠, 도 쏭 쯔어?",
+   "ko": "오래 걸리네요, 다 쟀어요?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Đo",
+     "Lâu",
+     "lâu",
+     "러우"
+    ],
+    [
+     "đo",
      "đo",
      "도"
     ],
     [
-     "gì",
-     "gì",
-     "이"
-    ],
-    [
-     "lâu",
-     "lâu",
-     "러우"
+     "chưa",
+     "chưa",
+     "쯔어"
     ]
    ],
    "emotion": "amused",
-   "tl_f": "Đo gì mà lâu vậy anh?",
-   "rd_f": "도 이 마 러우 버이 안?"
+   "tl_f": "Lâu quá ha anh, đo xong chưa?",
+   "rd_f": "러우 꽈 하 안, 도 쏭 쯔어?"
   },
   {
    "num": 3,
@@ -179,9 +184,9 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Vậy may rộng chỗ ngực chút nha.",
-   "rd": "버이 마이 롱 쪼 응윽 쭛 냐.",
-   "ko": "그럼 가슴 쪽을 좀 넉넉하게 해 주세요.",
+   "tl": "Vậy may rộng chỗ tim chút nha.",
+   "rd": "버이 마이 롱 쪼 띰 쭛 냐.",
+   "ko": "그럼 심장 쪽을 좀 넉넉하게 해 주세요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -197,20 +202,15 @@
      "쪼"
     ],
     [
-     "ngực",
-     "ngực",
-     "응윽"
-    ],
-    [
      "chút",
      "chút",
      "쭛"
     ]
    ],
    "emotion": "shy",
-   "tl_f": "Vậy may rộng chỗ ngực chút nha anh.",
-   "rd_f": "버이 마이 롱 쪼 응윽 쭛 냐 안.",
-   "ko_f": "그럼 가슴 쪽을 좀 넉넉하게 해 줘요.",
+   "tl_f": "Vậy may rộng chỗ tim chút nha anh.",
+   "rd_f": "버이 마이 롱 쪼 띰 쭛 냐 안.",
+   "ko_f": "그럼 심장 쪽을 좀 넉넉하게 해 줘요.",
    "emoji": "☺️",
    "emoji_f": ""
   },
@@ -237,9 +237,9 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Để dành chỗ cho em đó.",
-   "rd": "데 얀 쪼 쪼 엠 도.",
-   "ko": "그쪽 자리 남겨 두려고요.",
+   "tl": "Để dành chỗ trong tim cho em đó.",
+   "rd": "데 얀 쪼 쫑 띰 쪼 엠 도.",
+   "ko": "마음에 그쪽 자리 남겨 두려고요.",
    "note": "",
    "tags": [],
    "twist": true,
@@ -261,9 +261,9 @@
     ]
    ],
    "emotion": "gentle",
-   "tl_f": "Để dành chỗ cho anh đó.",
-   "rd_f": "데 얀 쪼 쪼 안 도.",
-   "ko_f": "오빠 자리 남겨 두려고요.",
+   "tl_f": "Để dành chỗ trong tim cho anh đó.",
+   "rd_f": "데 얀 쪼 쫑 띰 쪼 안 도.",
+   "ko_f": "마음에 오빠 자리 남겨 두려고요.",
    "emoji": "🥰"
   }
  ],

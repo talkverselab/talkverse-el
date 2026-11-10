@@ -66,7 +66,7 @@
    "speaker": "A",
    "tl": "Mùi gì ghê vậy bà? Xì ga hả?",
    "rd": "무이 이 게 버이 바? 씨 가 하?",
-   "ko": "무슨 냄새야? 가스 새는 거야?",
+   "ko": "무슨 냄새가 이렇게 지독해? 가스 새는 거야?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -90,7 +90,7 @@
    "emotion": "surprised",
    "tl_f": "Trời, mùi gì ghê vậy bà? Xì ga hả?",
    "rd_f": "쩌이, 무이 이 게 버이 바? 씨 가 하?",
-   "ko_f": "헐, 무슨 냄새야? 가스 새는 거야?",
+   "ko_f": "헐, 무슨 냄새가 이렇게 지독해? 가스 새는 거야?",
    "lemmas_f": [
     [
      "mùi",
@@ -280,17 +280,17 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Trễ rồi. Ba lô tui có hai trái luôn.",
-   "rd": "쩨 로이. 바 로 뚜이 꼬 하이 짜이 루온.",
-   "ko": "늦었어. 내 배낭에 벌써 두 통 있어.",
+   "tl": "Lỡ rồi. Ba lô tui có hai trái luôn.",
+   "rd": "러 로이. 바 로 뚜이 꼬 하이 짜이 루온.",
+   "ko": "이미 늦었어. 내 배낭에 벌써 두 통 있어.",
    "note": "",
    "tags": [],
    "twist": true,
    "lemmas": [
     [
-     "Trễ",
-     "trễ",
-     "쩨"
+     "Lỡ",
+     "lỡ",
+     "러"
     ],
     [
      "Ba lô",
@@ -304,8 +304,8 @@
     ]
    ],
    "emotion": "flustered",
-   "tl_f": "Trễ rồi bà. Ba lô tui có hai trái luôn.",
-   "rd_f": "쩨 로이 바. 바 로 뚜이 꼬 하이 짜이 루온."
+   "tl_f": "Lỡ rồi bà. Ba lô tui có hai trái luôn.",
+   "rd_f": "러 로이 바. 바 로 뚜이 꼬 하이 짜이 루온."
   }
  ],
  "f_written": true

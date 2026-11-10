@@ -1,0 +1,19 @@
+twist 7
+[m]
+1 B polite | Dạ, anh nhận phòng ạ? | 체크인하시나요?
+2 A polite | Ừ, anh có đặt phòng, tên {name}. | {name}(으)로 예약했어요.
+3 B cheerful | Vâng, em thấy rồi. Phòng đôi cho hai người ạ. | 네, 확인됐어요. 2인 더블룸이에요.
+4 A surprised | Hai người? Đâu có, anh đi một mình mà. | 두 명이요? 아니요, 혼자 왔는데요.
+5 B flustered | Ơ thế lúc nãy ai đặt hoa hồng ạ? | 어, 그럼 아까 장미꽃은 누가 주문했어요?
+6 A flustered | Hoa hồng? Anh có biết gì đâu! | 장미요? 저 그런 거 몰라요!
+7 B surprised | Chết, em xếp nhầm anh vào phòng trăng mật! | 헉, 제가 신혼여행 방으로 잘못 배정했어요!
+8 A amused | Thôi khỏi đổi. Hoa đấy anh tự tặng mình! | 안 바꿔도 돼요. 그 장미는 제가 저한테 줄게요!
+[f]
+1 B polite | Dạ, chị nhận phòng ạ? | 체크인하시나요?
+2 A polite | Ừ, chị có đặt phòng, tên {name}. | {name}(으)로 예약했어요.
+3 B cheerful | Vâng, em thấy rồi. Phòng đôi cho hai người ạ. | 네, 확인됐어요. 2인 더블룸이에요.
+4 A surprised | Hai người? Đâu có, chị đi một mình mà. | 두 명이요? 아니요, 혼자 왔는데요.
+5 B flustered | Ơ thế lúc nãy ai đặt hoa hồng ạ? | 어, 그럼 아까 장미꽃은 누가 주문했어요?
+6 A flustered | Hoa hồng? Chị có biết gì đâu! | 장미요? 저 그런 거 몰라요!
+7 B surprised | Chết, em xếp nhầm chị vào phòng trăng mật! | 헉, 제가 신혼여행 방으로 잘못 배정했어요!
+8 A amused | Thôi khỏi đổi. Hoa đấy chị tự tặng mình! | 안 바꿔도 돼요. 그 장미는 제가 저한테 줄게요!

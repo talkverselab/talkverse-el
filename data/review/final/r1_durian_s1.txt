@@ -2,19 +2,19 @@ twist 8
 read ga=가 lô=로 mùi=무이 nhắm=냠
 [m]
 1 B teasing | Ông ăn thử sầu riêng đi, ngon ghê nha. | 두리안 좀 먹어 봐, 진짜 맛있어.
-2 A surprised | Mùi gì ghê vậy bà? Xì ga hả? | 무슨 냄새야? 가스 새는 거야?
+2 A surprised | Mùi gì ghê vậy bà? Xì ga hả? | 무슨 냄새가 이렇게 지독해? 가스 새는 거야?
 3 B amused | Mùi thơm mà ông. Nhắm mắt ăn đi nha. | 향긋한 거야. 눈 감고 먹어 봐.
 4 A excited | Ủa… ngọt thiệt. Cho tui miếng nữa đi. | 어… 진짜 달다. 한 조각만 더 줘.
 5 B cheerful | Thấy chưa? Tui nói rồi mà. | 거봐, 내가 말했잖아.
 6 A cheerful | Vậy đem về khách sạn ăn nha bà. | 그럼 호텔 가져가서 먹자.
 7 B worried | Hông được! Khách sạn cấm sầu riêng đó. | 안 돼! 호텔은 두리안 금지야.
-8 A flustered | Trễ rồi. Ba lô tui có hai trái luôn. | 늦었어. 내 배낭에 벌써 두 통 있어.
+8 A flustered | Lỡ rồi. Ba lô tui có hai trái luôn. | 이미 늦었어. 내 배낭에 벌써 두 통 있어.
 [f]
 1 B teasing | Bà ăn thử sầu riêng đi, ngon ghê nha. | 두리안 좀 먹어 봐, 진짜 맛있어.
-2 A surprised | Trời, mùi gì ghê vậy bà? Xì ga hả? | 헐, 무슨 냄새야? 가스 새는 거야?
+2 A surprised | Trời, mùi gì ghê vậy bà? Xì ga hả? | 헐, 무슨 냄새가 이렇게 지독해? 가스 새는 거야?
 3 B amused | Mùi thơm mà bà. Nhắm mắt ăn đi nha. | 향긋한 거야. 눈 감고 먹어 봐.
 4 A excited | Ủa… ngọt thiệt. Cho tui miếng nữa đi bà. | 어… 진짜 달다. 한 조각만 더 줘.
 5 B cheerful | Thấy chưa? Tui nói rồi mà. | 거봐, 내가 말했잖아.
 6 A cheerful | Vậy mua về khách sạn ăn nha bà. | 그럼 사서 호텔 가서 먹자.
 7 B worried | Hông được! Khách sạn cấm sầu riêng đó. | 안 돼! 호텔은 두리안 금지야.
-8 A flustered | Trễ rồi bà. Ba lô tui có hai trái luôn. | 늦었어. 내 배낭에 벌써 두 통 있어.
+8 A flustered | Lỡ rồi bà. Ba lô tui có hai trái luôn. | 이미 늦었어. 내 배낭에 벌써 두 통 있어.

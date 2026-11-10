@@ -28,8 +28,8 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Mời anh ngồi. Anh giới thiệu bản thân đi.",
-   "rd": "머이 안 응오이. 안 여이 티에우 반 턴 디.",
+   "tl": "Mời em ngồi. Em giới thiệu bản thân đi.",
+   "rd": "머이 엠 응오이. 엠 여이 티에우 반 턴 디.",
    "ko": "앉으세요. 자기소개 해 보세요.",
    "note": "",
    "tags": [],
@@ -56,16 +56,14 @@
      "반 턴"
     ]
    ],
-   "emotion": "polite",
-   "tl_f": "Mời em ngồi. Em giới thiệu bản thân đi.",
-   "rd_f": "머이 엠 응오이. 엠 여이 티에우 반 턴 디."
+   "emotion": "polite"
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Dạ, em là người Hàn Quốc, ba mươi tuổi.",
-   "rd": "야, 엠 라 응어이 한 꾸옥, 바 므어이 뚜오이.",
-   "ko": "네, 저는 한국 사람이고 서른 살입니다.",
+   "tl": "Dạ, em là người Hàn Quốc, hai mươi lăm tuổi.",
+   "rd": "야, 엠 라 응어이 한 꾸옥, 하이 므어이 람 뚜오이.",
+   "ko": "네, 저는 한국 사람이고 스물다섯 살입니다.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -81,9 +79,9 @@
      "한 꾸옥"
     ],
     [
-     "ba mươi",
-     "ba mươi",
-     "바 므어이"
+     "mươi lăm",
+     "mươi lăm",
+     "므어이 람"
     ],
     [
      "tuổi",
@@ -96,8 +94,8 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Anh nói tiếng Việt được nhiều hông?",
-   "rd": "안 노이 띠엥 비엣 득 니에우 홍?",
+   "tl": "Em nói tiếng Việt rành hông?",
+   "rd": "엠 노이 띠엥 비엣 란 홍?",
    "ko": "베트남어는 잘하세요?",
    "note": "",
    "tags": [],
@@ -119,14 +117,12 @@
      "비엣"
     ],
     [
-     "nhiều",
-     "nhiều",
-     "니에우"
+     "rành",
+     "rành",
+     "란"
     ]
    ],
    "emotion": "cheerful",
-   "tl_f": "Em nói tiếng Việt được nhiều hông?",
-   "rd_f": "엠 노이 띠엥 비엣 득 니에우 홍?",
    "ko_f": "베트남어는 잘해요?",
    "emoji": "😊"
   },
@@ -161,8 +157,8 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Cãi với ai vậy anh?",
-   "rd": "까이 버이 아이 버이 안?",
+   "tl": "Cãi với ai vậy em?",
+   "rd": "까이 버이 아이 버이 엠?",
    "ko": "누구랑 싸우셨어요?",
    "note": "",
    "tags": [],
@@ -175,8 +171,6 @@
     ]
    ],
    "emotion": "amused",
-   "tl_f": "Cãi với ai vậy em?",
-   "rd_f": "까이 버이 아이 버이 엠?",
    "ko_f": "누구랑 싸웠어요?"
   },
   {
@@ -205,8 +199,7 @@
      "더우"
     ]
    ],
-   "emotion": "cheerful",
-   "ko_f": "주차 자리를 뺏은 어떤 언니요."
+   "emotion": "cheerful"
   },
   {
    "num": 7,
@@ -260,7 +253,6 @@
     ]
    ],
    "emotion": "flustered",
-   "ko_f": "네, 맞아요… 어… 설마 그게 언니세요?",
    "emoji": "😅"
   }
  ],

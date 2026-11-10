@@ -1,0 +1,19 @@
+twist 6
+[m]
+1 A polite | Cô ơi, cho cháu một ổ bánh mì ạ. | 아주머니, 반미 하나 주세요.
+2 B cheerful | Có ngay! Cháu ăn cay được không? | 금방 돼! 매운 거 먹을 수 있어?
+3 A cheerful | Dạ cháu ăn cay giỏi lắm cô ạ. | 네, 저 매운 거 잘 먹어요.
+4 B amused | Thế cô cho nhiều ớt nhé. | 그럼 고추 듬뿍 넣어 줄게.
+5 A surprised | Dạ… ơ sao đỏ hết thế cô? | 네… 어, 왜 이렇게 새빨개요?
+6 B teasing | Ớt chỉ thiên đấy! Người Việt ăn cũng khóc. | 쥐똥고추야! 베트남 사람도 먹으면 운다니까.
+7 A shout | Trời ơi cay quá! Cô cho cháu xin cốc nước! | 아이고… 너무 매워요! 물 좀 주세요!
+8 B amused | Nước mía đây. Mặt cháu đỏ hết rồi kìa! | 자, 사탕수수 주스. 얼굴 빨개진 거 장난 아니네!
+[f]
+1 A polite | Cô ơi, cho cháu một ổ bánh mì ạ. | 아주머니, 반미 하나 주세요.
+2 B cheerful | Có ngay! Cháu ăn cay được không? | 금방 돼! 매운 거 먹을 수 있어?
+3 A cheerful | Dạ cháu ăn cay giỏi lắm cô ạ. | 네, 저 매운 거 잘 먹어요.
+4 B amused | Thế cô cho nhiều ớt nhé. | 그럼 고추 듬뿍 넣어 줄게.
+5 A surprised | Dạ… ơ sao đỏ hết thế cô? | 네… 어, 왜 이렇게 새빨개요?
+6 B teasing | Ớt chỉ thiên đấy! Người Việt ăn cũng khóc. | 쥐똥고추야! 베트남 사람도 먹으면 운다니까.
+7 A shout | Trời ơi cay quá! Cô cho cháu xin cốc nước! | 아이고… 너무 매워요! 물 좀 주세요!
+8 B amused | Nước mía đây. Mặt cháu đỏ hết rồi kìa! | 자, 사탕수수 주스. 얼굴 빨개진 거 장난 아니네!
