@@ -22,15 +22,15 @@
  "twist_type": "chaos",
  "flags": [],
  "expressions": [],
- "review": "2026-11-06 초안, Grok 재작성 대기",
+ "review": "2026-11-06 초안, Grok 재작성 대기 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Anh ơi, cầm lồng đèn đi với tụi em!",
-   "rd": "· · · · · · · · ·",
-   "ko": "같이 등 들고 가요!",
+   "tl": "Anh ơi, cầm lồng đèn đi với tụi em nha!",
+   "rd": "안 어이, 껌 롱 댄 디 버이 뚜이 엠 냐!",
+   "ko": "형, 우리랑 같이 등 들고 가요!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -38,26 +38,30 @@
     [
      "cầm",
      "cầm",
-     "·"
+     "껌"
     ],
     [
      "lồng",
      "lồng",
-     "·"
+     "롱"
     ],
     [
      "đèn",
      "đèn",
-     "·"
+     "댄"
     ]
    ],
-   "tl_f": "Chị ơi, cầm lồng đèn đi với tụi em!"
+   "emotion": "excited",
+   "tl_f": "Chị ơi, cầm lồng đèn đi với tụi em nha!",
+   "rd_f": "찌 어이, 껌 롱 댄 디 버이 뚜이 엠 냐!",
+   "ko_f": "누나, 우리랑 같이 등 들고 가요!",
+   "emoji": "😆"
   },
   {
    "num": 2,
    "speaker": "A",
    "tl": "Ủa, mình đi đâu vậy bé?",
-   "rd": "· · · · · ·",
+   "rd": "우어, 민 디 더우 버이 배?",
    "ko": "어, 어디 가는데?",
    "note": "",
    "tags": [],
@@ -66,20 +70,21 @@
     [
      "đâu",
      "đâu",
-     "·"
+     "더우"
     ],
     [
      "bé",
      "bé",
-     "·"
+     "배"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 3,
    "speaker": "B",
    "tl": "Đi hết xóm, vừa đi vừa hát nha!",
-   "rd": "· · · · · · · ·",
+   "rd": "디 헷 쏨, 브어 디 브어 핫 냐!",
    "ko": "동네 한 바퀴요, 노래하면서요!",
    "note": "",
    "tags": [],
@@ -88,31 +93,33 @@
     [
      "xóm",
      "xóm",
-     "·"
+     "쏨"
     ],
     [
      "vừa",
      "vừa",
-     "·"
+     "브어"
     ],
     [
      "vừa",
      "vừa",
-     "·"
+     "브어"
     ],
     [
      "hát",
      "hát",
-     "·"
+     "핫"
     ]
-   ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
   },
   {
    "num": 4,
    "speaker": "A",
    "tl": "Anh hông biết hát tiếng Việt đâu.",
-   "rd": "· · · · · · ·",
-   "ko": "베트남 노래 못 하는데.",
+   "rd": "안 홍 비엣 핫 띠엥 비엣 더우.",
+   "ko": "형은 베트남 노래 못 하는데.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -120,37 +127,40 @@
     [
      "biết",
      "biết",
-     "·"
+     "비엣"
     ],
     [
      "hát",
      "hát",
-     "·"
+     "핫"
     ],
     [
      "tiếng",
      "tiếng",
-     "·"
+     "띠엥"
     ],
     [
      "Việt",
      "việt",
-     "·"
+     "비엣"
     ],
     [
      "đâu",
      "đâu",
-     "·"
+     "더우"
     ]
    ],
-   "tl_f": "Chị hông biết hát tiếng Việt đâu."
+   "emotion": "worried",
+   "tl_f": "Chị hông biết hát tiếng Việt đâu.",
+   "rd_f": "찌 홍 비엣 핫 띠엥 비엣 더우.",
+   "ko_f": "누나는 베트남 노래 못 하는데."
   },
   {
    "num": 5,
    "speaker": "B",
    "tl": "Dễ lắm! Anh cứ hát theo tụi em.",
-   "rd": "· · · · · · · ·",
-   "ko": "쉬워요! 따라 부르면 돼요.",
+   "rd": "예 람! 안 끄 핫 테오 뚜이 엠.",
+   "ko": "쉬워요! 우리 따라 부르면 돼요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -158,27 +168,29 @@
     [
      "Dễ",
      "dễ",
-     "·"
+     "예"
     ],
     [
      "cứ",
      "cứ",
-     "·"
+     "끄"
     ],
     [
      "hát",
      "hát",
-     "·"
+     "핫"
     ]
    ],
-   "tl_f": "Dễ lắm! Chị cứ hát theo tụi em."
+   "emotion": "cheerful",
+   "tl_f": "Dễ lắm! Chị cứ hát theo tụi em.",
+   "rd_f": "예 람! 찌 끄 핫 테오 뚜이 엠."
   },
   {
    "num": 6,
    "speaker": "A",
    "tl": "Ủa, sao tụi em cười anh vậy?",
-   "rd": "· · · · · · ·",
-   "ko": "어, 왜 웃어?",
+   "rd": "우어, 싸오 뚜이 엠 끄어이 안 버이?",
+   "ko": "어, 왜 형 보고 웃어?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -186,17 +198,21 @@
     [
      "cười",
      "cười",
-     "·"
+     "끄어이"
     ]
    ],
-   "tl_f": "Ủa, sao tụi em cười chị vậy?"
+   "emotion": "amused",
+   "tl_f": "Ủa, sao tụi em cười chị vậy?",
+   "rd_f": "우어, 싸오 뚜이 엠 끄어이 찌 버이?",
+   "ko_f": "어, 왜 누나 보고 웃어?",
+   "emoji": "😂"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Anh hát to nhất xóm luôn đó!",
-   "rd": "· · · · · · ·",
-   "ko": "동네에서 제일 크게 불러요!",
+   "tl": "Anh hát to nhất xóm luôn đó! Má em ra kìa.",
+   "rd": "안 핫 또 녓 쏨 루온 도! 마 엠 라 끼어.",
+   "ko": "형 동네에서 제일 크게 불러요! 엄마 나왔다.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -204,43 +220,69 @@
     [
      "hát",
      "hát",
-     "·"
+     "핫"
     ],
     [
      "nhất",
      "nhất",
-     "·"
+     "녓"
     ],
     [
      "xóm",
      "xóm",
-     "·"
+     "쏨"
+    ],
+    [
+     "Má",
+     "má",
+     "마"
     ]
    ],
-   "tl_f": "Chị hát to nhất xóm luôn đó!"
+   "emotion": "teasing",
+   "tl_f": "Chị hát to nhất xóm luôn đó! Má em ra kìa.",
+   "rd_f": "찌 핫 또 녓 쏨 루온 도! 마 엠 라 끼어.",
+   "ko_f": "누나 동네에서 제일 크게 불러요! 엄마 나왔다."
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Vậy sao má em cho anh bánh trung thu?",
-   "rd": "· · · · · · · · ·",
-   "ko": "그런데 왜 너희 엄마가 월병을 주시지?",
+   "tl": "Má em cho anh bánh trung thu… rồi biểu anh hát nhỏ lại.",
+   "rd": "마 엠 쪼 안 반 쭝 투… 로이 비에우 안 핫 뇨 라이.",
+   "ko": "너희 엄마가 월병을 주시면서… 좀 작게 부르래.",
    "note": "",
    "tags": [],
    "twist": true,
    "lemmas": [
     [
+     "Má",
      "má",
-     "má",
-     "·"
+     "마"
     ],
     [
      "bánh trung thu",
      "bánh trung thu",
-     "· · ·"
+     "반 쭝 투"
+    ],
+    [
+     "biểu",
+     "biểu",
+     "비에우"
+    ],
+    [
+     "hát",
+     "hát",
+     "핫"
+    ],
+    [
+     "nhỏ",
+     "nhỏ",
+     "뇨"
     ]
    ],
-   "tl_f": "Vậy sao má em cho chị bánh trung thu?"
+   "emotion": "flustered",
+   "tl_f": "Má em cho chị bánh trung thu… rồi biểu chị hát nhỏ lại.",
+   "rd_f": "마 엠 쪼 찌 반 쭝 투… 로이 비에우 찌 핫 뇨 라이."
   }
- ]
+ ],
+ "f_written": true
 }

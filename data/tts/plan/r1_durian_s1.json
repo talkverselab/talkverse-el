@@ -1,0 +1,32 @@
+{
+ "ep": "r1_durian_s1",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": [
+   "teasing"
+  ],
+  "2": [
+   "surprised"
+  ],
+  "3": [
+   "amused"
+  ],
+  "4": [
+   "excited"
+  ],
+  "5": [
+   "cheerful"
+  ],
+  "6": [
+   "cheerful"
+  ],
+  "7": [
+   "worried"
+  ],
+  "8": [
+   "flustered"
+  ]
+ }
+}

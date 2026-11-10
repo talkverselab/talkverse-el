@@ -1,0 +1,20 @@
+twist 7
+read giành=얀 giới=여이 thiệu=티에우
+[m]
+1 B polite | Mời anh ngồi. Anh giới thiệu bản thân đi. | 앉으세요. 자기소개 해 보세요.
+2 A polite | Dạ, em là người Hàn Quốc, ba mươi tuổi. | 네, 저는 한국 사람이고 서른 살입니다.
+3 B cheerful | Anh nói tiếng Việt được nhiều hông? | 베트남어는 잘하세요?
+4 A cheerful | Dạ được. Hôm qua em còn cãi lộn được luôn. | 네. 어제는 말싸움까지 했어요.
+5 B amused | Cãi với ai vậy anh? | 누구랑 싸우셨어요?
+6 A cheerful | Dạ một chị giành chỗ đậu xe với em. | 주차 자리를 뺏은 어떤 여자분이요.
+7 B surprised | Chị đó mặc áo đỏ phải hông? | 그분, 빨간 옷 입고 있었죠?
+8 A flustered | Dạ đúng… Ủa… là chị hả? | 네, 맞아요… 어… 설마 그분이세요?
+[f]
+1 B polite | Mời em ngồi. Em giới thiệu bản thân đi. | 앉으세요. 자기소개 해 보세요.
+2 A polite | Dạ, em là người Hàn Quốc, ba mươi tuổi. | 네, 저는 한국 사람이고 서른 살입니다.
+3 B cheerful | Em nói tiếng Việt được nhiều hông? | 베트남어는 잘해요?
+4 A cheerful | Dạ được. Hôm qua em còn cãi lộn được luôn. | 네. 어제는 말싸움까지 했어요.
+5 B amused | Cãi với ai vậy em? | 누구랑 싸웠어요?
+6 A cheerful | Dạ một chị giành chỗ đậu xe với em. | 주차 자리를 뺏은 어떤 언니요.
+7 B surprised | Chị đó mặc áo đỏ phải hông? | 그 사람, 빨간 옷 입고 있었죠?
+8 A flustered | Dạ đúng… Ủa… là chị hả? | 네, 맞아요… 어… 설마 그게 언니세요?

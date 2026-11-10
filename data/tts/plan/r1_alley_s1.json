@@ -1,0 +1,32 @@
+{
+ "ep": "r1_alley_s1",
+ "cast": {
+  "B": "woman_o"
+ },
+ "turns": {
+  "1": [
+   "polite"
+  ],
+  "2": [
+   "cheerful"
+  ],
+  "3": [
+   "surprised"
+  ],
+  "4": [
+   "gentle"
+  ],
+  "5": [
+   "surprised"
+  ],
+  "6": [
+   "teasing"
+  ],
+  "7": [
+   "flustered"
+  ],
+  "8": [
+   "gentle"
+  ]
+ }
+}

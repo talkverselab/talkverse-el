@@ -1,0 +1,32 @@
+{
+ "ep": "r1_midautumn_s1",
+ "cast": {
+  "B": "kid"
+ },
+ "turns": {
+  "1": [
+   "excited"
+  ],
+  "2": [
+   "surprised"
+  ],
+  "3": [
+   "cheerful"
+  ],
+  "4": [
+   "worried"
+  ],
+  "5": [
+   "cheerful"
+  ],
+  "6": [
+   "amused"
+  ],
+  "7": [
+   "teasing"
+  ],
+  "8": [
+   "flustered"
+  ]
+ }
+}

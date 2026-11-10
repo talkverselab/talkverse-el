@@ -22,15 +22,15 @@
  "twist_type": "reveal",
  "flags": [],
  "expressions": [],
- "review": "2026-11-06 초안, Grok 재작성 대기",
+ "review": "2026-11-06 초안, Grok 재작성 대기 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Mời anh ngồi. Anh giới thiệu đi.",
-   "rd": "· · · · · · ·",
-   "ko": "앉으세요. 소개해 보세요.",
+   "tl": "Mời anh ngồi. Anh giới thiệu bản thân đi.",
+   "rd": "머이 안 응오이. 안 여이 티에우 반 턴 디.",
+   "ko": "앉으세요. 자기소개 해 보세요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -38,27 +38,34 @@
     [
      "Mời",
      "mời",
-     "·"
+     "머이"
     ],
     [
      "ngồi",
      "ngồi",
-     "·"
+     "응오이"
     ],
     [
      "giới thiệu",
      "giới thiệu",
-     "· ·"
+     "여이 티에우"
+    ],
+    [
+     "bản thân",
+     "bản thân",
+     "반 턴"
     ]
    ],
-   "tl_f": "Mời chị ngồi. Chị giới thiệu đi."
+   "emotion": "polite",
+   "tl_f": "Mời em ngồi. Em giới thiệu bản thân đi.",
+   "rd_f": "머이 엠 응오이. 엠 여이 티에우 반 턴 디."
   },
   {
    "num": 2,
    "speaker": "A",
    "tl": "Dạ, em là người Hàn Quốc, ba mươi tuổi.",
-   "rd": "· · · · · · · · ·",
-   "ko": "네, 저는 한국인이고 서른 살입니다.",
+   "rd": "야, 엠 라 응어이 한 꾸옥, 바 므어이 뚜오이.",
+   "ko": "네, 저는 한국 사람이고 서른 살입니다.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -66,30 +73,31 @@
     [
      "người",
      "người",
-     "·"
+     "응어이"
     ],
     [
      "Hàn Quốc",
      "hàn quốc",
-     "· ·"
+     "한 꾸옥"
     ],
     [
      "ba mươi",
      "ba mươi",
-     "· ·"
+     "바 므어이"
     ],
     [
      "tuổi",
      "tuổi",
-     "·"
+     "뚜오이"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 3,
    "speaker": "B",
    "tl": "Anh nói tiếng Việt được nhiều hông?",
-   "rd": "· · · · · · ·",
+   "rd": "안 노이 띠엥 비엣 득 니에우 홍?",
    "ko": "베트남어는 잘하세요?",
    "note": "",
    "tags": [],
@@ -98,31 +106,35 @@
     [
      "nói",
      "nói",
-     "·"
+     "노이"
     ],
     [
      "tiếng",
      "tiếng",
-     "·"
+     "띠엥"
     ],
     [
      "Việt",
      "việt",
-     "·"
+     "비엣"
     ],
     [
      "nhiều",
      "nhiều",
-     "·"
+     "니에우"
     ]
    ],
-   "tl_f": "Chị nói tiếng Việt được nhiều hông?"
+   "emotion": "cheerful",
+   "tl_f": "Em nói tiếng Việt được nhiều hông?",
+   "rd_f": "엠 노이 띠엥 비엣 득 니에우 홍?",
+   "ko_f": "베트남어는 잘해요?",
+   "emoji": "😊"
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Dạ được. Hôm qua em còn cãi lộn được.",
-   "rd": "· · · · · · · · ·",
+   "tl": "Dạ được. Hôm qua em còn cãi lộn được luôn.",
+   "rd": "야 득. 홈 꽈 엠 꼰 까이 롱 득 루온.",
    "ko": "네. 어제는 말싸움까지 했어요.",
    "note": "",
    "tags": [],
@@ -131,26 +143,27 @@
     [
      "Hôm qua",
      "hôm qua",
-     "· ·"
+     "홈 꽈"
     ],
     [
      "còn",
      "còn",
-     "·"
+     "꼰"
     ],
     [
      "cãi lộn",
      "cãi lộn",
-     "· ·"
+     "까이 롱"
     ]
-   ]
+   ],
+   "emotion": "cheerful"
   },
   {
    "num": 5,
    "speaker": "B",
    "tl": "Cãi với ai vậy anh?",
-   "rd": "· · · · ·",
-   "ko": "누구랑요?",
+   "rd": "까이 버이 아이 버이 안?",
+   "ko": "누구랑 싸우셨어요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -158,17 +171,20 @@
     [
      "Cãi",
      "cãi",
-     "·"
+     "까이"
     ]
    ],
-   "tl_f": "Cãi với ai vậy chị?"
+   "emotion": "amused",
+   "tl_f": "Cãi với ai vậy em?",
+   "rd_f": "까이 버이 아이 버이 엠?",
+   "ko_f": "누구랑 싸웠어요?"
   },
   {
    "num": 6,
    "speaker": "A",
    "tl": "Dạ một chị giành chỗ đậu xe với em.",
-   "rd": "· · · · · · · · ·",
-   "ko": "주차 자리를 뺏은 어떤 분이요.",
+   "rd": "야 못 찌 얀 쪼 더우 쎄 버이 엠.",
+   "ko": "주차 자리를 뺏은 어떤 여자분이요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -176,26 +192,28 @@
     [
      "giành",
      "giành",
-     "·"
+     "얀"
     ],
     [
      "chỗ",
      "chỗ",
-     "·"
+     "쪼"
     ],
     [
      "đậu",
      "đậu",
-     "·"
+     "더우"
     ]
-   ]
+   ],
+   "emotion": "cheerful",
+   "ko_f": "주차 자리를 뺏은 어떤 언니요."
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Chị đó mặc áo đỏ, phải hông?",
-   "rd": "· · · · · · ·",
-   "ko": "그 사람, 빨간 옷 입었죠?",
+   "tl": "Chị đó mặc áo đỏ phải hông?",
+   "rd": "찌 도 막 아오 도 파이 홍?",
+   "ko": "그분, 빨간 옷 입고 있었죠?",
    "note": "",
    "tags": [],
    "twist": true,
@@ -203,31 +221,34 @@
     [
      "mặc",
      "mặc",
-     "·"
+     "막"
     ],
     [
      "áo",
      "áo",
-     "·"
+     "아오"
     ],
     [
      "đỏ",
      "đỏ",
-     "·"
+     "도"
     ],
     [
      "phải",
      "phải",
-     "·"
+     "파이"
     ]
-   ]
+   ],
+   "emotion": "surprised",
+   "ko_f": "그 사람, 빨간 옷 입고 있었죠?",
+   "emoji": "😮"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Dạ đúng… Ủa… chị hả?",
-   "rd": "· · · · ·",
-   "ko": "네, 맞… 어… 혹시?",
+   "tl": "Dạ đúng… Ủa… là chị hả?",
+   "rd": "야 둥… 우어… 라 찌 하?",
+   "ko": "네, 맞아요… 어… 설마 그분이세요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -235,9 +256,13 @@
     [
      "đúng",
      "đúng",
-     "·"
+     "둥"
     ]
-   ]
+   ],
+   "emotion": "flustered",
+   "ko_f": "네, 맞아요… 어… 설마 그게 언니세요?",
+   "emoji": "😅"
   }
- ]
+ ],
+ "f_written": true
 }

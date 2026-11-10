@@ -22,15 +22,15 @@
  "twist_type": "chaos",
  "flags": [],
  "expressions": [],
- "review": "2026-11-06 초안, Grok 재작성 대기",
+ "review": "2026-11-06 초안, Grok 재작성 대기 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Ông ăn thử sầu riêng đi, ngon lắm.",
-   "rd": "· · · · · · · ·",
-   "ko": "두리안 먹어 봐, 맛있어.",
+   "tl": "Ông ăn thử sầu riêng đi, ngon ghê nha.",
+   "rd": "옹 안 트 써우 리엥 디, 응온 게 냐.",
+   "ko": "두리안 좀 먹어 봐, 진짜 맛있어.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -38,32 +38,35 @@
     [
      "ăn",
      "ăn",
-     "·"
+     "안"
     ],
     [
      "thử",
      "thử",
-     "·"
+     "트"
     ],
     [
      "sầu",
      "sầu",
-     "·"
+     "써우"
     ],
     [
      "riêng",
      "riêng",
-     "·"
+     "리엥"
     ]
    ],
-   "tl_f": "Bà ăn thử sầu riêng đi, ngon lắm."
+   "emotion": "teasing",
+   "tl_f": "Bà ăn thử sầu riêng đi, ngon ghê nha.",
+   "rd_f": "바 안 트 써우 리엥 디, 응온 게 냐.",
+   "emoji": "😜"
   },
   {
    "num": 2,
    "speaker": "A",
    "tl": "Mùi gì ghê vậy bà? Xì ga hả?",
-   "rd": "· · · · · · · ·",
-   "ko": "무슨 냄새야? 가스 샜어?",
+   "rd": "무이 이 게 버이 바? 씨 가 하?",
+   "ko": "무슨 냄새야? 가스 새는 거야?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -71,26 +74,48 @@
     [
      "Mùi",
      "mùi",
-     "·"
+     "무이"
     ],
     [
      "gì",
      "gì",
-     "·"
+     "이"
     ],
     [
      "Xì",
      "xì",
-     "·"
+     "씨"
     ]
-   ]
+   ],
+   "emotion": "surprised",
+   "tl_f": "Trời, mùi gì ghê vậy bà? Xì ga hả?",
+   "rd_f": "쩌이, 무이 이 게 버이 바? 씨 가 하?",
+   "ko_f": "헐, 무슨 냄새야? 가스 새는 거야?",
+   "lemmas_f": [
+    [
+     "mùi",
+     "mùi",
+     "무이"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ],
+    [
+     "Xì",
+     "xì",
+     "씨"
+    ]
+   ],
+   "emoji": "😮"
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Mùi thơm mà. Nhắm mắt ăn đi.",
-   "rd": "· · · · · · ·",
-   "ko": "향긋한 거야. 눈 감고 먹어.",
+   "tl": "Mùi thơm mà ông. Nhắm mắt ăn đi nha.",
+   "rd": "무이 텀 마 옹. 냠 맛 안 디 냐.",
+   "ko": "향긋한 거야. 눈 감고 먹어 봐.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -98,31 +123,35 @@
     [
      "Mùi",
      "mùi",
-     "·"
+     "무이"
     ],
     [
      "thơm",
      "thơm",
-     "·"
+     "텀"
     ],
     [
      "Nhắm mắt",
      "nhắm mắt",
-     "· ·"
+     "냠 맛"
     ],
     [
      "ăn",
      "ăn",
-     "·"
+     "안"
     ]
-   ]
+   ],
+   "emotion": "amused",
+   "tl_f": "Mùi thơm mà bà. Nhắm mắt ăn đi nha.",
+   "rd_f": "무이 텀 마 바. 냠 맛 안 디 냐.",
+   "emoji": "😂"
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Ủa… ngọt ghê. Cho tui miếng nữa.",
-   "rd": "· · · · · · ·",
-   "ko": "어… 엄청 달다. 한 조각 더 줘.",
+   "tl": "Ủa… ngọt thiệt. Cho tui miếng nữa đi.",
+   "rd": "우어… 응옷 티엣. 쪼 뚜이 미엥 느어 디.",
+   "ko": "어… 진짜 달다. 한 조각만 더 줘.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -130,21 +159,29 @@
     [
      "ngọt",
      "ngọt",
-     "·"
+     "응옷"
+    ],
+    [
+     "thiệt",
+     "thiệt",
+     "티엣"
     ],
     [
      "miếng",
      "miếng",
-     "·"
+     "미엥"
     ]
-   ]
+   ],
+   "emotion": "excited",
+   "tl_f": "Ủa… ngọt thiệt. Cho tui miếng nữa đi bà.",
+   "rd_f": "우어… 응옷 티엣. 쪼 뚜이 미엥 느어 디 바."
   },
   {
    "num": 5,
    "speaker": "B",
    "tl": "Thấy chưa? Tui nói rồi mà.",
-   "rd": "· · · · · ·",
-   "ko": "거봐, 내가 말했지.",
+   "rd": "터이 쯔어? 뚜이 노이 로이 마.",
+   "ko": "거봐, 내가 말했잖아.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -152,25 +189,27 @@
     [
      "Thấy",
      "thấy",
-     "·"
+     "터이"
     ],
     [
      "chưa",
      "chưa",
-     "·"
+     "쯔어"
     ],
     [
      "nói",
      "nói",
-     "·"
+     "노이"
     ]
-   ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Vậy đem về khách sạn ăn nha.",
-   "rd": "· · · · · · ·",
+   "tl": "Vậy đem về khách sạn ăn nha bà.",
+   "rd": "버이 뎀 베 칵 산 안 냐 바.",
    "ko": "그럼 호텔 가져가서 먹자.",
    "note": "",
    "tags": [],
@@ -179,17 +218,33 @@
     [
      "đem",
      "đem",
-     "·"
+     "뎀"
     ],
     [
      "khách sạn",
      "khách sạn",
-     "· ·"
+     "칵 산"
     ],
     [
      "ăn",
      "ăn",
-     "·"
+     "안"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Vậy mua về khách sạn ăn nha bà.",
+   "rd_f": "버이 무어 베 칵 산 안 냐 바.",
+   "ko_f": "그럼 사서 호텔 가서 먹자.",
+   "lemmas_f": [
+    [
+     "khách sạn",
+     "khách sạn",
+     "칵 산"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
     ]
    ]
   },
@@ -197,7 +252,7 @@
    "num": 7,
    "speaker": "B",
    "tl": "Hông được! Khách sạn cấm sầu riêng đó.",
-   "rd": "· · · · · · · ·",
+   "rd": "홍 득! 칵 산 껌 써우 리엥 도.",
    "ko": "안 돼! 호텔은 두리안 금지야.",
    "note": "",
    "tags": [],
@@ -206,26 +261,28 @@
     [
      "Khách sạn",
      "khách sạn",
-     "· ·"
+     "칵 산"
     ],
     [
      "cấm",
      "cấm",
-     "·"
+     "껌"
     ],
     [
      "sầu riêng",
      "sầu riêng",
-     "· ·"
+     "써우 리엥"
     ]
-   ]
+   ],
+   "emotion": "worried",
+   "emoji": "😟"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Trễ rồi. Trong ba lô tui có hai trái.",
-   "rd": "· · · · · · · · ·",
-   "ko": "늦었어. 내 배낭에 두 통 있어.",
+   "tl": "Trễ rồi. Ba lô tui có hai trái luôn.",
+   "rd": "쩨 로이. 바 로 뚜이 꼬 하이 짜이 루온.",
+   "ko": "늦었어. 내 배낭에 벌써 두 통 있어.",
    "note": "",
    "tags": [],
    "twist": true,
@@ -233,19 +290,23 @@
     [
      "Trễ",
      "trễ",
-     "·"
+     "쩨"
     ],
     [
-     "lô",
-     "lô",
-     "·"
+     "Ba lô",
+     "ba lô",
+     "바 로"
     ],
     [
      "trái",
      "trái",
-     "·"
+     "짜이"
     ]
-   ]
+   ],
+   "emotion": "flustered",
+   "tl_f": "Trễ rồi bà. Ba lô tui có hai trái luôn.",
+   "rd_f": "쩨 로이 바. 바 로 뚜이 꼬 하이 짜이 루온."
   }
- ]
+ ],
+ "f_written": true
 }

@@ -1,0 +1,20 @@
+twist 8
+read dành=얀 ngực=응윽 rộng=롱
+[m]
+1 B cheerful | Anh đứng thẳng lên đi, em đo vai nha. | 똑바로 서 보세요, 어깨 잴게요.
+2 A amused | Đo gì mà lâu vậy em? | 뭘 그렇게 오래 재요?
+3 B teasing | Tại anh cứ nhúc nhích hoài à. | 자꾸 움직이시잖아요.
+4 A flustered | Tại tim anh đập nhanh ghê. | 심장이 너무 빨리 뛰어서요.
+5 B amused | Cái đó em đâu có đo được. | 그건 제가 못 재요.
+6 A shy | Vậy may rộng chỗ ngực chút nha. | 그럼 가슴 쪽을 좀 넉넉하게 해 주세요.
+7 B surprised | Rộng chi vậy anh? | 왜 넉넉하게요?
+8 A gentle | Để dành chỗ cho em đó. | 그쪽 자리 남겨 두려고요.
+[f]
+1 B cheerful | Em đứng thẳng lên đi, anh đo vai nha. | 똑바로 서 봐요, 어깨 잴게요.
+2 A amused | Đo gì mà lâu vậy anh? | 뭘 그렇게 오래 재요?
+3 B teasing | Tại em cứ nhúc nhích hoài à. | 자꾸 움직이잖아요.
+4 A flustered | Tại tim em đập nhanh quá à. | 심장이 너무 빨리 뛰어서요.
+5 B amused | Cái đó anh đâu có đo được. | 그건 내가 못 재요.
+6 A shy | Vậy may rộng chỗ ngực chút nha anh. | 그럼 가슴 쪽을 좀 넉넉하게 해 줘요.
+7 B surprised | Rộng chi vậy em? | 왜 넉넉하게요?
+8 A gentle | Để dành chỗ cho anh đó. | 오빠 자리 남겨 두려고요.
