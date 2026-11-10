@@ -63,9 +63,9 @@
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Anh qua đây nè, đứng dưới mái hiên với em nha.",
-   "rd": "안 꽈 더이 네, 등 으어이 마이 히엔 버이 엠 냐.",
-   "ko": "이리 와요, 저랑 처마 밑에 서요.",
+   "tl": "Anh vô đây trú mưa với em nè.",
+   "rd": "안 보 더이 쭈 므어 버이 엠 네.",
+   "ko": "이리 와서 저랑 비 피해요.",
    "note": "mái hiên = 처마 — 여성이 먼저 다가감",
    "tags": [],
    "twist": false,
@@ -76,24 +76,20 @@
      "더이"
     ],
     [
-     "đứng",
-     "đứng",
-     "등"
+     "trú",
+     "trú",
+     "쭈"
     ],
     [
-     "dưới",
-     "dưới",
-     "으어이"
-    ],
-    [
-     "mái hiên",
-     "mái hiên",
-     "마이 히엔"
+     "mưa",
+     "mưa",
+     "므어"
     ]
    ],
    "emotion": "gentle",
-   "tl_f": "Em qua đây nè, đứng dưới mái hiên với anh nha.",
-   "rd_f": "엠 꽈 더이 네, 등 으어이 마이 히엔 버이 안 냐.",
+   "tl_f": "Em vô đây trú mưa với anh nè.",
+   "rd_f": "엠 보 더이 쭈 므어 버이 안 네.",
+   "ko_f": "이리 와서 나랑 비 피해요.",
    "emoji": "🥰"
   },
   {
@@ -130,6 +126,7 @@
    "emotion": "polite",
    "tl_f": "Dạ, cảm ơn anh. Mưa Sài Gòn lúc nào cũng vậy hả?",
    "rd_f": "야, 깜 언 안. 므어 싸이 곤 룩 나오 꿍 버이 하?",
+   "ko_f": "네, 고마워요. 사이공 비는 늘 이래요?",
    "lemmas_f": [
     [
      "cảm ơn",

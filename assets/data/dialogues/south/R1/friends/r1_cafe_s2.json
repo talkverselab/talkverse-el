@@ -147,17 +147,16 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Rau của anh nè.",
-   "rd": "라우 꾸어 안 네.",
+   "tl": "Dạ rau nè anh.",
+   "rd": "야 라우 네 안.",
    "ko": "채소 여기 있어요.",
    "note": "rau = 채소(곁들이는 허브)",
    "tags": [],
    "twist": false,
    "lemmas": [],
    "emotion": "gentle",
-   "tl_f": "Rau của chị nè.",
-   "rd_f": "라우 꾸어 찌 네.",
-   "emoji": "😌"
+   "tl_f": "Dạ rau nè chị.",
+   "rd_f": "야 라우 네 찌."
   },
   {
    "num": 6,

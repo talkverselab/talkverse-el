@@ -59,23 +59,55 @@
     ]
    ],
    "emotion": "polite",
-   "tl_f": "Em ơi, bàn này còn trống hông em?",
-   "rd_f": "엠 어이, 반 나이 꼰 쫑 홍 엠?"
+   "tl_f": "Xin lỗi, bàn này còn trống hông em?",
+   "rd_f": "씬 로이, 반 나이 꼰 쫑 홍 엠?",
+   "lemmas_f": [
+    [
+     "Xin lỗi",
+     "xin lỗi",
+     "씬 로이"
+    ],
+    [
+     "bàn",
+     "bàn",
+     "반"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "trống",
+     "trống",
+     "쫑"
+    ]
+   ]
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Còn đó. Em ngồi đi nha.",
-   "rd": "꼰 도. 엠 응오이 디 냐.",
+   "tl": "Dạ còn trống. Mời em ngồi nha.",
+   "rd": "야 꼰 쫑. 머이 엠 응오이 냐.",
    "ko": "네, 비었어요. 앉으세요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Còn",
+     "còn",
      "còn",
      "꼰"
+    ],
+    [
+     "trống",
+     "trống",
+     "쫑"
+    ],
+    [
+     "Mời",
+     "mời",
+     "머이"
     ],
     [
      "ngồi",
@@ -220,7 +252,7 @@
    "speaker": "A",
    "tl": "Trời… tại ớt chứ bộ, đâu phải tại anh!",
    "rd": "쩌이… 따이 엇 쯔 보, 더우 파이 따이 안!",
-   "ko": "아이고… 고추 때문이지, 울고 싶어서 운 게 아니에요!",
+   "ko": "아이고… 고추 때문이지, 제 탓 아니에요!",
    "note": "chứ bộ = ~잖아(남부 항변) · đâu phải = ~가 아니다",
    "tags": [],
    "twist": false,

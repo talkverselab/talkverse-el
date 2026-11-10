@@ -98,9 +98,9 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Tui nói canh cô chủ nhà mặn quá.",
-   "rd": "뚜이 노이 깐 꼬 쭈 냐 만 꽈.",
-   "ko": "집주인 아주머니 국이 너무 짜다고 했거든.",
+   "tl": "Tui nói canh cô chủ nhà nấu mặn quá.",
+   "rd": "뚜이 노이 깐 꼬 쭈 냐 너우 만 꽈.",
+   "ko": "집주인 아주머니가 끓인 국이 너무 짜다고 했거든.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -119,6 +119,11 @@
      "nhà",
      "nhà",
      "냐"
+    ],
+    [
+     "nấu",
+     "nấu",
+     "너우"
     ],
     [
      "mặn",
@@ -157,9 +162,9 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Vô nhóm gia đình cô, cả họ thấy luôn!",
-   "rd": "보 뇸 야 딘 꼬, 까 호 터이 루온!",
-   "ko": "아주머니 가족 단톡방에, 온 집안이 봤어!",
+   "tl": "Vô nhóm gia đình cô, cả nhà thấy luôn!",
+   "rd": "보 뇸 야 딘 꼬, 까 냐 터이 루온!",
+   "ko": "아주머니 가족 단톡방에, 온 식구가 봤어!",
    "note": "",
    "tags": [],
    "twist": true,
@@ -178,6 +183,11 @@
      "cả",
      "cả",
      "까"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
     ],
     [
      "thấy",
@@ -261,8 +271,8 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Tiêu rồi ông ơi! Tối nay uống nước nhiều nha.",
-   "rd": "띠에우 로이 옹 어이! 또이 나이 우옹 느억 니에우 냐.",
+   "tl": "Tiêu rồi ông ơi! Tối nay uống nhiều nước nha.",
+   "rd": "띠에우 로이 옹 어이! 또이 나이 우옹 니에우 느억 냐.",
    "ko": "망했다! 오늘 밤 물 많이 마셔.",
    "note": "",
    "tags": [],
@@ -284,19 +294,19 @@
      "우옹"
     ],
     [
-     "nước",
-     "nước",
-     "느억"
-    ],
-    [
      "nhiều",
      "nhiều",
      "니에우"
+    ],
+    [
+     "nước",
+     "nước",
+     "느억"
     ]
    ],
    "emotion": "teasing",
-   "tl_f": "Tiêu rồi bà ơi! Tối nay uống nước nhiều nha.",
-   "rd_f": "띠에우 로이 바 어이! 또이 나이 우옹 느억 니에우 냐.",
+   "tl_f": "Tiêu rồi bà ơi! Tối nay uống nhiều nước nha.",
+   "rd_f": "띠에우 로이 바 어이! 또이 나이 우옹 니에우 느억 냐.",
    "emoji": "😜"
   }
  ],

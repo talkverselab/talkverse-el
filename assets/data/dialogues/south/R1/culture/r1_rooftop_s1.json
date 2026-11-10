@@ -36,8 +36,8 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Tối nay đi nhậu ốc với tui hông ông?",
-   "rd": "또이 나이 디 녀우 옥 버이 뚜이 홍 옹?",
+   "tl": "Tối nay đi ăn ốc với tui hông ông?",
+   "rd": "또이 나이 디 안 옥 버이 뚜이 홍 옹?",
    "ko": "오늘 밤 나랑 고둥 먹으러 갈래?",
    "note": "hông = ~할래?(남부 không). ốc = 조개·고둥 요리",
    "tags": [
@@ -51,21 +51,21 @@
      "또이"
     ],
     [
-     "nhậu ốc",
-     "nhậu ốc",
-     "녀우 옥"
+     "ăn ốc",
+     "ăn ốc",
+     "안 옥"
     ]
    ],
    "emotion": "cheerful",
-   "tl_f": "Tối nay đi nhậu ốc với tui hông bà?",
-   "rd_f": "또이 나이 디 녀우 옥 버이 뚜이 홍 바?"
+   "tl_f": "Tối nay đi ăn ốc với tui hông bà?",
+   "rd_f": "또이 나이 디 안 옥 버이 뚜이 홍 바?"
   },
   {
    "num": 2,
    "speaker": "A",
    "tl": "Ốc là cái gì vậy? Ăn được hông ông?",
    "rd": "옥 라 까이 이 버이? 안 득 홍 옹?",
-   "ko": "옥이 뭐야? 먹을 수 있어?",
+   "ko": "고둥이 뭐야? 먹을 수 있는 거야?",
    "note": "là gì vậy = 뭐야",
    "tags": [
     "expr:vậy",
@@ -162,7 +162,7 @@
    "speaker": "B",
    "tl": "Một hai ba, dô!",
    "rd": "못 하이 바, 요!",
-   "ko": "하나 둘 셋, 건배!",
+   "ko": "하나 둘 셋, 요!",
    "note": "dô = 건배 구호(남부, 마시자!)",
    "tags": [
     "expr:dô"
@@ -182,7 +182,7 @@
    "speaker": "A",
    "tl": "Dô! Ủa sao ông cạn ly luôn vậy?",
    "rd": "요! 우어 싸오 옹 깐 리 루온 버이?",
-   "ko": "건배! 어 왜 잔을 다 비워?",
+   "ko": "요! 어 왜 잔을 다 비워?",
    "note": "반전: dô 는 원샷하자는 뜻",
    "tags": [
     "twist:의외 사실",

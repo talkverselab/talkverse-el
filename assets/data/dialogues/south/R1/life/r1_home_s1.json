@@ -64,8 +64,8 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Dạ con ăn rồi bà. No lắm luôn nha.",
-   "rd": "야 꼰 안 로이 바. 노 람 루온 냐.",
+   "tl": "Dạ con ăn rồi bà. No lắm luôn á bà.",
+   "rd": "야 꼰 안 로이 바. 노 람 루온 아 바.",
    "ko": "네, 먹었어요 할머니. 진짜 배불러요.",
    "note": "no = 배부르다",
    "tags": [
@@ -78,10 +78,14 @@
      "ăn",
      "ăn",
      "안"
+    ],
+    [
+     "á",
+     "á",
+     "아"
     ]
    ],
-   "emotion": "polite",
-   "emoji": "🙏"
+   "emotion": "polite"
   },
   {
    "num": 3,

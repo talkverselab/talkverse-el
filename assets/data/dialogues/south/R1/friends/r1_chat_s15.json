@@ -152,9 +152,9 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Trời ơi! Tui bấm lộn rồi! Ông trả lại tui đi!",
-   "rd": "쩌이 어이! 뚜이 밤 롱 로이! 옹 짜 라이 뚜이 디!",
-   "ko": "세상에! 잘못 눌렀어! 돌려줘!",
+   "tl": "Trời ơi! Tui bấm lộn rồi! Chuyển lại cho tui nha!",
+   "rd": "쩌이 어이! 뚜이 밤 롱 로이! 쭈옌 라이 쪼 뚜이 냐!",
+   "ko": "세상에! 잘못 눌렀어! 다시 보내 줘!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -165,14 +165,13 @@
      "밤 롱"
     ],
     [
-     "trả",
-     "trả",
-     "짜"
+     "Chuyển",
+     "chuyển",
+     "쭈옌"
     ]
    ],
    "emotion": "flustered",
-   "tl_f": "Trời ơi! Tui bấm lộn rồi! Bà trả lại tui đi!",
-   "rd_f": "쩌이 어이! 뚜이 밤 롱 로이! 바 짜 라이 뚜이 디!"
+   "emoji": "😅"
   },
   {
    "num": 6,
@@ -218,9 +217,9 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Gì vậy? Cả lớp là mấy người vậy?",
-   "rd": "이 버이? 까 럽 라 머이 응어이 버이?",
-   "ko": "뭐? 반 전체면 몇 명이야?",
+   "tl": "Gì vậy? Lớp mình bao nhiêu người vậy?",
+   "rd": "이 버이? 럽 민 바오 니에우 응어이 버이?",
+   "ko": "뭐? 우리 반 몇 명인데?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -231,14 +230,14 @@
      "이"
     ],
     [
-     "Cả",
-     "cả",
-     "까"
-    ],
-    [
-     "lớp",
+     "Lớp",
      "lớp",
      "럽"
+    ],
+    [
+     "bao nhiêu",
+     "bao nhiêu",
+     "바오 니에우"
     ],
     [
      "người",

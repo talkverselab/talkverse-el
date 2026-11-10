@@ -34,18 +34,13 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Ông ơi, thằng Minh hát dở muốn khóc luôn á.",
-   "rd": "옹 어이, 탕 민 핫 여 무온 콕 루온 아.",
+   "tl": "Ông ơi, Minh hát dở muốn khóc luôn á.",
+   "rd": "옹 어이, 민 핫 여 무온 콕 루온 아.",
    "ko": "야, 민이 노래 진짜 못해서 울 뻔했어.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
-    [
-     "thằng",
-     "thằng",
-     "탕"
-    ],
     [
      "Minh hát",
      "minh hát",
@@ -237,9 +232,9 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Thầy cũng vô nhóm nữa kìa! Ông tiêu rồi!",
-   "rd": "터이 꿍 보 뇸 느어 끼어! 옹 띠에우 로이!",
-   "ko": "선생님도 들어왔어! 너 큰일 났다!",
+   "tl": "Thầy cũng có trong nhóm đó! Ông tiêu rồi!",
+   "rd": "터이 꿍 꼬 쫑 뇸 도! 옹 띠에우 로이!",
+   "ko": "선생님도 방에 계셔! 너 큰일 났다!",
    "note": "",
    "tags": [],
    "twist": true,
@@ -250,9 +245,9 @@
      "터이"
     ],
     [
-     "vô nhóm",
-     "vô nhóm",
-     "보 뇸"
+     "nhóm",
+     "nhóm",
+     "뇸"
     ],
     [
      "tiêu",
@@ -261,8 +256,8 @@
     ]
    ],
    "emotion": "amused",
-   "tl_f": "Thầy cũng vô nhóm nữa kìa! Bà tiêu rồi!",
-   "rd_f": "터이 꿍 보 뇸 느어 끼어! 바 띠에우 로이!"
+   "tl_f": "Thầy cũng có trong nhóm đó! Bà tiêu rồi!",
+   "rd_f": "터이 꿍 꼬 쫑 뇸 도! 바 띠에우 로이!"
   },
   {
    "num": 7,
@@ -302,8 +297,8 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Thầy nói đúng thiệt, Minh hát dở ghê!",
-   "rd": "터이 노이 둥 티엣, 민 핫 여 게!",
+   "tl": "Thầy nói: \"Đúng thiệt, Minh hát dở ghê!\"",
+   "rd": "터이 노이: \"둥 티엣, 민 핫 여 게!\"",
    "ko": "선생님이 '맞아, 민 노래 진짜 못해!'래.",
    "note": "",
    "tags": [],
@@ -320,7 +315,7 @@
      "노이"
     ],
     [
-     "đúng",
+     "Đúng",
      "đúng",
      "둥"
     ],

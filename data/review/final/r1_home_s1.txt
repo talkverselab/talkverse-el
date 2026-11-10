@@ -1,7 +1,7 @@
 twist 7
 [m]
 1 B cheerful | Con về rồi hả? Ăn cơm chưa nè? | 왔니? 밥 먹었어?
-2 A polite | Dạ con ăn rồi bà. No lắm luôn nha. | 네, 먹었어요 할머니. 진짜 배불러요.
+2 A polite | Dạ con ăn rồi bà. No lắm luôn á bà. | 네, 먹었어요 할머니. 진짜 배불러요.
 3 B gentle | Ăn thêm chén chè nè con, còn nóng nè. | 쩨 한 그릇 더 먹어, 아직 따끈해.
 4 A flustered | Dạ… con no thiệt mà bà. Hết nổi rồi. | 에이… 진짜 배부른데요. 더는 못 먹어요.
 5 B worried | Ốm quá vậy! Ăn đi, ngoan bà thương nha. | 너무 말랐어! 먹어, 착하게 먹어야 할머니가 예뻐하지.
@@ -10,7 +10,7 @@ twist 7
 8 A surprised | Cả xóm?! Bà ơi, con mập ú về Hàn Quốc luôn á! | 온 동네요?! 할머니, 저 뚱보 돼서 한국 가겠어요!
 [f]
 1 B cheerful | Con về rồi hả? Ăn cơm chưa nè? | 왔니? 밥 먹었어?
-2 A polite | Dạ con ăn rồi bà. No lắm luôn nha. | 네, 먹었어요 할머니. 진짜 배불러요.
+2 A polite | Dạ con ăn rồi bà. No lắm luôn á bà. | 네, 먹었어요 할머니. 진짜 배불러요.
 3 B gentle | Ăn thêm chén chè nè con, còn nóng nè. | 쩨 한 그릇 더 먹어, 아직 따끈해.
 4 A flustered | Dạ… con no thiệt mà bà. Hết nổi rồi. | 에이… 진짜 배부른데요. 더는 못 먹겠어요.
 5 B worried | Ốm quá vậy! Ăn đi, ngoan bà thương nha. | 너무 말랐어! 먹어, 착하게 먹어야 할머니가 예뻐하지.

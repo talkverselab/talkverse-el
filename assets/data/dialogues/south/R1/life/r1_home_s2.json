@@ -168,18 +168,13 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Ủa sao có tận hai chục người xài vậy bà?",
-   "rd": "우어 싸오 꼬 떤 하이 쭉 응어이 싸이 버이 바?",
+   "tl": "Ủa sao có tới hai chục người xài vậy bà?",
+   "rd": "우어 싸오 꼬 떠이 하이 쭉 응어이 싸이 버이 바?",
    "ko": "어, 왜 스무 명이나 쓰고 있어요?",
    "note": "hai chục = 스물(남부 구어) · xài = 쓰다(남부)",
    "tags": [],
    "twist": true,
    "lemmas": [
-    [
-     "tận",
-     "tận",
-     "떤"
-    ],
     [
      "chục",
      "chục",

@@ -262,9 +262,9 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Thôi khỏi đổi. Bông hồng đó anh tự tặng mình nha!",
-   "rd": "토이 코이 도이. 봉 홍 도 안 뜨 땅 민 냐!",
-   "ko": "안 바꿔도 돼요. 그 장미는 제가 저한테 줄게요!",
+   "tl": "Thôi khỏi đổi. Bông hồng đó để anh giữ luôn nha!",
+   "rd": "토이 코이 도이. 봉 홍 도 데 안 여 루온 냐!",
+   "ko": "안 바꿔도 돼요. 그 장미는 제가 가질게요!",
    "note": "khỏi = ~할 필요 없다(남부) — 심쿵 한 방",
    "tags": [],
    "twist": false,
@@ -280,24 +280,29 @@
      "도이"
     ],
     [
-     "Bông hồng",
-     "bông hồng",
-     "봉 홍"
+     "Bông",
+     "bông",
+     "봉"
     ],
     [
-     "tự",
-     "tự",
-     "뜨"
+     "hồng",
+     "hồng",
+     "홍"
     ],
     [
-     "tặng",
-     "tặng",
-     "땅"
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "giữ",
+     "giữ",
+     "여"
     ]
    ],
    "emotion": "amused",
-   "tl_f": "Thôi khỏi đổi. Bông hồng đó chị tự tặng mình nha!",
-   "rd_f": "토이 코이 도이. 봉 홍 도 찌 뜨 땅 민 냐!",
+   "tl_f": "Thôi khỏi đổi. Bông hồng đó để chị giữ luôn nha!",
+   "rd_f": "토이 코이 도이. 봉 홍 도 데 찌 여 루온 냐!",
    "emoji": "😆"
   }
  ],
