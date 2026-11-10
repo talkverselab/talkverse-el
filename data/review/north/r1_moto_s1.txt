@@ -1,0 +1,19 @@
+twist 4
+[m]
+1 B cheerful | Cháu đặt xe à? Đội mũ vào đi. | 오토바이 부른 거지? 헬멧 써.
+2 A polite | Dạ, cảm ơn chú. Mà mũ này hơi chật ạ. | 고맙습니다 아저씨. 근데 헬멧이 좀 작네요.
+3 B amused | Đầu cháu to thế! Mà app không hiện điểm đến, đi đâu? | 머리 엄청 크네! 근데 앱에 목적지가 안 떠, 어디 가?
+4 A polite | Dạ, Hồ… Hà Tây ạ. | 호… 하떠이요, 아저씨.
+5 B surprised | Hà Tây á? Xa đấy, ba trăm nghìn nhé! | 하떠이? 엄청 멀어, 30만 동이다!
+6 A surprised | Dạ… vâng. Ơ, sao mình đi ra đường cao tốc ạ? | 네… 알겠어요. 어, 왜 고속도로로 가요 아저씨?
+7 B teasing | Đi Hà Tây thì phải đi đường này chứ! | 하떠이 가려면 이 길로 가야지!
+8 A flustered | Nhầm rồi chú ơi! Hồ Tây cơ, quay lại giúp cháu! | 아니에요 아저씨! 호떠이요, 돌아가 주세요!
+[f]
+1 B cheerful | Cháu đặt xe à? Đội mũ vào đi. | 오토바이 부른 거지? 헬멧 써.
+2 A polite | Dạ, cảm ơn chú. Mà mũ này hơi chật ạ. | 고맙습니다 아저씨. 근데 헬멧이 좀 작네요.
+3 B amused | Đầu cháu to thế! Mà app không hiện điểm đến, đi đâu? | 머리 엄청 크네! 근데 앱에 목적지가 안 떠, 어디 가?
+4 A polite | Dạ, Hồ… Hà Tây ạ. | 호… 하떠이요, 아저씨.
+5 B surprised | Hà Tây á? Xa đấy, ba trăm nghìn nhé! | 하떠이? 엄청 멀어, 30만 동이다!
+6 A surprised | Dạ… vâng. Ơ, sao mình đi ra đường cao tốc ạ? | 네… 알겠어요. 어, 왜 고속도로로 가요 아저씨?
+7 B teasing | Đi Hà Tây thì phải đi đường này chứ! | 하떠이 가려면 이 길로 가야지!
+8 A flustered | Nhầm rồi chú ơi! Hồ Tây cơ, quay lại giúp cháu! | 아니에요 아저씨! 호떠이요, 돌아가 주세요!

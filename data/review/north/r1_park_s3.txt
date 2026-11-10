@@ -1,0 +1,19 @@
+twist 6
+[m]
+1 B worried | Ôi, xin lỗi anh, chó nhà em chạy lung tung quá. | 어머, 죄송해요, 저희 강아지가 진짜 막 뛰어다녀서요.
+2 A cheerful | Không sao đâu. Nó đáng yêu quá. | 괜찮아요. 엄청 귀엽네요.
+3 B gentle | Nó tên là Bông. Nó thích anh thật đấy. | 이름은 봉이에요. 오빠를 진짜 좋아하나 봐요.
+4 A shy | Thế mình chụp ảnh chung với Bông nhé? | 그럼 봉이랑 같이 사진 찍을까요?
+5 B cheerful | Vâng! Một, hai, ba… ơ, Bông đâu rồi? | 네! 하나, 둘, 셋… 어, 봉 어디 갔지?
+6 A surprised | Trời! Nó dẫn cả đàn chó đến chụp cùng! | 헉! 개 떼를 데려와서 같이 찍으러 왔어요!
+7 B amused | Ảnh này toàn chó, người có mỗi hai đứa mình! | 이 사진 온통 개예요, 사람은 우리 둘뿐!
+8 A cheerful | Ảnh để đời của anh đấy. Em gửi cho anh nhé? | 제 인생 사진이에요. 저한테 보내 줄래요?
+[f]
+1 B worried | Ôi, xin lỗi em, chó nhà anh chạy lung tung quá. | 앗, 죄송해요, 제 강아지가 진짜 막 뛰어다녀서요.
+2 A cheerful | Dạ, không sao đâu. Nó đáng yêu quá. | 괜찮아요. 엄청 귀엽네요.
+3 B gentle | Nó tên là Bông. Nó thích em thật đấy. | 이름은 봉이에요. 그쪽을 진짜 좋아하나 봐요.
+4 A shy | Thế chụp ảnh chung với Bông nhé anh? | 그럼 봉이랑 같이 사진 찍을까요?
+5 B cheerful | Được! Một, hai, ba… ơ, Bông đâu rồi? | 좋아요! 하나, 둘, 셋… 어, 봉 어디 갔지?
+6 A surprised | Trời! Nó dẫn cả đàn chó đến chụp cùng! | 헉! 개 떼를 데려와서 같이 찍으러 왔어요!
+7 B amused | Ảnh này toàn chó, người có mỗi hai đứa mình! | 이 사진 온통 개예요, 사람은 우리 둘뿐!
+8 A cheerful | Ảnh để đời của em đấy. Anh gửi cho em nhé? | 제 인생 사진이에요. 저한테 보내 줄래요?

@@ -1,0 +1,19 @@
+twist 6
+[m]
+1 A polite | Chị ơi, quán cà phê sân thượng ở đâu ạ? | 저기요, 옥상 카페가 어디예요?
+2 B polite | Tầng mười hai nhé, em đi thang máy đằng kia. | 12층이에요, 저기 엘리베이터 타면 돼요.
+3 A polite | Vâng, cảm ơn chị. Tầng mười hai… | 감사합니다. 12층…
+4 B surprised | Ơ, sao em vào phòng họp công ty chị thế? | 어, 왜 저희 회사 회의실에 들어오셨어요?
+5 A flustered | Dạ? Em tưởng chị bảo tầng mười hai… | 네? 12층이라고 하신 줄 알았는데요…
+6 B flustered | Chết, chị nói nhầm! Tầng hai mốt cơ! | 헉, 제가 잘못 말했네요! 21층이에요!
+7 A amused | Mà sếp chị mời em ngồi họp luôn rồi… | 근데 상사분이 저보고 회의에 같이 앉으래요…
+8 B cheerful | Thôi, chị dẫn em lên. Cà phê chị mời nhé! | 아이고, 제가 모셔다드릴게요. 커피는 제가 살게요!
+[f]
+1 A polite | Chị ơi, quán cà phê sân thượng ở đâu ạ? | 언니, 옥상 카페가 어디예요?
+2 B polite | Tầng mười hai nhé, em đi thang máy đằng kia. | 12층이에요, 저기 엘리베이터 타면 돼요.
+3 A polite | Vâng, cảm ơn chị. Tầng mười hai… | 감사합니다. 12층…
+4 B surprised | Ơ, sao em vào phòng họp công ty chị thế? | 어, 왜 저희 회사 회의실에 들어오셨어요?
+5 A flustered | Dạ? Em tưởng chị bảo tầng mười hai… | 네? 12층이라고 하신 줄 알았는데요…
+6 B flustered | Chết, chị nói nhầm! Tầng hai mốt cơ! | 헉, 제가 잘못 말했네요! 21층이에요!
+7 A amused | Mà sếp chị mời em ngồi họp luôn rồi… | 근데 상사분이 저보고 회의에 같이 앉으래요…
+8 B cheerful | Thôi, chị dẫn em lên. Cà phê chị mời nhé! | 아이고, 제가 모셔다드릴게요. 커피는 제가 살게요!

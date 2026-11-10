@@ -1,0 +1,19 @@
+twist 5
+[m]
+1 A polite | Bạn ơi, chụp ảnh giúp mình được không? | 저기요, 사진 좀 찍어 주실 수 있어요?
+2 B cheerful | Được chứ. Bạn đứng gần hồ nhé. | 그럼요. 호수 가까이 서요.
+3 A polite | Bạn chụp giúp mình vài kiểu nhé. | 몇 장 찍어 주세요.
+4 B cheerful | Một, hai, ba… cười lên nào! | 하나, 둘, 셋… 웃어요!
+5 A surprised | Cảm ơn nhé! Ơ… sao toàn ảnh bạn thế này? | 고마워요! 어… 왜 다 그쪽 사진이에요?
+6 B shy | Tại mình xinh hơn cái hồ mà. Ngại quá! | 제가 호수보다 예쁘니까요. 아, 부끄러워!
+7 A shy | Thế… mình chụp chung một kiểu nhé? | 그럼… 같이 한 장 찍을까요?
+8 B gentle | Vâng, lần này anh đứng gần em hơn nhé. | 네, 이번엔… 오빠가 저한테 더 가까이 서요.
+[f]
+1 A polite | Bạn ơi, chụp ảnh giúp mình được không? | 저기요, 사진 좀 찍어 주실 수 있어요?
+2 B cheerful | Được chứ. Bạn đứng gần hồ nhé. | 그럼요. 호수 가까이 서요.
+3 A polite | Bạn chụp giúp mình vài kiểu nhé. | 몇 장 찍어 주세요.
+4 B cheerful | Một, hai, ba… cười lên nào! | 하나, 둘, 셋… 웃어요!
+5 A surprised | Cảm ơn nhé! Ơ… sao toàn ảnh bạn thế này? | 고마워요! 어… 왜 다 그쪽 사진이에요?
+6 B teasing | Tại mình đẹp trai hơn cái hồ mà. Đúng không? | 제가 호수보다 잘생겼으니까요. 그렇죠?
+7 A shy | Thế… mình chụp chung một kiểu nhé? | 그럼… 같이 한 장 찍을까요?
+8 B gentle | Được, lần này em đứng gần anh hơn nhé. | 좋아요, 이번엔… 제 곁에 더 가까이 서요.
