@@ -23,7 +23,7 @@
  "flags": [],
  "expressions": [
   "đăng hình",
-  "há miệng",
+  "há hốc miệng",
   "xóa",
   "làm mai"
  ],
@@ -64,7 +64,7 @@
    "speaker": "A",
    "tl": "Dạ? Hình gì vậy bà ơi?",
    "rd": "야? 힌 이 버이 바 어이?",
-   "ko": "네? 무슨 사진이요?",
+   "ko": "네? 무슨 사진이요, 할머니?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -85,9 +85,9 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Hình con ngủ há miệng to đó con.",
-   "rd": "힌 꼰 응우 하 미엥 또 도 꼰.",
-   "ko": "입 크게 벌리고 자는 사진이야.",
+   "tl": "Hình con ngủ há hốc miệng đó con.",
+   "rd": "힌 꼰 응우 하 혹 미엥 도 꼰.",
+   "ko": "입 떡 벌리고 자는 사진이야.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -103,9 +103,9 @@
      "응우"
     ],
     [
-     "há",
-     "há",
-     "하"
+     "há hốc",
+     "há hốc",
+     "하 혹"
     ],
     [
      "miệng",
@@ -118,15 +118,15 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Trời ơi bà! Xóa liền giùm con nha!",
-   "rd": "쩌이 어이 바! 쏘아 리엔 윰 꼰 냐!",
+   "tl": "Trời ơi bà! Bà xóa liền giùm con đi bà!",
+   "rd": "쩌이 어이 바! 바 쏘아 리엔 윰 꼰 디 바!",
    "ko": "세상에 할머니! 바로 지워 주세요!",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Xóa",
+     "xóa",
      "xóa",
      "쏘아"
     ],
@@ -141,15 +141,14 @@
      "윰"
     ]
    ],
-   "emotion": "shout",
-   "emoji": "😱"
+   "emotion": "shout"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Hông được đâu con, năm trăm người thích rồi.",
-   "rd": "홍 득 더우 꼰, 남 짬 응어이 틱 로이.",
-   "ko": "안 돼, 벌써 500명이 좋아했어.",
+   "tl": "Hông được đâu con, năm trăm người bấm like rồi.",
+   "rd": "홍 득 더우 꼰, 남 짬 응어이 밤 라이 로이.",
+   "ko": "안 돼, 벌써 500명이 좋아요 눌렀어.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -170,9 +169,9 @@
      "응어이"
     ],
     [
-     "thích",
-     "thích",
-     "틱"
+     "bấm",
+     "bấm",
+     "밤"
     ]
    ],
    "emotion": "teasing"
@@ -180,17 +179,17 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Dạ ai thích hình đó vậy bà?",
-   "rd": "야 아이 틱 힌 도 버이 바?",
-   "ko": "네 누가 그 사진을 좋아해요?",
+   "tl": "Trời, ai like hình đó vậy bà?",
+   "rd": "쩌이, 아이 라이 힌 도 버이 바?",
+   "ko": "헐, 누가 그 사진에 좋아요 눌러요 할머니?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "thích hình",
-     "thích hình",
-     "틱 힌"
+     "like hình",
+     "like hình",
+     "라이 힌"
     ]
    ],
    "emotion": "flustered"
@@ -198,8 +197,8 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Bạn bà hết á. Mấy bà đòi làm mai cho con nè.",
-   "rd": "반 바 헷 아. 머이 바 더이 람 마이 쪼 꼰 네.",
+   "tl": "Mấy bà bạn của bà á. Đòi làm mai cho con nè.",
+   "rd": "머이 바 반 꾸어 바 아. 더이 람 마이 쪼 꼰 네.",
    "ko": "다 내 친구들이야. 너 중매 서 주겠대.",
    "note": "",
    "tags": [],
@@ -211,7 +210,7 @@
      "아"
     ],
     [
-     "đòi",
+     "Đòi",
      "đòi",
      "더이"
     ],

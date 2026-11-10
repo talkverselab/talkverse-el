@@ -56,14 +56,19 @@
     ]
    ],
    "emotion": "worried",
-   "tl_f": "Cô ơi, thẻ con kẹt trong máy hông ra.",
-   "rd_f": "꼬 어이, 테 꼰 깻 쫑 마이 홍 라.",
+   "tl_f": "Cô ơi, thẻ con bị kẹt trong máy hông ra.",
+   "rd_f": "꼬 어이, 테 꼰 비 깻 쫑 마이 홍 라.",
    "ko_f": "아주머니, 제 카드가 기계에 걸려서 안 나와요.",
    "lemmas_f": [
     [
      "thẻ",
      "thẻ",
      "테"
+    ],
+    [
+     "bị",
+     "bị",
+     "비"
     ],
     [
      "kẹt",
@@ -104,28 +109,16 @@
     ]
    ],
    "emotion": "cheerful",
-   "tl_f": "Con bấm nút xanh rồi hông vậy?",
-   "rd_f": "꼰 밤 눗 싼 로이 홍 버이?",
-   "lemmas_f": [
-    [
-     "bấm",
-     "bấm",
-     "밤"
-    ],
-    [
-     "nút",
-     "nút",
-     "눗"
-    ]
-   ],
+   "tl_f": "Con bấm nút xanh chưa vậy?",
+   "rd_f": "꼰 밤 눗 싼 쯔어 버이?",
    "emoji": "😊"
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Dạ bấm rồi. Máy nói gì vậy cô?",
-   "rd": "야 밤 로이. 마이 노이 이 버이 꼬?",
-   "ko": "네 눌렀어요. 기계가 뭐라고 해요?",
+   "tl": "Dạ bấm rồi. Máy hiện chữ gì vậy cô?",
+   "rd": "야 밤 로이. 마이 히엔 쯔 이 버이 꼬?",
+   "ko": "네 눌렀어요. 화면에 뭐라고 떠요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -141,9 +134,14 @@
      "마이"
     ],
     [
-     "nói",
-     "nói",
-     "노이"
+     "hiện",
+     "hiện",
+     "히엔"
+    ],
+    [
+     "chữ",
+     "chữ",
+     "쯔"
     ],
     [
      "gì",
@@ -152,17 +150,15 @@
     ]
    ],
    "emotion": "stiff",
-   "tl_f": "Dạ bấm rồi cô. Máy nói cái gì vậy?",
-   "rd_f": "야 밤 로이 꼬. 마이 노이 까이 이 버이?",
-   "ko_f": "네 눌렀어요. 기계가 뭐라고 하는 거예요?",
-   "emoji_f": "😬"
+   "tl_f": "Dạ con bấm rồi. Máy hiện chữ gì vậy cô?",
+   "rd_f": "야 꼰 밤 로이. 마이 히엔 쯔 이 버이 꼬?"
   },
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Để cô coi cho nè. Ủa máy tiếng Hàn hả?",
-   "rd": "데 꼬 꼬이 쪼 네. 우어 마이 띠엥 한 하?",
-   "ko": "내가 좀 볼게. 어, 기계가 한국어네?",
+   "tl": "Để cô coi cho nè. Ủa máy để tiếng Hàn hả?",
+   "rd": "데 꼬 꼬이 쪼 네. 우어 마이 데 띠엥 한 하?",
+   "ko": "내가 좀 볼게. 어, 기계가 한국어로 돼 있네?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -173,9 +169,14 @@
      "데"
     ],
     [
-     "máy",
-     "máy",
-     "마이"
+     "Ủa máy",
+     "ủa máy",
+     "우어 마이"
+    ],
+    [
+     "để",
+     "để",
+     "데"
     ],
     [
      "tiếng",
@@ -189,31 +190,8 @@
     ]
    ],
    "emotion": "surprised",
-   "tl_f": "Để cô coi nè. Ủa máy tiếng Hàn thiệt hả?",
-   "rd_f": "데 꼬 꼬이 네. 우어 마이 띠엥 한 티엣 하?",
-   "ko_f": "내가 볼게. 어, 기계가 진짜 한국어야?",
-   "lemmas_f": [
-    [
-     "Để",
-     "để",
-     "데"
-    ],
-    [
-     "máy",
-     "máy",
-     "마이"
-    ],
-    [
-     "tiếng",
-     "tiếng",
-     "띠엥"
-    ],
-    [
-     "Hàn thiệt",
-     "hàn thiệt",
-     "한 티엣"
-    ]
-   ],
+   "tl_f": "Để cô coi nè. Ủa máy để tiếng Hàn hả?",
+   "rd_f": "데 꼬 꼬이 네. 우어 마이 데 띠엥 한 하?",
    "emoji": "😲"
   },
   {
@@ -287,51 +265,31 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Dạ… sao cả hàng tới coi vậy cô?",
-   "rd": "야… 싸오 까 항 떠이 꼬이 버이 꼬?",
-   "ko": "네… 왜 줄 선 사람들이 다 보러 와요?",
+   "tl": "Ủa… sao mọi người tới coi hết vậy cô?",
+   "rd": "우어… 싸오 모이 응어이 떠이 꼬이 헷 버이 꼬?",
+   "ko": "어… 왜 사람들이 다 보러 와요?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "cả",
-     "cả",
-     "까"
-    ],
-    [
-     "hàng",
-     "hàng",
-     "항"
-    ]
-   ],
-   "emotion": "surprised",
-   "tl_f": "Dạ sao cả hàng người tới coi vậy cô?",
-   "rd_f": "야 싸오 까 항 응어이 떠이 꼬이 버이 꼬?",
-   "ko_f": "네 왜 줄 전체가 보러 오시는 거예요?",
-   "lemmas_f": [
-    [
-     "cả",
-     "cả",
-     "까"
-    ],
-    [
-     "hàng",
-     "hàng",
-     "항"
+     "mọi",
+     "mọi",
+     "모이"
     ],
     [
      "người",
      "người",
      "응어이"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Thẻ ra rồi nè! Mọi người vỗ tay kìa!",
-   "rd": "테 라 로이 네! 모이 응어이 보 따이 끼어!",
+   "tl": "Thẻ ra rồi nè! Mọi người vỗ tay luôn!",
+   "rd": "테 라 로이 네! 모이 응어이 보 따이 루온!",
    "ko": "카드 나왔다! 다들 박수 치네!",
    "note": "",
    "tags": [],

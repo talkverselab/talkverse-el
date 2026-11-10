@@ -27,7 +27,7 @@
   "nhắn tin",
   "điện thoại",
   "nhớ mua",
-  "mắt kính"
+  "mắm nêm"
  ],
  "review": "2026-11-06 Grok 재작성(data/review/dialogues/r1_chat_s5_grok_rewrite2.md) 검토 반영. Gemini 3.1 Pro 남부 검수 반영 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "turns": [
@@ -108,13 +108,18 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Dạ hay quá bà! Tối con về sớm nha.",
-   "rd": "야 하이 꽈 바! 또이 꼰 베 썸 냐.",
-   "ko": "와 좋아요! 저녁에 일찍 올게요.",
+   "tl": "Dạ bà giỏi quá! Tối con về sớm nha bà.",
+   "rd": "야 바 요이 꽈! 또이 꼰 베 썸 냐 바.",
+   "ko": "와 할머니 대단해요! 저녁에 일찍 올게요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "giỏi",
+     "giỏi",
+     "요이"
+    ],
     [
      "Tối",
      "tối",
@@ -126,15 +131,14 @@
      "썸"
     ]
    ],
-   "emotion": "cheerful",
-   "emoji": "😄"
+   "emotion": "cheerful"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Con nhớ mua con gà cho bà nghe nè.",
-   "rd": "꼰 녀 무어 꼰 가 쪼 바 응에 네.",
-   "ko": "닭 한 마리 꼭 사다 줘.",
+   "tl": "Con nhớ mua mắt cho bà nghen con.",
+   "rd": "꼰 녀 무어 맛 쪼 바 응엔 꼰.",
+   "ko": "눈 꼭 사다 줘.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -145,43 +149,37 @@
      "녀"
     ],
     [
-     "gà",
-     "gà",
-     "가"
+     "mắt",
+     "mắt",
+     "맛"
     ]
    ],
-   "emotion": "worried",
-   "emoji": "😟"
+   "emotion": "worried"
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Ủa bà nói cá mà? Gà hay cá vậy bà?",
-   "rd": "우어 바 노이 까 마? 가 하이 까 버이 바?",
-   "ko": "어 생선이라면서요? 닭이에요 생선이에요?",
+   "tl": "Ủa, mua mắt hả bà? Mua ở đâu vậy bà?",
+   "rd": "우어, 무어 맛 하 바? 무어 어 더우 버이 바?",
+   "ko": "어, 눈을 사요 할머니? 어디서 사요?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "nói",
-     "nói",
-     "노이"
+     "mắt",
+     "mắt",
+     "맛"
     ],
     [
-     "cá",
-     "cá",
-     "까"
+     "ở",
+     "ở",
+     "어"
     ],
     [
-     "Gà",
-     "gà",
-     "가"
-    ],
-    [
-     "cá",
-     "cá",
-     "까"
+     "đâu",
+     "đâu",
+     "더우"
     ]
    ],
    "emotion": "surprised"
@@ -189,22 +187,27 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Trời ơi kính! Mắt kính của bà đó con!",
-   "rd": "쩌이 어이 낀! 맛 낀 꾸어 바 도 꼰!",
-   "ko": "아이고 안경! 할머니 안경 말이야!",
+   "tl": "Trời ơi, mắm! Hũ mắm nêm của bà đó con!",
+   "rd": "쩌이 어이, 맘! 후 맘 넴 꾸어 바 도 꼰!",
+   "ko": "아이고, 젓갈! 할머니 젓갈 한 통 말이야!",
    "note": "",
    "tags": [],
    "twist": true,
    "lemmas": [
     [
-     "ơi kính",
-     "ơi kính",
-     "어이 낀"
+     "mắm",
+     "mắm",
+     "맘"
     ],
     [
-     "Mắt kính",
-     "mắt kính",
-     "맛 낀"
+     "Hũ",
+     "hũ",
+     "후"
+    ],
+    [
+     "mắm nêm",
+     "mắm nêm",
+     "맘 넴"
     ]
    ],
    "emotion": "flustered"
@@ -212,27 +215,27 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Dạ… vậy tối nay ăn mắt kính hả bà?",
-   "rd": "야… 버이 또이 나이 안 맛 낀 하 바?",
-   "ko": "네… 그럼 오늘 저녁은 안경 먹어요?",
+   "tl": "Dạ, mắm thì được, mắt thì con chịu nha bà!",
+   "rd": "야, 맘 티 득, 맛 티 꼰 찌우 냐 바!",
+   "ko": "네, 젓갈은 돼요, 눈은 못 사요!",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "tối",
-     "tối",
-     "또이"
+     "mắm",
+     "mắm",
+     "맘"
     ],
     [
-     "ăn",
-     "ăn",
-     "안"
+     "mắt",
+     "mắt",
+     "맛"
     ],
     [
-     "mắt kính",
-     "mắt kính",
-     "맛 낀"
+     "chịu",
+     "chịu",
+     "찌우"
     ]
    ],
    "emotion": "amused"

@@ -24,7 +24,7 @@
  "flags": [],
  "expressions": [
   "tô",
-  "sợ cay",
+  "ăn cay",
   "miễn phí",
   "coi"
  ],
@@ -33,9 +33,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Chú ơi cho con một tô bún bò nha.",
-   "rd": "쭈 어이 쪼 꼰 못 또 분 보 냐.",
-   "ko": "아저씨 분보 한 그릇 주세요.",
+   "tl": "Dạ chú ơi, cho con một tô bún bò nha chú.",
+   "rd": "야 쭈 어이, 쪼 꼰 못 또 분 보 냐 쭈.",
+   "ko": "아저씨, 분보 한 그릇 주세요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -46,18 +46,12 @@
      "또"
     ],
     [
-     "bún",
-     "bún",
-     "분"
-    ],
-    [
-     "bò",
-     "bò",
-     "보"
+     "bún bò",
+     "bún bò",
+     "분 보"
     ]
    ],
-   "emotion": "polite",
-   "emoji": "😊"
+   "emotion": "polite"
   },
   {
    "num": 2,
@@ -74,17 +68,17 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Dạ hông cay nha chú, con sợ cay.",
-   "rd": "야 홍 까이 냐 쭈, 꼰 써 까이.",
-   "ko": "안 맵게 해 주세요 매운 거 무서워요.",
+   "tl": "Dạ hông cay nha chú, con ăn cay hông được.",
+   "rd": "야 홍 까이 냐 쭈, 꼰 안 까이 홍 득.",
+   "ko": "안 맵게 해 주세요, 매운 거 못 먹어요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "sợ",
-     "sợ",
-     "써"
+     "ăn",
+     "ăn",
+     "안"
     ]
    ],
    "emotion": "worried"
@@ -92,9 +86,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Người Hàn mà sợ cay hả con?",
-   "rd": "응어이 한 마 써 까이 하 꼰?",
-   "ko": "한국 사람이 매운 걸 무서워해?",
+   "tl": "Người Hàn mà ăn cay hông được hả con?",
+   "rd": "응어이 한 마 안 까이 홍 득 하 꼰?",
+   "ko": "한국 사람이 매운 걸 못 먹어?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -110,9 +104,9 @@
      "한"
     ],
     [
-     "sợ",
-     "sợ",
-     "써"
+     "ăn",
+     "ăn",
+     "안"
     ]
    ],
    "emotion": "surprised"
@@ -120,22 +114,27 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Dạ con sợ thiệt mà chú.",
-   "rd": "야 꼰 써 티엣 마 쭈.",
-   "ko": "네 진짜 무서워요.",
+   "tl": "Dạ thiệt mà chú, con ăn hông nổi.",
+   "rd": "야 티엣 마 쭈, 꼰 안 홍 노이.",
+   "ko": "진짜예요, 못 먹어요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "sợ",
-     "sợ",
-     "써"
-    ],
-    [
      "thiệt",
      "thiệt",
      "티엣"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "nổi",
+     "nổi",
+     "노이"
     ]
    ],
    "emotion": "stiff"
@@ -172,9 +171,9 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Ủa sao cả quán đứng coi con ăn vậy?",
-   "rd": "우어 싸오 까 꽌 등 꼬이 꼰 안 버이?",
-   "ko": "어 왜 식당 사람들이 다 저 먹는 걸 봐요?",
+   "tl": "Dạ sao cả quán đứng coi con ăn vậy chú?",
+   "rd": "야 싸오 까 꽌 등 꼬이 꼰 안 버이 쭈?",
+   "ko": "어, 왜 식당 사람들이 다 저 먹는 걸 봐요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -200,14 +199,13 @@
      "안"
     ]
    ],
-   "emotion": "surprised",
-   "emoji": "😲"
+   "emotion": "surprised"
   },
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Tại ai cũng cá con khóc hết rồi!",
-   "rd": "따이 아이 꿍 까 꼰 콕 헷 로이!",
+   "tl": "Tại ai cũng cá là con khóc đó!",
+   "rd": "따이 아이 꿍 까 라 꼰 콕 도!",
    "ko": "다들 네가 운다에 걸었거든!",
    "note": "",
    "tags": [],
@@ -229,7 +227,8 @@
      "콕"
     ]
    ],
-   "emotion": "amused"
+   "emotion": "amused",
+   "emoji": "😂"
   }
  ],
  "b_gender": "male",

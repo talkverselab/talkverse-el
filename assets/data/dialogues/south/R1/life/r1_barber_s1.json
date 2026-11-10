@@ -34,13 +34,18 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Anh cắt kiểu nào vậy? Em cắt ngon lắm nha.",
-   "rd": "안 깟 끼에우 나오 버이? 엠 깟 응온 람 냐.",
-   "ko": "어떤 스타일로 잘라드릴까요? 저 잘 자른답니다.",
+   "tl": "Dạ anh muốn cắt kiểu nào? Em cắt đẹp lắm nha.",
+   "rd": "야 안 무온 깟 끼에우 나오? 엠 깟 뎁 람 냐.",
+   "ko": "어떤 스타일로 잘라 드릴까요? 저 잘 자른답니다.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
     [
      "cắt",
      "cắt",
@@ -60,11 +65,16 @@
      "cắt",
      "cắt",
      "깟"
+    ],
+    [
+     "đẹp",
+     "đẹp",
+     "뎁"
     ]
    ],
    "emotion": "cheerful",
-   "tl_f": "Chị cắt kiểu nào vậy? Em cắt ngon lắm nha.",
-   "rd_f": "찌 깟 끼에우 나오 버이? 엠 깟 응온 람 냐.",
+   "tl_f": "Dạ chị muốn cắt kiểu nào? Em cắt đẹp lắm nha.",
+   "rd_f": "야 찌 무온 깟 끼에우 나오? 엠 깟 뎁 람 냐.",
    "emoji": "😊"
   },
   {
@@ -72,7 +82,7 @@
    "speaker": "A",
    "tl": "Cắt chút xíu thôi nha em, đừng ngắn quá.",
    "rd": "깟 쭛 씨우 토이 냐 엠, 등 응안 꽈.",
-   "ko": "조금만 잘라요, 너무 짧게는 안 돼요.",
+   "ko": "조금만 잘라 줘요, 너무 짧게는 말고요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -166,7 +176,7 @@
    "speaker": "B",
    "tl": "Dạ em lỡ tay chút xíu, để em chỉnh cho bằng nè.",
    "rd": "야 엠 러 따이 쭛 씨우, 데 엠 찐 쪼 방 네.",
-   "ko": "손이 살짝 미끄러졌어요, 맞춰 드릴게요.",
+   "ko": "네, 실수로 좀 많이 잘랐어요, 맞춰 드릴게요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -261,9 +271,9 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Thôi em bán anh cái nón luôn đi nha.",
-   "rd": "토이 엠 반 안 까이 논 루온 디 냐.",
-   "ko": "됐어요, 모자나 하나 파세요.",
+   "tl": "Thôi em bán cho anh cái nón luôn đi.",
+   "rd": "토이 엠 반 쪼 안 까이 논 루온 디.",
+   "ko": "에휴, 그냥 모자나 하나 팔아 줘요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -280,9 +290,8 @@
     ]
    ],
    "emotion": "amused",
-   "tl_f": "Thôi em bán chị cái nón luôn đi nha.",
-   "rd_f": "토이 엠 반 찌 까이 논 루온 디 냐.",
-   "emoji": "😂"
+   "tl_f": "Thôi em bán cho chị cái nón luôn đi.",
+   "rd_f": "토이 엠 반 쪼 찌 까이 논 루온 디."
   }
  ],
  "f_written": true

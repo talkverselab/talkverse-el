@@ -25,7 +25,7 @@
   "đau đầu",
   "sốt",
   "uống thuốc",
-  "hết bệnh"
+  "nghỉ ngơi"
  ],
  "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_clinic_s1_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "turns": [
@@ -66,8 +66,8 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Dạ em đau đầu với đau cổ.",
-   "rd": "야 엠 다우 더우 버이 다우 꼬.",
+   "tl": "Dạ em đau đầu với đau họng.",
+   "rd": "야 엠 다우 더우 버이 다우 홍.",
    "ko": "머리랑 목이 아파요.",
    "note": "",
    "tags": [],
@@ -79,14 +79,9 @@
      "다우 더우"
     ],
     [
-     "đau",
-     "đau",
-     "다우"
-    ],
-    [
-     "cổ",
-     "cổ",
-     "꼬"
+     "đau họng",
+     "đau họng",
+     "다우 홍"
     ]
    ],
    "emotion": "worried"
@@ -112,9 +107,9 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Dạ có, hôm qua em mắc mưa lâu lắm.",
-   "rd": "야 꼬, 홈 꽈 엠 막 므어 러우 람.",
-   "ko": "네 어제 비를 오래 맞았어요.",
+   "tl": "Dạ có, hôm qua em dầm múa lâu lắm.",
+   "rd": "야 꼬, 홈 꽈 엠 염 무어 러우 람.",
+   "ko": "네, 어제 '춤'을 오래 맞았어요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -125,14 +120,14 @@
      "홈 꽈"
     ],
     [
-     "mắc",
-     "mắc",
-     "막"
+     "dầm",
+     "dầm",
+     "염"
     ],
     [
-     "mưa",
-     "mưa",
-     "므어"
+     "múa",
+     "múa",
+     "무어"
     ],
     [
      "lâu",
@@ -174,8 +169,8 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Dạ mưa chị! Em đâu biết múa!",
-   "rd": "야 므어 찌! 엠 더우 비엣 무어!",
+   "tl": "Dạ mưa đó chị! Em đâu có biết múa đâu.",
+   "rd": "야 므어 도 찌! 엠 더우 꼬 비엣 무어 더우.",
    "ko": "비요! 저 춤 못 춰요!",
    "note": "",
    "tags": [],
@@ -200,6 +195,11 @@
      "múa",
      "múa",
      "무어"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
     ]
    ],
    "emotion": "flustered"
@@ -207,9 +207,9 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Vậy uống thuốc này đi, ngủ nhiều nha.",
-   "rd": "버이 우옹 투옥 나이 디, 응우 니에우 냐.",
-   "ko": "그럼 이 약 먹고 많이 자요.",
+   "tl": "Vậy em uống thuốc này rồi nghỉ ngơi nhiều nha.",
+   "rd": "버이 엠 우옹 투옥 나이 로이 응이 응어이 니에우 냐.",
+   "ko": "그럼 이 약 먹고 푹 쉬어요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -225,9 +225,9 @@
      "투옥"
     ],
     [
-     "ngủ",
-     "ngủ",
-     "응우"
+     "nghỉ ngơi",
+     "nghỉ ngơi",
+     "응이 응어이"
     ],
     [
      "nhiều",
@@ -241,17 +241,22 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Dạ. Hết bệnh em học múa cho chị coi nha!",
-   "rd": "야. 헷 벤 엠 혹 무어 쪼 찌 꼬이 냐!",
-   "ko": "네. 나으면 춤 배워서 보여 드릴게요!",
+   "tl": "Dạ. Mà chắc em phải học lại dấu thanh nha chị.",
+   "rd": "야. 마 짝 엠 파이 혹 라이 여우 탄 냐 찌.",
+   "ko": "네. 근데 성조부터 다시 배워야겠어요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "bệnh",
-     "bệnh",
-     "벤"
+     "chắc",
+     "chắc",
+     "짝"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
     ],
     [
      "học",
@@ -259,13 +264,12 @@
      "혹"
     ],
     [
-     "múa",
-     "múa",
-     "무어"
+     "dấu",
+     "dấu",
+     "여우"
     ]
    ],
-   "emotion": "amused",
-   "emoji": "😂"
+   "emotion": "amused"
   }
  ],
  "b_gender": "female",

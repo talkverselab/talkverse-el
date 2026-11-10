@@ -156,8 +156,8 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Dạ năm muỗng. Tại em thích ăn ngọt.",
-   "rd": "야 남 무옹. 따이 엠 틱 안 응옷.",
+   "tl": "Dạ năm muỗng chị. Tại em thích ăn ngọt.",
+   "rd": "야 남 무옹 찌. 따이 엠 틱 안 응옷.",
    "ko": "다섯 숟가락요. 단 걸 좋아해서요.",
    "note": "",
    "tags": [],
@@ -189,22 +189,27 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Thôi cả lớp nếm thử đi nha.",
-   "rd": "토이 까 럽 넴 트 디 냐.",
-   "ko": "에휴 다들 맛봐요.",
+   "tl": "Thôi lỡ rồi, mọi người nếm thử coi.",
+   "rd": "토이 러 로이, 모이 응어이 넴 트 꼬이.",
+   "ko": "에휴 어쩔 수 없지, 다들 맛 좀 봐요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "cả",
-     "cả",
-     "까"
+     "lỡ",
+     "lỡ",
+     "러"
     ],
     [
-     "lớp",
-     "lớp",
-     "럽"
+     "mọi",
+     "mọi",
+     "모이"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
     ],
     [
      "nếm",
@@ -217,28 +222,27 @@
      "트"
     ]
    ],
-   "emotion": "amused",
-   "emoji": "😆"
+   "emotion": "amused"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Ủa sao cả lớp uống nước hết vậy chị?",
-   "rd": "우어 싸오 까 럽 우옹 느억 헷 버이 찌?",
-   "ko": "어 왜 다들 물을 마셔요?",
+   "tl": "Ủa sao mọi người uống nước hết vậy chị?",
+   "rd": "우어 싸오 모이 응어이 우옹 느억 헷 버이 찌?",
+   "ko": "어, 왜 다들 물만 마셔요?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "cả",
-     "cả",
-     "까"
+     "mọi",
+     "mọi",
+     "모이"
     ],
     [
-     "lớp",
-     "lớp",
-     "럽"
+     "người",
+     "người",
+     "응어이"
     ],
     [
      "uống",

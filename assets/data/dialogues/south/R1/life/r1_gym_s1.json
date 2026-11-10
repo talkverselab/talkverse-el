@@ -33,8 +33,8 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Anh thử nâng cái này coi nè.",
-   "rd": "안 트 넝 까이 나이 꼬이 네.",
+   "tl": "Dạ anh thử nâng cái này coi.",
+   "rd": "야 안 트 넝 까이 나이 꼬이.",
    "ko": "이거 한 번 들어 보세요.",
    "note": "",
    "tags": [],
@@ -52,16 +52,15 @@
     ]
    ],
    "emotion": "cheerful",
-   "tl_f": "Chị thử nâng cái này coi nè.",
-   "rd_f": "찌 트 넝 까이 나이 꼬이 네.",
-   "emoji": "😊"
+   "tl_f": "Dạ chị thử nâng cái này coi.",
+   "rd_f": "야 찌 트 넝 까이 나이 꼬이."
   },
   {
    "num": 2,
    "speaker": "A",
    "tl": "Dễ ợt em ơi. Hồi đó anh tập dữ lắm.",
    "rd": "예 엇 엠 어이. 호이 도 안 떱 여 람.",
-   "ko": "쉽죠 예전에 많이 했어요.",
+   "ko": "식은 죽 먹기죠. 예전에 엄청 빡세게 했어요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -119,22 +118,22 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Ủa sao tạ hông nhúc nhích vậy?",
-   "rd": "우어 싸오 따 홍 눅 닉 버이?",
-   "ko": "어 왜 꿈쩍도 안 하죠?",
+   "tl": "Ủa sao nó hông nhúc nhích gì hết vậy?",
+   "rd": "우어 싸오 노 홍 눅 닉 이 헷 버이?",
+   "ko": "어, 왜 꿈쩍도 안 하죠?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "tạ",
-     "tạ",
-     "따"
-    ],
-    [
      "nhúc nhích",
      "nhúc nhích",
      "눅 닉"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
     ]
    ],
    "emotion": "surprised",
@@ -143,8 +142,8 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Anh ơi tạ đó gắn dưới sàn mà.",
-   "rd": "안 어이 따 도 간 으어이 산 마.",
+   "tl": "Anh ơi, tạ đó gắn chặt dưới sàn mà.",
+   "rd": "안 어이, 따 도 간 짯 으어이 산 마.",
    "ko": "그거 바닥에 고정된 거예요.",
    "note": "",
    "tags": [],
@@ -161,6 +160,11 @@
      "간"
     ],
     [
+     "chặt",
+     "chặt",
+     "짯"
+    ],
+    [
      "dưới",
      "dưới",
      "으어이"
@@ -172,8 +176,8 @@
     ]
    ],
    "emotion": "amused",
-   "tl_f": "Chị ơi tạ đó gắn dưới sàn mà.",
-   "rd_f": "찌 어이 따 도 간 으어이 산 마.",
+   "tl_f": "Chị ơi, tạ đó gắn chặt dưới sàn mà.",
+   "rd_f": "찌 어이, 따 도 간 짯 으어이 산 마.",
    "emoji": "😂"
   },
   {
@@ -214,9 +218,9 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Dạ anh yếu thiệt. Tạ kia của bé năm tuổi.",
-   "rd": "야 안 이에우 티엣. 따 끼어 꾸어 배 남 뚜오이.",
-   "ko": "약하신 거 맞아요. 저건 다섯 살 아이 거예요.",
+   "tl": "Dạ anh yếu thiệt. Cái kế bên là của bé năm tuổi.",
+   "rd": "야 안 이에우 티엣. 까이 께 벤 라 꾸어 배 남 뚜오이.",
+   "ko": "약하신 거 맞아요. 옆에 건 다섯 살 아이 거예요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -232,9 +236,14 @@
      "티엣"
     ],
     [
-     "Tạ kia",
-     "tạ kia",
-     "따 끼어"
+     "kế",
+     "kế",
+     "께"
+    ],
+    [
+     "bên",
+     "bên",
+     "벤"
     ],
     [
      "bé",
@@ -248,8 +257,8 @@
     ]
    ],
    "emotion": "teasing",
-   "tl_f": "Dạ chị yếu thiệt. Tạ kia của bé năm tuổi.",
-   "rd_f": "야 찌 이에우 티엣. 따 끼어 꾸어 배 남 뚜오이."
+   "tl_f": "Dạ chị yếu thiệt. Cái kế bên là của bé năm tuổi.",
+   "rd_f": "야 찌 이에우 티엣. 까이 께 벤 라 꾸어 배 남 뚜오이."
   },
   {
    "num": 8,
