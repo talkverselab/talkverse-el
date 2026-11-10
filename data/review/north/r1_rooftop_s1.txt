@@ -1,4 +1,14 @@
 twist 6
+read chuẩn=쭈언 chạm=짬 cơ=꺼 cậu=꺼우 cốc=꼭 cực=끅 nhé=녜 nốc=녹 thế=테 tớ=떠 đấy=더이 ơ=어
+expr không|nhé|thế|ơ|dô
+note 1 tớ = 나(북부 친구 사이) · ốc = 고둥 요리
+note 2 là gì thế = 뭐야(북부)
+note 3 cực = 엄청 · bia hơi = 하노이 생맥주 · chuẩn bài = 딱이다(구어)
+note 4 ít thôi = 조금만 · cơ mà = 근데
+note 5 dô = 건배 구호(마시자!)
+note 6 반전: dô 는 원샷하자는 뜻 · cậu = 너(북부) · nốc cạn = 들이켜 비우다
+note 7 đến lượt = ~ 차례 · trăm phần trăm = 원샷(100%)
+note 8 chạm cốc = 잔 부딪치기(가볍게 건배)
 [m]
 1 B cheerful | Tối nay đi ăn ốc với tớ không? | 오늘 밤 나랑 고둥 먹으러 갈래?
 2 A surprised | Ốc là cái gì thế? Ăn được không? | 고둥이 뭐야? 먹을 수 있는 거야?

@@ -1,4 +1,13 @@
 twist 4
+read cơ=꺼 nhé=녜 nâu=너우 thế=테 vâng=벙 ý=이 ơ=어
+note 1 Em chào anh = (점원이) 안녕하세요 · ạ = 공손한 말끝
+note 2 Em cho anh … nhé = ~ 주세요(북부) · nâu đá = 아이스 연유커피(하노이 말)
+note 3 ngọt 달다 · ít 조금(덜) · hay 아니면 · vâng = 네(북부)
+note 4 반전 시작: ngọt(달다)을 ngon(맛있다)으로 잘못 말함 — 받침 하나 차이
+note 5 á = 되물을 때 말끝 · để em hỏi = 제가 물어볼게요 · sếp = 사장님
+note 6 카오스: ơ kìa = 어라 · cả quán = 가게 전체 · thế = 북부 말끝(왜 ~야)
+note 7 làm gì có = ~가 어디 있어(강한 부정) · đồ dở = 맛없는 것
+note 8 cơ = 북부 정정 말끝(~라니까) · đương nhiên = 당연히
 [m]
 1 B polite | Dạ, anh uống gì ạ? | 네, 뭐 드시겠어요?
 2 A polite | Cho anh một cốc cà phê sữa đá nhé. | 아이스 연유커피 한 잔 주세요.

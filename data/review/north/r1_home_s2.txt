@@ -1,4 +1,14 @@
 twist 7
+read bathuongchau=바트엉짜우 bathuongchaunhieu=바트엉짜우니에우 chùa=쭈어 dùng=중 mách=마익 nhé=녜 thế=테 vào=바오 vâng=벙 ơ=어
+expr bà ơi|nhé|toàn|rồi|thôi chết
+note 1 cho cháu xin … với ạ = ~ 좀 주세요(공손)
+note 2 viết liền = 붙여 쓰다 · dấu = 성조 부호 — 심쿵(다정한 비밀번호)
+note 3 không vào được = 안 들어가져요
+note 4 đổi = 바꾸다
+note 5 lại = 또·다시
+note 6 dùng chùa = 공짜로 쓰다(북부 구어) · toàn = 늘
+note 7 hai chục = 스물 · vẫn = 아직도
+note 8 thôi chết = 아차 · mách = 일러 주다 — 외우고 싶은 한 줄
 [m]
 1 A polite | Bà ơi, cho cháu xin mật khẩu wifi ạ. | 할머니, 와이파이 비밀번호 좀 알려 주세요.
 2 B gentle | Viết liền "bathuongchau", không dấu nhé cháu. | ‘바트엉짜우’ 붙여 써, 부호 없이 해.

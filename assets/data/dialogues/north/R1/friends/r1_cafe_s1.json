@@ -3,7 +3,6 @@
  "region": "R1",
  "variant": "north",
  "place": "cafe",
- "draft": true,
  "purpose": [
   "travel",
   "making_friends"
@@ -31,16 +30,20 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Anh uống gì ạ?",
-   "rd": "안 우옹 지 아?",
-   "ko": "뭐 드시겠어요?",
-   "note": "Dạ … ạ = 점원의 공손한 말끝. 손님(남자)을 anh 이라 부름",
+   "tl": "Em chào anh, anh uống gì ạ?",
+   "rd": "엠 짜오 안, 안 우옹 지 아?",
+   "ko": "안녕하세요, 뭐 드시겠어요?",
+   "note": "Em chào anh = (점원이) 안녕하세요 · ạ = 공손한 말끝",
    "tags": [
-    "expr:dạ",
     "form:uống gì"
    ],
    "twist": false,
    "lemmas": [
+    [
+     "chào",
+     "chào",
+     "짜오"
+    ],
     [
      "uống",
      "uống",
@@ -52,28 +55,23 @@
      "지"
     ]
    ],
-   "tl_f": "Chị uống gì ạ?",
-   "rd_f": "찌 우옹 지 아?",
+   "emotion": "polite",
+   "tl_f": "Em chào chị, chị uống gì ạ?",
+   "rd_f": "엠 짜오 찌, 찌 우옹 지 아?",
    "emoji": "😊"
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Cho anh một cốc nâu đá nhé.",
-   "rd": "쪼 안 못 꼽 너우 다 녜.",
-   "ko": "아이스 연유커피 한 잔 줘요.",
-   "note": "Cho + 나 + 물건 = ~ 주세요. nha = 부드러운 남부 말끝 (북부판)",
+   "tl": "Em cho anh một nâu đá nhé.",
+   "rd": "엠 쪼 안 못 너우 다 녜.",
+   "ko": "아이스 연유커피 한 잔 주세요.",
+   "note": "Em cho anh … nhé = ~ 주세요(북부) · nâu đá = 아이스 연유커피(하노이 말)",
    "tags": [
-    "expr:cho",
-    "expr:nha"
+    "expr:nhé"
    ],
    "twist": false,
    "lemmas": [
-    [
-     "cốc",
-     "cốc",
-     "꼽"
-    ],
     [
      "nâu",
      "nâu",
@@ -85,17 +83,18 @@
      "다"
     ]
    ],
-   "tl_f": "Cho chị một cốc nâu đá nhé.",
-   "rd_f": "쪼 찌 못 꼽 너우 다 녜.",
-   "emoji": "🙂"
+   "emotion": "polite",
+   "tl_f": "Em cho chị một nâu đá nhé.",
+   "rd_f": "엠 쪼 찌 못 너우 다 녜.",
+   "emoji": "😊"
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Anh uống bình thường hay ít ngọt ạ?",
-   "rd": "안 우옹 빈 트엉 하이 잇 응옷 아?",
-   "ko": "보통으로 드릴까요, 덜 달게 드릴까요?",
-   "note": "ngọt 달다 · ít 조금(덜) · hay 아니면",
+   "tl": "Vâng, anh uống bình thường hay ít ngọt ạ?",
+   "rd": "벙, 안 우옹 빈 트엉 하이 잇 응옷 아?",
+   "ko": "네, 보통으로 드릴까요, 덜 달게 드릴까요?",
+   "note": "ngọt 달다 · ít 조금(덜) · hay 아니면 · vâng = 네(북부)",
    "tags": [
     "form:A hay B"
    ],
@@ -122,53 +121,47 @@
      "응옷"
     ]
    ],
-   "tl_f": "Chị uống bình thường hay ít ngọt ạ?",
-   "rd_f": "찌 우옹 빈 트엉 하이 잇 응옷 아?",
-   "emoji": "🙏"
+   "emotion": "gentle",
+   "tl_f": "Vâng, chị uống bình thường hay ít ngọt ạ?",
+   "rd_f": "벙, 찌 우옹 빈 트엉 하이 잇 응옷 아?",
+   "emoji": "😌"
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Ừm… ít ngon nhé.",
-   "rd": "음… 잇 응온 녜.",
-   "ko": "음… 덜 맛있게 해 줘요.",
+   "tl": "À… cho anh ít ngon thôi nhé.",
+   "rd": "아… 쪼 안 잇 응온 토이 녜.",
+   "ko": "어… 덜 맛있게 해 주세요.",
    "note": "반전 시작: ngọt(달다)을 ngon(맛있다)으로 잘못 말함 — 받침 하나 차이",
    "tags": [
-    "twist:말실수"
+    "twist:말실수",
+    "expr:nhé"
    ],
    "twist": true,
    "lemmas": [
-    [
-     "Ừm",
-     "ừm",
-     "음"
-    ],
     [
      "ít",
      "ít",
      "잇"
     ]
    ],
+   "emotion": "flustered",
+   "tl_f": "À… cho chị ít ngon thôi nhé.",
+   "rd_f": "아… 쪼 찌 잇 응온 토이 녜.",
    "emoji": "😳"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Anh bảo ít ngon á? Để em hỏi anh chủ ạ.",
-   "rd": "안 바오 잇 응온 아? 데 엠 호이 안 쭈 아.",
-   "ko": "덜 맛있게요? 사장님께 여쭤볼게요.",
-   "note": "để em hỏi = 제가 물어볼게요 · chủ quán = 가게 주인",
+   "tl": "Hả, ít ngon á anh? Vâng… để em hỏi sếp.",
+   "rd": "하, 잇 응온 아 안? 벙… 데 엠 호이 쎕.",
+   "ko": "네? 덜 맛있게요? 일단 사장님께 여쭤볼게요.",
+   "note": "á = 되물을 때 말끝 · để em hỏi = 제가 물어볼게요 · sếp = 사장님",
    "tags": [
-    "expr:hả",
-    "expr:lắm"
+    "expr:hả"
    ],
    "twist": false,
    "lemmas": [
-    [
-     "bảo",
-     "bảo",
-     "바오"
-    ],
     [
      "ít",
      "ít",
@@ -180,7 +173,7 @@
      "응온 아"
     ],
     [
-     "Để",
+     "để",
      "để",
      "데"
     ],
@@ -190,24 +183,43 @@
      "호이"
     ],
     [
-     "chủ",
-     "chủ",
-     "쭈"
+     "sếp",
+     "sếp",
+     "쎕"
     ]
    ],
-   "tl_f": "Chị bảo ít ngon á? Để em hỏi anh chủ ạ.",
-   "rd_f": "찌 바오 잇 응온 아? 데 엠 호이 안 쭈 아.",
-   "emoji": "😳"
+   "segs": [
+    [
+     "surprised",
+     "Hả, ít ngon á anh?"
+    ],
+    [
+     "polite",
+     "Vâng… để em hỏi sếp."
+    ]
+   ],
+   "tl_f": "Hả, ít ngon á chị? Vâng… để em hỏi sếp.",
+   "rd_f": "하, 잇 응온 아 찌? 벙… 데 엠 호이 쎕.",
+   "segs_f": [
+    [
+     "surprised",
+     "Hả, ít ngon á chị?"
+    ],
+    [
+     "polite",
+     "Vâng… để em hỏi sếp."
+    ]
+   ]
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Em ơi, sao cả quán nhìn anh thế?",
-   "rd": "엠 어이, 싸오 까 꽌 닌 안 테?",
-   "ko": "저기요, 왜 다들 날 쳐다봐요?",
-   "note": "카오스: 사장님이 큰 소리로 되물어 가게 전체가 쳐다봄. cả quán = 가게 전체",
+   "tl": "Ơ kìa, sao cả quán nhìn anh thế?",
+   "rd": "어 끼어, 싸오 까 꽌 년 안 테?",
+   "ko": "어라, 왜 다들 날 쳐다봐요?",
+   "note": "카오스: ơ kìa = 어라 · cả quán = 가게 전체 · thế = 북부 말끝(왜 ~야)",
    "tags": [
-    "expr:không phải"
+    "expr:thế"
    ],
    "twist": false,
    "lemmas": [
@@ -224,30 +236,28 @@
     [
      "nhìn",
      "nhìn",
-     "닌"
+     "년"
     ]
    ],
-   "tl_f": "Em ơi, sao cả quán nhìn chị thế?",
-   "rd_f": "엠 어이, 싸오 까 꽌 닌 찌 테?",
-   "emoji": "😟"
+   "emotion": "surprised",
+   "tl_f": "Ơ kìa, sao cả quán nhìn chị thế?",
+   "rd_f": "어 끼어, 싸오 까 꽌 년 찌 테?",
+   "emoji": "😮"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Anh chủ bảo quán mình chỉ bán cà phê ngon thôi ạ.",
-   "rd": "안 쭈 바오 꽌 민 찌 반 까 페 응온 토이 아.",
-   "ko": "사장님이 우리 가게는 맛있는 커피만 판대요.",
-   "note": "dở = 맛없다(남부) · hông = 없다·안(남부 không) (북부판)",
-   "tags": [
-    "expr:vậy",
-    "expr:mà"
-   ],
+   "tl": "Sếp em bảo: \"Quán mình làm gì có đồ dở!\"",
+   "rd": "쎕 엠 바오: \"꽌 민 람 지 꼬 도 저!\"",
+   "ko": "사장님이 '우리 가게에 맛없는 게 어딨어!'래요.",
+   "note": "làm gì có = ~가 어디 있어(강한 부정) · đồ dở = 맛없는 것",
+   "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "chủ",
-     "chủ",
-     "쭈"
+     "Sếp",
+     "sếp",
+     "쎕"
     ],
     [
      "bảo",
@@ -255,64 +265,66 @@
      "바오"
     ],
     [
-     "quán",
+     "Quán",
      "quán",
      "꽌"
     ],
     [
-     "chỉ",
-     "chỉ",
-     "찌"
+     "làm gì",
+     "làm gì",
+     "람 지"
     ],
     [
-     "bán",
-     "bán",
-     "반"
+     "đồ",
+     "đồ",
+     "도"
     ],
     [
-     "cà phê",
-     "cà phê",
-     "까 페"
+     "dở",
+     "dở",
+     "저"
     ]
    ],
-   "emoji": "😳"
+   "emotion": "amused"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Ít ngọt mà em! Ngon thì tất nhiên phải ngon rồi!",
-   "rd": "잇 응옷 마 엠! 응온 티 떳 니엔 파이 응온 조이!",
-   "ko": "덜 달게라니까요! 맛있는 건 당연히 맛있어야죠!",
-   "note": "mà = ~라니까요(답답한 정정) · đương nhiên = 당연히 — Gemini: Ngon là được rồi 는 무례하게 들릴 수 있어 교체",
-   "tags": [
-    "expr:được rồi"
-   ],
+   "tl": "Ý anh là ít ngọt cơ! Ngon thì đương nhiên rồi!",
+   "rd": "이 안 라 잇 응옷 꺼! 응온 티 드엉 니엔 조이!",
+   "ko": "덜 달게라는 뜻이었어요! 맛있는 건 당연하고요!",
+   "note": "cơ = 북부 정정 말끝(~라니까) · đương nhiên = 당연히",
+   "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Ít",
+     "Ý",
+     "ý",
+     "이"
+    ],
+    [
+     "ít",
      "ít",
      "잇"
     ],
     [
-     "ngọt",
-     "ngọt",
-     "응옷"
+     "ngọt cơ",
+     "ngọt cơ",
+     "응옷 꺼"
     ],
     [
-     "tất nhiên",
-     "tất nhiên",
-     "떳 니엔"
-    ],
-    [
-     "phải",
-     "phải",
-     "파이"
+     "đương nhiên",
+     "đương nhiên",
+     "드엉 니엔"
     ]
-   ]
+   ],
+   "emotion": "tsukkomi",
+   "tl_f": "Ý chị là ít ngọt cơ! Ngon thì đương nhiên rồi!",
+   "rd_f": "이 찌 라 잇 응옷 꺼! 응온 티 드엉 니엔 조이!"
   }
  ],
- "review": "2026-11-03 남부판에서 북부식으로 옮김(같은 내용·같은 장면 컷). Gemini 북부 검수 반영(data/review/dialogues/r1_cafe_s1_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
+ "review": "2026-11-03 남부판에서 북부식으로 옮김(같은 내용·같은 장면 컷). Gemini 북부 검수 반영(data/review/dialogues/r1_cafe_s1_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정",
  "twist_type": "chaos",
- "b_gender": "male"
+ "b_gender": "male",
+ "f_written": true
 }

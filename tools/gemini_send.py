@@ -34,6 +34,10 @@ def run(c):
         if model and c.ev("!!" + BOX): break
     else:
         return 'BLOCKED' if 'google.com/sorry' in (c.ev('location.href') or '') else 'NOINPUT'
+    if 'Lite' in model:  # 새 탭이 Flash-Lite 로 열리면 그 탭에서 Pro 를 고른다(한도면 Pro 가 안 골라져 BADMODEL)
+        c.ev("[...document.querySelectorAll('button')].find(b=>/Flash|Pro|Argon/.test(b.innerText.trim())&&b.innerText.length<20)?.click()"); time.sleep(2)
+        c.ev("[...document.querySelectorAll('[role=menuitem],[role=option],[role=menuitemradio]')].find(e=>/Pro/.test(e.innerText)&&!/Flash/.test(e.innerText))?.click()"); time.sleep(2)
+        model = (c.ev(MODEL) or '').strip()
     if 'Lite' in model: return 'BADMODEL ' + model
     c.ev(BOX + ".focus()")
     c.call('Input.insertText', text=open(src, encoding='utf-8').read().strip()); time.sleep(1)
@@ -60,7 +64,7 @@ def run(c):
         last = cur
     if not last:
         return 'TIMEOUT %s q %s r %s' % (c.ev('location.pathname'), c.ev("document.querySelectorAll('user-query').length"), c.ev("document.querySelectorAll('model-response').length"))
-    if sum(m in last for m in '①②③④⑤') < 5:  # 검수 항목이 없는 답은 저장하지 않는다
+    if sum(m in last for m in '①②③④⑤') < 5 and not ('[m]' in last and '[f]' in last):  # 검수 항목(또는 북부 재작성 [m]·[f])이 없는 답은 저장하지 않는다
         return 'REFUSED ' + last.strip()[:60].replace('\n', ' ')
     open(dst, 'w', encoding='utf-8').write(f'<!-- Gemini 모델: {model} -->\n' + last.strip() + '\n')
     return 'OK ' + dst

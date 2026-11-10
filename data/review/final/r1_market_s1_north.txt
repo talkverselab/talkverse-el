@@ -1,0 +1,29 @@
+twist 7
+read cân=껀 cơ=꺼 giời=저이 nghìn=응인 nhé=녜 nhỉ=니 thế=테 vâng=벙 ôi=오이 đấy=더이 đắt=닷 ơ=어
+expr cô ơi|bao nhiêu|đắt thế|bớt|ôi giời|nhé
+note 1 cô ơi = 아주머니(부를 때) · cân = 킬로(북부)
+note 2 nghìn = 천(북부, 남부는 ngàn) · 손윗사람은 젊은이를 cháu 라 부름
+note 3 đắt thế = 비싸네요(북부, 남부는 mắc) · bớt = 깎다
+note 4 mặc cả = 흥정하다 · cơ à = ~까지 해?(북부 놀람)
+note 5 mới = 막·방금 · hôm qua = 어제
+note 6 thôi = ~만(그만큼만)
+note 7 반전+심쿵: 돈이 모자란데 여자친구 주려고. bạn gái = 여자친구
+note 8 ôi giời = 아이고 · mở hàng = 마수걸이 — 외우고 싶은 한 줄
+[m]
+1 A polite | Cô ơi, xoài này bao nhiêu một cân thế ạ? | 아주머니, 이 망고 1킬로에 얼마예요?
+2 B cheerful | Năm mươi nghìn một cân đấy cháu ơi. | 1킬로에 5만 동이야, 총각.
+3 A polite | Đắt thế cô! Bớt cho cháu một tí đi ạ. | 너무 비싸요! 좀 깎아 주세요.
+4 B surprised>cheerful | Ơ biết cả mặc cả cơ à? Giỏi thế nhỉ! | 어머, 흥정도 할 줄 알아? 기특하네!
+5 A cheerful | Vâng, cháu mới học hôm qua đấy cô ạ. | 네, 어제 막 배웠어요.
+6 B amused | Thế cô bớt cho, lấy bốn mươi nghìn thôi nhé. | 그럼 깎아 줄게, 4만 동만 내.
+7 A flustered | Cháu còn đúng ba mươi nghìn, mua cho bạn gái ạ. | 저 딱 3만 동 남았는데, 여자친구 줄 거거든요.
+8 B gentle | Ôi giời, thôi cầm lấy, cô bán mở hàng cho! | 아이고, 그냥 가져가, 마수걸이로 줄게!
+[f]
+1 A polite | Cô ơi, xoài này bao nhiêu một cân thế ạ? | 아주머니, 이 망고 1킬로에 얼마예요?
+2 B cheerful | Năm mươi nghìn một cân đấy cháu ơi. | 1킬로에 5만 동이야, 아가씨.
+3 A polite | Đắt thế cô! Bớt cho cháu một tí đi ạ. | 너무 비싸요! 좀 깎아 주세요.
+4 B surprised>cheerful | Ơ biết cả mặc cả cơ à? Giỏi thế nhỉ! | 어머, 흥정도 할 줄 알아? 기특하네!
+5 A cheerful | Vâng, cháu mới học hôm qua đấy cô ạ. | 네, 어제 막 배웠어요.
+6 B amused | Thế cô bớt cho, lấy bốn mươi nghìn thôi nhé. | 그럼 깎아 줄게, 4만 동만 내.
+7 A flustered | Cháu còn đúng ba mươi nghìn, mua cho bạn trai ạ. | 저 딱 3만 동 남았는데, 남자친구 줄 거거든요.
+8 B gentle | Ôi giời, thôi cầm lấy, cô bán mở hàng cho! | 아이고, 그냥 가져가, 마수걸이로 줄게!

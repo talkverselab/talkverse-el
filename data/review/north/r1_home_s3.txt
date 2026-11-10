@@ -1,4 +1,14 @@
 twist 7
+read dặn=잔 hôn=혼 nhé=녜 nhầm=념 nhỉ=니 sang=상 thế=테 trải=짜이 vâng=벙 đấy=더이 ơ=어
+expr vâng|ai|đâu|thôi chết
+note 1 nhận phòng = 체크인 · phải không = 맞죠?
+note 2 đặt trước = 미리 예약하다
+note 3 phòng đôi = 더블룸
+note 4 có một mình = 혼자뿐
+note 5 vừa nãy = 아까(북부) · dặn = 부탁해 두다 · trải = 깔다
+note 6 có … đâu = 전혀 ~ 안 했어 · cái đấy = 그거(북부)
+note 7 카오스: thôi chết = 아차 · nhầm = 잘못 · phòng tân hôn = 신혼 방
+note 8 cứ để đấy = 그냥 둬요 · cho anh xin luôn = 저 주세요 — 심쿵 한 방
 [m]
 1 B polite | Dạ, anh nhận phòng ạ? | 체크인하시나요?
 2 A polite | Ừ, anh có đặt phòng, tên {name}. | {name}(으)로 예약했어요.

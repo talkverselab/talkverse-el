@@ -3,7 +3,6 @@
  "region": "R1",
  "variant": "north",
  "place": "cafe",
- "draft": true,
  "purpose": [
   "travel",
   "love"
@@ -24,20 +23,22 @@
  "twist_type": "reveal",
  "flags": [],
  "expressions": [
-  "còn",
+  "chưa",
   "đúng không",
-  "nhưng",
+  "cơ mà",
   "đáng yêu"
  ],
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Anh ơi, bàn này còn trống không ạ?",
-   "rd": "안 어이, 반 나이 꼰 쫑 콩 아?",
-   "ko": "저기요, 이 테이블 비었어요?",
-   "note": "còn trống = 아직 비어 있다 — 여성이 먼저 다가감",
-   "tags": [],
+   "tl": "Anh ơi, bàn này có ai ngồi chưa ạ?",
+   "rd": "안 어이, 반 나이 꼬 아이 응오이 쯔어 아?",
+   "ko": "저기요, 이 자리 비었나요?",
+   "note": "có ai ngồi chưa = 누가 앉았나요(자리 확인) — 여성이 먼저 다가감",
+   "tags": [
+    "expr:chưa"
+   ],
    "twist": false,
    "lemmas": [
     [
@@ -46,75 +47,98 @@
      "반"
     ],
     [
-     "còn",
-     "còn",
-     "꼰"
+     "ngồi",
+     "ngồi",
+     "응오이"
     ],
     [
-     "trống",
-     "trống",
-     "쫑"
+     "chưa",
+     "chưa",
+     "쯔어"
     ]
    ],
-   "tl_f": "Em ơi, bàn này còn trống không em?",
-   "rd_f": "엠 어이, 반 나이 꼰 쫑 콩 엠?",
+   "emotion": "polite",
+   "tl_f": "Em ơi, bàn này có ai ngồi chưa em?",
+   "rd_f": "엠 어이, 반 나이 꼬 아이 응오이 쯔어 엠?",
    "emoji": "😊",
    "emoji_f": ""
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Còn trống. Em ngồi đi.",
-   "rd": "꼰 쫑. 엠 응오이 디.",
-   "ko": "네, 비었어요. 앉으세요.",
-   "note": "",
-   "tags": [],
+   "tl": "Chưa đâu. Em cứ ngồi tự nhiên nhé.",
+   "rd": "쯔어 더우. 엠 끄 응오이 뜨 니엔 녜.",
+   "ko": "네, 비었어요. 편하게 앉으세요.",
+   "note": "chưa đâu = 아직 아니에요 · cứ … tự nhiên = 편하게 ~하세요",
+   "tags": [
+    "expr:chưa"
+   ],
    "twist": false,
    "lemmas": [
     [
-     "Còn",
-     "còn",
-     "꼰"
+     "Chưa",
+     "chưa",
+     "쯔어"
     ],
     [
-     "trống",
-     "trống",
-     "쫑"
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "cứ",
+     "cứ",
+     "끄"
     ],
     [
      "ngồi",
      "ngồi",
      "응오이"
+    ],
+    [
+     "tự nhiên",
+     "tự nhiên",
+     "뜨 니엔"
     ]
    ],
+   "emotion": "gentle",
+   "tl_f": "Dạ chưa ạ. Anh cứ ngồi tự nhiên nhé.",
+   "rd_f": "자 쯔어 아. 안 끄 응오이 뜨 니엔 녜.",
+   "emotion_f": "polite",
    "lemmas_f": [
     [
-     "còn",
-     "còn",
-     "꼰"
+     "chưa",
+     "chưa",
+     "쯔어"
     ],
     [
-     "Mời",
-     "mời",
-     "머이"
+     "cứ",
+     "cứ",
+     "끄"
     ],
     [
      "ngồi",
      "ngồi",
      "응오이"
+    ],
+    [
+     "tự nhiên",
+     "tự nhiên",
+     "뜨 니엔"
     ]
    ],
-   "tl_f": "Vâng, còn ạ. Mời anh ngồi.",
-   "rd_f": "벙, 꼰 아. 머이 안 응오이."
+   "emoji": "😌"
   },
   {
    "num": 3,
    "speaker": "B",
    "tl": "Anh là người Hàn đúng không ạ?",
    "rd": "안 라 응어이 한 둥 콩 아?",
-   "ko": "한국 분 맞죠?",
-   "note": "đúng hông = 맞죠?(남부)",
-   "tags": [],
+   "ko": "한국 분 맞으시죠?",
+   "note": "đúng không = 맞죠?",
+   "tags": [
+    "expr:đúng không"
+   ],
    "twist": false,
    "lemmas": [
     [
@@ -133,23 +157,23 @@
      "둥"
     ]
    ],
-   "tl_f": "Em là người Hàn đúng không?",
-   "rd_f": "엠 라 응어이 한 둥 콩?",
-   "emoji": "😊",
-   "emoji_f": ""
+   "emotion": "cheerful",
+   "tl_f": "Em là người Hàn đúng không nhỉ?",
+   "rd_f": "엠 라 응어이 한 둥 콩 니?",
+   "emoji": "😊"
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Đúng rồi. Sao em biết hay thế?",
-   "rd": "둥 조이. 싸오 엠 비엣 하이 테?",
-   "ko": "네. 어떻게 그렇게 잘 아세요?",
-   "note": "",
+   "tl": "Ừ đúng rồi. Sao em biết hay thế?",
+   "rd": "으 둥 조이. 싸오 엠 비엣 하이 테?",
+   "ko": "어, 맞아요. 어떻게 그렇게 잘 알아요?",
+   "note": "ừ = 응(가벼운 긍정) · hay thế = 그렇게 잘(북부)",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Đúng",
+     "đúng",
      "đúng",
      "둥"
     ],
@@ -159,24 +183,19 @@
      "비엣"
     ]
    ],
-   "lemmas_f": [
-    [
-     "biết",
-     "biết",
-     "비엣"
-    ]
-   ],
-   "tl_f": "Vâng ạ. Sao anh biết hay thế?",
-   "rd_f": "벙 아. 싸오 안 비엣 하이 테?",
+   "emotion": "surprised",
+   "tl_f": "Vâng đúng rồi ạ. Sao anh biết hay thế?",
+   "rd_f": "벙 둥 조이 아. 싸오 안 비엣 하이 테?",
+   "ko_f": "네, 맞아요. 어떻게 그렇게 잘 아세요?",
    "emoji": "😮"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Hôm qua em thấy anh khóc ở xe bánh mì ạ.",
-   "rd": "홈 꽈 엠 터이 안 콕 어 쎄 반 미 아.",
-   "ko": "어제 반미 수레 앞에서 우시는 거 봤어요.",
-   "note": "반전(콜백 r1_market_s2): 고추 때문에 울던 장면을 봤음",
+   "tl": "Hôm qua em thấy anh khóc chỗ hàng bánh mì đấy.",
+   "rd": "홈 꽈 엠 터이 안 콕 쪼 항 반 미 더이.",
+   "ko": "어제 반미 수레 앞에서 우시는 거 봤거든요.",
+   "note": "반전(콜백 r1_market_s2): 고추 때문에 울던 장면을 봤음 · chỗ = ~ 있는 곳",
    "tags": [],
    "twist": true,
    "lemmas": [
@@ -196,9 +215,14 @@
      "콕"
     ],
     [
-     "ở",
-     "ở",
-     "어"
+     "chỗ",
+     "chỗ",
+     "쪼"
+    ],
+    [
+     "hàng",
+     "hàng",
+     "항"
     ],
     [
      "bánh mì",
@@ -206,48 +230,27 @@
      "반 미"
     ]
    ],
-   "tl_f": "Hôm qua anh thấy em khóc ở xe bánh mì.",
-   "rd_f": "홈 꽈 안 터이 엠 콕 어 쎄 반 미.",
-   "emoji": "😏",
-   "emoji_f": ""
+   "emotion": "teasing",
+   "tl_f": "Hôm qua anh thấy em khóc chỗ hàng bánh mì đấy.",
+   "rd_f": "홈 꽈 안 터이 엠 콕 쪼 항 반 미 더이.",
+   "ko_f": "어제 반미 수레 앞에서 우는 거 봤거든요.",
+   "emoji": "😏"
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Giời… tại ớt chứ, có phải tại anh đâu!",
-   "rd": "저이… 따이 엇 쯔, 꼬 파이 따이 안 더우!",
-   "ko": "아이고… 고추 때문이지, 내 탓이 아니에요!",
-   "note": "chứ bộ = ~잖아(남부 항변) · đâu phải = ~가 아니다",
+   "tl": "Ôi… tại ớt cay quá đấy chứ, anh có khóc đâu!",
+   "rd": "오이… 따이 엇 까이 꽈 더이 쯔, 안 꼬 콕 더우!",
+   "ko": "아이고… 고추가 너무 매워서 그런 거지, 운 거 아니에요!",
+   "note": "tại … chứ = ~때문이지 · có … đâu = 전혀 ~ 안 했어(부정)",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "tại",
-     "tại",
-     "따이"
+     "Ôi",
+     "ôi",
+     "오이"
     ],
-    [
-     "ớt",
-     "ớt",
-     "엇"
-    ],
-    [
-     "phải",
-     "phải",
-     "파이"
-    ],
-    [
-     "tại",
-     "tại",
-     "따이"
-    ],
-    [
-     "đâu",
-     "đâu",
-     "더우"
-    ]
-   ],
-   "lemmas_f": [
     [
      "tại",
      "tại",
@@ -259,32 +262,31 @@
      "엇"
     ],
     [
+     "khóc",
+     "khóc",
+     "콕"
+    ],
+    [
      "đâu",
      "đâu",
      "더우"
-    ],
-    [
-     "phải",
-     "phải",
-     "파이"
-    ],
-    [
-     "tại",
-     "tại",
-     "따이"
     ]
    ],
-   "tl_f": "Giời… tại ớt đấy ạ, đâu phải tại em!",
-   "rd_f": "저이… 따이 엇 더이 아, 더우 파이 따이 엠!"
+   "emotion": "flustered",
+   "tl_f": "Ôi… tại ớt cay quá đấy chứ, em có khóc đâu!",
+   "rd_f": "오이… 따이 엇 까이 꽈 더이 쯔, 엠 꼬 콕 더우!"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Em biết mà. Nhưng anh khóc trông đáng yêu lắm.",
-   "rd": "엠 비엣 마. 니응 안 콕 쫑 당 이에우 람.",
-   "ko": "알아요. 근데 우는 모습 귀여웠어요.",
-   "note": "nhưng mà = 근데 — 심쿵",
-   "tags": [],
+   "tl": "Em biết mà. Cơ mà nhìn anh lúc đấy đáng yêu lắm.",
+   "rd": "엠 비엣 마. 꺼 마 년 안 룩 더이 당 이에우 람.",
+   "ko": "알아요. 근데 그때 모습 진짜 귀여웠어요.",
+   "note": "cơ mà = 근데(북부 구어) · đáng yêu = 귀엽다 — 심쿵",
+   "tags": [
+    "expr:cơ mà",
+    "expr:đáng yêu"
+   ],
    "twist": false,
    "lemmas": [
     [
@@ -293,19 +295,24 @@
      "비엣"
     ],
     [
-     "Nhưng",
-     "nhưng",
-     "니응"
+     "Cơ",
+     "cơ",
+     "꺼"
     ],
     [
-     "khóc",
-     "khóc",
-     "콕"
+     "nhìn",
+     "nhìn",
+     "년"
     ],
     [
-     "trông đáng",
-     "trông đáng",
-     "쫑 당"
+     "lúc",
+     "lúc",
+     "룩"
+    ],
+    [
+     "đáng",
+     "đáng",
+     "당"
     ],
     [
      "yêu",
@@ -313,16 +320,17 @@
      "이에우"
     ]
    ],
-   "tl_f": "Anh biết. Nhưng em khóc trông đáng yêu lắm.",
-   "rd_f": "안 비엣. 니응 엠 콕 쫑 당 이에우 람."
+   "emotion": "gentle",
+   "tl_f": "Anh biết mà. Cơ mà nhìn em lúc đấy đáng yêu lắm.",
+   "rd_f": "안 비엣 마. 꺼 마 년 엠 룩 더이 당 이에우 람."
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Thế… mai đi ăn bánh mì nhé?",
-   "rd": "테… 마이 디 안 반 미 녜?",
-   "ko": "그럼… 내일 같이 반미 먹으러 갈래요?",
-   "note": "đi … chung = 같이 가다 — 외우고 싶은 한 줄",
+   "tl": "Thế… mai đi ăn bánh mì với anh nhé?",
+   "rd": "테… 마이 디 안 반 미 버이 안 녜?",
+   "ko": "그럼… 내일 저랑 같이 반미 먹으러 갈래요?",
+   "note": "외우고 싶은 한 줄 — 다음 약속",
    "tags": [],
    "twist": false,
    "lemmas": [
@@ -337,15 +345,19 @@
      "반 미"
     ]
    ],
+   "emotion": "shy",
+   "tl_f": "Thế… mai đi ăn bánh mì với em nhé?",
+   "rd_f": "테… 마이 디 안 반 미 버이 엠 녜?",
    "emoji": "😳"
   }
  ],
- "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_cafe_s3_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
+ "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_cafe_s3_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "speakers_f": {
   "A": "{name}",
   "B": "anh(남자 주인공)"
  },
  "scene_f": "저녁 카페. 그가 먼저 합석을 청하더니, 어제 반미 수레 앞에서 고추 때문에 울던 학습자를 봤다고 한다(r1_market_s2 콜백)",
- "b_gender_f": "male"
+ "b_gender_f": "male",
+ "f_written": true
 }

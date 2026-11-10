@@ -1,0 +1,28 @@
+twist 4
+read cơ=꺼 nhé=녜 nâu=너우 thế=테 vâng=벙 ý=이 ơ=어
+note 1 Em chào anh = (점원이) 안녕하세요 · ạ = 공손한 말끝
+note 2 Em cho anh … nhé = ~ 주세요(북부) · nâu đá = 아이스 연유커피(하노이 말)
+note 3 ngọt 달다 · ít 조금(덜) · hay 아니면 · vâng = 네(북부)
+note 4 반전 시작: ngọt(달다)을 ngon(맛있다)으로 잘못 말함 — 받침 하나 차이
+note 5 á = 되물을 때 말끝 · để em hỏi = 제가 물어볼게요 · sếp = 사장님
+note 6 카오스: ơ kìa = 어라 · cả quán = 가게 전체 · thế = 북부 말끝(왜 ~야)
+note 7 làm gì có = ~가 어디 있어(강한 부정) · đồ dở = 맛없는 것
+note 8 cơ = 북부 정정 말끝(~라니까) · đương nhiên = 당연히
+[m]
+1 B polite | Em chào anh, anh uống gì ạ? | 안녕하세요, 뭐 드시겠어요?
+2 A polite | Em cho anh một nâu đá nhé. | 아이스 연유커피 한 잔 주세요.
+3 B gentle | Vâng, anh uống bình thường hay ít ngọt ạ? | 네, 보통으로 드릴까요, 덜 달게 드릴까요?
+4 A flustered | À… cho anh ít ngon thôi nhé. | 어… 덜 맛있게 해 주세요.
+5 B surprised>polite | Hả, ít ngon á anh? Vâng… để em hỏi sếp. | 네? 덜 맛있게요? 일단 사장님께 여쭤볼게요.
+6 A surprised | Ơ kìa, sao cả quán nhìn anh thế? | 어라, 왜 다들 날 쳐다봐요?
+7 B amused | Sếp em bảo: "Quán mình làm gì có đồ dở!" | 사장님이 '우리 가게에 맛없는 게 어딨어!'래요.
+8 A tsukkomi | Ý anh là ít ngọt cơ! Ngon thì đương nhiên rồi! | 덜 달게라는 뜻이었어요! 맛있는 건 당연하고요!
+[f]
+1 B polite | Em chào chị, chị uống gì ạ? | 안녕하세요, 뭐 드시겠어요?
+2 A polite | Em cho chị một nâu đá nhé. | 아이스 연유커피 한 잔 주세요.
+3 B gentle | Vâng, chị uống bình thường hay ít ngọt ạ? | 네, 보통으로 드릴까요, 덜 달게 드릴까요?
+4 A flustered | À… cho chị ít ngon thôi nhé. | 어… 덜 맛있게 해 주세요.
+5 B surprised>polite | Hả, ít ngon á chị? Vâng… để em hỏi sếp. | 네? 덜 맛있게요? 일단 사장님께 여쭤볼게요.
+6 A surprised | Ơ kìa, sao cả quán nhìn chị thế? | 어라, 왜 다들 날 쳐다봐요?
+7 B amused | Sếp em bảo: "Quán mình làm gì có đồ dở!" | 사장님이 '우리 가게에 맛없는 게 어딨어!'래요.
+8 A tsukkomi | Ý chị là ít ngọt cơ! Ngon thì đương nhiên rồi! | 덜 달게라는 뜻이었어요! 맛있는 건 당연하고요!

@@ -3,7 +3,6 @@
  "region": "R1",
  "variant": "north",
  "place": "rooftop",
- "draft": true,
  "purpose": [
   "travel",
   "making_friends"
@@ -25,22 +24,22 @@
   "alcohol"
  ],
  "expressions": [
-  "hông",
+  "không",
   "nhé",
   "thế",
   "ơ",
-  "zô"
+  "dô"
  ],
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Tối nay đi ăn ốc không?",
-   "rd": "또이 나이 디 안 옥 콩?",
-   "ko": "오늘 밤 고둥(옥) 먹으러 갈래?",
-   "note": "hông = ~할래?(남부 không). ốc = 조개·고둥 요리 (북부판)",
+   "tl": "Tối nay đi ăn ốc với tớ không?",
+   "rd": "또이 나이 디 안 옥 버이 떠 콩?",
+   "ko": "오늘 밤 나랑 고둥 먹으러 갈래?",
+   "note": "tớ = 나(북부 친구 사이) · ốc = 고둥 요리",
    "tags": [
-    "expr:hông"
+    "expr:không"
    ],
    "twist": false,
    "lemmas": [
@@ -54,18 +53,19 @@
      "ăn ốc",
      "안 옥"
     ]
-   ]
+   ],
+   "emotion": "cheerful"
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Ốc là gì thế? Ngon không?",
-   "rd": "옥 라 지 테? 응온 콩?",
-   "ko": "옥이 뭐야? 맛있어?",
-   "note": "là gì vậy = 뭐야",
+   "tl": "Ốc là gì thế? Có ăn được không đấy?",
+   "rd": "옥 라 지 테? 꼬 안 득 콩 더이?",
+   "ko": "고둥이 뭐야? 먹을 수 있는 거 맞아?",
+   "note": "là gì thế = 뭐야(북부)",
    "tags": [
-    "expr:vậy",
-    "expr:được hông"
+    "expr:không",
+    "expr:thế"
    ],
    "twist": false,
    "lemmas": [
@@ -78,52 +78,74 @@
      "gì",
      "gì",
      "지"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
     ]
-   ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😲"
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Ngon lắm! Ăn ốc uống bia nhé.",
-   "rd": "응온 람! 안 옥 우옹 비어 녜.",
-   "ko": "진짜 맛있어! 고둥에 맥주 마시자.",
-   "note": "bia = 맥주",
+   "tl": "Ngon cực luôn! Ốc với bia hơi là chuẩn bài đấy.",
+   "rd": "응온 끅 루온! 옥 버이 비어 허이 라 쭈언 바이 더이.",
+   "ko": "진짜 맛있어! 고둥에 생맥주가 딱이지.",
+   "note": "cực = 엄청 · bia hơi = 하노이 생맥주 · chuẩn bài = 딱이다(구어)",
    "tags": [
-    "expr:lắm",
-    "expr:nha"
+    "expr:ơ"
    ],
    "twist": false,
    "lemmas": [
     [
-     "Ăn ốc",
-     "ăn ốc",
-     "안 옥"
+     "cực",
+     "cực",
+     "끅"
     ],
     [
-     "uống",
-     "uống",
-     "우옹"
+     "Ốc",
+     "ốc",
+     "옥"
+    ],
+    [
+     "hơi",
+     "hơi",
+     "허이"
+    ],
+    [
+     "chuẩn",
+     "chuẩn",
+     "쭈언"
+    ],
+    [
+     "bài",
+     "bài",
+     "바이"
     ]
    ],
+   "emotion": "excited",
    "emoji": "😆"
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Được, nhưng tớ uống ít thôi đấy.",
-   "rd": "드억, 니응 떠 우옹 잇 토이 더이.",
-   "ko": "좋아, 근데 나는 조금만 마실 거야.",
-   "note": "ít thôi = 조금만",
+   "tl": "Ừ đi, cơ mà tớ uống ít thôi nhé.",
+   "rd": "으 디, 꺼 마 떠 우옹 잇 토이 녜.",
+   "ko": "응 가자, 대신 난 조금만 마실게.",
+   "note": "ít thôi = 조금만 · cơ mà = 근데",
    "tags": [
-    "expr:được",
-    "expr:ít thôi"
+    "expr:nhé",
+    "expr:ơ"
    ],
    "twist": false,
    "lemmas": [
     [
-     "nhưng",
-     "nhưng",
-     "니응"
+     "cơ",
+     "cơ",
+     "꺼"
     ],
     [
      "uống",
@@ -136,49 +158,58 @@
      "잇"
     ]
    ],
-   "emoji": "😟"
+   "emotion": "cheerful",
+   "emoji": "😄"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Một, hai, ba, zô!",
-   "rd": "못, 하이, 바, 조!",
-   "ko": "하나, 둘, 셋, 건배!",
-   "note": "dô = 건배 구호(남부, 마시자!) (북부판)",
+   "tl": "Một hai ba, dô!",
+   "rd": "못 하이 바, 조!",
+   "ko": "하나 둘 셋, 요!",
+   "note": "dô = 건배 구호(마시자!)",
    "tags": [
     "expr:dô"
    ],
    "twist": false,
    "lemmas": [
     [
-     "zô",
-     "zô",
+     "dô",
+     "dô",
      "조"
     ]
-   ]
+   ],
+   "emotion": "shout"
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Zô! …Ơ, sao cậu uống cạn luôn thế?",
-   "rd": "조! …어, 싸오 꺼우 우옹 깐 루온 테?",
-   "ko": "건배! …어, 왜 한 잔을 다 비워?",
-   "note": "반전: dô 는 원샷하자는 뜻 (북부판)",
+   "tl": "Dô! Ơ sao cậu nốc cạn luôn thế?",
+   "rd": "조! 어 싸오 꺼우 녹 깐 루온 테?",
+   "ko": "요! 어 왜 잔을 다 비워?",
+   "note": "반전: dô 는 원샷하자는 뜻 · cậu = 너(북부) · nốc cạn = 들이켜 비우다",
    "tags": [
     "twist:의외 사실",
-    "expr:ủa"
+    "expr:thế",
+    "expr:ơ",
+    "expr:dô"
    ],
    "twist": true,
    "lemmas": [
     [
-     "Zô",
-     "zô",
+     "Dô",
+     "dô",
      "조"
     ],
     [
-     "uống",
-     "uống",
-     "우옹"
+     "Ơ sao",
+     "ơ sao",
+     "어 싸오"
+    ],
+    [
+     "nốc",
+     "nốc",
+     "녹"
     ],
     [
      "cạn",
@@ -186,25 +217,25 @@
      "깐"
     ]
    ],
+   "emotion": "surprised",
    "emoji": "😮"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Zô là trăm phần trăm đấy! Cậu buồn cười thế.",
-   "rd": "조 라 짬 펀 짬 더이! 꺼우 부온 끄어이 테.",
-   "ko": "'조' 하면 100%(원샷)야! 너 진짜 웃긴다.",
-   "note": "cạn ly = 잔을 비우다(원샷) · dễ thương = 귀엽다 — 심쿵",
+   "tl": "Đến lượt cậu đấy, trăm phần trăm đi nhé!",
+   "rd": "덴 르엇 꺼우 더이, 짬 펀 짬 디 녜!",
+   "ko": "네 차례야, 무조건 원샷이다!",
+   "note": "đến lượt = ~ 차례 · trăm phần trăm = 원샷(100%)",
    "tags": [
-    "expr:phải",
-    "expr:nè"
+    "expr:nhé"
    ],
    "twist": false,
    "lemmas": [
     [
-     "Zô",
-     "zô",
-     "조"
+     "lượt",
+     "lượt",
+     "르엇"
     ],
     [
      "trăm",
@@ -215,24 +246,21 @@
      "phần trăm",
      "phần trăm",
      "펀 짬"
-    ],
-    [
-     "buồn cười",
-     "buồn cười",
-     "부온 끄어이"
     ]
    ],
-   "emoji": "😆"
+   "emotion": "teasing",
+   "emoji": "😏"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Thế… từ giờ tớ chỉ \"chạm cốc\" thôi!",
-   "rd": "테… 뜨 저 떠 찌 \"짬 꼽\" 토이!",
-   "ko": "그럼… 이제부터 나는 '잔 부딪치기'만 할래!",
-   "note": "cụng ly = 잔 부딪치기(가볍게 건배)",
+   "tl": "Thế từ giờ tớ chỉ \"chạm cốc\" thôi nhé!",
+   "rd": "테 뜨 저 떠 찌 \"짬 꼭\" 토이 녜!",
+   "ko": "그럼 이제부터 난 '잔 부딪치기'만 할래!",
+   "note": "chạm cốc = 잔 부딪치기(가볍게 건배)",
    "tags": [
-    "expr:cụng ly"
+    "expr:nhé",
+    "expr:thế"
    ],
    "twist": false,
    "lemmas": [
@@ -254,12 +282,15 @@
     [
      "chạm cốc",
      "chạm cốc",
-     "짬 꼽"
+     "짬 꼭"
     ]
-   ]
+   ],
+   "emotion": "amused",
+   "emoji": "😆"
   }
  ],
  "twist_type": "reveal",
- "review": "2026-11-03 남부판에서 북부식으로 옮김(같은 내용·같은 장면 컷). Gemini 북부 검수 반영(data/review/dialogues/r1_rooftop_s1_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
- "b_gender": "female"
+ "review": "2026-11-03 남부판에서 북부식으로 옮김(같은 내용·같은 장면 컷). Gemini 북부 검수 반영(data/review/dialogues/r1_rooftop_s1_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정",
+ "b_gender": "female",
+ "f_written": true
 }

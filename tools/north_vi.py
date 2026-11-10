@@ -15,7 +15,7 @@ LINE = re.compile(r'^\s*\**\s*([1-8])\s+([AB])\s+([a-z>]+)\s*\|\s*(.+?)\s*\|\s*(
 
 
 def body(p):
-    return '\n'.join(l for l in open(p, encoding='utf-8').read().split('\n') if l.strip() and not l.startswith(('twist', 'read', 'expr', '#')))
+    return '\n'.join(l for l in open(p, encoding='utf-8').read().split('\n') if l.strip() and not l.startswith(('twist', 'read', 'expr', 'note', '#')))
 
 
 def prompt(eid):
@@ -37,7 +37,7 @@ def take(eid, md):
             S[cur].setdefault(int(m[1]), f'{m[1]} {m[2]} {m[3]} | {m[4]} | {m[5]}')
     if len(S['m']) != 8 or len(S['f']) != 8:
         raise SystemExit(f'{eid}: 줄 수 m{len(S["m"])} f{len(S["f"])} — Gemini 답 확인')
-    head = [l.rstrip('\n') for l in open(R / f'data/review/north/{eid}.txt', encoding='utf-8') if l.startswith(('twist', 'read', 'expr'))]
+    head = [l.rstrip('\n') for l in open(R / f'data/review/north/{eid}.txt', encoding='utf-8') if l.startswith(('twist', 'read', 'expr', 'note'))]
     out = head + ['[m]'] + [S['m'][n] for n in range(1, 9)] + ['[f]'] + [S['f'][n] for n in range(1, 9)]
     (R / f'data/review/final/{eid}_north.txt').write_text('\n'.join(out) + '\n', encoding='utf-8')
     print(eid, 'ok')

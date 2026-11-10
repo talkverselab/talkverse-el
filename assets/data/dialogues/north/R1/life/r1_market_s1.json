@@ -3,7 +3,6 @@
  "region": "R1",
  "variant": "north",
  "place": "market",
- "draft": true,
  "purpose": [
   "travel"
  ],
@@ -23,19 +22,19 @@
  "expressions": [
   "cô ơi",
   "bao nhiêu",
-  "đắt quá",
+  "đắt thế",
   "bớt",
-  "giời ơi",
+  "ôi giời",
   "nhé"
  ],
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Cô ơi, xoài này bao nhiêu một cân?",
-   "rd": "꼬 어이, 쏘아이 나이 바오 니에우 못 껀?",
+   "tl": "Cô ơi, xoài này bao nhiêu một cân thế ạ?",
+   "rd": "꼬 어이, 쏘아이 나이 바오 니에우 못 껀 테 아?",
    "ko": "아주머니, 이 망고 1킬로에 얼마예요?",
-   "note": "cô ơi = 아주머니(부를 때). ký = 킬로(남부)",
+   "note": "cô ơi = 아주머니(부를 때) · cân = 킬로(북부)",
    "tags": [
     "expr:cô ơi",
     "expr:bao nhiêu"
@@ -57,17 +56,18 @@
      "cân",
      "껀"
     ]
-   ]
+   ],
+   "emotion": "polite",
+   "emoji": "😊"
   },
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Năm mươi nghìn một cân đấy cháu.",
-   "rd": "남 므어이 응인 못 껀 더이 짜우.",
-   "ko": "1킬로에 5만 동이란다.",
-   "note": "chục = 10, năm chục ngàn = 5만. nè = 남부 말끝. 손윗사람은 젊은이를 con 이라 부름",
+   "tl": "Năm mươi nghìn một cân đấy cháu ơi.",
+   "rd": "남 므어이 응인 못 껀 더이 짜우 어이.",
+   "ko": "1킬로에 5만 동이야, 총각.",
+   "note": "nghìn = 천(북부, 남부는 ngàn) · 손윗사람은 젊은이를 cháu 라 부름",
    "tags": [
-    "expr:nè",
     "num:chục"
    ],
    "twist": false,
@@ -87,33 +87,30 @@
      "cân",
      "껀"
     ]
-   ]
+   ],
+   "emotion": "cheerful",
+   "ko_f": "1킬로에 5만 동이야, 아가씨."
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Ôi, đắt quá cô ạ! Cô bớt cho cháu một tí ạ.",
-   "rd": "오이, 닷 꽈 꼬 아! 꼬 벗 쪼 짜우 못 띠 아.",
-   "ko": "아이고, 너무 비싸요! 좀 깎아 주세요.",
-   "note": "mắc = 비싸다(남부, 북부는 đắt). bớt = 깎다",
+   "tl": "Đắt thế cô! Bớt cho cháu một tí đi ạ.",
+   "rd": "닷 테 꼬! 벗 쪼 짜우 못 띠 디 아.",
+   "ko": "너무 비싸요! 좀 깎아 주세요.",
+   "note": "đắt thế = 비싸네요(북부, 남부는 mắc) · bớt = 깎다",
    "tags": [
-    "expr:mắc quá",
+    "expr:đắt thế",
     "expr:bớt"
    ],
    "twist": false,
    "lemmas": [
     [
-     "Ôi",
-     "ôi",
-     "오이"
-    ],
-    [
-     "đắt",
+     "Đắt",
      "đắt",
      "닷"
     ],
     [
-     "bớt",
+     "Bớt",
      "bớt",
      "벗"
     ],
@@ -123,30 +120,28 @@
      "못 띠"
     ]
    ],
+   "emotion": "polite",
    "emoji": "🙏"
   },
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Ơ, khách Hàn mà mặc cả giỏi thế!",
-   "rd": "어, 칵 한 마 막 까 저이 테!",
-   "ko": "어머, 한국 손님인데 흥정을 잘하네!",
-   "note": "ủa = 어?(남부 놀람). ghê = 엄청(남부)",
-   "tags": [
-    "expr:ủa",
-    "expr:ghê"
-   ],
+   "tl": "Ơ biết cả mặc cả cơ à? Giỏi thế nhỉ!",
+   "rd": "어 비엣 까 막 까 꺼 아? 조이 테 니!",
+   "ko": "어머, 흥정도 할 줄 알아? 기특하네!",
+   "note": "mặc cả = 흥정하다 · cơ à = ~까지 해?(북부 놀람)",
+   "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "khách",
-     "khách",
-     "칵"
+     "biết",
+     "biết",
+     "비엣"
     ],
     [
-     "Hàn",
-     "hàn",
-     "한"
+     "cả",
+     "cả",
+     "까"
     ],
     [
      "mặc cả",
@@ -154,20 +149,35 @@
      "막 까"
     ],
     [
+     "cơ",
+     "cơ",
+     "꺼"
+    ],
+    [
+     "Giỏi",
      "giỏi",
-     "giỏi",
-     "저이"
+     "조이"
     ]
    ],
-   "emoji": "🤩"
+   "segs": [
+    [
+     "surprised",
+     "Ơ biết cả mặc cả cơ à?"
+    ],
+    [
+     "cheerful",
+     "Giỏi thế nhỉ!"
+    ]
+   ],
+   "emoji": "😄"
   },
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Vâng, cháu mới học hôm qua thôi ạ.",
-   "rd": "벙, 짜우 머이 헙 홈 꽈 토이 아.",
+   "tl": "Vâng, cháu mới học hôm qua đấy cô ạ.",
+   "rd": "벙, 짜우 머이 혹 홈 꽈 더이 꼬 아.",
    "ko": "네, 어제 막 배웠어요.",
-   "note": "mới = 막·방금 · hôm qua = 어제. 여행객 설정(사용자 지시 2026-11-03)",
+   "note": "mới = 막·방금 · hôm qua = 어제",
    "tags": [
     "address:con-cô"
    ],
@@ -181,7 +191,7 @@
     [
      "học",
      "học",
-     "헙"
+     "혹"
     ],
     [
      "hôm qua",
@@ -189,18 +199,19 @@
      "홈 꽈"
     ]
    ],
-   "emoji": "☺️"
+   "emotion": "cheerful",
+   "emoji": "😄"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Thế cô bớt cho, bốn mươi nghìn nhé.",
-   "rd": "테 꼬 벗 쪼, 본 므어이 응인 녜.",
+   "tl": "Thế cô bớt cho, lấy bốn mươi nghìn thôi nhé.",
+   "rd": "테 꼬 벗 쪼, 러이 본 므어이 응인 토이 녜.",
    "ko": "그럼 깎아 줄게, 4만 동만 내.",
    "note": "thôi = ~만(그만큼만)",
    "tags": [
-    "expr:vậy",
-    "expr:thôi"
+    "expr:bớt",
+    "expr:nhé"
    ],
    "twist": false,
    "lemmas": [
@@ -210,9 +221,14 @@
      "벗"
     ],
     [
-     "mươi",
-     "mươi",
-     "므어이"
+     "lấy",
+     "lấy",
+     "러이"
+    ],
+    [
+     "bốn mươi",
+     "bốn mươi",
+     "본 므어이"
     ],
     [
      "nghìn",
@@ -220,14 +236,15 @@
      "응인"
     ]
    ],
-   "emoji": "😊"
+   "emotion": "amused",
+   "emoji": "😂"
   },
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Vâng… cháu chỉ có ba mươi nghìn, mua cho bạn gái ạ.",
-   "rd": "벙… 짜우 찌 꼬 바 므어이 응인, 무어 쪼 반 가이 아.",
-   "ko": "저… 3만 동밖에 없어요, 여자친구 선물하려고요.",
+   "tl": "Cháu còn đúng ba mươi nghìn, mua cho bạn gái ạ.",
+   "rd": "짜우 꼰 둥 바 므어이 응인, 무어 쪼 반 가이 아.",
+   "ko": "저 딱 3만 동 남았는데, 여자친구 줄 거거든요.",
    "note": "반전+심쿵: 돈이 모자란데 여자친구 주려고. bạn gái = 여자친구",
    "tags": [
     "twist:의외 사실"
@@ -235,14 +252,24 @@
    "twist": true,
    "lemmas": [
     [
-     "chỉ",
-     "chỉ",
-     "찌"
+     "còn",
+     "còn",
+     "꼰"
     ],
     [
-     "mươi nghìn",
-     "mươi nghìn",
-     "므어이 응인"
+     "đúng",
+     "đúng",
+     "둥"
+    ],
+    [
+     "ba mươi",
+     "ba mươi",
+     "바 므어이"
+    ],
+    [
+     "nghìn",
+     "nghìn",
+     "응인"
     ],
     [
      "gái",
@@ -250,56 +277,82 @@
      "가이"
     ]
    ],
+   "emotion": "flustered",
+   "tl_f": "Cháu còn đúng ba mươi nghìn, mua cho bạn trai ạ.",
+   "rd_f": "짜우 꼰 둥 바 므어이 응인, 무어 쪼 반 짜이 아.",
+   "ko_f": "저 딱 3만 동 남았는데, 남자친구 줄 거거든요.",
    "lemmas_f": [
     [
-     "chỉ",
-     "chỉ",
-     "찌"
+     "còn",
+     "còn",
+     "꼰"
     ],
     [
-     "mươi nghìn",
-     "mươi nghìn",
-     "므어이 응인"
+     "đúng",
+     "đúng",
+     "둥"
     ],
     [
-     "tặng",
-     "tặng",
-     "땅"
+     "ba mươi",
+     "ba mươi",
+     "바 므어이"
+    ],
+    [
+     "nghìn",
+     "nghìn",
+     "응인"
     ]
    ],
-   "tl_f": "Vâng… cháu chỉ có ba mươi nghìn, mua tặng bạn trai ạ.",
-   "rd_f": "벙… 짜우 찌 꼬 바 므어이 응인, 무어 땅 반 짜이 아.",
-   "ko_f": "저… 3만 동밖에 없어요, 남자친구 선물하려고요.",
-   "emoji": "😢"
+   "emoji": "😅"
   },
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Giời ơi! Cầm đi, cô bán cho đấy.",
-   "rd": "저이 어이! 껌 디, 꼬 반 쪼 더이.",
-   "ko": "아이고! 가져가, 그 값에 줄게.",
-   "note": "cho luôn = 그냥 줘 버리다 — 외우고 싶은 한 줄",
+   "tl": "Ôi giời, thôi cầm lấy, cô bán mở hàng cho!",
+   "rd": "오이 저이, 토이 껌 러이, 꼬 반 머 항 쪼!",
+   "ko": "아이고, 그냥 가져가, 마수걸이로 줄게!",
+   "note": "ôi giời = 아이고 · mở hàng = 마수걸이 — 외우고 싶은 한 줄",
    "tags": [
-    "expr:trời ơi",
-    "expr:nha"
+    "expr:ôi giời"
    ],
    "twist": false,
    "lemmas": [
     [
-     "Cầm",
+     "Ôi",
+     "ôi",
+     "오이"
+    ],
+    [
+     "cầm",
      "cầm",
      "껌"
+    ],
+    [
+     "lấy",
+     "lấy",
+     "러이"
     ],
     [
      "bán",
      "bán",
      "반"
+    ],
+    [
+     "mở",
+     "mở",
+     "머"
+    ],
+    [
+     "hàng",
+     "hàng",
+     "항"
     ]
    ],
-   "emoji": "😊"
+   "emotion": "gentle"
   }
  ],
- "review": "2026-11-03 남부판에서 북부식으로 옮김(같은 내용·같은 장면 컷). Gemini 북부 검수 반영(data/review/dialogues/r1_market_s1_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
+ "review": "2026-11-03 남부판에서 북부식으로 옮김(같은 내용·같은 장면 컷). Gemini 북부 검수 반영(data/review/dialogues/r1_market_s1_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정",
  "twist_type": "reveal",
- "b_gender": "female"
+ "b_gender": "female",
+ "f_written": true
 }

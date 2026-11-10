@@ -3,7 +3,6 @@
  "region": "R1",
  "variant": "north",
  "place": "home",
- "draft": true,
  "purpose": [
   "travel"
  ],
@@ -33,75 +32,86 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Cháu về rồi à? Ăn cơm chưa?",
-   "rd": "짜우 베 조이 아? 안 껌 쯔어?",
-   "ko": "왔니? 밥 먹었어?",
-   "note": "Ăn cơm chưa? = 밥 먹었니(인사처럼)",
-   "tags": [
-    "expr:chưa"
-   ],
+   "tl": "Cháu về đấy à? Đã cơm nước gì chưa?",
+   "rd": "짜우 베 더이 아? 다 껌 느억 지 쯔어?",
+   "ko": "왔니? 밥은 먹었고?",
+   "note": "Đã cơm nước gì chưa? = 밥은 먹었니(인사처럼)",
+   "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Ăn",
-     "ăn",
-     "안"
+     "cơm nước",
+     "cơm nước",
+     "껌 느억"
     ],
     [
-     "cơm",
-     "cơm",
-     "껌"
+     "gì",
+     "gì",
+     "지"
     ],
     [
      "chưa",
      "chưa",
      "쯔어"
     ]
-   ]
+   ],
+   "emotion": "cheerful"
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Vâng, cháu ăn rồi ạ. Cháu no lắm ạ.",
-   "rd": "벙, 짜우 안 조이 아. 짜우 노 람 아.",
-   "ko": "네, 먹었어요. 배불러요.",
-   "note": "no = 배부르다",
+   "tl": "Cháu ăn rồi bà ạ. No căng cả bụng đây này.",
+   "rd": "짜우 안 조이 바 아. 노 깡 까 붕 더이 나이.",
+   "ko": "먹었어요 할머니. 배 터지겠어요.",
+   "note": "no căng cả bụng = 배가 빵빵하다",
    "tags": [
-    "expr:rồi",
-    "expr:no"
+    "expr:rồi"
    ],
    "twist": false,
    "lemmas": [
     [
      "ăn",
-     "ăn",
-     "안"
-    ]
-   ],
-   "emoji": "😳"
-  },
-  {
-   "num": 3,
-   "speaker": "B",
-   "tl": "Ăn thêm bát chè đi cháu.",
-   "rd": "안 템 밧 쩨 디 짜우.",
-   "ko": "쩨(디저트) 한 그릇 더 먹어.",
-   "note": "chén = 그릇(남부) · chè = 베트남 단 디저트",
-   "tags": [
-    "expr:thêm",
-    "expr:nè"
-   ],
-   "twist": false,
-   "lemmas": [
-    [
-     "Ăn",
      "ăn",
      "안"
     ],
     [
-     "thêm",
-     "thêm",
-     "템"
+     "căng",
+     "căng",
+     "깡"
+    ],
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "bụng",
+     "bụng",
+     "붕"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ]
+   ],
+   "emotion": "polite",
+   "emoji": "🙏"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Thế làm bát chè đi cháu, đang nóng hổi đây.",
+   "rd": "테 람 밧 쩨 디 짜우, 당 농 호이 더이.",
+   "ko": "그럼 쩨 한 그릇 더 해, 아직 따끈따끈해.",
+   "note": "bát = 그릇(북부) · chè = 베트남 단 디저트 · nóng hổi = 따끈따끈",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "làm",
+     "làm",
+     "람"
     ],
     [
      "bát",
@@ -112,19 +122,31 @@
      "chè",
      "chè",
      "쩨"
+    ],
+    [
+     "nóng hổi",
+     "nóng hổi",
+     "농 호이"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
     ]
-   ]
+   ],
+   "emotion": "gentle"
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Thôi bà ơi, cháu no thật mà.",
-   "rd": "토이 바 어이, 짜우 노 텃 마.",
-   "ko": "아이고 할머니, 진짜 배부른데요.",
-   "note": "thiệt = 진짜(남부 thật)",
+   "tl": "Thôi bà ơi, cháu no thật mà. Chịu thôi ạ.",
+   "rd": "토이 바 어이, 짜우 노 텃 마. 찌우 토이 아.",
+   "ko": "아유 할머니, 저 진짜 배불러요. 더는 못 먹어요.",
+   "note": "thật = 진짜(북부) · chịu thôi = 더는 못 해요",
    "tags": [
-    "expr:thiệt",
-    "expr:mà"
+    "expr:thật",
+    "expr:mà",
+    "expr:thôi"
    ],
    "twist": false,
    "lemmas": [
@@ -132,19 +154,26 @@
      "thật",
      "thật",
      "텃"
+    ],
+    [
+     "Chịu",
+     "chịu",
+     "찌우"
     ]
    ],
-   "emoji": "☺️"
+   "emotion": "flustered",
+   "ko_f": "아유 할머니, 저 진짜 배불러요. 더는 못 먹겠어요.",
+   "emoji": "😳"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Gầy quá! Ăn đi, bà quý cháu mà.",
-   "rd": "거이 꽈! 안 디, 바 꾸이 짜우 마.",
-   "ko": "너무 말랐어! 먹어, 할머니가 널 아껴서 그래.",
-   "note": "thương = 아끼다·예뻐하다 — 심쿵(다정함)",
+   "tl": "Gầy nhom thế này! Ăn cố đi, ngoan bà thương nhé.",
+   "rd": "거이 뇸 테 나이! 안 꼬 디, 응오안 바 트엉 녜.",
+   "ko": "이렇게 말라빠져선! 좀 더 먹어, 착해야 할머니가 예뻐하지.",
+   "note": "gầy nhom = 비쩍 마른 · ăn cố = 억지로라도 더 먹다 — 심쿵(다정함)",
    "tags": [
-    "expr:quá"
+    "expr:nhé"
    ],
    "twist": false,
    "lemmas": [
@@ -154,60 +183,59 @@
      "거이"
     ],
     [
-     "Ăn",
-     "ăn",
-     "안"
+     "Ăn cố",
+     "ăn cố",
+     "안 꼬"
     ],
     [
-     "quý",
-     "quý",
-     "꾸이"
+     "thương",
+     "thương",
+     "트엉"
     ]
    ],
-   "emoji": "🥰"
+   "emotion": "worried",
+   "emoji": "😟"
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Vâng, thế cháu ăn một tí thôi ạ.",
-   "rd": "벙, 테 짜우 안 못 띠 토이 아.",
-   "ko": "네, 그럼 조금만 먹을게요.",
-   "note": "một chút thôi = 조금만",
+   "tl": "Vâng, thế cho cháu xin một tí tẹo thôi bà nhé.",
+   "rd": "벙, 테 쪼 짜우 씬 못 띠 떼오 토이 바 녜.",
+   "ko": "네, 그럼 진짜 요만큼만 주세요 할머니.",
+   "note": "một tí tẹo = 아주 조금",
    "tags": [
-    "expr:một chút"
+    "expr:vâng",
+    "expr:thôi",
+    "expr:nhé"
    ],
    "twist": false,
    "lemmas": [
     [
-     "ăn",
-     "ăn",
-     "안"
-    ],
-    [
      "một tí",
      "một tí",
      "못 띠"
+    ],
+    [
+     "tẹo",
+     "tẹo",
+     "떼오"
     ]
    ],
-   "emoji": "😳"
+   "emotion": "polite",
+   "emoji": "🙏"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Giỏi! Mai bà nấu gấp đôi, gọi cả xóm sang nhé.",
-   "rd": "저이! 마이 바 너우 접 도이, 고이 까 쏨 쌍 녜.",
-   "ko": "기특하다! 내일은 두 배로 하고, 동네 사람들 다 부를게.",
+   "tl": "Ngoan lắm! Mai bà nấu gấp đôi, gọi cả xóm sang.",
+   "rd": "응오안 람! 마이 바 너우 갑 도이, 고이 까 쏨 상.",
+   "ko": "아이고 착해라! 내일은 두 배로 끓여서 온 동네 사람 다 불러야겠다.",
    "note": "카오스: 조금 먹었더니 내일은 두 배 + 동네 잔치. cả xóm = 온 동네",
    "tags": [
     "twist:카오스"
    ],
    "twist": true,
    "lemmas": [
-    [
-     "Giỏi",
-     "giỏi",
-     "저이"
-    ],
     [
      "nấu",
      "nấu",
@@ -216,7 +244,7 @@
     [
      "gấp",
      "gấp",
-     "접"
+     "갑"
     ],
     [
      "đôi",
@@ -239,18 +267,16 @@
      "쏨"
     ]
    ],
-   "emoji": "😆"
+   "emotion": "excited"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Cả xóm ạ?! Bà ơi, cháu béo ú về nước mất!",
-   "rd": "까 쏨 아?! 바 어이, 짜우 베오 우 베 느억 멋!",
-   "ko": "온 동네요?! 할머니, 뚱보 돼서 한국 가겠어요!",
-   "note": "mập = 살찌다(남부) · luôn = 아예",
-   "tags": [
-    "expr:luôn"
-   ],
+   "tl": "Cả xóm cơ ạ?! Thế cháu béo quay về Hàn mất!",
+   "rd": "까 쏨 꺼 아?! 테 짜우 베오 꽈이 베 한 멋!",
+   "ko": "온 동네요?! 그럼 저 뚱땡이 돼서 한국 가겠어요!",
+   "note": "béo = 살찌다(북부) · mất = ~해 버리겠다",
+   "tags": [],
    "twist": false,
    "lemmas": [
     [
@@ -264,29 +290,26 @@
      "쏨"
     ],
     [
+     "cơ",
+     "cơ",
+     "꺼"
+    ],
+    [
      "béo",
      "béo",
      "베오"
     ],
     [
-     "ú",
-     "ú",
-     "우"
-    ],
-    [
-     "nước",
-     "nước",
-     "느억"
-    ],
-    [
-     "mất",
-     "mất",
-     "멋"
+     "Hàn mất",
+     "hàn mất",
+     "한 멋"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   }
  ],
  "twist_type": "chaos",
- "review": "2026-11-03 남부판에서 북부식으로 옮김(같은 내용·같은 장면 컷). Gemini 북부 검수 반영(data/review/dialogues/r1_home_s1_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
- "b_gender": "female"
+ "review": "2026-11-03 남부판에서 북부식으로 옮김(같은 내용·같은 장면 컷). Gemini 북부 검수 반영(data/review/dialogues/r1_home_s1_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정",
+ "b_gender": "female",
+ "f_written": true
 }

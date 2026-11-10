@@ -1,4 +1,14 @@
 twist 7
+read dịch=직 giồi=조이 hà=하 mang=망 ngay=응아이 nhé=녜 nhỡ=녀 nội=노이 thế=테 to=또 tận=떤 vào=바오 vâng=벙 ô=오 ôi=오이 đấy=더이 ơ=어 ấy=어이
+expr này|toàn|ngay|mượn|nhé
+note 1 ôi giồi ôi = 아이고(하노이 구어) · mưa to = 큰비(북부)
+note 2 dịch vào = 안쪽으로 비켜 들어오다 — 여성이 먼저 다가감
+note 3 toàn = 늘·온통 · thế này = 이렇게(북부)
+note 4 tí = 잠깐 · tạnh = (비가) 그치다 · ấy mà = ~거든요
+note 5 tận = ~씩이나 · ô = 우산(북부, 남부는 dù)
+note 6 nhỡ = 혹시(북부) · cho mượn = 빌려주다
+note 7 반전·심쿵
+note 8 làm gì có = 그럴 리가 · trả = 돌려주다 — 다음 만남 약속
 [m]
 1 A surprised | Trời ơi, mưa to thế! | 아이고, 비가 엄청 세게 오네!
 2 B gentle | Anh vào đây trú mưa với em này. | 이리 와서 저랑 비 피해요.

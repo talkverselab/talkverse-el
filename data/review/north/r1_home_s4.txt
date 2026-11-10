@@ -1,4 +1,14 @@
 twist 7
+read cơ=꺼 khoe=코애 khua=쿠어 nhé=녜 thế=테 vâng=벙 đấy=더이 ơ=어
+expr mẹ|quên mất|không sao|luôn
+note 1 gọi hình = 영상통화(구어) · bên Hàn = 한국 쪽
+note 2 mẹ = 엄마 · cái nào = 어디 한번(재촉)
+note 3 cơ mà = 근데(북부)
+note 4 không sao = 괜찮아 · khua tay múa chân = 손짓 발짓
+note 5 cứ … suốt = 계속 ~만
+note 6 khoe = 자랑하다 · thích mê = 푹 빠지다
+note 7 반전: 학습자는 뒷전(무시) · quên mất = 까맣게 잊다
+note 8 ở đấy luôn = 거기 아예 살아 — 카오스 한 방
 [m]
 1 A polite | Bà ơi, cháu gọi video cho mẹ ở Hàn nhé. | 할머니, 한국에 있는 엄마한테 영상통화할게요.
 2 B cheerful | Ừ! Cho bà chào mẹ cháu với. | 그래! 할머니도 엄마한테 인사할래.

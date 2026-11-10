@@ -3,7 +3,6 @@
  "region": "R1",
  "variant": "north",
  "place": "rooftop",
- "draft": true,
  "purpose": [
   "travel"
  ],
@@ -24,7 +23,7 @@
  "flags": [],
  "expressions": [
   "bao nhiêu",
-  "đắt quá",
+  "đắt thế",
   "được không",
   "thêm",
   "luôn"
@@ -33,11 +32,13 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Cô ơi, áo này bao nhiêu ạ?",
-   "rd": "꼬 어이, 아오 나이 바오 니에우 아?",
+   "tl": "Cô ơi, áo này bao nhiêu thế ạ?",
+   "rd": "꼬 어이, 아오 나이 바오 니에우 테 아?",
    "ko": "아주머니, 이 셔츠 얼마예요?",
-   "note": "",
-   "tags": [],
+   "note": "bao nhiêu = 얼마",
+   "tags": [
+    "expr:bao nhiêu"
+   ],
    "twist": false,
    "lemmas": [
     [
@@ -51,20 +52,21 @@
      "바오 니에우"
     ]
    ],
+   "emotion": "polite",
    "emoji": "🙏"
   },
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Một trăm rưỡi cháu nhé. Đẹp lắm đấy!",
-   "rd": "못 짬 즈어이 짜우 녜. 뎁 람 더이!",
-   "ko": "15만 동이야. 엄청 예뻐!",
-   "note": "trăm rưỡi = 15만(남부 구어)",
+   "tl": "Trăm rưỡi thôi cháu ơi. Đẹp cực!",
+   "rd": "짬 즈어이 토이 짜우 어이. 뎁 끅!",
+   "ko": "십오만 동이야. 진짜 예뻐!",
+   "note": "trăm rưỡi = 15만(구어) · đẹp cực = 엄청 예뻐",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "trăm",
+     "Trăm",
      "trăm",
      "짬"
     ],
@@ -77,27 +79,30 @@
      "Đẹp",
      "đẹp",
      "뎁"
+    ],
+    [
+     "cực",
+     "cực",
+     "끅"
     ]
    ],
-   "emoji": "😄"
+   "emotion": "cheerful"
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Ôi, đắt quá cô ạ. Một trăm được không ạ?",
-   "rd": "오이, 닷 꽈 꼬 아. 못 짬 드억 콩 아?",
-   "ko": "너무 비싸요. 10만 동 돼요?",
-   "note": "được hông = 돼요?(남부)",
-   "tags": [],
+   "tl": "Đắt thế cô. Một trăm thôi được không ạ?",
+   "rd": "닷 테 꼬. 못 짬 토이 득 콩 아?",
+   "ko": "비싸네요 아주머니. 십만 동만 하면 안 돼요?",
+   "note": "được không = 돼요?",
+   "tags": [
+    "expr:đắt thế",
+    "expr:được không"
+   ],
    "twist": false,
    "lemmas": [
     [
-     "Ôi",
-     "ôi",
-     "오이"
-    ],
-    [
-     "đắt",
+     "Đắt",
      "đắt",
      "닷"
     ],
@@ -107,16 +112,19 @@
      "짬"
     ]
    ],
+   "emotion": "polite",
    "emoji": "😊"
   },
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Một trăm thì cô tặng thêm cái mũ nhé.",
-   "rd": "못 짬 티 꼬 땅 템 까이 무 녜.",
-   "ko": "10만 동이면 모자도 하나 얹어 줄게.",
-   "note": "thêm = 더(얹어)",
-   "tags": [],
+   "tl": "Một trăm thì cô kỷ niệm thêm cái mũ nhé.",
+   "rd": "못 짬 티 꼬 끼 니엠 템 까이 무 녜.",
+   "ko": "십만 동이면 모자도 하나 서비스로 줄게.",
+   "note": "kỷ niệm = 기념으로 덤 주다 · mũ = 모자(북부)",
+   "tags": [
+    "expr:thêm"
+   ],
    "twist": false,
    "lemmas": [
     [
@@ -125,9 +133,9 @@
      "짬"
     ],
     [
-     "tặng",
-     "tặng",
-     "땅"
+     "kỷ niệm",
+     "kỷ niệm",
+     "끼 니엠"
     ],
     [
      "thêm",
@@ -140,23 +148,19 @@
      "무"
     ]
    ],
-   "emoji": "😂"
+   "emotion": "gentle",
+   "emoji": "😌"
   },
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Vâng… nhưng cháu có cần mũ đâu ạ.",
-   "rd": "벙… 니응 짜우 꼬 껀 무 더우 아.",
-   "ko": "저… 모자는 필요 없는데요.",
-   "note": "đâu cần = 필요 없다(남부)",
+   "tl": "Ơ… cháu có cần mũ đâu cô.",
+   "rd": "어… 짜우 꼬 껀 무 더우 꼬.",
+   "ko": "어… 저 모자는 필요 없는데요.",
+   "note": "có cần … đâu = 전혀 필요 없다",
    "tags": [],
    "twist": false,
    "lemmas": [
-    [
-     "nhưng",
-     "nhưng",
-     "니응"
-    ],
     [
      "cần",
      "cần",
@@ -173,27 +177,24 @@
      "더우"
     ]
    ],
-   "emoji": "😅"
+   "emotion": "flustered"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Thế tặng thêm cái quần với đôi dép luôn!",
-   "rd": "테 땅 템 까이 꾸언 버이 도이 젭 루온!",
-   "ko": "그럼 바지랑 슬리퍼까지 얹어 줄게!",
-   "note": "카오스: 깎을수록 더 받음",
-   "tags": [],
+   "tl": "Thế cô tặng luôn cái quần với đôi dép!",
+   "rd": "테 꼬 땅 루온 까이 꾸언 버이 도이 젭!",
+   "ko": "그럼 바지랑 슬리퍼까지 그냥 줄게!",
+   "note": "카오스: 깎을수록 더 받음 · tặng = 선물로 주다",
+   "tags": [
+    "expr:luôn"
+   ],
    "twist": true,
    "lemmas": [
     [
-     "Thế tặng",
-     "thế tặng",
-     "테 땅"
-    ],
-    [
-     "thêm",
-     "thêm",
-     "템"
+     "tặng",
+     "tặng",
+     "땅"
     ],
     [
      "quần",
@@ -210,55 +211,81 @@
      "dép",
      "젭"
     ]
-   ]
+   ],
+   "emotion": "excited"
   },
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Ơ cô, sao cô cho cháu nhiều thế ạ?",
-   "rd": "어 꼬, 싸오 꼬 쪼 짜우 니에우 테 아?",
-   "ko": "어 아주머니, 왜 이렇게 많이 주세요?",
-   "note": "",
-   "tags": [],
+   "tl": "Ơ kìa cô, bớt tiền mà lại thêm đồ ạ?",
+   "rd": "어 끼어 꼬, 벗 띠엔 마 라이 템 도 아?",
+   "ko": "아니 아주머니, 값을 깎았는데 물건을 더 주셔요?",
+   "note": "bớt tiền = 값을 깎다 · lại = 오히려",
+   "tags": [
+    "expr:thêm"
+   ],
    "twist": false,
    "lemmas": [
     [
-     "nhiều",
-     "nhiều",
-     "니에우"
+     "bớt",
+     "bớt",
+     "벗"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
+    ],
+    [
+     "thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "đồ",
+     "đồ",
+     "도"
     ]
    ],
-   "emoji": "🙄"
+   "emotion": "surprised",
+   "emoji": "😮"
   },
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Vì cháu khéo miệng. Mai dẫn bạn đến mua nhé!",
-   "rd": "비 짜우 캐오 미엥. 마이 전 반 덴 무어 녜!",
-   "ko": "네가 말을 예쁘게 해서. 내일 친구들 데리고 와!",
-   "note": "dẫn = 데려오다 — 장사 수완 한 방",
+   "tl": "Thấy cháu đáng yêu đấy. Mai rủ bạn qua nhé!",
+   "rd": "터이 짜우 당 이에우 더이. 마이 주 반 꽈 녜!",
+   "ko": "네가 귀엽잖아. 내일 친구들 데리고 와!",
+   "note": "rủ = 같이 가자고 부르다 — 장사 수완 한 방",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Vì",
-     "vì",
-     "비"
+     "Thấy",
+     "thấy",
+     "터이"
     ],
     [
-     "khéo miệng",
-     "khéo miệng",
-     "캐오 미엥"
+     "đáng",
+     "đáng",
+     "당"
     ],
     [
-     "dẫn",
-     "dẫn",
-     "전"
+     "yêu",
+     "yêu",
+     "이에우"
+    ],
+    [
+     "rủ",
+     "rủ",
+     "주"
     ]
    ],
-   "emoji": "😊"
+   "emotion": "amused",
+   "emoji": "😂"
   }
  ],
- "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_rooftop_s2_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
- "b_gender": "female"
+ "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_rooftop_s2_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정",
+ "b_gender": "female",
+ "f_written": true
 }

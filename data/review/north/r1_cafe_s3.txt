@@ -1,4 +1,14 @@
 twist 5
+read cơ=꺼 nhé=녜 nhỉ=니 thế=테 vâng=벙 ôi=오이 đáng=당 đấy=더이
+expr chưa|đúng không|cơ mà|đáng yêu
+note 1 có ai ngồi chưa = 누가 앉았나요(자리 확인) — 여성이 먼저 다가감
+note 2 chưa đâu = 아직 아니에요 · cứ … tự nhiên = 편하게 ~하세요
+note 3 đúng không = 맞죠?
+note 4 ừ = 응(가벼운 긍정) · hay thế = 그렇게 잘(북부)
+note 5 반전(콜백 r1_market_s2): 고추 때문에 울던 장면을 봤음 · chỗ = ~ 있는 곳
+note 6 tại … chứ = ~때문이지 · có … đâu = 전혀 ~ 안 했어(부정)
+note 7 cơ mà = 근데(북부 구어) · đáng yêu = 귀엽다 — 심쿵
+note 8 외우고 싶은 한 줄 — 다음 약속
 [m]
 1 B polite | Anh ơi, bàn này còn trống không ạ? | 저기요, 이 테이블 비었어요?
 2 A gentle | Còn trống. Mời em ngồi. | 네, 비었어요. 앉으세요.

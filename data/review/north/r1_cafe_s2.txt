@@ -1,4 +1,13 @@
 twist 7
+read bát=밧 nhé=녜 thế=테 vào=바오 vâng=벙 đấy=더이 ơ=어
+note 1 tái = 살짝 익힌 · chín = 익힌 · đấy ạ = 북부 공손한 물음 끝
+note 2 cái nào = 어느 것 · hả em = 물음 말끝
+note 3 mềm = 부드럽다 · lắm = 매우
+note 4 thế = 그럼(북부) · bát = 그릇(북부, 남부는 tô)
+note 5 rau = 채소(곁들이는 허브)
+note 6 rổ = 바구니 · cả … luôn = 통째로 다
+note 7 카오스: 바구니째 다 넣음. nhiều thế = 엄청 많네(북부)
+note 8 thêm … nữa = 더 — 카오스 한 방
 [m]
 1 B polite | Anh ăn phở tái hay chín ạ? | 퍼는 살짝 익힌 고기로 드려요, 익힌 걸로 드려요?
 2 A polite | Ừm… loại nào ngon hơn hả em? | 음… 어느 쪽이 더 맛있어요?

@@ -1,4 +1,14 @@
 twist 6
+read bát=밧 chơi=쩌이 mãi=마이 nhé=녜 quý=꾸이 thế=테 tranh=짜인 vâng=벙 ôi=오이 đấy=더이 ơ=어 ự=으
+expr ra|nhà|ai cũng|thấy chưa|nhiều quá
+note 1 ra = 나오다 · cả nhà = 온 가족 · đợi mãi = 한참 기다리다
+note 2 đông = 사람이 많다 · thế = 북부 말끝
+note 3 con cháu = 자손 · về chơi = 놀러 오다
+note 4 chào cả nhà = 온 가족에게 인사
+note 5 thấy chưa = 봤지 · tranh nhau gắp = 서로 앞다퉈 집어 주다
+note 6 카오스: đầy ự = 넘치게 가득 · nhiều quá = 너무 많아요
+note 7 người một nhà = 한식구 · quý = 아끼다 — 심쿵(다정함)
+note 8 ăn sạch = 남김없이 먹다
 [m]
 1 B cheerful | Cháu ra ăn cơm đi, cả nhà đợi nãy giờ rồi. | 나와서 밥 먹어, 온 식구가 아까부터 기다렸어.
 2 A surprised | Dạ! Ơ sao đông người thế bà? | 네! 어, 왜 이렇게 사람이 많아요?

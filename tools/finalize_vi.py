@@ -93,7 +93,7 @@ def emo_fields(e, tl):
 
 
 def parse(p):
-    S = {'m': [], 'f': [], 'read': {}, 'expr': [], 'twist': None}; cur = None
+    S = {'m': [], 'f': [], 'read': {}, 'expr': [], 'twist': None, 'note': {}}; cur = None
     for raw in open(p, encoding='utf-8'):
         line = raw.strip()
         if not line or line.startswith('#'):
@@ -102,6 +102,8 @@ def parse(p):
             cur = line[1]; continue
         if line.startswith('twist '):
             S['twist'] = int(line.split()[1]); continue
+        if line.startswith('note '):  # note <턴> <설명> — 북부판은 여기 적은 설명만 남긴다(남부 설명이 넘어오지 않게)
+            n, txt = line[5:].split(' ', 1); S['note'][int(n)] = txt.strip(); continue
         if line.startswith('expr '):
             S['expr'] = [x.strip() for x in line[5:].split('|') if x.strip()]; continue
         if line.startswith('read '):
@@ -141,6 +143,10 @@ def main():
             t['tl'], t['rd'], t['ko'] = m[3], reading(m[3], D, set()), m[4]
             t.update(emo_fields(m[2], m[3]))
             t['twist'] = t['num'] == S['twist']
+            if t['num'] in S['note']:
+                t['note'] = S['note'][t['num']]
+            elif north:
+                t.pop('note', None)
             if w[3] != m[3]:
                 t['tl_f'] = w[3]; t['rd_f'] = reading(w[3], D, set())
             if w[4] != m[4]:
@@ -152,6 +158,9 @@ def main():
         d['twist'] = S['twist']
         if S['expr']:
             d['expressions'] = S['expr']
+        if north:  # 턴 tags 의 expr: 를 지금 대사·표현에 맞춘다(남부 표현 태그가 남지 않게)
+            for t in d['turns']:
+                t['tags'] = [g for g in t.get('tags', []) if not g.startswith('expr:')] + ['expr:' + x for x in d['expressions'] if x.lower() in t['tl'].lower()]
         lost = [x for x in d['expressions'] if not any(x.lower() in t['tl'].lower() for t in d['turns'])]
         d['f_written'] = True
         note = '2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정' if north else '2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정'

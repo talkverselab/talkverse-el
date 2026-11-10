@@ -1,4 +1,14 @@
 twist 6
+read cực=끅 kỷ=끼 mũ=무 nhé=녜 niệm=니엠 thế=테 đáng=당 đấy=더이 đắt=닷 ơ=어
+expr bao nhiêu|đắt thế|được không|thêm|luôn
+note 1 bao nhiêu = 얼마
+note 2 trăm rưỡi = 15만(구어) · đẹp cực = 엄청 예뻐
+note 3 được không = 돼요?
+note 4 kỷ niệm = 기념으로 덤 주다 · mũ = 모자(북부)
+note 5 có cần … đâu = 전혀 필요 없다
+note 6 카오스: 깎을수록 더 받음 · tặng = 선물로 주다
+note 7 bớt tiền = 값을 깎다 · lại = 오히려
+note 8 rủ = 같이 가자고 부르다 — 장사 수완 한 방
 [m]
 1 A polite | Cô ơi, áo này bao nhiêu ạ? | 아주머니, 이 셔츠 얼마예요?
 2 B cheerful | Trăm rưởi thôi cháu. Đẹp lắm đấy! | 십오만 동이야. 엄청 예뻐!
