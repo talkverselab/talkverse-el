@@ -8,7 +8,7 @@
    "polite"
   ],
   "2": [
-   "neutral"
+   "cheerful"
   ],
   "3": [
    "surprised"
@@ -17,18 +17,16 @@
    "flustered"
   ],
   "5": [
-   "surprised",
-   "worried"
+   "surprised"
   ],
   "6": [
    "flustered"
   ],
   "7": [
-   "surprised",
    "amused"
   ],
   "8": [
-   "shy"
+   "flustered"
   ]
  }
 }

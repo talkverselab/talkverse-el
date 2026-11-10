@@ -36,9 +36,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Tối nay đi nhậu ốc hông ông?",
-   "rd": "또이 나이 디 녀우 옥 홍 옹?",
-   "ko": "오늘 밤 고둥(옥)에 한잔하러 갈래?",
+   "tl": "Tối nay đi nhậu ốc với tui hông ông?",
+   "rd": "또이 나이 디 녀우 옥 버이 뚜이 홍 옹?",
+   "ko": "오늘 밤 나랑 고둥 먹으러 갈래?",
    "note": "hông = ~할래?(남부 không). ốc = 조개·고둥 요리",
    "tags": [
     "expr:hông"
@@ -56,32 +56,16 @@
      "녀우 옥"
     ]
    ],
-   "lemmas_f": [
-    [
-     "Tối",
-     "tối",
-     "또이"
-    ],
-    [
-     "nhậu",
-     "nhậu",
-     "녀우"
-    ],
-    [
-     "ốc",
-     "ốc",
-     "옥"
-    ]
-   ],
-   "tl_f": "Tối nay đi nhậu ốc hông bà?",
-   "rd_f": "또이 나이 디 녀우 옥 홍 바?"
+   "emotion": "cheerful",
+   "tl_f": "Tối nay đi nhậu ốc với tui hông bà?",
+   "rd_f": "또이 나이 디 녀우 옥 버이 뚜이 홍 바?"
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Ốc là gì vậy? Ăn được hông bà?",
-   "rd": "옥 라 이 버이? 안 득 홍 바?",
-   "ko": "옥이 뭐야? 먹을 수 있는 거야?",
+   "tl": "Ốc là cái gì vậy? Ăn được hông ông?",
+   "rd": "옥 라 까이 이 버이? 안 득 홍 옹?",
+   "ko": "옥이 뭐야? 먹을 수 있어?",
    "note": "là gì vậy = 뭐야",
    "tags": [
     "expr:vậy",
@@ -104,14 +88,17 @@
      "ăn",
      "안"
     ]
-   ]
+   ],
+   "emotion": "surprised",
+   "tl_f": "Ốc là cái gì vậy? Ăn được hông bà?",
+   "rd_f": "옥 라 까이 이 버이? 안 득 홍 바?"
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Ngon lắm! Ăn ốc uống bia là nhất.",
-   "rd": "응온 람! 안 옥 우옹 비어 라 녓.",
-   "ko": "진짜 맛있어! 고둥에 맥주가 최고지.",
+   "tl": "Ngon thiệt luôn! Ăn ốc uống bia là nhất nha.",
+   "rd": "응온 티엣 루온! 안 옥 우옹 비어 라 녓 냐.",
+   "ko": "진짜 맛있어! 고둥에 맥주가 최고야.",
    "note": "bia = 맥주",
    "tags": [
     "expr:lắm",
@@ -119,6 +106,11 @@
    ],
    "twist": false,
    "lemmas": [
+    [
+     "thiệt",
+     "thiệt",
+     "티엣"
+    ],
     [
      "Ăn ốc",
      "ăn ốc",
@@ -134,14 +126,16 @@
      "nhất",
      "녓"
     ]
-   ]
+   ],
+   "emotion": "excited",
+   "emoji": "😆"
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Ừa, mà tui uống ít thôi nha.",
-   "rd": "으어, 마 뚜이 우옹 잇 토이 냐.",
-   "ko": "응, 근데 나는 조금만 마실게.",
+   "tl": "Ừ đi, mà tui uống ít thôi nha.",
+   "rd": "으 디, 마 뚜이 우옹 잇 토이 냐.",
+   "ko": "응 가자, 근데 나는 조금만 마실게.",
    "note": "ít thôi = 조금만",
    "tags": [
     "expr:được",
@@ -160,14 +154,15 @@
      "잇"
     ]
    ],
-   "emoji": "😟"
+   "emotion": "cheerful",
+   "emoji": "😄"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Một, hai, ba, dô!",
-   "rd": "못, 하이, 바, 요!",
-   "ko": "하나, 둘, 셋, 건배!",
+   "tl": "Một hai ba, dô!",
+   "rd": "못 하이 바, 요!",
+   "ko": "하나 둘 셋, 건배!",
    "note": "dô = 건배 구호(남부, 마시자!)",
    "tags": [
     "expr:dô"
@@ -179,14 +174,15 @@
      "dô",
      "요"
     ]
-   ]
+   ],
+   "emotion": "shout"
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Dô! …Ủa, sao bà cạn ly luôn vậy?",
-   "rd": "요! …우어, 싸오 바 깐 리 루온 버이?",
-   "ko": "건배! …어, 왜 한 잔을 다 비워?",
+   "tl": "Dô! Ủa sao ông cạn ly luôn vậy?",
+   "rd": "요! 우어 싸오 옹 깐 리 루온 버이?",
+   "ko": "건배! 어 왜 잔을 다 비워?",
    "note": "반전: dô 는 원샷하자는 뜻",
    "tags": [
     "twist:의외 사실",
@@ -205,14 +201,17 @@
      "깐 리"
     ]
    ],
+   "emotion": "surprised",
+   "tl_f": "Dô! Ủa sao bà cạn ly luôn vậy?",
+   "rd_f": "요! 우어 싸오 바 깐 리 루온 버이?",
    "emoji": "😮"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Tới ông đó, trăm phần trăm nha! Dễ thương ghê.",
-   "rd": "떠이 옹 도, 짬 펀 짬 냐! 예 트엉 게.",
-   "ko": "네 차례야, 100%(원샷)야! 진짜 귀엽다.",
+   "tl": "Tới lượt ông đó, trăm phần trăm nha!",
+   "rd": "떠이 르엇 옹 도, 짬 펀 짬 냐!",
+   "ko": "네 차례야, 원샷이야!",
    "note": "cạn ly = 잔을 비우다(원샷) · dễ thương = 귀엽다 — 심쿵",
    "tags": [
     "expr:phải",
@@ -220,6 +219,11 @@
    ],
    "twist": false,
    "lemmas": [
+    [
+     "lượt",
+     "lượt",
+     "르엇"
+    ],
     [
      "trăm",
      "trăm",
@@ -229,23 +233,19 @@
      "phần trăm",
      "phần trăm",
      "펀 짬"
-    ],
-    [
-     "Dễ thương",
-     "dễ thương",
-     "예 트엉"
     ]
    ],
-   "tl_f": "Tới bà đó, trăm phần trăm nha! Dễ thương ghê.",
-   "rd_f": "떠이 바 도, 짬 펀 짬 냐! 예 트엉 게.",
-   "emoji": "😆"
+   "emotion": "teasing",
+   "tl_f": "Tới lượt bà đó, trăm phần trăm nha!",
+   "rd_f": "떠이 르엇 바 도, 짬 펀 짬 냐!",
+   "emoji": "😏"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Vậy… từ giờ tui chỉ \"cụng ly\" thôi!",
-   "rd": "버이… 뜨 여 뚜이 찌 \"꿍 리\" 토이!",
-   "ko": "그럼… 이제부터 나는 '잔 부딪치기'만 할래!",
+   "tl": "Vậy từ giờ tui chỉ \"cụng ly\" thôi nha!",
+   "rd": "버이 뜨 여 뚜이 찌 \"꿍 리\" 토이 냐!",
+   "ko": "그럼 이제부터 나는 '잔 부딪치기'만 할게!",
    "note": "cụng ly = 잔 부딪치기(가볍게 건배)",
    "tags": [
     "expr:cụng ly"
@@ -272,10 +272,13 @@
      "cụng ly",
      "꿍 리"
     ]
-   ]
+   ],
+   "emotion": "amused",
+   "emoji": "😆"
   }
  ],
  "twist_type": "reveal",
- "review": "2026-11-03 Grok v2(카오스·심쿵, data/review/dialogues/r1_rooftop_s1_grok_rewrite2.md) 좋은 줄 반영 + 카오스 보강. Gemini 남부 검수 반영(r1_rooftop_s1_gemini.md: nhậu·ăn ốc uống bia·친구 호칭 ông/bà–tui·dô 번역) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
- "b_gender": "female"
+ "review": "2026-11-03 Grok v2(카오스·심쿵, data/review/dialogues/r1_rooftop_s1_grok_rewrite2.md) 좋은 줄 반영 + 카오스 보강. Gemini 남부 검수 반영(r1_rooftop_s1_gemini.md: nhậu·ăn ốc uống bia·친구 호칭 ông/bà–tui·dô 번역) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
+ "b_gender": "female",
+ "f_written": true
 }

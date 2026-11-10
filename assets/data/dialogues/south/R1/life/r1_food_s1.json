@@ -28,14 +28,14 @@
   "miễn phí",
   "coi"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_food_s1_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_food_s1_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Chú ơi, cho con một tô bún bò nha.",
-   "rd": "쭈 어이, 쪼 꼰 못 또 분 보 냐.",
-   "ko": "아저씨, 분보 한 그릇 주세요.",
+   "tl": "Chú ơi cho con một tô bún bò nha.",
+   "rd": "쭈 어이 쪼 꼰 못 또 분 보 냐.",
+   "ko": "아저씨 분보 한 그릇 주세요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -56,25 +56,27 @@
      "보"
     ]
    ],
-   "emoji": "😄"
+   "emotion": "polite",
+   "emoji": "😊"
   },
   {
    "num": 2,
    "speaker": "B",
    "tl": "Cay hay hông cay vậy con?",
    "rd": "까이 하이 홍 까이 버이 꼰?",
-   "ko": "맵게 할까, 안 맵게 할까?",
+   "ko": "맵게 할까 안 맵게 할까?",
    "note": "",
    "tags": [],
    "twist": false,
-   "lemmas": []
+   "lemmas": [],
+   "emotion": "cheerful"
   },
   {
    "num": 3,
    "speaker": "A",
    "tl": "Dạ hông cay nha chú, con sợ cay.",
    "rd": "야 홍 까이 냐 쭈, 꼰 써 까이.",
-   "ko": "안 맵게 해 주세요, 매운 거 무서워요.",
+   "ko": "안 맵게 해 주세요 매운 거 무서워요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -84,13 +86,14 @@
      "sợ",
      "써"
     ]
-   ]
+   ],
+   "emotion": "worried"
   },
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Người Hàn mà sợ cay hả?",
-   "rd": "응어이 한 마 써 까이 하?",
+   "tl": "Người Hàn mà sợ cay hả con?",
+   "rd": "응어이 한 마 써 까이 하 꼰?",
    "ko": "한국 사람이 매운 걸 무서워해?",
    "note": "",
    "tags": [],
@@ -112,14 +115,14 @@
      "써"
     ]
    ],
-   "emoji": "😏"
+   "emotion": "surprised"
   },
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Dạ, con sợ thiệt mà chú.",
-   "rd": "야, 꼰 써 티엣 마 쭈.",
-   "ko": "네, 진짜 무서워요.",
+   "tl": "Dạ con sợ thiệt mà chú.",
+   "rd": "야 꼰 써 티엣 마 쭈.",
+   "ko": "네 진짜 무서워요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -134,13 +137,14 @@
      "thiệt",
      "티엣"
     ]
-   ]
+   ],
+   "emotion": "stiff"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Ăn hết tô này, chú cho miễn phí luôn!",
-   "rd": "안 헷 또 나이, 쭈 쪼 미엔 피 루온!",
+   "tl": "Ăn hết tô này chú cho miễn phí luôn nè!",
+   "rd": "안 헷 또 나이 쭈 쪼 미엔 피 루온 네!",
    "ko": "이거 다 먹으면 공짜야!",
    "note": "",
    "tags": [],
@@ -161,14 +165,16 @@
      "miễn phí",
      "미엔 피"
     ]
-   ]
+   ],
+   "emotion": "excited",
+   "emoji": "😆"
   },
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Ủa, sao cả quán đứng coi con ăn vậy?",
-   "rd": "우어, 싸오 까 꽌 등 꼬이 꼰 안 버이?",
-   "ko": "어, 왜 식당 사람들이 다 저 먹는 걸 봐요?",
+   "tl": "Ủa sao cả quán đứng coi con ăn vậy?",
+   "rd": "우어 싸오 까 꽌 등 꼬이 꼰 안 버이?",
+   "ko": "어 왜 식당 사람들이 다 저 먹는 걸 봐요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -194,6 +200,7 @@
      "안"
     ]
    ],
+   "emotion": "surprised",
    "emoji": "😲"
   },
   {
@@ -221,8 +228,10 @@
      "khóc",
      "콕"
     ]
-   ]
+   ],
+   "emotion": "amused"
   }
  ],
- "b_gender": "male"
+ "b_gender": "male",
+ "f_written": true
 }

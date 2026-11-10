@@ -28,14 +28,14 @@
   "mặn",
   "thả tim"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_chat_s8_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_chat_s8_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "male",
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Ông ơi, tui vừa gửi lộn tin nhắn rồi!",
-   "rd": "옹 어이, 뚜이 브어 그이 롱 띤 냔 로이!",
+   "tl": "Ông ơi, tui vừa gửi lộn tin nhắn rồi nè!",
+   "rd": "옹 어이, 뚜이 브어 그이 롱 띤 냑 로이 네!",
    "ko": "야, 나 방금 메시지 잘못 보냈어!",
    "note": "",
    "tags": [],
@@ -59,26 +59,28 @@
     [
      "nhắn",
      "nhắn",
-     "냔"
+     "냑"
     ]
    ],
-   "tl_f": "Bà ơi, tui vừa gửi lộn tin nhắn rồi!",
-   "rd_f": "바 어이, 뚜이 브어 그이 롱 띤 냔 로이!"
+   "emotion": "flustered",
+   "tl_f": "Bà ơi, tui vừa gửi lộn tin nhắn rồi nè!",
+   "rd_f": "바 어이, 뚜이 브어 그이 롱 띤 냑 로이 네!",
+   "emoji": "😅"
   },
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Ủa lộn gì vậy? Từ từ kể nghe coi.",
-   "rd": "우어 롱 이 버이? 뜨 뜨 께 응에 꼬이.",
-   "ko": "뭘 잘못 보내? 차근차근 말해 봐.",
+   "tl": "Ủa gửi lộn gì vậy? Kể nghe coi.",
+   "rd": "우어 그이 롱 이 버이? 께 응에 꼬이.",
+   "ko": "뭘 잘못 보냈어? 말해 봐.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Ủa lộn",
-     "ủa lộn",
-     "우어 롱"
+     "gửi lộn",
+     "gửi lộn",
+     "그이 롱"
     ],
     [
      "gì",
@@ -86,16 +88,12 @@
      "이"
     ],
     [
-     "Từ từ",
-     "từ từ",
-     "뜨 뜨"
-    ],
-    [
-     "kể",
+     "Kể",
      "kể",
      "께"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 3,
@@ -127,7 +125,8 @@
      "mặn",
      "만"
     ]
-   ]
+   ],
+   "emotion": "worried"
   },
   {
    "num": 4,
@@ -150,15 +149,16 @@
      "더우"
     ]
    ],
+   "emotion": "amused",
    "tl_f": "Rồi sao? Bà gửi vô đâu vậy?",
    "rd_f": "로이 싸오? 바 그이 보 더우 버이?",
-   "emoji": "😲"
+   "emoji": "😂"
   },
   {
    "num": 5,
    "speaker": "A",
    "tl": "Vô nhóm gia đình cô, cả họ thấy luôn!",
-   "rd": "보 놈 야 딘 꼬, 까 호 터이 루온!",
+   "rd": "보 뇸 야 딘 꼬, 까 호 터이 루온!",
    "ko": "아주머니 가족 단톡방에, 온 집안이 봤어!",
    "note": "",
    "tags": [],
@@ -167,7 +167,7 @@
     [
      "nhóm",
      "nhóm",
-     "놈"
+     "뇸"
     ],
     [
      "gia đình",
@@ -184,7 +184,8 @@
      "thấy",
      "터이"
     ]
-   ]
+   ],
+   "emotion": "flustered"
   },
   {
    "num": 6,
@@ -211,7 +212,8 @@
      "chưa",
      "쯔어"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 7,
@@ -253,7 +255,8 @@
      "mặn",
      "만"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 8,
@@ -291,6 +294,7 @@
      "니에우"
     ]
    ],
+   "emotion": "teasing",
    "tl_f": "Tiêu rồi bà ơi! Tối nay uống nước nhiều nha.",
    "rd_f": "띠에우 로이 바 어이! 또이 나이 우옹 느억 니에우 냐.",
    "emoji": "😜"
@@ -300,5 +304,6 @@
   "A": "{name}",
   "B": "bà(베트남 친구)"
  },
- "b_gender_f": "female"
+ "b_gender_f": "female",
+ "f_written": true
 }

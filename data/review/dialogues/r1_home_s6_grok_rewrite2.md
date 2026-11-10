@@ -1,9 +1,52 @@
-1 A: Bà ơi, phòng con nóng ghê luôn á. / 할머니, 제 방이 진짜 너무 더워요.
-2 B: Bấm cái nút xanh trên remote nè con. / 리모컨에 파란 버튼 눌러 봐.
-3 A: Dạ… ủa, nút nào xanh vậy bà? / 네… 어, 어떤 게 파란 거예요?
-4 B: Cái trên cùng á, bấm mạnh lên nha. / 맨 위에 거, 세게 눌러.
-5 A: Trời ơi! Điện tắt hết, cả nhà tối thui bà! / 헐! 전기가 다 나가고 온 집이 깜깜해요!
-6 B: Haha, con bấm cái gì mà tối hết vậy? / 하하, 뭘 눌렀길래 다 깜깜해졌어?
-7 A: Dạ cả xóm cũng tối, hàng xóm la ghê luôn! / 네 온 동네도 깜깜하고 이웃들이 크게 소리 지르고 있어요!
-8 B: Thôi ra sân ngồi đi, bà thấy con dễ thương quá. / 그럼 마당에 나와 앉아, 할머니가 너 너무 귀여워.
-킥: 에어컨 버튼 하나로 온 동네 정전, 할머니는 오히려 웃으며 “귀여워” 한다.
+[남자판]
+1 A (polite): Bà ơi, phòng con nóng quá bà.
+/ 할머니, 방이 너무 더워요.
+
+2 B (gentle): Bấm cái nút xanh đó nha con.
+/ 파란 버튼 눌러.
+
+3 A (confused): Dạ… ủa nút nào màu xanh vậy bà?
+/ 네… 어, 어떤 게 파란 거예요?
+
+4 B (cheerful): Cái trên cùng á, bấm mạnh lên nè.
+/ 맨 위에 거, 세게 눌러.
+
+5 A (shocked): Trời ơi! Cả nhà tối thui rồi bà ơi!
+/ 헐! 온 집이 깜깜해졌어요 할머니!
+
+6 B (surprised): Hả? Con bấm cái gì vậy con?
+/ 뭐? 뭘 누른 거야?
+
+7 A (flustered): Dạ cả xóm cũng tối thui luôn rồi!
+/ 온 동네도 깜깜해요!
+
+8 B (amused): Vậy ra sân ngồi đi con, mát lắm nha.
+/ 그럼 마당에 나와 앉자, 시원해.
+
+킥: 리모컨 한 번에 동네 정전, 할머니는 마당 피크닉.
+[여자판]
+1 A (polite): Bà ơi, phòng con nóng quá bà.
+/ 할머니, 방이 너무 더워요.
+
+2 B (gentle): Bấm cái nút xanh đó nha con.
+/ 파란 버튼 눌러.
+
+3 A (confused): Dạ… ủa nút nào màu xanh vậy bà?
+/ 네… 어, 어떤 게 파란 거예요?
+
+4 B (cheerful): Cái trên cùng á, bấm mạnh lên nè.
+/ 맨 위에 거, 세게 눌러.
+
+5 A (shocked): Trời ơi! Cả nhà tối thui rồi bà ơi!
+/ 헐! 온 집이 깜깜해졌어요 할머니!
+
+6 B (surprised): Hả? Con bấm cái gì vậy con?
+/ 뭐? 뭘 누른 거야?
+
+7 A (flustered): Dạ cả xóm cũng tối thui luôn rồi!
+/ 온 동네도 깜깜해요!
+
+8 B (amused): Vậy ra sân ngồi đi con, mát lắm nha.
+/ 그럼 마당에 나와 앉자, 시원해.
+
+킥: 리모컨 한 번에 동네 정전, 할머니는 마당 피크닉.

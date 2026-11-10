@@ -27,15 +27,15 @@
   "xóa",
   "làm mai"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_chat_s12_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_chat_s12_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Con ơi, bà mới đăng hình con lên mạng rồi.",
-   "rd": "꼰 어이, 바 머이 당 힌 꼰 렌 망 로이.",
-   "ko": "얘야, 네 사진 인터넷에 올렸다.",
+   "tl": "Con ơi, bà mới đăng hình con lên mạng rồi nè.",
+   "rd": "꼰 어이, 바 머이 당 힌 꼰 렌 망 로이 네.",
+   "ko": "얘야, 네 사진 방금 인터넷에 올렸어.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -55,7 +55,9 @@
      "mạng",
      "망"
     ]
-   ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
   },
   {
    "num": 2,
@@ -77,14 +79,15 @@
      "gì",
      "이"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Hình con ngủ há miệng đó con.",
-   "rd": "힌 꼰 응우 하 미엥 도 꼰.",
-   "ko": "입 벌리고 자는 사진이야.",
+   "tl": "Hình con ngủ há miệng to đó con.",
+   "rd": "힌 꼰 응우 하 미엥 또 도 꼰.",
+   "ko": "입 크게 벌리고 자는 사진이야.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -109,13 +112,14 @@
      "miệng",
      "미엥"
     ]
-   ]
+   ],
+   "emotion": "amused"
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Trời ơi bà ơi! Xóa liền giùm con nha!",
-   "rd": "쩌이 어이 바 어이! 쏘아 리엔 윰 꼰 냐!",
+   "tl": "Trời ơi bà! Xóa liền giùm con nha!",
+   "rd": "쩌이 어이 바! 쏘아 리엔 윰 꼰 냐!",
    "ko": "세상에 할머니! 바로 지워 주세요!",
    "note": "",
    "tags": [],
@@ -137,13 +141,14 @@
      "윰"
     ]
    ],
-   "emoji": "😟"
+   "emotion": "shout",
+   "emoji": "😱"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Hông được đâu, năm trăm người thích rồi.",
-   "rd": "홍 득 더우, 남 짬 응어이 틱 로이.",
+   "tl": "Hông được đâu con, năm trăm người thích rồi.",
+   "rd": "홍 득 더우 꼰, 남 짬 응어이 틱 로이.",
    "ko": "안 돼, 벌써 500명이 좋아했어.",
    "note": "",
    "tags": [],
@@ -169,35 +174,32 @@
      "thích",
      "틱"
     ]
-   ]
+   ],
+   "emotion": "teasing"
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Dạ? Ai thích cái hình đó vậy bà?",
-   "rd": "야? 아이 틱 까이 힌 도 버이 바?",
-   "ko": "네? 누가 그 사진을 좋아해요?",
+   "tl": "Dạ ai thích hình đó vậy bà?",
+   "rd": "야 아이 틱 힌 도 버이 바?",
+   "ko": "네 누가 그 사진을 좋아해요?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Ai thích",
-     "ai thích",
-     "아이 틱"
-    ],
-    [
-     "hình",
-     "hình",
-     "힌"
+     "thích hình",
+     "thích hình",
+     "틱 힌"
     ]
-   ]
+   ],
+   "emotion": "flustered"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Bạn bà hết á. Mấy bà đòi làm mai cho con.",
-   "rd": "반 바 헷 아. 머이 바 더이 람 마이 쪼 꼰.",
+   "tl": "Bạn bà hết á. Mấy bà đòi làm mai cho con nè.",
+   "rd": "반 바 헷 아. 머이 바 더이 람 마이 쪼 꼰 네.",
    "ko": "다 내 친구들이야. 너 중매 서 주겠대.",
    "note": "",
    "tags": [],
@@ -218,14 +220,16 @@
      "làm",
      "람"
     ]
-   ]
+   ],
+   "emotion": "excited",
+   "emoji": "😆"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Dạ thôi bà ơi… con về Hàn Quốc liền!",
-   "rd": "야 토이 바 어이… 꼰 베 한 꾸옥 리엔!",
-   "ko": "됐어요 할머니… 저 바로 한국 갈게요!",
+   "tl": "Dạ thôi bà ơi… con về Hàn Quốc liền luôn!",
+   "rd": "야 토이 바 어이… 꼰 베 한 꾸옥 리엔 루온!",
+   "ko": "됐어요 할머니… 저 바로 한국으로 돌아갈게요!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -240,7 +244,9 @@
      "liền",
      "리엔"
     ]
-   ]
+   ],
+   "emotion": "worried"
   }
- ]
+ ],
+ "f_written": true
 }

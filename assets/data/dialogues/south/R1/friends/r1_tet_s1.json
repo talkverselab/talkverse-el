@@ -29,7 +29,7 @@
   "cả xóm",
   "xếp hàng"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_tet_s1_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_tet_s1_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
@@ -37,7 +37,7 @@
    "speaker": "A",
    "tl": "Dạ con chúc cô năm mới vui khỏe nha.",
    "rd": "야 꼰 쭉 꼬 남 머이 부이 코에 냐.",
-   "ko": "새해 건강하세요.",
+   "ko": "새해 복 많이 받으세요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -58,6 +58,7 @@
      "코에"
     ]
    ],
+   "emotion": "polite",
    "emoji": "😊"
   },
   {
@@ -90,7 +91,8 @@
      "ăn",
      "안"
     ]
-   ]
+   ],
+   "emotion": "cheerful"
   },
   {
    "num": 3,
@@ -112,7 +114,8 @@
      "bé",
      "배"
     ]
-   ]
+   ],
+   "emotion": "gentle"
   },
   {
    "num": 4,
@@ -140,6 +143,7 @@
      "깜 언"
     ]
    ],
+   "emotion": "amused",
    "tl_f": "Trời, con chu đáo quá! Bé cảm ơn chị đi.",
    "rd_f": "쩌이, 꼰 쭈 다오 꽈! 배 깜 언 찌 디.",
    "ko_f": "어머, 세심해라! 아가, 언니한테 고맙다고 해."
@@ -165,6 +169,7 @@
      "짜이"
     ]
    ],
+   "emotion": "surprised",
    "emoji": "😮"
   },
   {
@@ -213,6 +218,7 @@
      "씨"
     ]
    ],
+   "emotion": "teasing",
    "tl_f": "Tại cả xóm biết có chị người Hàn lì xì!",
    "rd_f": "따이 까 쏨 비엣 꼬 찌 응어이 한 리 씨!",
    "ko_f": "한국 언니가 세뱃돈 준다고 동네에 소문났어!"
@@ -237,7 +243,8 @@
      "đúng",
      "둥"
     ]
-   ]
+   ],
+   "emotion": "flustered"
   },
   {
    "num": 8,
@@ -280,7 +287,9 @@
      "쎕 항"
     ]
    ],
-   "emoji": "😆"
+   "emotion": "cheerful",
+   "emoji": "😄"
   }
- ]
+ ],
+ "f_written": true
 }

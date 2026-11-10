@@ -29,7 +29,7 @@
   "đám cưới",
   "bao thư"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_wedding_s1_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_wedding_s1_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "male",
  "turns": [
   {
@@ -57,7 +57,8 @@
      "chú rể",
      "쭈 레"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 2,
@@ -84,7 +85,8 @@
      "ăn",
      "안"
     ]
-   ]
+   ],
+   "emotion": "cheerful"
   },
   {
    "num": 3,
@@ -101,7 +103,8 @@
      "minh đâu",
      "민 더우"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 4,
@@ -133,7 +136,8 @@
      "tuấn",
      "뚜언"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 5,
@@ -160,7 +164,8 @@
      "đám cưới",
      "담 끄어이"
     ]
-   ]
+   ],
+   "emotion": "flustered"
   },
   {
    "num": 6,
@@ -187,7 +192,8 @@
      "người nhà",
      "응어이 냐"
     ]
-   ]
+   ],
+   "emotion": "amused"
   },
   {
    "num": 7,
@@ -209,7 +215,8 @@
      "bao thư",
      "바오 트"
     ]
-   ]
+   ],
+   "emotion": "worried"
   },
   {
    "num": 8,
@@ -241,7 +248,9 @@
      "dô",
      "요"
     ]
-   ]
+   ],
+   "emotion": "cheerful"
   }
- ]
+ ],
+ "f_written": true
 }

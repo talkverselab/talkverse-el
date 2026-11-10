@@ -8,28 +8,25 @@
    "cheerful"
   ],
   "2": [
-   "neutral",
-   "worried"
+   "surprised"
   ],
   "3": [
    "excited"
   ],
   "4": [
-   "worried"
+   "cheerful"
   ],
   "5": [
-   "excited"
+   "shout"
   ],
   "6": [
-   "cheerful",
    "surprised"
   ],
   "7": [
-   "teasing",
-   "amused"
+   "teasing"
   ],
   "8": [
-   "flustered"
+   "amused"
   ]
  }
 }

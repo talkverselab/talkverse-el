@@ -5,31 +5,28 @@
  },
  "turns": {
   "1": [
-   "amused"
+   "excited"
   ],
   "2": [
-   "shy"
+   "flustered"
   ],
   "3": [
-   "excited",
    "surprised"
   ],
   "4": [
-   "shy"
+   "polite"
   ],
   "5": [
-   "teasing",
-   "excited"
+   "teasing"
   ],
   "6": [
-   "shout",
-   "flustered"
+   "worried"
   ],
   "7": [
    "shout"
   ],
   "8": [
-   "flustered"
+   "amused"
   ]
  }
 }

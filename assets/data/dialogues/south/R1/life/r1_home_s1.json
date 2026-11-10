@@ -33,8 +33,8 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Con về rồi hả? Ăn cơm chưa?",
-   "rd": "꼰 베 로이 하? 안 껌 쯔어?",
+   "tl": "Con về rồi hả? Ăn cơm chưa nè?",
+   "rd": "꼰 베 로이 하? 안 껌 쯔어 네?",
    "ko": "왔니? 밥 먹었어?",
    "note": "Ăn cơm chưa? = 밥 먹었니(인사처럼)",
    "tags": [
@@ -57,13 +57,15 @@
      "chưa",
      "쯔어"
     ]
-   ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Dạ, con ăn rồi bà. Con no lắm luôn á.",
-   "rd": "야, 꼰 안 로이 바. 꼰 노 람 루온 아.",
+   "tl": "Dạ con ăn rồi bà. No lắm luôn nha.",
+   "rd": "야 꼰 안 로이 바. 노 람 루온 냐.",
    "ko": "네, 먹었어요 할머니. 진짜 배불러요.",
    "note": "no = 배부르다",
    "tags": [
@@ -76,21 +78,17 @@
      "ăn",
      "ăn",
      "안"
-    ],
-    [
-     "á",
-     "á",
-     "아"
     ]
    ],
-   "emoji": "😳"
+   "emotion": "polite",
+   "emoji": "🙏"
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Ăn thêm chén chè nè con.",
-   "rd": "안 템 짼 쩨 네 꼰.",
-   "ko": "쩨(디저트) 한 그릇 더 먹어.",
+   "tl": "Ăn thêm chén chè nè con, còn nóng nè.",
+   "rd": "안 템 짼 쩨 네 꼰, 꼰 농 네.",
+   "ko": "쩨 한 그릇 더 먹어, 아직 따끈해.",
    "note": "chén = 그릇(남부) · chè = 베트남 단 디저트",
    "tags": [
     "expr:thêm",
@@ -117,15 +115,27 @@
      "chè",
      "chè",
      "쩨"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "nóng",
+     "nóng",
+     "농"
     ]
-   ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Dạ… con no thiệt mà bà.",
-   "rd": "야… 꼰 노 티엣 마 바.",
-   "ko": "에이… 진짜 배부른데요, 할머니.",
+   "tl": "Dạ… con no thiệt mà bà. Hết nổi rồi.",
+   "rd": "야… 꼰 노 티엣 마 바. 헷 노이 로이.",
+   "ko": "에이… 진짜 배부른데요. 더는 못 먹어요.",
    "note": "thiệt = 진짜(남부 thật)",
    "tags": [
     "expr:thiệt",
@@ -137,14 +147,21 @@
      "thiệt",
      "thiệt",
      "티엣"
+    ],
+    [
+     "nổi",
+     "nổi",
+     "노이"
     ]
-   ]
+   ],
+   "emotion": "flustered",
+   "ko_f": "에이… 진짜 배부른데요. 더는 못 먹겠어요."
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Ốm quá! Ăn đi, ngoan bà thương.",
-   "rd": "옴 꽈! 안 디, 응오안 바 트엉.",
+   "tl": "Ốm quá vậy! Ăn đi, ngoan bà thương nha.",
+   "rd": "옴 꽈 버이! 안 디, 응오안 바 트엉 냐.",
    "ko": "너무 말랐어! 먹어, 착하게 먹어야 할머니가 예뻐하지.",
    "note": "ngoan bà thương = 착하면 할머니가 예뻐하지(관용) — 심쿵(다정함)",
    "tags": [
@@ -167,14 +184,16 @@
      "thương",
      "트엉"
     ]
-   ]
+   ],
+   "emotion": "worried",
+   "emoji": "😟"
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Dạ, vậy cho con ăn chút xíu thôi nha.",
-   "rd": "야, 버이 쪼 꼰 안 쭛 씨우 토이 냐.",
-   "ko": "네, 그럼 조금만 먹을게요.",
+   "tl": "Dạ vậy cho con ăn chút xíu thôi nha bà.",
+   "rd": "야 버이 쪼 꼰 안 쭛 씨우 토이 냐 바.",
+   "ko": "네, 그럼 조금만 먹을게요 할머니.",
    "note": "một chút thôi = 조금만",
    "tags": [
     "expr:một chút"
@@ -192,13 +211,13 @@
      "쭛 씨우"
     ]
    ],
-   "emoji": "😳"
+   "emotion": "polite"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Giỏi! Mai bà nấu gấp đôi, kêu cả xóm qua nha.",
-   "rd": "요이! 마이 바 너우 접 도이, 께우 까 쏨 꽈 냐.",
+   "tl": "Giỏi! Mai bà nấu gấp đôi, kêu cả xóm luôn.",
+   "rd": "요이! 마이 바 너우 갑 도이, 께우 까 쏨 루온.",
    "ko": "기특하다! 내일은 두 배로 하고, 동네 사람들 다 부를게.",
    "note": "카오스: 조금 먹었더니 내일은 두 배 + 동네 잔치. cả xóm = 온 동네",
    "tags": [
@@ -219,7 +238,7 @@
     [
      "gấp",
      "gấp",
-     "접"
+     "갑"
     ],
     [
      "đôi",
@@ -242,13 +261,13 @@
      "쏨"
     ]
    ],
-   "emoji": "😆"
+   "emotion": "excited"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Cả xóm?! Bà ơi, chắc con mập ú về Hàn Quốc luôn!",
-   "rd": "까 쏨?! 바 어이, 짝 꼰 멉 우 베 한 꾸옥 루온!",
+   "tl": "Cả xóm?! Bà ơi, con mập ú về Hàn Quốc luôn á!",
+   "rd": "까 쏨?! 바 어이, 꼰 멉 우 베 한 꾸옥 루온 아!",
    "ko": "온 동네요?! 할머니, 저 뚱보 돼서 한국 가겠어요!",
    "note": "mập ú = 뚱뚱보(남부) · chắc = 아마",
    "tags": [
@@ -267,11 +286,6 @@
      "쏨"
     ],
     [
-     "chắc",
-     "chắc",
-     "짝"
-    ],
-    [
      "mập ú",
      "mập ú",
      "멉 우"
@@ -280,11 +294,19 @@
      "Hàn Quốc",
      "hàn quốc",
      "한 꾸옥"
+    ],
+    [
+     "á",
+     "á",
+     "아"
     ]
-   ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😮"
   }
  ],
  "twist_type": "chaos",
- "review": "2026-11-03 Grok v2(카오스·심쿵, data/review/dialogues/r1_home_s1_grok_rewrite2.md) 좋은 줄 반영 + 카오스 보강. Gemini 남부 검수 반영(r1_home_s1_gemini.md: 2턴 공손·5턴 관용구 ngoan bà thương·8턴 어순·Hàn Quốc) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
- "b_gender": "female"
+ "review": "2026-11-03 Grok v2(카오스·심쿵, data/review/dialogues/r1_home_s1_grok_rewrite2.md) 좋은 줄 반영 + 카오스 보강. Gemini 남부 검수 반영(r1_home_s1_gemini.md: 2턴 공손·5턴 관용구 ngoan bà thương·8턴 어순·Hàn Quốc) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
+ "b_gender": "female",
+ "f_written": true
 }

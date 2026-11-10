@@ -28,14 +28,14 @@
   "trúng",
   "bao"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_lottery_s1_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_lottery_s1_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Mua vé số giùm cô đi con, hên lắm!",
-   "rd": "무어 배 쏘 윰 꼬 디 꼰, 헨 람!",
+   "tl": "Mua vé số giùm cô đi con, hên lắm nè!",
+   "rd": "무어 배 쏘 윰 꼬 디 꼰, 헨 람 네!",
    "ko": "복권 하나 사 줘, 대박 날 거야!",
    "note": "",
    "tags": [],
@@ -56,7 +56,9 @@
      "hên",
      "헨"
     ]
-   ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
   },
   {
    "num": 2,
@@ -78,7 +80,8 @@
      "bao nhiêu",
      "바오 니에우"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 3,
@@ -105,7 +108,8 @@
      "lộc",
      "록"
     ]
-   ]
+   ],
+   "emotion": "amused"
   },
   {
    "num": 4,
@@ -122,20 +126,21 @@
      "tờ",
      "떠"
     ]
-   ]
+   ],
+   "emotion": "cheerful"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Ủa! Trúng rồi con ơi! Một trăm ngàn luôn!",
-   "rd": "우어! 쭝 로이 꼰 어이! 못 짬 응안 루온!",
+   "tl": "Ủa trúng rồi con ơi! Một trăm ngàn luôn!",
+   "rd": "우어 쭝 로이 꼰 어이! 못 짬 응안 루온!",
    "ko": "어! 당첨이야! 무려 10만 동!",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Trúng",
+     "trúng",
      "trúng",
      "쭝"
     ],
@@ -144,13 +149,14 @@
      "trăm ngàn",
      "짬 응안"
     ]
-   ]
+   ],
+   "emotion": "excited"
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Thiệt hả cô? Trời ơi, con hên quá!",
-   "rd": "티엣 하 꼬? 쩌이 어이, 꼰 헨 꽈!",
+   "tl": "Thiệt hả cô? Trời ơi con hên quá!",
+   "rd": "티엣 하 꼬? 쩌이 어이 꼰 헨 꽈!",
    "ko": "진짜요? 와, 운 좋다!",
    "note": "",
    "tags": [],
@@ -166,20 +172,21 @@
      "hên",
      "헨"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Bà con ơi! Khách này trúng số rồi!",
-   "rd": "바 꼰 어이! 칵 나이 쭝 쏘 로이!",
+   "tl": "Bà con ơi khách này trúng số rồi!",
+   "rd": "바 꼰 어이 칵 나이 쭝 쏘 로이!",
    "ko": "동네 사람들! 이 손님 복권 됐대요!",
    "note": "",
    "tags": [],
    "twist": true,
    "lemmas": [
     [
-     "Khách",
+     "khách",
      "khách",
      "칵"
     ],
@@ -193,13 +200,14 @@
      "số",
      "쏘"
     ]
-   ]
+   ],
+   "emotion": "shout"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Dạ cô ơi… sao ai cũng kêu con bao hết vậy?",
-   "rd": "야 꼬 어이… 싸오 아이 꿍 께우 꼰 바오 헷 버이?",
+   "tl": "Cô ơi sao ai cũng kêu con bao hết vậy?",
+   "rd": "꼬 어이 싸오 아이 꿍 께우 꼰 바오 헷 버이?",
    "ko": "저기요… 왜 다들 저보고 한턱내래요?",
    "note": "",
    "tags": [],
@@ -211,7 +219,9 @@
      "께우"
     ]
    ],
+   "emotion": "flustered",
    "emoji": "😅"
   }
- ]
+ ],
+ "f_written": true
 }

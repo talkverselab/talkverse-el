@@ -1,9 +1,20 @@
-1 B: Tối nay đi ăn ốc hông? / 오늘 밤 소라 먹으러 갈래?
-2 A: Ốc là gì vậy? Ăn được hông? / 옥이 뭐야? 먹을 수 있어?
-3 B: Ngon lắm! Ăn với bia nha. / 진짜 맛있어! 맥주랑 먹자.
-4 A: Được, mà uống ít thôi nha. / 좋아, 근데 조금만 마시자.
-5 B: Một, hai, ba, dô! / 하나, 둘, 셋, 짠!
-6 A: Dô! Ủa, bạn uống hết ly vậy? / 짠! 어, 왜 한 잔 다 마셔?
-7 B: Dô là cạn ly đó! Bạn dễ thương ghê. / ‘도’ 하면 원샷이야! 너 너무 귀엽다.
-8 A: Vậy mình cụng ly thôi nha! / 그럼 그냥 건배만 하자!
-킥: ‘짠’ 했더니 원샷이라 당황하니 친구가 귀엽다고 함.
+[남자판]
+1 B (cheerful): Tối nay đi nhậu ốc với tui hông ông? / 오늘 밤 나랑 고둥 먹으러 갈래?
+2 A (surprised): Ốc là cái gì vậy? Ăn được hông bà? / 옥이 뭐야? 먹을 수 있어?
+3 B (excited): Ngon thiệt luôn! Ăn ốc uống bia là nhất nha. / 진짜 맛있어! 고둥에 맥주가 최고야.
+4 A (polite): Ừ vậy, mà tui uống ít thôi nha. / 응 그래, 근데 나는 조금만 마실게.
+5 B (shout): Một hai ba, dô! / 하나 둘 셋, 건배!
+6 A (surprised): Dô! Ủa sao bà cạn ly luôn vậy? / 건배! 어 왜 잔을 다 비워?
+7 B (teasing): Tới lượt ông đó, trăm phần trăm nha! Ngộ ghê. / 네 차례야, 원샷이야! 재밌네.
+8 A (amused): Vậy từ giờ tui chỉ "cụng ly" thôi nha! / 그럼 이제부터 나는 '잔 부딪치기'만 할게!
+킥: 건배인 줄 알고 dô! 했더니 원샷이라서 당황한 거.
+[여자판]
+1 B (cheerful): Tối nay đi nhậu ốc với tui hông bà? / 오늘 밤 나랑 고둥 먹으러 갈래?
+2 A (surprised): Ốc là cái gì vậy? Ăn được hông bà? / 옥이 뭐야? 먹을 수 있어?
+3 B (excited): Ngon thiệt luôn! Ăn ốc uống bia là nhất nha. / 진짜 맛있어! 고둥에 맥주가 최고야.
+4 A (polite): Ừ vậy, mà tui uống ít thôi nha. / 응 그래, 근데 나는 조금만 마실게.
+5 B (shout): Một hai ba, dô! / 하나 둘 셋, 건배!
+6 A (surprised): Dô! Ủa sao bà cạn ly luôn vậy? / 건배! 어 왜 잔을 다 비워?
+7 B (teasing): Tới lượt bà đó, trăm phần trăm nha! Ngộ ghê. / 네 차례야, 원샷이야! 재밌네.
+8 A (amused): Vậy từ giờ tui chỉ "cụng ly" thôi nha! / 그럼 이제부터 나는 '잔 부딪치기'만 할게!
+킥: 건배인 줄 알고 dô! 했더니 원샷이라서 당황한 거.

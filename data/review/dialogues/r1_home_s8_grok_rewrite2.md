@@ -1,9 +1,52 @@
-1 A: Dạ bà ơi, mai con phải về Hàn Quốc rồi nha. / 할머니, 내일 한국 돌아가야 해요.
-2 B: Ủa, sao vội dữ vậy? Con ở vui hông? / 어, 왜 이렇게 급해? 여기 재미있었어?
-3 A: Dạ vui lắm, con ở gần ba tháng rồi. / 네 재미있었어요, 거의 석 달이나 있었어요.
-4 B: Vậy bà gói đồ ăn mang về cho con nè. / 그러면 먹을 거 싸서 줄게.
-5 A: Trời ơi nhiều ghê! Vali con đầy mất rồi bà. / 세상에 너무 많아요! 캐리어 꽉 찼어요.
-6 B: Đem túi này nữa đi, ăn nhớ bà nha. / 이 가방도 가져가, 먹으면서 할머니 생각해.
-7 A: Dạ thôi bà ơi... con sẽ quay lại thăm. / 네 그만... 다시 뵈러 올게요.
-8 B: Ừ, wifi bà để hoài cho con... bà nhớ con thiệt. / 그래, 와이파이 계속 켜 둘게... 할머니 진짜 보고 싶을 거야.
-킥: 캐리어가 터질 듯한 음식 꾸러미에 마지막 와이파이로 마음 들키는 할머니
+[남자판]
+1 A (polite): Dạ bà ơi, mai con về Hàn Quốc rồi.
+/ 할머니, 내일 한국 가요.
+
+2 B (surprised): Ủa sao gấp vậy con?
+/ 어, 왜 이렇게 급해?
+
+3 A (gentle): Dạ con ở đây gần ba tháng rồi đó.
+/ 벌써 석 달 가까이 있었어요.
+
+4 B (cheerful): Vậy bà gói đồ ăn cho con nè.
+/ 그럼 먹을 거 싸 줄게.
+
+5 A (flustered): Dạ trời ơi nhiều ghê! Vali con đầy rồi bà.
+/ 세상에, 너무 많아요! 캐리어가 꽉 찼어요.
+
+6 B (gentle): Đem theo đi, ăn cho đỡ nhớ bà nha.
+/ 가져가, 할머니 보고 싶을 때 먹어.
+
+7 A (shy): Dạ… con sẽ về thăm bà.
+/ 네… 다시 뵈러 올게요.
+
+8 B (gentle): Ừ, bà hông đổi mật khẩu wifi đâu nha.
+/ 그래, 와이파이 비밀번호 안 바꿀게.
+
+킥: 음식 잔뜩에 와이파이 비번까지, 할머니의 잔잔한 마음.
+[여자판]
+1 A (polite): Dạ bà ơi, mai con về Hàn Quốc rồi.
+/ 할머니, 내일 한국 가요.
+
+2 B (surprised): Ủa sao gấp vậy con?
+/ 어, 왜 이렇게 급해?
+
+3 A (gentle): Dạ con ở đây gần ba tháng rồi đó.
+/ 벌써 석 달 가까이 있었어요.
+
+4 B (cheerful): Vậy bà gói đồ ăn cho con nè.
+/ 그럼 먹을 거 싸 줄게.
+
+5 A (flustered): Dạ trời ơi nhiều ghê! Vali con đầy rồi bà.
+/ 세상에, 너무 많아요! 캐리어가 꽉 찼어요.
+
+6 B (gentle): Đem theo đi, ăn cho đỡ nhớ bà nha.
+/ 가져가, 할머니 보고 싶을 때 먹어.
+
+7 A (shy): Dạ… con sẽ về thăm bà.
+/ 네… 다시 뵈러 올게요.
+
+8 B (gentle): Ừ, bà hông đổi mật khẩu wifi đâu nha.
+/ 그래, 와이파이 비밀번호 안 바꿀게.
+
+킥: 음식 잔뜩에 와이파이 비번까지, 할머니의 잔잔한 마음.

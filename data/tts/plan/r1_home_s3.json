@@ -1,24 +1,23 @@
 {
  "ep": "r1_home_s3",
  "cast": {
-  "B": "khoa"
+  "B": "man_y"
  },
  "turns": {
   "1": [
    "polite"
   ],
   "2": [
-   "neutral"
+   "polite"
   ],
   "3": [
-   "polite",
-   "neutral"
+   "cheerful"
   ],
   "4": [
    "surprised"
   ],
   "5": [
-   "surprised"
+   "flustered"
   ],
   "6": [
    "flustered"
@@ -27,8 +26,7 @@
    "surprised"
   ],
   "8": [
-   "amused",
-   "teasing"
+   "amused"
   ]
  }
 }

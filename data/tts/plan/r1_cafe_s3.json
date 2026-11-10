@@ -11,29 +11,30 @@
    "polite"
   ],
   "2": [
-   "neutral",
    "gentle"
   ],
   "3": [
    "cheerful"
   ],
   "4": [
-   "neutral",
    "surprised"
   ],
   "5": [
    "teasing"
   ],
   "6": [
-   "flustered",
-   "tsukkomi"
+   "flustered"
   ],
   "7": [
-   "gentle",
-   "teasing"
+   "gentle"
   ],
   "8": [
    "shy"
+  ]
+ },
+ "turns_f": {
+  "2": [
+   "polite"
   ]
  }
 }

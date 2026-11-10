@@ -28,15 +28,15 @@
   "lỡ tay",
   "cái nón"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_barber_s1_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_barber_s1_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Dạ anh cắt sao? Em cắt đẹp lắm á.",
-   "rd": "야 안 깟 싸오? 엠 깟 뎁 람 아.",
-   "ko": "어떻게 잘라 드릴까요? 저 잘 잘라요.",
+   "tl": "Anh cắt kiểu nào vậy? Em cắt ngon lắm nha.",
+   "rd": "안 깟 끼에우 나오 버이? 엠 깟 응온 람 냐.",
+   "ko": "어떤 스타일로 잘라드릴까요? 저 잘 자른답니다.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -47,31 +47,32 @@
      "깟"
     ],
     [
+     "kiểu",
+     "kiểu",
+     "끼에우"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
      "cắt",
      "cắt",
      "깟"
-    ],
-    [
-     "đẹp",
-     "đẹp",
-     "뎁"
-    ],
-    [
-     "á",
-     "á",
-     "아"
     ]
    ],
-   "tl_f": "Dạ chị cắt sao? Em cắt đẹp lắm á.",
-   "rd_f": "야 찌 깟 싸오? 엠 깟 뎁 람 아.",
-   "emoji": "🙏"
+   "emotion": "cheerful",
+   "tl_f": "Chị cắt kiểu nào vậy? Em cắt ngon lắm nha.",
+   "rd_f": "찌 깟 끼에우 나오 버이? 엠 깟 응온 람 냐.",
+   "emoji": "😊"
   },
   {
    "num": 2,
    "speaker": "A",
    "tl": "Cắt chút xíu thôi nha em, đừng ngắn quá.",
    "rd": "깟 쭛 씨우 토이 냐 엠, 등 응안 꽈.",
-   "ko": "조금만 잘라요, 너무 짧게 말고요.",
+   "ko": "조금만 잘라요, 너무 짧게는 안 돼요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -96,14 +97,15 @@
      "ngắn",
      "응안"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Dạ để em lo hết, anh cứ yên tâm.",
-   "rd": "야 데 엠 로 헷, 안 끄 옌 땀.",
-   "ko": "네, 제가 다 할게요. 걱정 마세요.",
+   "tl": "Dạ để em lo hết cho, anh cứ yên tâm nha.",
+   "rd": "야 데 엠 로 헷 쪼, 안 끄 옌 땀 냐.",
+   "ko": "네 제가 알아서 할게요. 걱정 마세요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -124,15 +126,17 @@
      "옌 땀"
     ]
    ],
-   "tl_f": "Dạ để em lo hết, chị cứ yên tâm.",
-   "rd_f": "야 데 엠 로 헷, 찌 끄 옌 땀."
+   "emotion": "gentle",
+   "tl_f": "Dạ để em lo hết cho, chị cứ yên tâm nha.",
+   "rd_f": "야 데 엠 로 헷 쪼, 찌 끄 옌 땀 냐.",
+   "emoji": "🥰"
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Ủa, sao tóc anh ngắn quá vậy em?",
-   "rd": "우어, 싸오 똑 안 응안 꽈 버이 엠?",
-   "ko": "어, 왜 머리가 이렇게 짧아요?",
+   "tl": "Ủa sao tóc anh ngắn dữ vậy em?",
+   "rd": "우어 싸오 똑 안 응안 여 버이 엠?",
+   "ko": "어 왜 머리가 이렇게 짧아요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -146,17 +150,23 @@
      "ngắn",
      "ngắn",
      "응안"
+    ],
+    [
+     "dữ",
+     "dữ",
+     "여"
     ]
    ],
-   "tl_f": "Ủa, sao tóc chị ngắn quá vậy em?",
-   "rd_f": "우어, 싸오 똑 찌 응안 꽈 버이 엠?"
+   "emotion": "surprised",
+   "tl_f": "Ủa sao tóc chị ngắn dữ vậy em?",
+   "rd_f": "우어 싸오 똑 찌 응안 여 버이 엠?"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Dạ em lỡ tay chút, để em chỉnh cho bằng.",
-   "rd": "야 엠 러 따이 쭛, 데 엠 찐 쪼 방.",
-   "ko": "손이 좀 미끄러졌어요, 맞춰 드릴게요.",
+   "tl": "Dạ em lỡ tay chút xíu, để em chỉnh cho bằng nè.",
+   "rd": "야 엠 러 따이 쭛 씨우, 데 엠 찐 쪼 방 네.",
+   "ko": "손이 살짝 미끄러졌어요, 맞춰 드릴게요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -167,9 +177,9 @@
      "러"
     ],
     [
-     "chút",
-     "chút",
-     "쭛"
+     "chút xíu",
+     "chút xíu",
+     "쭛 씨우"
     ],
     [
      "để",
@@ -186,7 +196,9 @@
      "bằng",
      "방"
     ]
-   ]
+   ],
+   "emotion": "flustered",
+   "emoji": "😅"
   },
   {
    "num": 6,
@@ -213,14 +225,15 @@
      "ngắn",
      "응안"
     ]
-   ]
+   ],
+   "emotion": "shout"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Dạ phải cắt cho đều mà anh.",
-   "rd": "야 파이 깟 쪼 데우 마 안.",
-   "ko": "네, 고르게 맞춰야 해서요.",
+   "tl": "Dạ phải cắt cho đều hết mà anh.",
+   "rd": "야 파이 깟 쪼 데우 헷 마 안.",
+   "ko": "네 고르게 맞춰야 해서요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -241,14 +254,15 @@
      "데우"
     ]
    ],
-   "tl_f": "Dạ phải cắt cho đều mà chị.",
-   "rd_f": "야 파이 깟 쪼 데우 마 찌."
+   "emotion": "worried",
+   "tl_f": "Dạ phải cắt cho đều hết mà chị.",
+   "rd_f": "야 파이 깟 쪼 데우 헷 마 찌."
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Thôi em bán anh cái nón luôn đi.",
-   "rd": "토이 엠 반 안 까이 논 루온 디.",
+   "tl": "Thôi em bán anh cái nón luôn đi nha.",
+   "rd": "토이 엠 반 안 까이 논 루온 디 냐.",
    "ko": "됐어요, 모자나 하나 파세요.",
    "note": "",
    "tags": [],
@@ -265,8 +279,11 @@
      "논"
     ]
    ],
-   "tl_f": "Thôi em bán chị cái nón luôn đi.",
-   "rd_f": "토이 엠 반 찌 까이 논 루온 디."
+   "emotion": "amused",
+   "tl_f": "Thôi em bán chị cái nón luôn đi nha.",
+   "rd_f": "토이 엠 반 찌 까이 논 루온 디 냐.",
+   "emoji": "😂"
   }
- ]
+ ],
+ "f_written": true
 }

@@ -33,8 +33,8 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Cô ơi, cho con một ổ bánh mì nha.",
-   "rd": "꼬 어이, 쪼 꼰 못 오 반 미 냐.",
+   "tl": "Cô ơi cho con một ổ bánh mì nha.",
+   "rd": "꼬 어이 쪼 꼰 못 오 반 미 냐.",
    "ko": "아주머니, 반미 하나 주세요.",
    "note": "ổ = 덩어리(빵 분류사, 남부)",
    "tags": [],
@@ -51,6 +51,7 @@
      "반 미"
     ]
    ],
+   "emotion": "polite",
    "emoji": "😊"
   },
   {
@@ -74,13 +75,14 @@
      "안 까이"
     ]
    ],
-   "emoji": "🙂"
+   "emotion": "cheerful",
+   "emoji": "😊"
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Dạ, con ăn cay giỏi lắm cô.",
-   "rd": "야, 꼰 안 까이 요이 람 꼬.",
+   "tl": "Dạ con ăn cay giỏi lắm cô.",
+   "rd": "야 꼰 안 까이 요이 람 꼬.",
    "ko": "네, 저 매운 거 잘 먹어요.",
    "note": "giỏi = 잘하다",
    "tags": [],
@@ -96,7 +98,8 @@
      "giỏi",
      "요이"
     ]
-   ]
+   ],
+   "emotion": "cheerful"
   },
   {
    "num": 4,
@@ -129,13 +132,14 @@
      "니에우"
     ]
    ],
-   "emoji": "😜"
+   "emotion": "amused",
+   "emoji": "😂"
   },
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Dạ… ủa, sao đỏ lè hết vậy cô?",
-   "rd": "야… 우어, 싸오 도 래 헷 버이 꼬?",
+   "tl": "Dạ ủa sao đỏ lè hết vậy cô?",
+   "rd": "야 우어 싸오 도 래 헷 버이 꼬?",
    "ko": "네… 어, 왜 이렇게 새빨개요?",
    "note": "đỏ lè = 새빨갛다(남부, 고추·소스 색)",
    "tags": [],
@@ -151,13 +155,14 @@
      "lè",
      "래"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Ớt hiểm đó con! Người Việt ăn vô cũng khóc mà.",
-   "rd": "엇 히엠 도 꼰! 응어이 비엣 안 보 꿍 콕 마.",
+   "tl": "Ớt hiểm đó con! Người Việt ăn cũng khóc mà.",
+   "rd": "엇 히엠 도 꼰! 응어이 비엣 안 꿍 콕 마.",
    "ko": "쥐똥고추야! 베트남 사람도 먹으면 운다니까.",
    "note": "카오스 시작: ớt hiểm = 쥐똥고추(아주 매운 품종)",
    "tags": [],
@@ -189,13 +194,14 @@
      "콕"
     ]
    ],
-   "emoji": "😆"
+   "emotion": "teasing",
+   "emoji": "😏"
   },
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Trời ơi… cay quá! Cô cho con xin miếng nước nha!",
-   "rd": "쩌이 어이… 까이 꽈! 꼬 쪼 꼰 씬 미엥 느억 냐!",
+   "tl": "Trời ơi cay quá! Cô cho con xin miếng nước nha!",
+   "rd": "쩌이 어이 까이 꽈! 꼬 쪼 꼰 씬 미엥 느억 냐!",
    "ko": "아이고… 너무 매워요! 물 좀 주세요!",
    "note": "cho con miếng nước = 물 좀 주세요(공손)",
    "tags": [],
@@ -212,14 +218,15 @@
      "느억"
     ]
    ],
-   "emoji": "😟"
+   "emotion": "shout",
+   "emoji": "😱"
   },
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Nè, nước mía nè. Mặt con đỏ dễ thương ghê!",
-   "rd": "네, 느억 미어 네. 맛 꼰 도 예 트엉 게!",
-   "ko": "자, 사탕수수 주스. 얼굴 빨개진 거 귀엽네!",
+   "tl": "Nè nước mía nè. Mặt con đỏ ghê luôn!",
+   "rd": "네 느억 미어 네. 맛 꼰 도 게 루온!",
+   "ko": "자, 사탕수수 주스. 얼굴 빨개진 거 장난 아니네!",
    "note": "dễ thương = 귀엽다 — 다정한 끝(심쿵)",
    "tags": [],
    "twist": false,
@@ -243,16 +250,12 @@
      "đỏ",
      "đỏ",
      "도"
-    ],
-    [
-     "dễ thương",
-     "dễ thương",
-     "예 트엉"
     ]
    ],
-   "emoji": "😏"
+   "emotion": "amused"
   }
  ],
- "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_market_s2_grok_rewrite2.md) 좋은 줄 반영. Gemini 남부 검수 반영(r1_market_s2_gemini.md: đỏ lè·ăn vô·물 달라는 말 공손하게) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
- "b_gender": "female"
+ "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_market_s2_grok_rewrite2.md) 좋은 줄 반영. Gemini 남부 검수 반영(r1_market_s2_gemini.md: đỏ lè·ăn vô·물 달라는 말 공손하게) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
+ "b_gender": "female",
+ "f_written": true
 }

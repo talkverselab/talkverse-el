@@ -1,34 +1,32 @@
 {
  "ep": "r1_cafe_s1",
  "cast": {
-  "B": "khoa"
+  "B": "man_y"
  },
  "turns": {
   "1": [
    "polite"
   ],
   "2": [
-   "neutral"
+   "polite"
   ],
   "3": [
-   "polite"
+   "gentle"
   ],
   "4": [
    "flustered"
   ],
   "5": [
-   "surprised",
-   "flustered"
+   "surprised"
   ],
   "6": [
-   "worried"
+   "surprised"
   ],
   "7": [
-   "flustered"
+   "amused"
   ],
   "8": [
-   "flustered",
-   "amused"
+   "tsukkomi"
   ]
  }
 }

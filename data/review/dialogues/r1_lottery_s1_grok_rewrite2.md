@@ -1,9 +1,20 @@
-1 B: Con ơi mua vé số cô đi nha, hên lắm đó! / 얘야, 복권 한 장 사 줘, 운 좋아!
-2 A: Dạ cô, một tờ bao nhiêu tiền vậy ạ? / 네 아주머니, 한 장에 얼마예요?
-3 B: Mười ngàn thôi con. Mua đi nè, mặt con hên ghê! / 만 동이야. 사, 얼굴이 운 좋아 보여!
-4 A: Dạ con mua một tờ nha cô. / 네, 한 장 살게요 아주머니.
-5 B: Ủa! Trúng rồi con ơi! Một trăm ngàn luôn! / 어! 당첨이야! 10만 동 됐어 얘야!
-6 A: Thiệt hả cô? Con {name} không ngờ luôn! / 진짜요 아주머니? 저 {name} 예상 못 했어요!
-7 B: Tụi bây ơi! {name} trúng rồi! Chó cũng mừng, dễ thương ghê! / 동네 사람들! {name} 당첨됐어! 강아지도 축하해, 귀엽네!
-8 A: Dạ cô ơi… sao ai cũng kêu con bao hết vậy? / 네 아주머니… 왜 다들 저보고 한턱내래요?
-킥: 소액 당첨에 강아지까지 불러놓고 한턱 요구하는 동네 카오스
+[남자판]
+1 B (cheerful): Mua vé số giùm cô đi con, hên lắm nè! / 복권 하나 사 줘, 대박 날 거야!
+2 A (polite): Dạ một tờ bao nhiêu vậy cô? / 한 장에 얼마예요?
+3 B (amused): Mười ngàn thôi con. Nhìn con có lộc lắm! / 만 동이야. 재물운이 있어 보여!
+4 A (cheerful): Dạ con mua một tờ nha cô. / 네, 한 장 살게요.
+5 B (excited): Ủa trúng rồi con ơi! Một trăm ngàn luôn! / 어! 당첨이야! 무려 10만 동!
+6 A (surprised): Thiệt hả cô? Trời ơi con hên quá! / 진짜요? 와, 운 좋다!
+7 B (shout): Bà con ơi khách này trúng số rồi! / 동네 사람들! 이 손님 복권 됐대요!
+8 A (flustered): Cô ơi sao ai cũng kêu con bao hết vậy? / 저기요… 왜 다들 저보고 한턱내래요?
+킥: 소액 당첨됐더니 온 동네가 몰려와 한턱내라고 난리 남.
+[여자판]
+1 B (cheerful): Mua vé số giùm cô đi con, hên lắm nè! / 복권 하나 사 줘, 대박 날 거야!
+2 A (polite): Dạ một tờ bao nhiêu vậy cô? / 한 장에 얼마예요?
+3 B (amused): Mười ngàn thôi con. Nhìn con có lộc lắm! / 만 동이야. 재물운이 있어 보여!
+4 A (cheerful): Dạ con mua một tờ nha cô. / 네, 한 장 살게요.
+5 B (excited): Ủa trúng rồi con ơi! Một trăm ngàn luôn! / 어! 당첨이야! 무려 10만 동!
+6 A (surprised): Thiệt hả cô? Trời ơi con hên quá! / 진짜요? 와, 운 좋다!
+7 B (shout): Bà con ơi khách này trúng số rồi! / 동네 사람들! 이 손님 복권 됐대요!
+8 A (flustered): Cô ơi sao ai cũng kêu con bao hết vậy? / 저기요… 왜 다들 저보고 한턱내래요?
+킥: 소액 당첨됐더니 온 동네가 몰려와 한턱내라고 난리 남.

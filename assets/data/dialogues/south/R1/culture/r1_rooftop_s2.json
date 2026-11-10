@@ -51,14 +51,15 @@
      "bao nhiêu",
      "바오 니에우"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 2,
    "speaker": "B",
    "tl": "Trăm rưỡi nha con. Đẹp lắm đó!",
    "rd": "짬 르어이 냐 꼰. 뎁 람 도!",
-   "ko": "15만 동이야. 엄청 예뻐!",
+   "ko": "십오만 동이야. 엄청 예뻐!",
    "note": "trăm rưỡi = 15만(남부 구어)",
    "tags": [],
    "twist": false,
@@ -79,6 +80,7 @@
      "뎁"
     ]
    ],
+   "emotion": "cheerful",
    "emoji": "😄"
   },
   {
@@ -86,7 +88,7 @@
    "speaker": "A",
    "tl": "Dạ, mắc quá cô ơi. Một trăm được hông?",
    "rd": "야, 막 꽈 꼬 어이. 못 짬 득 홍?",
-   "ko": "너무 비싸요. 10만 동 돼요?",
+   "ko": "너무 비싸요. 십만 동 돼요?",
    "note": "được hông = 돼요?(남부)",
    "tags": [],
    "twist": false,
@@ -102,6 +104,7 @@
      "짬"
     ]
    ],
+   "emotion": "polite",
    "emoji": "😊"
   },
   {
@@ -109,7 +112,7 @@
    "speaker": "B",
    "tl": "Một trăm thì cô cho thêm cái nón nha.",
    "rd": "못 짬 티 꼬 쪼 템 까이 논 냐.",
-   "ko": "10만 동이면 모자도 하나 얹어 줄게.",
+   "ko": "십만 동이면 모자도 하나 얹어 줄게.",
    "note": "thêm = 더(얹어)",
    "tags": [],
    "twist": false,
@@ -130,13 +133,14 @@
      "논"
     ]
    ],
-   "emoji": "😂"
+   "emotion": "gentle",
+   "emoji": "😌"
   },
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Dạ… mà con đâu cần nón.",
-   "rd": "야… 마 꼰 더우 껀 논.",
+   "tl": "Dạ… mà con đâu cần nón cô.",
+   "rd": "야… 마 꼰 더우 껀 논 꼬.",
    "ko": "저… 모자는 필요 없는데요.",
    "note": "đâu cần = 필요 없다(남부)",
    "tags": [],
@@ -157,7 +161,8 @@
      "nón",
      "논"
     ]
-   ]
+   ],
+   "emotion": "flustered"
   },
   {
    "num": 6,
@@ -189,7 +194,8 @@
      "dép",
      "엡"
     ]
-   ]
+   ],
+   "emotion": "excited"
   },
   {
    "num": 7,
@@ -222,14 +228,15 @@
      "도"
     ]
    ],
-   "emoji": "🙄"
+   "emotion": "surprised",
+   "emoji": "😮"
   },
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Tại con dễ thương. Mai dẫn bạn tới mua nha!",
-   "rd": "따이 꼰 예 트엉. 마이 연 반 떠이 무어 냐!",
-   "ko": "네가 귀여워서. 내일 친구들 데리고 와!",
+   "tl": "Tại cô mến con. Mai dẫn bạn tới mua nha!",
+   "rd": "따이 꼬 멘 꼰. 마이 연 반 떠이 무어 냐!",
+   "ko": "아주머니가 너를 좋아해서. 내일 친구들 데리고 와!",
    "note": "dẫn = 데려오다 — 장사 수완 한 방",
    "tags": [],
    "twist": false,
@@ -240,9 +247,9 @@
      "따이"
     ],
     [
-     "dễ thương",
-     "dễ thương",
-     "예 트엉"
+     "mến",
+     "mến",
+     "멘"
     ],
     [
      "dẫn",
@@ -250,9 +257,11 @@
      "연"
     ]
    ],
-   "emoji": "😊"
+   "emotion": "amused",
+   "emoji": "😂"
   }
  ],
- "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_rooftop_s2_grok_rewrite2.md): 초안과 거의 같아 말끝만 참고. Gemini 남부 검수 반영(data/review/dialogues/r1_rooftop_s2_gemini.md)",
- "b_gender": "female"
+ "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_rooftop_s2_grok_rewrite2.md): 초안과 거의 같아 말끝만 참고. Gemini 남부 검수 반영(data/review/dialogues/r1_rooftop_s2_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
+ "b_gender": "female",
+ "f_written": true
 }

@@ -27,13 +27,13 @@
   "coi",
   "mọi người ơi"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_bank_s1_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_bank_s1_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Cô ơi, thẻ của con kẹt hông ra.",
-   "rd": "꼬 어이, 테 꾸어 꼰 깻 홍 라.",
+   "tl": "Cô ơi, thẻ của con bị kẹt hông ra được.",
+   "rd": "꼬 어이, 테 꾸어 꼰 비 깻 홍 라 득.",
    "ko": "아주머니, 제 카드가 걸려서 안 나와요.",
    "note": "",
    "tags": [],
@@ -45,18 +45,44 @@
      "테"
     ],
     [
+     "bị",
+     "bị",
+     "비"
+    ],
+    [
      "kẹt",
      "kẹt",
      "깻"
+    ]
+   ],
+   "emotion": "worried",
+   "tl_f": "Cô ơi, thẻ con kẹt trong máy hông ra.",
+   "rd_f": "꼬 어이, 테 꼰 깻 쫑 마이 홍 라.",
+   "ko_f": "아주머니, 제 카드가 기계에 걸려서 안 나와요.",
+   "lemmas_f": [
+    [
+     "thẻ",
+     "thẻ",
+     "테"
+    ],
+    [
+     "kẹt",
+     "kẹt",
+     "깻"
+    ],
+    [
+     "máy",
+     "máy",
+     "마이"
     ]
    ]
   },
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Con bấm nút xanh chưa con?",
-   "rd": "꼰 밤 눗 싼 쯔어 꼰?",
-   "ko": "파란 버튼 눌렀어?",
+   "tl": "Con bấm cái nút xanh chưa vậy?",
+   "rd": "꼰 밤 까이 눗 싼 쯔어 버이?",
+   "ko": "파란 버튼 눌러봤어?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -76,14 +102,30 @@
      "chưa",
      "쯔어"
     ]
-   ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Con bấm nút xanh rồi hông vậy?",
+   "rd_f": "꼰 밤 눗 싼 로이 홍 버이?",
+   "lemmas_f": [
+    [
+     "bấm",
+     "bấm",
+     "밤"
+    ],
+    [
+     "nút",
+     "nút",
+     "눗"
+    ]
+   ],
+   "emoji": "😊"
   },
   {
    "num": 3,
    "speaker": "A",
    "tl": "Dạ bấm rồi. Máy nói gì vậy cô?",
    "rd": "야 밤 로이. 마이 노이 이 버이 꼬?",
-   "ko": "네, 눌렀어요. 기계가 뭐라는 거예요?",
+   "ko": "네 눌렀어요. 기계가 뭐라고 해요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -108,14 +150,19 @@
      "gì",
      "이"
     ]
-   ]
+   ],
+   "emotion": "stiff",
+   "tl_f": "Dạ bấm rồi cô. Máy nói cái gì vậy?",
+   "rd_f": "야 밤 로이 꼬. 마이 노이 까이 이 버이?",
+   "ko_f": "네 눌렀어요. 기계가 뭐라고 하는 거예요?",
+   "emoji_f": "😬"
   },
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Để cô coi. Ủa, máy tiếng Hàn hả?",
-   "rd": "데 꼬 꼬이. 우어, 마이 띠엥 한 하?",
-   "ko": "내가 볼게. 어, 기계가 한국어네?",
+   "tl": "Để cô coi cho nè. Ủa máy tiếng Hàn hả?",
+   "rd": "데 꼬 꼬이 쪼 네. 우어 마이 띠엥 한 하?",
+   "ko": "내가 좀 볼게. 어, 기계가 한국어네?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -141,22 +188,48 @@
      "한"
     ]
    ],
+   "emotion": "surprised",
+   "tl_f": "Để cô coi nè. Ủa máy tiếng Hàn thiệt hả?",
+   "rd_f": "데 꼬 꼬이 네. 우어 마이 띠엥 한 티엣 하?",
+   "ko_f": "내가 볼게. 어, 기계가 진짜 한국어야?",
+   "lemmas_f": [
+    [
+     "Để",
+     "để",
+     "데"
+    ],
+    [
+     "máy",
+     "máy",
+     "마이"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "Hàn thiệt",
+     "hàn thiệt",
+     "한 티엣"
+    ]
+   ],
    "emoji": "😲"
   },
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Dạ, con bấm tiếng Hàn đó cô.",
-   "rd": "야, 꼰 밤 띠엥 한 도 꼬.",
-   "ko": "네, 제가 한국어를 눌렀어요.",
+   "tl": "Dạ con chọn tiếng Hàn đó cô.",
+   "rd": "야 꼰 쫀 띠엥 한 도 꼬.",
+   "ko": "네 제가 한국어로 선택했어요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "bấm",
-     "bấm",
-     "밤"
+     "chọn",
+     "chọn",
+     "쫀"
     ],
     [
      "tiếng",
@@ -168,7 +241,9 @@
      "hàn",
      "한"
     ]
-   ]
+   ],
+   "emotion": "flustered",
+   "ko_f": "네 제가 한국어를 선택했어요."
   },
   {
    "num": 6,
@@ -206,22 +281,44 @@
      "한"
     ]
    ],
+   "emotion": "shout",
    "emoji": "😱"
   },
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Dạ… sao mọi người tới coi vậy cô?",
-   "rd": "야… 싸오 모이 응어이 떠이 꼬이 버이 꼬?",
+   "tl": "Dạ… sao cả hàng tới coi vậy cô?",
+   "rd": "야… 싸오 까 항 떠이 꼬이 버이 꼬?",
    "ko": "네… 왜 줄 선 사람들이 다 보러 와요?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "mọi",
-     "mọi",
-     "모이"
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "hàng",
+     "hàng",
+     "항"
+    ]
+   ],
+   "emotion": "surprised",
+   "tl_f": "Dạ sao cả hàng người tới coi vậy cô?",
+   "rd_f": "야 싸오 까 항 응어이 떠이 꼬이 버이 꼬?",
+   "ko_f": "네 왜 줄 전체가 보러 오시는 거예요?",
+   "lemmas_f": [
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "hàng",
+     "hàng",
+     "항"
     ],
     [
      "người",
@@ -260,8 +357,10 @@
      "vỗ tay",
      "보 따이"
     ]
-   ]
+   ],
+   "emotion": "excited"
   }
  ],
- "b_gender": "female"
+ "b_gender": "female",
+ "f_written": true
 }

@@ -27,7 +27,7 @@
   "nhúc nhích",
   "yếu"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_gym_s1_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_gym_s1_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
@@ -35,7 +35,7 @@
    "speaker": "B",
    "tl": "Anh thử nâng cái này coi nè.",
    "rd": "안 트 넝 까이 나이 꼬이 네.",
-   "ko": "이거 들어 보세요.",
+   "ko": "이거 한 번 들어 보세요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -51,16 +51,17 @@
      "넝"
     ]
    ],
+   "emotion": "cheerful",
    "tl_f": "Chị thử nâng cái này coi nè.",
    "rd_f": "찌 트 넝 까이 나이 꼬이 네.",
-   "emoji": "🙏"
+   "emoji": "😊"
   },
   {
    "num": 2,
    "speaker": "A",
    "tl": "Dễ ợt em ơi. Hồi đó anh tập dữ lắm.",
    "rd": "예 엇 엠 어이. 호이 도 안 떱 여 람.",
-   "ko": "쉽죠. 예전에 많이 했어요.",
+   "ko": "쉽죠 예전에 많이 했어요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -91,15 +92,16 @@
      "여"
     ]
    ],
+   "emotion": "excited",
    "tl_f": "Dễ ợt em ơi. Hồi đó chị tập dữ lắm.",
    "rd_f": "예 엇 엠 어이. 호이 도 찌 떱 여 람."
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Dạ anh nâng lên đi, một hai ba.",
-   "rd": "야 안 넝 렌 디, 못 하이 바.",
-   "ko": "들어 보세요, 하나 둘 셋.",
+   "tl": "Dạ anh nâng lên đi một hai ba.",
+   "rd": "야 안 넝 렌 디 못 하이 바.",
+   "ko": "들어 보세요 하나 둘 셋.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -110,15 +112,16 @@
      "넝"
     ]
    ],
-   "tl_f": "Dạ chị nâng lên đi, một hai ba.",
-   "rd_f": "야 찌 넝 렌 디, 못 하이 바."
+   "emotion": "polite",
+   "tl_f": "Dạ chị nâng lên đi một hai ba.",
+   "rd_f": "야 찌 넝 렌 디 못 하이 바."
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Ủa, sao tạ hông nhúc nhích vậy?",
-   "rd": "우어, 싸오 따 홍 눅 닉 버이?",
-   "ko": "어, 왜 꿈쩍도 안 하죠?",
+   "tl": "Ủa sao tạ hông nhúc nhích vậy?",
+   "rd": "우어 싸오 따 홍 눅 닉 버이?",
+   "ko": "어 왜 꿈쩍도 안 하죠?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -134,13 +137,14 @@
      "눅 닉"
     ]
    ],
+   "emotion": "surprised",
    "emoji": "😮"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Anh ơi, tạ đó gắn dưới sàn mà.",
-   "rd": "안 어이, 따 도 간 으어이 산 마.",
+   "tl": "Anh ơi tạ đó gắn dưới sàn mà.",
+   "rd": "안 어이 따 도 간 으어이 산 마.",
    "ko": "그거 바닥에 고정된 거예요.",
    "note": "",
    "tags": [],
@@ -167,9 +171,10 @@
      "산"
     ]
    ],
-   "tl_f": "Chị ơi, tạ đó gắn dưới sàn mà.",
-   "rd_f": "찌 어이, 따 도 간 으어이 산 마.",
-   "emoji": "😳"
+   "emotion": "amused",
+   "tl_f": "Chị ơi tạ đó gắn dưới sàn mà.",
+   "rd_f": "찌 어이 따 도 간 으어이 산 마.",
+   "emoji": "😂"
   },
   {
    "num": 6,
@@ -202,6 +207,7 @@
      "티엣"
     ]
    ],
+   "emotion": "flustered",
    "tl_f": "Hèn chi! Chị tưởng chị yếu thiệt.",
    "rd_f": "핸 찌! 찌 뜨엉 찌 이에우 티엣."
   },
@@ -241,15 +247,16 @@
      "남 뚜오이"
     ]
    ],
+   "emotion": "teasing",
    "tl_f": "Dạ chị yếu thiệt. Tạ kia của bé năm tuổi.",
    "rd_f": "야 찌 이에우 티엣. 따 끼어 꾸어 배 남 뚜오이."
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Thôi anh về, mai anh tập lại.",
-   "rd": "토이 안 베, 마이 안 떱 라이.",
-   "ko": "집에 갈게요, 내일 다시 할게요.",
+   "tl": "Thôi anh về mai anh tập lại nha.",
+   "rd": "토이 안 베 마이 안 떱 라이 냐.",
+   "ko": "집에 갈게요 내일 다시 할게요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -260,8 +267,11 @@
      "떱"
     ]
    ],
-   "tl_f": "Thôi chị về, mai chị tập lại.",
-   "rd_f": "토이 찌 베, 마이 찌 떱 라이."
+   "emotion": "sad",
+   "tl_f": "Thôi chị về mai chị tập lại nha.",
+   "rd_f": "토이 찌 베 마이 찌 떱 라이 냐.",
+   "emoji": "😢"
   }
- ]
+ ],
+ "f_written": true
 }

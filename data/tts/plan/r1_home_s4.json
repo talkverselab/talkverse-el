@@ -5,16 +5,16 @@
  },
  "turns": {
   "1": [
-   "cheerful"
+   "polite"
   ],
   "2": [
-   "gentle"
+   "cheerful"
   ],
   "3": [
-   "worried"
+   "gentle"
   ],
   "4": [
-   "gentle"
+   "amused"
   ],
   "5": [
    "surprised"
@@ -23,10 +23,10 @@
    "excited"
   ],
   "7": [
-   "sad"
+   "tsukkomi"
   ],
   "8": [
-   "amused"
+   "teasing"
   ]
  }
 }

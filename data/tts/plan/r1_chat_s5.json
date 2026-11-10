@@ -5,32 +5,28 @@
  },
  "turns": {
   "1": [
-   "gentle"
+   "cheerful"
   ],
   "2": [
-   "cheerful",
    "surprised"
   ],
   "3": [
-   "amused"
-  ],
-  "4": [
-   "cheerful",
-   "neutral"
-  ],
-  "5": [
    "gentle"
   ],
+  "4": [
+   "cheerful"
+  ],
+  "5": [
+   "worried"
+  ],
   "6": [
-   "surprised",
-   "tsukkomi"
+   "surprised"
   ],
   "7": [
-   "shout",
-   "amused"
+   "flustered"
   ],
   "8": [
-   "tsukkomi"
+   "amused"
   ]
  }
 }

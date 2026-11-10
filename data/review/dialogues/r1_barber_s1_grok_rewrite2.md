@@ -1,10 +1,20 @@
-1 B: Dạ anh muốn ngắn cỡ nào nha? Em cắt khéo lắm á. / 얼마나 짧게 할까요? 저 진짜 잘 잘라요.
-2 A: Chỉ ngắn một chút thôi nha em, đừng nhiều. / 조금만 짧게만 해 주세요, 많이 자르지 마세요.
-3 B: Dạ để em lo hết nha anh, anh thư giãn đi. / 네, 제가 다 할게요. 편하게 계세요.
-4 A: Ủa sao đầu anh nhẹ vậy em? Nhẹ thiệt luôn. / 어, 머리가 왜 이렇게 가볍죠? 진짜 가볍네요.
-5 B: Ủa em lỡ cắt hơi sâu rồi, để em chỉnh hai bên cho bằng nha. / 어, 제가 좀 깊게 잘랐네요. 양쪽 맞춰 볼게요.
-6 A: Trời ơi! Càng chỉnh càng ngắn luôn hả? Bên nào cũng ngắn hết. / 세상에! 맞출수록 더 짧아지네요? 양쪽 다 짧아요.
-7 B: Dạ phải cắt cho đều mà... anh... anh nhìn cũng dễ thương lắm nha. / 네, 맞춰야 해서요... 저... 그래도 귀엽게 어울려요.
-8 A: Thôi em tặng anh cái nón đi, khỏi tính tiền luôn. / 됐어요, 모자나 주세요. 계산도 빼고요.
-
-킥: 맞추다 맞추다 대머리 직전, 모자 공짜로 받아가는 카오스.
+[남자판]
+1 B (cheerful): Anh cắt kiểu nào vậy? Em cắt ngon lắm nha. / 어떤 스타일로 잘라드릴까요? 저 잘 자른답니다.
+2 A (polite): Cắt chút xíu thôi nha em, đừng ngắn quá. / 조금만 잘라요, 너무 짧게는 안 돼요.
+3 B (gentle): Dạ để em lo hết cho, anh cứ yên tâm nha. / 네 제가 알아서 할게요. 걱정 마세요.
+4 A (surprised): Ủa sao tóc anh ngắn dữ vậy em? / 어 왜 머리가 이렇게 짧아요?
+5 B (flustered): Dạ em lỡ tay chút xíu, để em chỉnh cho bằng nè. / 손이 살짝 미끄러졌어요, 맞춰 드릴게요.
+6 A (shout): Trời ơi! Càng chỉnh càng ngắn luôn hả em? / 세상에! 맞출수록 더 짧아져요?
+7 B (worried): Dạ phải cắt cho đều hết mà anh. / 네 고르게 맞춰야 해서요.
+8 A (amused): Thôi em bán anh cái nón luôn đi nha. / 됐어요, 모자나 하나 파세요.
+킥: 맞추다 보니 점점 짧아져서 결국 모자 사라는 장면
+[여자판]
+1 B (cheerful): Chị cắt kiểu nào vậy? Em cắt ngon lắm nha. / 어떤 스타일로 잘라드릴까요? 저 잘 자른답니다.
+2 A (polite): Cắt chút xíu thôi nha em, đừng ngắn quá. / 조금만 잘라요, 너무 짧게는 안 돼요.
+3 B (gentle): Dạ để em lo hết cho, chị cứ yên tâm nha. / 네 제가 알아서 할게요. 걱정 마세요.
+4 A (surprised): Ủa sao tóc chị ngắn dữ vậy em? / 어 왜 머리가 이렇게 짧아요?
+5 B (flustered): Dạ em lỡ tay chút xíu, để em chỉnh cho bằng nè. / 손이 살짝 미끄러졌어요, 맞춰 드릴게요.
+6 A (shout): Trời ơi! Càng chỉnh càng ngắn luôn hả em? / 세상에! 맞출수록 더 짧아져요?
+7 B (worried): Dạ phải cắt cho đều hết mà chị. / 네 고르게 맞춰야 해서요.
+8 A (amused): Thôi em bán chị cái nón luôn đi nha. / 됐어요, 모자나 하나 파세요.
+킥: 맞추다 보니 점점 짧아져서 결국 모자 사라는 장면

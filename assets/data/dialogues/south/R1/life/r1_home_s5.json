@@ -70,18 +70,24 @@
      "nãy giờ",
      "나이 여"
     ]
-   ]
+   ],
+   "emotion": "cheerful"
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Dạ! Ủa, sao nhiều người quá vậy bà?",
-   "rd": "야! 우어, 싸오 니에우 응어이 꽈 버이 바?",
+   "tl": "Dạ! Ủa sao nhiều người quá vậy bà?",
+   "rd": "야! 우어 싸오 니에우 응어이 꽈 버이 바?",
    "ko": "네! 어, 왜 이렇게 사람이 많아요?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "Ủa sao",
+     "ủa sao",
+     "우어 싸오"
+    ],
     [
      "nhiều",
      "nhiều",
@@ -92,13 +98,14 @@
      "người",
      "응어이"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Con cháu bà về hết đó. Ngồi xuống đi.",
-   "rd": "꼰 짜우 바 베 헷 도. 응오이 쑤옹 디.",
+   "tl": "Con cháu bà về hết đó. Ngồi xuống đi nha.",
+   "rd": "꼰 짜우 바 베 헷 도. 응오이 쑤옹 디 냐.",
    "ko": "할머니 자식 손주들 다 왔어. 앉아.",
    "note": "con cháu = 자손",
    "tags": [],
@@ -109,13 +116,15 @@
      "ngồi",
      "응오이"
     ]
-   ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Dạ… con chào cả nhà ạ.",
-   "rd": "야… 꼰 짜오 까 냐 아.",
+   "tl": "Dạ… con chào cả nhà nha.",
+   "rd": "야… 꼰 짜오 까 냐 냐.",
    "ko": "저… 모두 안녕하세요.",
    "note": "chào cả nhà = 온 가족에게 인사",
    "tags": [],
@@ -137,7 +146,8 @@
      "냐"
     ]
    ],
-   "emoji": "☺️"
+   "emotion": "polite",
+   "emoji": "😊"
   },
   {
    "num": 5,
@@ -165,7 +175,8 @@
      "도 안"
     ]
    ],
-   "emoji": "😌"
+   "emotion": "amused",
+   "emoji": "😂"
   },
   {
    "num": 6,
@@ -197,7 +208,8 @@
      "nhiều",
      "니에우"
     ]
-   ]
+   ],
+   "emotion": "tsukkomi"
   },
   {
    "num": 7,
@@ -225,6 +237,7 @@
      "트엉"
     ]
    ],
+   "emotion": "gentle",
    "emoji": "😌"
   },
   {
@@ -247,9 +260,11 @@
      "núi",
      "누이"
     ]
-   ]
+   ],
+   "emotion": "cheerful"
   }
  ],
- "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_home_s5_grok_rewrite2.md) 반영. Gemini 남부 검수 대기 · Gemini 남부 검수 확인(data/review/dialogues/r1_home_s5_gemini.md, ghê·người nhà 유지) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
- "b_gender": "female"
+ "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_home_s5_grok_rewrite2.md) 반영. Gemini 남부 검수 대기 · Gemini 남부 검수 확인(data/review/dialogues/r1_home_s5_gemini.md, ghê·người nhà 유지) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
+ "b_gender": "female",
+ "f_written": true
 }

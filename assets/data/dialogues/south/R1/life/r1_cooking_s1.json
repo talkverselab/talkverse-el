@@ -28,15 +28,15 @@
   "muỗng",
   "nếm thử"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_cooking_s1_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_cooking_s1_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Em cho đường vô đi, một muỗng thôi.",
-   "rd": "엠 쪼 드엉 보 디, 못 무옹 토이.",
-   "ko": "설탕 넣어요, 한 숟가락만.",
+   "tl": "Em cho đường vô đi, một muỗng thôi nha.",
+   "rd": "엠 쪼 드엉 보 디, 못 무옹 토이 냐.",
+   "ko": "설탕 넣어요, 한 숟가락만요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -51,14 +51,16 @@
      "muỗng",
      "무옹"
     ]
-   ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Dạ, muỗng này đúng hông chị?",
-   "rd": "야, 무옹 나이 둥 홍 찌?",
-   "ko": "네, 이 숟가락 맞아요?",
+   "tl": "Dạ muỗng này đúng hông chị?",
+   "rd": "야 무옹 나이 둥 홍 찌?",
+   "ko": "네 이 숟가락 맞아요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -73,14 +75,15 @@
      "đúng",
      "둥"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Ủa, em lấy hũ nào vậy?",
-   "rd": "우어, 엠 러이 후 나오 버이?",
-   "ko": "어, 어느 통에서 꺼냈어요?",
+   "tl": "Ủa em lấy hũ nào vậy?",
+   "rd": "우어 엠 러이 후 나오 버이?",
+   "ko": "어 어느 통에서 꺼냈어요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -101,6 +104,7 @@
      "나오"
     ]
    ],
+   "emotion": "surprised",
    "emoji": "😮"
   },
   {
@@ -123,14 +127,15 @@
      "trắng",
      "짱"
     ]
-   ]
+   ],
+   "emotion": "stiff"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Trời ơi, muối đó! Em cho mấy muỗng rồi?",
-   "rd": "쩌이 어이, 무오이 도! 엠 쪼 머이 무옹 로이?",
-   "ko": "세상에, 그거 소금이에요! 몇 숟가락 넣었어요?",
+   "tl": "Trời ơi muối đó! Em cho mấy muỗng rồi?",
+   "rd": "쩌이 어이 무오이 도! 엠 쪼 머이 무옹 로이?",
+   "ko": "세상에 그거 소금이에요! 몇 숟가락 넣었어요?",
    "note": "",
    "tags": [],
    "twist": true,
@@ -145,7 +150,8 @@
      "muỗng",
      "무옹"
     ]
-   ]
+   ],
+   "emotion": "shout"
   },
   {
    "num": 6,
@@ -177,14 +183,15 @@
      "ăn ngọt",
      "안 응옷"
     ]
-   ]
+   ],
+   "emotion": "flustered"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Thôi, cả lớp nếm thử đi.",
-   "rd": "토이, 까 럽 넴 트 디.",
-   "ko": "에휴, 다들 맛봐요.",
+   "tl": "Thôi cả lớp nếm thử đi nha.",
+   "rd": "토이 까 럽 넴 트 디 냐.",
+   "ko": "에휴 다들 맛봐요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -209,14 +216,16 @@
      "thử",
      "트"
     ]
-   ]
+   ],
+   "emotion": "amused",
+   "emoji": "😆"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Ủa, sao cả lớp uống nước hết vậy chị?",
-   "rd": "우어, 싸오 까 럽 우옹 느억 헷 버이 찌?",
-   "ko": "어, 왜 다들 물을 마셔요?",
+   "tl": "Ủa sao cả lớp uống nước hết vậy chị?",
+   "rd": "우어 싸오 까 럽 우옹 느억 헷 버이 찌?",
+   "ko": "어 왜 다들 물을 마셔요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -241,7 +250,9 @@
      "nước",
      "느억"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   }
- ]
+ ],
+ "f_written": true
 }

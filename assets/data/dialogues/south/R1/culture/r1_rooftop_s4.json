@@ -34,9 +34,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Tối nay đi phố đi bộ hông ông?",
-   "rd": "또이 나이 디 포 디 보 홍 옹?",
-   "ko": "오늘 밤 보행자 거리 갈래?",
+   "tl": "Tối nay đi phố đi bộ với tui hông ông?",
+   "rd": "또이 나이 디 포 디 보 버이 뚜이 홍 옹?",
+   "ko": "오늘 밤 나랑 보행자 거리 갈래?",
    "note": "phố đi bộ = 걷는 거리(보행자 거리)",
    "tags": [],
    "twist": false,
@@ -57,8 +57,9 @@
      "보"
     ]
    ],
-   "tl_f": "Tối nay đi phố đi bộ hông bà?",
-   "rd_f": "또이 나이 디 포 디 보 홍 바?"
+   "emotion": "cheerful",
+   "tl_f": "Tối nay đi phố đi bộ với tui hông bà?",
+   "rd_f": "또이 나이 디 포 디 보 버이 뚜이 홍 바?"
   },
   {
    "num": 2,
@@ -81,7 +82,8 @@
      "쪼"
     ]
    ],
-   "emoji": "😄"
+   "emotion": "excited",
+   "emoji": "🤩"
   },
   {
    "num": 3,
@@ -104,6 +106,7 @@
      "냐이"
     ]
    ],
+   "emotion": "excited",
    "emoji": "😆"
   },
   {
@@ -126,14 +129,15 @@
      "chỉ",
      "찌"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 5,
    "speaker": "B",
    "tl": "Họ mời ông lên nhảy chung đó!",
    "rd": "호 머이 옹 렌 냐이 쭝 도!",
-   "ko": "너보고 올라와서 같이 추재!",
+   "ko": "너보고 올라와서 같이 추래!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -149,6 +153,7 @@
      "냐이"
     ]
    ],
+   "emotion": "teasing",
    "tl_f": "Họ mời bà lên nhảy chung đó!",
    "rd_f": "호 머이 바 렌 냐이 쭝 도!",
    "emoji": "😏"
@@ -156,8 +161,8 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Tui hả? Tui chỉ biết tập… thể dục buổi sáng!",
-   "rd": "뚜이 하? 뚜이 찌 비엣 떱… 테 육 부오이 쌍!",
+   "tl": "Tui hả? Tui chỉ biết tập thể dục buổi sáng!",
+   "rd": "뚜이 하? 뚜이 찌 비엣 떱 테 육 부오이 쌍!",
    "ko": "나? 나 아침 체조밖에 못 하는데!",
    "note": "콜백: 공원 아침 체조(r1_park_s2)",
    "tags": [],
@@ -174,14 +179,9 @@
      "비엣"
     ],
     [
-     "tập",
-     "tập",
-     "떱"
-    ],
-    [
-     "thể dục",
-     "thể dục",
-     "테 육"
+     "tập thể dục",
+     "tập thể dục",
+     "떱 테 육"
     ],
     [
      "buổi",
@@ -193,14 +193,15 @@
      "sáng",
      "쌍"
     ]
-   ]
+   ],
+   "emotion": "flustered"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Trời ơi! Cả phố nhảy theo ông kìa! Dễ thương ghê!",
-   "rd": "쩌이 어이! 까 포 냐이 테오 옹 끼어! 예 트엉 게!",
-   "ko": "헐! 거리 사람들이 다 너 따라 춰! 귀여워 죽겠네!",
+   "tl": "Trời ơi! Cả phố nhảy theo ông kìa! Vui ghê!",
+   "rd": "쩌이 어이! 까 포 냐이 테오 옹 끼어! 부이 게!",
+   "ko": "헐! 거리 사람들이 다 너 따라 춰! 재밌네!",
    "note": "카오스",
    "tags": [],
    "twist": true,
@@ -219,23 +220,19 @@
      "nhảy",
      "nhảy",
      "냐이"
-    ],
-    [
-     "Dễ thương",
-     "dễ thương",
-     "예 트엉"
     ]
    ],
-   "tl_f": "Trời ơi! Cả phố nhảy theo bà kìa! Dễ thương ghê!",
-   "rd_f": "쩌이 어이! 까 포 냐이 테오 바 끼어! 예 트엉 게!",
-   "emoji": "😂"
+   "emotion": "surprised",
+   "tl_f": "Trời ơi! Cả phố nhảy theo bà kìa! Vui ghê!",
+   "rd_f": "쩌이 어이! 까 포 냐이 테오 바 끼어! 부이 게!",
+   "emoji": "😲"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Vậy… mai tui mở lớp thể dục ở đây luôn!",
-   "rd": "버이… 마이 뚜이 머 럽 테 육 어 더이 루온!",
-   "ko": "그럼… 내일 여기서 아예 체조 교실 열어야겠다!",
+   "tl": "Vậy mai tui mở lớp thể dục ở đây luôn!",
+   "rd": "버이 마이 뚜이 머 럽 테 육 어 더이 루온!",
+   "ko": "그럼 내일 여기서 아예 체조 교실 열어야겠다!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -265,9 +262,11 @@
      "đây",
      "더이"
     ]
-   ]
+   ],
+   "emotion": "amused"
   }
  ],
- "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_rooftop_s4_grok_rewrite2.md) 반영. Gemini 남부 검수 대기 · Gemini 남부 검수 반영(data/review/dialogues/r1_rooftop_s4_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
- "b_gender": "female"
+ "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_rooftop_s4_grok_rewrite2.md) 반영. Gemini 남부 검수 대기 · Gemini 남부 검수 반영(data/review/dialogues/r1_rooftop_s4_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
+ "b_gender": "female",
+ "f_written": true
 }

@@ -32,8 +32,8 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Cô ơi, xoài này bao nhiêu một ký?",
-   "rd": "꼬 어이, 쏘아이 나이 바오 니에우 못 끼?",
+   "tl": "Cô ơi xoài này bao nhiêu một ký vậy?",
+   "rd": "꼬 어이 쏘아이 나이 바오 니에우 못 끼 버이?",
    "ko": "아주머니, 이 망고 1킬로에 얼마예요?",
    "note": "cô ơi = 아주머니(부를 때). ký = 킬로(남부)",
    "tags": [
@@ -43,9 +43,9 @@
    "twist": false,
    "lemmas": [
     [
-     "xoài",
-     "xoài",
-     "쏘아이"
+     "ơi xoài",
+     "ơi xoài",
+     "어이 쏘아이"
     ],
     [
      "bao nhiêu",
@@ -57,14 +57,16 @@
      "ký",
      "끼"
     ]
-   ]
+   ],
+   "emotion": "polite",
+   "emoji": "😊"
   },
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Năm chục ngàn một ký nè con.",
-   "rd": "남 쭉 응안 못 끼 네 꼰.",
-   "ko": "1킬로에 5만 동이란다.",
+   "tl": "Năm chục một ký nè con.",
+   "rd": "남 쭉 못 끼 네 꼰.",
+   "ko": "1킬로에 5만 동이야.",
    "note": "chục = 10, năm chục ngàn = 5만. nè = 남부 말끝. 손윗사람은 젊은이를 con 이라 부름",
    "tags": [
     "expr:nè",
@@ -78,23 +80,19 @@
      "쭉"
     ],
     [
-     "ngàn",
-     "ngàn",
-     "응안"
-    ],
-    [
      "ký",
      "ký",
      "끼"
     ]
-   ]
+   ],
+   "emotion": "cheerful"
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Dạ, mắc quá cô ơi! Bớt chút nha cô.",
-   "rd": "야, 막 꽈 꼬 어이! 벗 쭛 냐 꼬.",
-   "ko": "아이고, 너무 비싸요 아주머니! 좀 깎아 주세요.",
+   "tl": "Mắc quá cô ơi! Bớt chút nha cô.",
+   "rd": "막 꽈 꼬 어이! 벗 쭛 냐 꼬.",
+   "ko": "너무 비싸요 아주머니! 좀 깎아 주세요.",
    "note": "mắc = 비싸다(남부, 북부는 đắt). bớt = 깎다",
    "tags": [
     "expr:mắc quá",
@@ -103,7 +101,7 @@
    "twist": false,
    "lemmas": [
     [
-     "mắc",
+     "Mắc",
      "mắc",
      "막"
     ],
@@ -117,13 +115,14 @@
      "chút",
      "쭛"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Ủa, con biết nói \"mắc\" hả? Giỏi ghê luôn!",
-   "rd": "우어, 꼰 비엣 노이 \"막\" 하? 요이 게 루온!",
+   "tl": "Ủa con biết nói mắc hả? Giỏi ghê luôn!",
+   "rd": "우어 꼰 비엣 노이 막 하? 요이 게 루온!",
    "ko": "어머, '막'도 할 줄 알아? 진짜 대단하네!",
    "note": "ủa = 어?(남부 놀람). ghê = 엄청(남부)",
    "tags": [
@@ -152,13 +151,14 @@
      "giỏi",
      "요이"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Dạ, con mới học hôm qua đó cô.",
-   "rd": "야, 꼰 머이 헙 홈 꽈 도 꼬.",
+   "tl": "Dạ con mới học hôm qua đó cô.",
+   "rd": "야 꼰 머이 혹 홈 꽈 도 꼬.",
    "ko": "네, 어제 막 배웠어요.",
    "note": "mới = 막·방금 · hôm qua = 어제. 여행객 설정(사용자 지시 2026-11-03)",
    "tags": [
@@ -174,14 +174,15 @@
     [
      "học",
      "học",
-     "헙"
+     "혹"
     ],
     [
      "hôm qua",
      "hôm qua",
      "홈 꽈"
     ]
-   ]
+   ],
+   "emotion": "cheerful"
   },
   {
    "num": 6,
@@ -207,13 +208,14 @@
      "쭉"
     ]
    ],
-   "emoji": "😊"
+   "emotion": "amused",
+   "emoji": "😂"
   },
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Dạ… con chỉ có ba chục à, để mua cho bạn gái.",
-   "rd": "야… 꼰 찌 꼬 바 쭉 아, 데 무어 쪼 반 가이.",
+   "tl": "Con chỉ có ba chục à, để mua cho bạn gái.",
+   "rd": "꼰 찌 꼬 바 쭉 아, 데 무어 쪼 반 가이.",
    "ko": "저… 3만 동밖에 없어요, 여자친구 주려는 건데.",
    "note": "반전+심쿵: 돈이 모자란데 여자친구 주려고. bạn gái = 여자친구",
    "tags": [
@@ -242,6 +244,10 @@
      "가이"
     ]
    ],
+   "emotion": "flustered",
+   "tl_f": "Con chỉ có ba chục à, để mua cho bạn trai.",
+   "rd_f": "꼰 찌 꼬 바 쭉 아, 데 무어 쪼 반 짜이.",
+   "ko_f": "저… 3만 동밖에 없어요, 남자친구 주려는 건데.",
    "lemmas_f": [
     [
      "chỉ",
@@ -258,17 +264,14 @@
      "để",
      "데"
     ]
-   ],
-   "tl_f": "Dạ… con chỉ có ba chục à, để mua cho bạn trai.",
-   "rd_f": "야… 꼰 찌 꼬 바 쭉 아, 데 무어 쪼 반 짜이.",
-   "ko_f": "저… 3만 동밖에 없어요, 남자친구 주려는 건데."
+   ]
   },
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Trời ơi! Lấy đi, cô bán luôn đó.",
-   "rd": "쩌이 어이! 러이 디, 꼬 반 루온 도.",
-   "ko": "아이고! 가져가, 3만 동에 그냥 줄게.",
+   "tl": "Trời ơi, thôi lấy đi, cô bán luôn đó.",
+   "rd": "쩌이 어이, 토이 러이 디, 꼬 반 루온 도.",
+   "ko": "아이고, 가져가, 그 값에 줄게.",
    "note": "cho luôn = 그냥 줘 버리다 — 외우고 싶은 한 줄",
    "tags": [
     "expr:trời ơi",
@@ -277,7 +280,7 @@
    "twist": false,
    "lemmas": [
     [
-     "Lấy",
+     "lấy",
      "lấy",
      "러이"
     ],
@@ -287,10 +290,12 @@
      "반"
     ]
    ],
-   "emoji": "😊"
+   "emotion": "gentle",
+   "emoji": "😌"
   }
  ],
- "review": "2026-11-03 Grok v2(카오스·심쿵, data/review/dialogues/r1_market_s1_grok_rewrite2.md) 좋은 줄 반영 + 카오스 보강. Gemini 남부 검수 반영(r1_market_s1_gemini.md: 3턴 공손하게·7턴 어순·8턴 번역) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
+ "review": "2026-11-03 Grok v2(카오스·심쿵, data/review/dialogues/r1_market_s1_grok_rewrite2.md) 좋은 줄 반영 + 카오스 보강. Gemini 남부 검수 반영(r1_market_s1_gemini.md: 3턴 공손하게·7턴 어순·8턴 번역) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "twist_type": "reveal",
- "b_gender": "female"
+ "b_gender": "female",
+ "f_written": true
 }

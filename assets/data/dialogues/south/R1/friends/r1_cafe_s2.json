@@ -33,8 +33,8 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Dạ, anh ăn phở tái hay chín?",
-   "rd": "야, 안 안 퍼 따이 하이 찐?",
+   "tl": "Dạ, anh ăn phở tái hay chín vậy?",
+   "rd": "야, 안 안 퍼 따이 하이 찐 버이?",
    "ko": "퍼는 살짝 익힌 고기로 드려요, 익힌 걸로 드려요?",
    "note": "tái = 살짝 익힌 · chín = 익힌",
    "tags": [],
@@ -56,8 +56,10 @@
      "따이"
     ]
    ],
-   "tl_f": "Dạ, chị ăn phở tái hay chín?",
-   "rd_f": "야, 찌 안 퍼 따이 하이 찐?"
+   "emotion": "polite",
+   "tl_f": "Dạ, chị ăn phở tái hay chín vậy?",
+   "rd_f": "야, 찌 안 퍼 따이 하이 찐 버이?",
+   "emoji": "😊"
   },
   {
    "num": 2,
@@ -84,7 +86,8 @@
      "hơn",
      "헌"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 3,
@@ -112,6 +115,7 @@
      "멤"
     ]
    ],
+   "emotion": "cheerful",
    "tl_f": "Tái nha chị, thịt mềm lắm.",
    "rd_f": "따이 냐 찌, 팃 멤 람."
   },
@@ -136,6 +140,7 @@
      "따이"
     ]
    ],
+   "emotion": "polite",
    "tl_f": "Vậy cho chị phở tái nha em.",
    "rd_f": "버이 쪼 찌 퍼 따이 냐 엠."
   },
@@ -149,9 +154,10 @@
    "tags": [],
    "twist": false,
    "lemmas": [],
+   "emotion": "gentle",
    "tl_f": "Rau của chị nè.",
    "rd_f": "라우 꾸어 찌 네.",
-   "emoji": "🙏"
+   "emoji": "😌"
   },
   {
    "num": 6,
@@ -173,7 +179,8 @@
      "vô tô",
      "보 또"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 7,
@@ -196,6 +203,7 @@
      "니에우"
     ]
    ],
+   "emotion": "surprised",
    "tl_f": "Ủa, chị bỏ hết vô luôn rồi hả? Nhiều quá trời!",
    "rd_f": "우어, 찌 보 헷 보 루온 로이 하? 니에우 꽈 쩌이!"
   },
@@ -220,11 +228,13 @@
      "로"
     ]
    ],
+   "emotion": "amused",
    "tl_f": "Ngon mà! Mai cho chị thêm một rổ nữa nha!",
    "rd_f": "응온 마! 마이 쪼 찌 템 못 로 느어 냐!",
-   "emoji": "😜"
+   "emoji": "😂"
   }
  ],
- "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_cafe_s2_grok_rewrite2.md) 좋은 줄 반영. Gemini 남부 검수 반영(r1_cafe_s2_gemini.md: 점원 ạ·rau của anh·숲 비유 삭제·호칭) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
- "b_gender": "male"
+ "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_cafe_s2_grok_rewrite2.md) 좋은 줄 반영. Gemini 남부 검수 반영(r1_cafe_s2_gemini.md: 점원 ạ·rau của anh·숲 비유 삭제·호칭) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
+ "b_gender": "male",
+ "f_written": true
 }

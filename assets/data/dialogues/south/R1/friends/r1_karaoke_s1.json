@@ -27,14 +27,14 @@
   "bảo vệ",
   "hát chung"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_karaoke_s1_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_karaoke_s1_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "male",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Ông hát đi! Tới phiên ông rồi đó!",
-   "rd": "옹 핫 디! 떠이 피엔 옹 로이 도!",
+   "tl": "Ông hát đi! Tới phiên ông rồi đó nha!",
+   "rd": "옹 핫 디! 떠이 피엔 옹 로이 도 냐!",
    "ko": "노래해! 네 차례야!",
    "note": "",
    "tags": [],
@@ -51,9 +51,10 @@
      "피엔"
     ]
    ],
-   "tl_f": "Bà hát đi! Tới phiên bà rồi đó!",
-   "rd_f": "바 핫 디! 떠이 피엔 바 로이 도!",
-   "emoji": "🤩"
+   "emotion": "cheerful",
+   "tl_f": "Bà hát đi! Tới phiên bà rồi đó nha!",
+   "rd_f": "바 핫 디! 떠이 피엔 바 로이 도 냐!",
+   "emoji": "😄"
   },
   {
    "num": 2,
@@ -86,6 +87,7 @@
      "쯔억"
     ]
    ],
+   "emotion": "shy",
    "tl_f": "Tui hát dở lắm, bà hát trước đi.",
    "rd_f": "뚜이 핫 여 람, 바 핫 쯔억 디."
   },
@@ -115,6 +117,7 @@
      "쩌"
     ]
    ],
+   "emotion": "amused",
    "tl_f": "Hông được! Cả đám chờ bà kìa!",
    "rd_f": "홍 득! 까 담 쩌 바 끼어!"
   },
@@ -149,7 +152,8 @@
      "비엣"
     ]
    ],
-   "emoji": "🥰"
+   "emotion": "cheerful",
+   "emoji": "😄"
   },
   {
    "num": 5,
@@ -182,6 +186,7 @@
      "짜이"
     ]
    ],
+   "emotion": "surprised",
    "tl_f": "Trời! Bà hát gì mà chú bảo vệ chạy vô?",
    "rd_f": "쩌이! 바 핫 이 마 쭈 바오 베 짜이 보?"
   },
@@ -206,6 +211,7 @@
      "런"
     ]
    ],
+   "emotion": "surprised",
    "tl_f": "Ủa, tui hát lớn quá hả bà?",
    "rd_f": "우어, 뚜이 핫 런 꽈 하 바?"
   },
@@ -239,7 +245,8 @@
      "vô hát",
      "보 핫"
     ]
-   ]
+   ],
+   "emotion": "teasing"
   },
   {
    "num": 8,
@@ -251,6 +258,7 @@
    "tags": [],
    "twist": false,
    "lemmas": [],
+   "emotion": "excited",
    "tl_f": "Vậy mai tui đi thi luôn nha bà!",
    "rd_f": "버이 마이 뚜이 디 티 루온 냐 바!"
   }
@@ -259,5 +267,6 @@
   "A": "{name}",
   "B": "bà(베트남 친구)"
  },
- "b_gender_f": "female"
+ "b_gender_f": "female",
+ "f_written": true
 }

@@ -1,10 +1,20 @@
-1 A: Dạ cô ơi, năm mới cô khỏe mạnh vui vẻ nha. / 네 아줌마, 새해 건강하시고 즐겁게 지내세요.
-2 B: Ủa cảm ơn con nhiều! Mứt ngọt đây nè, ăn đi cho vui miệng. / 어머 많이 고마워! 달콤한 잼 과자 여기 있어, 즐겁게 먹어.
-3 A: Dạ con đưa lì xì cho bé nhỏ nha cô. / 네, 아기한테 세뱃돈 드릴게요.
-4 B: Trời ơi con dễ thương quá trời! Bé ơi cảm ơn anh {name} đi nha. / 세상에, 너무 귀여워! 아기야 {name} 형한테 고맙다고 해.
-5 A: Ủa cô, sao mấy bé kia cứ chạy tới vậy? / 어 아줌마, 저 애들은 왜 계속 달려와요?
-6 B: Thiệt luôn đó! Cả xóm biết anh {name} lì xì khủng ghê! / 진짜야! 동네가 다 {name} 형이 세뱃돈 엄청 준다는 소문 났어!
-7 A: Dạ… con còn đúng hai bao thôi cô ơi. / 네… 봉투 딱 두 개밖에 안 남았어요.
-8 B: Ngoài cửa còn hai chục đứa xếp hàng đó! / 문밖에 스무 명이나 더 줄 서 있어!
-
-킥: 세뱃돈 한 번에 온 동네 아이들이 줄 서는 카오스.
+[남자판]
+1 A (polite): Dạ con chúc cô năm mới vui khỏe nha. / 새해 복 많이 받으세요.
+2 B (cheerful): Cảm ơn con! Mứt đây nè, ăn đi con. / 고마워! 명절 다과 여기 있어, 먹어.
+3 A (gentle): Dạ, con lì xì cho bé nha cô. / 네, 아이 세뱃돈 줄게요.
+4 B (amused): Trời, con chu đáo quá! Bé cảm ơn anh đi. / 어머, 세심해라! 아가, 형한테 고맙다고 해.
+5 A (surprised): Ủa cô, sao mấy bé kia chạy tới vậy? / 어, 저 아이들은 왜 뛰어와요?
+6 B (teasing): Tại cả xóm biết có anh người Hàn lì xì! / 한국 형이 세뱃돈 준다고 동네에 소문났어!
+7 A (flustered): Dạ… con còn đúng hai cái thôi cô ơi. / 네… 봉투 딱 두 개 남았어요.
+8 B (cheerful): Ngoài cửa còn hai chục đứa xếp hàng đó! / 문밖에 스무 명이나 줄 서 있어!
+킥: 세뱃돈 하나 줬더니 동네 아이들이 줄 서서 한국 형 기다린다.
+[여자판]
+1 A (polite): Dạ con chúc cô năm mới vui khỏe nha. / 새해 복 많이 받으세요.
+2 B (cheerful): Cảm ơn con! Mứt đây nè, ăn đi con. / 고마워! 명절 다과 여기 있어, 먹어.
+3 A (gentle): Dạ, con lì xì cho bé nha cô. / 네, 아이 세뱃돈 줄게요.
+4 B (amused): Trời, con chu đáo quá! Bé cảm ơn chị đi. / 어머, 세심해라! 아가, 언니한테 고맙다고 해.
+5 A (surprised): Ủa cô, sao mấy bé kia chạy tới vậy? / 어, 저 아이들은 왜 뛰어와요?
+6 B (teasing): Tại cả xóm biết có chị người Hàn lì xì! / 한국 언니가 세뱃돈 준다고 동네에 소문났어!
+7 A (flustered): Dạ… con còn đúng hai cái thôi cô ơi. / 네… 봉투 딱 두 개 남았어요.
+8 B (cheerful): Ngoài cửa còn hai chục đứa xếp hàng đó! / 문밖에 스무 명이나 줄 서 있어!
+킥: 세뱃돈 하나 줬더니 동네 아이들이 줄 서서 한국 언니 기다린다.

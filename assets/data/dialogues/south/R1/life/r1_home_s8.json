@@ -27,7 +27,7 @@
   "về thăm",
   "mật khẩu"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_home_s8_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_home_s8_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
@@ -45,13 +45,14 @@
      "hàn quốc",
      "한 꾸옥"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Ủa, sao gấp vậy con?",
-   "rd": "우어, 싸오 갑 버이 꼰?",
+   "tl": "Ủa sao gấp vậy con?",
+   "rd": "우어 싸오 갑 버이 꼰?",
    "ko": "어, 왜 이렇게 급해?",
    "note": "",
    "tags": [],
@@ -62,7 +63,8 @@
      "gấp",
      "갑"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 3,
@@ -95,6 +97,7 @@
      "탕"
     ]
    ],
+   "emotion": "gentle",
    "emoji": "🥰"
   },
   {
@@ -118,7 +121,8 @@
      "도 안"
     ]
    ],
-   "emoji": "😌"
+   "emotion": "cheerful",
+   "emoji": "😊"
   },
   {
    "num": 5,
@@ -140,13 +144,14 @@
      "đầy",
      "더이"
     ]
-   ]
+   ],
+   "emotion": "flustered"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Đem theo đi, ăn cho đỡ nhớ bà.",
-   "rd": "댐 테오 디, 안 쪼 더 녀 바.",
+   "tl": "Đem theo đi, ăn cho đỡ nhớ bà nha.",
+   "rd": "뎀 테오 디, 안 쪼 더 녀 바 냐.",
    "ko": "가져가, 할머니 보고 싶을 때 먹어.",
    "note": "",
    "tags": [],
@@ -155,7 +160,7 @@
     [
      "Đem",
      "đem",
-     "댐"
+     "뎀"
     ],
     [
      "ăn",
@@ -172,7 +177,9 @@
      "nhớ",
      "녀"
     ]
-   ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
   },
   {
    "num": 7,
@@ -189,7 +196,8 @@
      "thăm",
      "탐"
     ]
-   ]
+   ],
+   "emotion": "shy"
   },
   {
    "num": 8,
@@ -217,7 +225,9 @@
      "더우"
     ]
    ],
+   "emotion": "gentle",
    "emoji": "🥰"
   }
- ]
+ ],
+ "f_written": true
 }

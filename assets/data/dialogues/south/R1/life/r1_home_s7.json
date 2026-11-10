@@ -27,14 +27,14 @@
   "chữ ký",
   "cả xóm"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_home_s7_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_home_s7_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Con ơi, con giống diễn viên Hàn ghê.",
-   "rd": "꼰 어이, 꼰 용 옌 비엔 한 게.",
+   "tl": "Con ơi, con giống diễn viên Hàn ghê nha.",
+   "rd": "꼰 어이, 꼰 용 옌 비엔 한 게 냐.",
    "ko": "얘야, 너 한국 배우 닮았다.",
    "note": "",
    "tags": [],
@@ -56,7 +56,8 @@
      "한"
     ]
    ],
-   "emoji": "😆"
+   "emotion": "excited",
+   "emoji": "🤩"
   },
   {
    "num": 2,
@@ -84,7 +85,8 @@
      "빈 트엉"
     ]
    ],
-   "emoji": "☺️"
+   "emotion": "flustered",
+   "emoji": "😳"
   },
   {
    "num": 3,
@@ -111,7 +113,8 @@
      "đóng",
      "동"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 4,
@@ -128,13 +131,14 @@
      "du lịch",
      "유 릭"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Hông tin! Để bà kêu cả xóm xin chữ ký.",
-   "rd": "홍 띤! 데 바 께우 까 쏨 씬 쯔 끼.",
+   "tl": "Hông tin! Để bà kêu cả xóm xin chữ ký nè.",
+   "rd": "홍 띤! 데 바 께우 까 쏨 씬 쯔 끼 네.",
    "ko": "못 믿어! 동네 사람들 불러서 사인 받게 할게.",
    "note": "",
    "tags": [],
@@ -165,7 +169,9 @@
      "chữ ký",
      "쯔 끼"
     ]
-   ]
+   ],
+   "emotion": "teasing",
+   "emoji": "😜"
   },
   {
    "num": 6,
@@ -187,7 +193,8 @@
      "diễn viên",
      "옌 비엔"
     ]
-   ]
+   ],
+   "emotion": "worried"
   },
   {
    "num": 7,
@@ -220,6 +227,7 @@
      "냐"
     ]
    ],
+   "emotion": "shout",
    "emoji": "😱"
   },
   {
@@ -248,7 +256,9 @@
      "쏨"
     ]
    ],
-   "emoji": "😅"
+   "emotion": "amused",
+   "emoji": "😂"
   }
- ]
+ ],
+ "f_written": true
 }

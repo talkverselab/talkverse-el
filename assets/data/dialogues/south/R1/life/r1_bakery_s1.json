@@ -27,14 +27,14 @@
   "nói lộn",
   "hồi nãy"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_bakery_s1_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_bakery_s1_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Dạ anh mua gì?",
-   "rd": "야 안 무어 이?",
+   "tl": "Dạ anh mua gì ạ?",
+   "rd": "야 안 무어 이 아?",
    "ko": "뭐 드릴까요?",
    "note": "",
    "tags": [],
@@ -46,8 +46,10 @@
      "이"
     ]
    ],
-   "tl_f": "Dạ chị mua gì?",
-   "rd_f": "야 찌 무어 이?"
+   "emotion": "polite",
+   "tl_f": "Dạ chị mua gì ạ?",
+   "rd_f": "야 찌 무어 이 아?",
+   "emoji": "🙏"
   },
   {
    "num": 2,
@@ -65,14 +67,15 @@
      "응옷"
     ]
    ],
+   "emotion": "cheerful",
    "tl_f": "Cho chị một cái bạn ngọt nha em.",
    "rd_f": "쪼 찌 못 까이 반 응옷 냐 엠."
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Dạ? Một cái bạn? Anh nói sao dạ?",
-   "rd": "야? 못 까이 반? 안 노이 싸오 야?",
+   "tl": "Dạ? Một cái bạn? Anh nói sao vậy?",
+   "rd": "야? 못 까이 반? 안 노이 싸오 버이?",
    "ko": "네? 친구 하나요? 다시 말씀해 주세요.",
    "note": "",
    "tags": [],
@@ -84,8 +87,10 @@
      "노이"
     ]
    ],
-   "tl_f": "Dạ? Một cái bạn? Chị nói sao dạ?",
-   "rd_f": "야? 못 까이 반? 찌 노이 싸오 야?"
+   "emotion": "surprised",
+   "tl_f": "Dạ? Một cái bạn? Chị nói sao vậy?",
+   "rd_f": "야? 못 까이 반? 찌 노이 싸오 버이?",
+   "emoji": "😲"
   },
   {
    "num": 4,
@@ -118,6 +123,7 @@
      "안"
     ]
    ],
+   "emotion": "flustered",
    "tl_f": "Bạn ngọt! Chị đói, chị muốn ăn bạn!",
    "rd_f": "반 응옷! 찌 도이, 찌 무온 안 반!"
   },
@@ -142,9 +148,10 @@
      "안"
     ]
    ],
+   "emotion": "surprised",
    "tl_f": "Trời ơi! Chị muốn ăn ai vậy?",
    "rd_f": "쩌이 어이! 찌 무온 안 아이 버이?",
-   "emoji": "😟"
+   "emoji": "😲"
   },
   {
    "num": 6,
@@ -171,7 +178,8 @@
      "ngọt",
      "응옷"
     ]
-   ]
+   ],
+   "emotion": "flustered"
   },
   {
    "num": 7,
@@ -214,6 +222,7 @@
      "써"
     ]
    ],
+   "emotion": "amused",
    "tl_f": "À, bánh! Hồi nãy cả tiệm sợ chị luôn.",
    "rd_f": "아, 반! 호이 나이 까 띠엠 써 찌 루온."
   },
@@ -238,9 +247,11 @@
      "반"
     ]
    ],
+   "emotion": "flustered",
    "tl_f": "Chị nói lộn, cho chị hai cái bánh nha.",
    "rd_f": "찌 노이 롱, 쪼 찌 하이 까이 반 냐.",
-   "emoji": "😳"
+   "emoji": "😅"
   }
- ]
+ ],
+ "f_written": true
 }

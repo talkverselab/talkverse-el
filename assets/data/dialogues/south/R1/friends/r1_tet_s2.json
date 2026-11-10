@@ -29,14 +29,14 @@
   "bể",
   "đền"
  ],
- "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_tet_s2_gemini.md)",
+ "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_tet_s2_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "male",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Con là người xông đất nhà chú năm nay!",
-   "rd": "꼰 라 응어이 쏭 덧 냐 쭈 남 나이!",
+   "tl": "Con là người xông đất nhà chú năm nay đó!",
+   "rd": "꼰 라 응어이 쏭 덧 냐 쭈 남 나이 도!",
    "ko": "네가 올해 우리 집 첫 손님이야!",
    "note": "",
    "tags": [],
@@ -62,7 +62,9 @@
      "nhà",
      "냐"
     ]
-   ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
   },
   {
    "num": 2,
@@ -79,13 +81,14 @@
      "sớm",
      "썸"
     ]
-   ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Hông! Xông đất quan trọng lắm đó.",
-   "rd": "홍! 쏭 덧 꽌 쫑 람 도.",
+   "tl": "Hông! Xông đất quan trọng lắm đó nha.",
+   "rd": "홍! 쏭 덧 꽌 쫑 람 도 냐.",
    "ko": "아니! 첫 손님은 아주 중요해.",
    "note": "",
    "tags": [],
@@ -107,7 +110,8 @@
      "꽌 쫑"
     ]
    ],
-   "emoji": "😆"
+   "emotion": "gentle",
+   "emoji": "😌"
   },
   {
    "num": 4,
@@ -124,7 +128,8 @@
      "quan trọng",
      "꽌 쫑"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 5,
@@ -152,6 +157,7 @@
      "헨"
     ]
    ],
+   "emotion": "stiff",
    "emoji": "😬"
   },
   {
@@ -179,7 +185,8 @@
      "bể",
      "베"
     ]
-   ]
+   ],
+   "emotion": "flustered"
   },
   {
    "num": 7,
@@ -206,7 +213,8 @@
      "bể ly",
      "베 리"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 8,
@@ -224,7 +232,9 @@
      "덴"
     ]
    ],
+   "emotion": "flustered",
    "emoji": "😅"
   }
- ]
+ ],
+ "f_written": true
 }

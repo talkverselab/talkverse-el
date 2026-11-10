@@ -35,9 +35,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Tối nay đi hát karaoke hông ông?",
-   "rd": "또이 나이 디 핫 까라오께 홍 옹?",
-   "ko": "오늘 밤 노래방 갈래?",
+   "tl": "Tối nay đi hát karaoke với tui hông ông?",
+   "rd": "또이 나이 디 핫 까라오께 버이 뚜이 홍 옹?",
+   "ko": "오늘 밤 나랑 노래방 갈래?",
    "note": "hát karaoke = 노래방 가다",
    "tags": [],
    "twist": false,
@@ -53,14 +53,15 @@
      "핫"
     ]
    ],
-   "tl_f": "Tối nay đi hát karaoke hông bà?",
-   "rd_f": "또이 나이 디 핫 까라오께 홍 바?"
+   "emotion": "cheerful",
+   "tl_f": "Tối nay đi hát karaoke với tui hông bà?",
+   "rd_f": "또이 나이 디 핫 까라오께 버이 뚜이 홍 바?"
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Được, mà tui hát dở lắm đó.",
-   "rd": "득, 마 뚜이 핫 여 람 도.",
+   "tl": "Được, mà tui hát dở lắm đó nha.",
+   "rd": "득, 마 뚜이 핫 여 람 도 냐.",
    "ko": "좋아, 근데 나 노래 엄청 못해.",
    "note": "dở = 못하다·별로(남부)",
    "tags": [],
@@ -77,13 +78,14 @@
      "여"
     ]
    ],
-   "emoji": "😟"
+   "emotion": "shy",
+   "emoji": "☺️"
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Không sao, tụi mình ai cũng hát dở.",
-   "rd": "콩 싸오, 뚜이 민 아이 꿍 핫 여.",
+   "tl": "Không sao, tụi mình ai cũng hát dở hết.",
+   "rd": "콩 싸오, 뚜이 민 아이 꿍 핫 여 헷.",
    "ko": "괜찮아, 우리 다 못 불러.",
    "note": "ai cũng = 누구나 다",
    "tags": [],
@@ -99,7 +101,8 @@
      "dở",
      "여"
     ]
-   ]
+   ],
+   "emotion": "amused"
   },
   {
    "num": 4,
@@ -132,6 +135,7 @@
      "한"
     ]
    ],
+   "emotion": "cheerful",
    "emoji": "😄"
   },
   {
@@ -165,6 +169,7 @@
      "더이"
     ]
    ],
+   "emotion": "surprised",
    "emoji": "😮"
   },
   {
@@ -198,7 +203,8 @@
      "힌"
     ]
    ],
-   "emoji": "😳"
+   "emotion": "surprised",
+   "emoji": "😮"
   },
   {
    "num": 7,
@@ -236,9 +242,10 @@
      "영"
     ]
    ],
+   "emotion": "excited",
    "tl_f": "Người ta tưởng bà là ca sĩ Hàn đó! Giọng hay ghê…",
    "rd_f": "응어이 따 뜨엉 바 라 까 씨 한 도! 영 하이 게…",
-   "emoji": "😌"
+   "emoji": "😆"
   },
   {
    "num": 8,
@@ -265,9 +272,11 @@
      "tiếp",
      "띠엡"
     ]
-   ]
+   ],
+   "emotion": "amused"
   }
  ],
- "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_rooftop_s3_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 Grok 주간 한도(11/9 초기화)로 Grok 재작성 생략 — 한도 풀리면 1회. Gemini 남부 검수 반영(data/review/dialogues/r1_rooftop_s3_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
- "b_gender": "female"
+ "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_rooftop_s3_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 Grok 주간 한도(11/9 초기화)로 Grok 재작성 생략 — 한도 풀리면 1회. Gemini 남부 검수 반영(data/review/dialogues/r1_rooftop_s3_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
+ "b_gender": "female",
+ "f_written": true
 }
