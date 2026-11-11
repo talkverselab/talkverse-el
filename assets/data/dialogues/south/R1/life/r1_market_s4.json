@@ -86,7 +86,7 @@
    "speaker": "A",
    "tl": "Thơm hả cô? Con thấy hơi lạ lạ.",
    "rd": "텀 하 꼬? 꼰 터이 허이 라 라.",
-   "ko": "향긋해요? 제 생각엔… 좀 이상한데요.",
+   "ko": "향긋해요? 맡아 보니 좀 이상한데요.",
    "note": "lạ lạ = 좀 이상한",
    "tags": [],
    "twist": false,
@@ -150,9 +150,9 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Dạ ngon thiệt cô! Con mua một trái đem về khách sạn.",
-   "rd": "야 응온 티엣 꼬! 꼰 무어 못 짜이 뎀 베 칵 산.",
-   "ko": "진짜 맛있다! 하나 사서 호텔에 가져갈래요.",
+   "tl": "Ngon thiệt! Cô lấy con một trái mang về khách sạn.",
+   "rd": "응온 티엣! 꼬 러이 꼰 못 짜이 망 베 칵 산.",
+   "ko": "진짜 맛있다! 하나 주세요, 호텔에 가져갈래요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -163,14 +163,14 @@
      "티엣"
     ],
     [
+     "lấy",
+     "lấy",
+     "러이"
+    ],
+    [
      "trái",
      "trái",
      "짜이"
-    ],
-    [
-     "đem",
-     "đem",
-     "뎀"
     ],
     [
      "khách sạn",
@@ -183,8 +183,8 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Trời ơi khách sạn đâu có cho đem sầu riêng! Cấm luôn!",
-   "rd": "쩌이 어이 칵 산 더우 꼬 쪼 뎀 써우 리엥! 껌 루온!",
+   "tl": "Trời, khách sạn đâu có cho đem sầu riêng vô! Cấm luôn!",
+   "rd": "쩌이, 칵 산 더우 꼬 쪼 뎀 써우 리엥 보! 껌 루온!",
    "ko": "헉, 호텔엔 두리안 못 가지고 들어가! 완전 금지야!",
    "note": "반전: 냄새 때문에 반입 금지 · đem = 가져가다(남부)",
    "tags": [],
@@ -223,7 +223,7 @@
    "speaker": "A",
    "tl": "Dạ vậy con ăn hết ở đây luôn hả cô?",
    "rd": "야 버이 꼰 안 헷 어 더이 루온 하 꼬?",
-   "ko": "어… 그럼 여기서 다 먹어야 해요?",
+   "ko": "그럼 그냥 여기서 다 먹고 가요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -249,9 +249,9 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Ừa! Cô lấy ghế cho con. Nhìn mà thèm ghê!",
-   "rd": "으어! 꼬 러이 게 쪼 꼰. 년 마 템 게!",
-   "ko": "응! 의자 갖다 줄게. 보기만 해도 군침 도네!",
+   "tl": "Ừa! Cô lấy ghế cho con. Ăn từ từ nha!",
+   "rd": "으어! 꼬 러이 게 쪼 꼰. 안 뜨 뜨 냐!",
+   "ko": "응! 의자 갖다 줄게. 천천히 먹어!",
    "note": "다정한 끝",
    "tags": [],
    "twist": false,
@@ -267,14 +267,14 @@
      "게"
     ],
     [
-     "Nhìn",
-     "nhìn",
-     "년"
+     "Ăn",
+     "ăn",
+     "안"
     ],
     [
-     "thèm",
-     "thèm",
-     "템"
+     "từ từ",
+     "từ từ",
+     "뜨 뜨"
     ]
    ],
    "emotion": "amused",

@@ -26,8 +26,8 @@
   "hông",
   "làm",
   "như vầy",
-  "nó",
-  "nha"
+  "mấy bà",
+  "mà"
  ],
  "turns": [
   {
@@ -54,7 +54,7 @@
    "speaker": "A",
    "tl": "Dạ, con chưa biết tập sao nữa bà.",
    "rd": "야, 꼰 쯔어 비엣 떱 싸오 느어 바.",
-   "ko": "저 아직 어떻게 하는지 몰라요.",
+   "ko": "저 아직 어떻게 하는지도 몰라요, 할머니.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -111,7 +111,7 @@
    "speaker": "A",
    "tl": "Dạ… một, hai, ba, bốn… như vầy hả bà?",
    "rd": "야… 못, 하이, 바, 본… 느 버이 하 바?",
-   "ko": "하나, 둘, 셋, 넷… 이렇게요?",
+   "ko": "하나, 둘, 셋, 넷… 이렇게요, 할머니?",
    "note": "như vầy = 이렇게(남부)",
    "tags": [],
    "twist": false,
@@ -127,9 +127,9 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Giỏi quá! Mọi người ơi, làm theo nó nè!",
-   "rd": "요이 꽈! 모이 응어이 어이, 람 테오 노 네!",
-   "ko": "잘한다! 여러분, 얘 따라 해요!",
+   "tl": "Giỏi quá! Mấy bà ơi, làm theo thằng nhỏ nè!",
+   "rd": "요이 꽈! 머이 바 어이, 람 테오 탕 뇨 네!",
+   "ko": "잘한다! 다들, 얘 따라 해요!",
    "note": "카오스 시작: nó = 얘(친근하게 가리킴)",
    "tags": [],
    "twist": true,
@@ -140,58 +140,66 @@
      "요이"
     ],
     [
-     "Mọi",
-     "mọi",
-     "모이"
+     "làm",
+     "làm",
+     "람"
     ],
     [
-     "người",
-     "người",
-     "응어이"
+     "thằng",
+     "thằng",
+     "탕"
+    ],
+    [
+     "nhỏ",
+     "nhỏ",
+     "뇨"
+    ]
+   ],
+   "emotion": "excited",
+   "tl_f": "Giỏi quá! Mấy bà ơi, làm theo con nhỏ nè!",
+   "rd_f": "요이 꽈! 머이 바 어이, 람 테오 꼰 뇨 네!",
+   "lemmas_f": [
+    [
+     "Giỏi",
+     "giỏi",
+     "요이"
     ],
     [
      "làm",
      "làm",
      "람"
+    ],
+    [
+     "nhỏ",
+     "nhỏ",
+     "뇨"
     ]
    ],
-   "emotion": "excited",
    "emoji": "🤩"
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Ủa, sao mọi người làm theo con vậy?",
-   "rd": "우어, 싸오 모이 응어이 람 테오 꼰 버이?",
-   "ko": "어, 왜 사람들이 다 저를 따라 해요?",
+   "tl": "Dạ, sao mấy bà làm theo con hết vậy bà?",
+   "rd": "야, 싸오 머이 바 람 테오 꼰 헷 버이 바?",
+   "ko": "어, 왜 할머니들이 다 저를 따라 하세요?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
-    [
-     "mọi",
-     "mọi",
-     "모이"
-    ],
-    [
-     "người",
-     "người",
-     "응어이"
-    ],
     [
      "làm",
      "làm",
      "람"
     ]
    ],
-   "emotion": "surprised",
-   "emoji": "😲"
+   "emotion": "surprised"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Tại con là thầy mới của mấy bà rồi nha!",
-   "rd": "따이 꼰 라 터이 머이 꾸어 머이 바 로이 냐!",
+   "tl": "Tại con là thầy mới của mấy bà rồi mà!",
+   "rd": "따이 꼰 라 터이 머이 꾸어 머이 바 로이 마!",
    "ko": "네가 우리 새 선생님이 됐으니까!",
    "note": "thầy = 선생님",
    "tags": [],
@@ -214,8 +222,8 @@
     ]
    ],
    "emotion": "amused",
-   "tl_f": "Tại con là cô giáo mới của mấy bà rồi nha!",
-   "rd_f": "따이 꼰 라 꼬 야오 머이 꾸어 머이 바 로이 냐!",
+   "tl_f": "Tại con là cô giáo mới của mấy bà rồi mà!",
+   "rd_f": "따이 꼰 라 꼬 야오 머이 꾸어 머이 바 로이 마!",
    "lemmas_f": [
     [
      "Tại",
@@ -238,9 +246,9 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Trời… vậy mai con tới sớm nha bà.",
-   "rd": "쩌이… 버이 마이 꼰 떠이 썸 냐 바.",
-   "ko": "아이고… 그럼 내일 일찍 올게요 할머니.",
+   "tl": "Dạ trời ơi… vậy mai con tới sớm hơn.",
+   "rd": "야 쩌이 어이… 버이 마이 꼰 떠이 썸 헌.",
+   "ko": "아이고… 그럼 내일 더 일찍 올게요.",
    "note": "sẽ = ~할 것이다 — 다정한 끝",
    "tags": [],
    "twist": false,
@@ -249,6 +257,11 @@
      "sớm",
      "sớm",
      "썸"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
     ]
    ],
    "emotion": "shy"

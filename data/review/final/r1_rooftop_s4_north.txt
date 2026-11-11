@@ -1,0 +1,29 @@
+twist 7
+read chơi=쩌이 giời=저이 hài=하이 nhỉ=니 thế=테 vào=바오 ôi=오이 đấy=더이 đỉnh=딘 ơ=어
+expr không|nghe bảo|kìa|ôi giời|luôn
+note 1 phố đi bộ = 보행자 거리 · lên phố = 시내에 나가다(북부)
+note 2 đi luôn = 바로 가자 · nghe bảo = ~래(북부, 남부는 nghe nói) · đông vui = 북적이고 재밌다
+note 3 ê nhìn kìa = 야 저기 봐 · nhảy = 춤추다
+note 4 đỉnh thế = 대박(북부 구어) · cứ chỉ vào = 자꾸 가리키다 · nhỉ = 북부 말끝(~지?)
+note 5 rủ = 같이 하자고 부르다 · nhảy cùng = 같이 추다
+note 6 tôi á = 나?(되묻는 말끝) · tập thể dục buổi sáng = 아침 체조
+note 7 반전: ôi giời = 헐(북부 감탄) · cả phố = 거리 전체 · hài = 웃기다
+note 8 mở lớp = 교실을 열다 · luôn = 아예
+[m]
+1 B cheerful | Tối nay lên phố đi bộ chơi không ông? | 오늘 밤 나랑 보행자 거리 갈래?
+2 A excited | Đi luôn! Nghe bảo trên đấy đông vui lắm. | 가자! 거기 엄청 재밌대.
+3 B excited | Ê nhìn kìa, có người đang nhảy hip hop đấy! | 저기 봐, 힙합 추는 사람 있어!
+4 A surprised | Đỉnh thế! Ơ, sao họ cứ chỉ vào tôi thế nhỉ? | 대박! 어, 왜 저 사람들이 날 콕 집지?
+5 B teasing | Người ta rủ ông lên nhảy cùng đấy! | 너보고 올라와서 같이 추래!
+6 A flustered | Tôi á? Tôi chỉ biết tập thể dục buổi sáng thôi! | 나? 나 아침 체조밖에 못 하는데!
+7 B surprised | Ôi giời! Cả phố nhảy theo ông kìa! Hài thế! | 헐! 거리 사람들이 다 너 따라 춰! 재밌네!
+8 A amused | Thế mai tôi ra đây mở lớp thể dục luôn! | 그럼 내일 여기서 아예 체조 교실 열어야겠다!
+[f]
+1 B cheerful | Tối nay lên phố đi bộ chơi không bà? | 오늘 밤 나랑 보행자 거리 갈래?
+2 A excited | Đi luôn! Nghe bảo trên đấy đông vui lắm. | 가자! 거기 엄청 재밌대.
+3 B excited | Ê nhìn kìa, có người đang nhảy hip hop đấy! | 저기 봐, 힙합 추는 사람 있어!
+4 A surprised | Đỉnh thế! Ơ, sao họ cứ chỉ vào tôi thế nhỉ? | 대박! 어, 왜 저 사람들이 날 콕 집지?
+5 B teasing | Người ta rủ bà lên nhảy cùng đấy! | 너보고 올라와서 같이 추래!
+6 A flustered | Tôi á? Tôi chỉ biết tập thể dục buổi sáng thôi! | 나? 나 아침 체조밖에 못 하는데!
+7 B surprised | Ôi giời! Cả phố nhảy theo bà kìa! Hài thế! | 헐! 거리 사람들이 다 너 따라 춰! 재밌네!
+8 A amused | Thế mai tôi ra đây mở lớp thể dục luôn! | 그럼 내일 여기서 아예 체조 교실 열어야겠다!

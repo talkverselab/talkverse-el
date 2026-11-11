@@ -1,4 +1,14 @@
 twist 5
+read bọn=본 chán=짠 chả=짜 nhé=녜 sang=상 thế=테 đấy=더이 ơ=어 ảnh=아인
+expr không|chán|chả|thế|nhé
+note 1 đi hát karaoke = 노래방 가다 · không = ~할래?(물음 끝)
+note 2 được thôi = 좋아 · hát chán = 노래가 별로다 · đấy = 북부 말끝(강조)
+note 3 lo gì = 걱정 마 · bọn mình = 우리(북부 구어) · chả = 안(북부 구어 부정)
+note 4 thế = 그럼(북부) · nhé = ~할게(북부 말끝)
+note 5 반전 시작: ơ kìa = 어라 · phòng bên = 옆방 · sang = 건너오다 · thế = 왜 ~야
+note 6 xin chụp ảnh = 사진 부탁하다(ảnh = 사진, 북부) · à = 그런 거야?
+note 7 tưởng = ~인 줄 알다 · ca sĩ = 가수 · giọng hay = 목소리가 좋다
+note 8 ký tên = 사인하다 · hát tiếp = 계속 부르다
 [m]
 1 B cheerful | Tối nay đi hát karaoke với tớ không? | 오늘 밤 나랑 노래방 갈래?
 2 A shy | Được, nhưng tớ hát dở lắm đấy. | 좋아, 근데 나 노래 엄청 못해.

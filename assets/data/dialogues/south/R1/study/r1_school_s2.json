@@ -26,7 +26,7 @@
  "expressions": [
   "đừng",
   "phải",
-  "không phải",
+  "hông phải",
   "nha"
  ],
  "turns": [
@@ -71,7 +71,7 @@
    "speaker": "A",
    "tl": "Được thiệt hả? Tui ngồi im đằng sau nha.",
    "rd": "득 티엣 하? 뚜이 응오이 임 당 싸우 냐.",
-   "ko": "진짜로? 난 뒤에서 조용히 있을게.",
+   "ko": "진짜 들어가도 돼? 난 뒤에서 조용히 있을게.",
    "note": "cuối lớp = 교실 맨 뒤",
    "tags": [],
    "twist": false,
@@ -98,8 +98,8 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Ừa. Đừng nói gì nha, thầy khó ghê.",
-   "rd": "으어. 등 노이 이 냐, 터이 코 게.",
+   "tl": "Ừa. Đừng có nói gì hết nha, thầy khó lắm.",
+   "rd": "으어. 등 꼬 노이 이 헷 냐, 터이 코 람.",
    "ko": "응. 아무 말도 하지 마, 선생님 엄청 까다로워.",
    "note": "đừng = ~하지 마 · mở miệng = 입을 열다",
    "tags": [],
@@ -131,8 +131,7 @@
      "코"
     ]
    ],
-   "emotion": "teasing",
-   "emoji": "😏"
+   "emotion": "teasing"
   },
   {
    "num": 4,
@@ -161,9 +160,9 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Thầy hỏi: \"Em là sinh viên mới hả?\"",
-   "rd": "터이 호이: \"엠 라 씬 비엔 머이 하?\"",
-   "ko": "선생님이 '새로 온 학생이냐'고 물어.",
+   "tl": "Thầy hỏi ông có phải sinh viên mới hông kìa.",
+   "rd": "터이 호이 옹 꼬 파이 씬 비엔 머이 홍 끼어.",
+   "ko": "선생님이 너 새로 온 학생이냐고 물어.",
    "note": "sinh viên = 대학생",
    "tags": [],
    "twist": false,
@@ -179,6 +178,11 @@
      "호이"
     ],
     [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
      "sinh viên",
      "sinh viên",
      "씬 비엔"
@@ -190,14 +194,15 @@
     ]
    ],
    "emotion": "amused",
-   "emoji": "😂"
+   "tl_f": "Thầy hỏi bà có phải sinh viên mới hông kìa.",
+   "rd_f": "터이 호이 바 꼬 파이 씬 비엔 머이 홍 끼어."
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Dạ… dạ phải! À không, dạ không phải!",
-   "rd": "야… 야 파이! 아 콩, 야 콩 파이!",
-   "ko": "네… 네 맞아요! 아니, 아니에요!",
+   "tl": "Dạ… dạ phải! Ủa lộn, dạ hông phải!",
+   "rd": "야… 야 파이! 우어 롱, 야 홍 파이!",
+   "ko": "네… 네 맞아요! 아, 잘못 말했다, 아니에요!",
    "note": "phải = 맞다 · không phải = 아니다 — 말실수",
    "tags": [],
    "twist": false,
@@ -206,6 +211,11 @@
      "phải",
      "phải",
      "파이"
+    ],
+    [
+     "Ủa lộn",
+     "ủa lộn",
+     "우어 롱"
     ],
     [
      "phải",
@@ -263,8 +273,8 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Vậy… tui dạy tiếng Hàn cho cả lớp nha!",
-   "rd": "버이… 뚜이 야이 띠엥 한 쪼 까 럽 냐!",
+   "tl": "Vậy… tui dạy cả lớp tiếng Hàn luôn nha!",
+   "rd": "버이… 뚜이 야이 까 럽 띠엥 한 루온 냐!",
    "ko": "그럼… 반 전체에 한국어 가르쳐 줄게!",
    "note": "",
    "tags": [],
@@ -276,16 +286,6 @@
      "야이"
     ],
     [
-     "tiếng",
-     "tiếng",
-     "띠엥"
-    ],
-    [
-     "Hàn",
-     "hàn",
-     "한"
-    ],
-    [
      "cả",
      "cả",
      "까"
@@ -294,6 +294,16 @@
      "lớp",
      "lớp",
      "럽"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "Hàn",
+     "hàn",
+     "한"
     ]
    ],
    "emotion": "amused",

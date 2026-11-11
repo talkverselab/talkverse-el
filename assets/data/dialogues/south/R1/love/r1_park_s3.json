@@ -35,9 +35,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Ui, xin lỗi anh nha, chó em chạy lung tung thiệt.",
-   "rd": "우이, 씬 로이 안 냐, 쪼 엠 짜이 룽 뚱 티엣.",
-   "ko": "어머, 죄송해요, 저희 강아지가 진짜 막 뛰어다녀서요.",
+   "tl": "Ui, xin lỗi anh nha, bé nhà em chạy lung tung.",
+   "rd": "우이, 씬 로이 안 냐, 배 냐 엠 짜이 룽 뚱.",
+   "ko": "어머, 죄송해요, 저희 강아지가 막 뛰어다녀서요.",
    "note": "lung tung = 마구·이리저리 — 여성이 먼저 말을 검",
    "tags": [],
    "twist": false,
@@ -48,9 +48,14 @@
      "씬 로이"
     ],
     [
-     "chó",
-     "chó",
-     "쪼"
+     "bé",
+     "bé",
+     "배"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
     ],
     [
      "chạy",
@@ -61,23 +66,18 @@
      "lung tung",
      "lung tung",
      "룽 뚱"
-    ],
-    [
-     "thiệt",
-     "thiệt",
-     "티엣"
     ]
    ],
    "emotion": "worried",
-   "tl_f": "Ui, xin lỗi em nha, chó anh chạy lung tung thiệt.",
-   "rd_f": "우이, 씬 로이 엠 냐, 쪼 안 짜이 룽 뚱 티엣.",
-   "ko_f": "앗, 죄송해요, 제 강아지가 진짜 막 뛰어다녀서요."
+   "tl_f": "Ui, xin lỗi em nha, bé nhà anh chạy lung tung.",
+   "rd_f": "우이, 씬 로이 엠 냐, 배 냐 안 짜이 룽 뚱.",
+   "ko_f": "앗, 죄송해요, 제 강아지가 막 뛰어다녀서요."
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Hông sao đâu. Nó dễ thương ghê.",
-   "rd": "홍 싸오 더우. 노 예 트엉 게.",
+   "tl": "Hông sao đâu em. Nó dễ thương ghê.",
+   "rd": "홍 싸오 더우 엠. 노 예 트엉 게.",
    "ko": "괜찮아요. 엄청 귀엽네요.",
    "note": "nó = 그것·걔",
    "tags": [],
@@ -95,8 +95,8 @@
     ]
    ],
    "emotion": "cheerful",
-   "tl_f": "Dạ, hông sao. Nó dễ thương ghê.",
-   "rd_f": "야, 홍 싸오. 노 예 트엉 게.",
+   "tl_f": "Dạ, hông sao anh. Nó dễ thương ghê.",
+   "rd_f": "야, 홍 싸오 안. 노 예 트엉 게.",
    "lemmas_f": [
     [
      "dễ thương",
@@ -111,7 +111,7 @@
    "speaker": "B",
    "tl": "Nó tên Bông nè. Nó thích anh thiệt rồi đó.",
    "rd": "노 뗀 봉 네. 노 틱 안 티엣 로이 도.",
-   "ko": "이름은 봉이에요. 오빠를 진짜 좋아하나 봐요.",
+   "ko": "이름은 봉이에요. 그쪽을 진짜 좋아하나 봐요.",
    "note": "Bông = 솜(흔한 강아지 이름) — 심쿵(강아지 핑계)",
    "tags": [],
    "twist": false,
@@ -140,15 +140,14 @@
    "emotion": "gentle",
    "tl_f": "Nó tên Bông nè. Nó thích em thiệt rồi đó.",
    "rd_f": "노 뗀 봉 네. 노 틱 엠 티엣 로이 도.",
-   "ko_f": "이름은 봉이에요. 그쪽을 진짜 좋아하나 봐요.",
    "emoji": "😌"
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Vậy mình chụp hình chung với Bông nha?",
-   "rd": "버이 민 쭙 힌 쭝 버이 봉 냐?",
-   "ko": "그럼 봉이랑 같이 사진 찍을까요?",
+   "tl": "Vậy cho anh chụp hình với Bông nha?",
+   "rd": "버이 쪼 안 쭙 힌 버이 봉 냐?",
+   "ko": "그럼 봉이랑 사진 찍어도 돼요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -170,8 +169,8 @@
     ]
    ],
    "emotion": "shy",
-   "tl_f": "Vậy chụp hình chung với Bông nha anh?",
-   "rd_f": "버이 쭙 힌 쭝 버이 봉 냐 안?",
+   "tl_f": "Vậy cho em chụp hình với Bông nha anh?",
+   "rd_f": "버이 쪼 엠 쭙 힌 버이 봉 냐 안?",
    "emoji": "☺️",
    "emoji_f": ""
   },
@@ -242,9 +241,9 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Tấm này toàn chó hông à, có hai đứa mình thôi!",
-   "rd": "떰 나이 또안 쪼 홍 아, 꼬 하이 드어 민 토이!",
-   "ko": "이 사진 온통 개예요, 사람은 우리 둘뿐!",
+   "tl": "Tấm này toàn chó hông à, người có mình anh thôi!",
+   "rd": "떰 나이 또안 쪼 홍 아, 응어이 꼬 민 안 토이!",
+   "ko": "이 사진 온통 개예요, 사람은 그쪽 혼자뿐!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -265,12 +264,14 @@
      "쪼"
     ],
     [
-     "đứa",
-     "đứa",
-     "드어"
+     "người",
+     "người",
+     "응어이"
     ]
    ],
-   "emotion": "amused"
+   "emotion": "amused",
+   "tl_f": "Tấm này toàn chó hông à, người có mình em thôi!",
+   "rd_f": "떰 나이 또안 쪼 홍 아, 응어이 꼬 민 엠 토이!"
   },
   {
    "num": 8,

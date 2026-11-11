@@ -34,9 +34,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Chị ơi cho em mua thuốc nha.",
-   "rd": "찌 어이 쪼 엠 무어 투옥 냐.",
-   "ko": "저기요, 약 좀 주세요.",
+   "tl": "Dạ chị ơi, cho em mua thuốc nha chị.",
+   "rd": "야 찌 어이, 쪼 엠 무어 투옥 냐 찌.",
+   "ko": "저기요, 약 좀 사려고요.",
    "note": "muốn = 원하다 · thuốc = 약",
    "tags": [],
    "twist": false,
@@ -47,15 +47,14 @@
      "투옥"
     ]
    ],
-   "emotion": "polite",
-   "emoji": "🙏"
+   "emotion": "polite"
   },
   {
    "num": 2,
    "speaker": "B",
    "tl": "Em bị sao vậy? Nói chị nghe nè.",
    "rd": "엠 비 싸오 버이? 노이 찌 응에 네.",
-   "ko": "어디가 안 좋아요? 말해 봐요.",
+   "ko": "어디가 안 좋아요? 나한테 말해 봐요.",
    "note": "nói … nghe = 말해 봐(남부)",
    "tags": [],
    "twist": false,
@@ -139,9 +138,9 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Dạ em đau bún. Bún nhiều lắm.",
-   "rd": "야 엠 다우 분. 분 니에우 람.",
-   "ko": "저… 분이 아파요. 분이 많이요.",
+   "tl": "Dạ em đau bún. Đau bún nhiều lắm.",
+   "rd": "야 엠 다우 분. 다우 분 니에우 람.",
+   "ko": "저… 분이 아파요. 분이 엄청 아파요.",
    "note": "반전: bụng(배)을 bún(쌀국수)으로 잘못 말함 — 성조·받침 차이",
    "tags": [],
    "twist": true,
@@ -152,9 +151,9 @@
      "다우 분"
     ],
     [
-     "Bún",
-     "bún",
-     "분"
+     "Đau bún",
+     "đau bún",
+     "다우 분"
     ],
     [
      "nhiều",

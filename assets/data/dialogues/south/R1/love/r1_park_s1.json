@@ -34,9 +34,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Bạn ơi, chụp hình giùm mình được hông?",
-   "rd": "반 어이, 쭙 힌 윰 민 득 홍?",
-   "ko": "저기요, 사진 좀 찍어 주실 수 있어요?",
+   "tl": "Em ơi, chụp hình giùm anh được hông?",
+   "rd": "엠 어이, 쭙 힌 윰 안 득 홍?",
+   "ko": "저기요, 사진 좀 찍어 줄래요?",
    "note": "bạn ơi = 저기요(또래 초면, 정중) · giùm = ~해 주다(남부)",
    "tags": [
     "expr:giùm",
@@ -61,14 +61,16 @@
     ]
    ],
    "emotion": "polite",
+   "tl_f": "Anh ơi, chụp hình giùm em được hông?",
+   "rd_f": "안 어이, 쭙 힌 윰 엠 득 홍?",
    "emoji": "😊"
   },
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Được nè. Bạn đứng gần hồ nha.",
-   "rd": "득 네. 반 등 건 호 냐.",
-   "ko": "그럼요. 호수 가까이 서요.",
+   "tl": "Dạ được nè. Anh đứng ra bờ hồ nha.",
+   "rd": "야 득 네. 안 등 라 버 호 냐.",
+   "ko": "네, 그럼요. 호숫가에 서 보세요.",
    "note": "gần = 가까이",
    "tags": [
     "expr:được",
@@ -82,9 +84,9 @@
      "등"
     ],
     [
-     "gần",
-     "gần",
-     "건"
+     "bờ",
+     "bờ",
+     "버"
     ],
     [
      "hồ",
@@ -93,14 +95,17 @@
     ]
    ],
    "emotion": "cheerful",
+   "tl_f": "Được nè. Em đứng ra bờ hồ nha.",
+   "rd_f": "득 네. 엠 등 라 버 호 냐.",
+   "ko_f": "그럼요. 호숫가에 서 봐요.",
    "emoji": "😊"
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Bạn chụp giùm mình vài tấm nha.",
-   "rd": "반 쭙 윰 민 바이 떰 냐.",
-   "ko": "몇 장 찍어 주세요.",
+   "tl": "Chụp giùm anh vài tấm nha em.",
+   "rd": "쭙 윰 안 바이 떰 냐 엠.",
+   "ko": "몇 장 찍어 줘요.",
    "note": "vài tấm = 몇 장",
    "tags": [
     "expr:vậy hả"
@@ -108,7 +113,7 @@
    "twist": false,
    "lemmas": [
     [
-     "chụp",
+     "Chụp",
      "chụp",
      "쭙"
     ],
@@ -129,7 +134,8 @@
     ]
    ],
    "emotion": "polite",
-   "emoji": "😊"
+   "tl_f": "Chụp giùm em vài tấm nha anh.",
+   "rd_f": "쭙 윰 엠 바이 떰 냐 안."
   },
   {
    "num": 4,
@@ -155,9 +161,9 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Cảm ơn nha! Ủa… sao toàn hình bạn không vậy?",
-   "rd": "깜 언 냐! 우어… 싸오 또안 힌 반 콩 버이?",
-   "ko": "고마워요! 어… 왜 다 그쪽 사진이에요?",
+   "tl": "Cảm ơn em nha! Ủa… sao toàn hình em không vậy?",
+   "rd": "깜 언 엠 냐! 우어… 싸오 또안 힌 엠 콩 버이?",
+   "ko": "고마워요! 어… 왜 온통 그쪽 사진뿐이에요?",
    "note": "반전: 자기 셀카만 찍음. toàn = 전부",
    "tags": [
     "twist:의외 사실",
@@ -182,14 +188,16 @@
     ]
    ],
    "emotion": "surprised",
+   "tl_f": "Cảm ơn anh nha! Ủa… sao toàn hình anh không vậy?",
+   "rd_f": "깜 언 안 냐! 우어… 싸오 또안 힌 안 콩 버이?",
    "emoji": "😲"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Tại mình đẹp hơn cái hồ mà. Mắc cỡ ghê!",
-   "rd": "따이 민 뎁 헌 까이 호 마. 막 꺼 게!",
-   "ko": "제가 호수보다 예쁘니까요. 아, 부끄러워!",
+   "tl": "Tại em đẹp hơn cái hồ mà. Hì hì!",
+   "rd": "따이 엠 뎁 헌 까이 호 마. 히 히!",
+   "ko": "제가 호수보다 예쁘니까요. 헤헤!",
    "note": "mắc cỡ = 부끄럽다(남부) — 심쿵",
    "tags": [
     "expr:mà"
@@ -217,20 +225,15 @@
      "호"
     ],
     [
-     "Mắc",
-     "mắc",
-     "막"
-    ],
-    [
-     "cỡ",
-     "cỡ",
-     "꺼"
+     "Hì hì",
+     "hì hì",
+     "히 히"
     ]
    ],
    "emotion": "shy",
-   "tl_f": "Tại mình đẹp trai hơn cái hồ mà. Đúng hông?",
-   "rd_f": "따이 민 뎁 짜이 헌 까이 호 마. 둥 홍?",
-   "ko_f": "제가 호수보다 잘생겼으니까요. 그렇죠?",
+   "tl_f": "Tại anh đẹp trai quá, phải chụp chớ!",
+   "rd_f": "따이 안 뎁 짜이 꽈, 파이 쭙 쩌!",
+   "ko_f": "제가 너무 잘생겨서 찍어야죠!",
    "emotion_f": "teasing",
    "lemmas_f": [
     [
@@ -244,22 +247,21 @@
      "뎁 짜이"
     ],
     [
-     "hơn",
-     "hơn",
-     "헌"
+     "phải",
+     "phải",
+     "파이"
     ],
     [
-     "hồ",
-     "hồ",
-     "호"
+     "chụp",
+     "chụp",
+     "쭙"
     ],
     [
-     "Đúng",
-     "đúng",
-     "둥"
+     "chớ",
+     "chớ",
+     "쩌"
     ]
-   ],
-   "emoji": "😳"
+   ]
   },
   {
    "num": 7,
@@ -324,7 +326,7 @@
    "emotion": "gentle",
    "tl_f": "Được, lần này em đứng gần anh hơn nha.",
    "rd_f": "득, 런 나이 엠 등 건 안 헌 냐.",
-   "ko_f": "좋아요, 이번엔… 제 곁에 더 가까이 서요.",
+   "ko_f": "좋아요, 이번엔 네가 나한테 더 가까이 서.",
    "emoji": "🥰"
   }
  ],

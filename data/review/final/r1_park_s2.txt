@@ -1,19 +1,21 @@
 twist 5
+read thằng=탕
+expr hông|làm|như vầy|mấy bà|mà
 [m]
 1 B cheerful | Con ơi, tập thể dục với mấy bà hông? | 얘야, 우리랑 체조할래?
-2 A polite | Dạ, con chưa biết tập sao nữa bà. | 저 아직 어떻게 하는지 몰라요.
+2 A polite | Dạ, con chưa biết tập sao nữa bà. | 저 아직 어떻게 하는지도 몰라요, 할머니.
 3 B cheerful | Dễ lắm! Làm giống bà nè. | 쉬워! 할머니처럼 해 봐.
-4 A flustered | Dạ… một, hai, ba, bốn… như vầy hả bà? | 하나, 둘, 셋, 넷… 이렇게요?
-5 B excited | Giỏi quá! Mọi người ơi, làm theo nó nè! | 잘한다! 여러분, 얘 따라 해요!
-6 A surprised | Ủa, sao mọi người làm theo con vậy? | 어, 왜 사람들이 다 저를 따라 해요?
-7 B amused | Tại con là thầy mới của mấy bà rồi nha! | 네가 우리 새 선생님이 됐으니까!
-8 A shy | Trời… vậy mai con tới sớm nha bà. | 아이고… 그럼 내일 일찍 올게요 할머니.
+4 A flustered | Dạ… một, hai, ba, bốn… như vầy hả bà? | 하나, 둘, 셋, 넷… 이렇게요, 할머니?
+5 B excited | Giỏi quá! Mấy bà ơi, làm theo thằng nhỏ nè! | 잘한다! 다들, 얘 따라 해요!
+6 A surprised | Dạ, sao mấy bà làm theo con hết vậy bà? | 어, 왜 할머니들이 다 저를 따라 하세요?
+7 B amused | Tại con là thầy mới của mấy bà rồi mà! | 네가 우리 새 선생님이 됐으니까!
+8 A shy | Dạ trời ơi… vậy mai con tới sớm hơn. | 아이고… 그럼 내일 더 일찍 올게요.
 [f]
 1 B cheerful | Con ơi, tập thể dục với mấy bà hông? | 얘야, 우리랑 체조할래?
-2 A polite | Dạ, con chưa biết tập sao nữa bà. | 저 아직 어떻게 하는지 몰라요.
+2 A polite | Dạ, con chưa biết tập sao nữa bà. | 저 아직 어떻게 하는지도 몰라요, 할머니.
 3 B cheerful | Dễ lắm! Làm giống bà nè. | 쉬워! 할머니처럼 해 봐.
-4 A flustered | Dạ… một, hai, ba, bốn… như vầy hả bà? | 하나, 둘, 셋, 넷… 이렇게요?
-5 B excited | Giỏi quá! Mọi người ơi, làm theo nó nè! | 잘한다! 여러분, 얘 따라 해요!
-6 A surprised | Ủa, sao mọi người làm theo con vậy? | 어, 왜 사람들이 다 저를 따라 해요?
-7 B amused | Tại con là cô giáo mới của mấy bà rồi nha! | 네가 우리 새 선생님이 됐으니까!
-8 A shy | Trời… vậy mai con tới sớm nha bà. | 아이고… 그럼 내일 일찍 올게요 할머니.
+4 A flustered | Dạ… một, hai, ba, bốn… như vầy hả bà? | 하나, 둘, 셋, 넷… 이렇게요, 할머니?
+5 B excited | Giỏi quá! Mấy bà ơi, làm theo con nhỏ nè! | 잘한다! 다들, 얘 따라 해요!
+6 A surprised | Dạ, sao mấy bà làm theo con hết vậy bà? | 어, 왜 할머니들이 다 저를 따라 하세요?
+7 B amused | Tại con là cô giáo mới của mấy bà rồi mà! | 네가 우리 새 선생님이 됐으니까!
+8 A shy | Dạ trời ơi… vậy mai con tới sớm hơn. | 아이고… 그럼 내일 더 일찍 올게요.

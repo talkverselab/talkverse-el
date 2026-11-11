@@ -1,19 +1,20 @@
 twist 5
+read bờ=버 hì=히
 [m]
-1 A polite | Bạn ơi, chụp hình giùm mình được hông? | 저기요, 사진 좀 찍어 주실 수 있어요?
-2 B cheerful | Được nè. Bạn đứng gần hồ nha. | 그럼요. 호수 가까이 서요.
-3 A polite | Bạn chụp giùm mình vài tấm nha. | 몇 장 찍어 주세요.
+1 A polite | Em ơi, chụp hình giùm anh được hông? | 저기요, 사진 좀 찍어 줄래요?
+2 B cheerful | Dạ được nè. Anh đứng ra bờ hồ nha. | 네, 그럼요. 호숫가에 서 보세요.
+3 A polite | Chụp giùm anh vài tấm nha em. | 몇 장 찍어 줘요.
 4 B cheerful | Một, hai, ba… cười lên nha! | 하나, 둘, 셋… 웃어요!
-5 A surprised | Cảm ơn nha! Ủa… sao toàn hình bạn không vậy? | 고마워요! 어… 왜 다 그쪽 사진이에요?
-6 B shy | Tại mình đẹp hơn cái hồ mà. Mắc cỡ ghê! | 제가 호수보다 예쁘니까요. 아, 부끄러워!
+5 A surprised | Cảm ơn em nha! Ủa… sao toàn hình em không vậy? | 고마워요! 어… 왜 온통 그쪽 사진뿐이에요?
+6 B shy | Tại em đẹp hơn cái hồ mà. Hì hì! | 제가 호수보다 예쁘니까요. 헤헤!
 7 A shy | Vậy… mình chụp chung một tấm nha? | 그럼… 같이 한 장 찍을까요?
 8 B gentle | Dạ, lần này anh đứng gần em hơn nha. | 네, 이번엔… 오빠가 저한테 더 가까이 서요.
 [f]
-1 A polite | Bạn ơi, chụp hình giùm mình được hông? | 저기요, 사진 좀 찍어 주실 수 있어요?
-2 B cheerful | Được nè. Bạn đứng gần hồ nha. | 그럼요. 호수 가까이 서요.
-3 A polite | Bạn chụp giùm mình vài tấm nha. | 몇 장 찍어 주세요.
+1 A polite | Anh ơi, chụp hình giùm em được hông? | 저기요, 사진 좀 찍어 줄래요?
+2 B cheerful | Được nè. Em đứng ra bờ hồ nha. | 그럼요. 호숫가에 서 봐요.
+3 A polite | Chụp giùm em vài tấm nha anh. | 몇 장 찍어 줘요.
 4 B cheerful | Một, hai, ba… cười lên nha! | 하나, 둘, 셋… 웃어요!
-5 A surprised | Cảm ơn nha! Ủa… sao toàn hình bạn không vậy? | 고마워요! 어… 왜 다 그쪽 사진이에요?
-6 B teasing | Tại mình đẹp trai hơn cái hồ mà. Đúng hông? | 제가 호수보다 잘생겼으니까요. 그렇죠?
+5 A surprised | Cảm ơn anh nha! Ủa… sao toàn hình anh không vậy? | 고마워요! 어… 왜 온통 그쪽 사진뿐이에요?
+6 B teasing | Tại anh đẹp trai quá, phải chụp chớ! | 제가 너무 잘생겨서 찍어야죠!
 7 A shy | Vậy… mình chụp chung một tấm nha? | 그럼… 같이 한 장 찍을까요?
-8 B gentle | Được, lần này em đứng gần anh hơn nha. | 좋아요, 이번엔… 제 곁에 더 가까이 서요.
+8 B gentle | Được, lần này em đứng gần anh hơn nha. | 좋아요, 이번엔 네가 나한테 더 가까이 서.
