@@ -33,9 +33,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Mai anh về Hàn Quốc rồi vậy?",
-   "rd": "마이 안 베 한 꾸옥 로이 버이?",
-   "ko": "내일 한국 가는 거예요?",
+   "tl": "Ủa mai anh về Hàn Quốc rồi hả?",
+   "rd": "우어 마이 안 베 한 꾸옥 로이 하?",
+   "ko": "어, 내일 한국 가는 거예요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -47,9 +47,9 @@
     ]
    ],
    "emotion": "sad",
-   "tl_f": "Mai em về Hàn Quốc rồi vậy?",
-   "rd_f": "마이 엠 베 한 꾸옥 로이 버이?",
-   "ko_f": "내일 한국 가는 거야?",
+   "tl_f": "Ủa mai em về Hàn Quốc rồi hả?",
+   "rd_f": "우어 마이 엠 베 한 꾸옥 로이 하?",
+   "ko_f": "어, 내일 한국 가는 거야?",
    "emoji": "😢"
   },
   {
@@ -155,7 +155,7 @@
    "speaker": "A",
    "tl": "Ủa sao trong giày có lá thư vậy?",
    "rd": "우어 싸오 쫑 야이 꼬 라 트 버이?",
-   "ko": "어 왜 신발 안에 편지가 있어요?",
+   "ko": "어, 왜 신발 안에 편지가 있지?",
    "note": "",
    "tags": [],
    "twist": true,
@@ -179,6 +179,7 @@
    "emotion": "surprised",
    "tl_f": "Ủa sao trong giày em có lá thư vậy?",
    "rd_f": "우어 싸오 쫑 야이 엠 꼬 라 트 버이?",
+   "ko_f": "어 왜 신발 안에 편지가 있어요?",
    "emoji": "😲"
   },
   {
@@ -233,7 +234,7 @@
    "speaker": "A",
    "tl": "Anh đọc hông hiểu! Chắc là đừng đi hả em?",
    "rd": "안 덥 홍 히에우! 짝 라 등 디 하 엠?",
-   "ko": "읽어도 모르겠어요! 아마 가지 마요 맞죠?",
+   "ko": "읽어도 모르겠네! '가지 마'라는 거지?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -261,7 +262,8 @@
    ],
    "emotion": "flustered",
    "tl_f": "Em đọc hông hiểu! Chắc là đừng đi hả anh?",
-   "rd_f": "엠 덥 홍 히에우! 짝 라 등 디 하 안?"
+   "rd_f": "엠 덥 홍 히에우! 짝 라 등 디 하 안?",
+   "ko_f": "읽어도 모르겠어요! '가지 마'라는 거죠?"
   }
  ],
  "speakers_f": {

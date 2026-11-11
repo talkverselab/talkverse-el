@@ -33,8 +33,8 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Anh lấy túi hông anh? Em bỏ đồ vô luôn nha.",
-   "rd": "안 러이 뚜이 홍 안? 엠 보 도 보 루온 냐.",
+   "tl": "Dạ anh lấy túi hông anh? Em bỏ đồ vô luôn nha.",
+   "rd": "야 안 러이 뚜이 홍 안? 엠 보 도 보 루온 냐.",
    "ko": "봉투 필요하세요? 물건 담아 드릴게요.",
    "note": "",
    "tags": [],
@@ -62,27 +62,29 @@
     ]
    ],
    "emotion": "cheerful",
-   "tl_f": "Chị lấy túi hông chị? Em bỏ đồ vô luôn nha.",
-   "rd_f": "찌 러이 뚜이 홍 찌? 엠 보 도 보 루온 냐.",
+   "tl_f": "Dạ chị lấy túi hông chị? Em bỏ đồ vô luôn nha.",
+   "rd_f": "야 찌 러이 뚜이 홍 찌? 엠 보 도 보 루온 냐.",
    "emoji": "😄"
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Túi một cái thôi nha em.",
-   "rd": "뚜이 못 까이 토이 냐 엠.",
+   "tl": "Cho anh một cái túi thôi nha em.",
+   "rd": "쪼 안 못 까이 뚜이 토이 냐 엠.",
    "ko": "봉투 하나만 주세요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Túi",
+     "túi",
      "túi",
      "뚜이"
     ]
    ],
-   "emotion": "polite"
+   "emotion": "polite",
+   "tl_f": "Cho chị một cái túi thôi nha em.",
+   "rd_f": "쪼 찌 못 까이 뚜이 토이 냐 엠."
   },
   {
    "num": 3,
@@ -118,8 +120,8 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "À lấy luôn đi em.",
-   "rd": "아 러이 루온 디 엠.",
+   "tl": "À vậy lấy luôn giùm anh nha.",
+   "rd": "아 버이 러이 루온 윰 안 냐.",
    "ko": "아 그럼 그것도 주세요.",
    "note": "",
    "tags": [],
@@ -129,15 +131,23 @@
      "lấy",
      "lấy",
      "러이"
+    ],
+    [
+     "giùm",
+     "giùm",
+     "윰"
     ]
    ],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "tl_f": "À vậy lấy luôn giùm chị nha.",
+   "rd_f": "아 버이 러이 루온 윰 찌 냐.",
+   "emoji": "😅"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Vậy làm thẻ tích điểm luôn nha?",
-   "rd": "버이 람 테 띡 디엠 루온 냐?",
+   "tl": "Dạ vậy làm thẻ tích điểm luôn nha anh?",
+   "rd": "야 버이 람 테 띡 디엠 루온 냐 안?",
    "ko": "그럼 적립카드도 만들어 드릴까요?",
    "note": "",
    "tags": [],
@@ -160,16 +170,14 @@
     ]
    ],
    "emotion": "cheerful",
-   "tl_f": "Vậy làm thẻ tích điểm luôn nha chị?",
-   "rd_f": "버이 람 테 띡 디엠 루온 냐 찌?",
-   "emoji": "😊",
-   "emoji_f": ""
+   "tl_f": "Dạ vậy làm thẻ tích điểm luôn nha chị?",
+   "rd_f": "야 버이 람 테 띡 디엠 루온 냐 찌?"
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Ủa thiệt hả? Anh mua nước thôi mà em!",
-   "rd": "우어 티엣 하? 안 무어 느억 토이 마 엠!",
+   "tl": "Ủa thiệt hả? Anh đi mua nước thôi mà em!",
+   "rd": "우어 티엣 하? 안 디 무어 느억 토이 마 엠!",
    "ko": "어 진짜요? 전 물만 사러 왔는데요!",
    "note": "",
    "tags": [],
@@ -187,28 +195,28 @@
     ]
    ],
    "emotion": "surprised",
-   "tl_f": "Ủa thiệt hả? Chị mua nước thôi mà em!",
-   "rd_f": "우어 티엣 하? 찌 무어 느억 토이 마 엠!"
+   "tl_f": "Ủa thiệt hả? Chị đi mua nước thôi mà em!",
+   "rd_f": "우어 티엣 하? 찌 디 무어 느억 토이 마 엠!"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Nước hết sạch rồi anh ơi. Lấy nước ngọt luôn nha?",
-   "rd": "느억 헷 삭 로이 안 어이. 러이 느억 응옷 루온 냐?",
+   "tl": "Dạ nước hết trơn rồi anh ơi. Lấy nước ngọt nha?",
+   "rd": "야 느억 헷 쩐 로이 안 어이. 러이 느억 응옷 냐?",
    "ko": "물은 다 나갔어요. 탄산음료로 하실래요?",
    "note": "",
    "tags": [],
    "twist": true,
    "lemmas": [
     [
-     "Nước",
+     "nước",
      "nước",
      "느억"
     ],
     [
-     "sạch",
-     "sạch",
-     "삭"
+     "trơn",
+     "trơn",
+     "쩐"
     ],
     [
      "Lấy",
@@ -222,15 +230,15 @@
     ]
    ],
    "emotion": "amused",
-   "tl_f": "Nước hết sạch rồi chị ơi. Lấy nước ngọt luôn nha?",
-   "rd_f": "느억 헷 삭 로이 찌 어이. 러이 느억 응옷 루온 냐?",
+   "tl_f": "Dạ nước hết trơn rồi chị ơi. Lấy nước ngọt nha?",
+   "rd_f": "야 느억 헷 쩐 로이 찌 어이. 러이 느억 응옷 냐?",
    "emoji": "😆"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Vậy nãy giờ anh mua cái gì vậy trời ơi?",
-   "rd": "버이 나이 여 안 무어 까이 이 버이 쩌이 어이?",
+   "tl": "Trời, vậy nãy giờ anh mua cái gì vậy?",
+   "rd": "쩌이, 버이 나이 여 안 무어 까이 이 버이?",
    "ko": "그럼 지금까지 뭘 산 거예요?",
    "note": "",
    "tags": [],
@@ -248,8 +256,9 @@
     ]
    ],
    "emotion": "tsukkomi",
-   "tl_f": "Vậy nãy giờ chị mua cái gì vậy trời ơi?",
-   "rd_f": "버이 나이 여 찌 무어 까이 이 버이 쩌이 어이?"
+   "tl_f": "Trời, vậy nãy giờ chị mua cái gì vậy?",
+   "rd_f": "쩌이, 버이 나이 여 찌 무어 까이 이 버이?",
+   "emoji": "😅"
   }
  ],
  "b_gender": "female",

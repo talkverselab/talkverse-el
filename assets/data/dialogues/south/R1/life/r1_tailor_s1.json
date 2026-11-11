@@ -34,8 +34,8 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Dạ cô ơi, con muốn may áo dài nha.",
-   "rd": "야 꼬 어이, 꼰 무온 마이 아오 야이 냐.",
+   "tl": "Dạ cô ơi, con muốn may một bộ áo dài.",
+   "rd": "야 꼬 어이, 꼰 무온 마이 못 보 아오 야이.",
    "ko": "아줌마, 아오자이 맞추고 싶어요.",
    "note": "",
    "tags": [],
@@ -47,24 +47,59 @@
      "무온"
     ],
     [
+     "bộ",
+     "bộ",
+     "보"
+    ],
+    [
      "áo dài",
      "áo dài",
      "아오 야이"
     ]
    ],
-   "emotion": "polite",
-   "emoji": "😊"
+   "emotion": "polite"
   },
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Đứng yên cô đo nha con. Eo con bao nhiêu vậy?",
-   "rd": "등 옌 꼬 도 냐 꼰. 애오 꼰 바오 니에우 버이?",
-   "ko": "가만히 서, 잴게. 허리가 얼마야?",
+   "tl": "Đứng yên cô đo nha con. Bụng con bao nhiêu vậy?",
+   "rd": "등 옌 꼬 도 냐 꼰. 붕 꼰 바오 니에우 버이?",
+   "ko": "가만히 서, 잴게. 배 둘레가 얼마야?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "Đứng",
+     "đứng",
+     "등"
+    ],
+    [
+     "yên",
+     "yên",
+     "옌"
+    ],
+    [
+     "đo",
+     "đo",
+     "도"
+    ],
+    [
+     "Bụng",
+     "bụng",
+     "붕"
+    ],
+    [
+     "bao nhiêu",
+     "bao nhiêu",
+     "바오 니에우"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Đứng yên cô đo nha con. Eo con bao nhiêu vậy?",
+   "rd_f": "등 옌 꼬 도 냐 꼰. 애오 꼰 바오 니에우 버이?",
+   "ko_f": "가만히 서, 잴게. 허리가 얼마야?",
+   "lemmas_f": [
     [
      "Đứng",
      "đứng",
@@ -86,15 +121,14 @@
      "바오 니에우"
     ]
    ],
-   "emotion": "cheerful",
    "emoji": "😊"
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Dạ con hông biết luôn, chắc nhỏ lắm.",
-   "rd": "야 꼰 홍 비엣 루온, 짝 뇨 람.",
-   "ko": "저도 잘 몰라요, 아마 가늘 거예요.",
+   "tl": "Dạ con hông biết luôn, chắc cũng vừa vừa.",
+   "rd": "야 꼰 홍 비엣 루온, 짝 꿍 브어 브어.",
+   "ko": "전혀 모르겠어요, 아마 보통일 거예요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -110,23 +144,53 @@
      "짝"
     ],
     [
+     "vừa",
+     "vừa",
+     "브어"
+    ],
+    [
+     "vừa",
+     "vừa",
+     "브어"
+    ]
+   ],
+   "emotion": "shy",
+   "tl_f": "Dạ con hông biết luôn, chắc nhỏ lắm.",
+   "rd_f": "야 꼰 홍 비엣 루온, 짝 뇨 람.",
+   "ko_f": "전혀 모르겠어요, 아마 가늘 거예요.",
+   "lemmas_f": [
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "chắc",
+     "chắc",
+     "짝"
+    ],
+    [
      "nhỏ",
      "nhỏ",
      "뇨"
     ]
-   ],
-   "emotion": "shy"
+   ]
   },
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Trời ơi! Cô lấy thêm thước khác nha.",
-   "rd": "쩌이 어이! 꼬 러이 템 트억 칵 냐.",
+   "tl": "Trời ơi! Để cô lấy thêm cây thước khác.",
+   "rd": "쩌이 어이! 데 꼬 러이 템 꺼이 트억 칵.",
    "ko": "세상에! 줄자 하나 더 가져올게.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "Để",
+     "để",
+     "데"
+    ],
     [
      "lấy",
      "lấy",
@@ -136,6 +200,11 @@
      "thêm",
      "thêm",
      "템"
+    ],
+    [
+     "cây",
+     "cây",
+     "꺼이"
     ],
     [
      "thước",
@@ -148,8 +217,7 @@
      "칵"
     ]
    ],
-   "emotion": "surprised",
-   "emoji": "😮"
+   "emotion": "surprised"
   },
   {
    "num": 5,
@@ -227,7 +295,7 @@
    "speaker": "A",
    "tl": "Dạ… mai con lấy được hông cô?",
    "rd": "야… 마이 꼰 러이 득 홍 꼬?",
-   "ko": "네… 내일 찾을 수 있어요?",
+   "ko": "저기… 내일 찾을 수 있어요?",
    "note": "",
    "tags": [],
    "twist": false,

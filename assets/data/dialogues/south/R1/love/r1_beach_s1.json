@@ -27,7 +27,7 @@
   "biết bơi",
   "đua",
   "vọp bẻ",
-  "cả đời"
+  "chịu trách nhiệm"
  ],
  "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_beach_s1_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
@@ -134,8 +134,8 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Vậy đua với em tới cái phao nha.",
-   "rd": "버이 두어 버이 엠 떠이 까이 파오 냐.",
+   "tl": "Vậy đua với em tới cái phao kia nha.",
+   "rd": "버이 두어 버이 엠 떠이 까이 파오 끼어 냐.",
    "ko": "그럼 저 부표까지 시합해요.",
    "note": "",
    "tags": [],
@@ -148,8 +148,8 @@
     ]
    ],
    "emotion": "teasing",
-   "tl_f": "Vậy đua với anh tới cái phao nha.",
-   "rd_f": "버이 두어 버이 안 떠이 까이 파오 냐.",
+   "tl_f": "Vậy đua với anh tới cái phao kia nha.",
+   "rd_f": "버이 두어 버이 안 떠이 까이 파오 끼어 냐.",
    "ko_f": "그럼 저 부표까지 시합하자.",
    "emoji": "😜"
   },
@@ -170,15 +170,15 @@
     ]
    ],
    "emotion": "excited",
-   "tl_f": "Được luôn anh! Thua thì tính sao?",
-   "rd_f": "득 루온 안! 투어 티 띤 싸오?"
+   "tl_f": "Được luôn anh! Thua thì tính sao anh?",
+   "rd_f": "득 루온 안! 투어 티 띤 싸오 안?"
   },
   {
    "num": 5,
    "speaker": "B",
    "tl": "Thua thì mời em ăn hải sản nha.",
    "rd": "투어 티 머이 엠 안 하이 산 냐.",
-   "ko": "지면 해산물 사요.",
+   "ko": "지면 저 해산물 사 줘요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -202,6 +202,7 @@
    "emotion": "amused",
    "tl_f": "Thua thì mời anh ăn hải sản nha.",
    "rd_f": "투어 티 머이 안 안 하이 산 냐.",
+   "ko_f": "지면 나 해산물 사 줘.",
    "emoji": "😂"
   },
   {
@@ -209,7 +210,7 @@
    "speaker": "A",
    "tl": "Khoan! Chân anh bị vọp bẻ, tại mê nhìn em đó!",
    "rd": "코안! 쩐 안 비 벅 배, 따이 메 년 엠 도!",
-   "ko": "잠깐! 다리에 쥐 났어요, 그쪽 보느라요!",
+   "ko": "잠깐! 다리에 쥐 났어, 너 보느라!",
    "note": "",
    "tags": [],
    "twist": true,
@@ -285,59 +286,42 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Em cứu anh rồi, anh nợ em cả đời nha!",
-   "rd": "엠 끄우 안 로이, 안 너 엠 까 더이 냐!",
-   "ko": "구해 줬으니, 평생 빚졌어요!",
+   "tl": "Em cứu mạng anh rồi, giờ em phải chịu trách nhiệm nha!",
+   "rd": "엠 끄우 망 안 로이, 여 엠 파이 찌우 짝 니엠 냐!",
+   "ko": "목숨 구해 줬으니, 이제 책임져요!",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "cứu",
-     "cứu",
-     "끄우"
+     "cứu mạng",
+     "cứu mạng",
+     "끄우 망"
     ],
     [
-     "nợ",
-     "nợ",
-     "너"
+     "giờ",
+     "giờ",
+     "여"
     ],
     [
-     "cả",
-     "cả",
-     "까"
+     "phải",
+     "phải",
+     "파이"
     ],
     [
-     "đời",
-     "đời",
-     "더이"
+     "chịu",
+     "chịu",
+     "찌우"
+    ],
+    [
+     "trách nhiệm",
+     "trách nhiệm",
+     "짝 니엠"
     ]
    ],
    "emotion": "gentle",
-   "tl_f": "Anh cứu em rồi, em nợ anh cả đời nha!",
-   "rd_f": "안 끄우 엠 로이, 엠 너 안 까 더이 냐!",
-   "lemmas_f": [
-    [
-     "cứu",
-     "cứu",
-     "끄우"
-    ],
-    [
-     "nợ",
-     "nợ",
-     "너"
-    ],
-    [
-     "anh cả",
-     "anh cả",
-     "안 까"
-    ],
-    [
-     "đời",
-     "đời",
-     "더이"
-    ]
-   ],
+   "tl_f": "Anh cứu mạng em rồi, giờ anh phải chịu trách nhiệm nha!",
+   "rd_f": "안 끄우 망 엠 로이, 여 안 파이 찌우 짝 니엠 냐!",
    "emoji": "😌"
   }
  ],

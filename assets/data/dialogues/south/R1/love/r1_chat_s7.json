@@ -99,8 +99,8 @@
     ]
    ],
    "emotion": "worried",
-   "tl_f": "Dạ mới dậy nè anh. Còn buồn ngủ ghê. Sao vậy?",
-   "rd_f": "야 머이 여이 네 안. 꼰 부온 응우 게. 싸오 버이?",
+   "tl_f": "Dạ mới dậy nè anh. Còn buồn ngủ ghê. Sao vậy anh?",
+   "rd_f": "야 머이 여이 네 안. 꼰 부온 응우 게. 싸오 버이 안?",
    "lemmas_f": [
     [
      "mới",
@@ -128,7 +128,8 @@
      "응우"
     ]
    ],
-   "emoji": "😟"
+   "emoji": "😟",
+   "emoji_f": ""
   },
   {
    "num": 3,
@@ -169,8 +170,8 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Ủa em đứng trước khách sạn hả?",
-   "rd": "우어 엠 등 쯔억 칵 산 하?",
+   "tl": "Ủa em đang đứng trước khách sạn hả?",
+   "rd": "우어 엠 당 등 쯔억 칵 산 하?",
    "ko": "어 호텔 앞에 서 있어요?",
    "note": "",
    "tags": [],
@@ -193,8 +194,8 @@
     ]
    ],
    "emotion": "surprised",
-   "tl_f": "Ủa anh đứng trước khách sạn hả?",
-   "rd_f": "우어 안 등 쯔억 칵 산 하?",
+   "tl_f": "Ủa anh đang đứng trước khách sạn hả?",
+   "rd_f": "우어 안 당 등 쯔억 칵 산 하?",
    "emoji": "😮"
   },
   {
@@ -216,7 +217,7 @@
    "emotion": "gentle",
    "tl_f": "Ừ anh mua bánh mì cho em nè.",
    "rd_f": "으 안 무어 반 미 쪼 엠 네.",
-   "ko_f": "응 반미 사 왔어요.",
+   "ko_f": "응, 반미 사 왔어.",
    "emoji": "🥰"
   },
   {
@@ -257,8 +258,8 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Em thấy rồi nè. Anh kéo màn mà.",
-   "rd": "엠 터이 로이 네. 안 깨오 만 마.",
+   "tl": "Em thấy rồi nè. Anh kéo màn ra rồi mà.",
+   "rd": "엠 터이 로이 네. 안 깨오 만 라 로이 마.",
    "ko": "봤어요. 커튼 열었잖아요.",
    "note": "",
    "tags": [],
@@ -281,8 +282,8 @@
     ]
    ],
    "emotion": "amused",
-   "tl_f": "Anh thấy rồi nè. Em kéo màn mà.",
-   "rd_f": "안 터이 로이 네. 엠 깨오 만 마.",
+   "tl_f": "Anh thấy rồi nè. Em kéo màn ra rồi mà.",
+   "rd_f": "안 터이 로이 네. 엠 깨오 만 라 로이 마.",
    "emoji": "😆"
   },
   {

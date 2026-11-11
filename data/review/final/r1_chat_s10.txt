@@ -3,7 +3,7 @@ twist 4
 1 A surprised | Em ơi, sao em đổi ava vậy? | 왜 프로필 사진 바꿨어요?
 2 B cheerful | Em đổi hồi sáng nè. Anh thấy sao? | 아침에 바꿨어요. 어때요?
 3 A surprised | Ủa, tay trong hình là của ai vậy? | 어, 사진 속 손은 누구 거예요?
-4 B teasing | Tay của anh đó. Anh hông nhận ra hả? | 그쪽 손이에요. 못 알아봤어요?
+4 B teasing | Tay của anh đó. Anh hông nhận ra hả? | 오빠 손이에요. 못 알아봤어요?
 5 A surprised | Trời! Hình đi chợ hôm qua hả em? | 세상에! 어제 시장 갔을 때 사진이에요?
 6 B amused | Dạ. Bạn em hỏi anh là ai quá trời. | 네. 친구들이 누구냐고 엄청 물어요.
 7 A flustered | Rồi em trả lời sao vậy? | 그래서 뭐라고 했어요?

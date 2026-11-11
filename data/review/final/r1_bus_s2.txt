@@ -1,19 +1,19 @@
 twist 8
 [m]
-1 A polite | Dạ bà ngồi đi nha, con đứng được. | 앉으세요, 저 서도 돼요.
+1 A polite | Dạ bà ngồi đi bà, con đứng được mà. | 앉으세요, 저 서도 돼요.
 2 B cheerful | Ủa bà khỏe như trâu nè con! | 어, 나 황소처럼 튼튼해!
-3 A gentle | Dạ tại con thấy bà mệt vậy. | 피곤해 보이셔서요.
+3 A gentle | Dạ tại con thấy bà hơi mệt. | 피곤해 보이셔서요.
 4 B excited | Bà bảy mươi lăm mà còn nhảy được! Coi nè! | 일흔다섯인데 뛸 수도 있어! 봐!
-5 A worried | Dạ bà đừng nhảy trên xe nha, té đó! | 버스에서 뛰지 마세요, 넘어져요!
+5 A worried | Dạ bà đừng nhảy trên xe nha bà, té đó! | 버스에서 뛰지 마세요, 넘어져요!
 6 B gentle | Con ngồi đi nha, mặt con xanh quá. | 네가 앉아, 얼굴이 창백하다.
-7 A surprised | Ủa sao bà cho con kẹo vậy? | 어, 왜 사탕을 주세요?
+7 A surprised | Dạ con cảm ơn bà, kẹo gì vậy bà? | 감사합니다, 할머니. 무슨 사탕이에요?
 8 B shout | Ăn lẹ rồi xuống nha, lố trạm rồi con! | 얼른 먹고 내려, 정류장 지나쳤어!
 [f]
-1 A polite | Dạ bà ngồi đi nha, con đứng được. | 앉으세요, 저 서도 돼요.
+1 A polite | Dạ bà ngồi đi bà, con đứng được mà. | 앉으세요, 저 서도 돼요.
 2 B cheerful | Ủa bà khỏe như trâu nè con! | 어, 나 황소처럼 튼튼해!
-3 A gentle | Dạ tại con thấy bà mệt vậy. | 피곤해 보이셔서요.
+3 A gentle | Dạ tại con thấy bà hơi mệt. | 피곤해 보이셔서요.
 4 B excited | Bà bảy mươi lăm mà còn nhảy được! Coi nè! | 일흔다섯인데 뛸 수도 있어! 봐!
-5 A worried | Dạ bà đừng nhảy trên xe nha, té đó! | 버스에서 뛰지 마세요, 넘어져요!
+5 A worried | Dạ bà đừng nhảy trên xe nha bà, té đó! | 버스에서 뛰지 마세요, 넘어져요!
 6 B gentle | Con ngồi đi nha, mặt con xanh quá. | 네가 앉아, 얼굴이 창백하다.
-7 A surprised | Ủa sao bà cho con kẹo vậy? | 어, 왜 사탕을 주세요?
+7 A surprised | Dạ con cảm ơn bà, kẹo gì vậy bà? | 감사합니다, 할머니. 무슨 사탕이에요?
 8 B shout | Ăn lẹ rồi xuống nha, lố trạm rồi con! | 얼른 먹고 내려, 정류장 지나쳤어!

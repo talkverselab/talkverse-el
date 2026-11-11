@@ -173,9 +173,9 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Áo đỏ nhiều ghê. Em vẫy tay mạnh lên đi nha.",
-   "rd": "아오 도 니에우 게. 엠 버이 따이 만 렌 디 냐.",
-   "ko": "빨간 옷 많아요. 손 세게 흔들어 봐요.",
+   "tl": "Áo đỏ nhiều ghê. Em giơ tay cao lên coi.",
+   "rd": "아오 도 니에우 게. 엠 여 따이 까오 렌 꼬이.",
+   "ko": "빨간 옷 많아요. 손 높이 들어 봐요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -196,40 +196,29 @@
      "니에우"
     ],
     [
-     "vẫy",
-     "vẫy",
-     "버이"
-    ],
-    [
-     "mạnh",
-     "mạnh",
-     "만"
+     "giơ",
+     "giơ",
+     "여"
     ]
    ],
    "emotion": "amused",
-   "tl_f": "Áo đỏ nhiều ghê. Anh vẫy tay mạnh lên đi nha.",
-   "rd_f": "아오 도 니에우 게. 안 버이 따이 만 렌 디 냐.",
-   "emoji": "😂"
+   "tl_f": "Áo đỏ nhiều ghê. Anh giơ tay cao lên coi.",
+   "rd_f": "아오 도 니에우 게. 안 여 따이 까오 렌 꼬이."
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Em vẫy mạnh rồi nè. Anh thấy chưa vậy?",
-   "rd": "엠 버이 만 로이 네. 안 터이 쯔어 버이?",
-   "ko": "세게 흔들었어요. 보여요?",
+   "tl": "Em giơ tay rồi nè. Anh thấy chưa vậy?",
+   "rd": "엠 여 따이 로이 네. 안 터이 쯔어 버이?",
+   "ko": "들었어요. 보여요?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "vẫy",
-     "vẫy",
-     "버이"
-    ],
-    [
-     "mạnh",
-     "mạnh",
-     "만"
+     "giơ",
+     "giơ",
+     "여"
     ],
     [
      "thấy",
@@ -243,9 +232,9 @@
     ]
    ],
    "emotion": "excited",
-   "tl_f": "Anh vẫy mạnh rồi nè. Em thấy chưa vậy?",
-   "rd_f": "안 버이 만 로이 네. 엠 터이 쯔어 버이?",
-   "ko_f": "세게 흔들었어. 보여?",
+   "tl_f": "Anh giơ tay rồi nè. Em thấy chưa vậy?",
+   "rd_f": "안 여 따이 로이 네. 엠 터이 쯔어 버이?",
+   "ko_f": "들었어. 보여?",
    "emoji": "😆"
   },
   {
@@ -253,7 +242,7 @@
    "speaker": "A",
    "tl": "Ủa… có chị kia vẫy tay với anh nè.",
    "rd": "우어… 꼬 찌 끼어 버이 따이 버이 안 네.",
-   "ko": "어… 저 여자가 나한테 손을 흔들어 주네요.",
+   "ko": "어… 저 언니가 나한테 손 흔들어 주네요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -267,7 +256,7 @@
    "emotion": "surprised",
    "tl_f": "Ủa… sao có chị kia vẫy tay với em vậy?",
    "rd_f": "우어… 싸오 꼬 찌 끼어 버이 따이 버이 엠 버이?",
-   "ko_f": "어… 왜 저 여자가 나한테 손을 흔들어 줘요?",
+   "ko_f": "어… 왜 저 언니가 나한테 손을 흔들어요?",
    "emoji": "😲"
   },
   {

@@ -35,7 +35,7 @@
    "speaker": "A",
    "tl": "Em ơi anh tới rồi mà cửa khóa nè.",
    "rd": "엠 어이 안 떠이 로이 마 끄어 코아 네.",
-   "ko": "집에 왔는데 문이 잠겼어요.",
+   "ko": "도착했는데 문이 잠겼어요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -80,15 +80,15 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Bấm hông được. Chó sủa quá trời vậy.",
-   "rd": "밤 홍 득. 쪼 쑤어 꽈 쩌이 버이.",
-   "ko": "안 열려요. 개가 엄청 짖어요.",
+   "tl": "Em ơi, anh bấm hông được. Chó sủa quá trời luôn.",
+   "rd": "엠 어이, 안 밤 홍 득. 쪼 쑤어 꽈 쩌이 루온.",
+   "ko": "저기요, 눌러도 안 돼요. 개가 엄청 짖어요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Bấm",
+     "bấm",
      "bấm",
      "밤"
     ],
@@ -104,7 +104,8 @@
     ]
    ],
    "emotion": "flustered",
-   "emoji": "😅"
+   "tl_f": "Em ơi, chị bấm hông được. Chó sủa quá trời luôn.",
+   "rd_f": "엠 어이, 찌 밤 홍 득. 쪼 쑤어 꽈 쩌이 루온."
   },
   {
    "num": 4,
@@ -144,7 +145,7 @@
    "speaker": "A",
    "tl": "Có chú nào đi ra nhìn anh kìa.",
    "rd": "꼬 쭈 나오 디 라 년 안 끼어.",
-   "ko": "아저씨가 나와서 저를 봐요.",
+   "ko": "웬 아저씨가 나와서 저를 봐요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -167,8 +168,8 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Anh đứng số mấy vậy? Nhà em số mười bảy.",
-   "rd": "안 등 쏘 머이 버이? 냐 엠 쏘 므어이 바이.",
+   "tl": "Dạ anh đứng nhà số mấy? Nhà em số mười bảy.",
+   "rd": "야 안 등 냐 쏘 머이? 냐 엠 쏘 므어이 바이.",
    "ko": "몇 번지에 계세요? 저희는 17번지예요.",
    "note": "",
    "tags": [],
@@ -178,6 +179,11 @@
      "đứng",
      "đứng",
      "등"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
     ],
     [
      "số",
@@ -196,8 +202,8 @@
     ]
    ],
    "emotion": "polite",
-   "tl_f": "Chị đứng số mấy vậy? Nhà em số mười bảy.",
-   "rd_f": "찌 등 쏘 머이 버이? 냐 엠 쏘 므어이 바이."
+   "tl_f": "Dạ chị đứng nhà số mấy? Nhà em số mười bảy.",
+   "rd_f": "야 찌 등 냐 쏘 머이? 냐 엠 쏘 므어이 바이."
   },
   {
    "num": 7,

@@ -1,19 +1,21 @@
 twist 6
+read trách=짝 nhiệm=니엠
+expr biết bơi | đua | vọp bẻ | chịu trách nhiệm
 [m]
 1 B excited | Anh biết bơi hông? Xuống đây với em đi! | 수영할 줄 아세요? 여기로 내려와요!
 2 A cheerful | Biết chứ! Hồi nhỏ anh bơi giỏi lắm đó. | 알죠! 어릴 때 잘했어요.
-3 B teasing | Vậy đua với em tới cái phao nha. | 그럼 저 부표까지 시합해요.
+3 B teasing | Vậy đua với em tới cái phao kia nha. | 그럼 저 부표까지 시합해요.
 4 A excited | Được luôn! Thua thì tính sao em? | 좋아요! 지면 어떻게 해요?
-5 B amused | Thua thì mời em ăn hải sản nha. | 지면 해산물 사요.
-6 A flustered | Khoan! Chân anh bị vọp bẻ, tại mê nhìn em đó! | 잠깐! 다리에 쥐 났어요, 그쪽 보느라요!
+5 B amused | Thua thì mời em ăn hải sản nha. | 지면 저 해산물 사 줘요.
+6 A flustered | Khoan! Chân anh bị vọp bẻ, tại mê nhìn em đó! | 잠깐! 다리에 쥐 났어, 너 보느라!
 7 B worried | Trời ơi! Nắm tay em nè, em kéo anh vô. | 세상에! 손 잡아요, 끌어 줄게요.
-8 A gentle | Em cứu anh rồi, anh nợ em cả đời nha! | 구해 줬으니, 평생 빚졌어요!
+8 A gentle | Em cứu mạng anh rồi, giờ em phải chịu trách nhiệm nha! | 목숨 구해 줬으니, 이제 책임져요!
 [f]
 1 B excited | Em biết bơi hông? Xuống đây với anh đi! | 수영할 줄 알아? 여기로 내려와!
 2 A cheerful | Dạ biết chứ! Hồi nhỏ em bơi giỏi lắm đó. | 알죠! 어릴 때 잘했어요.
-3 B teasing | Vậy đua với anh tới cái phao nha. | 그럼 저 부표까지 시합하자.
-4 A excited | Được luôn anh! Thua thì tính sao? | 좋아요! 지면 어떻게 해요?
-5 B amused | Thua thì mời anh ăn hải sản nha. | 지면 해산물 사요.
+3 B teasing | Vậy đua với anh tới cái phao kia nha. | 그럼 저 부표까지 시합하자.
+4 A excited | Được luôn anh! Thua thì tính sao anh? | 좋아요! 지면 어떻게 해요?
+5 B amused | Thua thì mời anh ăn hải sản nha. | 지면 나 해산물 사 줘.
 6 A flustered | Khoan anh! Chân em bị vọp bẻ, tại mê nhìn anh đó! | 잠깐요! 다리에 쥐 났어요, 오빠 보느라요!
 7 B worried | Trời ơi! Nắm tay anh nè, anh kéo em vô. | 세상에! 손 잡아, 끌어 줄게.
-8 A gentle | Anh cứu em rồi, em nợ anh cả đời nha! | 구해 줬으니, 평생 빚졌어요!
+8 A gentle | Anh cứu mạng em rồi, giờ anh phải chịu trách nhiệm nha! | 목숨 구해 줬으니, 이제 책임져요!

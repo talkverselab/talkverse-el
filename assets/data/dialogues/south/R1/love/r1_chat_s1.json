@@ -36,9 +36,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Ủa, anh gửi lộn rồi! Hông phải cho em nha!",
-   "rd": "우어, 안 그이 롱 로이! 홍 파이 쪼 엠 냐!",
-   "ko": "어, 잘못 보냈어! 너한테 보낸 거 아니야!",
+   "tl": "Ủa, anh gửi lộn rồi! Hông phải hình đó đâu em!",
+   "rd": "우어, 안 그이 롱 로이! 홍 파이 힌 도 더우 엠!",
+   "ko": "어, 잘못 보냈어요! 그 사진 아니에요!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -57,42 +57,28 @@
      "phải",
      "phải",
      "파이"
+    ],
+    [
+     "hình",
+     "hình",
+     "힌"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
     ]
    ],
    "emotion": "flustered",
-   "tl_f": "Ủa, em gửi lộn rồi anh ơi! Hông phải gửi anh nha!",
-   "rd_f": "우어, 엠 그이 롱 로이 안 어이! 홍 파이 그이 안 냐!",
-   "ko_f": "어, 잘못 보냈어요! 오빠한테 보낸 거 아니에요!",
-   "lemmas_f": [
-    [
-     "gửi",
-     "gửi",
-     "그이"
-    ],
-    [
-     "lộn",
-     "lộn",
-     "롱"
-    ],
-    [
-     "phải",
-     "phải",
-     "파이"
-    ],
-    [
-     "gửi",
-     "gửi",
-     "그이"
-    ]
-   ],
-   "emoji": "😅"
+   "tl_f": "Ủa, em gửi lộn rồi anh ơi! Hông phải hình đó đâu!",
+   "rd_f": "우어, 엠 그이 롱 로이 안 어이! 홍 파이 힌 도 더우!"
   },
   {
    "num": 2,
    "speaker": "B",
    "tl": "Hình gì vậy anh? Anh mặc đồ ngủ hả?",
    "rd": "힌 이 버이 안? 안 막 도 응우 하?",
-   "ko": "무슨 사진이야? 잠옷 입은 거야?",
+   "ko": "무슨 사진이에요? 잠옷 입은 거예요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -126,6 +112,7 @@
    "emotion": "surprised",
    "tl_f": "Hình gì vậy em? Em mặc đồ ngủ hả?",
    "rd_f": "힌 이 버이 엠? 엠 막 도 응우 하?",
+   "ko_f": "무슨 사진이야? 잠옷 입은 거야?",
    "emoji": "😲"
   },
   {
@@ -133,7 +120,7 @@
    "speaker": "A",
    "tl": "Xóa đi em ơi! Mắc cỡ quá trời luôn!",
    "rd": "쏘아 디 엠 어이! 막 꺼 꽈 쩌이 루온!",
-   "ko": "지워 줘! 너무 창피해!",
+   "ko": "지워 줘요! 너무 창피해요!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -159,7 +146,7 @@
    "speaker": "B",
    "tl": "Hổng xóa đâu. Em lưu làm hình nền rồi nè.",
    "rd": "홍 쏘아 더우. 엠 르우 람 힌 넨 로이 네.",
-   "ko": "안 지울래. 배경화면으로 저장했어.",
+   "ko": "안 지울래요. 배경화면으로 저장했어요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -203,6 +190,7 @@
    "emotion": "teasing",
    "tl_f": "Hổng xóa đâu. Anh lưu làm hình nền rồi nè.",
    "rd_f": "홍 쏘아 더우. 안 르우 람 힌 넨 로이 네.",
+   "ko_f": "안 지울래. 배경화면으로 저장했어.",
    "emoji": "😏"
   },
   {
@@ -210,7 +198,7 @@
    "speaker": "A",
    "tl": "Lưu chi vậy trời? Hình xấu lắm mà!",
    "rd": "르우 찌 버이 쩌이? 힌 써우 람 마!",
-   "ko": "왜 저장해? 사진 엄청 못 나왔는데!",
+   "ko": "왜 저장해요? 사진 엄청 못 나왔는데!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -232,6 +220,8 @@
     ]
    ],
    "emotion": "annoyed",
+   "tl_f": "Lưu chi vậy anh? Hình xấu lắm mà!",
+   "rd_f": "르우 찌 버이 안? 힌 써우 람 마!",
    "ko_f": "왜 저장해요? 사진 엄청 못 나왔는데요!",
    "emoji": "😤"
   },
@@ -240,7 +230,7 @@
    "speaker": "B",
    "tl": "Tại em muốn ngắm anh mỗi ngày mà.",
    "rd": "따이 엠 무온 응암 안 모이 응아이 마.",
-   "ko": "매일 보고 싶어서.",
+   "ko": "매일 보고 싶어서 그런 건데요.",
    "note": "",
    "tags": [],
    "twist": true,
@@ -282,7 +272,7 @@
    "speaker": "A",
    "tl": "Hả? Em nói thiệt hay giỡn vậy?",
    "rd": "하? 엠 노이 티엣 하이 연 버이?",
-   "ko": "어? 진심이야 농담이야?",
+   "ko": "네? 진심이에요, 농담이에요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -306,7 +296,6 @@
    "emotion": "surprised",
    "tl_f": "Hả? Anh nói thiệt hay giỡn vậy?",
    "rd_f": "하? 안 노이 티엣 하이 연 버이?",
-   "ko_f": "네? 진심이에요, 농담이에요?",
    "emoji": "😮"
   },
   {

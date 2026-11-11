@@ -1,19 +1,19 @@
 twist 6
 [m]
-1 A polite | Dạ cô ơi, con muốn may áo dài nha. | 아줌마, 아오자이 맞추고 싶어요.
-2 B cheerful | Đứng yên cô đo nha con. Eo con bao nhiêu vậy? | 가만히 서, 잴게. 허리가 얼마야?
-3 A shy | Dạ con hông biết luôn, chắc nhỏ lắm. | 저도 잘 몰라요, 아마 가늘 거예요.
-4 B surprised | Trời ơi! Cô lấy thêm thước khác nha. | 세상에! 줄자 하나 더 가져올게.
+1 A polite | Dạ cô ơi, con muốn may một bộ áo dài. | 아줌마, 아오자이 맞추고 싶어요.
+2 B cheerful | Đứng yên cô đo nha con. Bụng con bao nhiêu vậy? | 가만히 서, 잴게. 배 둘레가 얼마야?
+3 A shy | Dạ con hông biết luôn, chắc cũng vừa vừa. | 전혀 모르겠어요, 아마 보통일 거예요.
+4 B surprised | Trời ơi! Để cô lấy thêm cây thước khác. | 세상에! 줄자 하나 더 가져올게.
 5 A surprised | Ủa sao cô kêu thêm người vậy cô? | 어, 왜 사람을 더 불러요?
 6 B amused | Tại vải hông đủ, cô kêu người ta giao thêm luôn. | 천이 모자라서 더 갖다 달라고 했어.
-7 A worried | Dạ… mai con lấy được hông cô? | 네… 내일 찾을 수 있어요?
+7 A worried | Dạ… mai con lấy được hông cô? | 저기… 내일 찾을 수 있어요?
 8 B teasing | Được! Mà con nhịn ăn tới mai nha. | 되지! 근데 내일까지 굶어.
 [f]
-1 A polite | Dạ cô ơi, con muốn may áo dài nha. | 아줌마, 아오자이 맞추고 싶어요.
+1 A polite | Dạ cô ơi, con muốn may một bộ áo dài. | 아줌마, 아오자이 맞추고 싶어요.
 2 B cheerful | Đứng yên cô đo nha con. Eo con bao nhiêu vậy? | 가만히 서, 잴게. 허리가 얼마야?
-3 A shy | Dạ con hông biết luôn, chắc nhỏ lắm. | 저도 잘 몰라요, 아마 가늘 거예요.
-4 B surprised | Trời ơi! Cô lấy thêm thước khác nha. | 세상에! 줄자 하나 더 가져올게.
+3 A shy | Dạ con hông biết luôn, chắc nhỏ lắm. | 전혀 모르겠어요, 아마 가늘 거예요.
+4 B surprised | Trời ơi! Để cô lấy thêm cây thước khác. | 세상에! 줄자 하나 더 가져올게.
 5 A surprised | Ủa sao cô kêu thêm người vậy cô? | 어, 왜 사람을 더 불러요?
 6 B amused | Tại vải hông đủ, cô kêu người ta giao thêm luôn. | 천이 모자라서 더 갖다 달라고 했어.
-7 A worried | Dạ… mai con lấy được hông cô? | 네… 내일 찾을 수 있어요?
+7 A worried | Dạ… mai con lấy được hông cô? | 저기… 내일 찾을 수 있어요?
 8 B teasing | Được! Mà con nhịn ăn tới mai nha. | 되지! 근데 내일까지 굶어.

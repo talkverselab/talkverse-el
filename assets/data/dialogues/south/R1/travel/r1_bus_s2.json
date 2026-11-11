@@ -33,8 +33,8 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Dạ bà ngồi đi nha, con đứng được.",
-   "rd": "야 바 응오이 디 냐, 꼰 등 득.",
+   "tl": "Dạ bà ngồi đi bà, con đứng được mà.",
+   "rd": "야 바 응오이 디 바, 꼰 등 득 마.",
    "ko": "앉으세요, 저 서도 돼요.",
    "note": "",
    "tags": [],
@@ -51,7 +51,8 @@
      "등"
     ]
    ],
-   "emotion": "polite"
+   "emotion": "polite",
+   "emoji": "🙏"
   },
   {
    "num": 2,
@@ -84,8 +85,8 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Dạ tại con thấy bà mệt vậy.",
-   "rd": "야 따이 꼰 터이 바 멧 버이.",
+   "tl": "Dạ tại con thấy bà hơi mệt.",
+   "rd": "야 따이 꼰 터이 바 허이 멧.",
    "ko": "피곤해 보이셔서요.",
    "note": "",
    "tags": [],
@@ -102,13 +103,17 @@
      "터이"
     ],
     [
+     "hơi",
+     "hơi",
+     "허이"
+    ],
+    [
      "mệt",
      "mệt",
      "멧"
     ]
    ],
-   "emotion": "gentle",
-   "emoji": "🥰"
+   "emotion": "gentle"
   },
   {
    "num": 4,
@@ -142,8 +147,8 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Dạ bà đừng nhảy trên xe nha, té đó!",
-   "rd": "야 바 등 냐이 쩬 쎄 냐, 떼 도!",
+   "tl": "Dạ bà đừng nhảy trên xe nha bà, té đó!",
+   "rd": "야 바 등 냐이 쩬 쎄 냐 바, 떼 도!",
    "ko": "버스에서 뛰지 마세요, 넘어져요!",
    "note": "",
    "tags": [],
@@ -199,21 +204,30 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Ủa sao bà cho con kẹo vậy?",
-   "rd": "우어 싸오 바 쪼 꼰 깨오 버이?",
-   "ko": "어, 왜 사탕을 주세요?",
+   "tl": "Dạ con cảm ơn bà, kẹo gì vậy bà?",
+   "rd": "야 꼰 깜 언 바, 깨오 이 버이 바?",
+   "ko": "감사합니다, 할머니. 무슨 사탕이에요?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
+     "cảm ơn",
+     "cảm ơn",
+     "깜 언"
+    ],
+    [
      "kẹo",
      "kẹo",
      "깨오"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
     ]
    ],
-   "emotion": "surprised",
-   "emoji": "😮"
+   "emotion": "surprised"
   },
   {
    "num": 8,

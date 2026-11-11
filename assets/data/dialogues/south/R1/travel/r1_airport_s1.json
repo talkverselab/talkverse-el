@@ -33,21 +33,25 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Dạ cô ơi, cái vali đen này của con nha.",
-   "rd": "야 꼬 어이, 까이 발리 댄 나이 꾸어 꼰 냐.",
-   "ko": "아주머니, 이 검은 캐리어 제 거예요.",
+   "tl": "Dạ cô ơi, hình như cái vali đen này của con.",
+   "rd": "야 꼬 어이, 힌 느 까이 발리 댄 나이 꾸어 꼰.",
+   "ko": "아주머니, 이 검은 캐리어 제 것 같은데요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "hình như",
+     "hình như",
+     "힌 느"
+    ],
     [
      "đen",
      "đen",
      "댄"
     ]
    ],
-   "emotion": "polite",
-   "emoji": "🙏"
+   "emotion": "polite"
   },
   {
    "num": 2,
@@ -70,15 +74,20 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Đen với dây đỏ giống y chang nè cô.",
-   "rd": "댄 버이 여이 도 용 이 짱 네 꼬.",
+   "tl": "Dạ màu đen với dây đỏ giống y chang nhau cô.",
+   "rd": "야 마우 댄 버이 여이 도 용 이 짱 냐우 꼬.",
    "ko": "검은색에 빨간 끈까지 완전 똑같아요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Đen",
+     "màu",
+     "màu",
+     "마우"
+    ],
+    [
+     "đen",
      "đen",
      "댄"
     ],
@@ -137,9 +146,9 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Trời ơi cô, mắm chảy ra hết, ai cũng nhìn nè!",
-   "rd": "쩌이 어이 꼬, 맘 짜이 라 헷, 아이 꿍 년 네!",
-   "ko": "세상에 아주머니, 젓갈이 다 샜어요, 다들 쳐다봐요!",
+   "tl": "Trời ơi cô, mắm chảy ra hết trơn rồi!",
+   "rd": "쩌이 어이 꼬, 맘 짜이 라 헷 쩐 로이!",
+   "ko": "세상에 아주머니, 젓갈이 다 샜어요!",
    "note": "",
    "tags": [],
    "twist": true,
@@ -155,19 +164,18 @@
      "짜이"
     ],
     [
-     "nhìn",
-     "nhìn",
-     "년"
+     "trơn",
+     "trơn",
+     "쩐"
     ]
    ],
-   "emotion": "shout",
-   "emoji": "😱"
+   "emotion": "shout"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Đúng của cô rồi! Cô mua cho con gái.",
-   "rd": "둥 꾸어 꼬 로이! 꼬 무어 쪼 꼰 가이.",
+   "tl": "Đúng của cô rồi! Cô mua cho con gái cô.",
+   "rd": "둥 꾸어 꼬 로이! 꼬 무어 쪼 꼰 가이 꼬.",
    "ko": "맞아 내 거네! 딸 주려고 산 거야.",
    "note": "",
    "tags": [],
@@ -191,7 +199,7 @@
    "speaker": "A",
    "tl": "Dạ vậy vali của con đâu rồi cô?",
    "rd": "야 버이 발리 꾸어 꼰 더우 로이 꼬?",
-   "ko": "그럼 제 캐리어는 어디 있어요?",
+   "ko": "그럼 제 캐리어는 어디 간 거예요?",
    "note": "",
    "tags": [],
    "twist": false,

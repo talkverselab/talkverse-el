@@ -33,17 +33,17 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Ủa vali anh nặng quá năm ký rồi nè.",
-   "rd": "우어 발리 안 낭 꽈 남 끼 로이 네.",
+   "tl": "Ủa vali anh lố năm ký rồi nè anh.",
+   "rd": "우어 발리 안 로 남 끼 로이 네 안.",
    "ko": "어, 캐리어가 5킬로 초과예요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "nặng",
-     "nặng",
-     "낭"
+     "lố",
+     "lố",
+     "로"
     ],
     [
      "ký",
@@ -52,16 +52,15 @@
     ]
    ],
    "emotion": "surprised",
-   "tl_f": "Ủa vali chị nặng quá năm ký rồi nè.",
-   "rd_f": "우어 발리 찌 낭 꽈 남 끼 로이 네.",
-   "emoji": "😲"
+   "tl_f": "Ủa vali chị lố năm ký rồi nè chị.",
+   "rd_f": "우어 발리 찌 로 남 끼 로이 네 찌."
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Trời ơi toàn đồ ăn bà cho hết vậy.",
-   "rd": "쩌이 어이 또안 도 안 바 쪼 헷 버이.",
-   "ko": "세상에, 다 할머니가 주신 음식뿐인데요.",
+   "tl": "Trời ơi toàn đồ ăn bà ngoại cho luôn á.",
+   "rd": "쩌이 어이 또안 도 안 바 응오아이 쪼 루온 아.",
+   "ko": "세상에, 다 외할머니가 주신 음식이에요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -75,6 +74,16 @@
      "đồ ăn",
      "đồ ăn",
      "도 안"
+    ],
+    [
+     "ngoại",
+     "ngoại",
+     "응오아이"
+    ],
+    [
+     "á",
+     "á",
+     "아"
     ]
    ],
    "emotion": "flustered",
@@ -185,13 +194,18 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Năm cái áo hai cái quần ba cái áo khoác luôn nè!",
-   "rd": "남 까이 아오 하이 까이 꾸언 바 까이 아오 코악 루온 네!",
+   "tl": "Anh mặc năm cái áo, hai quần, ba áo khoác luôn!",
+   "rd": "안 막 남 까이 아오, 하이 꾸언, 바 아오 코악 루온!",
    "ko": "윗옷 다섯, 바지 둘, 외투 셋이요!",
    "note": "",
    "tags": [],
    "twist": true,
    "lemmas": [
+    [
+     "mặc",
+     "mặc",
+     "막"
+    ],
     [
      "áo",
      "áo",
@@ -209,13 +223,14 @@
     ]
    ],
    "emotion": "amused",
-   "emoji": "😆"
+   "tl_f": "Chị mặc năm cái áo, hai quần, ba áo khoác luôn!",
+   "rd_f": "찌 막 남 까이 아오, 하이 꾸언, 바 아오 코악 루온!"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Trời ơi đừng xỉu nha! Còn dư một ký nữa.",
-   "rd": "쩌이 어이 등 씨우 냐! 꼰 여 못 끼 느어.",
+   "tl": "Trời ơi anh đừng xỉu nha! Còn dư một ký nữa.",
+   "rd": "쩌이 어이 안 등 씨우 냐! 꼰 여 못 끼 느어.",
    "ko": "세상에, 쓰러지지 마세요! 아직 1킬로 넘어요.",
    "note": "",
    "tags": [],
@@ -247,22 +262,24 @@
      "끼"
     ]
    ],
-   "emotion": "worried"
+   "emotion": "worried",
+   "tl_f": "Trời ơi chị đừng xỉu nha! Còn dư một ký nữa.",
+   "rd_f": "쩌이 어이 찌 등 씨우 냐! 꼰 여 못 끼 느어."
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Vậy anh ăn liền một ký bánh nè!",
-   "rd": "버이 안 안 리엔 못 끼 반 네!",
+   "tl": "Vậy anh ăn luôn một ký bánh liền!",
+   "rd": "버이 안 안 루온 못 끼 반 리엔!",
    "ko": "그럼 빵 1킬로 지금 먹을게요!",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "ăn liền",
-     "ăn liền",
-     "안 리엔"
+     "ăn",
+     "ăn",
+     "안"
     ],
     [
      "ký",
@@ -273,12 +290,16 @@
      "bánh",
      "bánh",
      "반"
+    ],
+    [
+     "liền",
+     "liền",
+     "리엔"
     ]
    ],
    "emotion": "excited",
-   "tl_f": "Vậy chị ăn liền một ký bánh nè!",
-   "rd_f": "버이 찌 안 리엔 못 끼 반 네!",
-   "emoji": "🤩"
+   "tl_f": "Vậy chị ăn luôn một ký bánh liền!",
+   "rd_f": "버이 찌 안 루온 못 끼 반 리엔!"
   }
  ],
  "f_written": true

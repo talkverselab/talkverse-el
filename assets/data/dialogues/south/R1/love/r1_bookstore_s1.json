@@ -35,13 +35,28 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Em ơi, có sách học tiếng Việt hông em?",
-   "rd": "엠 어이, 꼬 싹 혹 띠엥 비엣 홍 엠?",
+   "tl": "Dạ cho hỏi, ở đây có sách học tiếng Việt hông?",
+   "rd": "야 쪼 호이, 어 더이 꼬 싹 혹 띠엥 비엣 홍?",
    "ko": "베트남어 공부 책 있어요?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
     [
      "sách học",
      "sách học",
@@ -60,13 +75,32 @@
    ],
    "emotion": "polite",
    "tl_f": "Anh ơi, có sách học tiếng Việt hông anh?",
-   "rd_f": "안 어이, 꼬 싹 혹 띠엥 비엣 홍 안?"
+   "rd_f": "안 어이, 꼬 싹 혹 띠엥 비엣 홍 안?",
+   "lemmas_f": [
+    [
+     "sách học",
+     "sách học",
+     "싹 혹"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "Việt",
+     "việt",
+     "비엣"
+    ]
+   ],
+   "emoji": "🙏",
+   "emoji_f": ""
   },
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Dạ có. Anh học bao lâu rồi vậy?",
-   "rd": "야 꼬. 안 혹 바오 러우 로이 버이?",
+   "tl": "Dạ có. Anh học được bao lâu rồi anh?",
+   "rd": "야 꼬. 안 혹 득 바오 러우 로이 안?",
    "ko": "네. 얼마나 배웠어요?",
    "note": "",
    "tags": [],
@@ -84,16 +118,15 @@
     ]
    ],
    "emotion": "cheerful",
-   "tl_f": "Có em. Em học bao lâu rồi vậy?",
-   "rd_f": "꼬 엠. 엠 혹 바오 러우 로이 버이?",
-   "ko_f": "있어요. 얼마나 배웠어요?",
-   "emoji": "😊"
+   "tl_f": "Dạ có em. Em học được bao lâu rồi?",
+   "rd_f": "야 꼬 엠. 엠 혹 득 바오 러우 로이?",
+   "ko_f": "있어요. 얼마나 배웠어요?"
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Ba tháng thôi. Anh đọc được sách rồi đó.",
-   "rd": "바 탕 토이. 안 덥 득 싹 로이 도.",
+   "tl": "Dạ ba tháng thôi. Anh đọc được sách rồi đó.",
+   "rd": "야 바 탕 토이. 안 덥 득 싹 로이 도.",
    "ko": "석 달요. 이제 책도 읽을 줄 안다니까요.",
    "note": "",
    "tags": [],
@@ -156,7 +189,7 @@
    "speaker": "A",
    "tl": "\"Con mèo… đi… ăn\"… Ủa, sách gì vậy em?",
    "rd": "\"꼰 매오… 디… 안\"… 우어, 싹 이 버이 엠?",
-   "ko": "'고양이가… 가서… 먹어요'… 어, 무슨 책이에요?",
+   "ko": "'고양이가… 먹으러… 가요'… 어, 무슨 책이에요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -236,8 +269,8 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Trời ơi! Anh đọc còn chậm hơn bé nữa!",
-   "rd": "쩌이 어이! 안 덥 꼰 쩜 헌 배 느어!",
+   "tl": "Trời ơi! Anh đọc còn chậm hơn mấy bé nữa!",
+   "rd": "쩌이 어이! 안 덥 꼰 쩜 헌 머이 배 느어!",
    "ko": "세상에! 아이보다 더 느려요!",
    "note": "",
    "tags": [],
@@ -270,14 +303,14 @@
     ]
    ],
    "emotion": "surprised",
-   "tl_f": "Trời ơi! Em đọc còn chậm hơn bé nữa!",
-   "rd_f": "쩌이 어이! 엠 덥 꼰 쩜 헌 배 느어!"
+   "tl_f": "Trời ơi! Em đọc còn chậm hơn mấy bé nữa!",
+   "rd_f": "쩌이 어이! 엠 덥 꼰 쩜 헌 머이 배 느어!"
   },
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Dạ mua đi anh, em dạy đọc cho nha.",
-   "rd": "야 무어 디 안, 엠 야이 덥 쪼 냐.",
+   "tl": "Dạ mua đi anh, em dạy anh đọc cho nha.",
+   "rd": "야 무어 디 안, 엠 야이 안 덥 쪼 냐.",
    "ko": "사세요, 제가 읽는 법 가르쳐 드릴게요.",
    "note": "",
    "tags": [],
@@ -295,9 +328,8 @@
     ]
    ],
    "emotion": "gentle",
-   "tl_f": "Mua đi em, anh dạy đọc cho nha.",
-   "rd_f": "무어 디 엠, 안 야이 덥 쪼 냐.",
-   "ko_f": "사요, 내가 읽는 법 가르쳐 줄게요.",
+   "tl_f": "Mua đi em, anh dạy em đọc cho nha.",
+   "rd_f": "무어 디 엠, 안 야이 엠 덥 쪼 냐.",
    "emoji": "😌"
   }
  ],
