@@ -1,19 +1,20 @@
 twist 6
+expr xông đất | hên xui | bể | lỡ tay
 [m]
 1 B cheerful | Con là người xông đất nhà chú năm nay đó! | 네가 올해 우리 집 첫 손님이야!
 2 A polite | Dạ, con tới sớm quá hả chú? | 제가 너무 일찍 왔어요?
 3 B gentle | Hông! Xông đất quan trọng lắm đó nha. | 아니! 첫 손님은 아주 중요해.
-4 A surprised | Dạ sao mà quan trọng vậy chú? | 어떻게 중요해요?
+4 A surprised | Dạ sao mà quan trọng vậy chú? | 왜 그렇게 중요한데요?
 5 B stiff | Cả năm nhà chú hên xui là do con đó. | 우리 집 한 해 운이 너한테 달렸어.
 6 A flustered | Trời ơi chú ơi, con mới làm bể cái ly! | 세상에, 방금 컵을 깼어요!
 7 B surprised | Trời đất! Đầu năm mà bể ly! | 세상에! 새해 첫날 컵을 깨다니!
-8 A flustered | Dạ con đền chú mười cái ly nha. | 컵 열 개로 갚을게요.
+8 A flustered | Dạ con xin lỗi chú, con lỡ tay thiệt. | 정말 죄송해요, 제가 그만 실수로…
 [f]
 1 B cheerful | Con là người xông đất nhà chú năm nay đó! | 네가 올해 우리 집 첫 손님이야!
 2 A polite | Dạ, con tới sớm quá hả chú? | 제가 너무 일찍 왔어요?
 3 B gentle | Hông! Xông đất quan trọng lắm đó nha. | 아니! 첫 손님은 아주 중요해.
-4 A surprised | Dạ sao mà quan trọng vậy chú? | 어떻게 중요해요?
+4 A surprised | Dạ sao mà quan trọng vậy chú? | 왜 그렇게 중요한데요?
 5 B stiff | Cả năm nhà chú hên xui là do con đó. | 우리 집 한 해 운이 너한테 달렸어.
 6 A flustered | Trời ơi chú ơi, con mới làm bể cái ly! | 세상에, 방금 컵을 깼어요!
 7 B surprised | Trời đất! Đầu năm mà bể ly! | 세상에! 새해 첫날 컵을 깨다니!
-8 A flustered | Dạ con đền chú mười cái ly nha. | 컵 열 개로 갚을게요.
+8 A flustered | Dạ con xin lỗi chú, con lỡ tay thiệt. | 정말 죄송해요, 제가 그만 실수로…

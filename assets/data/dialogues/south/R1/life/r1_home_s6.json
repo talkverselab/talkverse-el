@@ -57,7 +57,7 @@
    "speaker": "B",
    "tl": "Bấm cái nút xanh đó nha con.",
    "rd": "밤 까이 눗 싼 도 냐 꼰.",
-   "ko": "파란 버튼 눌러.",
+   "ko": "저 파란 버튼 누르렴.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -106,9 +106,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Cái trên cùng á, bấm mạnh lên nè.",
-   "rd": "까이 쩬 꿍 아, 밤 만 렌 네.",
-   "ko": "맨 위에 거, 세게 눌러.",
+   "tl": "Cái trên cùng á, bấm mạnh vô đi con.",
+   "rd": "까이 쩬 꿍 아, 밤 만 보 디 꼰.",
+   "ko": "맨 위에 거, 세게 누르렴.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -139,8 +139,7 @@
      "만"
     ]
    ],
-   "emotion": "cheerful",
-   "emoji": "😄"
+   "emotion": "cheerful"
   },
   {
    "num": 5,
@@ -196,9 +195,9 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Dạ cả xóm cũng tối thui luôn rồi!",
-   "rd": "야 까 쏨 꿍 또이 투이 루온 로이!",
-   "ko": "온 동네도 깜깜해요!",
+   "tl": "Dạ cả xóm cũng cúp điện luôn rồi bà ơi!",
+   "rd": "야 까 쏨 꿍 꿉 디엔 루온 로이 바 어이!",
+   "ko": "온 동네도 정전됐어요, 할머니!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -214,9 +213,14 @@
      "쏨"
     ],
     [
-     "tối",
-     "tối",
-     "또이"
+     "cúp",
+     "cúp",
+     "꿉"
+    ],
+    [
+     "điện",
+     "điện",
+     "디엔"
     ]
    ],
    "emotion": "flustered"
@@ -226,7 +230,7 @@
    "speaker": "B",
    "tl": "Vậy ra sân ngồi đi con, mát lắm nha.",
    "rd": "버이 라 썬 응오이 디 꼰, 맛 람 냐.",
-   "ko": "그럼 마당에 나와 앉자, 시원해.",
+   "ko": "그럼 마당에 나와 앉으렴, 시원하단다.",
    "note": "",
    "tags": [],
    "twist": false,

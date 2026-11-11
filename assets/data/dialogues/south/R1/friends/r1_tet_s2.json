@@ -27,7 +27,7 @@
   "xông đất",
   "hên xui",
   "bể",
-  "đền"
+  "lỡ tay"
  ],
  "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_tet_s2_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "male",
@@ -118,7 +118,7 @@
    "speaker": "A",
    "tl": "Dạ sao mà quan trọng vậy chú?",
    "rd": "야 싸오 마 꽌 쫑 버이 쭈?",
-   "ko": "어떻게 중요해요?",
+   "ko": "왜 그렇게 중요한데요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -219,21 +219,30 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Dạ con đền chú mười cái ly nha.",
-   "rd": "야 꼰 덴 쭈 므어이 까이 리 냐.",
-   "ko": "컵 열 개로 갚을게요.",
+   "tl": "Dạ con xin lỗi chú, con lỡ tay thiệt.",
+   "rd": "야 꼰 씬 로이 쭈, 꼰 러 따이 티엣.",
+   "ko": "정말 죄송해요, 제가 그만 실수로…",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "đền",
-     "đền",
-     "덴"
+     "xin lỗi",
+     "xin lỗi",
+     "씬 로이"
+    ],
+    [
+     "lỡ",
+     "lỡ",
+     "러"
+    ],
+    [
+     "thiệt",
+     "thiệt",
+     "티엣"
     ]
    ],
-   "emotion": "flustered",
-   "emoji": "😅"
+   "emotion": "flustered"
   }
  ],
  "f_written": true

@@ -23,7 +23,7 @@
  "twist_type": "chaos",
  "flags": [],
  "expressions": [
-  "vé số",
+  "vé cào",
   "hên",
   "trúng",
   "bao"
@@ -34,17 +34,22 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Mua vé số giùm cô đi con, hên lắm nè!",
-   "rd": "무어 배 쏘 윰 꼬 디 꼰, 헨 람 네!",
-   "ko": "복권 하나 사 줘, 대박 날 거야!",
+   "tl": "Mua vé cào giùm cô đi con, hên lắm nè!",
+   "rd": "무어 배 까오 윰 꼬 디 꼰, 헨 람 네!",
+   "ko": "즉석 복권 하나 사 줘, 대박 날 거야!",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "vé số",
-     "vé số",
-     "배 쏘"
+     "vé",
+     "vé",
+     "배"
+    ],
+    [
+     "cào",
+     "cào",
+     "까오"
     ],
     [
      "giùm",
@@ -114,17 +119,32 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Dạ con mua một tờ nha cô.",
-   "rd": "야 꼰 무어 못 떠 냐 꼬.",
-   "ko": "네, 한 장 살게요.",
+   "tl": "Dạ con lấy một tờ, cào liền luôn.",
+   "rd": "야 꼰 러이 못 떠, 까오 리엔 루온.",
+   "ko": "네, 한 장 주세요, 바로 긁어 볼게요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
+     "lấy",
+     "lấy",
+     "러이"
+    ],
+    [
      "tờ",
      "tờ",
      "떠"
+    ],
+    [
+     "cào",
+     "cào",
+     "까오"
+    ],
+    [
+     "liền",
+     "liền",
+     "리엔"
     ]
    ],
    "emotion": "cheerful"
@@ -157,7 +177,7 @@
    "speaker": "A",
    "tl": "Thiệt hả cô? Trời ơi con hên quá!",
    "rd": "티엣 하 꼬? 쩌이 어이 꼰 헨 꽈!",
-   "ko": "진짜요? 와, 운 좋다!",
+   "ko": "진짜요, 아주머니? 세상에, 저 운 좋네요!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -178,37 +198,62 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Bà con ơi khách này trúng số rồi!",
-   "rd": "바 꼰 어이 칵 나이 쭝 쏘 로이!",
-   "ko": "동네 사람들! 이 손님 복권 됐대요!",
+   "tl": "Bà con ơi, thằng nhỏ Hàn Quốc này trúng rồi!",
+   "rd": "바 꼰 어이, 탕 뇨 한 꾸옥 나이 쭝 로이!",
+   "ko": "동네 사람들! 이 한국 총각이 당첨됐대요!",
    "note": "",
    "tags": [],
    "twist": true,
    "lemmas": [
     [
-     "khách",
-     "khách",
-     "칵"
+     "thằng",
+     "thằng",
+     "탕"
+    ],
+    [
+     "nhỏ",
+     "nhỏ",
+     "뇨"
+    ],
+    [
+     "Hàn Quốc",
+     "hàn quốc",
+     "한 꾸옥"
     ],
     [
      "trúng",
      "trúng",
      "쭝"
-    ],
-    [
-     "số",
-     "số",
-     "쏘"
     ]
    ],
-   "emotion": "shout"
+   "emotion": "shout",
+   "tl_f": "Bà con ơi, con nhỏ Hàn Quốc này trúng rồi!",
+   "rd_f": "바 꼰 어이, 꼰 뇨 한 꾸옥 나이 쭝 로이!",
+   "ko_f": "동네 사람들! 이 한국 아가씨가 당첨됐대요!",
+   "lemmas_f": [
+    [
+     "con nhỏ",
+     "con nhỏ",
+     "꼰 뇨"
+    ],
+    [
+     "Hàn Quốc",
+     "hàn quốc",
+     "한 꾸옥"
+    ],
+    [
+     "trúng",
+     "trúng",
+     "쭝"
+    ]
+   ]
   },
   {
    "num": 8,
    "speaker": "A",
    "tl": "Cô ơi sao ai cũng kêu con bao hết vậy?",
    "rd": "꼬 어이 싸오 아이 꿍 께우 꼰 바오 헷 버이?",
-   "ko": "저기요… 왜 다들 저보고 한턱내래요?",
+   "ko": "아주머니… 왜 다들 저보고 한턱 다 내래요?",
    "note": "",
    "tags": [],
    "twist": false,

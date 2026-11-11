@@ -1,19 +1,19 @@
 twist 5
 [m]
 1 A polite | Bà ơi, phòng con nóng quá bà. | 할머니, 방이 너무 더워요.
-2 B gentle | Bấm cái nút xanh đó nha con. | 파란 버튼 눌러.
+2 B gentle | Bấm cái nút xanh đó nha con. | 저 파란 버튼 누르렴.
 3 A flustered | Dạ… ủa nút nào màu xanh vậy bà? | 네… 어, 어떤 게 파란 거예요?
-4 B cheerful | Cái trên cùng á, bấm mạnh lên nè. | 맨 위에 거, 세게 눌러.
+4 B cheerful | Cái trên cùng á, bấm mạnh vô đi con. | 맨 위에 거, 세게 누르렴.
 5 A surprised | Trời ơi! Cả nhà tối thui rồi bà ơi! | 헐! 온 집이 깜깜해졌어요 할머니!
 6 B surprised | Hả? Con bấm cái gì vậy con? | 뭐? 뭘 누른 거야?
-7 A flustered | Dạ cả xóm cũng tối thui luôn rồi! | 온 동네도 깜깜해요!
-8 B amused | Vậy ra sân ngồi đi con, mát lắm nha. | 그럼 마당에 나와 앉자, 시원해.
+7 A flustered | Dạ cả xóm cũng cúp điện luôn rồi bà ơi! | 온 동네도 정전됐어요, 할머니!
+8 B amused | Vậy ra sân ngồi đi con, mát lắm nha. | 그럼 마당에 나와 앉으렴, 시원하단다.
 [f]
 1 A polite | Bà ơi, phòng con nóng quá bà. | 할머니, 방이 너무 더워요.
-2 B gentle | Bấm cái nút xanh đó nha con. | 파란 버튼 눌러.
+2 B gentle | Bấm cái nút xanh đó nha con. | 저 파란 버튼 누르렴.
 3 A flustered | Dạ… ủa nút nào màu xanh vậy bà? | 네… 어, 어떤 게 파란 거예요?
-4 B cheerful | Cái trên cùng á, bấm mạnh lên nè. | 맨 위에 거, 세게 눌러.
+4 B cheerful | Cái trên cùng á, bấm mạnh vô đi con. | 맨 위에 거, 세게 누르렴.
 5 A surprised | Trời ơi! Cả nhà tối thui rồi bà ơi! | 헐! 온 집이 깜깜해졌어요 할머니!
 6 B surprised | Hả? Con bấm cái gì vậy con? | 뭐? 뭘 누른 거야?
-7 A flustered | Dạ cả xóm cũng tối thui luôn rồi! | 온 동네도 깜깜해요!
-8 B amused | Vậy ra sân ngồi đi con, mát lắm nha. | 그럼 마당에 나와 앉자, 시원해.
+7 A flustered | Dạ cả xóm cũng cúp điện luôn rồi bà ơi! | 온 동네도 정전됐어요, 할머니!
+8 B amused | Vậy ra sân ngồi đi con, mát lắm nha. | 그럼 마당에 나와 앉으렴, 시원하단다.

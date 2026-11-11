@@ -55,9 +55,9 @@
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Dạ anh chọn số đi. Số này đẹp nè.",
-   "rd": "야 안 쫀 쏘 디. 쏘 나이 뎁 네.",
-   "ko": "번호 고르세요. 이 번호 예뻐요.",
+   "tl": "Dạ anh chọn số đi anh. Số này đẹp nè.",
+   "rd": "야 안 쫀 쏘 디 안. 쏘 나이 뎁 네.",
+   "ko": "번호 고르세요. 이거 좋은 번호예요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -84,8 +84,8 @@
     ]
    ],
    "emotion": "cheerful",
-   "tl_f": "Dạ chị chọn số đi. Số này đẹp nè.",
-   "rd_f": "야 찌 쫀 쏘 디. 쏘 나이 뎁 네.",
+   "tl_f": "Dạ chị chọn số đi chị. Số này đẹp nè.",
+   "rd_f": "야 찌 쫀 쏘 디 찌. 쏘 나이 뎁 네.",
    "emoji": "😊"
   },
   {
@@ -93,7 +93,7 @@
    "speaker": "A",
    "tl": "Đẹp là sao em? Bao nhiêu vậy?",
    "rd": "뎁 라 싸오 엠? 바오 니에우 버이?",
-   "ko": "예쁘다는 게 뭐예요? 얼마예요?",
+   "ko": "좋은 번호가 뭐예요? 얼마예요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -145,8 +145,8 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Trời ơi mắc ghê! Anh chỉ cần gọi thôi mà.",
-   "rd": "쩌이 어이 막 게! 안 찌 껀 고이 토이 마.",
+   "tl": "Trời ơi mắc ghê! Anh chỉ cần gọi được thôi mà.",
+   "rd": "쩌이 어이 막 게! 안 찌 껀 고이 득 토이 마.",
    "ko": "세상에, 비싸네요! 전화만 되면 되는데요.",
    "note": "",
    "tags": [],
@@ -174,8 +174,8 @@
     ]
    ],
    "emotion": "surprised",
-   "tl_f": "Trời ơi mắc ghê! Chị chỉ cần gọi thôi mà.",
-   "rd_f": "쩌이 어이 막 게! 찌 찌 껀 고이 토이 마.",
+   "tl_f": "Trời ơi mắc ghê! Chị chỉ cần gọi được thôi mà.",
+   "rd_f": "쩌이 어이 막 게! 찌 찌 껀 고이 득 토이 마.",
    "emoji": "😲"
   },
   {
@@ -244,9 +244,9 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Dạ số này nè, mà chủ nợ gọi hoài.",
-   "rd": "야 쏘 나이 네, 마 쭈 너 고이 호아이.",
-   "ko": "이거요, 근데 빚쟁이 전화가 계속 와요.",
+   "tl": "Dạ số này nè anh, mà chủ nợ gọi kiếm hoài.",
+   "rd": "야 쏘 나이 네 안, 마 쭈 너 고이 끼엠 호아이.",
+   "ko": "이거요, 근데 빚쟁이가 찾는 전화가 계속 와요.",
    "note": "",
    "tags": [],
    "twist": true,
@@ -267,12 +267,19 @@
      "고이"
     ],
     [
+     "kiếm",
+     "kiếm",
+     "끼엠"
+    ],
+    [
      "hoài",
      "hoài",
      "호아이"
     ]
    ],
-   "emotion": "amused"
+   "emotion": "amused",
+   "tl_f": "Dạ số này nè chị, mà chủ nợ gọi kiếm hoài.",
+   "rd_f": "야 쏘 나이 네 찌, 마 쭈 너 고이 끼엠 호아이."
   }
  ],
  "f_written": true

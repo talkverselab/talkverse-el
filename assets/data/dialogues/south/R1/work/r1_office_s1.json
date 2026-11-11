@@ -66,14 +66,13 @@
      "더우"
     ]
    ],
-   "emotion": "polite",
-   "ko_f": "언니, 옥상 카페가 어디예요?"
+   "emotion": "polite"
   },
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Lầu mười hai nha, em đi thang máy đằng đó.",
-   "rd": "러우 므어이 하이 냐, 엠 디 탕 마이 당 도.",
+   "tl": "Lầu mười hai nha, anh đi thang máy đằng đó.",
+   "rd": "러우 므어이 하이 냐, 안 디 탕 마이 당 도.",
    "ko": "12층이에요, 저기 엘리베이터 타면 돼요.",
    "note": "đằng đó = 저쪽",
    "tags": [],
@@ -96,6 +95,8 @@
     ]
    ],
    "emotion": "polite",
+   "tl_f": "Lầu mười hai nha, chị đi thang máy đằng đó.",
+   "rd_f": "러우 므어이 하이 냐, 찌 디 탕 마이 당 도.",
    "emoji": "🙏"
   },
   {
@@ -124,8 +125,8 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Ủa, em vô phòng họp công ty chị chi vậy?",
-   "rd": "우어, 엠 보 퐁 헙 꽁 띠 찌 찌 버이?",
+   "tl": "Ủa, anh vô phòng họp công ty tui chi vậy?",
+   "rd": "우어, 안 보 퐁 헙 꽁 띠 뚜이 찌 버이?",
    "ko": "어, 왜 저희 회사 회의실에 들어오셨어요?",
    "note": "chi = 왜(남부) · phòng họp = 회의실",
    "tags": [],
@@ -148,6 +149,8 @@
     ]
    ],
    "emotion": "surprised",
+   "tl_f": "Ủa, chị vô phòng họp công ty tui chi vậy?",
+   "rd_f": "우어, 찌 보 퐁 헙 꽁 띠 뚜이 찌 버이?",
    "emoji": "😲"
   },
   {
@@ -181,8 +184,8 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Chết, chị nói lộn! Lầu hai mốt!",
-   "rd": "쩻, 찌 노이 롱! 러우 하이 못!",
+   "tl": "Chết, tui nói lộn! Lầu hai mốt!",
+   "rd": "쩻, 뚜이 노이 롱! 러우 하이 못!",
    "ko": "헉, 제가 잘못 말했네요! 21층이에요!",
    "note": "반전: nói lộn = 잘못 말하다(남부)",
    "tags": [],
@@ -247,13 +250,18 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Thôi, chị dẫn em lên. Cà phê chị bao nha!",
-   "rd": "토이, 찌 연 엠 렌. 까 페 찌 바오 냐!",
+   "tl": "Thôi, để tui dẫn anh lên. Cà phê tui bao nha!",
+   "rd": "토이, 데 뚜이 연 안 렌. 까 페 뚜이 바오 냐!",
    "ko": "아이고, 제가 모셔다드릴게요. 커피는 제가 살게요!",
    "note": "thôi = 아이고(수습하는 말) · bao = 한턱내다",
    "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "để",
+     "để",
+     "데"
+    ],
     [
      "dẫn",
      "dẫn",
@@ -266,6 +274,8 @@
     ]
    ],
    "emotion": "cheerful",
+   "tl_f": "Thôi, để tui dẫn chị lên. Cà phê tui bao nha!",
+   "rd_f": "토이, 데 뚜이 연 찌 렌. 까 페 뚜이 바오 냐!",
    "emoji": "😊"
   }
  ],

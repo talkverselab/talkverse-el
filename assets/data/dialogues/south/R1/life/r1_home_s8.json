@@ -69,9 +69,9 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Dạ con ở đây gần ba tháng rồi đó.",
-   "rd": "야 꼰 어 더이 건 바 탕 로이 도.",
-   "ko": "벌써 석 달 가까이 있었어요.",
+   "tl": "Dạ con ở đây gần ba tháng rồi bà.",
+   "rd": "야 꼰 어 더이 건 바 탕 로이 바.",
+   "ko": "벌써 석 달 가까이 있었어요, 할머니.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -97,8 +97,7 @@
      "탕"
     ]
    ],
-   "emotion": "gentle",
-   "emoji": "🥰"
+   "emotion": "gentle"
   },
   {
    "num": 4,
@@ -127,8 +126,8 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Dạ trời ơi nhiều ghê! Vali con đầy rồi bà.",
-   "rd": "야 쩌이 어이 니에우 게! 발리 꼰 더이 로이 바.",
+   "tl": "Trời ơi nhiều quá trời! Vali con đầy rồi bà.",
+   "rd": "쩌이 어이 니에우 꽈 쩌이! 발리 꼰 더이 로이 바.",
    "ko": "세상에, 너무 많아요! 캐리어가 꽉 찼어요.",
    "note": "",
    "tags": [],
@@ -152,7 +151,7 @@
    "speaker": "B",
    "tl": "Đem theo đi, ăn cho đỡ nhớ bà nha.",
    "rd": "뎀 테오 디, 안 쪼 더 녀 바 냐.",
-   "ko": "가져가, 할머니 보고 싶을 때 먹어.",
+   "ko": "가져가, 먹으면서 할머니 그리움 달래렴.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -184,20 +183,26 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Dạ… con sẽ về thăm bà.",
-   "rd": "야… 꼰 쌔 베 탐 바.",
+   "tl": "Dạ… mai mốt con về thăm bà nha.",
+   "rd": "야… 마이 못 꼰 베 탐 바 냐.",
    "ko": "네… 다시 뵈러 올게요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
+     "mai mốt",
+     "mai mốt",
+     "마이 못"
+    ],
+    [
      "thăm",
      "thăm",
      "탐"
     ]
    ],
-   "emotion": "shy"
+   "emotion": "shy",
+   "emoji": "☺️"
   },
   {
    "num": 8,

@@ -24,7 +24,7 @@
  "expressions": [
   "gửi",
   "nhỏ xíu",
-  "rút lại",
+  "co lại",
   "quần"
  ],
  "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_laundry_s1_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
@@ -33,8 +33,8 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Cô ơi con lấy đồ gửi hôm qua nè.",
-   "rd": "꼬 어이 꼰 러이 도 그이 홈 꽈 네.",
+   "tl": "Dạ cô ơi, con tới lấy đồ gửi hôm qua.",
+   "rd": "야 꼬 어이, 꼰 떠이 러이 도 그이 홈 꽈.",
    "ko": "아줌마, 어제 맡긴 빨래 찾으러 왔어요.",
    "note": "",
    "tags": [],
@@ -61,17 +61,14 @@
      "홈 꽈"
     ]
    ],
-   "emotion": "polite",
-   "tl_f": "Cô ơi con tới lấy đồ gửi hôm qua nè.",
-   "rd_f": "꼬 어이 꼰 떠이 러이 도 그이 홈 꽈 네.",
-   "emoji": "😊"
+   "emotion": "polite"
   },
   {
    "num": 2,
    "speaker": "B",
    "tl": "Đây nè áo trắng của con đó.",
    "rd": "더이 네 아오 짱 꾸어 꼰 도.",
-   "ko": "여기 있어, 네가 맡긴 흰 셔츠야.",
+   "ko": "여기 있어, 네 흰 셔츠야.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -98,8 +95,8 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Ủa áo này nhỏ xíu vậy cô?",
-   "rd": "우어 아오 나이 뇨 씨우 버이 꼬?",
+   "tl": "Ủa sao áo này nhỏ xíu vậy cô?",
+   "rd": "우어 싸오 아오 나이 뇨 씨우 버이 꼬?",
    "ko": "어, 이 옷 왜 이렇게 작아요?",
    "note": "",
    "tags": [],
@@ -121,9 +118,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Nước nóng quá nên rút lại chút thôi nha.",
-   "rd": "느억 농 꽈 넨 룻 라이 쭛 토이 냐.",
-   "ko": "물이 뜨거워서 조금 줄었을 뿐이야.",
+   "tl": "Nước nóng quá nó co lại chút thôi nha.",
+   "rd": "느억 농 꽈 노 꼬 라이 쭛 토이 냐.",
+   "ko": "물이 뜨거워서 조금 줄어든 거야.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -139,16 +136,6 @@
      "농"
     ],
     [
-     "nên",
-     "nên",
-     "넨"
-    ],
-    [
-     "rút",
-     "rút",
-     "룻"
-    ],
-    [
      "chút",
      "chút",
      "쭛"
@@ -160,27 +147,32 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Chút gì cô, áo này con nít mặc vừa luôn!",
-   "rd": "쭛 이 꼬, 아오 나이 꼰 닛 막 브어 루온!",
-   "ko": "조금이라뇨, 애가 입어도 맞겠어요!",
+   "tl": "Dạ đâu phải chút đâu cô, con nít mặc vừa luôn á!",
+   "rd": "야 더우 파이 쭛 더우 꼬, 꼰 닛 막 브어 루온 아!",
+   "ko": "조금이 아닌데요, 애가 입어도 맞겠어요!",
    "note": "",
    "tags": [],
    "twist": true,
    "lemmas": [
     [
-     "Chút",
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "chút",
      "chút",
      "쭛"
     ],
     [
-     "gì",
-     "gì",
-     "이"
-    ],
-    [
-     "áo",
-     "áo",
-     "아오"
+     "đâu",
+     "đâu",
+     "더우"
     ],
     [
      "con nít",
@@ -196,9 +188,15 @@
      "vừa",
      "vừa",
      "브어"
+    ],
+    [
+     "á",
+     "á",
+     "아"
     ]
    ],
-   "emotion": "shout"
+   "emotion": "shout",
+   "emoji": "😱"
   },
   {
    "num": 6,
@@ -247,9 +245,9 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Ủa quần này đâu phải của con cô!",
-   "rd": "우어 꾸언 나이 더우 파이 꾸어 꼰 꼬!",
-   "ko": "어, 이 바지 제 거 아닌데요!",
+   "tl": "Dạ cô ơi, quần này đâu phải của con!",
+   "rd": "야 꼬 어이, 꾸언 나이 더우 파이 꾸어 꼰!",
+   "ko": "어, 아줌마, 이 바지 제 거 아닌데요!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -270,16 +268,14 @@
      "파이"
     ]
    ],
-   "emotion": "flustered",
-   "tl_f": "Ủa quần này đâu phải của con cô ơi!",
-   "rd_f": "우어 꾸언 나이 더우 파이 꾸어 꼰 꼬 어이!"
+   "emotion": "flustered"
   },
   {
    "num": 8,
    "speaker": "B",
    "tl": "Vậy hả? Ông kia lấy mặc đi luôn rồi!",
    "rd": "버이 하? 옹 끼어 러이 막 디 루온 로이!",
-   "ko": "그래? 저 아저씨가 가져가서 입었어!",
+   "ko": "그래? 저 아저씨가 입고 가 버렸어!",
    "note": "",
    "tags": [],
    "twist": false,

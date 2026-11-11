@@ -1,20 +1,21 @@
 twist 5
-read nên=넨 nít=닛
+read nên=넨 nít=닛 co=꼬
+expr gửi | nhỏ xíu | co lại | quần
 [m]
-1 A polite | Cô ơi con lấy đồ gửi hôm qua nè. | 아줌마, 어제 맡긴 빨래 찾으러 왔어요.
-2 B cheerful | Đây nè áo trắng của con đó. | 여기 있어, 네가 맡긴 흰 셔츠야.
-3 A surprised | Ủa áo này nhỏ xíu vậy cô? | 어, 이 옷 왜 이렇게 작아요?
-4 B amused | Nước nóng quá nên rút lại chút thôi nha. | 물이 뜨거워서 조금 줄었을 뿐이야.
-5 A shout | Chút gì cô, áo này con nít mặc vừa luôn! | 조금이라뇨, 애가 입어도 맞겠어요!
+1 A polite | Dạ cô ơi, con tới lấy đồ gửi hôm qua. | 아줌마, 어제 맡긴 빨래 찾으러 왔어요.
+2 B cheerful | Đây nè áo trắng của con đó. | 여기 있어, 네 흰 셔츠야.
+3 A surprised | Ủa sao áo này nhỏ xíu vậy cô? | 어, 이 옷 왜 이렇게 작아요?
+4 B amused | Nước nóng quá nó co lại chút thôi nha. | 물이 뜨거워서 조금 줄어든 거야.
+5 A shout | Dạ đâu phải chút đâu cô, con nít mặc vừa luôn á! | 조금이 아닌데요, 애가 입어도 맞겠어요!
 6 B teasing | Đừng giận cô nha, quần còn nguyên đây nè. | 화내지 마, 바지는 멀쩡하잖아.
-7 A flustered | Ủa quần này đâu phải của con cô! | 어, 이 바지 제 거 아닌데요!
-8 B amused | Vậy hả? Ông kia lấy mặc đi luôn rồi! | 그래? 저 아저씨가 가져가서 입었어!
+7 A flustered | Dạ cô ơi, quần này đâu phải của con! | 어, 아줌마, 이 바지 제 거 아닌데요!
+8 B amused | Vậy hả? Ông kia lấy mặc đi luôn rồi! | 그래? 저 아저씨가 입고 가 버렸어!
 [f]
-1 A polite | Cô ơi con tới lấy đồ gửi hôm qua nè. | 아줌마, 어제 맡긴 빨래 찾으러 왔어요.
-2 B cheerful | Đây nè áo trắng của con đó. | 여기 있어, 네가 맡긴 흰 셔츠야.
-3 A surprised | Ủa áo này nhỏ xíu vậy cô? | 어, 이 옷 왜 이렇게 작아요?
-4 B amused | Nước nóng quá nên rút lại chút thôi nha. | 물이 뜨거워서 조금 줄었을 뿐이야.
-5 A shout | Chút gì cô, áo này con nít mặc vừa luôn! | 조금이라뇨, 애가 입어도 맞겠어요!
+1 A polite | Dạ cô ơi, con tới lấy đồ gửi hôm qua. | 아줌마, 어제 맡긴 빨래 찾으러 왔어요.
+2 B cheerful | Đây nè áo trắng của con đó. | 여기 있어, 네 흰 셔츠야.
+3 A surprised | Ủa sao áo này nhỏ xíu vậy cô? | 어, 이 옷 왜 이렇게 작아요?
+4 B amused | Nước nóng quá nó co lại chút thôi nha. | 물이 뜨거워서 조금 줄어든 거야.
+5 A shout | Dạ đâu phải chút đâu cô, con nít mặc vừa luôn á! | 조금이 아닌데요, 애가 입어도 맞겠어요!
 6 B teasing | Đừng giận cô nha, quần còn nguyên đây nè. | 화내지 마, 바지는 멀쩡하잖아.
-7 A flustered | Ủa quần này đâu phải của con cô ơi! | 어, 이 바지 제 거 아닌데요!
-8 B amused | Vậy hả? Ông kia lấy mặc đi luôn rồi! | 그래? 저 아저씨가 가져가서 입었어!
+7 A flustered | Dạ cô ơi, quần này đâu phải của con! | 어, 아줌마, 이 바지 제 거 아닌데요!
+8 B amused | Vậy hả? Ông kia lấy mặc đi luôn rồi! | 그래? 저 아저씨가 입고 가 버렸어!

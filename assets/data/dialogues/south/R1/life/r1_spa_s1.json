@@ -35,9 +35,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Em nằm xuống đi. Em thích mạnh hay nhẹ?",
-   "rd": "엠 남 쑤옹 디. 엠 틱 만 하이 녜?",
-   "ko": "누워요. 세게가 좋아요, 살살이 좋아요?",
+   "tl": "Dạ anh nằm xuống đi. Anh muốn làm mạnh hay nhẹ?",
+   "rd": "야 안 남 쑤옹 디. 안 무온 람 만 하이 녜?",
+   "ko": "누우세요. 세게 해 드릴까요, 살살 해 드릴까요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -48,9 +48,14 @@
      "남"
     ],
     [
-     "thích",
-     "thích",
-     "틱"
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
     ],
     [
      "mạnh",
@@ -63,20 +68,22 @@
      "녜"
     ]
    ],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "tl_f": "Dạ chị nằm xuống đi. Chị muốn làm mạnh hay nhẹ?",
+   "rd_f": "야 찌 남 쑤옹 디. 찌 무온 람 만 하이 녜?"
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Dạ mạnh chút xíu cũng được chị.",
-   "rd": "야 만 쭛 씨우 꿍 득 찌.",
+   "tl": "Mạnh chút xíu cũng được em.",
+   "rd": "만 쭛 씨우 꿍 득 엠.",
    "ko": "조금 세게 해도 돼요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "mạnh",
+     "Mạnh",
      "mạnh",
      "만"
     ],
@@ -91,9 +98,9 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Chị làm mạnh nha. Thả lỏng đi em.",
-   "rd": "찌 람 만 냐. 타 롱 디 엠.",
-   "ko": "세게 할게요. 힘 빼요.",
+   "tl": "Dạ em làm mạnh nha. Anh thả lỏng đi.",
+   "rd": "야 엠 람 만 냐. 안 타 롱 디.",
+   "ko": "세게 할게요. 힘 빼세요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -109,19 +116,21 @@
      "만"
     ],
     [
-     "Thả lỏng",
+     "thả lỏng",
      "thả lỏng",
      "타 롱"
     ]
    ],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "tl_f": "Dạ em làm mạnh nha. Chị thả lỏng đi.",
+   "rd_f": "야 엠 람 만 냐. 찌 타 롱 디."
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Á! Chị ơi nhẹ nhẹ thôi chị!",
-   "rd": "아! 찌 어이 녜 녜 토이 찌!",
-   "ko": "악! 살살요!",
+   "tl": "Á! Mạnh… mạnh quá em ơi!",
+   "rd": "아! 만… 만 꽈 엠 어이!",
+   "ko": "악! 너, 너무 세요!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -132,14 +141,14 @@
      "아"
     ],
     [
-     "nhẹ",
-     "nhẹ",
-     "녜"
+     "Mạnh",
+     "mạnh",
+     "만"
     ],
     [
-     "nhẹ",
-     "nhẹ",
-     "녜"
+     "mạnh",
+     "mạnh",
+     "만"
     ]
    ],
    "emotion": "shout"
@@ -147,9 +156,9 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Hả? Mạnh hơn hả? Được luôn!",
-   "rd": "하? 만 헌 하? 득 루온!",
-   "ko": "네? 더 세게요? 좋아요!",
+   "tl": "Dạ? Mạnh nữa hả anh? Được luôn!",
+   "rd": "야? 만 느어 하 안? 득 루온!",
+   "ko": "네? 더 세게요? 알겠어요!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -158,20 +167,17 @@
      "Mạnh",
      "mạnh",
      "만"
-    ],
-    [
-     "hơn",
-     "hơn",
-     "헌"
     ]
    ],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "tl_f": "Dạ? Mạnh nữa hả chị? Được luôn!",
+   "rd_f": "야? 만 느어 하 찌? 득 루온!"
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Dạ hông! Nhẹ thôi chị ơi! Vai em đau quá!",
-   "rd": "야 홍! 녜 토이 찌 어이! 바이 엠 다우 꽈!",
+   "tl": "Hông! Nhẹ thôi em ơi! Vai anh đau quá!",
+   "rd": "홍! 녜 토이 엠 어이! 바이 안 다우 꽈!",
    "ko": "아뇨! 살살요! 어깨 너무 아파요!",
    "note": "",
    "tags": [],
@@ -188,13 +194,15 @@
      "다우"
     ]
    ],
-   "emotion": "shout"
+   "emotion": "shout",
+   "tl_f": "Hông! Nhẹ thôi em ơi! Vai chị đau quá!",
+   "rd_f": "홍! 녜 토이 엠 어이! 바이 찌 다우 꽈!"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Cô ơi qua phụ con! Khách này khỏe ghê!",
-   "rd": "꼬 어이 꽈 푸 꼰! 칵 나이 코에 게!",
+   "tl": "Cô ơi qua phụ con! Khách này chịu đau giỏi ghê!",
+   "rd": "꼬 어이 꽈 푸 꼰! 칵 나이 찌우 다우 요이 게!",
    "ko": "이모 와서 도와줘요! 이 손님 잘 버텨요!",
    "note": "",
    "tags": [],
@@ -211,9 +219,19 @@
      "칵"
     ],
     [
-     "khỏe",
-     "khỏe",
-     "코에"
+     "chịu",
+     "chịu",
+     "찌우"
+    ],
+    [
+     "đau",
+     "đau",
+     "다우"
+    ],
+    [
+     "giỏi",
+     "giỏi",
+     "요이"
     ]
    ],
    "emotion": "shout",
@@ -222,8 +240,8 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Trời đất ơi… hai người luôn hả chị?",
-   "rd": "쩌이 덧 어이… 하이 응어이 루온 하 찌?",
+   "tl": "Trời đất ơi… hai người luôn hả em?",
+   "rd": "쩌이 덧 어이… 하이 응어이 루온 하 엠?",
    "ko": "세상에… 두 명이나요?",
    "note": "",
    "tags": [],

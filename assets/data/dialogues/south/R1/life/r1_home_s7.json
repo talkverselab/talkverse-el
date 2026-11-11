@@ -91,8 +91,8 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Bà mê phim Hàn. Con đóng phim hả con?",
-   "rd": "바 메 핌 한. 꼰 동 핌 하 꼰?",
+   "tl": "Bà mê phim Hàn lắm. Con đóng phim hả con?",
+   "rd": "바 메 핌 한 람. 꼰 동 핌 하 꼰?",
    "ko": "할머니가 한국 드라마 좋아해. 너 배우지?",
    "note": "",
    "tags": [],
@@ -137,8 +137,8 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Hông tin! Để bà kêu cả xóm xin chữ ký nè.",
-   "rd": "홍 띤! 데 바 께우 까 쏨 씬 쯔 끼 네.",
+   "tl": "Hông tin! Để bà kêu cả xóm qua xin chữ ký nè.",
+   "rd": "홍 띤! 데 바 께우 까 쏨 꽈 씬 쯔 끼 네.",
    "ko": "못 믿어! 동네 사람들 불러서 사인 받게 할게.",
    "note": "",
    "tags": [],
@@ -233,8 +233,8 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Dạ… vậy con ký cho cả xóm luôn nha.",
-   "rd": "야… 버이 꼰 끼 쪼 까 쏨 루온 냐.",
+   "tl": "Dạ… vậy con ký cho cả xóm luôn nha bà.",
+   "rd": "야… 버이 꼰 끼 쪼 까 쏨 루온 냐 바.",
    "ko": "네… 그럼 동네 분들께 다 해 드릴게요.",
    "note": "",
    "tags": [],
@@ -256,8 +256,7 @@
      "쏨"
     ]
    ],
-   "emotion": "amused",
-   "emoji": "😂"
+   "emotion": "amused"
   }
  ],
  "f_written": true
