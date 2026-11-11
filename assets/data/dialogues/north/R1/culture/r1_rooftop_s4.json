@@ -3,7 +3,6 @@
  "region": "R1",
  "variant": "north",
  "place": "rooftop",
- "draft": true,
  "purpose": [
   "travel",
   "making_friends"
@@ -24,21 +23,22 @@
  "twist_type": "chaos",
  "flags": [],
  "expressions": [
-  "hông",
-  "nghe nói",
+  "không",
+  "nghe bảo",
   "kìa",
-  "cùng",
+  "ôi giời",
   "luôn"
  ],
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Tối nay đi phố đi bộ không cậu?",
-   "rd": "또이 나이 디 포 디 보 콩 꺼우?",
-   "ko": "오늘 밤 보행자 거리 갈래?",
-   "note": "phố đi bộ = 걷는 거리(보행자 거리)",
-   "tags": [],
+   "tl": "Tối nay lên phố đi bộ chơi không ông?",
+   "rd": "또이 나이 렌 포 디 보 쩌이 콩 옹?",
+   "ko": "오늘 밤 나랑 보행자 거리 갈래?",
+   "tags": [
+    "expr:không"
+   ],
    "twist": false,
    "lemmas": [
     [
@@ -55,45 +55,64 @@
      "bộ",
      "bộ",
      "보"
+    ],
+    [
+     "chơi",
+     "chơi",
+     "쩌이"
     ]
-   ]
+   ],
+   "emotion": "cheerful",
+   "note": "phố đi bộ = 보행자 거리 · lên phố = 시내에 나가다(북부)",
+   "tl_f": "Tối nay lên phố đi bộ chơi không bà?",
+   "rd_f": "또이 나이 렌 포 디 보 쩌이 콩 바?"
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Đi luôn! Nghe nói chỗ đấy vui lắm.",
-   "rd": "디 루온! 응에 노이 쪼 더이 부이 람.",
+   "tl": "Đi luôn! Nghe bảo trên đấy đông vui lắm.",
+   "rd": "디 루온! 응에 바오 쩬 더이 동 부이 람.",
    "ko": "가자! 거기 엄청 재밌대.",
-   "note": "nghe nói = ~래(들은 말)",
-   "tags": [],
+   "tags": [
+    "expr:nghe bảo",
+    "expr:luôn"
+   ],
    "twist": false,
    "lemmas": [
     [
-     "Nghe nói",
-     "nghe nói",
-     "응에 노이"
+     "bảo",
+     "bảo",
+     "바오"
     ],
     [
-     "chỗ",
-     "chỗ",
-     "쪼"
+     "trên",
+     "trên",
+     "쩬"
+    ],
+    [
+     "đông",
+     "đông",
+     "동"
     ]
-   ]
+   ],
+   "emotion": "excited",
+   "note": "đi luôn = 바로 가자 · nghe bảo = ~래(북부, 남부는 nghe nói) · đông vui = 북적이고 재밌다"
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Nhìn kìa, có người nhảy hip hop!",
-   "rd": "닌 끼어, 꼬 응어이 냐이 힙 홉!",
+   "tl": "Ê nhìn kìa, có người đang nhảy hip hop đấy!",
+   "rd": "에 년 끼어, 꼬 응어이 당 냐이 힙 홉 더이!",
    "ko": "저기 봐, 힙합 추는 사람 있어!",
-   "note": "kìa = 저기(가리킴)",
-   "tags": [],
+   "tags": [
+    "expr:kìa"
+   ],
    "twist": false,
    "lemmas": [
     [
-     "Nhìn",
      "nhìn",
-     "닌"
+     "nhìn",
+     "년"
     ],
     [
      "người",
@@ -101,19 +120,21 @@
      "응어이"
     ],
     [
-     "nhảy",
-     "nhảy",
-     "냐이"
+     "nhảy hip",
+     "nhảy hip",
+     "냐이 힙"
     ]
-   ]
+   ],
+   "emotion": "excited",
+   "note": "ê nhìn kìa = 야 저기 봐 · nhảy = 춤추다",
+   "emoji": "😆"
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Đỉnh thật! Ơ, sao họ chỉ tớ thế nhỉ?",
-   "rd": "딘 텃! 어, 싸오 호 찌 떠 테 니?",
-   "ko": "대박! 어, 왜 저 사람들이 날 콕 집어?",
-   "note": "chỉ = 가리키다",
+   "tl": "Đỉnh thế! Ơ, sao họ cứ chỉ vào tôi thế nhỉ?",
+   "rd": "딘 테! 어, 싸오 호 끄 찌 바오 또이 테 니?",
+   "ko": "대박! 어, 왜 저 사람들이 날 콕 집지?",
    "tags": [],
    "twist": false,
    "lemmas": [
@@ -123,9 +144,9 @@
      "딘"
     ],
     [
-     "thật",
-     "thật",
-     "텃"
+     "cứ",
+     "cứ",
+     "끄"
     ],
     [
      "chỉ",
@@ -133,22 +154,28 @@
      "찌"
     ]
    ],
+   "emotion": "surprised",
+   "note": "đỉnh thế = 대박(북부 구어) · cứ chỉ vào = 자꾸 가리키다 · nhỉ = 북부 말끝(~지?)",
    "emoji": "😮"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Họ mời cậu lên nhảy cùng đấy!",
-   "rd": "호 머이 꺼우 렌 냐이 꿍 더이!",
-   "ko": "너보고 올라와서 같이 추재!",
-   "note": "",
+   "tl": "Người ta rủ ông lên nhảy cùng đấy!",
+   "rd": "응어이 따 주 옹 렌 냐이 꿍 더이!",
+   "ko": "너보고 올라와서 같이 추래!",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "mời",
-     "mời",
-     "머이"
+     "Người",
+     "người",
+     "응어이"
+    ],
+    [
+     "rủ",
+     "rủ",
+     "주"
     ],
     [
      "nhảy",
@@ -161,18 +188,26 @@
      "꿍"
     ]
    ],
+   "emotion": "teasing",
+   "note": "rủ = 같이 하자고 부르다 · nhảy cùng = 같이 추다",
+   "tl_f": "Người ta rủ bà lên nhảy cùng đấy!",
+   "rd_f": "응어이 따 주 바 렌 냐이 꿍 더이!",
    "emoji": "😏"
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Tớ à? Tớ chỉ biết tập… thể dục buổi sáng thôi!",
-   "rd": "떠 아? 떠 찌 비엣 떱… 테 죽 부오이 쌍 토이!",
+   "tl": "Tôi á? Tôi chỉ biết tập thể dục buổi sáng thôi!",
+   "rd": "또이 아? 또이 찌 비엣 떱 테 죽 부오이 쌍 토이!",
    "ko": "나? 나 아침 체조밖에 못 하는데!",
-   "note": "콜백: 공원 아침 체조(r1_park_s2)",
    "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "á",
+     "á",
+     "아"
+    ],
     [
      "chỉ",
      "chỉ",
@@ -184,14 +219,9 @@
      "비엣"
     ],
     [
-     "tập",
-     "tập",
-     "떱"
-    ],
-    [
-     "thể dục",
-     "thể dục",
-     "테 죽"
+     "tập thể dục",
+     "tập thể dục",
+     "떱 테 죽"
     ],
     [
      "buổi",
@@ -203,18 +233,27 @@
      "sáng",
      "쌍"
     ]
-   ]
+   ],
+   "emotion": "flustered",
+   "note": "tôi á = 나?(되묻는 말끝) · tập thể dục buổi sáng = 아침 체조"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Giời ơi! Cả phố nhảy theo cậu kìa! Buồn cười quá!",
-   "rd": "저이 어이! 까 포 냐이 테오 꺼우 끼어! 부온 끄어이 꽈!",
-   "ko": "헐! 거리 사람들이 다 너 따라 춰! 웃겨 죽겠네!",
-   "note": "카오스",
-   "tags": [],
+   "tl": "Ôi giời! Cả phố nhảy theo ông kìa! Hài thế!",
+   "rd": "오이 저이! 까 포 냐이 테오 옹 끼어! 하이 테!",
+   "ko": "헐! 거리 사람들이 다 너 따라 춰! 재밌네!",
+   "tags": [
+    "expr:kìa",
+    "expr:ôi giời"
+   ],
    "twist": true,
    "lemmas": [
+    [
+     "Ôi",
+     "ôi",
+     "오이"
+    ],
     [
      "Cả",
      "cả",
@@ -231,27 +270,38 @@
      "냐이"
     ],
     [
-     "Buồn",
-     "buồn",
-     "부온"
-    ],
-    [
-     "cười",
-     "cười",
-     "끄어이"
+     "Hài",
+     "hài",
+     "하이"
     ]
-   ]
+   ],
+   "emotion": "surprised",
+   "note": "반전: ôi giời = 헐(북부 감탄) · cả phố = 거리 전체 · hài = 웃기다",
+   "tl_f": "Ôi giời! Cả phố nhảy theo bà kìa! Hài thế!",
+   "rd_f": "오이 저이! 까 포 냐이 테오 바 끼어! 하이 테!",
+   "emoji": "😲"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Thế… mai tớ mở lớp thể dục ở đây luôn!",
-   "rd": "테… 마이 떠 머 럽 테 죽 어 더이 루온!",
-   "ko": "그럼… 내일 여기서 아예 체조 교실 열어야겠다!",
-   "note": "",
-   "tags": [],
+   "tl": "Thế mai tôi ra đây mở lớp thể dục luôn!",
+   "rd": "테 마이 또이 자 더이 머 럽 테 죽 루온!",
+   "ko": "그럼 내일 여기서 아예 체조 교실 열어야겠다!",
+   "tags": [
+    "expr:luôn"
+   ],
    "twist": false,
    "lemmas": [
+    [
+     "Thế mai",
+     "thế mai",
+     "테 마이"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
     [
      "mở",
      "mở",
@@ -266,20 +316,13 @@
      "thể dục",
      "thể dục",
      "테 죽"
-    ],
-    [
-     "ở",
-     "ở",
-     "어"
-    ],
-    [
-     "đây",
-     "đây",
-     "더이"
     ]
-   ]
+   ],
+   "emotion": "amused",
+   "note": "mở lớp = 교실을 열다 · luôn = 아예"
   }
  ],
- "review": "2026-11-04 남부판(Grok 반영본)에서 북부식으로 옮김. Gemini 남부·북부 검수 대기 · 남부 Gemini 반영분 옮김 · Gemini 북부 검수 확인(data/review/dialogues/r1_rooftop_s4_north_gemini.md, đáng yêu 유지) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
- "b_gender": "female"
+ "review": "2026-11-04 남부판(Grok 반영본)에서 북부식으로 옮김. Gemini 남부·북부 검수 대기 · 남부 Gemini 반영분 옮김 · Gemini 북부 검수 확인(data/review/dialogues/r1_rooftop_s4_north_gemini.md, đáng yêu 유지) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정",
+ "b_gender": "female",
+ "f_written": true
 }
