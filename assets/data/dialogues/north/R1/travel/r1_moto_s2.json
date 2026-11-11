@@ -3,7 +3,6 @@
  "region": "R1",
  "variant": "north",
  "place": "moto",
- "draft": true,
  "purpose": [
   "travel"
  ],
@@ -23,19 +22,18 @@
  "flags": [],
  "expressions": [
   "vâng",
-  "nhé",
-  "hông",
-  "mãi",
-  "thôi"
+  "gói",
+  "củ sạc",
+  "suốt",
+  "cơ á"
  ],
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Anh ơi, anh mua sim du lịch không ạ?",
-   "rd": "안 어이, 안 무어 씸 주 릭 콩 아?",
+   "tl": "Anh ơi, mua sim du lịch không anh?",
+   "rd": "안 어이, 무어 씸 주 릭 콩 안?",
    "ko": "손님, 여행용 유심 사실래요?",
-   "note": "sim du lịch = 여행용 유심",
    "tags": [],
    "twist": false,
    "lemmas": [
@@ -45,9 +43,10 @@
      "주 릭"
     ]
    ],
-   "tl_f": "Chị ơi, chị mua sim du lịch không ạ?",
-   "rd_f": "찌 어이, 찌 무어 씸 주 릭 콩 아?",
-   "emoji": "🙏"
+   "emotion": "cheerful",
+   "note": "mua … không anh = ~ 사실래요?",
+   "tl_f": "Chị ơi, mua sim du lịch không chị?",
+   "rd_f": "찌 어이, 무어 씸 주 릭 콩 찌?"
   },
   {
    "num": 2,
@@ -55,12 +54,15 @@
    "tl": "Vâng, cho anh một cái sim nhé.",
    "rd": "벙, 쪼 안 못 까이 씸 녜.",
    "ko": "네, 유심 하나 주세요.",
-   "note": "cho + 나 + 물건 = ~ 주세요",
-   "tags": [],
+   "tags": [
+    "expr:vâng"
+   ],
    "twist": false,
    "lemmas": [],
-   "tl_f": "Vâng, cho một cái sim nhé.",
-   "rd_f": "벙, 쪼 못 까이 씸 녜.",
+   "emotion": "polite",
+   "note": "vâng = 네(북부) · cho anh … nhé = ~ 주세요",
+   "tl_f": "Vâng, cho chị một cái sim nhé.",
+   "rd_f": "벙, 쪼 찌 못 까이 씸 녜.",
    "emoji": "🙏"
   },
   {
@@ -69,8 +71,9 @@
    "tl": "Anh lấy gói một tháng nhé ạ?",
    "rd": "안 러이 고이 못 탕 녜 아?",
    "ko": "한 달짜리로 하실래요?",
-   "note": "gói = 요금제",
-   "tags": [],
+   "tags": [
+    "expr:gói"
+   ],
    "twist": false,
    "lemmas": [
     [
@@ -89,29 +92,22 @@
      "탕"
     ]
    ],
+   "emotion": "cheerful",
+   "note": "gói = 요금제",
    "tl_f": "Chị lấy gói một tháng nhé ạ?",
    "rd_f": "찌 러이 고이 못 탕 녜 아?",
-   "emoji": "😊"
+   "emoji": "😄"
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Vâng, được, được.",
-   "rd": "벙, 드억, 드억.",
-   "ko": "네, 알겠어요, 알겠어요.",
-   "note": "dạ 연발 — 한국인의 '네' 습관 패러디(의도). được 만 쓰면 거만하게 들릴 수 있어 dạ 와 함께",
-   "tags": [],
-   "twist": false,
-   "lemmas": []
-  },
-  {
-   "num": 5,
-   "speaker": "B",
-   "tl": "Anh lấy thêm sạc dự phòng với gậy tự sướng nhé ạ?",
-   "rd": "안 러이 템 싹 즈 퐁 버이 거이 뜨 쓰엉 녜 아?",
-   "ko": "충전기랑 셀카봉도 같이 하실래요?",
-   "note": "cục sạc = 충전기(남부) · gậy chụp hình = 셀카봉",
-   "tags": [],
+   "tl": "Vâng, lấy gói đấy nhé em.",
+   "rd": "벙, 러이 고이 더이 녜 엠.",
+   "ko": "네, 그걸로 할게요.",
+   "tags": [
+    "expr:vâng",
+    "expr:gói"
+   ],
    "twist": false,
    "lemmas": [
     [
@@ -120,19 +116,34 @@
      "러이"
     ],
     [
-     "thêm",
+     "gói",
+     "gói",
+     "고이"
+    ]
+   ],
+   "emotion": "polite",
+   "note": "lấy gói đấy = 그걸로 하다"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Thêm củ sạc với gậy tự sướng nhé anh?",
+   "rd": "템 꾸 싹 버이 거이 뜨 스엉 녜 안?",
+   "ko": "충전기랑 셀카봉도 같이 하실래요?",
+   "tags": [
+    "expr:củ sạc"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thêm",
      "thêm",
      "템"
     ],
     [
-     "sạc",
-     "sạc",
-     "싹"
-    ],
-    [
-     "dự phòng",
-     "dự phòng",
-     "즈 퐁"
+     "củ sạc",
+     "củ sạc",
+     "꾸 싹"
     ],
     [
      "gậy",
@@ -147,21 +158,23 @@
     [
      "sướng",
      "sướng",
-     "쓰엉"
+     "스엉"
     ]
    ],
-   "tl_f": "Chị lấy thêm sạc dự phòng với gậy tự sướng nhé ạ?",
-   "rd_f": "찌 러이 템 싹 즈 퐁 버이 거이 뜨 쓰엉 녜 아?",
-   "emoji": "😊"
+   "emotion": "amused",
+   "note": "củ sạc = 충전기(북부) · gậy tự sướng = 셀카봉",
+   "tl_f": "Thêm củ sạc với gậy tự sướng nhé chị?",
+   "rd_f": "템 꾸 싹 버이 거이 뜨 스엉 녜 찌?"
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Vâng… vâng. Ơ, sao nhiều đồ thế?",
-   "rd": "벙… 벙. 어, 싸오 니에우 도 테?",
+   "tl": "Vâng… vâng được. Ơ, sao nhiều đồ thế em?",
+   "rd": "벙… 벙 득. 어, 싸오 니에우 도 테 엠?",
    "ko": "네… 네. 어, 왜 이렇게 많아요?",
-   "note": "",
-   "tags": [],
+   "tags": [
+    "expr:vâng"
+   ],
    "twist": false,
    "lemmas": [
     [
@@ -175,16 +188,19 @@
      "도"
     ]
    ],
-   "emoji": "😲"
+   "emotion": "surprised",
+   "note": "ơ = 어? · nhiều đồ = 물건이 많다"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Anh cứ \"vâng\" mãi, đáng yêu thế! Hết một triệu ạ.",
-   "rd": "안 끄 \"벙\" 마이, 당 이에우 테! 헷 못 찌에우 아.",
-   "ko": "계속 '네' 하시는 거 귀엽네요! 전부 100만 동이에요.",
-   "note": "카오스+심쿵. hoài = 계속(남부)",
-   "tags": [],
+   "tl": "Anh cứ vâng suốt thế! Hết một triệu đấy ạ.",
+   "rd": "안 끄 벙 쑤옷 테! 헷 못 찌에우 더이 아.",
+   "ko": "계속 '네'만 하시네요! 전부 100만 동이에요.",
+   "tags": [
+    "expr:vâng",
+    "expr:suốt"
+   ],
    "twist": true,
    "lemmas": [
     [
@@ -193,19 +209,9 @@
      "끄"
     ],
     [
-     "mãi",
-     "mãi",
-     "마이"
-    ],
-    [
-     "đáng",
-     "đáng",
-     "당"
-    ],
-    [
-     "yêu",
-     "yêu",
-     "이에우"
+     "suốt",
+     "suốt",
+     "쑤옷"
     ],
     [
      "một triệu",
@@ -213,18 +219,21 @@
      "못 찌에우"
     ]
    ],
-   "tl_f": "Chị cứ \"vâng\" mãi, đáng yêu thế! Hết một triệu ạ.",
-   "rd_f": "찌 끄 \"벙\" 마이, 당 이에우 테! 헷 못 찌에우 아.",
-   "emoji": "🙏"
+   "emotion": "teasing",
+   "note": "반전: cứ vâng suốt = 계속 네만 하다 · hết = 합계",
+   "tl_f": "Chị cứ vâng suốt thế! Hết một triệu đấy ạ.",
+   "rd_f": "찌 끄 벙 쑤옷 테! 헷 못 찌에우 더이 아.",
+   "emoji": "😜"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Một triệu?! Thôi, anh chỉ lấy sim thôi!",
-   "rd": "못 찌에우?! 토이, 안 찌 러이 씸 토이!",
-   "ko": "100만 동이요?! 됐어요, 유심만 살게요!",
-   "note": "dạ thôi = 아니에요(부드러운 거절) · chỉ cần … thôi = ~만 있으면 돼",
-   "tags": [],
+   "tl": "Một triệu cơ á?! Thôi em ơi, anh lấy sim thôi!",
+   "rd": "못 찌에우 꺼 아?! 토이 엠 어이, 안 러이 씸 토이!",
+   "ko": "100만 동이요?! 아니에요, 유심만 살게요!",
+   "tags": [
+    "expr:cơ á"
+   ],
    "twist": false,
    "lemmas": [
     [
@@ -233,9 +242,9 @@
      "찌에우"
     ],
     [
-     "chỉ",
-     "chỉ",
-     "찌"
+     "cơ á",
+     "cơ á",
+     "꺼 아"
     ],
     [
      "lấy",
@@ -243,10 +252,13 @@
      "러이"
     ]
    ],
-   "tl_f": "Một triệu?! Thôi, chỉ lấy sim thôi!",
-   "rd_f": "못 찌에우?! 토이, 찌 러이 씸 토이!"
+   "emotion": "flustered",
+   "note": "cơ á = 북부 놀람(~라고?) · lấy … thôi = ~만 살게",
+   "tl_f": "Một triệu cơ á?! Thôi em ơi, chị lấy sim thôi!",
+   "rd_f": "못 찌에우 꺼 아?! 토이 엠 어이, 찌 러이 씸 토이!"
   }
  ],
- "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_moto_s2_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
- "b_gender": "male"
+ "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_moto_s2_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정",
+ "b_gender": "male",
+ "f_written": true
 }

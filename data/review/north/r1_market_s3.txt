@@ -1,4 +1,14 @@
 twist 5
+read cơ=꺼 nhé=녜 thèm=탬 thế=테 đấy=더이
+expr lấy cho|làm sao|xem|bây giờ|đừng
+note 1 lấy cho em … với ạ = ~ 좀 주세요(북부 공손) · thuốc = 약
+note 2 bị làm sao đấy = 어디가 안 좋아?(북부) · nói … nghe xem = 말해 봐
+note 3 lỡ = 그만 ~해 버리다 · nhiều quá = 너무 많이
+note 4 thế = 그럼(북부) · chỗ nào = 어디
+note 5 반전 시작: bụng(배)을 bún(쌀국수)으로 잘못 말함 — 성조·받침 차이
+note 6 á = 되물음 · thèm = 당기다 · cơ à = 북부 놀람(~라고?)
+note 7 cơ = 북부 정정 말끝(~라니까) · đây này = 여기 이거
+note 8 đau bụng = 배가 아프다 · đừng … nữa nhé = 이제 ~하지 마
 [m]
 1 A polite | Chị ơi, cho em mua thuốc với ạ. | 저기요, 약 좀 주세요.
 2 B polite | Em bị làm sao? Kể chị nghe nào. | 어디가 안 좋아요? 말해 봐요.

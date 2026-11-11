@@ -3,7 +3,6 @@
  "region": "R1",
  "variant": "north",
  "place": "park",
- "draft": true,
  "purpose": [
   "travel"
  ],
@@ -23,43 +22,44 @@
  "twist_type": "chaos",
  "flags": [],
  "expressions": [
-  "hông",
-  "làm",
-  "sẽ"
+  "các bà",
+  "đâu",
+  "thế này",
+  "ơ kìa",
+  "ôi giời"
  ],
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Cháu ơi, tập thể dục với các bà không?",
-   "rd": "짜우 어이, 떱 테 죽 버이 깍 바 콩?",
+   "tl": "Cháu ơi, ra tập với các bà không?",
+   "rd": "짜우 어이, 자 떱 버이 깍 바 콩?",
    "ko": "얘야, 우리랑 체조할래?",
-   "note": "tập thể dục = 운동하다 · tụi bà = 우리 할머니들",
-   "tags": [],
+   "tags": [
+    "expr:các bà"
+   ],
    "twist": false,
    "lemmas": [
     [
-     "tập thể dục",
-     "tập thể dục",
-     "떱 테 죽"
+     "tập",
+     "tập",
+     "떱"
     ]
-   ]
+   ],
+   "emotion": "cheerful",
+   "note": "cháu ơi = 얘야(조부모뻘이 부름) · các bà = 할머니들(북부, 남부는 mấy bà)"
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Vâng, cháu chưa biết tập thế nào ạ.",
-   "rd": "벙, 짜우 쯔어 비엣 떱 테 나오 아.",
-   "ko": "저 아직 어떻게 하는지 몰라요.",
-   "note": "",
-   "tags": [],
+   "tl": "Vâng, cháu đã biết tập thế nào đâu ạ.",
+   "rd": "벙, 짜우 다 비엣 떱 테 나오 더우 아.",
+   "ko": "네, 저 어떻게 하는지 하나도 몰라요.",
+   "tags": [
+    "expr:đâu"
+   ],
    "twist": false,
    "lemmas": [
-    [
-     "chưa",
-     "chưa",
-     "쯔어"
-    ],
     [
      "biết",
      "biết",
@@ -74,17 +74,23 @@
      "thế nào",
      "thế nào",
      "테 나오"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
     ]
    ],
-   "emoji": "☺️"
+   "emotion": "polite",
+   "note": "đã … đâu = 아직 ~ 못 하다(북부 부정) · thế nào = 어떻게",
+   "emoji": "😊"
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Dễ lắm! Làm giống bà này.",
-   "rd": "제 람! 람 종 바 나이.",
-   "ko": "쉬워! 할머니처럼 해 봐.",
-   "note": "làm giống = 똑같이 하다",
+   "tl": "Dễ lắm! Cứ nhìn bà mà tập này.",
+   "rd": "제 람! 끄 년 바 마 떱 나이.",
+   "ko": "엄청 쉬워! 할머니 보고 따라 해.",
    "tags": [],
    "twist": false,
    "lemmas": [
@@ -94,16 +100,23 @@
      "제"
     ],
     [
-     "Làm",
-     "làm",
-     "람"
+     "Cứ",
+     "cứ",
+     "끄"
     ],
     [
-     "giống",
-     "giống",
-     "종"
+     "nhìn",
+     "nhìn",
+     "년"
+    ],
+    [
+     "tập",
+     "tập",
+     "떱"
     ]
    ],
+   "emotion": "cheerful",
+   "note": "cứ = 그냥 · nhìn … mà tập = 보고 따라 하다",
    "emoji": "😊"
   },
   {
@@ -111,97 +124,104 @@
    "speaker": "A",
    "tl": "Vâng… một, hai, ba, bốn… thế này hả bà?",
    "rd": "벙… 못, 하이, 바, 본… 테 나이 하 바?",
-   "ko": "하나, 둘, 셋, 넷… 이렇게요?",
-   "note": "như vầy = 이렇게(남부)",
-   "tags": [],
+   "ko": "네… 하나, 둘, 셋, 넷… 이렇게요, 할머니?",
+   "tags": [
+    "expr:thế này"
+   ],
    "twist": false,
-   "lemmas": []
+   "lemmas": [],
+   "emotion": "flustered",
+   "note": "thế này hả bà = 이렇게요, 할머니?"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Giỏi quá! Mọi người ơi, làm theo cháu này!",
-   "rd": "저이 꽈! 모이 응어이 어이, 람 테오 짜우 나이!",
-   "ko": "잘한다! 여러분, 얘 따라 해요!",
-   "note": "카오스 시작: nó = 얘(친근하게 가리킴)",
-   "tags": [],
+   "tl": "Giỏi quá! Các bà ơi, tập theo cháu nó này!",
+   "rd": "조이 꽈! 깍 바 어이, 떱 테오 짜우 노 나이!",
+   "ko": "잘한다! 다들, 얘 따라 해요!",
+   "tags": [
+    "expr:các bà"
+   ],
    "twist": true,
    "lemmas": [
     [
      "Giỏi",
      "giỏi",
-     "저이"
+     "조이"
     ],
     [
-     "Mọi",
-     "mọi",
-     "모이"
-    ],
-    [
-     "người",
-     "người",
-     "응어이"
-    ],
-    [
-     "làm",
-     "làm",
-     "람"
+     "tập",
+     "tập",
+     "떱"
     ]
    ],
+   "emotion": "excited",
+   "note": "반전 시작: tập theo = 따라 하다 · cháu nó = 이 아이",
    "emoji": "🤩"
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Ơ, sao cả công viên làm theo cháu thế ạ?",
-   "rd": "어, 싸오 까 꽁 비엔 람 테오 짜우 테 아?",
-   "ko": "어, 왜 공원 사람들이 다 저를 따라 해요?",
-   "note": "",
-   "tags": [],
+   "tl": "Ơ kìa, sao các bà lại tập theo cháu ạ?",
+   "rd": "어 끼어, 싸오 깍 바 라이 떱 테오 짜우 아?",
+   "ko": "헉, 왜 할머니들이 다 저를 따라 하세요?",
+   "tags": [
+    "expr:các bà",
+    "expr:ơ kìa"
+   ],
    "twist": false,
    "lemmas": [
     [
-     "cả",
-     "cả",
-     "까"
-    ],
-    [
-     "công viên",
-     "công viên",
-     "꽁 비엔"
-    ],
-    [
-     "làm",
-     "làm",
-     "람"
+     "tập",
+     "tập",
+     "떱"
     ]
    ],
+   "emotion": "surprised",
+   "note": "ơ kìa = 어머나 · lại = 어째서",
    "emoji": "😲"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Tại cháu thành thầy mới của các bà rồi!",
-   "rd": "따이 짜우 탄 터이 머이 꾸어 깍 바 조이!",
-   "ko": "네가 우리 새 선생님이 됐으니까!",
-   "note": "thầy = 선생님",
-   "tags": [],
+   "tl": "Thì cháu thành thầy giáo mới của các bà rồi!",
+   "rd": "티 짜우 탄 터이 자오 머이 꾸어 깍 바 조이!",
+   "ko": "네가 우리 새 선생님이 됐으니까 그렇지!",
+   "tags": [
+    "expr:các bà"
+   ],
    "twist": false,
    "lemmas": [
-    [
-     "Tại",
-     "tại",
-     "따이"
-    ],
     [
      "thành",
      "thành",
      "탄"
     ],
     [
-     "thầy",
-     "thầy",
-     "터이"
+     "thầy giáo",
+     "thầy giáo",
+     "터이 자오"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ]
+   ],
+   "emotion": "amused",
+   "note": "thầy giáo mới = 새 선생님 · thì … rồi = 그야 ~됐으니까",
+   "tl_f": "Thì cháu thành cô giáo mới của các bà rồi!",
+   "rd_f": "티 짜우 탄 꼬 자오 머이 꾸어 깍 바 조이!",
+   "lemmas_f": [
+    [
+     "thành",
+     "thành",
+     "탄"
+    ],
+    [
+     "cô giáo",
+     "cô giáo",
+     "꼬 자오"
     ],
     [
      "mới",
@@ -213,22 +233,36 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Giời ơi… thế mai cháu sẽ đến sớm bà nhé.",
-   "rd": "저이 어이… 테 마이 짜우 쎄 덴 썸 바 녜.",
-   "ko": "아이고… 그럼 내일 일찍 올게요 할머니.",
-   "note": "sẽ = ~할 것이다 — 다정한 끝",
-   "tags": [],
+   "tl": "Ôi giời… thế mai cháu ra sớm hơn ạ.",
+   "rd": "오이 저이… 테 마이 짜우 자 썸 헌 아.",
+   "ko": "아이고 참… 그럼 내일은 더 일찍 나올게요.",
+   "tags": [
+    "expr:ôi giời"
+   ],
    "twist": false,
    "lemmas": [
+    [
+     "Ôi",
+     "ôi",
+     "오이"
+    ],
     [
      "sớm",
      "sớm",
      "썸"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
     ]
    ],
-   "emoji": "😳"
+   "emotion": "shy",
+   "note": "ôi giời = 아이고(북부) · ra sớm hơn = 더 일찍 나오다",
+   "emoji": "☺️"
   }
  ],
- "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_park_s2_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
- "b_gender": "female"
+ "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_park_s2_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정",
+ "b_gender": "female",
+ "f_written": true
 }

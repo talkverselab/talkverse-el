@@ -3,7 +3,6 @@
  "region": "R1",
  "variant": "north",
  "place": "moto",
- "draft": true,
  "purpose": [
   "travel"
  ],
@@ -11,9 +10,9 @@
   "travel",
   "life"
  ],
- "title": "벤탄? 벤째?",
+ "title": "호떠이? 하떠이?",
  "emoji": "🛵",
- "scene": "그랩 오토바이 픽업. 여행 온 학습자가 벤탄 시장을 벤째(두 시간 거리 지방)로 잘못 말한다",
+ "scene": "그랩 오토바이 픽업. 여행 온 학습자가 호떠이(서호)를 하떠이(시 외곽 옛 지역)로 잘못 말한다",
  "speakers": {
   "A": "{name}",
   "B": "chú(그랩 기사)"
@@ -22,35 +21,29 @@
  "twist": 4,
  "flags": [],
  "expressions": [
-  "vâng",
-  "hả",
-  "nhé",
-  "lắm",
-  "đi đâu"
+  "cháu",
+  "mũ",
+  "tạm",
+  "nhầm",
+  "cơ"
  ],
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Cháu đặt xe ôm à? Đội mũ vào đi.",
-   "rd": "짜우 닷 쎄 옴 아? 도이 무 바오 디.",
+   "tl": "Cháu gọi xe à? Đội mũ vào đi cháu.",
+   "rd": "짜우 고이 쎄 아? 도이 무 바오 디 짜우.",
    "ko": "오토바이 부른 거지? 헬멧 써.",
-   "note": "nón = 모자·헬멧(남부 nón bảo hiểm). vô = 들어가다(남부)",
    "tags": [
-    "expr:hả",
-    "expr:nè"
+    "expr:cháu",
+    "expr:mũ"
    ],
    "twist": false,
    "lemmas": [
     [
-     "đặt",
-     "đặt",
-     "닷"
-    ],
-    [
-     "xe ôm",
-     "xe ôm",
-     "쎄 옴"
+     "gọi",
+     "gọi",
+     "고이"
     ],
     [
      "Đội",
@@ -62,18 +55,19 @@
      "mũ",
      "무"
     ]
-   ]
+   ],
+   "emotion": "cheerful",
+   "note": "gọi xe = 차 부르다 · mũ = 헬멧(북부, 남부는 nón)"
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Vâng, cảm ơn chú. Mà mũ hơi nhỏ ạ.",
-   "rd": "벙, 깜 언 쭈. 마 무 허이 뇨 아.",
-   "ko": "고맙습니다 아저씨. 근데 헬멧이 좀 작아요.",
-   "note": "hơi = 좀·약간",
+   "tl": "Vâng, cháu cảm ơn. Mà mũ này hơi chật chú ạ.",
+   "rd": "벙, 짜우 깜 언. 마 무 나이 허이 쩟 쭈 아.",
+   "ko": "네, 고맙습니다. 근데 헬멧이 좀 작아요 아저씨.",
    "tags": [
-    "expr:cảm ơn",
-    "expr:hơi"
+    "expr:cháu",
+    "expr:mũ"
    ],
    "twist": false,
    "lemmas": [
@@ -93,95 +87,101 @@
      "허이"
     ],
     [
-     "nhỏ",
-     "nhỏ",
-     "뇨"
+     "chật",
+     "chật",
+     "쩟"
     ]
    ],
-   "emoji": "🙂"
+   "emotion": "polite",
+   "note": "chật = 꽉 끼다 · chú ạ = 아저씨(공손)",
+   "emoji": "🙏"
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Đầu cháu to thế! App không hiện địa chỉ, đi đâu?",
-   "rd": "더우 짜우 또 테! 앱 콩 히엔 디어 찌, 디 더우?",
-   "ko": "머리 엄청 크네! 근데 앱에 목적지가 안 떠, 어디 가?",
-   "note": "đi đâu = 어디 가",
+   "tl": "Đội tạm đi! Mà app bị lỗi rồi, cháu đi đâu đấy?",
+   "rd": "도이 땀 디! 마 앱 비 로이 조이, 짜우 디 더우 더이?",
+   "ko": "일단 그냥 써! 근데 앱이 오류 났네, 어디 가?",
    "tags": [
-    "expr:quá",
-    "expr:đi đâu"
+    "expr:cháu",
+    "expr:tạm"
    ],
    "twist": false,
    "lemmas": [
     [
-     "Đầu",
-     "đầu",
-     "더우"
+     "Đội",
+     "đội",
+     "도이"
     ],
     [
-     "hiện",
-     "hiện",
-     "히엔"
+     "tạm",
+     "tạm",
+     "땀"
     ],
     [
-     "địa chỉ",
-     "địa chỉ",
-     "디어 찌"
+     "bị",
+     "bị",
+     "비"
+    ],
+    [
+     "lỗi",
+     "lỗi",
+     "로이"
     ],
     [
      "đâu",
      "đâu",
      "더우"
     ]
-   ]
+   ],
+   "emotion": "amused",
+   "note": "đội tạm = 일단 쓰다 · bị lỗi = 오류 나다",
+   "emoji": "😆"
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Chợ… chợ Bến Tre chú ạ.",
-   "rd": "쩌… 쩌 벤 쩨 쭈 아.",
-   "ko": "시장… 벤째 시장이요, 아저씨.",
-   "note": "반전 시작: Bến Thành(벤탄 시장)을 Bến Tre(두 시간 거리 지방)로 잘못 말함",
+   "tl": "Dạ, cho cháu ra Hồ… Hà Tây nhé chú.",
+   "rd": "자, 쪼 짜우 자 호… 하 떠이 녜 쭈.",
+   "ko": "호… 하떠이로 가 주세요, 아저씨.",
    "tags": [
-    "twist:말실수"
+    "twist:말실수",
+    "expr:cháu"
    ],
    "twist": true,
    "lemmas": [
     [
-     "Chợ",
-     "chợ",
-     "쩌"
+     "Hồ",
+     "hồ",
+     "호"
     ],
     [
-     "chợ",
-     "chợ",
-     "쩌"
-    ],
-    [
-     "Bến Tre",
-     "bến tre",
-     "벤 쩨"
+     "Hà Tây",
+     "hà tây",
+     "하 떠이"
     ]
    ],
-   "emoji": "🙂"
+   "emotion": "polite",
+   "note": "반전 시작: Hồ Tây(서호)를 Hà Tây로 잘못 말함"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Bến Tre à? Xa lắm, năm trăm nghìn nhé!",
-   "rd": "벤 쩨 아? 싸 람, 남 짬 응인 녜!",
-   "ko": "벤째? 엄청 멀어, 50만 동이다!",
-   "note": "ngồi chắc = 꽉 잡고 앉다 · xa = 멀다",
-   "tags": [
-    "expr:lắm",
-    "expr:lận"
-   ],
+   "tl": "Hà Tây á? Xa thế, ba trăm nghìn đấy nhé!",
+   "rd": "하 떠이 아? 싸 테, 바 짬 응인 더이 녜!",
+   "ko": "하떠이? 엄청 먼데, 30만 동이다!",
+   "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Bến Tre",
-     "bến tre",
-     "벤 쩨"
+     "Hà Tây",
+     "hà tây",
+     "하 떠이"
+    ],
+    [
+     "á",
+     "á",
+     "아"
     ],
     [
      "trăm",
@@ -194,100 +194,106 @@
      "응인"
     ]
    ],
-   "emoji": "😆"
+   "emotion": "surprised",
+   "note": "xa thế = 그렇게 멀어 · ba trăm nghìn = 30만(북부 nghìn)",
+   "emoji": "😲"
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Vâng… vâng ạ. Ơ, sao chú lại đi lên cầu thế ạ?",
-   "rd": "벙… 벙 아. 어, 싸오 쭈 라이 디 렌 꺼우 테 아?",
-   "ko": "네… 네. 어, 왜 다리 위로 가세요?",
-   "note": "카오스: 기사가 진짜 벤째로 출발함. cầu = 다리",
-   "tags": [
-    "expr:dạ không"
-   ],
+   "tl": "Vâng… vâng ạ. Ơ, sao lại ra đường cao tốc hả chú?",
+   "rd": "벙… 벙 아. 어, 싸오 라이 자 드엉 까오 똑 하 쭈?",
+   "ko": "네… 알겠어요. 어, 왜 고속도로로 나가요 아저씨?",
+   "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "cầu",
-     "cầu",
-     "꺼우"
+     "đường cao tốc",
+     "đường cao tốc",
+     "드엉 까오 똑"
     ]
    ],
-   "emoji": "😮"
+   "segs": [
+    [
+     "polite",
+     "Vâng… vâng ạ."
+    ],
+    [
+     "surprised",
+     "Ơ, sao lại ra đường cao tốc hả chú?"
+    ]
+   ],
+   "note": "đường cao tốc = 고속도로"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Đi Bến Tre thì phải qua cầu chứ!",
-   "rd": "디 벤 쩨 티 파이 꽈 꺼우 쯔!",
-   "ko": "벤째 가려면 다리 건너야지!",
-   "note": "thì = ~하면 · phải = ~해야 해",
-   "tags": [
-    "expr:thôi",
-    "expr:nha"
-   ],
+   "tl": "Thì đi Hà Tây chẳng đi đường này à!",
+   "rd": "티 디 하 떠이 짱 디 드엉 나이 아!",
+   "ko": "하떠이 가려면 이 길로 가야지!",
+   "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Bến Tre",
-     "bến tre",
-     "벤 쩨"
+     "Hà Tây",
+     "hà tây",
+     "하 떠이"
     ],
     [
-     "phải",
-     "phải",
-     "파이"
+     "chẳng",
+     "chẳng",
+     "짱"
     ],
     [
-     "cầu",
-     "cầu",
-     "꺼우"
+     "đường",
+     "đường",
+     "드엉"
     ]
    ],
-   "emoji": "😂"
+   "emotion": "teasing",
+   "note": "chẳng … à = ~ 아니고 뭐야(북부 반문)",
+   "emoji": "😜"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Không phải ạ! Chợ Bến Thành ạ, chú quay đầu hộ cháu!",
-   "rd": "콩 파이 아! 쩌 벤 탄 아, 쭈 꽈이 더우 호 짜우!",
-   "ko": "아니에요! 벤탄 시장이요, 유턴 좀 해 주세요!",
-   "note": "quay đầu = 유턴 · giùm = ~해 주세요(남부) — 외우고 싶은 한 줄",
+   "tl": "Chết, cháu nhầm! Hồ Tây cơ chú ơi, quay lại giúp cháu!",
+   "rd": "쩻, 짜우 념! 호 떠이 꺼 쭈 어이, 꽈이 라이 줍 짜우!",
+   "ko": "아차, 잘못 말했어요! 호떠이요 아저씨, 돌아가 주세요!",
    "tags": [
-    "expr:chậm chậm"
+    "expr:cháu",
+    "expr:nhầm",
+    "expr:cơ"
    ],
    "twist": false,
    "lemmas": [
     [
-     "phải",
-     "phải",
-     "파이"
+     "Chết",
+     "chết",
+     "쩻"
     ],
     [
-     "Chợ",
-     "chợ",
-     "쩌"
+     "nhầm",
+     "nhầm",
+     "념"
     ],
     [
-     "Bến Thành",
-     "bến thành",
-     "벤 탄"
+     "Hồ Tây cơ",
+     "hồ tây cơ",
+     "호 떠이 꺼"
     ],
     [
-     "đầu",
-     "đầu",
-     "더우"
-    ],
-    [
-     "hộ",
-     "hộ",
-     "호"
+     "giúp",
+     "giúp",
+     "줍"
     ]
-   ]
+   ],
+   "emotion": "flustered",
+   "note": "chết = 아차 · nhầm = 잘못 알다(북부) · cơ = 정정 말끝"
   }
  ],
  "twist_type": "chaos",
- "review": "2026-11-03 남부판에서 북부식으로 옮김(같은 내용·같은 장면 컷). Gemini 북부 검수 반영(data/review/dialogues/r1_moto_s1_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
- "b_gender": "male"
+ "review": "2026-11-03 남부판에서 북부식으로 옮김(같은 내용·같은 장면 컷). Gemini 북부 검수 반영(data/review/dialogues/r1_moto_s1_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정",
+ "b_gender": "male",
+ "f_written": true
 }

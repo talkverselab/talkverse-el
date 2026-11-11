@@ -1,0 +1,29 @@
+twist 5
+read cơ=꺼 nhé=녜 thèm=탬 thế=테 đấy=더이
+expr lấy cho|làm sao|xem|bây giờ|đừng
+note 1 lấy cho em … với ạ = ~ 좀 주세요(북부 공손) · thuốc = 약
+note 2 bị làm sao đấy = 어디가 안 좋아?(북부) · nói … nghe xem = 말해 봐
+note 3 lỡ = 그만 ~해 버리다 · nhiều quá = 너무 많이
+note 4 thế = 그럼(북부) · chỗ nào = 어디
+note 5 반전 시작: bụng(배)을 bún(쌀국수)으로 잘못 말함 — 성조·받침 차이
+note 6 á = 되물음 · thèm = 당기다 · cơ à = 북부 놀람(~라고?)
+note 7 cơ = 북부 정정 말끝(~라니까) · đây này = 여기 이거
+note 8 đau bụng = 배가 아프다 · đừng … nữa nhé = 이제 ~하지 마
+[m]
+1 A polite | Chị ơi, lấy cho em ít thuốc với ạ. | 저기요, 약 좀 주세요.
+2 B polite | Em bị làm sao đấy? Nói chị nghe xem. | 어디가 안 좋아요? 말해 봐요.
+3 A polite | Dạ hôm qua em lỡ ăn nhiều quá ạ. | 어제 너무 많이 먹어버렸어요.
+4 B polite | Thế bây giờ đang đau ở chỗ nào? | 그래서 지금 어디가 아파요?
+5 A flustered | Dạ em đau bún. Đau bún lắm chị ạ. | 저… 분이 아파요. 분이 엄청 아파요.
+6 B surprised | Bún á? Lại còn thèm ăn bún nữa cơ à? | 분이요? 또 분이 먹고 싶다고요?
+7 A shout | Dạ không! Bụng cơ! Cái bụng đây này chị ơi! | 아니요! 배요! 이 배라고요!
+8 B amused | À đau bụng. Uống thuốc đi, đừng ăn bún nữa nhé! | 아, 배가 아프구나. 약 먹고 분은 그만 먹어요!
+[f]
+1 A polite | Chị ơi, lấy cho em ít thuốc với ạ. | 저기요, 약 좀 주세요.
+2 B polite | Em bị làm sao đấy? Nói chị nghe xem. | 어디가 안 좋아요? 말해 봐요.
+3 A polite | Dạ hôm qua em lỡ ăn nhiều quá ạ. | 어제 너무 많이 먹어버렸어요.
+4 B polite | Thế bây giờ đang đau ở chỗ nào? | 그래서 지금 어디가 아파요?
+5 A flustered | Dạ em đau bún. Đau bún lắm chị ạ. | 저… 분이 아파요. 분이 엄청 아파요.
+6 B surprised | Bún á? Lại còn thèm ăn bún nữa cơ à? | 분이요? 또 분이 먹고 싶다고요?
+7 A shout | Dạ không! Bụng cơ! Cái bụng đây này chị ơi! | 아니요! 배요! 이 배라고요!
+8 B amused | À đau bụng. Uống thuốc đi, đừng ăn bún nữa nhé! | 아, 배가 아프구나. 약 먹고 분은 그만 먹어요!

@@ -3,7 +3,6 @@
  "region": "R1",
  "variant": "north",
  "place": "moto",
- "draft": true,
  "purpose": [
   "travel"
  ],
@@ -24,43 +23,45 @@
  "flags": [],
  "expressions": [
   "chứ",
-  "làm gì có",
-  "hông",
-  "ai",
-  "mà"
+  "tiền lẻ",
+  "ôi giời",
+  "hộ",
+  "miễn"
  ],
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Chú ơi, xe này có đi chợ Đồng Xuân không ạ?",
-   "rd": "쭈 어이, 쎄 나이 꼬 디 쩌 동 쑤언 콩 아?",
-   "ko": "아저씨, 이 버스 동쑤언 시장 가요?",
-   "note": "",
+   "tl": "Chú ơi, xe này có qua phố cổ không ạ?",
+   "rd": "쭈 어이, 쎄 나이 꼬 꽈 포 꼬 콩 아?",
+   "ko": "아저씨, 이 버스 구시가지 가요?",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "chợ",
-     "chợ",
-     "쩌"
+     "phố",
+     "phố",
+     "포"
     ],
     [
-     "Đồng Xuân",
-     "đồng xuân",
-     "동 쑤언"
+     "cổ",
+     "cổ",
+     "꼬"
     ]
    ],
+   "emotion": "polite",
+   "note": "phố cổ = 구시가지 · có qua … không = ~ 지나가요?",
    "emoji": "😊"
   },
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Có chứ cháu! Lên đi, bảy nghìn thôi.",
-   "rd": "꼬 쯔 짜우! 렌 디, 바이 응인 토이.",
-   "ko": "가지! 타, 7천 동밖에 안 해.",
-   "note": "chứ = 당연하지(강조)",
-   "tags": [],
+   "tl": "Có chứ cháu! Lên đi, tám nghìn thôi nhé.",
+   "rd": "꼬 쯔 짜우! 렌 디, 땀 응인 토이 녜.",
+   "ko": "가고말고! 어서 타, 8천 동이야.",
+   "tags": [
+    "expr:chứ"
+   ],
    "twist": false,
    "lemmas": [
     [
@@ -68,22 +69,29 @@
      "nghìn",
      "응인"
     ]
-   ]
+   ],
+   "emotion": "cheerful",
+   "note": "có chứ = 그럼(당연)",
+   "emoji": "😄"
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Vâng… cháu chỉ có tờ năm trăm nghìn.",
-   "rd": "벙… 짜우 찌 꼬 떠 남 짬 응인.",
-   "ko": "저… 50만 동짜리밖에 없어요.",
-   "note": "tờ = 장(지폐)",
+   "tl": "Chết, cháu lại toàn tờ năm trăm nghìn thôi ạ.",
+   "rd": "쩻, 짜우 라이 또안 떠 남 짬 응인 토이 아.",
+   "ko": "어쩌죠, 50만 동짜리밖에 없는데요.",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "chỉ",
-     "chỉ",
-     "찌"
+     "Chết",
+     "chết",
+     "쩻"
+    ],
+    [
+     "toàn",
+     "toàn",
+     "또안"
     ],
     [
      "tờ",
@@ -91,51 +99,72 @@
      "떠"
     ],
     [
-     "trăm nghìn",
-     "trăm nghìn",
-     "짬 응인"
+     "trăm",
+     "trăm",
+     "짬"
+    ],
+    [
+     "nghìn",
+     "nghìn",
+     "응인"
     ]
-   ]
+   ],
+   "emotion": "flustered",
+   "note": "chết = 어쩌지 · toàn tờ = 온통 ~짜리 지폐",
+   "emoji": "😅"
   },
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Giời ơi, năm trăm? Chú làm gì có tiền trả lại.",
-   "rd": "저이 어이, 남 짬? 쭈 람 지 꼬 띠엔 짜 라이.",
-   "ko": "아이고, 50만? 거스름돈이 없는데.",
-   "note": "tiền thối = 거스름돈(남부)",
-   "tags": [],
+   "tl": "Ôi giời, năm trăm á? Lấy đâu ra tiền lẻ!",
+   "rd": "오이 저이, 남 짬 아? 러이 더우 자 띠엔 레!",
+   "ko": "아이고, 50만? 거스름돈이 어디 있다고!",
+   "tags": [
+    "expr:tiền lẻ",
+    "expr:ôi giời"
+   ],
    "twist": false,
    "lemmas": [
+    [
+     "Ôi",
+     "ôi",
+     "오이"
+    ],
     [
      "trăm",
      "trăm",
      "짬"
     ],
     [
-     "làm gì",
-     "làm gì",
-     "람 지"
+     "á",
+     "á",
+     "아"
     ],
     [
-     "tiền",
-     "tiền",
-     "띠엔"
+     "Lấy",
+     "lấy",
+     "러이"
     ],
     [
-     "trả",
-     "trả",
-     "짜"
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "tiền lẻ",
+     "tiền lẻ",
+     "띠엔 레"
     ]
-   ]
+   ],
+   "emotion": "surprised",
+   "note": "ôi giời = 아이고 · lấy đâu ra = 어디서 나 · tiền lẻ = 잔돈"
   },
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Thế… cháu phải xuống ạ?",
-   "rd": "테… 짜우 파이 쑤옹 아?",
-   "ko": "그럼… 내려야 해요?",
-   "note": "",
+   "tl": "Thế… cháu phải xuống xe hả chú?",
+   "rd": "테… 짜우 파이 쑤옹 쎄 하 쭈?",
+   "ko": "그럼… 저 내려야 해요, 아저씨?",
    "tags": [],
    "twist": false,
    "lemmas": [
@@ -145,16 +174,19 @@
      "파이"
     ]
    ],
-   "emoji": "😢"
+   "emotion": "worried",
+   "note": "phải xuống xe = 내려야 하다"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Từ từ đã! Ai có tiền lẻ không? Trả hộ cháu này!",
-   "rd": "뜨 뜨 다! 아이 꼬 띠엔 레 콩? 짜 호 짜우 나이!",
-   "ko": "잠깐! 잔돈 있는 분? 이 애 것 좀 내 주세요!",
-   "note": "카오스 시작: tiền lẻ = 잔돈 · ai = 누구",
-   "tags": [],
+   "tl": "Từ từ! Ai có tiền lẻ trả hộ cậu này với!",
+   "rd": "뜨 뜨! 아이 꼬 띠엔 레 짜 호 꺼우 나이 버이!",
+   "ko": "잠깐만! 잔돈 있는 분, 이 총각 차비 좀 내 줘요!",
+   "tags": [
+    "expr:tiền lẻ",
+    "expr:hộ"
+   ],
    "twist": true,
    "lemmas": [
     [
@@ -168,7 +200,7 @@
      "띠엔 레"
     ],
     [
-     "Trả",
+     "trả",
      "trả",
      "짜"
     ],
@@ -178,16 +210,48 @@
      "호"
     ]
    ],
-   "emoji": "😱"
+   "emotion": "shout",
+   "note": "반전 시작: trả hộ = 대신 내 주다(북부 hộ)",
+   "tl_f": "Từ từ! Ai có tiền lẻ trả hộ cô bé này với!",
+   "rd_f": "뜨 뜨! 아이 꼬 띠엔 레 짜 호 꼬 배 나이 버이!",
+   "ko_f": "잠깐만! 잔돈 있는 분, 이 아가씨 차비 좀 내 줘요!",
+   "lemmas_f": [
+    [
+     "Từ từ",
+     "từ từ",
+     "뜨 뜨"
+    ],
+    [
+     "tiền lẻ",
+     "tiền lẻ",
+     "띠엔 레"
+    ],
+    [
+     "trả",
+     "trả",
+     "짜"
+    ],
+    [
+     "hộ",
+     "hộ",
+     "호"
+    ],
+    [
+     "bé",
+     "bé",
+     "배"
+    ]
+   ]
   },
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Ơ… sao mọi người trả tiền hộ cháu thế ạ?",
-   "rd": "어… 싸오 모이 응어이 짜 띠엔 호 짜우 테 아?",
-   "ko": "어… 왜 다들 제 차비를 내 줘요?",
-   "note": "",
-   "tags": [],
+   "tl": "Ơ… sao mọi người lại trả hộ cháu thế ạ?",
+   "rd": "어… 싸오 모이 응어이 라이 짜 호 짜우 테 아?",
+   "ko": "어… 왜 다들 제 차비를 내 주세요?",
+   "tags": [
+    "expr:hộ"
+   ],
    "twist": false,
    "lemmas": [
     [
@@ -206,26 +270,24 @@
      "짜"
     ],
     [
-     "tiền",
-     "tiền",
-     "띠엔"
-    ],
-    [
      "hộ",
      "hộ",
      "호"
     ]
    ],
+   "emotion": "surprised",
+   "note": "ơ = 어? · mọi người = 다들",
    "emoji": "😮"
   },
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Người ở đây tốt bụng mà… chú cũng không lấy tiền!",
-   "rd": "응어이 어 더이 똣 붕 마… 쭈 꿍 콩 러이 띠엔!",
-   "ko": "여기 사람들 인심 좋거든… 아저씨도 돈 안 받을게!",
-   "note": "tốt bụng = 마음씨 좋다 — 다정한 끝",
-   "tags": [],
+   "tl": "Người Hà Nội tốt bụng mà, thôi chú miễn luôn!",
+   "rd": "응어이 하 노이 똣 붕 마, 토이 쭈 미엔 루온!",
+   "ko": "하노이 인심이 원래 후해, 아저씨도 그냥 태워 줄게!",
+   "tags": [
+    "expr:miễn"
+   ],
    "twist": false,
    "lemmas": [
     [
@@ -234,14 +296,9 @@
      "응어이"
     ],
     [
-     "ở",
-     "ở",
-     "어"
-    ],
-    [
-     "đây",
-     "đây",
-     "더이"
+     "Hà Nội",
+     "hà nội",
+     "하 노이"
     ],
     [
      "tốt bụng",
@@ -249,18 +306,16 @@
      "똣 붕"
     ],
     [
-     "lấy",
-     "lấy",
-     "러이"
-    ],
-    [
-     "tiền",
-     "tiền",
-     "띠엔"
+     "miễn",
+     "miễn",
+     "미엔"
     ]
-   ]
+   ],
+   "emotion": "gentle",
+   "note": "tốt bụng = 인심 좋다 · miễn = 면제하다"
   }
  ],
- "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_moto_s4_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_moto_s4_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
- "b_gender": "male"
+ "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_moto_s4_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_moto_s4_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정",
+ "b_gender": "male",
+ "f_written": true
 }

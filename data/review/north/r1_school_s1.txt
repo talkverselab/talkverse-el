@@ -1,4 +1,14 @@
 twist 7
+read cậu=꺼우 nhé=녜 nhỉ=니 thật=텃 thế=테 to=또 tớ=떠 ôi=오이 đấy=더이
+expr cậu|tớ|à|thật á|khó
+note 1 cậu ơi = 저기(북부 또래 호칭) · à = ~야?
+note 2 đúng rồi = 맞아 · hay thế = 어떻게 그렇게
+note 3 nãy = 아까 · đọc to = 크게 읽다
+note 4 ngại = 창피하다(북부) · tớ = 나(북부 또래)
+note 5 tớ dạy …, cậu dạy … = 내가 ~ 가르쳐 줄게, 너는 ~
+note 6 thật á = 진짜?(북부) · nhỉ = ~할까?
+note 7 반전: 사랑 고백 문장을 배우자고 함
+note 8 câu đấy = 그 말(북부 đấy) · khó dạy = 가르치기 어렵다
 [m]
 1 B cheerful | Cậu ơi, cậu là người Hàn à? | 저기, 한국 사람이에요?
 2 A surprised | Ừ đúng rồi. Mà sao cậu biết hay thế? | 맞아요. 근데 어떻게 그렇게 잘 아세요?

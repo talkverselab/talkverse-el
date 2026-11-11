@@ -1,4 +1,14 @@
 twist 4
+read chẳng=짱 cơ=꺼 hà=하 mũ=무 nghìn=응인 nhé=녜 nhầm=념 thế=테 tạm=땀 tốc=똑 vào=바오 vâng=벙 đấy=더이 ơ=어
+expr cháu|mũ|tạm|nhầm|cơ
+note 1 gọi xe = 차 부르다 · mũ = 헬멧(북부, 남부는 nón)
+note 2 chật = 꽉 끼다 · chú ạ = 아저씨(공손)
+note 3 đội tạm = 일단 쓰다 · bị lỗi = 오류 나다
+note 4 반전 시작: Hồ Tây(서호)를 Hà Tây로 잘못 말함
+note 5 xa thế = 그렇게 멀어 · ba trăm nghìn = 30만(북부 nghìn)
+note 6 đường cao tốc = 고속도로
+note 7 chẳng … à = ~ 아니고 뭐야(북부 반문)
+note 8 chết = 아차 · nhầm = 잘못 알다(북부) · cơ = 정정 말끝
 [m]
 1 B cheerful | Cháu đặt xe à? Đội mũ vào đi. | 오토바이 부른 거지? 헬멧 써.
 2 A polite | Dạ, cảm ơn chú. Mà mũ này hơi chật ạ. | 고맙습니다 아저씨. 근데 헬멧이 좀 작네요.

@@ -1,0 +1,29 @@
+twist 6
+read cơ=꺼 dưng=증 nhầm=념 sang=상 thế=테 vâng=벙
+expr sang|nhầm|xem nào|tự dưng|cơ à
+note 1 sang = (외국에서) 건너오다(북부)
+note 2 vâng … ạ = 네(공손) · em = 나(손위 심사관에게)
+note 3 ở lại bao lâu = 얼마나 머물러요
+note 4 반전 시작: à nhầm = 아, 잘못 말했다
+note 5 nói rõ lại = 다시 정확히 말하다 · xem nào = ~해 보세요(북부)
+note 6 tự dưng = 갑자기(북부) · lại muốn = 또 ~하고 싶다
+note 7 cửa khẩu = 입국 심사대 · cơ à = 북부 놀람
+note 8 được không anh = ~해도 될까요
+[m]
+1 B polite | Anh sang Việt Nam làm gì thế? | 베트남에 무슨 일로 오셨어요?
+2 A polite | Vâng, em đi du lịch ạ. | 네, 여행 왔어요.
+3 B polite | Anh ở lại bao lâu? | 얼마나 머무르세요?
+4 A flustered | Dạ, một tuần. À nhầm, một tháng ạ! | 네, 일주일이요. 아, 잘못 말했다, 한 달이요!
+5 B stiff | Một tuần hay một tháng? Anh nói rõ lại xem nào. | 일주일이에요, 한 달이에요? 정확히 다시 말씀해 보세요.
+6 A shy | Vâng… tự dưng em lại muốn ở lâu hơn ạ. | 네… 갑자기 더 오래 있고 싶어져서요.
+7 B amused | Chưa qua cửa khẩu mà đã mê Việt Nam rồi cơ à? | 아직 입국 심사대도 안 지났는데 벌써 베트남에 반했어요?
+8 A gentle | Vâng ạ! Cho em ở một tháng được không anh? | 네! 저 한 달 있어도 될까요?
+[f]
+1 B polite | Chị sang Việt Nam làm gì thế? | 베트남에 무슨 일로 오셨어요?
+2 A polite | Vâng, em đi du lịch ạ. | 네, 여행 왔어요.
+3 B polite | Chị ở lại bao lâu? | 얼마나 머무르세요?
+4 A flustered | Dạ, một tuần. À nhầm, một tháng ạ! | 네, 일주일이요. 아, 잘못 말했다, 한 달이요!
+5 B stiff | Một tuần hay một tháng? Chị nói rõ lại xem nào. | 일주일이에요, 한 달이에요? 정확히 다시 말씀해 보세요.
+6 A shy | Vâng… tự dưng em lại muốn ở lâu hơn ạ. | 네… 갑자기 더 오래 있고 싶어져서요.
+7 B amused | Chưa qua cửa khẩu mà đã mê Việt Nam rồi cơ à? | 아직 입국 심사대도 안 지났는데 벌써 베트남에 반했어요?
+8 A gentle | Vâng ạ! Cho em ở một tháng được không anh? | 네! 저 한 달 있어도 될까요?

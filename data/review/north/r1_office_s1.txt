@@ -1,4 +1,14 @@
 twist 6
+read chầu=쩌우 cơ=꺼 khao=카오 nhé=녜 nhầm=념 thế=테 tầng=떵 vào=바오 vâng=벙 ơ=어
+expr chị ơi|tầng|nhầm|cơ mà|khao
+note 1 sân thượng = 옥상 · ở đâu thế ạ = 어디예요(북부 공손)
+note 2 tầng = 층 · đằng kia kìa = 저기요
+note 3 em cảm ơn chị ạ = 감사합니다(공손)
+note 4 반전 시작: phòng họp = 회의실 · ơ kìa = 어머
+note 5 tưởng = ~인 줄 알다 · bảo = 말하다(북부)
+note 6 thôi chết = 큰일 · nhầm = 착각하다 · hai mốt = 21(구어)
+note 7 cơ mà = 근데(북부) · sếp = 상사
+note 8 chầu = 한 턴(한 번 쏘기) · khao = 한턱내다
 [m]
 1 A polite | Chị ơi, quán cà phê sân thượng ở đâu ạ? | 저기요, 옥상 카페가 어디예요?
 2 B polite | Tầng mười hai nhé, em đi thang máy đằng kia. | 12층이에요, 저기 엘리베이터 타면 돼요.

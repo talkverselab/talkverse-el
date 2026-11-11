@@ -1,4 +1,14 @@
 twist 6
+read cậu=꺼우 dùng=중 hẳn=한 kèo=깨오 nhé=녜 thật=텃 thế=테 tớ=떠 đấy=더이 ơ=어
+expr chúng mình|tụi mình|khác gì|hẳn|chốt kèo
+note 1 khác gì nhau = 뭐가 달라 · cậu ơi = 북부 또래 호칭
+note 2 như nhau = 똑같다 · trong Nam = 남부(북부 사람이 남쪽을 가리킬 때)
+note 3 ngoài Bắc = 북부(북부 쪽에서 말할 때 ngoài)
+note 4 tình cảm = 다정하다 · hơn hẳn = 훨씬
+note 5 tập nói = 말 연습하다 · chúng mình = 우리(북부)
+note 6 반전: 연습 문장을 진짜 초대로 받아들임 · đi luôn = 당장 가자
+note 7 đặt câu = 문장 만들기
+note 8 chốt kèo = 약속 확정(구어) · không biết đâu = 몰라
 [m]
 1 A polite | Cậu ơi, "chúng mình" với "tụi mình" khác gì nhau? | 저기, '쭝민'이랑 '뚜이민'은 뭐가 달라요?
 2 B cheerful | Giống nhau thôi. Người Bắc hay nói "chúng mình". | 같은 뜻이에요. 북부 사람들은 '쭝민'을 자주 써요.

@@ -3,7 +3,6 @@
  "region": "R1",
  "variant": "north",
  "place": "moto",
- "draft": true,
  "purpose": [
   "travel"
  ],
@@ -22,21 +21,22 @@
  "twist_type": "emotion",
  "flags": [],
  "expressions": [
-  "làm gì",
-  "lại",
-  "muốn",
-  "đã",
-  "mà"
+  "sang",
+  "nhầm",
+  "xem nào",
+  "tự dưng",
+  "cơ à"
  ],
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Anh đến Việt Nam làm gì?",
-   "rd": "안 덴 비엣 남 람 지?",
+   "tl": "Anh sang Việt Nam làm gì thế?",
+   "rd": "안 상 비엣 남 람 지 테?",
    "ko": "베트남에 무슨 일로 오셨어요?",
-   "note": "làm gì = 무엇을 하러",
-   "tags": [],
+   "tags": [
+    "expr:sang"
+   ],
    "twist": false,
    "lemmas": [
     [
@@ -55,16 +55,18 @@
      "지"
     ]
    ],
-   "tl_f": "Chị đến Việt Nam làm gì?",
-   "rd_f": "찌 덴 비엣 남 람 지?"
+   "emotion": "polite",
+   "note": "sang = (외국에서) 건너오다(북부)",
+   "tl_f": "Chị sang Việt Nam làm gì thế?",
+   "rd_f": "찌 상 비엣 남 람 지 테?",
+   "emoji": "😊"
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Tôi đi du lịch ạ.",
-   "rd": "또이 디 주 릭 아.",
-   "ko": "여행 왔어요.",
-   "note": "tôi = 저(격식 — 공무원 앞)",
+   "tl": "Vâng, em đi du lịch ạ.",
+   "rd": "벙, 엠 디 주 릭 아.",
+   "ko": "네, 여행 왔어요.",
    "tags": [],
    "twist": false,
    "lemmas": [
@@ -74,6 +76,8 @@
      "주 릭"
     ]
    ],
+   "emotion": "polite",
+   "note": "vâng … ạ = 네(공손) · em = 나(손위 심사관에게)",
    "emoji": "🙏"
   },
   {
@@ -82,7 +86,6 @@
    "tl": "Anh ở lại bao lâu?",
    "rd": "안 어 라이 바오 러우?",
    "ko": "얼마나 머무르세요?",
-   "note": "ở lại = 머무르다 · bao lâu = 얼마 동안",
    "tags": [],
    "twist": false,
    "lemmas": [
@@ -97,17 +100,20 @@
      "바오 러우"
     ]
    ],
+   "emotion": "polite",
+   "note": "ở lại bao lâu = 얼마나 머물러요",
    "tl_f": "Chị ở lại bao lâu?",
    "rd_f": "찌 어 라이 바오 러우?"
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Một tuần ạ. À không, một tháng ạ!",
-   "rd": "못 뚜언 아. 아 콩, 못 탕 아!",
-   "ko": "일주일이요. 아, 아니, 한 달이요!",
-   "note": "",
-   "tags": [],
+   "tl": "Dạ, một tuần. À nhầm, một tháng ạ!",
+   "rd": "자, 못 뚜언. 아 념, 못 탕 아!",
+   "ko": "네, 일주일이요. 아, 잘못 말했다, 한 달이요!",
+   "tags": [
+    "expr:nhầm"
+   ],
    "twist": false,
    "lemmas": [
     [
@@ -116,21 +122,29 @@
      "뚜언"
     ],
     [
+     "À nhầm",
+     "à nhầm",
+     "아 념"
+    ],
+    [
      "tháng",
      "tháng",
      "탕"
     ]
    ],
+   "emotion": "flustered",
+   "note": "반전 시작: à nhầm = 아, 잘못 말했다",
    "emoji": "😅"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Một tuần hay một tháng? Anh nói lại đi.",
-   "rd": "못 뚜언 하이 못 탕? 안 노이 라이 디.",
-   "ko": "일주일이에요, 한 달이에요? 다시 말씀하세요.",
-   "note": "nói lại giùm = 다시 말해 주세요(부드럽게)",
-   "tags": [],
+   "tl": "Một tuần hay một tháng? Anh nói rõ lại xem nào.",
+   "rd": "못 뚜언 하이 못 탕? 안 노이 조 라이 쎔 나오.",
+   "ko": "일주일이에요, 한 달이에요? 정확히 다시 말씀해 보세요.",
+   "tags": [
+    "expr:xem nào"
+   ],
    "twist": false,
    "lemmas": [
     [
@@ -147,25 +161,38 @@
      "nói",
      "nói",
      "노이"
+    ],
+    [
+     "rõ",
+     "rõ",
+     "조"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
     ]
    ],
-   "tl_f": "Một tuần hay một tháng? Chị nói lại đi.",
-   "rd_f": "못 뚜언 하이 못 탕? 찌 노이 라이 디."
+   "emotion": "stiff",
+   "note": "nói rõ lại = 다시 정확히 말하다 · xem nào = ~해 보세요(북부)",
+   "tl_f": "Một tuần hay một tháng? Chị nói rõ lại xem nào.",
+   "rd_f": "못 뚜언 하이 못 탕? 찌 노이 조 라이 쎔 나오."
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Ừm… tôi muốn ở lâu hơn ạ.",
-   "rd": "음… 또이 무온 어 러우 헌 아.",
-   "ko": "저… 더 오래 있고 싶어서요.",
-   "note": "반전·심쿵: 도착하자마자 베트남이 좋아짐. muốn = 원하다",
-   "tags": [],
+   "tl": "Vâng… tự dưng em lại muốn ở lâu hơn ạ.",
+   "rd": "벙… 뜨 증 엠 라이 무온 어 러우 헌 아.",
+   "ko": "네… 갑자기 더 오래 있고 싶어져서요.",
+   "tags": [
+    "expr:tự dưng"
+   ],
    "twist": true,
    "lemmas": [
     [
-     "Ừm",
-     "ừm",
-     "음"
+     "tự dưng",
+     "tự dưng",
+     "뜨 증"
     ],
     [
      "muốn",
@@ -188,16 +215,19 @@
      "헌"
     ]
    ],
+   "emotion": "shy",
+   "note": "tự dưng = 갑자기(북부) · lại muốn = 또 ~하고 싶다",
    "emoji": "☺️"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Chưa qua quầy mà đã mê Việt Nam rồi à?",
-   "rd": "쯔어 꽈 꾸어이 마 다 메 비엣 남 조이 아?",
-   "ko": "아직 심사대도 안 지났는데 벌써 베트남에 반했어요?",
-   "note": "chưa … mà đã … = 아직 ~도 안 했는데 벌써 · mê = 푹 빠지다(남부)",
-   "tags": [],
+   "tl": "Chưa qua cửa khẩu mà đã mê Việt Nam rồi cơ à?",
+   "rd": "쯔어 꽈 끄어 커우 마 다 메 비엣 남 조이 꺼 아?",
+   "ko": "아직 입국 심사대도 안 지났는데 벌써 베트남에 반했어요?",
+   "tags": [
+    "expr:cơ à"
+   ],
    "twist": false,
    "lemmas": [
     [
@@ -206,9 +236,9 @@
      "쯔어"
     ],
     [
-     "quầy",
-     "quầy",
-     "꾸어이"
+     "cửa khẩu",
+     "cửa khẩu",
+     "끄어 커우"
     ],
     [
      "mê",
@@ -219,17 +249,23 @@
      "Việt Nam",
      "việt nam",
      "비엣 남"
+    ],
+    [
+     "cơ",
+     "cơ",
+     "꺼"
     ]
    ],
+   "emotion": "amused",
+   "note": "cửa khẩu = 입국 심사대 · cơ à = 북부 놀람",
    "emoji": "😂"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Vâng ạ! Cho tôi ở một tháng được không ạ?",
-   "rd": "벙 아! 쪼 또이 어 못 탕 드억 콩 아?",
-   "ko": "네! 한 달 있어도 될까요?",
-   "note": "đóng dấu = 도장 찍다 · giúp tôi ạ = 부탁드려요(공무원 앞 공손)",
+   "tl": "Vâng ạ! Cho em ở một tháng được không anh?",
+   "rd": "벙 아! 쪼 엠 어 못 탕 득 콩 안?",
+   "ko": "네! 저 한 달 있어도 될까요?",
    "tags": [],
    "twist": false,
    "lemmas": [
@@ -244,9 +280,11 @@
      "탕"
     ]
    ],
-   "emoji": "🙏"
+   "emotion": "gentle",
+   "note": "được không anh = ~해도 될까요"
   }
  ],
- "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_moto_s3_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
- "b_gender": "male"
+ "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_moto_s3_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정",
+ "b_gender": "male",
+ "f_written": true
 }

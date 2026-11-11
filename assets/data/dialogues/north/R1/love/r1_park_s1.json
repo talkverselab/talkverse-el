@@ -3,7 +3,6 @@
  "region": "R1",
  "variant": "north",
  "place": "park",
- "draft": true,
  "purpose": [
   "travel",
   "love"
@@ -24,22 +23,21 @@
  "flags": [],
  "expressions": [
   "được không",
-  "nhé",
-  "thế",
-  "ơ",
-  "mà"
+  "hộ",
+  "kiểu",
+  "xinh",
+  "nhé"
  ],
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Bạn ơi, chụp ảnh hộ mình được không?",
-   "rd": "반 어이, 쭙 아인 호 민 드억 콩?",
-   "ko": "저기요, 사진 좀 찍어 주실 수 있어요?",
-   "note": "bạn ơi = 저기요(또래 초면, 정중) · giùm = ~해 주다(남부)",
+   "tl": "Em ơi, chụp ảnh hộ anh được không?",
+   "rd": "엠 어이, 쭙 아인 호 안 득 콩?",
+   "ko": "저기요, 사진 좀 찍어 줄래요?",
    "tags": [
-    "expr:giùm",
-    "expr:được hông"
+    "expr:được không",
+    "expr:hộ"
    ],
    "twist": false,
    "lemmas": [
@@ -58,18 +56,20 @@
      "hộ",
      "호"
     ]
-   ]
+   ],
+   "emotion": "polite",
+   "note": "chụp ảnh hộ = 사진 찍어 주다(북부: ảnh·hộ, 남부: hình·giùm)",
+   "tl_f": "Anh ơi, chụp ảnh hộ em được không?",
+   "rd_f": "안 어이, 쭙 아인 호 엠 득 콩?"
   },
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Được chứ. Bạn đứng gần hồ nhé.",
-   "rd": "드억 쯔. 반 등 건 호 녜.",
-   "ko": "그럼요. 호수 가까이 서요.",
-   "note": "gần = 가까이",
+   "tl": "Vâng ạ. Anh đứng ra bờ hồ nhé.",
+   "rd": "벙 아. 안 등 자 버 호 녜.",
+   "ko": "네. 호숫가에 서 보세요.",
    "tags": [
-    "expr:được",
-    "expr:nha"
+    "expr:nhé"
    ],
    "twist": false,
    "lemmas": [
@@ -79,9 +79,9 @@
      "등"
     ],
     [
-     "gần",
-     "gần",
-     "건"
+     "bờ",
+     "bờ",
+     "버"
     ],
     [
      "hồ",
@@ -89,17 +89,23 @@
      "호"
     ]
    ],
-   "emoji": "🙂"
+   "emotion": "cheerful",
+   "note": "vâng ạ = 네(북부) · bờ hồ = 호숫가",
+   "tl_f": "Được thôi. Em đứng ra bờ hồ nhé.",
+   "rd_f": "득 토이. 엠 등 자 버 호 녜.",
+   "ko_f": "그럼요. 호숫가에 서 봐요.",
+   "emoji": "😊"
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Chụp hộ mình vài kiểu nhé.",
-   "rd": "쭙 호 민 바이 끼에우 녜.",
-   "ko": "몇 장 찍어 주세요.",
-   "note": "vài tấm = 몇 장",
+   "tl": "Chụp hộ anh vài kiểu nhé.",
+   "rd": "쭙 호 안 바이 끼에우 녜.",
+   "ko": "몇 장 찍어 줘요.",
    "tags": [
-    "expr:vậy hả"
+    "expr:hộ",
+    "expr:kiểu",
+    "expr:nhé"
    ],
    "twist": false,
    "lemmas": [
@@ -124,17 +130,20 @@
      "끼에우"
     ]
    ],
+   "emotion": "polite",
+   "note": "kiểu = (사진) 한 장(북부 구어)",
+   "tl_f": "Chụp hộ em vài kiểu nhé.",
+   "rd_f": "쭙 호 엠 바이 끼에우 녜.",
    "emoji": "😊"
   },
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Một, hai, ba… cười lên nào!",
-   "rd": "못, 하이, 바… 끄어이 렌 나오!",
+   "tl": "Một, hai, ba… cười tươi nhé!",
+   "rd": "못, 하이, 바… 끄어이 뜨어이 녜!",
    "ko": "하나, 둘, 셋… 웃어요!",
-   "note": "cười lên = 웃어요",
    "tags": [
-    "expr:cười lên"
+    "expr:nhé"
    ],
    "twist": false,
    "lemmas": [
@@ -144,22 +153,23 @@
      "끄어이"
     ],
     [
-     "nào",
-     "nào",
-     "나오"
+     "tươi",
+     "tươi",
+     "뜨어이"
     ]
-   ]
+   ],
+   "emotion": "cheerful",
+   "note": "cười tươi = 활짝 웃다",
+   "emoji": "😊"
   },
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Cảm ơn nhé! Ơ… sao toàn ảnh bạn thế?",
-   "rd": "깜 언 녜! 어… 싸오 또안 아인 반 테?",
+   "tl": "Cảm ơn em! Ơ… sao toàn ảnh em thế này?",
+   "rd": "깜 언 엠! 어… 싸오 또안 아인 엠 테 나이?",
    "ko": "고마워요! 어… 왜 다 그쪽 사진이에요?",
-   "note": "반전: 자기 셀카만 찍음. toàn = 전부",
    "tags": [
-    "twist:의외 사실",
-    "expr:ủa"
+    "twist:의외 사실"
    ],
    "twist": true,
    "lemmas": [
@@ -179,24 +189,27 @@
      "아인"
     ]
    ],
+   "emotion": "surprised",
+   "note": "반전: ơ = 어? · toàn ảnh em = 온통 그쪽 사진 · thế này = 이게 뭐야",
+   "tl_f": "Cảm ơn anh! Ơ… sao toàn ảnh anh thế này?",
+   "rd_f": "깜 언 안! 어… 싸오 또안 아인 안 테 나이?",
    "emoji": "😲"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Vì mình xinh hơn cái hồ mà. Đùa đấy!",
-   "rd": "비 민 씬 헌 까이 호 마. 두어 더이!",
-   "ko": "제가 호수보다 예쁘니까요. 농담이에요!",
-   "note": "mắc cỡ = 부끄럽다(남부) — 심쿵",
+   "tl": "Tại em xinh hơn cái hồ mà. Hì hì!",
+   "rd": "따이 엠 씬 헌 까이 호 마. 히 히!",
+   "ko": "제가 호수보다 예쁘니까요. 헤헤!",
    "tags": [
-    "expr:mà"
+    "expr:xinh"
    ],
    "twist": false,
    "lemmas": [
     [
-     "Vì",
-     "vì",
-     "비"
+     "Tại",
+     "tại",
+     "따이"
     ],
     [
      "hơn",
@@ -209,16 +222,22 @@
      "호"
     ],
     [
-     "Đùa",
-     "đùa",
-     "두어"
+     "Hì hì",
+     "hì hì",
+     "히 히"
     ]
    ],
+   "emotion": "shy",
+   "note": "xinh = 예쁘다(북부) · hì hì = 헤헤",
+   "tl_f": "Tại anh đẹp trai hơn cái hồ mà.",
+   "rd_f": "따이 안 뎁 짜이 헌 까이 호 마.",
+   "ko_f": "제가 호수보다 잘생겼으니까요.",
+   "emotion_f": "teasing",
    "lemmas_f": [
     [
-     "Vì",
-     "vì",
-     "비"
+     "Tại",
+     "tại",
+     "따이"
     ],
     [
      "đẹp trai",
@@ -234,28 +253,19 @@
      "hồ",
      "hồ",
      "호"
-    ],
-    [
-     "Đúng",
-     "đúng",
-     "둥"
     ]
    ],
-   "tl_f": "Vì mình đẹp trai hơn cái hồ mà. Đúng không?",
-   "rd_f": "비 민 뎁 짜이 헌 까이 호 마. 둥 콩?",
-   "ko_f": "제가 호수보다 잘생겼으니까요. 그렇죠?",
-   "emoji": "😳",
-   "emoji_f": ""
+   "emoji_f": "😳"
   },
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Thế… bọn mình chụp chung một kiểu nhé?",
-   "rd": "테… 본 민 쭙 쭝 못 끼에우 녜?",
+   "tl": "Thế… mình chụp chung một kiểu nhé?",
+   "rd": "테… 민 쭙 쭝 못 끼에우 녜?",
    "ko": "그럼… 같이 한 장 찍을까요?",
-   "note": "chụp chung = 같이 찍다",
    "tags": [
-    "expr:chung"
+    "expr:kiểu",
+    "expr:nhé"
    ],
    "twist": false,
    "lemmas": [
@@ -270,18 +280,18 @@
      "끼에우"
     ]
    ],
+   "emotion": "shy",
+   "note": "chụp chung = 같이 찍다",
    "emoji": "😳"
   },
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Ừ, lần này anh đứng gần em hơn nhé.",
-   "rd": "으, 런 나이 안 등 건 엠 헌 녜.",
-   "ko": "응, 이번엔… 오빠가 저한테 더 가까이 서요.",
-   "note": "심쿵: 호칭이 bạn/mình → anh/em 으로 바뀌는 순간(가까워지는 전환)",
+   "tl": "Vâng, lần này anh đứng gần em hơn nhé.",
+   "rd": "벙, 런 나이 안 등 건 엠 헌 녜.",
+   "ko": "네, 이번엔 오빠가 저한테 더 가까이 서요.",
    "tags": [
-    "expr:lần này",
-    "expr:nha"
+    "expr:nhé"
    ],
    "twist": false,
    "lemmas": [
@@ -306,19 +316,22 @@
      "헌"
     ]
    ],
+   "emotion": "gentle",
+   "note": "gần … hơn = 더 가까이 · 호칭이 anh–em 으로 다정해짐",
    "tl_f": "Được, lần này em đứng gần anh hơn nhé.",
-   "rd_f": "드억, 런 나이 엠 등 건 안 헌 녜.",
-   "ko_f": "좋아요, 이번엔… 제 곁에 더 가까이 서요.",
-   "emoji": "☺️"
+   "rd_f": "득, 런 나이 엠 등 건 안 헌 녜.",
+   "ko_f": "좋아요, 이번엔 네가 나한테 더 가까이 서.",
+   "emoji": "🥰"
   }
  ],
  "twist_type": "emotion",
- "review": "2026-11-03 남부판에서 북부식으로 옮김(같은 내용·같은 장면 컷). Gemini 북부 검수 반영 + 남부 호칭 전환 구조 맞춤 / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
+ "review": "2026-11-03 남부판에서 북부식으로 옮김(같은 내용·같은 장면 컷). Gemini 북부 검수 반영 + 남부 호칭 전환 구조 맞춤 / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "speakers_f": {
   "A": "{name}",
   "B": "anh(남자 주인공)"
  },
  "scene_f": "공원 호숫가. 여행 온 학습자가 현지 남자에게 사진을 부탁했는데 그가 자기 셀카만 찍는다 — 가벼운 설렘",
- "b_gender_f": "male"
+ "b_gender_f": "male",
+ "f_written": true
 }

@@ -1,4 +1,14 @@
 twist 6
+read cơ=꺼 cốc=꼭 kết=껫 nhé=녜 thật=텃 thế=테 ôi=오이 đáng=당 đấy=더이 ơ=어
+expr cốc|cơ|chắc|kết|ngại
+note 1 cốc = 컵(북부, 남부는 ly) · của em à = 네 거야?
+note 2 cơ = 북부 정정 말끝(~인데요)
+note 3 chắc … rồi = ~인가 보다 · ghi = 적다
+note 4 không nhìn rõ = 잘 안 보이다
+note 5 반전: 컵에 쪽지 "5번 테이블 잘생긴 오빠"
+note 6 thật á = 진짜요?(북부)
+note 7 kết = 마음에 들다(북부 구어, 찜하다)
+note 8 đừng … nhé = ~하지 마요 · ngại chết mất = 부끄러워 죽겠다
 [m]
 1 B polite | Em ơi, cốc trà sữa này của em à? | 저기, 이 밀크티 네 거야?
 2 A polite | Dạ không, em gọi cà phê đen mà chị. | 아니요, 저는 블랙커피 시켰는데요.

@@ -1,4 +1,14 @@
 twist 5
+read các=깍 giời=저이 thế=테 vâng=벙 ôi=오이 ơ=어
+expr các bà|đâu|thế này|ơ kìa|ôi giời
+note 1 cháu ơi = 얘야(조부모뻘이 부름) · các bà = 할머니들(북부, 남부는 mấy bà)
+note 2 đã … đâu = 아직 ~ 못 하다(북부 부정) · thế nào = 어떻게
+note 3 cứ = 그냥 · nhìn … mà tập = 보고 따라 하다
+note 4 thế này hả bà = 이렇게요, 할머니?
+note 5 반전 시작: tập theo = 따라 하다 · cháu nó = 이 아이
+note 6 ơ kìa = 어머나 · lại = 어째서
+note 7 thầy giáo mới = 새 선생님 · thì … rồi = 그야 ~됐으니까
+note 8 ôi giời = 아이고(북부) · ra sớm hơn = 더 일찍 나오다
 [m]
 1 B cheerful | Cháu ơi, tập thể dục với các bà không? | 얘야, 우리랑 체조할래?
 2 A polite | Dạ, cháu chưa biết tập thế nào ạ. | 저 아직 어떻게 하는지 몰라요.

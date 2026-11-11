@@ -1,4 +1,14 @@
 twist 7
+read cơ=꺼 củ=꾸 nhé=녜 sướng=스엉 thế=테 vâng=벙 đấy=더이 ơ=어
+expr vâng|gói|củ sạc|suốt|cơ á
+note 1 mua … không anh = ~ 사실래요?
+note 2 vâng = 네(북부) · cho anh … nhé = ~ 주세요
+note 3 gói = 요금제
+note 4 lấy gói đấy = 그걸로 하다
+note 5 củ sạc = 충전기(북부) · gậy tự sướng = 셀카봉
+note 6 ơ = 어? · nhiều đồ = 물건이 많다
+note 7 반전: cứ vâng suốt = 계속 네만 하다 · hết = 합계
+note 8 cơ á = 북부 놀람(~라고?) · lấy … thôi = ~만 살게
 [m]
 1 B cheerful | Anh ơi, mua sim du lịch không ạ? | 손님, 여행용 유심 사실래요?
 2 A polite | Ừ, cho anh một cái sim nhé. | 네, 유심 하나 주세요.

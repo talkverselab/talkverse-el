@@ -1,4 +1,14 @@
 twist 6
+read lượn=르언 nhé=녜 phanh=파인 phi=피 thế=테 vào=바오 vâng=벙 đâm=덤 đèo=대오 đấy=더이 ấy=어이
+expr thuê|xe số|ấy chết|phanh|đèo
+note 1 thuê xe máy = 오토바이를 빌리다
+note 2 xe số = 기어 오토바이 · đi xe = 타다
+note 3 suốt = 맨날 · xe đạp = 자전거
+note 4 làm gì có = ~ 있을 리가(강한 부정)
+note 5 lượn = 한 바퀴 돌다(북부 구어) · một vòng = 한 바퀴
+note 6 반전: ấy chết = 어이쿠 · phanh = 브레이크(북부) · đâm vào = 들이받다
+note 7 phi vào = 돌진하다 · tứ tung = 사방으로
+note 8 đèo = 뒤에 태우다(북부)
 [m]
 1 A polite | Chú ơi, cháu muốn thuê xe máy một ngày ạ. | 아저씨, 오토바이 하루 빌리고 싶어요.
 2 B cheerful | Được. Cháu biết đi xe số không? | 그래. 기어 있는 오토바이 탈 줄 알아?

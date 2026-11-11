@@ -3,7 +3,6 @@
  "region": "R1",
  "variant": "north",
  "place": "market",
- "draft": true,
  "purpose": [
   "travel"
  ],
@@ -23,40 +22,54 @@
  "twist_type": "slip",
  "flags": [],
  "expressions": [
-  "muốn",
-  "nghe",
+  "lấy cho",
+  "làm sao",
+  "xem",
   "bây giờ",
-  "đừng",
-  "nữa",
-  "này"
+  "đừng"
  ],
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Chị ơi, cho em mua thuốc ạ.",
-   "rd": "찌 어이, 쪼 엠 무어 투옥 아.",
+   "tl": "Chị ơi, lấy cho em ít thuốc với ạ.",
+   "rd": "찌 어이, 러이 쪼 엠 잇 투옥 버이 아.",
    "ko": "저기요, 약 좀 주세요.",
-   "note": "muốn = 원하다 · thuốc = 약",
-   "tags": [],
+   "tags": [
+    "expr:lấy cho"
+   ],
    "twist": false,
    "lemmas": [
+    [
+     "lấy",
+     "lấy",
+     "러이"
+    ],
+    [
+     "ít",
+     "ít",
+     "잇"
+    ],
     [
      "thuốc",
      "thuốc",
      "투옥"
     ]
    ],
+   "emotion": "polite",
+   "note": "lấy cho em … với ạ = ~ 좀 주세요(북부 공손) · thuốc = 약",
    "emoji": "🙏"
   },
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Em bị sao thế? Nói chị nghe nào.",
-   "rd": "엠 비 싸오 테? 노이 찌 응에 나오.",
+   "tl": "Em bị làm sao đấy? Nói chị nghe xem.",
+   "rd": "엠 비 람 싸오 더이? 노이 찌 응에 쎔.",
    "ko": "어디가 안 좋아요? 말해 봐요.",
-   "note": "nói … nghe = 말해 봐(남부)",
-   "tags": [],
+   "tags": [
+    "expr:làm sao",
+    "expr:xem"
+   ],
    "twist": false,
    "lemmas": [
     [
@@ -65,24 +78,25 @@
      "비"
     ],
     [
+     "làm sao",
+     "làm sao",
+     "람 싸오"
+    ],
+    [
      "Nói",
      "nói",
      "노이"
-    ],
-    [
-     "nào",
-     "nào",
-     "나오"
     ]
-   ]
+   ],
+   "emotion": "polite",
+   "note": "bị làm sao đấy = 어디가 안 좋아?(북부) · nói … nghe xem = 말해 봐"
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Dạ, hôm qua em ăn nhiều quá.",
-   "rd": "자, 홈 꽈 엠 안 니에우 꽈.",
-   "ko": "어제 너무 많이 먹었어요.",
-   "note": "",
+   "tl": "Dạ hôm qua em lỡ ăn nhiều quá ạ.",
+   "rd": "자 홈 꽈 엠 러 안 니에우 꽈 아.",
+   "ko": "어제 너무 많이 먹어버렸어요.",
    "tags": [],
    "twist": false,
    "lemmas": [
@@ -90,6 +104,11 @@
      "hôm qua",
      "hôm qua",
      "홈 꽈"
+    ],
+    [
+     "lỡ",
+     "lỡ",
+     "러"
     ],
     [
      "ăn",
@@ -101,16 +120,20 @@
      "nhiều",
      "니에우"
     ]
-   ]
+   ],
+   "emotion": "polite",
+   "note": "lỡ = 그만 ~해 버리다 · nhiều quá = 너무 많이",
+   "emoji": "🙏"
   },
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Thế bây giờ đau chỗ nào?",
-   "rd": "테 버이 저 다우 쪼 나오?",
+   "tl": "Thế bây giờ đang đau ở chỗ nào?",
+   "rd": "테 버이 저 당 다우 어 쪼 나오?",
    "ko": "그래서 지금 어디가 아파요?",
-   "note": "bây giờ = 지금",
-   "tags": [],
+   "tags": [
+    "expr:bây giờ"
+   ],
    "twist": false,
    "lemmas": [
     [
@@ -124,6 +147,11 @@
      "다우"
     ],
     [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
      "chỗ",
      "chỗ",
      "쪼"
@@ -133,54 +161,47 @@
      "nào",
      "나오"
     ]
-   ]
+   ],
+   "emotion": "polite",
+   "note": "thế = 그럼(북부) · chỗ nào = 어디"
   },
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Ừm… em đau bún. Bún nhiều lắm.",
-   "rd": "음… 엠 다우 분. 분 니에우 람.",
-   "ko": "저… 분이 아파요. 분이 많이요.",
-   "note": "반전: bụng(배)을 bún(쌀국수)으로 잘못 말함 — 성조·받침 차이",
+   "tl": "Dạ em đau bún. Đau bún lắm chị ạ.",
+   "rd": "자 엠 다우 분. 다우 분 람 찌 아.",
+   "ko": "저… 분이 아파요. 분이 엄청 아파요.",
    "tags": [],
    "twist": true,
    "lemmas": [
-    [
-     "Ừm",
-     "ừm",
-     "음"
-    ],
     [
      "đau bún",
      "đau bún",
      "다우 분"
     ],
     [
-     "Bún",
-     "bún",
-     "분"
-    ],
-    [
-     "nhiều",
-     "nhiều",
-     "니에우"
+     "Đau bún",
+     "đau bún",
+     "다우 분"
     ]
-   ]
+   ],
+   "emotion": "flustered",
+   "note": "반전 시작: bụng(배)을 bún(쌀국수)으로 잘못 말함 — 성조·받침 차이",
+   "emoji": "😅"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Bún à? Em còn muốn ăn bún nữa à?",
-   "rd": "분 아? 엠 꼰 무온 안 분 느어 아?",
-   "ko": "분이요? 분을 또 먹고 싶다고요?",
-   "note": "còn … nữa = 아직도 더",
+   "tl": "Bún á? Lại còn thèm ăn bún nữa cơ à?",
+   "rd": "분 아? 라이 꼰 탬 안 분 느어 꺼 아?",
+   "ko": "분이요? 또 분이 먹고 싶다고요?",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Bún",
-     "bún",
-     "분"
+     "Bún á",
+     "bún á",
+     "분 아"
     ],
     [
      "còn",
@@ -188,49 +209,62 @@
      "꼰"
     ],
     [
-     "muốn",
-     "muốn",
-     "무온"
+     "thèm",
+     "thèm",
+     "탬"
     ],
     [
      "ăn bún",
      "ăn bún",
      "안 분"
+    ],
+    [
+     "cơ",
+     "cơ",
+     "꺼"
     ]
    ],
+   "emotion": "surprised",
+   "note": "á = 되물음 · thèm = 당기다 · cơ à = 북부 놀람(~라고?)",
    "emoji": "😮"
   },
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Không ạ! Bụng! Cái bụng này chị ạ!",
-   "rd": "콩 아! 붕! 까이 붕 나이 찌 아!",
-   "ko": "아니요! 배요! 이 배요!",
-   "note": "bụng = 배",
+   "tl": "Dạ không! Bụng cơ! Cái bụng đây này chị ơi!",
+   "rd": "자 콩! 붕 꺼! 까이 붕 더이 나이 찌 어이!",
+   "ko": "아니요! 배요! 이 배라고요!",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Bụng",
-     "bụng",
-     "붕"
+     "Bụng cơ",
+     "bụng cơ",
+     "붕 꺼"
     ],
     [
      "bụng",
      "bụng",
      "붕"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
     ]
    ],
-   "emoji": "😳"
+   "emotion": "shout",
+   "note": "cơ = 북부 정정 말끝(~라니까) · đây này = 여기 이거"
   },
   {
    "num": 8,
    "speaker": "B",
-   "tl": "À, đau bụng. Uống thuốc này đi, đừng ăn bún nữa nhé!",
-   "rd": "아, 다우 붕. 우옹 투옥 나이 디, 등 안 분 느어 녜!",
-   "ko": "아, 배가 아프구나. 이 약 먹고, 분은 그만 먹어요!",
-   "note": "đừng = ~하지 마 — 외우고 싶은 한 줄",
-   "tags": [],
+   "tl": "À đau bụng. Uống thuốc đi, đừng ăn bún nữa nhé!",
+   "rd": "아 다우 붕. 우옹 투옥 디, 등 안 분 느어 녜!",
+   "ko": "아, 배가 아프구나. 약 먹고 분은 그만 먹어요!",
+   "tags": [
+    "expr:đừng"
+   ],
    "twist": false,
    "lemmas": [
     [
@@ -269,9 +303,12 @@
      "분"
     ]
    ],
+   "emotion": "amused",
+   "note": "đau bụng = 배가 아프다 · đừng … nữa nhé = 이제 ~하지 마",
    "emoji": "😂"
   }
  ],
- "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_market_s3_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
- "b_gender": "female"
+ "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_market_s3_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정",
+ "b_gender": "female",
+ "f_written": true
 }

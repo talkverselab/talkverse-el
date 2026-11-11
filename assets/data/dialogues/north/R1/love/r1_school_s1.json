@@ -3,7 +3,6 @@
  "region": "R1",
  "variant": "north",
  "place": "school",
- "draft": true,
  "purpose": [
   "travel",
   "making_friends"
@@ -24,18 +23,23 @@
  "twist_type": "emotion",
  "flags": [],
  "expressions": [
-  "hả",
-  "nhé"
+  "cậu",
+  "tớ",
+  "à",
+  "thật á",
+  "khó"
  ],
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Bạn ơi, bạn là người Hàn à?",
-   "rd": "반 어이, 반 라 응어이 한 아?",
+   "tl": "Cậu ơi, cậu là người Hàn à?",
+   "rd": "꺼우 어이, 꺼우 라 응어이 한 아?",
    "ko": "저기요, 한국 사람이에요?",
-   "note": "xin lỗi = 실례합니다(말 걸 때)",
-   "tags": [],
+   "tags": [
+    "expr:cậu",
+    "expr:à"
+   ],
    "twist": false,
    "lemmas": [
     [
@@ -49,16 +53,19 @@
      "한"
     ]
    ],
-   "emoji": "😲"
+   "emotion": "cheerful",
+   "note": "cậu ơi = 저기(북부 또래 호칭) · à = ~야?",
+   "emoji": "😊"
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Đúng rồi. Sao bạn biết hay thế?",
-   "rd": "둥 조이. 싸오 반 비엣 하이 테?",
+   "tl": "Đúng rồi. Sao cậu biết hay thế?",
+   "rd": "둥 조이. 싸오 꺼우 비엣 하이 테?",
    "ko": "맞아요. 근데 어떻게 그렇게 잘 아세요?",
-   "note": "hay vậy = 부드럽게 묻는 남부 말끝",
-   "tags": [],
+   "tags": [
+    "expr:cậu"
+   ],
    "twist": false,
    "lemmas": [
     [
@@ -72,16 +79,19 @@
      "비엣"
     ]
    ],
+   "emotion": "surprised",
+   "note": "đúng rồi = 맞아 · hay thế = 어떻게 그렇게",
    "emoji": "😲"
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Tại bạn đọc tiếng Việt to quá.",
-   "rd": "따이 반 덥 띠엥 비엣 또 꽈.",
-   "ko": "베트남어를 엄청 크게 소리 내 읽어서요.",
-   "note": "lớn = (소리가) 크다(남부)",
-   "tags": [],
+   "tl": "Tại nãy cậu đọc to quá đấy.",
+   "rd": "따이 나이 꺼우 덥 또 꽈 더이.",
+   "ko": "아까 엄청 크게 소리 내서 읽더라고요.",
+   "tags": [
+    "expr:cậu"
+   ],
    "twist": false,
    "lemmas": [
     [
@@ -90,32 +100,36 @@
      "따이"
     ],
     [
-     "bạn đọc",
-     "bạn đọc",
-     "반 덥"
+     "nãy",
+     "nãy",
+     "나이"
     ],
     [
-     "tiếng",
-     "tiếng",
-     "띠엥"
-    ],
-    [
-     "Việt",
-     "việt",
-     "비엣"
+     "đọc",
+     "đọc",
+     "덥"
     ]
-   ]
+   ],
+   "emotion": "amused",
+   "note": "nãy = 아까 · đọc to = 크게 읽다",
+   "emoji": "😆"
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Trời, ngại quá… mình đang học mà.",
-   "rd": "쩌이, 응아이 꽈… 민 당 헙 마.",
-   "ko": "헐, 창피해라… 공부 중이에요.",
-   "note": "mắc cỡ = 창피하다(남부)",
-   "tags": [],
+   "tl": "Ôi, ngại thế… tớ đang học thôi.",
+   "rd": "오이, 응아이 테… 떠 당 혹 토이.",
+   "ko": "헐, 창피해라… 공부 중이거든요.",
+   "tags": [
+    "expr:tớ"
+   ],
    "twist": false,
    "lemmas": [
+    [
+     "Ôi",
+     "ôi",
+     "오이"
+    ],
     [
      "ngại",
      "ngại",
@@ -124,19 +138,23 @@
     [
      "học",
      "học",
-     "헙"
+     "혹"
     ]
    ],
-   "emoji": "😳"
+   "emotion": "flustered",
+   "note": "ngại = 창피하다(북부) · tớ = 나(북부 또래)"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Mình dạy bạn tiếng Việt, bạn dạy mình tiếng Hàn nhé?",
-   "rd": "민 자이 반 띠엥 비엣, 반 자이 민 띠엥 한 녜?",
-   "ko": "제가 베트남어 알려 줄게요, 한국어 알려 줄래요?",
-   "note": "chỉ = 알려 주다(친구끼리, 남부) — 여성이 먼저 다가감",
-   "tags": [],
+   "tl": "Tớ dạy tiếng Việt, cậu dạy tiếng Hàn nhé?",
+   "rd": "떠 자이 띠엥 비엣, 꺼우 자이 띠엥 한 녜?",
+   "ko": "제가 베트남어 알려 줄 테니, 한국어 알려 줄래요?",
+   "tags": [
+    "expr:cậu",
+    "expr:tớ",
+    "expr:à"
+   ],
    "twist": false,
    "lemmas": [
     [
@@ -170,22 +188,36 @@
      "한"
     ]
    ],
-   "emoji": "😄"
+   "emotion": "teasing",
+   "note": "tớ dạy …, cậu dạy … = 내가 ~ 가르쳐 줄게, 너는 ~",
+   "emoji": "😏"
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Được không? Thế… mình học câu nào trước?",
-   "rd": "드억 콩? 테… 민 헙 꺼우 나오 쯔억?",
-   "ko": "그래도 돼요? 그럼… 어떤 말부터 배울까요?",
-   "note": "",
-   "tags": [],
+   "tl": "Thật á? Thế… học câu nào trước nhỉ?",
+   "rd": "텃 아? 테… 혹 꺼우 나오 쯔억 니?",
+   "ko": "진짜요? 그럼… 어떤 말부터 배울까요?",
+   "tags": [
+    "expr:à",
+    "expr:thật á"
+   ],
    "twist": false,
    "lemmas": [
     [
+     "Thật",
+     "thật",
+     "텃"
+    ],
+    [
+     "á",
+     "á",
+     "아"
+    ],
+    [
      "học",
      "học",
-     "헙"
+     "혹"
     ],
     [
      "câu",
@@ -202,16 +234,20 @@
      "trước",
      "쯔억"
     ]
-   ]
+   ],
+   "emotion": "polite",
+   "note": "thật á = 진짜?(북부) · nhỉ = ~할까?",
+   "emoji": "😊"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Dạy mình câu \"Em thích anh\" trước nhé.",
-   "rd": "자이 민 꺼우 \"엠 틱 안\" 쯔억 녜.",
+   "tl": "Dạy tớ câu \"Em thích anh\" trước đi.",
+   "rd": "자이 떠 꺼우 \"엠 틱 안\" 쯔억 디.",
    "ko": "'오빠 좋아해요'부터 알려 줘요.",
-   "note": "반전·심쿵: 친구 호칭(bạn/mình) 대신 굳이 em→anh 고백 문장을 고름 — 마음을 들킴",
-   "tags": [],
+   "tags": [
+    "expr:tớ"
+   ],
    "twist": true,
    "lemmas": [
     [
@@ -235,16 +271,21 @@
      "쯔억"
     ]
    ],
-   "emoji": "😳"
+   "emotion": "shy",
+   "note": "반전: 사랑 고백 문장을 배우자고 함",
+   "tl_f": "Dạy tớ câu \"Anh thích em\" trước đi.",
+   "rd_f": "자이 떠 꺼우 \"안 틱 엠\" 쯔억 디.",
+   "ko_f": "'너 좋아해'부터 알려 줘요."
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Hả?… câu đó… khó dạy ngay lắm đấy!",
-   "rd": "하?… 꺼우 도… 코 자이 응아이 람 더이!",
-   "ko": "네?… 그 말은… 바로 알려 주기 엄청 어려운데요!",
-   "note": "당황한 여운",
-   "tags": [],
+   "tl": "Hả?… câu đấy… khó dạy lắm đấy!",
+   "rd": "하?… 꺼우 더이… 코 자이 람 더이!",
+   "ko": "네?… 그 말은… 가르치기 엄청 어려운데요!",
+   "tags": [
+    "expr:khó"
+   ],
    "twist": false,
    "lemmas": [
     [
@@ -263,9 +304,12 @@
      "자이"
     ]
    ],
+   "emotion": "flustered",
+   "note": "câu đấy = 그 말(북부 đấy) · khó dạy = 가르치기 어렵다",
    "emoji": "😳"
   }
  ],
- "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_school_s1_north_gemini.md) — 「Em thích anh」 지적은 의도한 심쿵이라 유지 / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
- "b_gender": "female"
+ "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_school_s1_north_gemini.md) — 「Em thích anh」 지적은 의도한 심쿵이라 유지 / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정",
+ "b_gender": "female",
+ "f_written": true
 }

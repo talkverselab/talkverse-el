@@ -1,4 +1,14 @@
 twist 5
+read nhé=녜 thế=테 vâng=벙 ơ=어 ảnh=아인
+expr được không|hộ|kiểu|xinh|nhé
+note 1 chụp ảnh hộ = 사진 찍어 주다(북부: ảnh·hộ, 남부: hình·giùm)
+note 2 vâng ạ = 네(북부) · bờ hồ = 호숫가
+note 3 kiểu = (사진) 한 장(북부 구어)
+note 4 cười tươi = 활짝 웃다
+note 5 반전: ơ = 어? · toàn ảnh em = 온통 그쪽 사진 · thế này = 이게 뭐야
+note 6 xinh = 예쁘다(북부) · hì hì = 헤헤
+note 7 chụp chung = 같이 찍다
+note 8 gần … hơn = 더 가까이 · 호칭이 anh–em 으로 다정해짐
 [m]
 1 A polite | Bạn ơi, chụp ảnh giúp mình được không? | 저기요, 사진 좀 찍어 주실 수 있어요?
 2 B cheerful | Được chứ. Bạn đứng gần hồ nhé. | 그럼요. 호수 가까이 서요.

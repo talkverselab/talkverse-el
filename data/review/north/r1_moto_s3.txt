@@ -1,4 +1,14 @@
 twist 6
+read cơ=꺼 dưng=증 nhầm=념 sang=상 thế=테 vâng=벙
+expr sang|nhầm|xem nào|tự dưng|cơ à
+note 1 sang = (외국에서) 건너오다(북부)
+note 2 vâng … ạ = 네(공손) · em = 나(손위 심사관에게)
+note 3 ở lại bao lâu = 얼마나 머물러요
+note 4 반전 시작: à nhầm = 아, 잘못 말했다
+note 5 nói rõ lại = 다시 정확히 말하다 · xem nào = ~해 보세요(북부)
+note 6 tự dưng = 갑자기(북부) · lại muốn = 또 ~하고 싶다
+note 7 cửa khẩu = 입국 심사대 · cơ à = 북부 놀람
+note 8 được không anh = ~해도 될까요
 [m]
 1 B polite | Anh sang Việt Nam để làm gì? | 베트남에 무슨 일로 오셨어요?
 2 A polite | Dạ, tôi đi du lịch ạ. | 네, 여행 왔어요.

@@ -1,4 +1,14 @@
 twist 6
+read cún=꾼 nhé=녜 nhỉ=니 quý=꾸이 thế=테 tinh=띤 trông=쫑 vâng=벙 ôi=오이 đàn=단 đáng=당 đấy=더이 ơ=어 ảnh=아인
+expr xin lỗi|không sao|linh tinh|trông|cùng
+note 1 cún = 강아지(북부 애칭) · chạy linh tinh = 마구 뛰어다니다
+note 2 không sao đâu = 괜찮아요 · đáng yêu thế = 정말 귀엽다
+note 3 trông = ~해 보이다(북부) · quý = 좋아하다
+note 4 thế cho anh … nhé = 그럼 ~해도 될까
+note 5 반전 시작: ơ = 어? · đâu nhỉ = 어디 갔지(북부 nhỉ)
+note 6 ôi trời = 헉 · cả đàn = 무리 전체 · cùng = 함께
+note 7 toàn … là … = 온통 ~뿐 · có mỗi = ~ 하나뿐
+note 8 ảnh để đời = 인생 사진 · gửi cho = 보내 주다
 [m]
 1 B worried | Ôi, xin lỗi anh, chó nhà em chạy lung tung quá. | 어머, 죄송해요, 저희 강아지가 진짜 막 뛰어다녀서요.
 2 A cheerful | Không sao đâu. Nó đáng yêu quá. | 괜찮아요. 엄청 귀엽네요.

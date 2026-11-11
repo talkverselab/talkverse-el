@@ -3,7 +3,6 @@
  "region": "R1",
  "variant": "north",
  "place": "school",
- "draft": true,
  "purpose": [
   "travel",
   "making_friends"
@@ -27,18 +26,21 @@
   "chúng mình",
   "tụi mình",
   "khác gì",
-  "rủ",
-  "rồi"
+  "hẳn",
+  "chốt kèo"
  ],
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Bạn ơi, \"chúng mình\" với \"tụi mình\" khác gì nhau?",
-   "rd": "반 어이, \"쭝 민\" 버이 \"뚜이 민\" 칵 지 냐우?",
-   "ko": "저기, '쭝민'이랑 '뚜이민'은 뭐가 달라요?",
-   "note": "khác gì = 뭐가 다르다",
-   "tags": [],
+   "tl": "Cậu ơi, \"tụi mình\" với \"chúng mình\" khác gì nhau?",
+   "rd": "꺼우 어이, \"뚜이 민\" 버이 \"쭝 민\" 칵 지 냐우?",
+   "ko": "'뚜이민'이랑 '쭝민'은 뭐가 달라?",
+   "tags": [
+    "expr:chúng mình",
+    "expr:tụi mình",
+    "expr:khác gì"
+   ],
    "twist": false,
    "lemmas": [
     [
@@ -56,86 +58,89 @@
      "gì",
      "지"
     ]
-   ]
+   ],
+   "emotion": "polite",
+   "note": "khác gì nhau = 뭐가 달라 · cậu ơi = 북부 또래 호칭"
   },
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Giống nhau đấy. Người miền Nam hay nói \"tụi mình\".",
-   "rd": "종 냐우 더이. 응어이 미엔 남 하이 노이 \"뚜이 민\".",
-   "ko": "같은 뜻이에요. 남부 사람들은 '뚜이민'을 자주 써요.",
-   "note": "chúng mình = 우리(북부에서 흔함)",
-   "tags": [],
+   "tl": "Như nhau thôi. Trong Nam mới hay nói \"tụi mình\".",
+   "rd": "느 냐우 토이. 쫑 남 머이 하이 노이 \"뚜이 민\".",
+   "ko": "똑같아. 남부에서나 '뚜이민'을 자주 쓰지.",
+   "tags": [
+    "expr:tụi mình"
+   ],
    "twist": false,
    "lemmas": [
     [
-     "Giống",
-     "giống",
-     "종"
+     "Như",
+     "như",
+     "느"
     ],
     [
-     "Người",
-     "người",
-     "응어이"
-    ],
-    [
-     "miền",
-     "miền",
-     "미엔"
+     "mới",
+     "mới",
+     "머이"
     ],
     [
      "nói",
      "nói",
      "노이"
     ]
-   ]
+   ],
+   "emotion": "cheerful",
+   "note": "như nhau = 똑같다 · trong Nam = 남부(북부 사람이 남쪽을 가리킬 때)"
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Còn người miền Bắc thì sao?",
-   "rd": "꼰 응어이 미엔 박 티 싸오?",
-   "ko": "그럼 북부 사람들은요?",
-   "note": "",
+   "tl": "Thế ngoài Bắc mình thì nói sao?",
+   "rd": "테 응오아이 박 민 티 노이 싸오?",
+   "ko": "그럼 여기 북부에선 뭐라고 해?",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Còn",
-     "còn",
-     "꼰"
-    ],
-    [
-     "người",
-     "người",
-     "응어이"
-    ],
-    [
-     "miền",
-     "miền",
-     "미엔"
+     "ngoài",
+     "ngoài",
+     "응오아이"
     ],
     [
      "Bắc",
      "bắc",
      "박"
-    ]
-   ]
-  },
-  {
-   "num": 4,
-   "speaker": "B",
-   "tl": "Bọn mình nói \"chúng mình\", nghe thân hơn nhiều.",
-   "rd": "본 민 노이 \"쭝 민\", 응에 턴 헌 니에우.",
-   "ko": "우리는 '쭝민'이라고 해요, 훨씬 친근하게 들려요.",
-   "note": "tụi mình = 우리(남부, 친근)",
-   "tags": [],
-   "twist": false,
-   "lemmas": [
+    ],
     [
      "nói",
      "nói",
      "노이"
+    ]
+   ],
+   "emotion": "surprised",
+   "note": "ngoài Bắc = 북부(북부 쪽에서 말할 때 ngoài)"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Ngoài này dùng \"chúng mình\", nghe tình cảm hơn hẳn.",
+   "rd": "응오아이 나이 중 \"쭝 민\", 응에 띤 깜 헌 한.",
+   "ko": "여기선 '쭝민' 쓰지, 훨씬 다정하게 들리거든.",
+   "tags": [
+    "expr:chúng mình",
+    "expr:hẳn"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ngoài",
+     "ngoài",
+     "응오아이"
+    ],
+    [
+     "dùng",
+     "dùng",
+     "중"
     ],
     [
      "chúng",
@@ -143,9 +148,9 @@
      "쭝"
     ],
     [
-     "thân",
-     "thân",
-     "턴"
+     "tình cảm",
+     "tình cảm",
+     "띤 깜"
     ],
     [
      "hơn",
@@ -153,31 +158,34 @@
      "헌"
     ],
     [
-     "nhiều",
-     "nhiều",
-     "니에우"
+     "hẳn",
+     "hẳn",
+     "한"
     ]
-   ]
+   ],
+   "emotion": "teasing",
+   "note": "tình cảm = 다정하다 · hơn hẳn = 훨씬"
   },
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Thế mình nói thử nhé: \"Chúng mình đi ăn đi!\"",
-   "rd": "테 민 노이 트 녜: \"쭝 민 디 안 디!\"",
-   "ko": "그럼 해 볼게요: '우리 밥 먹으러 가자!'",
-   "note": "",
-   "tags": [],
+   "tl": "Thế tớ tập nói nhé: \"Chúng mình đi ăn đi!\"",
+   "rd": "테 떠 떱 노이 녜: \"쭝 민 디 안 디!\"",
+   "ko": "그럼 연습해 볼게: '우리 밥 먹으러 가자!'",
+   "tags": [
+    "expr:chúng mình"
+   ],
    "twist": false,
    "lemmas": [
+    [
+     "tập",
+     "tập",
+     "떱"
+    ],
     [
      "nói",
      "nói",
      "노이"
-    ],
-    [
-     "thử",
-     "thử",
-     "트"
     ],
     [
      "Chúng",
@@ -189,15 +197,16 @@
      "ăn",
      "안"
     ]
-   ]
+   ],
+   "emotion": "polite",
+   "note": "tập nói = 말 연습하다 · chúng mình = 우리(북부)"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Ơ… bạn rủ mình đi ăn à? Tim mình đập thình thịch này!",
-   "rd": "어… 반 주 민 디 안 아? 띰 민 덥 틴 틱 나이!",
-   "ko": "어… 저한테 밥 먹자고 한 거예요? 심장이 콩닥콩닥해요!",
-   "note": "rủ = 권하다·꼬시다 · tim đập = 심장이 뛰다 — 심쿵",
+   "tl": "Ơ… cậu rủ tớ đi ăn thật đấy à? Đi luôn!",
+   "rd": "어… 꺼우 주 떠 디 안 텃 더이 아? 디 루온!",
+   "ko": "어… 나한테 진짜 밥 먹자고? 당장 가자!",
    "tags": [],
    "twist": true,
    "lemmas": [
@@ -212,25 +221,29 @@
      "안"
     ],
     [
-     "đập",
-     "đập",
-     "덥"
-    ],
-    [
-     "thình thịch",
-     "thình thịch",
-     "틴 틱"
+     "thật",
+     "thật",
+     "텃"
     ]
    ],
-   "emoji": "😳"
+   "segs": [
+    [
+     "surprised",
+     "Ơ… cậu rủ tớ đi ăn thật đấy à?"
+    ],
+    [
+     "excited",
+     "Đi luôn!"
+    ]
+   ],
+   "note": "반전: 연습 문장을 진짜 초대로 받아들임 · đi luôn = 당장 가자"
   },
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Ơ, mình chỉ tập nói thôi mà!",
-   "rd": "어, 민 찌 떱 노이 토이 마!",
-   "ko": "어… 그냥 말 연습한 건데요!",
-   "note": "",
+   "tl": "Ơ kìa, tớ chỉ tập đặt câu thôi mà!",
+   "rd": "어 끼어, 떠 찌 떱 닷 꺼우 토이 마!",
+   "ko": "아니 잠깐, 난 그냥 문장 연습한 건데!",
    "tags": [],
    "twist": false,
    "lemmas": [
@@ -245,37 +258,58 @@
      "떱"
     ],
     [
-     "nói",
-     "nói",
-     "노이"
+     "đặt",
+     "đặt",
+     "닷"
+    ],
+    [
+     "câu",
+     "câu",
+     "꺼우"
     ]
    ],
+   "emotion": "flustered",
+   "note": "đặt câu = 문장 만들기",
    "emoji": "😅"
   },
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Muộn rồi. Mình chốt rồi đấy!",
-   "rd": "무온 조이. 민 쫏 조이 더이!",
-   "ko": "늦었어요. 전 벌써 콜이에요!",
-   "note": "trễ = 늦다(남부) — 여성이 주도하는 심쿵",
-   "tags": [],
+   "tl": "Không biết đâu, tớ chốt kèo rồi đấy nhé!",
+   "rd": "콩 비엣 더우, 떠 쫏 깨오 조이 더이 녜!",
+   "ko": "몰라, 난 이미 콜했어!",
+   "tags": [
+    "expr:chốt kèo"
+   ],
    "twist": false,
    "lemmas": [
     [
-     "Muộn",
-     "muộn",
-     "무온"
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
     ],
     [
      "chốt",
      "chốt",
      "쫏"
+    ],
+    [
+     "kèo",
+     "kèo",
+     "깨오"
     ]
    ],
+   "emotion": "cheerful",
+   "note": "chốt kèo = 약속 확정(구어) · không biết đâu = 몰라",
    "emoji": "😊"
   }
  ],
- "review": "2026-11-04 남부판(Grok 반영본)에서 북부식으로 옮김. Gemini 남부·북부 검수 대기 · 남부 Gemini 반영분 옮김 · Gemini 북부 검수 반영(data/review/dialogues/r1_school_s3_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
- "b_gender": "female"
+ "review": "2026-11-04 남부판(Grok 반영본)에서 북부식으로 옮김. Gemini 남부·북부 검수 대기 · 남부 Gemini 반영분 옮김 · Gemini 북부 검수 반영(data/review/dialogues/r1_school_s3_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정",
+ "b_gender": "female",
+ "f_written": true
 }

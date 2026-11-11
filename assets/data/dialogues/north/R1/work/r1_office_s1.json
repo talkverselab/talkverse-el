@@ -3,7 +3,6 @@
  "region": "R1",
  "variant": "north",
  "place": "office",
- "draft": true,
  "purpose": [
   "travel"
  ],
@@ -24,20 +23,21 @@
  "flags": [],
  "expressions": [
   "chị ơi",
-  "nhé",
   "tầng",
-  "mà",
-  "nhầm"
+  "nhầm",
+  "cơ mà",
+  "khao"
  ],
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Chị ơi, quán cà phê trên sân thượng ở đâu ạ?",
-   "rd": "찌 어이, 꽌 까 페 쩬 썬 트엉 어 더우 아?",
+   "tl": "Chị ơi, quán cà phê sân thượng ở đâu thế ạ?",
+   "rd": "찌 어이, 꽌 까 페 썬 트엉 어 더우 테 아?",
    "ko": "저기요, 옥상 카페가 어디예요?",
-   "note": "sân thượng = 옥상",
-   "tags": [],
+   "tags": [
+    "expr:chị ơi"
+   ],
    "twist": false,
    "lemmas": [
     [
@@ -49,11 +49,6 @@
      "cà phê",
      "cà phê",
      "까 페"
-    ],
-    [
-     "trên",
-     "trên",
-     "쩬"
     ],
     [
      "sân thượng",
@@ -71,16 +66,20 @@
      "더우"
     ]
    ],
+   "emotion": "polite",
+   "note": "sân thượng = 옥상 · ở đâu thế ạ = 어디예요(북부 공손)",
+   "ko_f": "언니, 옥상 카페가 어디예요?",
    "emoji": "🙏"
   },
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Tầng mười hai nhé, em đi thang máy đằng kia.",
-   "rd": "떵 므어이 하이 녜, 엠 디 탕 마이 당 끼어.",
-   "ko": "12층이에요, 저기 엘리베이터 타면 돼요.",
-   "note": "đằng đó = 저쪽",
-   "tags": [],
+   "tl": "Tầng mười hai em nhé, thang máy ở đằng kia kìa.",
+   "rd": "떵 므어이 하이 엠 녜, 탕 마이 어 당 끼어 끼어.",
+   "ko": "12층이에요, 엘리베이터는 저기 있어요.",
+   "tags": [
+    "expr:tầng"
+   ],
    "twist": false,
    "lemmas": [
     [
@@ -94,20 +93,28 @@
      "탕 마이"
     ],
     [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
      "đằng",
      "đằng",
      "당"
     ]
-   ]
+   ],
+   "emotion": "polite",
+   "note": "tầng = 층 · đằng kia kìa = 저기요"
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Vâng, cảm ơn chị. Tầng mười hai…",
-   "rd": "벙, 깜 언 찌. 떵 므어이 하이…",
-   "ko": "감사합니다. 12층…",
-   "note": "",
-   "tags": [],
+   "tl": "Vâng, em cảm ơn chị ạ. Tầng mười hai…",
+   "rd": "벙, 엠 깜 언 찌 아. 떵 므어이 하이…",
+   "ko": "네, 감사합니다. 12층…",
+   "tags": [
+    "expr:tầng"
+   ],
    "twist": false,
    "lemmas": [
     [
@@ -120,15 +127,16 @@
      "tầng",
      "떵"
     ]
-   ]
+   ],
+   "emotion": "polite",
+   "note": "em cảm ơn chị ạ = 감사합니다(공손)"
   },
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Ơ, sao em vào phòng họp công ty chị thế?",
-   "rd": "어, 싸오 엠 바오 퐁 헙 꽁 띠 찌 테?",
-   "ko": "어, 왜 저희 회사 회의실에 들어오셨어요?",
-   "note": "chi = 왜(남부) · phòng họp = 회의실",
+   "tl": "Ơ kìa, sao em lại vào phòng họp công ty chị?",
+   "rd": "어 끼어, 싸오 엠 라이 바오 퐁 헙 꽁 띠 찌?",
+   "ko": "어머, 왜 저희 회사 회의실로 들어오셨어요?",
    "tags": [],
    "twist": false,
    "lemmas": [
@@ -148,16 +156,18 @@
      "꽁 띠"
     ]
    ],
-   "emoji": "😲"
+   "emotion": "surprised",
+   "note": "반전 시작: phòng họp = 회의실 · ơ kìa = 어머"
   },
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Ơ? Em tưởng chị bảo tầng mười hai ạ…",
-   "rd": "어? 엠 뜨엉 찌 바오 떵 므어이 하이 아…",
-   "ko": "네? 12층이라고 하신 줄 알았는데요…",
-   "note": "tưởng = ~인 줄 알다 — 따지지 않고 부드럽게",
-   "tags": [],
+   "tl": "Ơ, em tưởng chị bảo tầng mười hai mà ạ…",
+   "rd": "어, 엠 뜨엉 찌 바오 떵 므어이 하이 마 아…",
+   "ko": "어, 12층이라고 하신 줄 알았는데요…",
+   "tags": [
+    "expr:tầng"
+   ],
    "twist": false,
    "lemmas": [
     [
@@ -176,27 +186,26 @@
      "떵"
     ]
    ],
+   "emotion": "flustered",
+   "note": "tưởng = ~인 줄 알다 · bảo = 말하다(북부)",
    "emoji": "😅"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Chết, chị nói nhầm! Tầng hai mốt!",
-   "rd": "쩻, 찌 노이 념! 떵 하이 못!",
-   "ko": "헉, 제가 잘못 말했네요! 21층이에요!",
-   "note": "반전: nói lộn = 잘못 말하다(남부)",
-   "tags": [],
+   "tl": "Thôi chết, chị nhầm! Tầng hai mốt cơ!",
+   "rd": "토이 쩻, 찌 념! 떵 하이 못 꺼!",
+   "ko": "어머 세상에, 제가 착각했어요! 21층이에요!",
+   "tags": [
+    "expr:tầng",
+    "expr:nhầm"
+   ],
    "twist": true,
    "lemmas": [
     [
-     "Chết",
+     "chết",
      "chết",
      "쩻"
-    ],
-    [
-     "nói",
-     "nói",
-     "노이"
     ],
     [
      "nhầm",
@@ -209,31 +218,40 @@
      "떵"
     ],
     [
-     "mốt",
-     "mốt",
-     "못"
+     "mốt cơ",
+     "mốt cơ",
+     "못 꺼"
     ]
-   ]
+   ],
+   "emotion": "flustered",
+   "note": "thôi chết = 큰일 · nhầm = 착각하다 · hai mốt = 21(구어)",
+   "emoji": "😳"
   },
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Mà sếp chị mời em ngồi họp luôn rồi ạ…",
-   "rd": "마 쎕 찌 머이 엠 응오이 헙 루온 조이 아…",
-   "ko": "근데 상사분이 저보고 회의에 같이 앉으래요…",
-   "note": "카오스: 관광객이 회의에 끼임. sếp = 상사",
-   "tags": [],
+   "tl": "Cơ mà sếp chị bảo em ngồi họp luôn rồi ạ…",
+   "rd": "꺼 마 쎕 찌 바오 엠 응오이 헙 루온 조이 아…",
+   "ko": "근데 상사분이 저더러 그냥 앉아서 회의하재요…",
+   "tags": [
+    "expr:cơ mà"
+   ],
    "twist": false,
    "lemmas": [
+    [
+     "Cơ",
+     "cơ",
+     "꺼"
+    ],
     [
      "sếp",
      "sếp",
      "쎕"
     ],
     [
-     "mời",
-     "mời",
-     "머이"
+     "bảo",
+     "bảo",
+     "바오"
     ],
     [
      "ngồi",
@@ -246,16 +264,19 @@
      "헙"
     ]
    ],
-   "emoji": "😅"
+   "emotion": "amused",
+   "note": "cơ mà = 근데(북부) · sếp = 상사",
+   "emoji": "😂"
   },
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Thôi, chị dẫn em lên. Cà phê chị mời nhé!",
-   "rd": "토이, 찌 전 엠 렌. 까 페 찌 머이 녜!",
-   "ko": "아이고, 제가 모셔다드릴게요. 커피는 제가 살게요!",
-   "note": "thôi = 아이고(수습하는 말) · bao = 한턱내다",
-   "tags": [],
+   "tl": "Thôi đi, chị dẫn lên. Chầu cà phê này chị khao!",
+   "rd": "토이 디, 찌 전 렌. 쩌우 까 페 나이 찌 카오!",
+   "ko": "아이고 가요, 제가 데려다줄게요. 커피는 제가 쏠게요!",
+   "tags": [
+    "expr:khao"
+   ],
    "twist": false,
    "lemmas": [
     [
@@ -264,19 +285,21 @@
      "전"
     ],
     [
-     "Cà phê",
-     "cà phê",
-     "까 페"
+     "Chầu",
+     "chầu",
+     "쩌우"
     ],
     [
-     "mời",
-     "mời",
-     "머이"
+     "cà phê",
+     "cà phê",
+     "까 페"
     ]
    ],
-   "emoji": "😊"
+   "emotion": "cheerful",
+   "note": "chầu = 한 턴(한 번 쏘기) · khao = 한턱내다"
   }
  ],
- "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_office_s1_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
- "b_gender": "female"
+ "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_office_s1_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정",
+ "b_gender": "female",
+ "f_written": true
 }

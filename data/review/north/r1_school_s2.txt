@@ -1,4 +1,14 @@
 twist 7
+read nhé=녜 nhỉ=니 thật=텃 thế=테 tôi=또이 vào=바오 vâng=벙 đấy=더이 ơ=어
+expr vào|đừng có|thế nhỉ|không phải|thôi xong
+note 1 ông – tôi = 친구끼리(북부에서도 장난스럽게) · vào lớp = 수업에 들어가다
+note 2 được thật không đấy = 진짜 돼?
+note 3 đừng có … = 절대 ~하지 마 · khó tính = 까다롭다
+note 4 cứ nhìn = 자꾸 보다 · thế nhỉ = 왜 그러지(북부)
+note 5 có phải … không = ~ 맞아? · kìa = 저기 봐
+note 6 반전: vâng ạ ↔ không phải 를 헷갈림 · à chết = 아차
+note 7 thôi xong = 망했다(북부 구어) · lên bảng = 칠판 앞에 나가다
+note 8 luôn = 아예
 [m]
 1 B cheerful | Hôm nay cậu vào lớp tiếng Việt với tớ nhé? | 오늘 나랑 베트남어 수업 들어갈래?
 2 A polite | Được thật à? Tớ ngồi im ở cuối nhé. | 진짜로? 난 뒤에서 조용히 있을게.

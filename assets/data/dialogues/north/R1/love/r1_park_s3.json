@@ -3,7 +3,6 @@
  "region": "R1",
  "variant": "north",
  "place": "park",
- "draft": true,
  "purpose": [
   "travel",
   "love"
@@ -26,31 +25,37 @@
  "expressions": [
   "xin lỗi",
   "không sao",
-  "nó",
-  "chung",
-  "đâu rồi",
-  "nhé"
+  "linh tinh",
+  "trông",
+  "cùng"
  ],
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Ơ! Xin lỗi anh ạ, chó nhà em chạy lung tung quá.",
-   "rd": "어! 씬 로이 안 아, 쪼 냐 엠 짜이 룽 뚱 꽈.",
-   "ko": "어머! 죄송해요, 저희 강아지가 막 뛰어다녀서요.",
-   "note": "lung tung = 마구·이리저리 — 여성이 먼저 말을 검",
-   "tags": [],
+   "tl": "Ôi xin lỗi anh nhé, cún nhà em chạy linh tinh quá.",
+   "rd": "오이 씬 로이 안 녜, 꾼 냐 엠 짜이 린 띤 꽈.",
+   "ko": "어머 죄송해요, 저희 강아지가 막 뛰어다녀서요.",
+   "tags": [
+    "expr:xin lỗi",
+    "expr:linh tinh"
+   ],
    "twist": false,
    "lemmas": [
     [
-     "Xin lỗi",
+     "Ôi",
+     "ôi",
+     "오이"
+    ],
+    [
+     "xin lỗi",
      "xin lỗi",
      "씬 로이"
     ],
     [
-     "chó",
-     "chó",
-     "쪼"
+     "cún",
+     "cún",
+     "꾼"
     ],
     [
      "nhà",
@@ -63,43 +68,39 @@
      "짜이"
     ],
     [
-     "lung tung",
-     "lung tung",
-     "룽 뚱"
+     "linh tinh",
+     "linh tinh",
+     "린 띤"
     ]
    ],
-   "tl_f": "Ơ! Xin lỗi em, chó nhà anh chạy lung tung quá.",
-   "rd_f": "어! 씬 로이 엠, 쪼 냐 안 짜이 룽 뚱 꽈.",
-   "ko_f": "앗! 죄송해요, 제 강아지가 막 뛰어다녀서요."
+   "emotion": "worried",
+   "note": "cún = 강아지(북부 애칭) · chạy linh tinh = 마구 뛰어다니다",
+   "tl_f": "Ôi xin lỗi em nhé, cún nhà anh chạy linh tinh quá.",
+   "rd_f": "오이 씬 로이 엠 녜, 꾼 냐 안 짜이 린 띤 꽈.",
+   "ko_f": "앗 죄송해요, 저희 강아지가 막 뛰어다녀서요."
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Không sao. Nó đáng yêu thế.",
-   "rd": "콩 싸오. 노 당 이에우 테.",
+   "tl": "Không sao đâu em. Bé nó đáng yêu thế.",
+   "rd": "콩 싸오 더우 엠. 배 노 당 이에우 테.",
    "ko": "괜찮아요. 엄청 귀엽네요.",
-   "note": "nó = 그것·걔",
-   "tags": [],
+   "tags": [
+    "expr:không sao"
+   ],
    "twist": false,
    "lemmas": [
-    [
-     "đáng",
-     "đáng",
-     "당"
-    ],
-    [
-     "yêu",
-     "yêu",
-     "이에우"
-    ]
-   ],
-   "lemmas_f": [
     [
      "đâu",
      "đâu",
      "더우"
     ],
     [
+     "Bé",
+     "bé",
+     "배"
+    ],
+    [
      "đáng",
      "đáng",
      "당"
@@ -110,21 +111,28 @@
      "이에우"
     ]
    ],
-   "tl_f": "Không sao đâu ạ. Nó đáng yêu quá.",
-   "rd_f": "콩 싸오 더우 아. 노 당 이에우 꽈.",
-   "emoji": "😌",
-   "emoji_f": ""
+   "emotion": "cheerful",
+   "note": "không sao đâu = 괜찮아요 · đáng yêu thế = 정말 귀엽다",
+   "tl_f": "Dạ không sao đâu anh. Bé nó đáng yêu thế.",
+   "rd_f": "자 콩 싸오 더우 안. 배 노 당 이에우 테.",
+   "emoji": "😊"
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Nó tên Bông. Nó thích anh thật rồi đấy.",
-   "rd": "노 뗀 봉. 노 틱 안 텃 조이 더이.",
+   "tl": "Bé tên Bông ạ. Trông nó quý anh đấy.",
+   "rd": "배 뗀 봉 아. 쫑 노 꾸이 안 더이.",
    "ko": "이름은 봉이에요. 오빠를 진짜 좋아하나 봐요.",
-   "note": "Bông = 솜(흔한 강아지 이름) — 심쿵(강아지 핑계)",
-   "tags": [],
+   "tags": [
+    "expr:trông"
+   ],
    "twist": false,
    "lemmas": [
+    [
+     "Bé",
+     "bé",
+     "배"
+    ],
     [
      "tên",
      "tên",
@@ -136,28 +144,29 @@
      "봉"
     ],
     [
-     "thích",
-     "thích",
-     "틱"
+     "Trông",
+     "trông",
+     "쫑"
     ],
     [
-     "thật",
-     "thật",
-     "텃"
+     "quý",
+     "quý",
+     "꾸이"
     ]
    ],
-   "tl_f": "Nó tên Bông. Nó thích em thật rồi đấy.",
-   "rd_f": "노 뗀 봉. 노 틱 엠 텃 조이 더이.",
+   "emotion": "gentle",
+   "note": "trông = ~해 보이다(북부) · quý = 좋아하다",
+   "tl_f": "Bé tên Bông đấy. Trông nó quý em đấy.",
+   "rd_f": "배 뗀 봉 더이. 쫑 노 꾸이 엠 더이.",
    "ko_f": "이름은 봉이에요. 그쪽을 진짜 좋아하나 봐요.",
    "emoji": "😌"
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Thế chụp ảnh chung với Bông nhé?",
-   "rd": "테 쭙 아인 쭝 버이 봉 녜?",
-   "ko": "그럼 봉이랑 같이 사진 찍을까요?",
-   "note": "",
+   "tl": "Thế cho anh chụp với Bông một kiểu nhé?",
+   "rd": "테 쪼 안 쭙 버이 봉 못 끼에우 녜?",
+   "ko": "그럼 봉이랑 사진 찍어도 돼요?",
    "tags": [],
    "twist": false,
    "lemmas": [
@@ -167,28 +176,28 @@
      "쭙"
     ],
     [
-     "ảnh",
-     "ảnh",
-     "아인"
-    ],
-    [
      "Bông",
      "bông",
      "봉"
+    ],
+    [
+     "kiểu",
+     "kiểu",
+     "끼에우"
     ]
    ],
-   "tl_f": "Thế chụp ảnh chung với Bông nhé anh?",
-   "rd_f": "테 쭙 아인 쭝 버이 봉 녜 안?",
-   "emoji": "😄",
-   "emoji_f": ""
+   "emotion": "shy",
+   "note": "thế cho anh … nhé = 그럼 ~해도 될까",
+   "tl_f": "Thế cho em chụp với Bông một kiểu nhé?",
+   "rd_f": "테 쪼 엠 쭙 버이 봉 못 끼에우 녜?",
+   "emoji": "☺️"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Vâng! Một, hai, ba… ơ, Bông đâu rồi?",
-   "rd": "벙! 못, 하이, 바… 어, 봉 더우 조이?",
+   "tl": "Vâng! Một, hai, ba… ơ, Bông đâu nhỉ?",
+   "rd": "벙! 못, 하이, 바… 어, 봉 더우 니?",
    "ko": "네! 하나, 둘, 셋… 어, 봉 어디 갔지?",
-   "note": "đâu rồi = 어디 갔지",
    "tags": [],
    "twist": false,
    "lemmas": [
@@ -203,29 +212,33 @@
      "더우"
     ]
    ],
-   "tl_f": "Được! Một, hai, ba… ơ, Bông đâu rồi?",
-   "rd_f": "드억! 못, 하이, 바… 어, 봉 더우 조이?",
-   "ko_f": "좋아요! 하나, 둘, 셋… 어, 봉 어디 갔지?"
+   "emotion": "cheerful",
+   "note": "반전 시작: ơ = 어? · đâu nhỉ = 어디 갔지(북부 nhỉ)",
+   "tl_f": "Được! Một, hai, ba… ơ, Bông đâu nhỉ?",
+   "rd_f": "득! 못, 하이, 바… 어, 봉 더우 니?",
+   "ko_f": "좋아요! 하나, 둘, 셋… 어, 봉 어디 갔지?",
+   "emoji": "😊"
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Ối giời! Nó dẫn cả đàn chó đến chụp chung!",
-   "rd": "오이 저이! 노 전 까 단 쪼 덴 쭙 쭝!",
-   "ko": "헉! 강아지가 개 떼를 데려와서 같이 찍재요!",
-   "note": "카오스: dẫn = 데려오다 · cả bầy = 무리 전체",
-   "tags": [],
+   "tl": "Ôi trời! Nó rủ cả đàn ra chụp cùng kìa!",
+   "rd": "오이 쩌이! 노 주 까 단 자 쭙 꿍 끼어!",
+   "ko": "헉! 개 떼를 데려와서 같이 찍으러 왔어요!",
+   "tags": [
+    "expr:cùng"
+   ],
    "twist": true,
    "lemmas": [
     [
-     "Ối",
-     "ối",
+     "Ôi",
+     "ôi",
      "오이"
     ],
     [
-     "dẫn",
-     "dẫn",
-     "전"
+     "rủ",
+     "rủ",
+     "주"
     ],
     [
      "cả",
@@ -238,34 +251,30 @@
      "단"
     ],
     [
-     "chó",
-     "chó",
-     "쪼"
-    ],
-    [
      "chụp",
      "chụp",
      "쭙"
+    ],
+    [
+     "cùng",
+     "cùng",
+     "꿍"
     ]
-   ]
+   ],
+   "emotion": "surprised",
+   "note": "ôi trời = 헉 · cả đàn = 무리 전체 · cùng = 함께"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Ảnh này toàn chó, chỉ có hai người thôi!",
-   "rd": "아인 나이 또안 쪼, 찌 꼬 하이 응어이 토이!",
-   "ko": "이 사진 온통 개예요, 사람은 둘뿐!",
-   "note": "",
+   "tl": "Toàn chó là chó, người có mỗi anh thôi!",
+   "rd": "또안 쪼 라 쪼, 응어이 꼬 모이 안 토이!",
+   "ko": "온통 개밖에 없네요, 사람은 오빠 혼자뿐!",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Ảnh",
-     "ảnh",
-     "아인"
-    ],
-    [
-     "toàn",
+     "Toàn",
      "toàn",
      "또안"
     ],
@@ -275,24 +284,33 @@
      "쪼"
     ],
     [
-     "chỉ",
-     "chỉ",
-     "찌"
+     "chó",
+     "chó",
+     "쪼"
     ],
     [
      "người",
      "người",
      "응어이"
+    ],
+    [
+     "mỗi",
+     "mỗi",
+     "모이"
     ]
-   ]
+   ],
+   "emotion": "amused",
+   "note": "toàn … là … = 온통 ~뿐 · có mỗi = ~ 하나뿐",
+   "tl_f": "Toàn chó là chó, người có mỗi em thôi!",
+   "rd_f": "또안 쪼 라 쪼, 응어이 꼬 모이 엠 토이!",
+   "ko_f": "온통 개밖에 없네요, 사람은 그쪽 혼자뿐!"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Ảnh đẹp nhất đời anh đấy. Em gửi cho anh nhé?",
-   "rd": "아인 뎁 녓 더이 안 더이. 엠 그이 쪼 안 녜?",
-   "ko": "제 인생 사진이에요. 저한테 보내 줄래요?",
-   "note": "gửi cho anh = 나한테 보내다 — 연락처를 묻는 여운(심쿵)",
+   "tl": "Ảnh để đời đấy. Em gửi cho anh nhé?",
+   "rd": "아인 데 더이 더이. 엠 그이 쪼 안 녜?",
+   "ko": "제 인생 사진이네요. 저한테 보내 줄래요?",
    "tags": [],
    "twist": false,
    "lemmas": [
@@ -302,14 +320,9 @@
      "아인"
     ],
     [
-     "đẹp",
-     "đẹp",
-     "뎁"
-    ],
-    [
-     "nhất",
-     "nhất",
-     "녓"
+     "để",
+     "để",
+     "데"
     ],
     [
      "đời",
@@ -322,17 +335,20 @@
      "그이"
     ]
    ],
-   "tl_f": "Ảnh đẹp nhất đời em đấy. Anh gửi cho em nhé ạ?",
-   "rd_f": "아인 뎁 녓 더이 엠 더이. 안 그이 쪼 엠 녜 아?",
-   "emoji": "🥰"
+   "emotion": "cheerful",
+   "note": "ảnh để đời = 인생 사진 · gửi cho = 보내 주다",
+   "tl_f": "Ảnh để đời đấy. Anh gửi cho em nhé?",
+   "rd_f": "아인 데 더이 더이. 안 그이 쪼 엠 녜?",
+   "emoji": "😄"
   }
  ],
- "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_park_s3_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_park_s3_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-06 Gemini 3.1 Pro 재검수 반영",
+ "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_park_s3_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_park_s3_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "speakers_f": {
   "A": "{name}",
   "B": "anh(남자 주인공)"
  },
  "scene_f": "공원. 그의 강아지가 학습자에게 달려오고, 같이 셀카를 찍으려는데 강아지가 동네 개들을 다 데려온다",
- "b_gender_f": "male"
+ "b_gender_f": "male",
+ "f_written": true
 }
