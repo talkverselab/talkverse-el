@@ -59,9 +59,9 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Dạ chú ơi con ở khách sạn lầu ba nha.",
-   "rd": "야 쭈 어이 꼰 어 칵 산 러우 바 냐.",
-   "ko": "네 아저씨, 호텔 3층이에요.",
+   "tl": "Dạ chú ơi con ở khách sạn, trên lầu ba.",
+   "rd": "야 쭈 어이 꼰 어 칵 산, 쩬 러우 바.",
+   "ko": "네 아저씨, 호텔이에요, 3층이요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -77,13 +77,17 @@
      "칵 산"
     ],
     [
+     "trên",
+     "trên",
+     "쩬"
+    ],
+    [
      "lầu",
      "lầu",
      "러우"
     ]
    ],
-   "emotion": "polite",
-   "emoji": "😊"
+   "emotion": "polite"
   },
   {
    "num": 3,
@@ -111,13 +115,18 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Trời ơi con ghi lộn địa chỉ rồi chú.",
-   "rd": "쩌이 어이 꼰 기 롱 디어 찌 로이 쭈.",
-   "ko": "세상에, 주소를 잘못 적었어요 아저씨.",
+   "tl": "Dạ xin lỗi chú, con ghi lộn địa chỉ rồi.",
+   "rd": "야 씬 로이 쭈, 꼰 기 롱 디어 찌 로이.",
+   "ko": "죄송해요 아저씨, 주소를 잘못 적었어요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "xin lỗi",
+     "xin lỗi",
+     "씬 로이"
+    ],
     [
      "ghi lộn",
      "ghi lộn",
@@ -239,9 +248,9 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Dạ vậy cô có bán thuốc đói hông chú?",
-   "rd": "야 버이 꼬 꼬 반 투옥 도이 홍 쭈?",
-   "ko": "네… 그럼 그분이 배고픔 약도 파시나요?",
+   "tl": "Dạ vậy cô có bán thuốc chống đói hông chú?",
+   "rd": "야 버이 꼬 꼬 반 투옥 쫑 도이 홍 쭈?",
+   "ko": "네… 그럼 그분이 배고픔 막는 약도 파시나요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -255,6 +264,11 @@
      "thuốc",
      "thuốc",
      "투옥"
+    ],
+    [
+     "chống",
+     "chống",
+     "쫑"
     ],
     [
      "đói",

@@ -114,8 +114,8 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Trời ơi! Một mình ăn năm chục trái thiệt hả?",
-   "rd": "쩌이 어이! 못 민 안 남 쭉 짜이 티엣 하?",
+   "tl": "Trời ơi! Con ăn một mình năm chục trái thiệt hả?",
+   "rd": "쩌이 어이! 꼰 안 못 민 남 쭉 짜이 티엣 하?",
    "ko": "세상에! 혼자 50개 진짜로 먹을 거야?",
    "note": "",
    "tags": [],
@@ -148,9 +148,9 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Ủa cô, năm chục là năm trái đúng hông?",
-   "rd": "우어 꼬, 남 쭉 라 남 짜이 둥 홍?",
-   "ko": "어 아주머니, 50이 5개 맞죠?",
+   "tl": "Ủa cô ơi, năm chục là năm trái đúng hông cô?",
+   "rd": "우어 꼬 어이, 남 쭉 라 남 짜이 둥 홍 꼬?",
+   "ko": "어 아주머니, 'năm chục'이 다섯 개 맞죠?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -171,14 +171,13 @@
      "둥"
     ]
    ],
-   "emotion": "surprised",
-   "emoji": "😮"
+   "emotion": "surprised"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Lỡ rồi! Cô gói hết, xe chờ ngoài kia nè!",
-   "rd": "러 로이! 꼬 고이 헷, 쎄 쩌 응오아이 끼어 네!",
+   "tl": "Lỡ rồi! Cô gói hết rồi, xe chờ ngoài kia nè!",
+   "rd": "러 로이! 꼬 고이 헷 로이, 쎄 쩌 응오아이 끼어 네!",
    "ko": "이미 늦었어! 다 포장했고 오토바이 밖에서 기다려!",
    "note": "",
    "tags": [],

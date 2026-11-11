@@ -32,9 +32,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Trời ơi, xe đông dữ vậy bà! Con đi sao đây?",
-   "rd": "쩌이 어이, 쎄 동 여 버이 바! 꼰 디 싸오 더이?",
-   "ko": "아이고, 차가 엄청 많아요 할머니! 저 어떻게 건너요?",
+   "tl": "Bà ơi, xe đông dữ vậy! Sao con qua đường đây bà?",
+   "rd": "바 어이, 쎄 동 여 버이! 싸오 꼰 꽈 드엉 더이 바?",
+   "ko": "할머니, 차가 엄청 많아요! 저 어떻게 건너요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -48,6 +48,11 @@
      "dữ",
      "dữ",
      "여"
+    ],
+    [
+     "đường",
+     "đường",
+     "드엉"
     ],
     [
      "đây",
@@ -123,7 +128,7 @@
    "speaker": "B",
    "tl": "Nắm tay bà nè con. Qua đi.",
    "rd": "남 따이 바 네 꼰. 꽈 디.",
-   "ko": "할머니 손 잡아. 건너자.",
+   "ko": "할머니 손 잡아. 건너가.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -139,17 +144,17 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Ủa, sao xe tránh hết mình vậy bà?",
-   "rd": "우어, 싸오 쎄 짠 헷 민 버이 바?",
-   "ko": "어, 왜 차들이 다 우리 비켜 가요 할머니?",
+   "tl": "Ủa, sao xe né hết vậy bà?",
+   "rd": "우어, 싸오 쎄 네 헷 버이 바?",
+   "ko": "어, 왜 차들이 다 비켜 가요 할머니?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "tránh",
-     "tránh",
-     "짠"
+     "né",
+     "né",
+     "네"
     ]
    ],
    "emotion": "surprised"
@@ -159,7 +164,7 @@
    "speaker": "B",
    "tl": "Tại tụi nó sợ bà hết mà! Bà la lớn lắm nha.",
    "rd": "따이 뚜이 노 써 바 헷 마! 바 라 런 람 냐.",
-   "ko": "걔네들이 다 할머니 무서워서지! 할머니 목소리가 엄청 커.",
+   "ko": "걔네들이 다 할머니 무서워해! 할머니가 엄청 크게 소리치거든.",
    "note": "",
    "tags": [],
    "twist": true,
@@ -186,8 +191,8 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Dạ, mai con qua đường với bà nữa nha.",
-   "rd": "야, 마이 꼰 꽈 드엉 버이 바 느어 냐.",
+   "tl": "Dạ, mai con qua đường với bà nữa nha bà.",
+   "rd": "야, 마이 꼰 꽈 드엉 버이 바 느어 냐 바.",
    "ko": "네, 내일도 할머니랑 같이 건널래요.",
    "note": "",
    "tags": [],
@@ -199,8 +204,7 @@
      "드엉"
     ]
    ],
-   "emotion": "cheerful",
-   "emoji": "😄"
+   "emotion": "cheerful"
   },
   {
    "num": 8,

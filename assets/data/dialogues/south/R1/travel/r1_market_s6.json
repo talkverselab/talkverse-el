@@ -34,9 +34,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Dạ chị ơi, áo này có size lớn hông chị?",
-   "rd": "야 찌 어이, 아오 나이 꼬 싸이 런 홍 찌?",
-   "ko": "이 옷 큰 사이즈 있어요?",
+   "tl": "Dạ chị ơi, cái áo này có size lớn hơn hông chị?",
+   "rd": "야 찌 어이, 까이 아오 나이 꼬 싸이 런 헌 홍 찌?",
+   "ko": "이 옷 더 큰 사이즈 있어요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -50,6 +50,11 @@
      "lớn",
      "lớn",
      "런"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
     ]
    ],
    "emotion": "polite"
@@ -81,9 +86,9 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Dạ bên Hàn em mặc size M thôi.",
-   "rd": "야 벤 한 엠 막 싸이 엠 토이.",
-   "ko": "한국에서는 M 입어요.",
+   "tl": "Dạ bên Hàn em mặc size M thôi à chị.",
+   "rd": "야 벤 한 엠 막 싸이 엠 토이 아 찌.",
+   "ko": "한국에선 M밖에 안 입어요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -102,6 +107,11 @@
      "mặc",
      "mặc",
      "막"
+    ],
+    [
+     "size M",
+     "size m",
+     "싸이 엠"
     ]
    ],
    "emotion": "polite"
@@ -109,9 +119,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Ủa thiệt hả? Bên đây em mặc XXL nha.",
-   "rd": "우어 티엣 하? 벤 더이 엠 막 엑스엑스엘 냐.",
-   "ko": "진짜요? 여기선 XXL 입으셔야 해요.",
+   "tl": "Ủa thiệt hả? Bên đây chắc em phải mặc XXL á.",
+   "rd": "우어 티엣 하? 벤 더이 짝 엠 파이 막 엑스엑스엘 아.",
+   "ko": "진짜요? 여기선 아마 XXL 입으셔야 할 거예요.",
    "note": "",
    "tags": [],
    "twist": true,
@@ -132,9 +142,24 @@
      "더이"
     ],
     [
+     "chắc",
+     "chắc",
+     "짝"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
      "mặc",
      "mặc",
      "막"
+    ],
+    [
+     "XXL á",
+     "xxl á",
+     "엑스엑스엘 아"
     ]
    ],
    "emotion": "surprised",
@@ -143,9 +168,9 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Dạ, em hông mập dữ vậy đâu!",
-   "rd": "야, 엠 홍 멉 여 버이 더우!",
-   "ko": "저 그렇게 안 뚱뚱해요!",
+   "tl": "Trời, em hông mập dữ vậy đâu chị!",
+   "rd": "쩌이, 엠 홍 멉 여 버이 더우 찌!",
+   "ko": "에이, 저 그렇게 안 뚱뚱해요!",
    "note": "",
    "tags": [],
    "twist": false,

@@ -23,7 +23,7 @@
  "flags": [],
  "expressions": [
   "sân bay",
-  "ôm chặt",
+  "leo lề",
   "kẹt xe",
   "ngày mai"
  ],
@@ -33,9 +33,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Dạ chị ơi, tới sân bay bao lâu vậy chị?",
-   "rd": "야 찌 어이, 떠이 썬 바이 바오 러우 버이 찌?",
-   "ko": "공항까지 얼마나 걸려요 언니?",
+   "tl": "Dạ chị ơi, tới sân bay mất bao lâu vậy chị?",
+   "rd": "야 찌 어이, 떠이 썬 바이 멋 바오 러우 버이 찌?",
+   "ko": "공항까지 얼마나 걸려요 누나?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -46,12 +46,18 @@
      "썬 바이"
     ],
     [
+     "mất",
+     "mất",
+     "멋"
+    ],
+    [
      "bao lâu",
      "bao lâu",
      "바오 러우"
     ]
    ],
-   "emotion": "worried"
+   "emotion": "worried",
+   "ko_f": "공항까지 얼마나 걸려요 언니?"
   },
   {
    "num": 2,
@@ -87,7 +93,7 @@
    "speaker": "A",
    "tl": "Dạ ba giờ! Giờ hai giờ rưỡi rồi chị ơi!",
    "rd": "야 바 여! 여 하이 여 르어이 로이 찌 어이!",
-   "ko": "세 시요! 지금 두 시 반이에요 언니!",
+   "ko": "세 시요! 지금 두 시 반이에요 누나!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -113,18 +119,50 @@
      "르어이"
     ]
    ],
-   "emotion": "worried"
+   "emotion": "worried",
+   "ko_f": "세 시요! 지금 두 시 반이에요 언니!"
   },
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Trời ơi! Ôm chặt nha, chị chạy lẹ đây!",
-   "rd": "쩌이 어이! 옴 짯 냐, 찌 짜이 레 더이!",
-   "ko": "세상에! 꽉 잡아, 언니가 빨리 달릴게!",
+   "tl": "Trời ơi! Vịn chặt nha, chị chạy lẹ đây!",
+   "rd": "쩌이 어이! 빈 짯 냐, 찌 짜이 레 더이!",
+   "ko": "세상에! 꽉 잡아, 누나가 빨리 달릴게!",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "Vịn",
+     "vịn",
+     "빈"
+    ],
+    [
+     "chặt",
+     "chặt",
+     "짯"
+    ],
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ],
+    [
+     "lẹ",
+     "lẹ",
+     "레"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ]
+   ],
+   "emotion": "shout",
+   "tl_f": "Trời ơi! Ôm chặt nha, chị chạy lẹ đây!",
+   "rd_f": "쩌이 어이! 옴 짯 냐, 찌 짜이 레 더이!",
+   "ko_f": "세상에! 꽉 잡아, 언니가 빨리 달릴게!",
+   "lemmas_f": [
     [
      "Ôm",
      "ôm",
@@ -150,36 +188,26 @@
      "đây",
      "더이"
     ]
-   ],
-   "emotion": "shout"
+   ]
   },
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Chị ơi! Sao chạy trên lề vậy chị?",
-   "rd": "찌 어이! 싸오 짜이 쩬 레 버이 찌?",
-   "ko": "언니! 왜 인도로 달려요?",
+   "tl": "Chị ơi! Sao chị leo lề vậy chị?",
+   "rd": "찌 어이! 싸오 찌 레오 레 버이 찌?",
+   "ko": "누나! 왜 인도로 올라가요?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
-    [
-     "chạy",
-     "chạy",
-     "짜이"
-    ],
-    [
-     "trên",
-     "trên",
-     "쩬"
-    ],
     [
      "lề",
      "lề",
      "레"
     ]
    ],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "ko_f": "언니! 왜 인도로 올라가요?"
   },
   {
    "num": 6,
@@ -217,22 +245,17 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "May quá! Còn mười phút nữa, cảm ơn chị nhiều!",
-   "rd": "마이 꽈! 꼰 므어이 풋 느어, 깜 언 찌 니에우!",
-   "ko": "다행이다! 십 분 남았어요, 고마워요 언니!",
+   "tl": "May quá! Tới kịp rồi, cảm ơn chị nhiều!",
+   "rd": "마이 꽈! 떠이 낍 로이, 깜 언 찌 니에우!",
+   "ko": "다행이다! 늦지 않았어요, 고마워요 누나!",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Còn",
-     "còn",
-     "꼰"
-    ],
-    [
-     "phút",
-     "phút",
-     "풋"
+     "kịp",
+     "kịp",
+     "낍"
     ],
     [
      "cảm ơn",
@@ -245,7 +268,8 @@
      "니에우"
     ]
    ],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "ko_f": "다행이다! 늦지 않았어요, 고마워요 언니!"
   },
   {
    "num": 8,

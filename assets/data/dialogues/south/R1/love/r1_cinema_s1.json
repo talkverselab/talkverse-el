@@ -35,9 +35,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Em ơi cho anh một vé coi phim nha.",
-   "rd": "엠 어이 쪼 안 못 배 꼬이 핌 냐.",
-   "ko": "영화표 한 장 주세요.",
+   "tl": "Em ơi cho anh một vé phim bảy giờ.",
+   "rd": "엠 어이 쪼 안 못 배 핌 바이 여.",
+   "ko": "7시 영화표 한 장 주세요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -46,12 +46,16 @@
      "vé",
      "vé",
      "배"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "여"
     ]
    ],
    "emotion": "polite",
-   "tl_f": "Anh ơi cho em một vé coi phim nha.",
-   "rd_f": "안 어이 쪼 엠 못 배 꼬이 핌 냐.",
-   "emoji": "🙏"
+   "tl_f": "Anh ơi cho em một vé phim bảy giờ.",
+   "rd_f": "안 어이 쪼 엠 못 배 핌 바이 여."
   },
   {
    "num": 2,
@@ -80,11 +84,17 @@
     ]
    ],
    "emotion": "polite",
-   "tl_f": "Còn ghế đôi thôi em.",
-   "rd_f": "꼰 게 도이 토이 엠.",
+   "tl_f": "Chỉ còn ghế đôi thôi em ơi.",
+   "rd_f": "찌 꼰 게 도이 토이 엠 어이.",
+   "ko_f": "커플석밖에 안 남았어요.",
    "lemmas_f": [
     [
-     "Còn",
+     "Chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "còn",
      "còn",
      "꼰"
     ],
@@ -103,8 +113,8 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Ủa ghế đôi hả? Anh đi một mình nè.",
-   "rd": "우어 게 도이 하? 안 디 못 민 네.",
+   "tl": "Ủa ghế đôi hả? Anh đi một mình mà.",
+   "rd": "우어 게 도이 하? 안 디 못 민 마.",
    "ko": "어 커플석요? 혼자 왔는데요.",
    "note": "",
    "tags": [],
@@ -122,8 +132,8 @@
     ]
    ],
    "emotion": "surprised",
-   "tl_f": "Ủa ghế đôi hả? Em đi một mình nè.",
-   "rd_f": "우어 게 도이 하? 엠 디 못 민 네.",
+   "tl_f": "Ủa ghế đôi hả? Em đi một mình mà.",
+   "rd_f": "우어 게 도이 하? 엠 디 못 민 마.",
    "emoji": "😮"
   },
   {
@@ -143,15 +153,9 @@
     ]
    ],
    "emotion": "gentle",
-   "tl_f": "Ngồi một mình cũng được mà em.",
-   "rd_f": "응오이 못 민 꿍 득 마 엠.",
-   "lemmas_f": [
-    [
-     "Ngồi",
-     "ngồi",
-     "응오이"
-    ]
-   ]
+   "tl_f": "Em ngồi một mình cũng được mà.",
+   "rd_f": "엠 응오이 못 민 꿍 득 마.",
+   "emoji_f": "😌"
   },
   {
    "num": 5,
@@ -186,9 +190,9 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Dạ tại ghế đôi mà anh.",
-   "rd": "야 따이 게 도이 마 안.",
-   "ko": "커플석이니까요.",
+   "tl": "Dạ tại ghế đôi nên giá vậy đó anh.",
+   "rd": "야 따이 게 도이 넨 야 버이 도 안.",
+   "ko": "커플석이라 가격이 그래요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -207,11 +211,21 @@
      "đôi",
      "đôi",
      "도이"
+    ],
+    [
+     "nên",
+     "nên",
+     "넨"
+    ],
+    [
+     "giá",
+     "giá",
+     "야"
     ]
    ],
    "emotion": "polite",
-   "tl_f": "Tại ghế đôi mà em.",
-   "rd_f": "따이 게 도이 마 엠.",
+   "tl_f": "Tại ghế đôi nên giá vậy đó em.",
+   "rd_f": "따이 게 도이 넨 야 버이 도 엠.",
    "lemmas_f": [
     [
      "Tại",
@@ -227,6 +241,16 @@
      "đôi",
      "đôi",
      "도이"
+    ],
+    [
+     "nên",
+     "nên",
+     "넨"
+    ],
+    [
+     "giá",
+     "giá",
+     "야"
     ]
    ]
   },

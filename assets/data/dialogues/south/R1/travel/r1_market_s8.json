@@ -58,8 +58,8 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Dạ chị ơi, con này còn sống thiệt hả?",
-   "rd": "야 찌 어이, 꼰 나이 꼰 쏭 티엣 하?",
+   "tl": "Dạ chị ơi, con này còn sống thiệt hả chị?",
+   "rd": "야 찌 어이, 꼰 나이 꼰 쏭 티엣 하 찌?",
    "ko": "이거 진짜 살아 있어요?",
    "note": "",
    "tags": [],
@@ -81,8 +81,7 @@
      "티엣"
     ]
    ],
-   "emotion": "surprised",
-   "emoji": "😲"
+   "emotion": "surprised"
   },
   {
    "num": 3,
@@ -148,8 +147,8 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Đứng yên nha! Chị móc ra cho!",
-   "rd": "등 옌 냐! 찌 목 라 쪼!",
+   "tl": "Đứng yên nha! Chị bắt ra cho!",
+   "rd": "등 옌 냐! 찌 밧 라 쪼!",
    "ko": "가만있어! 내가 꺼내 줄게!",
    "note": "",
    "tags": [],
@@ -166,9 +165,9 @@
      "옌"
     ],
     [
-     "móc",
-     "móc",
-     "목"
+     "bắt",
+     "bắt",
+     "밧"
     ]
    ],
    "emotion": "worried"
@@ -176,8 +175,8 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Trời ơi chị ơi! Nó chui xuống lưng em!",
-   "rd": "쩌이 어이 찌 어이! 노 쭈이 쑤옹 릉 엠!",
+   "tl": "Trời ơi chị ơi! Nó chui xuống lưng em rồi!",
+   "rd": "쩌이 어이 찌 어이! 노 쭈이 쑤옹 릉 엠 로이!",
    "ko": "세상에! 등으로 내려갔어요!",
    "note": "",
    "tags": [],
@@ -222,15 +221,14 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Dạ… thôi chị, em mua con này luôn nha!",
-   "rd": "야… 토이 찌, 엠 무어 꼰 나이 루온 냐!",
-   "ko": "네… 됐어요, 이 생선 살게요!",
+   "tl": "Dạ… thôi chị, em mua luôn con này nha chị!",
+   "rd": "야… 토이 찌, 엠 무어 루온 꼰 나이 냐 찌!",
+   "ko": "에휴… 그냥 이 생선 아예 살게요!",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [],
-   "emotion": "amused",
-   "emoji": "😂"
+   "emotion": "amused"
   }
  ],
  "f_written": true

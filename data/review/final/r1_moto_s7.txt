@@ -1,19 +1,21 @@
 twist 8
+read kịp=낍 leo=레오 vịn=빈
+expr sân bay | leo lề | kẹt xe | ngày mai
 [m]
-1 A worried | Dạ chị ơi, tới sân bay bao lâu vậy chị? | 공항까지 얼마나 걸려요 언니?
+1 A worried | Dạ chị ơi, tới sân bay mất bao lâu vậy chị? | 공항까지 얼마나 걸려요 누나?
 2 B polite | Hai chục phút thôi. Mấy giờ em bay vậy? | 이십 분 정도. 몇 시 비행기야?
-3 A worried | Dạ ba giờ! Giờ hai giờ rưỡi rồi chị ơi! | 세 시요! 지금 두 시 반이에요 언니!
-4 B shout | Trời ơi! Ôm chặt nha, chị chạy lẹ đây! | 세상에! 꽉 잡아, 언니가 빨리 달릴게!
-5 A surprised | Chị ơi! Sao chạy trên lề vậy chị? | 언니! 왜 인도로 달려요?
+3 A worried | Dạ ba giờ! Giờ hai giờ rưỡi rồi chị ơi! | 세 시요! 지금 두 시 반이에요 누나!
+4 B shout | Trời ơi! Vịn chặt nha, chị chạy lẹ đây! | 세상에! 꽉 잡아, 누나가 빨리 달릴게!
+5 A surprised | Chị ơi! Sao chị leo lề vậy chị? | 누나! 왜 인도로 올라가요?
 6 B amused | Kẹt xe mà! Ngồi yên nha, đừng la! | 길이 막히잖아! 가만히 앉아, 소리치지 마!
-7 A cheerful | May quá! Còn mười phút nữa, cảm ơn chị nhiều! | 다행이다! 십 분 남았어요, 고마워요 언니!
+7 A cheerful | May quá! Tới kịp rồi, cảm ơn chị nhiều! | 다행이다! 늦지 않았어요, 고마워요 누나!
 8 B surprised | Ủa, đưa vé chị coi nè… bay ngày mai mà em! | 어, 표 좀 보자… 내일 비행기잖아!
 [f]
-1 A worried | Dạ chị ơi, tới sân bay bao lâu vậy chị? | 공항까지 얼마나 걸려요 언니?
+1 A worried | Dạ chị ơi, tới sân bay mất bao lâu vậy chị? | 공항까지 얼마나 걸려요 언니?
 2 B polite | Hai chục phút thôi. Mấy giờ em bay vậy? | 이십 분 정도. 몇 시 비행기야?
 3 A worried | Dạ ba giờ! Giờ hai giờ rưỡi rồi chị ơi! | 세 시요! 지금 두 시 반이에요 언니!
 4 B shout | Trời ơi! Ôm chặt nha, chị chạy lẹ đây! | 세상에! 꽉 잡아, 언니가 빨리 달릴게!
-5 A surprised | Chị ơi! Sao chạy trên lề vậy chị? | 언니! 왜 인도로 달려요?
+5 A surprised | Chị ơi! Sao chị leo lề vậy chị? | 언니! 왜 인도로 올라가요?
 6 B amused | Kẹt xe mà! Ngồi yên nha, đừng la! | 길이 막히잖아! 가만히 앉아, 소리치지 마!
-7 A cheerful | May quá! Còn mười phút nữa, cảm ơn chị nhiều! | 다행이다! 십 분 남았어요, 고마워요 언니!
+7 A cheerful | May quá! Tới kịp rồi, cảm ơn chị nhiều! | 다행이다! 늦지 않았어요, 고마워요 언니!
 8 B surprised | Ủa, đưa vé chị coi nè… bay ngày mai mà em! | 어, 표 좀 보자… 내일 비행기잖아!

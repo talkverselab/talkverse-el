@@ -86,9 +86,9 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Dạ. Ủa ống hút đâu rồi chú?",
-   "rd": "야. 우어 옹 훗 더우 로이 쭈?",
-   "ko": "네. 어, 빨대는요?",
+   "tl": "Dạ. Ủa chú ơi, có ống hút hông chú?",
+   "rd": "야. 우어 쭈 어이, 꼬 옹 훗 홍 쭈?",
+   "ko": "네. 어, 아저씨 빨대 있어요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -102,11 +102,6 @@
      "hút",
      "hút",
      "훗"
-    ],
-    [
-     "đâu",
-     "đâu",
-     "더우"
     ]
    ],
    "emotion": "surprised"
@@ -116,7 +111,7 @@
    "speaker": "B",
    "tl": "Hết trơn rồi. Uống thẳng luôn đi con.",
    "rd": "헷 쩐 로이. 우옹 탕 루온 디 꼰.",
-   "ko": "다 떨어졌어. 그냥 마셔.",
+   "ko": "다 떨어졌어. 그냥 입 대고 마셔.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -142,9 +137,9 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Dạ trời ơi nước đổ hết lên áo con!",
-   "rd": "야 쩌이 어이 느억 도 헷 렌 아오 꼰!",
-   "ko": "네… 세상에, 옷에 다 쏟았어요!",
+   "tl": "Trời ơi, nước đổ hết lên áo con rồi!",
+   "rd": "쩌이 어이, 느억 도 헷 렌 아오 꼰 로이!",
+   "ko": "세상에, 옷에 다 쏟았어요!",
    "note": "",
    "tags": [],
    "twist": true,
@@ -170,9 +165,9 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Để chú chặt bự ra cho dễ uống nha.",
-   "rd": "데 쭈 짯 브 라 쪼 예 우옹 냐.",
-   "ko": "입구를 더 넓게 잘라 줄게.",
+   "tl": "Để chú chặt miệng bự ra cho dễ uống nha.",
+   "rd": "데 쭈 짯 미엥 브 라 쪼 예 우옹 냐.",
+   "ko": "마시기 쉽게 입구를 크게 잘라 줄게.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -186,6 +181,11 @@
      "chặt",
      "chặt",
      "짯"
+    ],
+    [
+     "miệng",
+     "miệng",
+     "미엥"
     ],
     [
      "bự",
@@ -209,9 +209,9 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Dạ thôi chú ơi! Chú chặt hết trái luôn rồi!",
-   "rd": "야 토이 쭈 어이! 쭈 짯 헷 짜이 루온 로이!",
-   "ko": "됐어요! 코코넛을 다 잘랐잖아요!",
+   "tl": "Trời ơi chú! Chú chặt hết trái luôn rồi!",
+   "rd": "쩌이 어이 쭈! 쭈 짯 헷 짜이 루온 로이!",
+   "ko": "아이고 아저씨! 코코넛을 다 잘랐잖아요!",
    "note": "",
    "tags": [],
    "twist": false,
