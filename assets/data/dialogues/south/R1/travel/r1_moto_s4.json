@@ -58,7 +58,7 @@
    "speaker": "B",
    "tl": "Đi chớ con! Lên nha, bảy ngàn thôi.",
    "rd": "디 쩌 꼰! 렌 냐, 바이 응안 토이.",
-   "ko": "가지! 타, 7천 동밖에 안 해.",
+   "ko": "가지! 타, 7천 동이야.",
    "note": "chứ = 당연하지(강조)",
    "tags": [],
    "twist": false,
@@ -79,9 +79,9 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Dạ… con chỉ có tờ năm trăm ngàn.",
-   "rd": "야… 꼰 찌 꼬 떠 남 짬 응안.",
-   "ko": "저… 50만 동짜리밖에 없어요.",
+   "tl": "Dạ… con chỉ có tờ năm trăm thôi à.",
+   "rd": "야… 꼰 찌 꼬 떠 남 짬 토이 아.",
+   "ko": "저… 50만 동짜리밖에 없는데요.",
    "note": "tờ = 장(지폐)",
    "tags": [],
    "twist": false,
@@ -97,12 +97,13 @@
      "떠"
     ],
     [
-     "trăm ngàn",
-     "trăm ngàn",
-     "짬 응안"
+     "trăm",
+     "trăm",
+     "짬"
     ]
    ],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "emoji": "😅"
   },
   {
    "num": 4,
@@ -145,21 +146,27 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Vậy… con xuống hả chú?",
-   "rd": "버이… 꼰 쑤옹 하 쭈?",
-   "ko": "그럼… 내려야 해요?",
+   "tl": "Vậy… con phải xuống xe hả chú?",
+   "rd": "버이… 꼰 파이 쑤옹 쎄 하 쭈?",
+   "ko": "그럼… 저 내려야 해요?",
    "note": "",
    "tags": [],
    "twist": false,
-   "lemmas": [],
+   "lemmas": [
+    [
+     "phải",
+     "phải",
+     "파이"
+    ]
+   ],
    "emotion": "worried"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Khoan! Ai có tiền lẻ hông? Trả giùm nó đi!",
-   "rd": "코안! 아이 꼬 띠엔 레 홍? 짜 윰 노 디!",
-   "ko": "잠깐! 잔돈 있는 분? 얘 것 좀 내 주세요!",
+   "tl": "Khoan! Ai có tiền lẻ hông? Trả giùm thằng nhỏ này coi!",
+   "rd": "코안! 아이 꼬 띠엔 레 홍? 짜 윰 탕 뇨 나이 꼬이!",
+   "ko": "잠깐! 잔돈 있는 분? 이 친구 차비 좀 내 줘요!",
    "note": "카오스 시작: tiền lẻ = 잔돈 · ai = 누구",
    "tags": [],
    "twist": true,
@@ -178,20 +185,60 @@
      "giùm",
      "giùm",
      "윰"
+    ],
+    [
+     "thằng",
+     "thằng",
+     "탕"
+    ],
+    [
+     "nhỏ",
+     "nhỏ",
+     "뇨"
     ]
    ],
-   "emotion": "shout"
+   "emotion": "shout",
+   "tl_f": "Khoan! Ai có tiền lẻ hông? Trả giùm con nhỏ này coi!",
+   "rd_f": "코안! 아이 꼬 띠엔 레 홍? 짜 윰 꼰 뇨 나이 꼬이!",
+   "ko_f": "잠깐! 잔돈 있는 분? 이 아가씨 차비 좀 내 줘요!",
+   "lemmas_f": [
+    [
+     "tiền lẻ",
+     "tiền lẻ",
+     "띠엔 레"
+    ],
+    [
+     "Trả",
+     "trả",
+     "짜"
+    ],
+    [
+     "giùm",
+     "giùm",
+     "윰"
+    ],
+    [
+     "con nhỏ",
+     "con nhỏ",
+     "꼰 뇨"
+    ]
+   ]
   },
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Dạ… sao mọi người trả tiền giùm con vậy chú?",
-   "rd": "야… 싸오 모이 응어이 짜 띠엔 윰 꼰 버이 쭈?",
-   "ko": "네… 왜 다들 제 차비를 내 줘요?",
+   "tl": "Dạ trời… cảm ơn mọi người! Sao tốt với con vậy?",
+   "rd": "야 쩌이… 깜 언 모이 응어이! 싸오 똣 버이 꼰 버이?",
+   "ko": "어머… 다들 감사해요! 왜 이렇게 잘해 주세요?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "cảm ơn",
+     "cảm ơn",
+     "깜 언"
+    ],
     [
      "mọi",
      "mọi",
@@ -203,29 +250,20 @@
      "응어이"
     ],
     [
-     "trả",
-     "trả",
-     "짜"
-    ],
-    [
-     "tiền",
-     "tiền",
-     "띠엔"
-    ],
-    [
-     "giùm",
-     "giùm",
-     "윰"
+     "tốt",
+     "tốt",
+     "똣"
     ]
    ],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "emoji": "😮"
   },
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Người Sài Gòn tốt bụng mà… chú cũng khỏi lấy tiền!",
-   "rd": "응어이 싸이 곤 똣 붕 마… 쭈 꿍 코이 러이 띠엔!",
-   "ko": "사이공 사람들 인심 좋거든… 아저씨도 돈 안 받을게!",
+   "tl": "Người Sài Gòn tốt bụng mà… tờ đó con cất đi!",
+   "rd": "응어이 싸이 곤 똣 붕 마… 떠 도 꼰 깟 디!",
+   "ko": "사이공 사람들 인심 좋거든… 그 돈은 넣어 둬!",
    "note": "tốt bụng = 마음씨 좋다 — 다정한 끝",
    "tags": [],
    "twist": false,
@@ -246,19 +284,14 @@
      "똣 붕"
     ],
     [
-     "khỏi",
-     "khỏi",
-     "코이"
+     "tờ",
+     "tờ",
+     "떠"
     ],
     [
-     "lấy",
-     "lấy",
-     "러이"
-    ],
-    [
-     "tiền",
-     "tiền",
-     "띠엔"
+     "cất",
+     "cất",
+     "깟"
     ]
    ],
    "emotion": "gentle"

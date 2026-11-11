@@ -22,7 +22,7 @@
  "twist_type": "chaos",
  "flags": [],
  "expressions": [
-  "muốn",
+  "mướn",
   "hông",
   "đâu có",
   "hông sao",
@@ -32,27 +32,17 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Chú ơi, con muốn thuê xe máy một ngày.",
-   "rd": "쭈 어이, 꼰 무온 투에 쎄 마이 못 응아이.",
-   "ko": "아저씨, 오토바이 하루 빌리고 싶어요.",
+   "tl": "Chú ơi, cho con mướn xe một ngày nha chú.",
+   "rd": "쭈 어이, 쪼 꼰 므언 쎄 못 응아이 냐 쭈.",
+   "ko": "아저씨, 오토바이 하루 빌려주세요.",
    "note": "thuê = 빌리다 · xe máy = 오토바이",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "muốn",
-     "muốn",
-     "무온"
-    ],
-    [
-     "thuê",
-     "thuê",
-     "투에"
-    ],
-    [
-     "xe máy",
-     "xe máy",
-     "쎄 마이"
+     "mướn",
+     "mướn",
+     "므언"
     ],
     [
      "ngày",
@@ -94,9 +84,9 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Dạ biết! Ở Hàn con chạy xe đạp hoài.",
-   "rd": "야 비엣! 어 한 꼰 짜이 쎄 답 호아이.",
-   "ko": "네! 한국에서 자전거 맨날 타요.",
+   "tl": "Dạ biết! Ở bên Hàn con chạy xe đạp hoài à.",
+   "rd": "야 비엣! 어 벤 한 꼰 짜이 쎄 답 호아이 아.",
+   "ko": "네! 한국에서 자전거 맨날 타거든요.",
    "note": "xe đạp = 자전거 — 오토바이가 아님",
    "tags": [],
    "twist": false,
@@ -110,6 +100,11 @@
      "Ở",
      "ở",
      "어"
+    ],
+    [
+     "bên",
+     "bên",
+     "벤"
     ],
     [
      "Hàn",
@@ -132,7 +127,8 @@
      "호아이"
     ]
    ],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "emoji": "😊"
   },
   {
    "num": 4,
@@ -180,17 +176,17 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Dạ hông sao, để con chạy thử một vòng nha.",
-   "rd": "야 홍 싸오, 데 꼰 짜이 트 못 봉 냐.",
-   "ko": "괜찮아요, 한 바퀴 타 볼게요.",
+   "tl": "Dạ hông sao đâu, cho con chạy thử một vòng nha chú?",
+   "rd": "야 홍 싸오 더우, 쪼 꼰 짜이 트 못 봉 냐 쭈?",
+   "ko": "괜찮아요, 한 바퀴만 타 봐도 될까요?",
    "note": "chạy thử = 시험 삼아 타다",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "để",
-     "để",
-     "데"
+     "đâu",
+     "đâu",
+     "더우"
     ],
     [
      "chạy",
@@ -208,8 +204,7 @@
      "봉"
     ]
    ],
-   "emotion": "polite",
-   "emoji": "🙏"
+   "emotion": "polite"
   },
   {
    "num": 6,
@@ -247,13 +242,18 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Dạ… con vô tiệm rồi, bánh mì bay tứ tung luôn!",
-   "rd": "야… 꼰 보 띠엠 로이, 반 미 바이 뜨 뚱 루온!",
-   "ko": "저… 가게 안으로 들어갔어요, 반미가 사방으로 날아가요!",
+   "tl": "Dạ… con tông vô tiệm rồi, bánh mì bay tứ tung luôn!",
+   "rd": "야… 꼰 똥 보 띠엠 로이, 반 미 바이 뜨 뚱 루온!",
+   "ko": "네… 가게에 박아 버렸어요, 반미가 사방으로 날아갔어요!",
    "note": "kế bên = 바로 옆(남부)",
    "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "tông",
+     "tông",
+     "똥"
+    ],
     [
      "tiệm",
      "tiệm",
