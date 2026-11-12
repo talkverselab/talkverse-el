@@ -1,4 +1,5 @@
 twist 7
+expr dắt | đi dạo | hơi mệt | nói nhỏ
 [m]
 1 A surprised | Ủa, em lại ra đây giờ này nữa hả? | 어, 또 이 시간에 나왔어요?
 2 B polite | Dạ, em dắt Bông đi dạo thôi mà. | 네, 봉이 산책시키는 거예요.
@@ -7,13 +8,13 @@ twist 7
 5 A amused | Mà Bông đang ngủ say kìa em. | 근데 봉이 쿨쿨 자고 있는데요.
 6 B flustered | Dạ… chắc nó hơi mệt thôi anh. | 네… 좀 피곤한가 봐요.
 7 A teasing | Hay là em ra đây để gặp anh? | 혹시 나 보려고 나온 거예요?
-8 B shy | Đừng nói lớn! Bông nó biết đó! | 크게 말하지 마요! 봉이 눈치채요!
+8 B shy | Nói nhỏ thôi! Bông nó biết đó! | 작게 말해요! 봉이 눈치채요!
 [f]
 1 A surprised | Ủa, anh lại ra đây giờ này nữa hả? | 어, 또 이 시간에 나왔어요?
-2 B polite | Đâu, anh dắt Bông đi dạo thôi mà. | 아니, 봉이 산책시키는 거예요.
-3 A surprised | Dạ hôm qua anh cũng ra giờ này luôn. | 어제도 이 시간에 나왔잖아요.
+2 B polite | Đâu có, anh dắt Bông đi dạo thôi mà. | 아니, 봉이 산책시키는 거예요.
+3 A surprised | Hôm qua anh cũng ra giờ này luôn mà. | 어제도 이 시간에 나왔잖아요.
 4 B gentle | Tại Bông thích giờ này đó em. | 봉이가 이 시간을 좋아해서요.
 5 A amused | Mà Bông đang ngủ say kìa anh. | 근데 봉이 쿨쿨 자고 있는데요.
 6 B flustered | À… chắc nó hơi mệt thôi em. | 아… 좀 피곤한가 봐요.
 7 A teasing | Hay là anh ra đây để gặp em? | 혹시 나 보려고 나온 거예요?
-8 B shy | Đừng nói lớn! Bông nó biết đó! | 크게 말하지 마요! 봉이 눈치채요!
+8 B shy | Nói nhỏ thôi! Bông nó biết đó! | 작게 말해요! 봉이 눈치채요!

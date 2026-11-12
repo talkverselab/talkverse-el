@@ -1,8 +1,9 @@
 twist 8
+read ráng=랑
 [m]
 1 B polite | Tối nay công ty đi nhậu, em đi hông? | 오늘 밤 회식인데 갈 거야?
-2 A worried | Dạ đi chị, mà đô em yếu lắm. | 네, 근데 주량이 약해요.
-3 B cheerful | Hông sao đâu, sếp uống nhiều mà. | 괜찮아, 사장님이 많이 마시니까.
+2 A worried | Dạ đi chứ chị, mà đô em yếu lắm. | 당연히 가죠, 근데 주량이 약해요.
+3 B cheerful | Sếp uống nhiều lắm đó, ráng nha em. | 사장님 엄청 많이 마셔, 버텨 봐.
 4 A surprised | Ủa, sếp uống thì em phải uống theo hả? | 어, 사장님이 마시면 저도 마셔야 해요?
 5 B teasing | Ừ, cụng ly là phải trăm phần trăm nha em. | 응, 잔 부딪치면 비워야 해.
 6 A flustered | Trời ơi chị ơi, em chưa ăn gì hết! | 세상에, 아직 아무것도 못 먹었어요!
@@ -10,8 +11,8 @@ twist 8
 8 A shy | Dạ… em uống nước lọc nãy giờ mà chị. | 네… 아까부터 물 마셨거든요.
 [f]
 1 B polite | Tối nay công ty đi nhậu, em đi hông? | 오늘 밤 회식인데 갈 거야?
-2 A worried | Dạ đi chị, mà đô em yếu lắm. | 네, 근데 주량이 약해요.
-3 B cheerful | Hông sao đâu, sếp uống nhiều mà. | 괜찮아, 사장님이 많이 마시니까.
+2 A worried | Dạ đi chứ chị, mà đô em yếu lắm. | 당연히 가죠, 근데 주량이 약해요.
+3 B cheerful | Sếp uống nhiều lắm đó, ráng nha em. | 사장님 엄청 많이 마셔, 버텨 봐.
 4 A surprised | Ủa, sếp uống thì em phải uống theo hả? | 어, 사장님이 마시면 저도 마셔야 해요?
 5 B teasing | Ừ, cụng ly là phải trăm phần trăm nha em. | 응, 잔 부딪치면 비워야 해.
 6 A flustered | Trời ơi chị ơi, em chưa ăn gì hết! | 세상에, 아직 아무것도 못 먹었어요!

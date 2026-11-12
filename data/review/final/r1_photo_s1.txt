@@ -8,7 +8,7 @@ read biến=비엔 cam=깜 góc=곱 ló=러 tai=따이 ê=에
 5 B flustered | Trời, tui lỡ bật cam trước rồi. | 어머, 실수로 전면 카메라 눌렀어.
 6 A tsukkomi | Ba mươi tấm mà tui biến đâu hết vậy bà? | 서른 장인데 나는 어디로 사라졌어?
 7 B amused | Đây nè, chỉ có tai ông ló ra góc thôi. | 여기, 네 귀만 구석에 나와 있어.
-8 A amused | Cảm ơn bà nha. Tui gửi cái tai về nhà cho má cười. | 고마워. 귀를 집에 보내서 엄마 웃겨 줄게.
+8 A amused | Cảm ơn bà nha. Tui gửi tai về cho má cười. | 고마워. 귀를 집에 보내서 엄마 웃겨 줄게.
 [f]
 1 B cheerful | Đứng yên bà ơi, tui chụp cho nè! | 가만히 있어 봐, 내가 찍어 줄게!
 2 A cheerful | Chụp đẹp nha bà. Tui gửi về nhà đó. | 예쁘게 찍어 줘. 집에 보낼 거야.

@@ -100,8 +100,8 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Em ước xong rồi. Anh đoán thử coi nè.",
-   "rd": "엠 으억 쏭 로이. 안 도안 트 꼬이 네.",
+   "tl": "Em ước xong rồi. Anh đoán thử coi.",
+   "rd": "엠 으억 쏭 로이. 안 도안 트 꼬이.",
    "ko": "다 빌었어요. 맞춰 봐요.",
    "note": "",
    "tags": [],
@@ -124,9 +124,8 @@
     ]
    ],
    "emotion": "teasing",
-   "tl_f": "Anh ước xong rồi. Em đoán thử coi nè.",
-   "rd_f": "안 으억 쏭 로이. 엠 도안 트 꼬이 네.",
-   "emoji": "😜"
+   "tl_f": "Anh ước xong rồi. Em đoán thử coi.",
+   "rd_f": "안 으억 쏭 로이. 엠 도안 트 꼬이."
   },
   {
    "num": 4,
@@ -160,8 +159,30 @@
     ]
    ],
    "emotion": "amused",
-   "tl_f": "Chắc anh ước trúng số hả?",
-   "rd_f": "짝 안 으억 쭝 쏘 하?",
+   "tl_f": "Dạ chắc anh ước trúng số hả?",
+   "rd_f": "야 짝 안 으억 쭝 쏘 하?",
+   "lemmas_f": [
+    [
+     "chắc",
+     "chắc",
+     "짝"
+    ],
+    [
+     "ước",
+     "ước",
+     "으억"
+    ],
+    [
+     "trúng",
+     "trúng",
+     "쭝"
+    ],
+    [
+     "số",
+     "số",
+     "쏘"
+    ]
+   ],
    "emoji": "😂"
   },
   {

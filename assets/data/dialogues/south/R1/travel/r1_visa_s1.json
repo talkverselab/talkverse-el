@@ -33,9 +33,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Dạ chị ơi, em muốn gia hạn visa nha.",
-   "rd": "야 찌 어이, 엠 무온 야 한 비자 냐.",
-   "ko": "누나, 비자 연장하고 싶어요.",
+   "tl": "Dạ chị ơi, em muốn gia hạn visa ạ.",
+   "rd": "야 찌 어이, 엠 무온 야 한 비자 아.",
+   "ko": "저기요, 비자 연장하고 싶어요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -52,7 +52,6 @@
     ]
    ],
    "emotion": "polite",
-   "ko_f": "언니, 비자 연장하고 싶어요.",
    "emoji": "🙏"
   },
   {
@@ -92,8 +91,8 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Dạ, hồi đó em mập hơn nhiều nè.",
-   "rd": "야, 호이 도 엠 멉 헌 니에우 네.",
+   "tl": "Dạ, hồi đó em mập hơn nhiều lắm.",
+   "rd": "야, 호이 도 엠 멉 헌 니에우 람.",
    "ko": "네, 그때는 훨씬 더 뚱뚱했어요.",
    "note": "",
    "tags": [],
@@ -120,8 +119,7 @@
      "니에우"
     ]
    ],
-   "emotion": "polite",
-   "emoji": "😊"
+   "emotion": "polite"
   },
   {
    "num": 4,

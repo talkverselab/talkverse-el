@@ -57,9 +57,9 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Dạ con đi chợ Bình Tây nha chú.",
-   "rd": "야 꼰 디 쩌 빈 떠이 냐 쭈.",
-   "ko": "빈떠이 시장 가요 아저씨.",
+   "tl": "Dạ chú cho con tới chợ Bình Tây.",
+   "rd": "야 쭈 쪼 꼰 떠이 쩌 빈 떠이.",
+   "ko": "빈떠이 시장으로 가 주세요 아저씨.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -175,8 +175,8 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Dạ quẹo phải chú ơi, rồi đi thẳng nha.",
-   "rd": "야 꾸애오 파이 쭈 어이, 로이 디 탕 냐.",
+   "tl": "Dạ quẹo phải chú ơi, rồi chú đi thẳng nha.",
+   "rd": "야 꾸애오 파이 쭈 어이, 로이 쭈 디 탕 냐.",
    "ko": "오른쪽이요, 그다음 직진이요.",
    "note": "",
    "tags": [],
@@ -204,8 +204,8 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Tới rồi! Con chỉ giỏi ghê, khỏi trả tiền.",
-   "rd": "떠이 로이! 꼰 찌 요이 게, 코이 짜 띠엔.",
+   "tl": "Tới rồi! Con chỉ đường giỏi ghê, khỏi trả tiền.",
+   "rd": "떠이 로이! 꼰 찌 드엉 요이 게, 코이 짜 띠엔.",
    "ko": "도착! 길 잘 알려 줬으니 돈은 됐어.",
    "note": "",
    "tags": [],
@@ -215,6 +215,11 @@
      "chỉ",
      "chỉ",
      "찌"
+    ],
+    [
+     "đường",
+     "đường",
+     "드엉"
     ],
     [
      "giỏi",
@@ -242,9 +247,9 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Dạ thiệt hả chú? Mai con chạy taxi luôn!",
-   "rd": "야 티엣 하 쭈? 마이 꼰 짜이 딱시 루온!",
-   "ko": "진짜요? 내일 저도 택시 몰게요!",
+   "tl": "Dạ thiệt hả chú? Chắc mai mốt con chạy taxi luôn quá!",
+   "rd": "야 티엣 하 쭈? 짝 마이 못 꼰 짜이 딱시 루온 꽈!",
+   "ko": "진짜요? 이러다 저도 택시 몰아야겠어요!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -253,6 +258,16 @@
      "thiệt",
      "thiệt",
      "티엣"
+    ],
+    [
+     "Chắc",
+     "chắc",
+     "짝"
+    ],
+    [
+     "mai mốt",
+     "mai mốt",
+     "마이 못"
     ],
     [
      "chạy",

@@ -62,9 +62,9 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Dạ đi chị, mà đô em yếu lắm.",
-   "rd": "야 디 찌, 마 도 엠 이에우 람.",
-   "ko": "네, 근데 주량이 약해요.",
+   "tl": "Dạ đi chứ chị, mà đô em yếu lắm.",
+   "rd": "야 디 쯔 찌, 마 도 엠 이에우 람.",
+   "ko": "당연히 가죠, 근데 주량이 약해요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -85,20 +85,15 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Hông sao đâu, sếp uống nhiều mà.",
-   "rd": "홍 싸오 더우, 쎕 우옹 니에우 마.",
-   "ko": "괜찮아, 사장님이 많이 마시니까.",
+   "tl": "Sếp uống nhiều lắm đó, ráng nha em.",
+   "rd": "쎕 우옹 니에우 람 도, 랑 냐 엠.",
+   "ko": "사장님 엄청 많이 마셔, 버텨 봐.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "đâu",
-     "đâu",
-     "더우"
-    ],
-    [
-     "sếp",
+     "Sếp",
      "sếp",
      "쎕"
     ],
@@ -111,10 +106,14 @@
      "nhiều",
      "nhiều",
      "니에우"
+    ],
+    [
+     "ráng",
+     "ráng",
+     "랑"
     ]
    ],
-   "emotion": "cheerful",
-   "emoji": "😄"
+   "emotion": "cheerful"
   },
   {
    "num": 4,

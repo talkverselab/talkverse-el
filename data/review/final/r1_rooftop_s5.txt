@@ -2,7 +2,7 @@ twist 6
 [m]
 1 B cheerful | Anh ơi nhìn kìa, pháo bông sắp bắn rồi đó! | 저기 봐요, 불꽃놀이 곧 터져요!
 2 A excited | Đẹp ghê! Em ước lẹ đi nha. | 진짜 예쁘네요! 얼른 소원 빌어요.
-3 B teasing | Em ước xong rồi. Anh đoán thử coi nè. | 다 빌었어요. 맞춰 봐요.
+3 B teasing | Em ước xong rồi. Anh đoán thử coi. | 다 빌었어요. 맞춰 봐요.
 4 A amused | Chắc em ước trúng số hả? | 복권 당첨 빌었나 봐요?
 5 B shy | Dạ hông đâu. Em ước người kế bên em thương em. | 아니요. 제 옆에 있는 사람이 저를 좋아하게 해 달라고요.
 6 A surprised | Ủa, vậy chú kia hả? Để anh chào chú nha! | 어, 그럼 저 아저씨요? 인사할게요!
@@ -11,8 +11,8 @@ twist 6
 [f]
 1 B cheerful | Em ơi nhìn kìa, pháo bông sắp bắn rồi đó! | 저기 봐요, 불꽃놀이 곧 터져요!
 2 A excited | Đẹp ghê! Anh ước lẹ đi nha. | 진짜 예쁘네요! 얼른 소원 빌어요.
-3 B teasing | Anh ước xong rồi. Em đoán thử coi nè. | 다 빌었어요. 맞춰 봐요.
-4 A amused | Chắc anh ước trúng số hả? | 복권 당첨 빌었나 봐요?
+3 B teasing | Anh ước xong rồi. Em đoán thử coi. | 다 빌었어요. 맞춰 봐요.
+4 A amused | Dạ chắc anh ước trúng số hả? | 복권 당첨 빌었나 봐요?
 5 B shy | Hông đâu. Anh ước người kế bên anh thương anh. | 아니에요. 제 옆에 있는 사람이 저를 좋아하게 해 달라고요.
 6 A surprised | Ủa, vậy chú kia hả? Để em chào chú nha! | 어, 그럼 저 아저씨요? 인사할게요!
 7 B flustered | Trời ơi! Bên này nè, là em đó! | 아유 정말! 이쪽이에요, 그쪽이라고요!

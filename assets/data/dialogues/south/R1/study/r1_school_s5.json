@@ -145,22 +145,22 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Dạ em chào cô. Cô khỏe hông cô?",
-   "rd": "야 엠 짜오 꼬. 꼬 코에 홍 꼬?",
-   "ko": "안녕하세요, 선생님. 잘 지내세요?",
+   "tl": "Dạ em xin lỗi cô. Em hông dám nữa.",
+   "rd": "야 엠 씬 로이 꼬. 엠 홍 얌 느어.",
+   "ko": "죄송해요, 선생님. 다시는 안 그럴게요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "chào",
-     "chào",
-     "짜오"
+     "xin lỗi",
+     "xin lỗi",
+     "씬 로이"
     ],
     [
-     "khỏe",
-     "khỏe",
-     "코에"
+     "dám",
+     "dám",
+     "얌"
     ]
    ],
    "emotion": "polite"
@@ -168,17 +168,17 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Cô nói ông ghi \"sẽ\" rồi nộp bài đi.",
-   "rd": "꼬 노이 옹 기 \"쌔\" 로이 놉 바이 디.",
+   "tl": "Cô kêu ông ghi \"sẽ\" rồi nộp bài đi.",
+   "rd": "꼬 께우 옹 기 \"쌔\" 로이 놉 바이 디.",
    "ko": "선생님이 sẽ 쓰고 내래.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "nói",
-     "nói",
-     "노이"
+     "kêu",
+     "kêu",
+     "께우"
     ],
     [
      "nộp",
@@ -192,8 +192,8 @@
     ]
    ],
    "emotion": "amused",
-   "tl_f": "Cô nói bà ghi \"sẽ\" rồi nộp bài đi.",
-   "rd_f": "꼬 노이 바 기 \"쌔\" 로이 놉 바이 디."
+   "tl_f": "Cô kêu bà ghi \"sẽ\" rồi nộp bài đi.",
+   "rd_f": "꼬 께우 바 기 \"쌔\" 로이 놉 바이 디."
   },
   {
    "num": 7,
@@ -227,17 +227,17 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Hông! Cô nói tuần sau ông thi lại nha.",
-   "rd": "홍! 꼬 노이 뚜언 싸우 옹 티 라이 냐.",
+   "tl": "Hông! Cô kêu tuần sau ông thi lại nha.",
+   "rd": "홍! 꼬 께우 뚜언 싸우 옹 티 라이 냐.",
    "ko": "아니! 다음 주에 재시험 보래.",
    "note": "",
    "tags": [],
    "twist": true,
    "lemmas": [
     [
-     "nói",
-     "nói",
-     "노이"
+     "kêu",
+     "kêu",
+     "께우"
     ],
     [
      "tuần",
@@ -246,8 +246,8 @@
     ]
    ],
    "emotion": "teasing",
-   "tl_f": "Hông! Cô nói tuần sau bà thi lại nha.",
-   "rd_f": "홍! 꼬 노이 뚜언 싸우 바 티 라이 냐.",
+   "tl_f": "Hông! Cô kêu tuần sau bà thi lại nha.",
+   "rd_f": "홍! 꼬 께우 뚜언 싸우 바 티 라이 냐.",
    "emoji": "😜"
   }
  ],

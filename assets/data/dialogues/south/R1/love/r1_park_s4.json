@@ -25,7 +25,7 @@
   "dắt",
   "đi dạo",
   "hơi mệt",
-  "nói lớn"
+  "nói nhỏ"
  ],
  "review": "2026-11-06 Grok 재작성 + Gemini 3.1 Pro 남부 검수 반영(data/review/dialogues/r1_park_s4_gemini.md) / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "turns": [
@@ -82,8 +82,8 @@
     ]
    ],
    "emotion": "polite",
-   "tl_f": "Đâu, anh dắt Bông đi dạo thôi mà.",
-   "rd_f": "더우, 안 얏 봉 디 야오 토이 마.",
+   "tl_f": "Đâu có, anh dắt Bông đi dạo thôi mà.",
+   "rd_f": "더우 꼬, 안 얏 봉 디 야오 토이 마.",
    "ko_f": "아니, 봉이 산책시키는 거예요.",
    "lemmas_f": [
     [
@@ -131,22 +131,9 @@
     ]
    ],
    "emotion": "surprised",
-   "tl_f": "Dạ hôm qua anh cũng ra giờ này luôn.",
-   "rd_f": "야 홈 꽈 안 꿍 라 여 나이 루온.",
-   "lemmas_f": [
-    [
-     "hôm qua",
-     "hôm qua",
-     "홈 꽈"
-    ],
-    [
-     "giờ",
-     "giờ",
-     "여"
-    ]
-   ],
-   "emoji": "😮",
-   "emoji_f": ""
+   "tl_f": "Hôm qua anh cũng ra giờ này luôn mà.",
+   "rd_f": "홈 꽈 안 꿍 라 여 나이 루온 마.",
+   "emoji": "😮"
   },
   {
    "num": 4,
@@ -272,27 +259,22 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Đừng nói lớn! Bông nó biết đó!",
-   "rd": "등 노이 런! 봉 노 비엣 도!",
-   "ko": "크게 말하지 마요! 봉이 눈치채요!",
+   "tl": "Nói nhỏ thôi! Bông nó biết đó!",
+   "rd": "노이 뇨 토이! 봉 노 비엣 도!",
+   "ko": "작게 말해요! 봉이 눈치채요!",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Đừng",
-     "đừng",
-     "등"
-    ],
-    [
-     "nói",
+     "Nói",
      "nói",
      "노이"
     ],
     [
-     "lớn",
-     "lớn",
-     "런"
+     "nhỏ",
+     "nhỏ",
+     "뇨"
     ],
     [
      "Bông",
