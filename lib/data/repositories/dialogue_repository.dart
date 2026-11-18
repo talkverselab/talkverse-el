@@ -3,7 +3,7 @@ import 'dart:convert';
 
 import '../../core/app_prefs.dart';
 import '../models/dialogue.dart';
-import '../../core/embed_env.dart';
+import '../../services/script_sync.dart';
 
 /// 8줄 다이얼로그 JSON을 에셋에서 한 번 로드해 캐싱.
 /// R1(기초회화 상황 다이얼로그)·R2(챗 첫접촉)를 각각의 인스턴스로 제공.
@@ -53,6 +53,19 @@ class DialogueRepository {
 
   String get _northPath => _assetPath.replaceFirst('.json', '_north.json');
 
+  /// 회화 원고는 서버 판이 있으면 그것(ScriptSync), 없으면 앱 안 것. [p] = `assets/data/…` 전체 경로.
+  static Future<String> _read(String p) => ScriptSync.instance.load(p.replaceFirst('assets/data/', ''));
+
+  static List<DialogueRepository> get all => [r1, r2, flirt, fresh];
+
+  /// 서버에서 새 원고를 받았으면 읽어 둔 회화를 버린다(다음 load 때 다시 읽음).
+  static void clearAll() {
+    for (final r in all) {
+      r._cache.clear();
+      r._inflight.clear();
+    }
+  }
+
   final Map<Dialect, List<Dialogue>> _cache = {};
   final Map<Dialect, Future<List<Dialogue>>> _inflight = {};
 
@@ -73,20 +86,20 @@ class DialogueRepository {
     var base = 'assets/data/dialogues/south/';
     try {
       if (d == Dialect.north) {
-        raw = await loadAssetString('assets/data/dialogues/north/index.json');
+        raw = await _read('assets/data/dialogues/north/index.json');
         base = 'assets/data/dialogues/north/';
       } else {
-        raw = await loadAssetString(_assetPath);
+        raw = await _read(_assetPath);
       }
       northMissing = false;
     } catch (_) {
-      raw = await loadAssetString(_assetPath);
+      raw = await _read(_assetPath);
       northMissing = d == Dialect.north;
     }
     final files = ((json.decode(raw) as Map<String, dynamic>)['episodes'] as List<dynamic>).cast<String>();
     final out = <Dialogue>[];
     for (var i = 0; i < files.length; i++) {
-      final e = json.decode(await loadAssetString('$base${files[i]}')) as Map<String, dynamic>;
+      final e = json.decode(await _read('$base${files[i]}')) as Map<String, dynamic>;
       out.add(Dialogue.fromEpisode(e, i + 1));
     }
     _cache[d] = out;
@@ -98,14 +111,14 @@ class DialogueRepository {
     String raw;
     if (d == Dialect.north) {
       try {
-        raw = await loadAssetString(_northPath);
+        raw = await _read(_northPath);
         northMissing = false;
       } catch (_) {
-        raw = await loadAssetString(_assetPath);
+        raw = await _read(_assetPath);
         northMissing = true;
       }
     } else {
-      raw = await loadAssetString(_assetPath);
+      raw = await _read(_assetPath);
     }
     final map = json.decode(raw) as Map<String, dynamic>;
     final list = ((map['dialogues'] as List<dynamic>?) ?? const [])

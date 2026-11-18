@@ -10,9 +10,11 @@ import 'account/purchase.dart';
 import 'core/app_prefs.dart';
 import 'core/embed_env.dart';
 import 'core/theme.dart';
+import 'data/repositories/dialogue_repository.dart';
 import 'screens/splash_screen.dart';
 import 'screens/sync_screen.dart';
 import 'services/content_sync.dart';
+import 'services/script_sync.dart';
 
 /// 임베드 약속(~/talkverse/talkverse-app/EMBED_GUIDE.md, 2026-11-09) — 단독 앱 main() 과 통합 앱이 같은 두 함수를 쓴다.
 /// 통합 앱: `await embedInit(embedded: true); … embedApp(onSwitchLanguage: …)`. 단독: main.dart.
@@ -39,6 +41,14 @@ Future<void> _doInit(bool embedded) async {
   await AppPrefs.load();
   Account.load(); // 저장된 로그인 표시 + 뒤에서 토큰 갱신(기다리지 않음)
   Purchase.configure(Embed.code, plans);
+  // 회화 원고 서버 판(2026-11-18 사용자 지시, 일본어앱과 같게) — 켤 때마다 무조건, 그림·음성 내려받기 앞에서. 15초 넘으면 뒤에서 마저 받는다
+  final script = ScriptSync.instance.refresh().then((changed) {
+    if (changed) DialogueRepository.clearAll();
+    return changed;
+  });
+  try {
+    await script.timeout(ScriptSync.startupWait);
+  } catch (_) {}
   // 그림(장면 컷·단어 그림)·회화 음성 기기 내려받기: 버전이 다르면 로딩 화면에서 받고 시작(사용자 지시 2026-11-04)
   final v = PlatformDispatcher.instance.views.first;
   final large = (v.physicalSize / v.devicePixelRatio).shortestSide >= 600; // 태블릿 = 큰 컷(1168)

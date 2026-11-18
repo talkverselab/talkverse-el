@@ -40,7 +40,7 @@ CAST['anh(남자 주인공)'] = ('첨부 4 남자 주인공(호찌민 20대 중�
 
 def who(name):
     if name in CAST: return CAST[name]
-    return f'{name}(시트에 없는 조연 — 역할에 맞는 차림의 호찌민 사람, 같은 점토 톤, 실존 인물 닮지 않게)'
+    return f'{name}(시트에 없는 조연)'
 
 def find(eid):
     if eid.endswith('.json'): return eid
@@ -52,19 +52,13 @@ def hero(ep):
 
 
 def prompt(ep, cuts, part):
+    # 2026-11-18 사용자 "프롬프터 간단하게 해" — 한국어 뜻만, 규칙 한 줄
     sp = ep['speakers_f'] if hero(ep) else ep['speakers']
-    lines = []
-    for n, pair in cuts:
-        ds = ' / '.join(f"{t['speaker']}「{t.get('tl_f', t['tl']) if FEMALE else t['tl']}」({t.get('ko_f', t['ko']) if FEMALE else t['ko']})" for t in pair)
-        lines.append(f'컷{n}: {ds}')
-    cast = ', '.join(f'{k} = {who(v)}' for k, v in sp.items())
-    return (f"[SC-{ep['id']}{'-F' if FEMALE else ''}-{part}] **이미지 {len(cuts)}장을 생성해 주세요**(글 설명 없이 그림만, 컷마다 한 장씩 따로 {len(cuts)}장). 베트남어 학습 앱 회화의 장면 컷입니다.\n"
-            f"첨부 1 = 주인공 시트(여자·남자), 첨부 2 = 조연 6명 시트{', 첨부 3 = 여자 학습자 시트' if FEMALE else ''}{', 첨부 4 = 남자 주인공 시트' if hero(ep) else ''} — 이 인물들의 얼굴·눈·머리·옷을 그대로.\n"
-            f"톤: 부드러운 펠트·점토 인형, 파스텔·크림 배경, 둥근 얼굴, 따뜻한 조명, 호찌민의 실제 동네 느낌. 3:2 가로. "
-            f"**그림 안에 글자·말풍선·간판 글씨·로고 없음**(말풍선은 앱이 얹습니다) — 간판·수레·표지판은 무늬만, 어떤 문자·숫자도 쓰지 말 것. 실존 인물·브랜드 금지.\n"
-            f"장면: {ep.get('scene_f', ep['scene']) if FEMALE else ep['scene']}\n등장: {cast}\n"
-            f"각 컷은 아래 두 대사가 오가는 순간의 표정·동작·장소를 한 장으로(대사는 그리지 말고 상황만):\n" + '\n'.join(lines) +
-            f"\n지금 바로 이미지 {len(cuts)}장을 생성하세요.")
+    F = FEMALE
+    cast = ', '.join(f'{k}={who(v)}' for k, v in sp.items())
+    lines = [f"{n}. " + ' / '.join(f"{t['speaker']}: {t.get('ko_f', t['ko']) if F else t['ko']}" for t in pair) for n, pair in cuts]
+    return (f"[SC-{ep['id']}{'-F' if F else ''}-{part}] 지금 바로 이미지 {len(cuts)}장 생성(글 설명 없이 그림만, 컷마다 1장). 첨부 시트 인물 그대로, 점토 인형 톤, 3:2, 글자·말풍선 없음.\n"
+            f"장면: {ep.get('scene_f', ep['scene']) if F else ep['scene']}\n등장: {cast}\n" + '\n'.join(lines))
 
 def imgs_ready(c, want):
     srcs = c.ev("(()=>{const r=[...document.querySelectorAll('.response-content-markdown')];const e=r[r.length-1];if(!e)return [];return [...e.closest('[class*=message],[class*=response]')?.querySelectorAll('img')||e.querySelectorAll('img')].map(i=>i.src)})()") or []
@@ -76,7 +70,7 @@ def imgs_ready(c, want):
 def last_imgs(c):
     # 마지막 답 근처의 생성 그림(assets.grok.com) — 답 요소 밖 갤러리에 붙는 경우가 있어 문서 전체에서 마지막 것들을 본다
     # 첨부 썸네일(64px 안팎)은 빼고, 생성 그림(가로 300px 이상)만
-    return c.ev("[...document.querySelectorAll('img')].filter(i=>i.src.includes('assets.grok.com')&&i.naturalWidth>=300).map(i=>i.src)") or []
+    return c.ev("[...document.querySelectorAll('img')].filter(i=>i.src.includes('assets.grok.com')&&i.src.includes('/generated/')&&i.naturalWidth>=300).map(i=>i.src)") or []
 
 def fetch_b64(c, url):
     js = ("fetch(%s,{credentials:'include'}).then(r=>r.blob()).then(b=>new Promise(ok=>{const f=new FileReader();f.onload=()=>ok(f.result);f.readAsDataURL(b)}))" % json.dumps(url))
@@ -100,8 +94,8 @@ def do(eid):
     cuts = [((i // 2) + 1, turns[i:i + 2]) for i in range(0, len(turns), 2)]
     out = os.path.join(ART, 'talkverse_art/scene/vi', ep['id'] + ('_f' if FEMALE else ''))
     os.makedirs(out, exist_ok=True)
-    for part, k in enumerate(range(0, len(cuts), 4), 1):
-        chunk = cuts[k:k + 4]
+    for part, k in enumerate(range(0, len(cuts), 6), 1):  # 2026-11-18 사용자 "6장씩해"
+        chunk = cuts[k:k + 6]
         if all(os.path.exists(os.path.join(out, f'cut{n}.jpg')) for n, _ in chunk):
             print('SKIP', ep['id'], part, flush=True); continue
         pf = os.path.join(ROOT, 'data/review/dialogues', f"{ep['id']}_scene{part}_prompt.md")

@@ -1,0 +1,1562 @@
+{
+"north/r1_cafe_s1": {
+"1": "Em chào anh, anh uống gì ạ?",
+"2": "Em cho anh một nâu đá nhé.",
+"3": "Vâng, anh uống bình thường hay ít ngọt ạ?",
+"4": "À… cho anh ít ngon thôi nhé.",
+"5": "Hả, ít ngon á anh? Vâng… để em hỏi sếp.",
+"6": "Ơ kìa, sao cả quán nhìn anh thế?",
+"7": "Sếp em bảo: \"Quán mình làm gì có đồ dở!\"",
+"8": "Ý anh là ít ngọt cơ! Ngon thì đương nhiên rồi!"
+},
+"north/r1_cafe_s2": {
+"1": "Anh ăn tái hay chín đấy ạ?",
+"2": "Ừm… cái nào ngon hơn hả em?",
+"3": "Tái đi anh, thịt mềm lắm ạ.",
+"4": "Thế cho anh bát tái nhé.",
+"5": "Vâng, rau của anh đây ạ.",
+"6": "Cho cả rổ vào bát luôn à em?",
+"7": "Ơ kìa, anh đổ hết vào rồi à? Nhiều thế!",
+"8": "Ngon mà! Mai cho anh thêm rổ nữa nhé!"
+},
+"north/r1_cafe_s3": {
+"1": "Anh ơi, bàn này có ai ngồi chưa ạ?",
+"2": "Chưa đâu. Em cứ ngồi tự nhiên nhé.",
+"3": "Anh là người Hàn đúng không ạ?",
+"4": "Ừ đúng rồi. Sao em biết hay thế?",
+"5": "Hôm qua em thấy anh khóc chỗ hàng bánh mì đấy.",
+"6": "Ôi… tại ớt cay quá đấy chứ, anh có khóc đâu!",
+"7": "Em biết mà. Cơ mà nhìn anh lúc đấy đáng yêu lắm.",
+"8": "Thế… mai đi ăn bánh mì với anh nhé?"
+},
+"north/r1_cafe_s4": {
+"1": "Ôi giồi ôi, mưa to thế!",
+"2": "Anh đứng dịch vào đây với em này.",
+"3": "Cảm ơn em. Mưa Hà Nội toàn thế này à?",
+"4": "Vâng, mưa tí rồi tạnh ngay ấy mà.",
+"5": "Ơ, sao em mang tận hai cái ô thế?",
+"6": "Thì… nhỡ ai cần còn cho mượn chứ.",
+"7": "Thế… người đấy là anh đúng không?",
+"8": "Ơ kìa… làm gì có! Mai trả ô ở đây nhé."
+},
+"north/r1_home_s1": {
+"1": "Cháu về đấy à? Đã cơm nước gì chưa?",
+"2": "Cháu ăn rồi bà ạ. No căng cả bụng đây này.",
+"3": "Thế làm bát chè đi cháu, đang nóng hổi đây.",
+"4": "Thôi bà ơi, cháu no thật mà. Chịu thôi ạ.",
+"5": "Gầy nhom thế này! Ăn cố đi, ngoan bà thương nhé.",
+"6": "Vâng, thế cho cháu xin một tí tẹo thôi bà nhé.",
+"7": "Ngoan lắm! Mai bà nấu gấp đôi, gọi cả xóm sang.",
+"8": "Cả xóm cơ ạ?! Thế cháu béo quay về Hàn mất!"
+},
+"north/r1_home_s2": {
+"1": "Bà ơi, cho cháu xin mật khẩu wifi với ạ.",
+"2": "Viết liền \"bathuongchau\", không dấu cháu nhé.",
+"3": "Vâng, bathuongchau. Ơ, không vào được bà ơi.",
+"4": "À bà đổi rồi! Giờ là \"bathuongchaunhieu\" nhé.",
+"5": "Vâng được rồi ạ! Sao bà lại đổi thế ạ?",
+"6": "Tại hàng xóm toàn dùng chùa thôi.",
+"7": "Ơ, sao vẫn hai chục người đang dùng thế ạ?",
+"8": "Thôi chết! Bà lại đi mách cả xóm rồi!"
+},
+"north/r1_home_s3": {
+"1": "Em chào anh, anh nhận phòng phải không ạ?",
+"2": "Ừ, anh đặt trước rồi, tên {name} em nhé.",
+"3": "Vâng, có đây rồi ạ. Phòng đôi hai người anh nhé.",
+"4": "Hả, hai người á? Anh đi có một mình thôi.",
+"5": "Ơ, thế vừa nãy ai dặn trải hoa hồng nhỉ?",
+"6": "Hoa hồng nào? Anh có đặt cái đấy đâu!",
+"7": "Thôi chết, em xếp nhầm anh sang phòng tân hôn rồi!",
+"8": "Thôi cứ để đấy. Chỗ hoa kia cho anh xin luôn nhé!"
+},
+"north/r1_home_s4": {
+"1": "Bà ơi, cháu gọi hình cho mẹ bên Hàn nhé ạ.",
+"2": "Ừ, gọi đi! Cho bà chào mẹ cháu cái nào.",
+"3": "Vâng… cơ mà mẹ cháu không biết tiếng Việt đâu ạ.",
+"4": "Không sao! Bà với mẹ cháu khua tay múa chân.",
+"5": "Ơ… sao hai bà cứ cười suốt thế ạ?",
+"6": "Bà khoe đồ ăn đây này, mẹ cháu thích mê!",
+"7": "Mẹ ơi? Mẹ… mẹ quên mất con rồi à?",
+"8": "Mẹ cháu bảo: \"Ở đấy luôn đi, đừng về nữa!\""
+},
+"north/r1_home_s5": {
+"1": "Ra ăn cơm đi cháu, cả nhà đợi mãi.",
+"2": "Vâng ạ! Ơ sao hôm nay đông thế hả bà?",
+"3": "Con cháu bà về chơi đấy. Ngồi xuống đi cháu.",
+"4": "Vâng… cháu chào cả nhà ạ.",
+"5": "Thấy chưa, ai cũng tranh nhau gắp cho cháu kìa.",
+"6": "Ôi… đầy ự cả bát rồi! Nhiều quá bà ơi!",
+"7": "Cứ ăn đi. Người một nhà cả, bà quý cháu lắm.",
+"8": "Vâng… thế cháu ăn sạch chỗ này nhé bà!"
+},
+"north/r1_market_s1": {
+"1": "Cô ơi, xoài này bao nhiêu một cân thế ạ?",
+"2": "Năm mươi nghìn một cân đấy cháu ơi.",
+"3": "Đắt thế cô! Bớt cho cháu một tí đi ạ.",
+"4": "Ơ biết cả mặc cả cơ à? Giỏi thế nhỉ!",
+"5": "Vâng, cháu mới học hôm qua đấy cô ạ.",
+"6": "Thế cô bớt cho, lấy bốn mươi nghìn thôi nhé.",
+"7": "Cháu còn đúng ba mươi nghìn, mua cho bạn gái ạ.",
+"8": "Ôi giời, thôi cầm lấy, cô bán mở hàng cho!"
+},
+"north/r1_market_s2": {
+"1": "Cô ơi cho cháu một cái bánh mì ạ.",
+"2": "Có ngay đây! Cháu có ăn được cay không?",
+"3": "Vâng, cháu ăn cay giỏi lắm cô ạ.",
+"4": "Thế cô cho thật nhiều ớt vào nhé.",
+"5": "Vâng… ơ sao đỏ au thế này hả cô?",
+"6": "Ớt chỉ thiên đấy! Người Việt ăn còn khóc.",
+"7": "Ôi giồi ôi cay quá! Cho cháu xin cốc nước!",
+"8": "Đây, nước mía đây. Mặt đỏ gay lên rồi kìa!"
+},
+"north/r1_market_s3": {
+"1": "Chị ơi, lấy cho em ít thuốc với ạ.",
+"2": "Em bị làm sao đấy? Nói chị nghe xem.",
+"3": "Dạ hôm qua em lỡ ăn nhiều quá ạ.",
+"4": "Thế bây giờ đang đau ở chỗ nào?",
+"5": "Dạ em đau bún. Đau bún lắm chị ạ.",
+"6": "Bún á? Lại còn thèm ăn bún nữa cơ à?",
+"7": "Dạ không! Bụng cơ! Cái bụng đây này chị ơi!",
+"8": "À đau bụng. Uống thuốc đi, đừng ăn bún nữa nhé!"
+},
+"north/r1_market_s4": {
+"1": "Cô ơi, quả này là quả gì thế ạ?",
+"2": "Sầu riêng đấy cháu. Thơm lắm nhé!",
+"3": "Thơm ạ? Cháu thấy mùi hơi lạ lạ.",
+"4": "Ăn thử đi, một miếng là mê ngay!",
+"5": "Ngon thật ạ! Cô cho cháu một quả về khách sạn.",
+"6": "Ối, khách sạn có cho mang sầu riêng vào đâu!",
+"7": "Thế cháu phải ngồi ăn hết ở đây ạ?",
+"8": "Ừ! Cô lấy ghế cho, ngồi ăn từ từ nhé!"
+},
+"north/r1_moto_s1": {
+"1": "Cháu gọi xe à? Đội mũ vào đi cháu.",
+"2": "Vâng, cháu cảm ơn. Mà mũ này hơi chật chú ạ.",
+"3": "Đội tạm đi! Mà app bị lỗi rồi, cháu đi đâu đấy?",
+"4": "Dạ, cho cháu ra Hồ… Hà Tây nhé chú.",
+"5": "Hà Tây á? Xa thế, ba trăm nghìn đấy nhé!",
+"6": "Vâng… vâng ạ. Ơ, sao lại ra đường cao tốc hả chú?",
+"7": "Thì đi Hà Tây chẳng đi đường này à!",
+"8": "Chết, cháu nhầm! Hồ Tây cơ chú ơi, quay lại giúp cháu!"
+},
+"north/r1_moto_s2": {
+"1": "Anh ơi, mua sim du lịch không anh?",
+"2": "Vâng, cho anh một cái sim nhé.",
+"3": "Anh lấy gói một tháng nhé ạ?",
+"4": "Vâng, lấy gói đấy nhé em.",
+"5": "Thêm củ sạc với gậy tự sướng nhé anh?",
+"6": "Vâng… vâng được. Ơ, sao nhiều đồ thế em?",
+"7": "Anh cứ vâng suốt thế! Hết một triệu đấy ạ.",
+"8": "Một triệu cơ á?! Thôi em ơi, anh lấy sim thôi!"
+},
+"north/r1_moto_s3": {
+"1": "Anh sang Việt Nam làm gì thế?",
+"2": "Vâng, em đi du lịch ạ.",
+"3": "Anh ở lại bao lâu?",
+"4": "Dạ, một tuần. À nhầm, một tháng ạ!",
+"5": "Một tuần hay một tháng? Anh nói rõ lại xem nào.",
+"6": "Vâng… tự dưng em lại muốn ở lâu hơn ạ.",
+"7": "Chưa qua cửa khẩu mà đã mê Việt Nam rồi cơ à?",
+"8": "Vâng ạ! Cho em ở một tháng được không anh?"
+},
+"north/r1_moto_s4": {
+"1": "Chú ơi, xe này có qua phố cổ không ạ?",
+"2": "Có chứ cháu! Lên đi, tám nghìn thôi nhé.",
+"3": "Chết, cháu lại toàn tờ năm trăm nghìn thôi ạ.",
+"4": "Ôi giời, năm trăm á? Lấy đâu ra tiền lẻ!",
+"5": "Thế… cháu phải xuống xe hả chú?",
+"6": "Từ từ! Ai có tiền lẻ trả hộ cậu này với!",
+"7": "Ơ… sao mọi người lại trả hộ cháu thế ạ?",
+"8": "Người Hà Nội tốt bụng mà, thôi chú miễn luôn!"
+},
+"north/r1_moto_s5": {
+"1": "Chú ơi, cho cháu thuê xe máy một ngày nhé.",
+"2": "Ừ được. Thế cháu biết đi xe số không đấy?",
+"3": "Vâng biết ạ! Ở Hàn cháu đi xe đạp suốt.",
+"4": "Hả, xe đạp á? Xe đạp làm gì có máy!",
+"5": "Không sao đâu ạ, để cháu lượn thử một vòng nhé.",
+"6": "Ấy chết! Phanh lại! Đâm vào hàng bánh mì kìa!",
+"7": "Chú ơi… cháu phi vào hàng rồi, bánh mì bay tứ tung!",
+"8": "Thôi, để chú đèo, cháu ngồi sau ôm bánh mì đi!"
+},
+"north/r1_office_s1": {
+"1": "Chị ơi, quán cà phê sân thượng ở đâu thế ạ?",
+"2": "Tầng mười hai em nhé, thang máy ở đằng kia kìa.",
+"3": "Vâng, em cảm ơn chị ạ. Tầng mười hai…",
+"4": "Ơ kìa, sao em lại vào phòng họp công ty chị?",
+"5": "Ơ, em tưởng chị bảo tầng mười hai mà ạ…",
+"6": "Thôi chết, chị nhầm! Tầng hai mốt cơ!",
+"7": "Cơ mà sếp chị bảo em ngồi họp luôn rồi ạ…",
+"8": "Thôi đi, chị dẫn lên. Chầu cà phê này chị khao!"
+},
+"north/r1_office_s2": {
+"1": "Em ơi, cốc trà sữa này của em à?",
+"2": "Không ạ, em gọi cà phê đen cơ chị ơi.",
+"3": "Thế chắc của chị rồi. Ơ, trên cốc ghi gì này.",
+"4": "Ghi gì thế chị? Em không nhìn rõ ạ.",
+"5": "\"Anh đẹp trai bàn số năm.\"",
+"6": "Ơ, bàn số năm là bàn em mà! Thật á chị?",
+"7": "Nhân viên kết em rồi đấy! Nhìn em cũng đáng yêu mà.",
+"8": "Ôi chị đừng uống cốc đấy nhé! Em ngại chết mất."
+},
+"north/r1_park_s1": {
+"1": "Em ơi, chụp ảnh hộ anh được không?",
+"2": "Vâng ạ. Anh đứng ra bờ hồ nhé.",
+"3": "Chụp hộ anh vài kiểu nhé.",
+"4": "Một, hai, ba… cười tươi nhé!",
+"5": "Cảm ơn em! Ơ… sao toàn ảnh em thế này?",
+"6": "Tại em xinh hơn cái hồ mà. Hì hì!",
+"7": "Thế… mình chụp chung một kiểu nhé?",
+"8": "Vâng, lần này anh đứng gần em hơn nhé."
+},
+"north/r1_park_s2": {
+"1": "Cháu ơi, ra tập với các bà không?",
+"2": "Vâng, cháu đã biết tập thế nào đâu ạ.",
+"3": "Dễ lắm! Cứ nhìn bà mà tập này.",
+"4": "Vâng… một, hai, ba, bốn… thế này hả bà?",
+"5": "Giỏi quá! Các bà ơi, tập theo cháu nó này!",
+"6": "Ơ kìa, sao các bà lại tập theo cháu ạ?",
+"7": "Thì cháu thành thầy giáo mới của các bà rồi!",
+"8": "Ôi giời… thế mai cháu ra sớm hơn ạ."
+},
+"north/r1_park_s3": {
+"1": "Ôi xin lỗi anh nhé, cún nhà em chạy linh tinh quá.",
+"2": "Không sao đâu em. Bé nó đáng yêu thế.",
+"3": "Bé tên Bông ạ. Trông nó quý anh đấy.",
+"4": "Thế cho anh chụp với Bông một kiểu nhé?",
+"5": "Vâng! Một, hai, ba… ơ, Bông đâu nhỉ?",
+"6": "Ôi trời! Nó rủ cả đàn ra chụp cùng kìa!",
+"7": "Toàn chó là chó, người có mỗi anh thôi!",
+"8": "Ảnh để đời đấy. Em gửi cho anh nhé?"
+},
+"north/r1_rooftop_s1": {
+"1": "Tối nay đi ăn ốc với tớ không?",
+"2": "Ốc là gì thế? Có ăn được không đấy?",
+"3": "Ngon cực luôn! Ốc với bia hơi là chuẩn bài đấy.",
+"4": "Ừ đi, cơ mà tớ uống ít thôi nhé.",
+"5": "Một hai ba, dô!",
+"6": "Dô! Ơ sao cậu nốc cạn luôn thế?",
+"7": "Đến lượt cậu đấy, trăm phần trăm đi nhé!",
+"8": "Thế từ giờ tớ chỉ \"chạm cốc\" thôi nhé!"
+},
+"north/r1_rooftop_s2": {
+"1": "Cô ơi, áo này bao nhiêu thế ạ?",
+"2": "Trăm rưỡi thôi cháu ơi. Đẹp cực!",
+"3": "Đắt thế cô. Một trăm thôi được không ạ?",
+"4": "Một trăm thì cô kỷ niệm thêm cái mũ nhé.",
+"5": "Ơ… cháu có cần mũ đâu cô.",
+"6": "Thế cô tặng luôn cái quần với đôi dép!",
+"7": "Ơ kìa cô, bớt tiền mà lại thêm đồ ạ?",
+"8": "Thấy cháu đáng yêu đấy. Mai rủ bạn qua nhé!"
+},
+"north/r1_rooftop_s3": {
+"1": "Tối nay đi hát karaoke không ông?",
+"2": "Được thôi, nhưng tôi hát chán lắm đấy.",
+"3": "Lo gì, bọn mình đứa nào chả hát chán.",
+"4": "Thế tôi hát bài tiếng Hàn đấy nhé.",
+"5": "Ơ kìa! Sao bọn phòng bên sang hết đây thế?",
+"6": "Ơ, họ sang xin chụp ảnh với tôi à?",
+"7": "Họ tưởng ông là ca sĩ Hàn đấy! Giọng hay thế...",
+"8": "Thế tôi ký tên xong rồi hát tiếp nhé!"
+},
+"north/r1_rooftop_s4": {
+"1": "Tối nay lên phố đi bộ chơi không ông?",
+"2": "Đi luôn! Nghe bảo trên đấy đông vui lắm.",
+"3": "Ê nhìn kìa, có người đang nhảy hip hop đấy!",
+"4": "Đỉnh thế! Ơ, sao họ cứ chỉ vào tôi thế nhỉ?",
+"5": "Người ta rủ ông lên nhảy cùng đấy!",
+"6": "Tôi á? Tôi chỉ biết tập thể dục buổi sáng thôi!",
+"7": "Ôi giời! Cả phố nhảy theo ông kìa! Hài thế!",
+"8": "Thế mai tôi ra đây mở lớp thể dục luôn!"
+},
+"north/r1_school_s1": {
+"1": "Cậu ơi, cậu là người Hàn à?",
+"2": "Đúng rồi. Sao cậu biết hay thế?",
+"3": "Tại nãy cậu đọc to quá đấy.",
+"4": "Ôi, ngại thế… tớ đang học thôi.",
+"5": "Tớ dạy tiếng Việt, cậu dạy tiếng Hàn nhé?",
+"6": "Thật á? Thế… học câu nào trước nhỉ?",
+"7": "Dạy tớ câu \"Em thích anh\" trước đi.",
+"8": "Hả?… câu đấy… khó dạy lắm đấy!"
+},
+"north/r1_school_s2": {
+"1": "Hôm nay ông vào lớp tiếng Việt với tôi nhé?",
+"2": "Được thật không đấy? Tôi ngồi im đằng sau nhé.",
+"3": "Ừ. Đừng có nói gì nhé, thầy khó tính lắm.",
+"4": "Ơ… sao thầy cứ nhìn tôi thế nhỉ?",
+"5": "Thầy hỏi ông có phải sinh viên mới không kìa.",
+"6": "Dạ… vâng ạ! À chết, dạ không phải đâu ạ!",
+"7": "Thôi xong! Thầy gọi ông lên bảng, cả lớp cười kìa!",
+"8": "Thế… tôi dạy tiếng Hàn cho cả lớp luôn nhé!"
+},
+"north/r1_school_s3": {
+"1": "Cậu ơi, \"tụi mình\" với \"chúng mình\" khác gì nhau?",
+"2": "Như nhau thôi. Trong Nam mới hay nói \"tụi mình\".",
+"3": "Thế ngoài Bắc mình thì nói sao?",
+"4": "Ngoài này dùng \"chúng mình\", nghe tình cảm hơn hẳn.",
+"5": "Thế tớ tập nói nhé: \"Chúng mình đi ăn đi!\"",
+"6": "Ơ… cậu rủ tớ đi ăn thật đấy à? Đi luôn!",
+"7": "Ơ kìa, tớ chỉ tập đặt câu thôi mà!",
+"8": "Không biết đâu, tớ chốt kèo rồi đấy nhé!"
+},
+"south/r1_airport_s1": {
+"1": "Dạ cô ơi, hình như cái vali đen này của con.",
+"2": "Đâu có, vali của cô mà con.",
+"3": "Dạ màu đen với dây đỏ giống y chang nhau cô.",
+"4": "Mở ra coi đi con, biết liền à.",
+"5": "Trời ơi cô, mắm chảy ra hết trơn rồi!",
+"6": "Đúng của cô rồi! Cô mua cho con gái cô.",
+"7": "Dạ vậy vali của con đâu rồi cô?",
+"8": "Ông kia kéo đi rồi! Chạy lẹ đi con, cô giữ mắm!"
+},
+"south/r1_airport_s2": {
+"1": "Ủa vali anh lố năm ký rồi nè anh.",
+"2": "Trời ơi toàn đồ ăn bà ngoại cho luôn á.",
+"3": "Anh đóng thêm tiền hay bỏ bớt ra nha.",
+"4": "Vậy để anh mặc thêm áo vô luôn.",
+"5": "Ủa anh mặc mấy lớp rồi vậy?",
+"6": "Anh mặc năm cái áo, hai quần, ba áo khoác luôn!",
+"7": "Trời ơi anh đừng xỉu nha! Còn dư một ký nữa.",
+"8": "Vậy anh ăn luôn một ký bánh liền!"
+},
+"south/r1_alley_s1": {
+"1": "Bà ơi, cho con ly cà phê sữa đá nha.",
+"2": "Bữa nay con hông đi làm hả?",
+"3": "Dạ, sao bà biết con đi làm vậy?",
+"4": "Ngày nào con cũng đi ngang đây lúc tám giờ.",
+"5": "Dạ, bà nhớ con luôn hả?",
+"6": "Nhớ chứ. Con còn nợ bà ba ly đó.",
+"7": "Trời ơi! Dạ sao bà hông nhắc con?",
+"8": "Nói chi. Tại con hay cười với bà mà."
+},
+"south/r1_bakery_s1": {
+"1": "Dạ anh mua gì ạ?",
+"2": "Cho anh một cái bạn ngọt nha em.",
+"3": "Dạ? Một cái bạn hả anh? Anh nói lại giùm em nha.",
+"4": "Bạn ngọt! Anh đói bụng quá, lấy bạn cho anh!",
+"5": "Trời ơi! Anh muốn mua bạn hả anh?",
+"6": "Ủa, cái này nè, bánh… bánh ngọt!",
+"7": "À, bánh! Hồi nãy cả tiệm hết hồn luôn đó anh.",
+"8": "Anh nói lộn, cho anh hai cái bánh nha."
+},
+"south/r1_balut_s1": {
+"1": "Con thử hột vịt lộn hông nè? Ngon lắm đó!",
+"2": "Dạ cô ơi, hột gì vậy cô? Nhìn lạ ghê!",
+"3": "Hột vịt lộn con ơi! Bổ lắm, ăn cho chắc bụng nha.",
+"4": "Dạ con thử một hột nha cô. Được hông cô?",
+"5": "Đập nhẹ thôi nha, húp nước trước rồi ăn.",
+"6": "Ủa cô! Sao trong hột có con vịt con vậy? Hết hồn!",
+"7": "Thì hột vịt lộn đó con! Nó đang chào con nè!",
+"8": "Dạ con chào nó trước nha cô. Xin lỗi nó cái."
+},
+"south/r1_bank_s1": {
+"1": "Cô ơi, thẻ của con bị kẹt hông ra được.",
+"2": "Con bấm cái nút xanh chưa vậy?",
+"3": "Dạ bấm rồi. Máy hiện chữ gì vậy cô?",
+"4": "Để cô coi cho nè. Ủa máy để tiếng Hàn hả?",
+"5": "Dạ con chọn tiếng Hàn đó cô.",
+"6": "Mọi người ơi! Ai biết tiếng Hàn hông?",
+"7": "Ủa… sao mọi người tới coi hết vậy cô?",
+"8": "Thẻ ra rồi nè! Mọi người vỗ tay luôn!"
+},
+"south/r1_barber_s1": {
+"1": "Dạ anh muốn cắt kiểu nào? Em cắt đẹp lắm nha.",
+"2": "Cắt chút xíu thôi nha em, đừng ngắn quá.",
+"3": "Dạ để em lo hết cho, anh cứ yên tâm nha.",
+"4": "Ủa sao tóc anh ngắn dữ vậy em?",
+"5": "Dạ em lỡ tay chút xíu, để em chỉnh cho bằng nè.",
+"6": "Trời ơi! Càng chỉnh càng ngắn luôn hả em?",
+"7": "Dạ phải cắt cho đều hết mà anh.",
+"8": "Thôi em bán cho anh cái nón luôn đi."
+},
+"south/r1_beach_s1": {
+"1": "Anh biết bơi hông? Xuống đây với em đi!",
+"2": "Biết chứ! Hồi nhỏ anh bơi giỏi lắm đó.",
+"3": "Vậy đua với em tới cái phao kia nha.",
+"4": "Được luôn! Thua thì tính sao em?",
+"5": "Thua thì mời em ăn hải sản nha.",
+"6": "Khoan! Chân anh bị vọp bẻ, tại mê nhìn em đó!",
+"7": "Trời ơi! Nắm tay em nè, em kéo anh vô.",
+"8": "Em cứu mạng anh rồi, giờ em phải chịu trách nhiệm nha!"
+},
+"south/r1_beach_s2": {
+"1": "Anh ơi, kem chống nắng bôi chưa vậy?",
+"2": "Chưa nha, anh hông sợ nắng tí nào đâu.",
+"3": "Nắng biển dữ lắm đó. Để em bôi dùm anh đi.",
+"4": "Thôi khỏi đi, da anh dày như da trâu mà.",
+"5": "Ủa trời ơi! Lưng anh đỏ như tôm luộc luôn á!",
+"6": "Á đau! Đừng đụng em ơi, cát dính rát ghê!",
+"7": "Em nhắc rồi mà… Nằm xuống đi, em bôi nhẹ thôi nha.",
+"8": "Ừ… từ nay anh nghe lời em hết luôn nha."
+},
+"south/r1_birthday_s1": {
+"1": "Ông ơi, lại đây coi cái này nè.",
+"2": "Ủa gì vậy bà? Sao tắt đèn hết vậy?",
+"3": "Chúc mừng sinh nhật ông nha! Bất ngờ hông?",
+"4": "Trời ơi, mấy bà nhớ thiệt hả? Tui cảm động quá.",
+"5": "Thổi đèn cầy đi ông, tụi tui đặt bánh đó.",
+"6": "Mà trên bánh ghi gì vậy bà?",
+"7": "Người ta nghe lộn, ghi tên ông là Mít.",
+"8": "Trời, tui thành trái mít luôn rồi hả bà!"
+},
+"south/r1_blackout_s1": {
+"1": "Em ơi, nhà em cũng cúp điện hả?",
+"2": "Dạ hông. Nhà em vẫn có điện bình thường.",
+"3": "Ủa, sao mỗi nhà anh cúp điện vậy?",
+"4": "Anh đóng tiền điện tháng này chưa vậy?",
+"5": "Tiền điện hả? Đóng ở đâu vậy em?",
+"6": "Trời ơi! Anh ở đây mấy tháng rồi?",
+"7": "Bốn tháng rồi. Ở Hàn là tự trừ tiền mà.",
+"8": "Thôi anh qua nhà em sạc điện thoại đi nha."
+},
+"south/r1_boat_s1": {
+"1": "Ngồi yên giữa ghe nha con, gió mạnh ghê.",
+"2": "Dạ con chụp một tấm thôi cô.",
+"3": "Coi chừng! Nón con bay kìa!",
+"4": "Trời ơi nón con mới mua đó cô!",
+"5": "Khỏi lo nha, cô vớt lên cho con liền.",
+"6": "Ủa sao ghe cô nhiều nón vậy?",
+"7": "Khách làm rớt hoài, cô vớt rồi bán lại nè.",
+"8": "Dạ… vậy nón con bao nhiêu vậy cô?"
+},
+"south/r1_bookstore_s1": {
+"1": "Dạ cho hỏi, ở đây có sách học tiếng Việt hông?",
+"2": "Dạ có. Anh học được bao lâu rồi anh?",
+"3": "Dạ ba tháng thôi. Anh đọc được sách rồi đó.",
+"4": "Dạ vậy anh đọc thử cuốn này nha.",
+"5": "\"Con mèo… đi… ăn\"… Ủa, sách gì vậy em?",
+"6": "Dạ sách cho bé ba tuổi đó anh.",
+"7": "Trời ơi! Anh đọc còn chậm hơn mấy bé nữa!",
+"8": "Dạ mua đi anh, em dạy anh đọc cho nha."
+},
+"south/r1_bus_s1": {
+"1": "Dạ chị ơi xe này có ghé Bến Thành hông chị?",
+"2": "Đi chớ em! Lên lẹ nè, xe chạy liền!",
+"3": "Dạ tiền xe nè chị.",
+"4": "Sáu ngàn nha em. Em xuống trạm nào vậy?",
+"5": "Dạ em hông biết, tới nơi chị kêu giùm em nha.",
+"6": "Bà con ơi! Ai chỉ giùm em này quán ăn ngon nghen!",
+"7": "Ủa sao mọi người cãi nhau để chỉ quán vậy chị?",
+"8": "Năm người chỉ năm quán, em ăn quán nào cũng ngon nè!"
+},
+"south/r1_bus_s2": {
+"1": "Dạ bà ngồi đi bà, con đứng được mà.",
+"2": "Ủa bà khỏe như trâu nè con!",
+"3": "Dạ tại con thấy bà hơi mệt.",
+"4": "Bà bảy mươi lăm mà còn nhảy được! Coi nè!",
+"5": "Dạ bà đừng nhảy trên xe nha bà, té đó!",
+"6": "Con ngồi đi nha, mặt con xanh quá.",
+"7": "Dạ con cảm ơn bà, kẹo gì vậy bà?",
+"8": "Ăn lẹ rồi xuống nha, lố trạm rồi con!"
+},
+"south/r1_bus_s3": {
+"1": "Ủa tới đâu rồi vậy em? Anh ngủ quên mất tiêu.",
+"2": "Tới bến cuối rồi anh ơi.",
+"3": "Trời ơi! Anh dựa vai em hồi nào vậy?",
+"4": "Dạ, dựa gần một tiếng luôn đó.",
+"5": "Xin lỗi em nhiều nha. Sao hông kêu anh dậy?",
+"6": "Tại anh ngủ ngon quá mà.",
+"7": "Mà em xuống trạm nào vậy?",
+"8": "Em qua trạm nhà em lâu rồi nha."
+},
+"south/r1_cafe_s1": {
+"1": "Dạ, anh uống gì vậy?",
+"2": "Cho anh một ly cà phê sữa đá nha em.",
+"3": "Dạ, anh uống bình thường hay ít ngọt?",
+"4": "Ừm… ít ngon nha em.",
+"5": "Ít ngon hả anh? Dạ… để em hỏi anh chủ.",
+"6": "Ủa em, sao cả quán nhìn anh vậy?",
+"7": "Anh chủ nói: \"Quán này hông bán cà phê dở!\"",
+"8": "Ít ngọt mà em! Đương nhiên là ngon rồi!"
+},
+"south/r1_cafe_s2": {
+"1": "Dạ, anh ăn phở tái hay chín vậy?",
+"2": "Ừm… cái nào ngon hơn em?",
+"3": "Tái nha anh, thịt mềm lắm.",
+"4": "Vậy cho anh phở tái nha em.",
+"5": "Dạ rau nè anh.",
+"6": "Bỏ hết vô tô luôn hả em?",
+"7": "Ủa, anh bỏ hết vô luôn rồi hả? Nhiều quá trời!",
+"8": "Ngon mà! Mai cho anh thêm một rổ nữa nha!"
+},
+"south/r1_cafe_s3": {
+"1": "Anh ơi, bàn này còn trống hông anh?",
+"2": "Dạ còn trống. Mời em ngồi nha.",
+"3": "Anh là người Hàn đúng hông?",
+"4": "Đúng rồi. Sao em biết hay vậy?",
+"5": "Hôm qua em thấy anh khóc ở xe bánh mì.",
+"6": "Trời… tại ớt chứ bộ, đâu phải tại anh!",
+"7": "Em biết. Nhưng mà anh khóc nhìn dễ thương ghê.",
+"8": "Vậy… mai mình đi ăn bánh mì chung nha?"
+},
+"south/r1_cafe_s4": {
+"1": "Trời ơi, mưa lớn dữ vậy!",
+"2": "Anh vô đây trú mưa với em nè.",
+"3": "Cảm ơn em. Mưa Sài Gòn lúc nào cũng vậy hả?",
+"4": "Dạ, mưa chút xíu rồi tạnh liền à.",
+"5": "Ủa, sao em đem hai cây dù lận vậy?",
+"6": "Tại… lỡ có ai cần thì em cho mượn.",
+"7": "Vậy… người đó là anh hả?",
+"8": "Dạ… em… hông phải… Mai anh trả dù ở quán này nha."
+},
+"south/r1_cafe_s5": {
+"1": "Anh ơi, chỗ này ngày nào em cũng ngồi đó.",
+"2": "Ủa, vậy em là chủ quán hả?",
+"3": "Dạ hông phải, em là khách quen thôi à.",
+"4": "Vậy để anh nhường chỗ cho em nha.",
+"5": "Dạ khoan, anh đừng đi. Lần đầu anh tới Sài Gòn hả?",
+"6": "Đúng rồi, anh mới tới hôm qua, mà lạc đường luôn.",
+"7": "Vậy anh ngồi đi. Từ nay bàn này ngồi chung nha.",
+"8": "Mai anh tới sớm, giữ bàn cho em nha."
+},
+"south/r1_chat_s1": {
+"1": "Ủa, anh gửi lộn rồi! Hông phải hình đó đâu em!",
+"2": "Hình gì vậy anh? Anh mặc đồ ngủ hả?",
+"3": "Xóa đi em ơi! Mắc cỡ quá trời luôn!",
+"4": "Hổng xóa đâu. Em lưu làm hình nền rồi nè.",
+"5": "Lưu chi vậy trời? Hình xấu lắm mà!",
+"6": "Tại em muốn ngắm anh mỗi ngày mà.",
+"7": "Hả? Em nói thiệt hay giỡn vậy?",
+"8": "Tối nay gặp nha, rồi em trả lời."
+},
+"south/r1_chat_s10": {
+"1": "Em ơi, sao em đổi ava vậy?",
+"2": "Em đổi hồi sáng nè. Anh thấy sao?",
+"3": "Ủa, tay trong hình là của ai vậy?",
+"4": "Tay của anh đó. Anh hông nhận ra hả?",
+"5": "Trời! Hình đi chợ hôm qua hả em?",
+"6": "Dạ. Bạn em hỏi anh là ai quá trời.",
+"7": "Rồi em trả lời sao vậy?",
+"8": "Em nói chưa biết. Anh muốn em trả lời sao?"
+},
+"south/r1_chat_s11": {
+"1": "Anh nghe tin nhắn voice của em chưa vậy?",
+"2": "Chưa em, anh đang đi xe ôm nè.",
+"3": "Nghe đi anh! Em có chuyện quan trọng lắm.",
+"4": "Anh nghe rồi, mà em nói nhanh quá.",
+"5": "Vậy anh nghe được mấy chữ?",
+"6": "Anh chỉ nghe được hai từ \"thứ bảy\" với \"mẹ em\".",
+"7": "Trời ơi, thứ bảy mẹ em muốn gặp anh đó!",
+"8": "Khoan… để anh học thêm tiếng Việt cái đã!"
+},
+"south/r1_chat_s12": {
+"1": "Con ơi, bà mới đăng hình con lên mạng rồi nè.",
+"2": "Dạ? Hình gì vậy bà ơi?",
+"3": "Hình con ngủ há hốc miệng đó con.",
+"4": "Trời ơi bà! Bà xóa liền giùm con đi bà!",
+"5": "Hông được đâu con, năm trăm người bấm like rồi.",
+"6": "Trời, ai like hình đó vậy bà?",
+"7": "Mấy bà bạn của bà á. Đòi làm mai cho con nè.",
+"8": "Dạ thôi bà ơi… con về Hàn Quốc liền luôn!"
+},
+"south/r1_chat_s13": {
+"1": "Em chờ trước rạp phim nè anh. Anh tới chưa vậy?",
+"2": "Tới rồi nè. Hông thấy em đâu hết luôn.",
+"3": "Em mặc áo đỏ đứng kế cây cột nè.",
+"4": "Áo đỏ nhiều ghê. Em giơ tay cao lên coi.",
+"5": "Em giơ tay rồi nè. Anh thấy chưa vậy?",
+"6": "Ủa… có chị kia vẫy tay với anh nè.",
+"7": "Khoan, anh đang ở quận nào vậy?",
+"8": "Quận Bảy nè. Ủa em ở quận Nhất thiệt hả?"
+},
+"south/r1_chat_s14": {
+"1": "Em ơi anh tới rồi mà cửa khóa nè.",
+"2": "Dạ anh bấm một hai ba bốn nha.",
+"3": "Em ơi, anh bấm hông được. Chó sủa quá trời luôn.",
+"4": "Ủa nhà em đâu có nuôi chó.",
+"5": "Có chú nào đi ra nhìn anh kìa.",
+"6": "Dạ anh đứng nhà số mấy? Nhà em số mười bảy.",
+"7": "Số mười một. Trời ơi anh bấm lộn nhà rồi!",
+"8": "Dạ nhà đó nhà ba em, ba đang gọi em nè!"
+},
+"south/r1_chat_s15": {
+"1": "Ông ơi, tui vừa chuyển tiền ăn cho ông rồi nha.",
+"2": "Ủa, sao ông chuyển một triệu vậy nè?",
+"3": "Hả? Tui chuyển có một trăm ngàn thôi mà.",
+"4": "Một triệu nè, dư thêm một số không kìa.",
+"5": "Trời ơi! Tui bấm lộn rồi! Chuyển lại cho tui nha!",
+"6": "Trễ rồi ông. Tui đặt lẩu cho cả lớp rồi nè.",
+"7": "Gì vậy? Lớp mình bao nhiêu người vậy?",
+"8": "Ba chục người. Tối nay ông tới ăn chung nha!"
+},
+"south/r1_chat_s16": {
+"1": "Ủa mai anh về Hàn Quốc rồi hả?",
+"2": "Ừ sáng mai anh bay nè. Anh cũng buồn lắm.",
+"3": "Anh có quên gì ở đây hông?",
+"4": "Hông, anh coi vali rồi nè.",
+"5": "Anh coi lại đi nha. Coi trong giày nữa.",
+"6": "Ủa sao trong giày có lá thư vậy?",
+"7": "Em viết vài chữ thôi. Đọc đi đừng cười nha.",
+"8": "Anh đọc hông hiểu! Chắc là đừng đi hả em?"
+},
+"south/r1_chat_s17": {
+"1": "Anh ngủ chưa vậy? Nhìn lên trời coi nha.",
+"2": "Ủa trên trời có gì vậy em?",
+"3": "Trăng tròn lắm nè. Em ngồi ban công coi.",
+"4": "Anh thấy rồi nè. Đẹp ghê luôn.",
+"5": "Vậy tụi mình coi chung một vầng trăng.",
+"6": "Thiệt ra bên Hàn Quốc đang mưa em ơi.",
+"7": "Ủa vậy hồi nãy anh thấy gì vậy?",
+"8": "Anh mở hình em ra coi thôi."
+},
+"south/r1_chat_s18": {
+"1": "Dạ hôm nay em yêu quá cô ơi.",
+"2": "Ủa, em yêu ai vậy?",
+"3": "Dạ em yêu lắm, cho em nghỉ học nha cô.",
+"4": "Trời ơi em! Ủa… em nói gì vậy?",
+"5": "Dạ em sốt cao lắm, em yêu lắm cô ơi.",
+"6": "À, em \"yếu\" hả? Lên dấu sắc nha em!",
+"7": "Dạ đúng rồi! Em yếu, hông phải yêu đâu cô.",
+"8": "Nghỉ đi em. Cô cũng yếu tim luôn."
+},
+"south/r1_chat_s2": {
+"1": "Ông ơi, Minh hát dở muốn khóc luôn á.",
+"2": "Ủa {name}! Ông gửi lộn vô nhóm lớp rồi nè!",
+"3": "Trời đất ơi! Thu hồi sao đây ông?",
+"4": "Trễ rồi. Minh đọc rồi, đang gõ kìa.",
+"5": "Ủa, sao cả lớp gửi sticker quá trời vậy?",
+"6": "Thầy cũng có trong nhóm đó! Ông tiêu rồi!",
+"7": "Thầy nói gì vậy ông? Tui sợ quá!",
+"8": "Thầy nói: \"Đúng thiệt, Minh hát dở ghê!\""
+},
+"south/r1_chat_s3": {
+"1": "Con ơi chú tới rồi nè. Con ở đâu vậy?",
+"2": "Dạ chú ơi con ở khách sạn, trên lầu ba.",
+"3": "Ủa đây là nhà thuốc mà con!",
+"4": "Dạ xin lỗi chú, con ghi lộn địa chỉ rồi.",
+"5": "Ừa giờ chú để đồ ăn ở đâu con?",
+"6": "Dạ đợi con chút, con chạy tới liền!",
+"7": "Trễ rồi con! Cô bán thuốc ăn hết, khen ngon ghê!",
+"8": "Dạ vậy cô có bán thuốc chống đói hông chú?"
+},
+"south/r1_chat_s4": {
+"1": "Chào anh! Anh là người Hàn thiệt hả?",
+"2": "Đúng rồi, anh {name} nè. Tiếng Việt dở ghê.",
+"3": "Hông sao đâu nha. Anh đang làm gì đó?",
+"4": "Anh đang tập nhắn tin với em đó.",
+"5": "Tập với em hả? Mấy người rồi vậy?",
+"6": "Em là người đầu tiên đó.",
+"7": "Vậy em sửa tiếng Việt cho anh nha. Em hồi hộp quá.",
+"8": "Sửa suốt đời được hông em?"
+},
+"south/r1_chat_s5": {
+"1": "Con ơi, tối nay ăn cá kho nha con.",
+"2": "Dạ! Ủa bà biết nhắn tin rồi hả bà?",
+"3": "Hông, bà nói vô điện thoại thôi con.",
+"4": "Dạ bà giỏi quá! Tối con về sớm nha bà.",
+"5": "Con nhớ mua mắt cho bà nghen con.",
+"6": "Ủa, mua mắt hả bà? Mua ở đâu vậy bà?",
+"7": "Trời ơi, mắm! Hũ mắm nêm của bà đó con!",
+"8": "Dạ, mắm thì được, mắt thì con chịu nha bà!"
+},
+"south/r1_chat_s6": {
+"1": "Dạ chị ơi, mai chị rảnh hông?",
+"2": "Ủa, sao vậy em? Có chuyện gì hả?",
+"3": "Dạ, em muốn khao chị một bữa tối.",
+"4": "Chị ơi, chị đọc tin nhắn em rồi hả?",
+"5": "Chị xin lỗi nha. Hồi nãy chị bận chút xíu.",
+"6": "Dạ hông sao đâu chị. Để bữa khác nha.",
+"7": "Khoan! Chị gõ mười lần rồi xóa hết đó!",
+"8": "Đi nha. Chị đang lựa đồ cho mai rồi nè."
+},
+"south/r1_chat_s7": {
+"1": "Anh ơi anh dậy chưa vậy? Em chờ nè.",
+"2": "Mới dậy nè em. Còn buồn ngủ ghê. Sao vậy?",
+"3": "Anh kéo màn nhìn xuống đường đi nha.",
+"4": "Ủa em đang đứng trước khách sạn hả?",
+"5": "Dạ em mua bánh mì cho anh nè.",
+"6": "Trời ơi anh chưa rửa mặt. Tóc rối ghê luôn!",
+"7": "Em thấy rồi nè. Anh kéo màn ra rồi mà.",
+"8": "Thôi anh xuống liền. Đừng chụp hình anh nha!"
+},
+"south/r1_chat_s8": {
+"1": "Ông ơi, tui vừa gửi lộn tin nhắn rồi nè!",
+"2": "Ủa gửi lộn gì vậy? Kể nghe coi.",
+"3": "Tui nói canh cô chủ nhà nấu mặn quá.",
+"4": "Rồi sao? Ông gửi vô đâu vậy?",
+"5": "Vô nhóm gia đình cô, cả nhà thấy luôn!",
+"6": "Trời ơi thiệt hông? Cô đọc chưa?",
+"7": "Cô thả tim, nói tối nay nấu thêm canh mặn.",
+"8": "Tiêu rồi ông ơi! Tối nay uống nhiều nước nha."
+},
+"south/r1_chat_s9": {
+"1": "Anh ơi tối nay anh làm gì vậy?",
+"2": "Anh đang ở khách sạn. Anh nhờ em quá.",
+"3": "Ủa nhờ em? Anh nhờ chuyện gì vậy?",
+"4": "Ủa hông phải! Anh nhờ em nhiều lắm!",
+"5": "Nhiều vậy hả? Anh kể em nghe đi nha.",
+"6": "Trời ơi dấu sắc! Anh nhớ em đó!",
+"7": "Em biết rồi. Em chọc anh thôi mà.",
+"8": "Biết mà còn làm anh mắc cỡ ghê!"
+},
+"south/r1_cinema_s1": {
+"1": "Em ơi cho anh một vé phim bảy giờ.",
+"2": "Dạ còn ghế đôi thôi anh.",
+"3": "Ủa ghế đôi hả? Anh đi một mình mà.",
+"4": "Dạ ngồi một mình cũng được mà anh.",
+"5": "Ủa sao mắc gấp đôi vậy em?",
+"6": "Dạ tại ghế đôi nên giá vậy đó anh.",
+"7": "Vậy ghế kế bên trống hông em?",
+"8": "Dạ hông, chỗ đó của em. Em hết ca rồi."
+},
+"south/r1_clinic_s1": {
+"1": "Em bị sao vậy? Đau chỗ nào nè?",
+"2": "Dạ em đau đầu với đau họng.",
+"3": "Em có sốt hông em?",
+"4": "Dạ có, hôm qua em dầm múa lâu lắm.",
+"5": "Em nói mưa hay múa vậy?",
+"6": "Dạ mưa đó chị! Em đâu có biết múa đâu.",
+"7": "Vậy em uống thuốc này rồi nghỉ ngơi nhiều nha.",
+"8": "Dạ. Mà chắc em phải học lại dấu thanh nha chị."
+},
+"south/r1_coconut_s1": {
+"1": "Chú ơi cho con một trái dừa nha.",
+"2": "Có liền! Con uống đây hông?",
+"3": "Dạ. Ủa chú ơi, có ống hút hông chú?",
+"4": "Hết trơn rồi. Uống thẳng luôn đi con.",
+"5": "Trời ơi, nước đổ hết lên áo con rồi!",
+"6": "Để chú chặt miệng bự ra cho dễ uống nha.",
+"7": "Trời ơi chú! Chú chặt hết trái luôn rồi!",
+"8": "Vậy ăn cơm dừa đi, khỏi uống nè!"
+},
+"south/r1_cooking_s1": {
+"1": "Em cho đường vô đi, một muỗng thôi nha.",
+"2": "Dạ muỗng này đúng hông chị?",
+"3": "Ủa em lấy hũ nào vậy?",
+"4": "Dạ hũ trắng này nè chị.",
+"5": "Trời ơi muối đó! Em cho mấy muỗng rồi?",
+"6": "Dạ năm muỗng chị. Tại em thích ăn ngọt.",
+"7": "Thôi lỡ rồi, mọi người nếm thử coi.",
+"8": "Ủa sao mọi người uống nước hết vậy chị?"
+},
+"south/r1_durian_s1": {
+"1": "Ông ăn thử sầu riêng đi, ngon ghê nha.",
+"2": "Mùi gì ghê vậy bà? Xì ga hả?",
+"3": "Mùi thơm mà ông. Nhắm mắt ăn đi nha.",
+"4": "Ủa… ngọt thiệt. Cho tui miếng nữa đi.",
+"5": "Thấy chưa? Tui nói rồi mà.",
+"6": "Vậy đem về khách sạn ăn nha bà.",
+"7": "Hông được! Khách sạn cấm sầu riêng đó.",
+"8": "Lỡ rồi. Ba lô tui có hai trái luôn."
+},
+"south/r1_flower_s1": {
+"1": "Em ơi, em thích bông gì nhất vậy?",
+"2": "Dạ bông hồng vàng. Anh mua tặng ai vậy?",
+"3": "Tặng một người anh mới quen nè.",
+"4": "Chắc người đó vui ghê luôn á.",
+"5": "Vậy gói giùm anh một bó nha.",
+"6": "Dạ xong rồi nè, của anh đây.",
+"7": "Bó này tặng em. Người đó là em đó.",
+"8": "Dạ cảm ơn anh, mà anh chưa trả tiền nè."
+},
+"south/r1_food_s1": {
+"1": "Dạ chú ơi, cho con một tô bún bò nha chú.",
+"2": "Cay hay hông cay vậy con?",
+"3": "Dạ hông cay nha chú, con ăn cay hông được.",
+"4": "Người Hàn mà ăn cay hông được hả con?",
+"5": "Dạ thiệt mà chú, con ăn hông nổi.",
+"6": "Ăn hết tô này chú cho miễn phí luôn nè!",
+"7": "Dạ sao cả quán đứng coi con ăn vậy chú?",
+"8": "Tại ai cũng cá là con khóc đó!"
+},
+"south/r1_food_s2": {
+"1": "Để anh trả tiền nha em.",
+"2": "Hông, em trả. Em bao anh mà.",
+"3": "Thôi để anh trả, em đừng giành nha.",
+"4": "Thôi em trả rồi. Hồi nãy anh đi rửa tay.",
+"5": "Ủa lẹ vậy? Vậy lần sau anh mời nha.",
+"6": "Dạ được. Mà lần sau là khi nào?",
+"7": "Ừm ngày mai được hông em?",
+"8": "Dạ được, em đặt bàn từ hôm qua rồi."
+},
+"south/r1_grab_s1": {
+"1": "Em ơi, tới rồi hả? Cảm ơn em nhiều nha.",
+"2": "Dạ anh chấm năm sao giúp em nha.",
+"3": "Được chứ, em chạy êm ghê luôn á.",
+"4": "Vậy anh viết khen em xíu đi nha.",
+"5": "Viết gì giờ em? “Chạy tốt” hả?",
+"6": "Hông, viết “tài xế đẹp” đi anh, em thích lắm.",
+"7": "Rồi nè. Ủa, app hỏi có muốn gặp lại hông á?",
+"8": "Dạ bấm có đi anh… em cũng muốn gặp lại."
+},
+"south/r1_gym_s1": {
+"1": "Dạ anh thử nâng cái này coi.",
+"2": "Dễ ợt em ơi. Hồi đó anh tập dữ lắm.",
+"3": "Dạ anh nâng lên đi một hai ba.",
+"4": "Ủa sao nó hông nhúc nhích gì hết vậy?",
+"5": "Anh ơi, tạ đó gắn chặt dưới sàn mà.",
+"6": "Hèn chi! Anh tưởng anh yếu thiệt.",
+"7": "Dạ anh yếu thiệt. Cái kế bên là của bé năm tuổi.",
+"8": "Thôi anh về mai anh tập lại nha."
+},
+"south/r1_home_s1": {
+"1": "Con về rồi hả? Ăn cơm chưa nè?",
+"2": "Dạ con ăn rồi bà. No lắm luôn á bà.",
+"3": "Ăn thêm chén chè nè con, còn nóng nè.",
+"4": "Dạ… con no thiệt mà bà. Hết nổi rồi.",
+"5": "Ốm quá vậy! Ăn đi, ngoan bà thương nha.",
+"6": "Dạ vậy cho con ăn chút xíu thôi nha bà.",
+"7": "Giỏi! Mai bà nấu gấp đôi, kêu cả xóm luôn.",
+"8": "Cả xóm?! Bà ơi, con mập ú về Hàn Quốc luôn á!"
+},
+"south/r1_home_s2": {
+"1": "Dạ bà ơi, cho con xin pass wifi nha.",
+"2": "Viết liền \"bathuongcon\", hông dấu nha con.",
+"3": "Dạ bathuongcon. Ủa hông vô được bà.",
+"4": "À bà đổi rồi! Giờ \"bathuongconnhieu\" nha.",
+"5": "Dạ được rồi bà! Sao bà đổi vậy?",
+"6": "Tại tụi hàng xóm xài ké hoài à.",
+"7": "Ủa sao có tới hai chục người xài vậy bà?",
+"8": "Trời! Bà nói cả xóm rồi, quên mất tiêu!"
+},
+"south/r1_home_s3": {
+"1": "Dạ anh nhận phòng hả anh?",
+"2": "Anh có đặt phòng, tên {name} nha em.",
+"3": "Dạ em thấy rồi. Phòng đôi hai người nha.",
+"4": "Hai người? Đâu có, anh đi một mình mà.",
+"5": "Ủa vậy hồi nãy ai đặt bông hồng vậy anh?",
+"6": "Bông hồng? Anh đâu biết gì hết!",
+"7": "Chết, em xếp lộn anh vô phòng trăng mật!",
+"8": "Thôi khỏi đổi. Bông hồng đó để anh giữ luôn nha!"
+},
+"south/r1_home_s4": {
+"1": "Bà ơi, con gọi video cho má ở Hàn nha.",
+"2": "Ừ! Cho bà chào má con với nè.",
+"3": "Dạ… mà má con hông biết tiếng Việt đâu.",
+"4": "Hông sao! Bà với má con ra dấu luôn.",
+"5": "Ủa… sao hai người cười hoài vậy bà?",
+"6": "Bà cho má con coi đồ ăn nè, bả khoái ghê!",
+"7": "Má ơi? Má… má quên con rồi hả?",
+"8": "Má con nói: \"Ở đó luôn đi, khỏi về!\""
+},
+"south/r1_home_s5": {
+"1": "Con ra ăn cơm nè, cả nhà đợi con nãy giờ rồi.",
+"2": "Dạ! Ủa sao nhiều người quá vậy bà?",
+"3": "Con cháu bà về hết đó. Ngồi xuống đi nha.",
+"4": "Dạ… con chào cả nhà nha.",
+"5": "Ai cũng muốn gắp đồ ăn cho con đó.",
+"6": "Trời… chén con đầy nhóc rồi! Nhiều quá bà ơi!",
+"7": "Ăn đi. Con là người nhà rồi… bà thương con ghê.",
+"8": "Dạ… vậy con ăn hết chỗ này luôn nha bà!"
+},
+"south/r1_home_s6": {
+"1": "Bà ơi, phòng con nóng quá bà.",
+"2": "Bấm cái nút xanh đó nha con.",
+"3": "Dạ… ủa nút nào màu xanh vậy bà?",
+"4": "Cái trên cùng á, bấm mạnh vô đi con.",
+"5": "Trời ơi! Cả nhà tối thui rồi bà ơi!",
+"6": "Hả? Con bấm cái gì vậy con?",
+"7": "Dạ cả xóm cũng cúp điện luôn rồi bà ơi!",
+"8": "Vậy ra sân ngồi đi con, mát lắm nha."
+},
+"south/r1_home_s7": {
+"1": "Con ơi, con giống diễn viên Hàn ghê nha.",
+"2": "Dạ đâu có đâu bà, con bình thường mà.",
+"3": "Bà mê phim Hàn lắm. Con đóng phim hả con?",
+"4": "Dạ hông bà ơi, con đi du lịch thôi.",
+"5": "Hông tin! Để bà kêu cả xóm qua xin chữ ký nè.",
+"6": "Dạ khoan đã bà ơi! Con hông phải diễn viên!",
+"7": "Bà con ơi! Diễn viên Hàn ở nhà tui nè!",
+"8": "Dạ… vậy con ký cho cả xóm luôn nha bà."
+},
+"south/r1_home_s8": {
+"1": "Dạ bà ơi, mai con về Hàn Quốc rồi.",
+"2": "Ủa sao gấp vậy con?",
+"3": "Dạ con ở đây gần ba tháng rồi bà.",
+"4": "Vậy bà gói đồ ăn cho con nè.",
+"5": "Trời ơi nhiều quá trời! Vali con đầy rồi bà.",
+"6": "Đem theo đi, ăn cho đỡ nhớ bà nha.",
+"7": "Dạ… mai mốt con về thăm bà nha.",
+"8": "Ừ, bà hông đổi mật khẩu wifi đâu nha."
+},
+"south/r1_hotel_s1": {
+"1": "Xin lỗi em, em gọi tiếp tân giùm anh được hông?",
+"2": "Ủa sao anh đứng ngoài này vậy?",
+"3": "Anh quên thẻ phòng trong đó, cửa khóa rồi.",
+"4": "Dạ anh đợi chút. Em cho mượn áo khoác nha.",
+"5": "Cảm ơn em. Anh mắc cỡ quá trời.",
+"6": "Dạ hông sao. Anh mặc áo này cũng đẹp ghê.",
+"7": "Ủa em nói thiệt hông?",
+"8": "Dạ mai trả áo nha. Phòng em ở lầu năm."
+},
+"south/r1_interview_s1": {
+"1": "Mời em ngồi. Em giới thiệu bản thân đi.",
+"2": "Dạ, em là người Hàn Quốc, hai mươi lăm tuổi.",
+"3": "Em nói tiếng Việt rành hông?",
+"4": "Dạ được. Hôm qua em còn cãi lộn được luôn.",
+"5": "Cãi với ai vậy em?",
+"6": "Dạ một chị giành chỗ đậu xe với em.",
+"7": "Chị đó mặc áo đỏ phải hông?",
+"8": "Dạ đúng… Ủa… là chị hả?"
+},
+"south/r1_karaoke_s1": {
+"1": "Ông hát đi! Tới phiên ông rồi đó nha!",
+"2": "Tui hát dở lắm, ông hát trước đi.",
+"3": "Hông được! Cả đám chờ ông kìa!",
+"4": "Được rồi, tui hát bài tiếng Việt nha.",
+"5": "Trời! Ông hát gì mà chú bảo vệ chạy vô?",
+"6": "Ủa, tui hát lớn quá hả ông?",
+"7": "Hông, ổng khen hay, kéo thêm hai chú vô hát chung!",
+"8": "Vậy mai tui đi thi luôn nha ông!"
+},
+"south/r1_laundry_s1": {
+"1": "Dạ cô ơi, con tới lấy đồ gửi hôm qua.",
+"2": "Đây nè áo trắng của con đó.",
+"3": "Ủa sao áo này nhỏ xíu vậy cô?",
+"4": "Nước nóng quá nó co lại chút thôi nha.",
+"5": "Dạ đâu phải chút đâu cô, con nít mặc vừa luôn á!",
+"6": "Đừng giận cô nha, quần còn nguyên đây nè.",
+"7": "Dạ cô ơi, quần này đâu phải của con!",
+"8": "Vậy hả? Ông kia lấy mặc đi luôn rồi!"
+},
+"south/r1_library_s1": {
+"1": "Em ơi, chỗ này có ai ngồi hông em?",
+"2": "Suỵt! Anh nói nhỏ nhỏ thôi nha.",
+"3": "Xin lỗi em. Để anh ghi ra giấy hỏi nha.",
+"4": "Ủa, mà anh viết sai rồi nè.",
+"5": "Sai chữ nào vậy em?",
+"6": "\"Chỗ\" chứ hông phải \"chó\" nha anh.",
+"7": "Trời ơi! Anh mới hỏi có chó ngồi ở đây hả?",
+"8": "Dạ, mà chỗ kế bên em trống đó."
+},
+"south/r1_lixi_s1": {
+"1": "Dạ, em chúc anh năm mới vui vẻ!",
+"2": "Cảm ơn bé. Chúc bé năm mới học giỏi nha.",
+"3": "Anh có lì xì cho em hông vậy?",
+"4": "Có chứ. Nè, lì xì cho bé nè.",
+"5": "Dạ cảm ơn anh! Chúc anh năm mới phát tài!",
+"6": "Ủa, bé lại tới nữa hả?",
+"7": "Dạ hông, em là đứa sinh đôi với nó đó.",
+"8": "Vậy sao bé cầm bao lì xì anh mới lì xì vậy?"
+},
+"south/r1_lottery_s1": {
+"1": "Mua vé cào giùm cô đi con, hên lắm nè!",
+"2": "Dạ một tờ bao nhiêu vậy cô?",
+"3": "Mười ngàn thôi con. Nhìn con có lộc lắm!",
+"4": "Dạ con lấy một tờ, cào liền luôn.",
+"5": "Ủa trúng rồi con ơi! Một trăm ngàn luôn!",
+"6": "Thiệt hả cô? Trời ơi con hên quá!",
+"7": "Bà con ơi, thằng nhỏ Hàn Quốc này trúng rồi!",
+"8": "Cô ơi sao ai cũng kêu con bao hết vậy?"
+},
+"south/r1_market_s1": {
+"1": "Cô ơi xoài này bao nhiêu một ký vậy?",
+"2": "Năm chục một ký nè con.",
+"3": "Mắc quá cô ơi! Bớt chút nha cô.",
+"4": "Ủa con biết xài chữ mắc hả? Giỏi ghê luôn!",
+"5": "Dạ con mới học hôm qua đó cô.",
+"6": "Vậy cô bớt cho con, bốn chục nha.",
+"7": "Con chỉ có ba chục à, để mua cho bạn gái.",
+"8": "Trời ơi, thôi lấy đi, cô bán luôn đó."
+},
+"south/r1_market_s2": {
+"1": "Cô ơi cho con một ổ bánh mì nha.",
+"2": "Có liền! Con ăn cay được hông?",
+"3": "Dạ con ăn cay giỏi lắm cô.",
+"4": "Vậy cô bỏ ớt nhiều nhiều nha.",
+"5": "Dạ ủa sao đỏ lè hết vậy cô?",
+"6": "Ớt hiểm đó con! Người Việt ăn cũng khóc mà.",
+"7": "Trời ơi cay quá! Cô cho con xin miếng nước nha!",
+"8": "Nè nước mía nè. Mặt con đỏ ghê luôn!"
+},
+"south/r1_market_s3": {
+"1": "Dạ chị ơi, cho em mua thuốc nha chị.",
+"2": "Em bị sao vậy? Nói chị nghe nè.",
+"3": "Dạ hôm qua em ăn nhiều quá.",
+"4": "Rồi bây giờ đau chỗ nào vậy?",
+"5": "Dạ em đau bún. Đau bún nhiều lắm.",
+"6": "Bún hả? Em còn muốn ăn bún nữa hả?",
+"7": "Dạ hông! Bụng! Cái bụng nè chị!",
+"8": "À đau bụng. Uống thuốc này đi, đừng ăn bún nữa nha!"
+},
+"south/r1_market_s4": {
+"1": "Cô ơi trái này là trái gì vậy cô?",
+"2": "Sầu riêng đó con. Thơm lắm nha!",
+"3": "Thơm hả cô? Con thấy hơi lạ lạ.",
+"4": "Thử đi, một miếng là mê liền luôn!",
+"5": "Ngon thiệt! Cô lấy con một trái mang về khách sạn.",
+"6": "Trời, khách sạn đâu có cho đem sầu riêng vô! Cấm luôn!",
+"7": "Dạ vậy con ăn hết ở đây luôn hả cô?",
+"8": "Ừa! Cô lấy ghế cho con. Ăn từ từ nha!"
+},
+"south/r1_market_s5": {
+"1": "Cô ơi, cho con năm chục trái xoài nha.",
+"2": "Năm chục trái luôn? Con mở quán hả?",
+"3": "Dạ hông cô, con ăn một mình thôi.",
+"4": "Trời ơi! Con ăn một mình năm chục trái thiệt hả?",
+"5": "Ủa cô ơi, năm chục là năm trái đúng hông cô?",
+"6": "Lỡ rồi! Cô gói hết rồi, xe chờ ngoài kia nè!",
+"7": "Dạ xe nào vậy cô? Con đi bộ tới mà.",
+"8": "Thôi ngồi đây bán xoài với cô đi con."
+},
+"south/r1_market_s6": {
+"1": "Dạ chị ơi, cái áo này có size lớn hơn hông chị?",
+"2": "Có nè! Em mặc size nào vậy?",
+"3": "Dạ bên Hàn em mặc size M thôi à chị.",
+"4": "Ủa thiệt hả? Bên đây chắc em phải mặc XXL á.",
+"5": "Trời, em hông mập dữ vậy đâu chị!",
+"6": "Áo bên đây nhỏ lắm, thử đi em!",
+"7": "Trời ơi chật ghê, em hông thở nổi!",
+"8": "Đẹp mà! Vậy đừng thở nha em!"
+},
+"south/r1_market_s7": {
+"1": "Cô ơi, bó bông này bao nhiêu vậy cô?",
+"2": "Hai trăm ngàn nha. Mua cho bạn gái hả con?",
+"3": "Dạ chưa phải bạn gái. Con định tỏ tình thôi cô.",
+"4": "Ủa tên gì vậy con? Cô biết hết xóm này nè.",
+"5": "Dạ em Linh, bán cà phê đầu hẻm á cô.",
+"6": "Linh hả? Con gái cô đó con! Nó nhắc con hoài á!",
+"7": "Ủa thiệt hả cô? Vậy con mua bó lớn hơn nha cô.",
+"8": "Thôi khỏi! Cô tính nửa giá, mai qua ăn cơm nha!"
+},
+"south/r1_market_s8": {
+"1": "Cá tươi nè em! Mua một con đi nha!",
+"2": "Dạ chị ơi, con này còn sống thiệt hả chị?",
+"3": "Sống chớ! Cầm thử coi em!",
+"4": "Á! Nó nhảy vô áo em rồi!",
+"5": "Đứng yên nha! Chị bắt ra cho!",
+"6": "Trời ơi chị ơi! Nó chui xuống lưng em rồi!",
+"7": "Bà con ơi! Phụ bắt cá giùm với!",
+"8": "Dạ… thôi chị, em mua luôn con này nha chị!"
+},
+"south/r1_midautumn_s1": {
+"1": "Anh ơi, cầm lồng đèn đi với tụi em nha!",
+"2": "Ủa, mình đi đâu vậy bé?",
+"3": "Dạ, đi vòng vòng xóm, vừa đi vừa hát!",
+"4": "Anh hông biết hát tiếng Việt đâu.",
+"5": "Dạ dễ lắm! Anh cứ hát theo tụi em.",
+"6": "Ủa, sao tụi em cười anh vậy?",
+"7": "Anh hát lớn nhất xóm luôn đó! Má em ra kìa.",
+"8": "Má em đưa bánh trung thu… biểu anh hát nhỏ lại."
+},
+"south/r1_moto_s1": {
+"1": "Con đặt xe hả? Đội nón vô nè.",
+"2": "Dạ, cảm ơn chú. Mà nón này hơi nhỏ quá chú ơi.",
+"3": "Đội đỡ đi! Mà app hông hiện điểm đến, đi đâu con?",
+"4": "Dạ, chợ… chợ Bến Tre nha chú.",
+"5": "Bến Tre hả? Xa lắm, năm trăm ngàn nha con!",
+"6": "Dạ… dạ được. Ủa, sao mình lên cầu vậy chú?",
+"7": "Đi Bến Tre thì phải qua cầu mà!",
+"8": "Dạ lộn rồi chú ơi! Chợ Bến Thành, quay lại giùm con!"
+},
+"south/r1_moto_s2": {
+"1": "Anh ơi, mua sim du lịch hông anh?",
+"2": "Dạ, cho anh một cái sim nha.",
+"3": "Anh lấy gói một tháng nha anh?",
+"4": "Dạ, lấy gói đó nha em.",
+"5": "Thêm cục sạc với gậy chụp hình nha anh?",
+"6": "Dạ… dạ được. Ủa, sao nhiều đồ vậy em?",
+"7": "Anh dạ hoài luôn á! Hết một triệu nha anh.",
+"8": "Một triệu?! Thôi em ơi, anh lấy cái sim thôi!"
+},
+"south/r1_moto_s3": {
+"1": "Anh qua Việt Nam làm gì vậy?",
+"2": "Dạ, em đi du lịch.",
+"3": "Anh ở lại bao lâu?",
+"4": "Dạ, một tuần. Ủa lộn, một tháng!",
+"5": "Một tuần hay một tháng? Anh nói rõ lại coi.",
+"6": "Dạ… tự nhiên em muốn ở lâu hơn.",
+"7": "Chưa qua nhập cảnh mà đã mê Việt Nam rồi hả?",
+"8": "Dạ! Cho em ở một tháng được hông?"
+},
+"south/r1_moto_s4": {
+"1": "Dạ chú ơi, xe này đi chợ Bến Thành hông chú?",
+"2": "Đi chớ con! Lên nha, bảy ngàn thôi.",
+"3": "Dạ… con chỉ có tờ năm trăm thôi à.",
+"4": "Trời ơi, năm trăm? Chú đâu có tiền thối đâu!",
+"5": "Vậy… con phải xuống xe hả chú?",
+"6": "Khoan! Ai có tiền lẻ hông? Trả giùm thằng nhỏ này coi!",
+"7": "Dạ trời… cảm ơn mọi người! Sao tốt với con vậy?",
+"8": "Người Sài Gòn tốt bụng mà… tờ đó con cất đi!"
+},
+"south/r1_moto_s5": {
+"1": "Chú ơi, cho con mướn xe một ngày nha chú.",
+"2": "Được nha. Con biết chạy xe số hông?",
+"3": "Dạ biết! Ở bên Hàn con chạy xe đạp hoài à.",
+"4": "Xe đạp?! Thiệt hả? Xe đạp đâu có máy đâu con!",
+"5": "Dạ hông sao đâu, cho con chạy thử một vòng nha chú?",
+"6": "Trời ơi! Thắng lại! Sắp tông vô tiệm bánh mì rồi kìa!",
+"7": "Dạ… con tông vô tiệm rồi, bánh mì bay tứ tung luôn!",
+"8": "Thôi, để chú chạy, con ngồi sau ôm bánh mì đi!"
+},
+"south/r1_moto_s6": {
+"1": "Bà ơi, xe đông dữ vậy! Sao con qua đường đây bà?",
+"2": "Đừng có chạy nha con. Đi từ từ thôi.",
+"3": "Dạ… xe đâu chịu dừng gì hết bà!",
+"4": "Nắm tay bà nè con. Qua đi.",
+"5": "Ủa, sao xe né hết vậy bà?",
+"6": "Tại tụi nó sợ bà hết mà! Bà la lớn lắm nha.",
+"7": "Dạ, mai con qua đường với bà nữa nha bà.",
+"8": "Được, năm chục ngàn một lần nha con."
+},
+"south/r1_moto_s7": {
+"1": "Dạ chị ơi, tới sân bay mất bao lâu vậy chị?",
+"2": "Hai chục phút thôi. Mấy giờ em bay vậy?",
+"3": "Dạ ba giờ! Giờ hai giờ rưỡi rồi chị ơi!",
+"4": "Trời ơi! Vịn chặt nha, chị chạy lẹ đây!",
+"5": "Chị ơi! Sao chị leo lề vậy chị?",
+"6": "Kẹt xe mà! Ngồi yên nha, đừng la!",
+"7": "May quá! Tới kịp rồi, cảm ơn chị nhiều!",
+"8": "Ủa, đưa vé chị coi nè… bay ngày mai mà em!"
+},
+"south/r1_moto_s8": {
+"1": "Anh lên xe đi, em chở nha.",
+"2": "Em chở anh hả? Anh nặng lắm đó em.",
+"3": "Em chở bao gạo hoài mà. Ôm eo em đi anh.",
+"4": "Ôm chỗ nào vậy em? Anh hông biết.",
+"5": "Trời ơi, eo nè! Ôm chặt nha, té bây giờ!",
+"6": "Ừ ôm rồi đó. Tim anh đập quá trời.",
+"7": "Ủa, nón bảo hiểm chật hả anh?",
+"8": "Hông, tại em đó. Chạy chậm chút nha."
+},
+"south/r1_moto_s9": {
+"1": "Dừng lại coi con! Nón bảo hiểm đâu vậy?",
+"2": "Dạ, con đội trên đầu nè chú.",
+"3": "Trời ơi! Con lấy cái nồi đội lên đầu hả?",
+"4": "Dạ, bà chủ nhà đưa con đội đỡ đó chú!",
+"5": "Trời đất! Nồi nấu canh hả con?",
+"6": "Dạ, bà nói đội vô cho an toàn.",
+"7": "Thôi, về nhà đổi nón đi con.",
+"8": "Dạ… để con đem nồi về, bà còn nấu canh."
+},
+"south/r1_office_s1": {
+"1": "Dạ chị ơi, quán cà phê sân thượng ở đâu vậy chị?",
+"2": "Lầu mười hai nha, anh đi thang máy đằng đó.",
+"3": "Dạ, cảm ơn chị. Lầu mười hai…",
+"4": "Ủa, anh vô phòng họp công ty tui chi vậy?",
+"5": "Dạ? Em tưởng chị nói lầu mười hai…",
+"6": "Chết, tui nói lộn! Lầu hai mốt!",
+"7": "Mà sếp chị mời em ngồi họp luôn rồi…",
+"8": "Thôi, để tui dẫn anh lên. Cà phê tui bao nha!"
+},
+"south/r1_office_s2": {
+"1": "Em ơi, ly trà sữa này của em hả?",
+"2": "Dạ hông, em gọi cà phê đen mà chị.",
+"3": "Vậy chắc của chị rồi. Ủa, có chữ trên ly nè.",
+"4": "Chữ gì vậy chị? Em nhìn hông rõ.",
+"5": "\"Anh đẹp trai bàn số năm.\"",
+"6": "Bàn số năm là bàn tụi mình mà! Thiệt hả chị?",
+"7": "Nhân viên thích em đó! Chị cũng thấy em dễ thương nha.",
+"8": "Trời ơi, chị đọc nhỏ nhỏ thôi! Em ngại ghê."
+},
+"south/r1_office_s3": {
+"1": "Dạ chào chị! Em là {name}, mới vô làm.",
+"2": "Chào em. Em đi theo chị nha.",
+"3": "Dạ. Ủa, bạn kia là ai vậy chị?",
+"4": "Em qua đó chào đi nha.",
+"5": "Chào bạn! Mới vô làm hả? Tui chỉ cho nha!",
+"6": "Trời đất ơi! Đó là sếp đó em!",
+"7": "Dạ… giờ em nói sao đây chị?",
+"8": "Sếp cười rồi. Sếp nói mai em làm thư ký."
+},
+"south/r1_office_s4": {
+"1": "Dạ chị ơi, mai em xin nghỉ việc nha.",
+"2": "Hả? Em mới vô có một tuần mà!",
+"3": "Dạ em tính đi Đà Lạt hai ngày thôi.",
+"4": "Trời ơi! Nghỉ việc là bỏ luôn đó em!",
+"5": "Chết! Em nói với sếp rồi chị ơi!",
+"6": "Rồi sếp nói sao?",
+"7": "Dạ sếp buồn, mua bánh chia tay em luôn.",
+"8": "Đi nói lại lẹ đi! Nghỉ phép nha em!"
+},
+"south/r1_office_s5": {
+"1": "Em có kinh nghiệm gì chưa?",
+"2": "Dạ em nấu mì gói ngon lắm chị.",
+"3": "Ủa, công ty chị làm phần mềm mà em.",
+"4": "Dạ em ngồi lâu cũng hông mỏi luôn.",
+"5": "Vậy em làm được mấy tiếng?",
+"6": "Dạ tám tiếng, nếu có cà phê sữa đá.",
+"7": "Được! Em là người đầu tiên nói thiệt.",
+"8": "Dạ… vậy em được nhận hả chị?"
+},
+"south/r1_office_s6": {
+"1": "Tối nay công ty đi nhậu, em đi hông?",
+"2": "Dạ đi chứ chị, mà đô em yếu lắm.",
+"3": "Sếp uống nhiều lắm đó, ráng nha em.",
+"4": "Ủa, sếp uống thì em phải uống theo hả?",
+"5": "Ừ, cụng ly là phải trăm phần trăm nha em.",
+"6": "Trời ơi chị ơi, em chưa ăn gì hết!",
+"7": "Ủa, sếp gục mất tiêu rồi! Em còn tỉnh hả?",
+"8": "Dạ… em uống nước lọc nãy giờ mà chị."
+},
+"south/r1_office_s7": {
+"1": "Em ơi bật mic lên nha, sếp hỏi kìa.",
+"2": "Dạ em bật rồi chị, nghe rõ hông?",
+"3": "Nghe rồi. Mà sao có tiếng gà vậy?",
+"4": "Dạ bà chủ nhà nuôi gà sau nhà em.",
+"5": "Ủa, ai đang đi sau lưng em kìa?",
+"6": "Dạ? Trời ơi, bà mặc đồ ngủ luôn!",
+"7": "Bà vẫy tay chào cả công ty, em đừng lo nha.",
+"8": "Dạ… bà mời cả công ty ăn cơm, còn làm gà nữa!"
+},
+"south/r1_office_s8": {
+"1": "Anh ơi, tắt mic đi nha anh!",
+"2": "Ủa sao vậy em? Anh đang ăn cơm nè.",
+"3": "Cả công ty nghe anh nhai rõ luôn đó.",
+"4": "Trời ơi! Vậy nãy giờ mọi người nghe hết hả em?",
+"5": "Anh nói sếp nói dài như phim bộ đó.",
+"6": "Chết anh rồi! Sếp có nghe hông vậy?",
+"7": "Sếp cười rồi nha. Sếp kêu họp thêm một tiếng nữa.",
+"8": "Anh xin lỗi nha, anh tắt mic liền."
+},
+"south/r1_pagoda_s1": {
+"1": "Dạ bà ơi, quẻ này nghĩa là sao vậy bà?",
+"2": "Để bà coi nè. Năm nay con có duyên đó.",
+"3": "Dạ, duyên là gì vậy bà?",
+"4": "Là sắp gặp người thương đó.",
+"5": "Dạ người đó ở đâu vậy bà?",
+"6": "Quẻ nói người đó ở gần lắm nha.",
+"7": "Ủa gần? Ở đây chỉ có hai bà cháu mình thôi mà.",
+"8": "Cháu gái bà đang đậu xe ngoài cổng kìa."
+},
+"south/r1_palm_s1": {
+"1": "Đưa tay đây bà coi cho nha con.",
+"2": "Dạ bà thấy gì hông bà?",
+"3": "Con sắp gặp một người tốt lắm nè.",
+"4": "Thiệt hả bà? Ở đâu vậy bà?",
+"5": "Kế bên nè! Cháu bà đang bán nước đó!",
+"6": "Dạ? Bà coi chỉ tay hay làm mai vậy bà?",
+"7": "Hai cái luôn! Con ơi, ra đây gặp anh nè!",
+"8": "Dạ khoan bà… con chưa trả tiền mà!"
+},
+"south/r1_park_s1": {
+"1": "Em ơi, chụp hình giùm anh được hông?",
+"2": "Dạ được nè. Anh đứng ra bờ hồ nha.",
+"3": "Chụp giùm anh vài tấm nha em.",
+"4": "Một, hai, ba… cười lên nha!",
+"5": "Cảm ơn em nha! Ủa… sao toàn hình em không vậy?",
+"6": "Tại em đẹp hơn cái hồ mà. Hì hì!",
+"7": "Vậy… mình chụp chung một tấm nha?",
+"8": "Dạ, lần này anh đứng gần em hơn nha."
+},
+"south/r1_park_s2": {
+"1": "Con ơi, tập thể dục với mấy bà hông?",
+"2": "Dạ, con chưa biết tập sao nữa bà.",
+"3": "Dễ lắm! Làm giống bà nè.",
+"4": "Dạ… một, hai, ba, bốn… như vầy hả bà?",
+"5": "Giỏi quá! Mấy bà ơi, làm theo thằng nhỏ nè!",
+"6": "Dạ, sao mấy bà làm theo con hết vậy bà?",
+"7": "Tại con là thầy mới của mấy bà rồi mà!",
+"8": "Dạ trời ơi… vậy mai con tới sớm hơn."
+},
+"south/r1_park_s3": {
+"1": "Ui, xin lỗi anh nha, bé nhà em chạy lung tung.",
+"2": "Hông sao đâu em. Nó dễ thương ghê.",
+"3": "Nó tên Bông nè. Nó thích anh thiệt rồi đó.",
+"4": "Vậy cho anh chụp hình với Bông nha?",
+"5": "Dạ! Một, hai, ba… ủa, Bông đâu rồi?",
+"6": "Trời! Nó dẫn cả bầy chó tới chụp chung luôn!",
+"7": "Tấm này toàn chó hông à, người có mình anh thôi!",
+"8": "Hình để đời của anh đó. Em gửi cho anh nha?"
+},
+"south/r1_park_s4": {
+"1": "Ủa, em lại ra đây giờ này nữa hả?",
+"2": "Dạ, em dắt Bông đi dạo thôi mà.",
+"3": "Hôm qua em cũng ra giờ này luôn đó.",
+"4": "Tại Bông thích giờ này đó anh.",
+"5": "Mà Bông đang ngủ say kìa em.",
+"6": "Dạ… chắc nó hơi mệt thôi anh.",
+"7": "Hay là em ra đây để gặp anh?",
+"8": "Nói nhỏ thôi! Bông nó biết đó!"
+},
+"south/r1_park_s5": {
+"1": "Anh chậm dữ vậy! Mới một vòng nè.",
+"2": "Em nhanh ghê. Anh thở hông nổi.",
+"3": "Hồi đó em chạy thi cho trường đó.",
+"4": "Hèn chi. Đợi anh với nha!",
+"5": "Hông đợi! Bắt được em thì em bao cà phê.",
+"6": "Thiệt hả? Vậy anh chạy nè!",
+"7": "Ủa, sao giờ anh nhanh dữ vậy?",
+"8": "Tại cà phê… với có em nữa."
+},
+"south/r1_parking_s1": {
+"1": "Vé xe đâu con? Đưa chú coi nha.",
+"2": "Dạ… con làm mất vé rồi chú.",
+"3": "Mất vé hả? Xe con xe gì, màu gì vậy?",
+"4": "Dạ xe màu đen, xe thuê mà chú.",
+"5": "Ở đây năm trăm chiếc xe đen đó con!",
+"6": "Dạ để con bấm chìa khóa thử nha.",
+"7": "Ủa, sao nguyên bãi kêu tít tít vậy?",
+"8": "Dạ chắc xe thuê xài chung chìa hết chú ơi."
+},
+"south/r1_pharmacy_s1": {
+"1": "Em ơi, có thuốc đau bụng hông? Anh đau quá.",
+"2": "Dạ có anh. Anh đau từ lúc nào vậy?",
+"3": "Từ trưa nè. Bụng anh căng ghê luôn.",
+"4": "Dạ, trưa nay anh ăn món gì vậy anh?",
+"5": "Anh ăn có ba tô bún thôi.",
+"6": "Dạ, ba tô thiệt hả anh? Rồi còn gì nữa hông?",
+"7": "Ăn thêm chè với hai ổ bánh mì nữa.",
+"8": "Dạ, cái này hông phải bệnh đâu, anh no quá thôi."
+},
+"south/r1_photo_s1": {
+"1": "Ê ông, đứng yên cái nè, tui chụp cho!",
+"2": "Chụp đẹp nha bà. Tui gửi về cho nhà coi.",
+"3": "Một hai ba! Xong rồi nè, coi đi.",
+"4": "Ủa, sao toàn mặt bà không vậy?",
+"5": "Trời, tui lỡ bật cam trước rồi.",
+"6": "Ba mươi tấm mà tui biến đâu hết vậy bà?",
+"7": "Đây nè, chỉ có tai ông ló ra góc thôi.",
+"8": "Cảm ơn bà nha. Tui gửi tai về cho má cười."
+},
+"south/r1_postoffice_s1": {
+"1": "Dạ cô ơi, con muốn gửi tấm bưu thiếp này.",
+"2": "Gửi đi đâu vậy con?",
+"3": "Dạ về Hàn Quốc đó cô.",
+"4": "Ủa, tên người nhận giống tên con nè.",
+"5": "Dạ, con gửi cho con đó cô.",
+"6": "Gửi cho mình làm chi vậy con?",
+"7": "Dạ để sau này coi lại cho nhớ Sài Gòn đó cô.",
+"8": "Vậy cô dán thêm cho con con tem đẹp nha."
+},
+"south/r1_rain_s1": {
+"1": "Chú ơi, áo mưa bao nhiêu vậy chú?",
+"2": "Hai chục ngàn thôi con. Rẻ lắm nha.",
+"3": "Dạ, cho con một cái nha chú.",
+"4": "Nè con. Mặc vô liền đi.",
+"5": "Ủa, sao cái này hông có tay áo vậy?",
+"6": "Tại nó là khăn bàn mà con!",
+"7": "Dạ? Vậy sao chú bán cho con?",
+"8": "Con đâu có hỏi. Mà che mưa được nha!"
+},
+"south/r1_rain_s2": {
+"1": "Dạ anh ơi, anh đặt xe về quận Nhất hả?",
+"2": "Đúng rồi. Xin lỗi, mà em là ai vậy?",
+"3": "Em cũng về quận Nhất. Cho em đi ké nha!",
+"4": "Được nha em, xe tới chưa vậy?",
+"5": "Tới rồi nè! Chú tài xế hỏi em là ai.",
+"6": "Ủa, rồi em nói sao?",
+"7": "Em hoảng quá, nói đại là bạn gái anh.",
+"8": "Trời! Giờ chú tưởng thiệt rồi đó em."
+},
+"south/r1_river_s1": {
+"1": "Mai anh đi rồi nè, em dạy anh từ cuối nha.",
+"2": "Ủa từ gì vậy em? Khó hông?",
+"3": "Dễ ợt. \"Ở lại\" là hông đi nữa đó.",
+"4": "\"Ở lại\". Anh đọc đúng hông em?",
+"5": "Đúng rồi đó. Giờ đặt câu đi anh.",
+"6": "\"Anh ở lại…\" Rồi sao nữa em?",
+"7": "\"Anh ở lại với em.\" Hết bài rồi nha.",
+"8": "Bài tập này… anh làm thiệt được hông?"
+},
+"south/r1_rooftop_s1": {
+"1": "Tối nay đi ăn ốc với tui hông ông?",
+"2": "Ốc là cái gì vậy? Ăn được hông ông?",
+"3": "Ngon thiệt luôn! Ăn ốc uống bia là nhất nha.",
+"4": "Ừ đi, mà tui uống ít thôi nha.",
+"5": "Một hai ba, dô!",
+"6": "Dô! Ủa sao ông cạn ly luôn vậy?",
+"7": "Tới lượt ông đó, trăm phần trăm nha!",
+"8": "Vậy từ giờ tui chỉ \"cụng ly\" thôi nha!"
+},
+"south/r1_rooftop_s2": {
+"1": "Cô ơi, áo này bao nhiêu vậy cô?",
+"2": "Trăm rưỡi nha con. Đẹp lắm đó!",
+"3": "Dạ, mắc quá cô ơi. Một trăm được hông?",
+"4": "Một trăm thì cô cho thêm cái nón nha.",
+"5": "Dạ… mà con đâu có cần nón đâu cô.",
+"6": "Vậy thêm cái quần với đôi dép luôn!",
+"7": "Ủa cô, bớt tiền mà được thêm đồ hả?",
+"8": "Tại cô mến con. Mai dẫn bạn tới mua nha!"
+},
+"south/r1_rooftop_s3": {
+"1": "Tối nay đi hát karaoke với tui hông ông?",
+"2": "Được, mà tui hát dở lắm đó nha.",
+"3": "Không sao, tụi mình ai cũng hát dở hết.",
+"4": "Vậy tui hát bài tiếng Hàn nha.",
+"5": "Trời ơi! Sao tụi phòng bên kéo hết qua đây vậy?",
+"6": "Ủa, mấy người đó muốn chụp hình với tui hả?",
+"7": "Người ta tưởng ông là ca sĩ Hàn đó! Giọng hay ghê…",
+"8": "Vậy tui ký tên luôn nha, rồi hát tiếp!"
+},
+"south/r1_rooftop_s4": {
+"1": "Tối nay đi phố đi bộ với tui hông ông?",
+"2": "Đi luôn! Nghe nói chỗ đó vui ghê.",
+"3": "Coi kìa, có người nhảy hip hop đó!",
+"4": "Hay thiệt! Ủa, sao họ chỉ vô tui vậy trời?",
+"5": "Họ mời ông lên nhảy chung đó!",
+"6": "Tui hả? Tui chỉ biết tập thể dục buổi sáng!",
+"7": "Trời ơi! Cả phố nhảy theo ông kìa! Vui ghê!",
+"8": "Vậy mai tui mở lớp thể dục ở đây luôn!"
+},
+"south/r1_rooftop_s5": {
+"1": "Anh ơi nhìn kìa, pháo bông sắp bắn rồi đó!",
+"2": "Đẹp ghê! Em ước lẹ đi nha.",
+"3": "Em ước xong rồi. Anh đoán thử coi.",
+"4": "Chắc em ước trúng số hả?",
+"5": "Dạ hông đâu. Em ước người kế bên em thương em.",
+"6": "Ủa, vậy chú kia hả? Để anh chào chú nha!",
+"7": "Trời ơi! Bên này nè, là anh đó!",
+"8": "À… vậy anh đứng sát em hơn nha."
+},
+"south/r1_school_s1": {
+"1": "Bạn ơi, bạn là người Hàn hả?",
+"2": "Đúng rồi. Mà sao bạn biết hay vậy?",
+"3": "Tại bạn đọc lớn tiếng quá trời nè.",
+"4": "Trời, mắc cỡ quá… mình đang học.",
+"5": "Mình chỉ bạn tiếng Việt, bạn chỉ mình tiếng Hàn nha?",
+"6": "Thiệt hả? Vậy… học câu nào trước đây?",
+"7": "Chỉ mình câu \"Em thích anh\" trước đi.",
+"8": "Hả?… câu đó… khó dạy lắm đó!"
+},
+"south/r1_school_s2": {
+"1": "Hôm nay ông vô lớp tiếng Việt với tui nha?",
+"2": "Được thiệt hả? Tui ngồi im đằng sau nha.",
+"3": "Ừa. Đừng có nói gì hết nha, thầy khó lắm.",
+"4": "Ủa… sao thầy nhìn tui vậy?",
+"5": "Thầy hỏi ông có phải sinh viên mới hông kìa.",
+"6": "Dạ… dạ phải! Ủa lộn, dạ hông phải!",
+"7": "Trời! Thầy kêu ông lên bảng, cả lớp cười kìa!",
+"8": "Vậy… tui dạy cả lớp tiếng Hàn luôn nha!"
+},
+"south/r1_school_s3": {
+"1": "\"Chúng mình\" với \"tụi mình\" khác nhau sao?",
+"2": "Giống nhau đó. Người Bắc hay nói \"chúng mình\".",
+"3": "Còn người Sài Gòn thì sao?",
+"4": "Trong này nói \"tụi mình\", nghe thân hơn nhiều.",
+"5": "Vậy mình nói thử nha: \"Tụi mình đi ăn đi!\"",
+"6": "Ủa… bạn rủ mình đi ăn thiệt hả? Đi liền!",
+"7": "Ủa, mình chỉ tập nói thôi mà!",
+"8": "Trễ rồi. Mình chốt rồi đó!"
+},
+"south/r1_school_s4": {
+"1": "Bài tập của em đâu rồi?",
+"2": "Dạ cô ơi, chó ăn mất tiêu bài của em rồi.",
+"3": "Em đâu có nuôi chó đâu?",
+"4": "Dạ chó của chủ nhà em đó cô.",
+"5": "Bài tập nộp qua điện thoại mà em!",
+"6": "Dạ… nó ăn luôn điện thoại của em rồi.",
+"7": "Vậy em đang cầm cái gì đó?",
+"8": "Dạ cái này… là của con chó cô ơi."
+},
+"south/r1_school_s5": {
+"1": "Ông ơi, câu ba ghi \"sẽ\" hay \"và\" vậy?",
+"2": "Suỵt! Cô đang đứng sau lưng ông kìa.",
+"3": "Ủa, sau lưng hả? Tui hông thấy gì hết.",
+"4": "Quay từ từ thôi nha, đừng để cô thấy.",
+"5": "Dạ em xin lỗi cô. Em hông dám nữa.",
+"6": "Cô kêu ông ghi \"sẽ\" rồi nộp bài đi.",
+"7": "Ủa thiệt hả? Cô chỉ bài cho tui luôn hả?",
+"8": "Hông! Cô kêu tuần sau ông thi lại nha."
+},
+"south/r1_sim_s1": {
+"1": "Em ơi bán cho anh một cái sim nha.",
+"2": "Dạ anh chọn số đi anh. Số này đẹp nè.",
+"3": "Đẹp là sao em? Bao nhiêu vậy?",
+"4": "Dạ năm triệu thôi anh. Toàn số tám.",
+"5": "Trời ơi mắc ghê! Anh chỉ cần gọi được thôi mà.",
+"6": "Dạ số này hên lắm đó anh.",
+"7": "Vậy số rẻ nhất là số nào em?",
+"8": "Dạ số này nè anh, mà chủ nợ gọi kiếm hoài."
+},
+"south/r1_spa_s1": {
+"1": "Dạ anh nằm xuống đi. Anh muốn làm mạnh hay nhẹ?",
+"2": "Mạnh chút xíu cũng được em.",
+"3": "Dạ em làm mạnh nha. Anh thả lỏng đi.",
+"4": "Á! Mạnh… mạnh quá em ơi!",
+"5": "Dạ? Mạnh nữa hả anh? Được luôn!",
+"6": "Hông! Nhẹ thôi em ơi! Vai anh đau quá!",
+"7": "Cô ơi qua phụ con! Khách này chịu đau giỏi ghê!",
+"8": "Trời đất ơi… hai người luôn hả em?"
+},
+"south/r1_store_s1": {
+"1": "Dạ anh lấy túi hông anh? Em bỏ đồ vô luôn nha.",
+"2": "Cho anh một cái túi thôi nha em.",
+"3": "Thêm món này luôn hông anh? Đang mua một tặng một nè.",
+"4": "À vậy lấy luôn giùm anh nha.",
+"5": "Dạ vậy làm thẻ tích điểm luôn nha anh?",
+"6": "Ủa thiệt hả? Anh đi mua nước thôi mà em!",
+"7": "Dạ nước hết trơn rồi anh ơi. Lấy nước ngọt nha?",
+"8": "Trời, vậy nãy giờ anh mua cái gì vậy?"
+},
+"south/r1_tailor_s1": {
+"1": "Dạ cô ơi, con muốn may một bộ áo dài.",
+"2": "Đứng yên cô đo nha con. Bụng con bao nhiêu vậy?",
+"3": "Dạ con hông biết luôn, chắc cũng vừa vừa.",
+"4": "Trời ơi! Để cô lấy thêm cây thước khác.",
+"5": "Ủa sao cô kêu thêm người vậy cô?",
+"6": "Tại vải hông đủ, cô kêu người ta giao thêm luôn.",
+"7": "Dạ… mai con lấy được hông cô?",
+"8": "Được! Mà con nhịn ăn tới mai nha."
+},
+"south/r1_tailor_s2": {
+"1": "Dạ anh đứng thẳng lên giùm em, em đo vai nha.",
+"2": "Lâu quá ha em, đo xong chưa?",
+"3": "Tại anh cứ nhúc nhích hoài à.",
+"4": "Tại tim anh đập nhanh ghê.",
+"5": "Cái đó em đâu có đo được.",
+"6": "Vậy may rộng chỗ tim chút nha.",
+"7": "Rộng chi vậy anh?",
+"8": "Để dành chỗ trong tim cho em đó."
+},
+"south/r1_taxi_s1": {
+"1": "Con đi đâu? Chú chở cho nha.",
+"2": "Dạ chú cho con tới chợ Bình Tây.",
+"3": "Rồi. Mà đường này chú hông rành lắm.",
+"4": "Dạ để con mở bản đồ cho chú coi nha.",
+"5": "Giỏi thiệt! Quẹo trái hay quẹo phải vậy con?",
+"6": "Dạ quẹo phải chú ơi, rồi chú đi thẳng nha.",
+"7": "Tới rồi! Con chỉ đường giỏi ghê, khỏi trả tiền.",
+"8": "Dạ thiệt hả chú? Chắc mai mốt con chạy taxi luôn quá!"
+},
+"south/r1_tet_s1": {
+"1": "Dạ con chúc cô năm mới vui khỏe nha.",
+"2": "Cảm ơn con! Mứt đây nè, ăn đi con.",
+"3": "Dạ, con lì xì cho bé nha cô.",
+"4": "Trời, con chu đáo quá! Bé cảm ơn chú đi.",
+"5": "Ủa cô, sao mấy bé kia chạy tới vậy?",
+"6": "Tại cả xóm biết có chú người Hàn lì xì!",
+"7": "Dạ… con còn đúng hai cái thôi cô ơi.",
+"8": "Ngoài cửa còn hai chục đứa xếp hàng đó!"
+},
+"south/r1_tet_s2": {
+"1": "Con là người xông đất nhà chú năm nay đó!",
+"2": "Dạ, con tới sớm quá hả chú?",
+"3": "Hông! Xông đất quan trọng lắm đó nha.",
+"4": "Dạ sao mà quan trọng vậy chú?",
+"5": "Cả năm nhà chú hên xui là do con đó.",
+"6": "Trời ơi chú ơi, con mới làm bể cái ly!",
+"7": "Trời đất! Đầu năm mà bể ly!",
+"8": "Dạ con xin lỗi chú, con lỡ tay thiệt."
+},
+"south/r1_train_s1": {
+"1": "Dạ chú ơi, ghế này của con mà.",
+"2": "Của con hả? Để chú coi cái giỏ cái đã.",
+"3": "Ủa, sao trong giỏ kêu cục tác vậy chú?",
+"4": "Gà chú đó con. Nó ngồi ghế con.",
+"5": "Hả? Con gà có vé thiệt hông chú?",
+"6": "Có chớ! Vé nó số mười hai nè.",
+"7": "Trời ơi, chú ơi, vé con cũng số mười hai!",
+"8": "Vậy hai đứa ngồi chung đi con."
+},
+"south/r1_tutor_s1": {
+"1": "Hôm nay tụi mình học câu mới nha anh.",
+"2": "Ủa, câu gì vậy cô giáo?",
+"3": "Câu này dễ nè: Em ăn cơm chưa?",
+"4": "Ủa, câu này anh biết rồi mà.",
+"5": "Người Việt hay hỏi người mình thương vậy đó.",
+"6": "Thiệt hả? Vậy… em ăn cơm chưa?",
+"7": "Chưa nè. Anh mời em hông?",
+"8": "Mời chứ. Bài này anh thích ghê."
+},
+"south/r1_visa_s1": {
+"1": "Dạ chị ơi, em muốn gia hạn visa ạ.",
+"2": "Đưa hộ chiếu chị coi. Ủa, hình này em thiệt hả?",
+"3": "Dạ, hồi đó em mập hơn nhiều lắm.",
+"4": "Mập ghê! Như hai người khác nhau luôn.",
+"5": "Dạ tại qua đây em đi bộ nhiều quá.",
+"6": "Thôi, em cười giống trong hình coi nha.",
+"7": "Dạ như vầy được hông chị?",
+"8": "Giống rồi! Cười xấu y chang luôn!"
+},
+"south/r1_wedding_s1": {
+"1": "Dạ chúc mừng đám cưới! Con là {name}, bạn chú rể.",
+"2": "Vui quá! Ngồi đây ăn với chú đi con.",
+"3": "Dạ, Minh đâu rồi chú ơi?",
+"4": "Minh nào? Chú rể tên Tuấn mà con.",
+"5": "Ủa, đây hông phải đám cưới bạn con hả chú?",
+"6": "Thôi kệ! Vô đây là người nhà rồi!",
+"7": "Dạ… con đi bao thư rồi chú ơi.",
+"8": "Vậy uống đi cho đỡ tiếc! Một hai ba dô!"
+}
+}

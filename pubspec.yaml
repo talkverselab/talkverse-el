@@ -90,6 +90,7 @@ flutter:
     - assets/data/sentences/
     - assets/data/words/
     - assets/data/freq/
+    - assets/data/script_rev.json
     - assets/data/dialogues/
     - assets/data/dialogues/south/
     - assets/data/dialogues/south/R1/friends/
