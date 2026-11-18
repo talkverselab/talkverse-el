@@ -187,7 +187,7 @@
    "tl": "Ủa, anh bỏ hết vô luôn rồi hả? Nhiều quá trời!",
    "rd": "우어, 안 보 헷 보 루온 로이 하? 니에우 꽈 쩌이!",
    "ko": "어머, 다 넣으셨어요? 엄청 많아요!",
-   "note": "카오스: 바구니째 다 넣음. quá trời = 엄청(남부)",
+   "note": "quá trời = 엄청(남부)",
    "tags": [],
    "twist": true,
    "lemmas": [
@@ -212,7 +212,7 @@
    "tl": "Ngon mà! Mai cho anh thêm một rổ nữa nha!",
    "rd": "응온 마! 마이 쪼 안 템 못 로 느어 냐!",
    "ko": "맛있잖아요! 내일은 한 바구니 더 주세요!",
-   "note": "rổ = 바구니 — 카오스 한 방",
+   "note": "rổ = 바구니",
    "tags": [],
    "twist": false,
    "lemmas": [

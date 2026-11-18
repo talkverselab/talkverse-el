@@ -56,7 +56,7 @@
    "tl": "Viết liền \"bathuongchau\", không dấu cháu nhé.",
    "rd": "비엣 리엔 \"바트엉짜우\", 콩 저우 짜우 녜.",
    "ko": "‘바트엉짜우’ 붙여 써, 성조는 빼고.",
-   "note": "viết liền = 붙여 쓰다 · dấu = 성조 부호 — 심쿵(다정한 비밀번호)",
+   "note": "viết liền = 붙여 쓰다 · dấu = 성조 부호",
    "tags": [
     "expr:nhé"
    ],
@@ -241,7 +241,7 @@
    "tl": "Thôi chết! Bà lại đi mách cả xóm rồi!",
    "rd": "토이 쩻! 바 라이 디 마익 까 쏨 조이!",
    "ko": "아차! 내가 동네방네 다 일러 줬네!",
-   "note": "thôi chết = 아차 · mách = 일러 주다 — 외우고 싶은 한 줄",
+   "note": "thôi chết = 아차 · mách = 일러 주다",
    "tags": [
     "expr:rồi",
     "expr:thôi chết"

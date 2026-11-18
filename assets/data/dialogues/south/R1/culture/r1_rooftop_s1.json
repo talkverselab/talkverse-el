@@ -183,7 +183,7 @@
    "tl": "Dô! Ủa sao ông cạn ly luôn vậy?",
    "rd": "요! 우어 싸오 옹 깐 리 루온 버이?",
    "ko": "요! 어 왜 잔을 다 비워?",
-   "note": "반전: dô 는 원샷하자는 뜻",
+   "note": "dô 는 원샷하자는 뜻",
    "tags": [
     "twist:의외 사실",
     "expr:ủa"
@@ -212,7 +212,7 @@
    "tl": "Tới lượt ông đó, trăm phần trăm nha!",
    "rd": "떠이 르엇 옹 도, 짬 펀 짬 냐!",
    "ko": "네 차례야, 원샷이야!",
-   "note": "cạn ly = 잔을 비우다(원샷) · dễ thương = 귀엽다 — 심쿵",
+   "note": "cạn ly = 잔을 비우다(원샷) · dễ thương = 귀엽다",
    "tags": [
     "expr:phải",
     "expr:nè"

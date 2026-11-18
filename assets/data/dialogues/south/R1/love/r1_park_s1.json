@@ -164,7 +164,7 @@
    "tl": "Cảm ơn em nha! Ủa… sao toàn hình em không vậy?",
    "rd": "깜 언 엠 냐! 우어… 싸오 또안 힌 엠 콩 버이?",
    "ko": "고마워요! 어… 왜 온통 그쪽 사진뿐이에요?",
-   "note": "반전: 자기 셀카만 찍음. toàn = 전부",
+   "note": "toàn = 전부",
    "tags": [
     "twist:의외 사실",
     "expr:ủa"
@@ -198,7 +198,7 @@
    "tl": "Tại em đẹp hơn cái hồ mà. Hì hì!",
    "rd": "따이 엠 뎁 헌 까이 호 마. 히 히!",
    "ko": "제가 호수보다 예쁘니까요. 헤헤!",
-   "note": "mắc cỡ = 부끄럽다(남부) — 심쿵",
+   "note": "mắc cỡ = 부끄럽다(남부)",
    "tags": [
     "expr:mà"
    ],
@@ -295,7 +295,7 @@
    "tl": "Dạ, lần này anh đứng gần em hơn nha.",
    "rd": "야, 런 나이 안 등 건 엠 헌 냐.",
    "ko": "네, 이번엔… 오빠가 저한테 더 가까이 서요.",
-   "note": "심쿵: 호칭이 bạn/mình → anh/em 으로 바뀌는 순간(가까워지는 전환)",
+   "note": "호칭이 bạn/mình → anh/em 으로 바뀌는 순간(가까워지는 전환)",
    "tags": [
     "expr:lần này",
     "expr:nha"

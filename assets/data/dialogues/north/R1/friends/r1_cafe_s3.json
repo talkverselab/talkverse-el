@@ -35,7 +35,7 @@
    "tl": "Anh ơi, bàn này có ai ngồi chưa ạ?",
    "rd": "안 어이, 반 나이 꼬 아이 응오이 쯔어 아?",
    "ko": "저기요, 이 자리 비었나요?",
-   "note": "có ai ngồi chưa = 누가 앉았나요(자리 확인) — 여성이 먼저 다가감",
+   "note": "có ai ngồi chưa = 누가 앉았나요(자리 확인)",
    "tags": [
     "expr:chưa"
    ],
@@ -195,7 +195,7 @@
    "tl": "Hôm qua em thấy anh khóc chỗ hàng bánh mì đấy.",
    "rd": "홈 꽈 엠 터이 안 콕 쪼 항 반 미 더이.",
    "ko": "어제 반미 수레 앞에서 우시는 거 봤거든요.",
-   "note": "반전(콜백 r1_market_s2): 고추 때문에 울던 장면을 봤음 · chỗ = ~ 있는 곳",
+   "note": "chỗ = ~ 있는 곳",
    "tags": [],
    "twist": true,
    "lemmas": [
@@ -282,7 +282,7 @@
    "tl": "Em biết mà. Cơ mà nhìn anh lúc đấy đáng yêu lắm.",
    "rd": "엠 비엣 마. 꺼 마 년 안 룩 더이 당 이에우 람.",
    "ko": "알아요. 근데 그때 모습 진짜 귀여웠어요.",
-   "note": "cơ mà = 근데(북부 구어) · đáng yêu = 귀엽다 — 심쿵",
+   "note": "cơ mà = 근데(북부 구어) · đáng yêu = 귀엽다",
    "tags": [
     "expr:cơ mà",
     "expr:đáng yêu"
@@ -330,7 +330,7 @@
    "tl": "Thế… mai đi ăn bánh mì với anh nhé?",
    "rd": "테… 마이 디 안 반 미 버이 안 녜?",
    "ko": "그럼… 내일 저랑 같이 반미 먹으러 갈래요?",
-   "note": "외우고 싶은 한 줄 — 다음 약속",
+   "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [

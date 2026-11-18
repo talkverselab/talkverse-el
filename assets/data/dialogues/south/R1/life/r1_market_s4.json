@@ -186,7 +186,7 @@
    "tl": "Trời, khách sạn đâu có cho đem sầu riêng vô! Cấm luôn!",
    "rd": "쩌이, 칵 산 더우 꼬 쪼 뎀 써우 리엥 보! 껌 루온!",
    "ko": "헉, 호텔엔 두리안 못 가지고 들어가! 완전 금지야!",
-   "note": "반전: 냄새 때문에 반입 금지 · đem = 가져가다(남부)",
+   "note": "đem = 가져가다(남부)",
    "tags": [],
    "twist": true,
    "lemmas": [
@@ -252,7 +252,7 @@
    "tl": "Ừa! Cô lấy ghế cho con. Ăn từ từ nha!",
    "rd": "으어! 꼬 러이 게 쪼 꼰. 안 뜨 뜨 냐!",
    "ko": "응! 의자 갖다 줄게. 천천히 먹어!",
-   "note": "다정한 끝",
+   "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [

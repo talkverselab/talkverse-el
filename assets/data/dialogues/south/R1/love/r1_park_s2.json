@@ -130,7 +130,7 @@
    "tl": "Giỏi quá! Mấy bà ơi, làm theo thằng nhỏ nè!",
    "rd": "요이 꽈! 머이 바 어이, 람 테오 탕 뇨 네!",
    "ko": "잘한다! 다들, 얘 따라 해요!",
-   "note": "카오스 시작: nó = 얘(친근하게 가리킴)",
+   "note": "nó = 얘(친근하게 가리킴)",
    "tags": [],
    "twist": true,
    "lemmas": [
@@ -249,7 +249,7 @@
    "tl": "Dạ trời ơi… vậy mai con tới sớm hơn.",
    "rd": "야 쩌이 어이… 버이 마이 꼰 떠이 썸 헌.",
    "ko": "아이고… 그럼 내일 더 일찍 올게요.",
-   "note": "sẽ = ~할 것이다 — 다정한 끝",
+   "note": "sẽ = ~할 것이다",
    "tags": [],
    "twist": false,
    "lemmas": [

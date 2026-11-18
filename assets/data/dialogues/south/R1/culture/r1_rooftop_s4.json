@@ -164,7 +164,7 @@
    "tl": "Tui hả? Tui chỉ biết tập thể dục buổi sáng!",
    "rd": "뚜이 하? 뚜이 찌 비엣 떱 테 육 부오이 쌍!",
    "ko": "나? 나 아침 체조밖에 못 하는데!",
-   "note": "콜백: 공원 아침 체조(r1_park_s2)",
+   "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
@@ -202,7 +202,7 @@
    "tl": "Trời ơi! Cả phố nhảy theo ông kìa! Vui ghê!",
    "rd": "쩌이 어이! 까 포 냐이 테오 옹 끼어! 부이 게!",
    "ko": "헐! 거리 사람들이 다 너 따라 춰! 재밌네!",
-   "note": "카오스",
+   "note": "",
    "tags": [],
    "twist": true,
    "lemmas": [

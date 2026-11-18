@@ -144,7 +144,7 @@
    "tl": "Trời ơi! Sao tụi phòng bên kéo hết qua đây vậy?",
    "rd": "쩌이 어이! 싸오 뚜이 퐁 벤 깨오 헷 꽈 더이 버이?",
    "ko": "헐! 왜 옆방 애들이 다 이리로 몰려와?",
-   "note": "카오스: phòng bên cạnh = 옆방",
+   "note": "phòng bên cạnh = 옆방",
    "tags": [],
    "twist": true,
    "lemmas": [
@@ -212,7 +212,7 @@
    "tl": "Người ta tưởng ông là ca sĩ Hàn đó! Giọng hay ghê…",
    "rd": "응어이 따 뜨엉 옹 라 까 씨 한 도! 영 하이 게…",
    "ko": "너를 한국 가수인 줄 알아! 목소리 진짜 좋다…",
-   "note": "tưởng = ~인 줄 알다 · ca sĩ = 가수 · giọng = 목소리 — 심쿵",
+   "note": "tưởng = ~인 줄 알다 · ca sĩ = 가수 · giọng = 목소리",
    "tags": [],
    "twist": false,
    "lemmas": [
@@ -253,7 +253,7 @@
    "tl": "Vậy tui ký tên luôn nha, rồi hát tiếp!",
    "rd": "버이 뚜이 끼 뗀 루온 냐, 로이 핫 띠엡!",
    "ko": "그럼 사인하고, 더 부를게!",
-   "note": "ký tên = 사인하다 — 외우고 싶은 한 줄",
+   "note": "ký tên = 사인하다",
    "tags": [],
    "twist": false,
    "lemmas": [

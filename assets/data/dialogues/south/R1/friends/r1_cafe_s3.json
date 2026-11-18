@@ -38,7 +38,7 @@
    "tl": "Anh ơi, bàn này còn trống hông anh?",
    "rd": "안 어이, 반 나이 꼰 쫑 홍 안?",
    "ko": "저기요, 이 테이블 비었어요?",
-   "note": "còn trống = 아직 비어 있다 — 여성이 먼저 다가감",
+   "note": "còn trống = 아직 비어 있다",
    "tags": [],
    "twist": false,
    "lemmas": [
@@ -213,7 +213,7 @@
    "tl": "Hôm qua em thấy anh khóc ở xe bánh mì.",
    "rd": "홈 꽈 엠 터이 안 콕 어 쎄 반 미.",
    "ko": "어제 반미 수레 앞에서 우시는 거 봤어요.",
-   "note": "반전(콜백 r1_market_s2): 고추 때문에 울던 장면을 봤음",
+   "note": "",
    "tags": [],
    "twist": true,
    "lemmas": [
@@ -298,7 +298,7 @@
    "tl": "Em biết. Nhưng mà anh khóc nhìn dễ thương ghê.",
    "rd": "엠 비엣. 니응 마 안 콕 년 예 트엉 게.",
    "ko": "알아요. 근데 우는 모습 귀여웠어요.",
-   "note": "nhưng mà = 근데 — 심쿵",
+   "note": "nhưng mà = 근데",
    "tags": [],
    "twist": false,
    "lemmas": [
@@ -339,7 +339,7 @@
    "tl": "Vậy… mai mình đi ăn bánh mì chung nha?",
    "rd": "버이… 마이 민 디 안 반 미 쭝 냐?",
    "ko": "그럼… 내일 같이 반미 먹으러 갈래요?",
-   "note": "đi … chung = 같이 가다 — 외우고 싶은 한 줄",
+   "note": "đi … chung = 같이 가다",
    "tags": [],
    "twist": false,
    "lemmas": [

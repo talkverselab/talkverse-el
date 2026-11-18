@@ -167,7 +167,7 @@
    "tl": "Khoan! Ai có tiền lẻ hông? Trả giùm thằng nhỏ này coi!",
    "rd": "코안! 아이 꼬 띠엔 레 홍? 짜 윰 탕 뇨 나이 꼬이!",
    "ko": "잠깐! 잔돈 있는 분? 이 친구 차비 좀 내 줘요!",
-   "note": "카오스 시작: tiền lẻ = 잔돈 · ai = 누구",
+   "note": "tiền lẻ = 잔돈 · ai = 누구",
    "tags": [],
    "twist": true,
    "lemmas": [
@@ -264,7 +264,7 @@
    "tl": "Người Sài Gòn tốt bụng mà… tờ đó con cất đi!",
    "rd": "응어이 싸이 곤 똣 붕 마… 떠 도 꼰 깟 디!",
    "ko": "사이공 사람들 인심 좋거든… 그 돈은 넣어 둬!",
-   "note": "tốt bụng = 마음씨 좋다 — 다정한 끝",
+   "note": "tốt bụng = 마음씨 좋다",
    "tags": [],
    "twist": false,
    "lemmas": [
