@@ -17,6 +17,8 @@ import 'flashcard_screen.dart';
 import 'function_word_screen.dart';
 import 'particle_screen.dart';
 import 'scene_flashcard_screen.dart';
+import 'sense_course_screen.dart';
+import 'word_quiz_screen.dart';
 import 'word_freq_screen.dart';
 import '../core/embed_env.dart';
 
@@ -194,6 +196,9 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
               _tileLg('🔤', AppTheme.blue, '알파벳·발음', '문자와 성조부터',
                   onTap: () => _push(const AlphabetScreen())),
               _sec('문법', 'grammar'),
+              _tileLg('🧠', AppTheme.sky, '언어감각 익히기', '영상 → 대화 통째로 외우기 · 10급',
+                  onTap: () => _push(const SenseCourseScreen())),
+              const SizedBox(height: 12),
               _grid([
                 _tile('✨', AppTheme.purple, '종결사', 'nhé·nha·đó… 말맛',
                     onTap: () => _push(const ParticleScreen())),
@@ -225,6 +230,9 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
               _tileLg('⛰️', AppTheme.orange, '절벽 단어',
                   'R1~R5 · 회화 빈도 2,000위 · 20어 단원',
                   onTap: () => _push(const WordFreqScreen())),
+              const SizedBox(height: 12),
+              _tileLg('📝', AppTheme.purple, '단어 퀴즈', '3단계 · 뜻·성조 4지선다 10문제',
+                  onTap: () => _push(const WordQuizHome())),
               const SizedBox(height: 12),
               _hero(),
             ],

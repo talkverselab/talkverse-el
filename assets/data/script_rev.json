@@ -160,7 +160,8 @@
 "dialogues/south/index.json": "5b87891c42fb",
 "dialogues/vi_flirt_dialogues.json": "562f304fd863",
 "dialogues/vi_r1_dialogues.json": "acbd7b710ced",
-"dialogues/vi_r2_dialogues.json": "025c7a65f8ae"
+"dialogues/vi_r2_dialogues.json": "025c7a65f8ae",
+"grammar/sense_course.json": "00cda69a5143"
 },
-"rev": 1
+"rev": 2
 }

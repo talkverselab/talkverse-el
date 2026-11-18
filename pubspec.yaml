@@ -25,6 +25,7 @@ dependencies:
   # Audio (회화/발음 재생 — vbee.ai 합성 mp3 우선, 없으면 기기 TTS 폴백)
   audioplayers: ^6.1.0
   flutter_tts: ^4.2.0
+  video_player: ^2.14.1
 
   # Storage (학습 진도/설정 로컬 저장)
   shared_preferences: ^2.3.2
@@ -91,6 +92,7 @@ flutter:
     - assets/data/words/
     - assets/data/freq/
     - assets/data/script_rev.json
+    - assets/data/grammar/
     - assets/data/dialogues/
     - assets/data/dialogues/south/
     - assets/data/dialogues/south/R1/friends/

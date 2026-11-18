@@ -125,7 +125,7 @@ def do(eid):
             new = seen
             if len(new) >= len(chunk) and not busy: break
             # 답이 끝났는데 그림이 1분 넘게 0장이면 그림 없이 끝난 것(2026-11-03 여러 번) → 빨리 실패하고 새 대화로 재시도
-            idle = (idle + 1) if (not busy and not new) else 0
+            idle = (idle + 1) if not busy else 0  # 2026-11-18: 1장만 오고 멈추는 경우도 1분 넘으면 끝
             if idle >= 5: break
             time.sleep(15)
         print(ep['id'], part, 'imgs', len(new), flush=True)
