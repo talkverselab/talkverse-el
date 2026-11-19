@@ -21,6 +21,7 @@ hẻm=헴 quẹo=꿰오 chục=쭉 ổ=오 mía=미아 xíu=씨우 xoài=쏘아�
 thẻ=테 thành=타인 viên=비엔 miễn=미엔 phí=피 khỏi=코이 tờ=떠 nuôi=누오이 mèo=메오 giùm=윰 thẳng=탕 làm=람 ơn=언
 tại=따이 chở=쩌 xóm=쏨 ớt=엇 bằng=방 cứu=끄우 hên=헨 tổng=똥 đài=다이 cắp=깝 trả=짜 tài=따이 xế=쎄 tính=띤
 grab=그랩 hò=호 hẹn=헨 nhạc=냑 tàu=따우 tắm=땀 vì=비 vũng=붕 ảnh=아인 chờ=쩌 phạt=팟 khen=켄 áo=아오 trắng=짱 kia=끼아 pin=삔 mình=민 bạn=반 ông=옹 bà=바 chú=쭈 cô=꼬 con=꼰
+balo=바로 chai=짜이 chơi=쩌이 cân=껀 dùng=융 free=프리 giảm=얌 hóa=화 muộn=무온 mày=마이 nướng=느엉 ok=오께 phía=피어 rẽ=래 tìm=띰 đơn=던 đếm=뎀
 '''.split())
 
 P = '"\'“”().,!?…:;—-'
@@ -242,7 +243,10 @@ def main():
     D.update(READ)
     miss = set()
     levels = []
+    gp = R / 'data/review/sense/grok_talk.json'  # Grok 이 새로 쓴 외울 대화(tools/grok_sense_vi.py take) — 있으면 그것을 쓴다
+    grok = json.loads(gp.read_text(encoding='utf-8')) if gp.exists() else {}
     for lid, ltitle, title, what, talk, foot, ref in LEVELS:
+        talk = [tuple(x) for x in grok.get(lid, talk)]
         sents = [{'who': w, 'tl': tl, 'rd': rd_of(tl, D, miss), 'ko': ko} for w, tl, ko in talk]
         mem = {'id': f'{lid}-talk', 'title': title, 'kind': 'memorize', 'video': '', 'note': NOTE.format(what), 'sentences': sents, 'footnotes': foot}
         pts = [{'head': h, 'tip': tip, 'sentences': [{'tl': a, 'rd': rd_of(a, D, miss), 'ko': b} for a, b in ss]} for h, tip, ss in ref]
