@@ -18,53 +18,54 @@
    "lines": [
     {
      "sp": "A",
-     "vi": "Chào em, em nhảy đẹp quá trời!",
-     "ko": "안녕, 너 춤 진짜 잘 추더라!",
-     "read": "짜오 엠, 엠 냐이 데쁘 꽈 쩌이!"
+     "vi": "Em ơi, em xinh quá đó nha!",
+     "ko": "야, 너 거기 진짜 너무 예뻐!",
+     "read": "엠 어이, 엠 씬 꽈 도 냐!"
     },
     {
      "sp": "B",
-     "vi": "Hì, cảm ơn anh nha.",
-     "ko": "히히, 고마워요.",
-     "read": "히, 깜 언 안 냐."
+     "vi": "Ủa, anh nói thiệt hông vậy?",
+     "ko": "어? 진짜로 하는 말이야?",
+     "read": "우어, 안 노이 티엣 홍 버이?"
     },
     {
      "sp": "A",
-     "vi": "Anh ngồi chung được không?",
-     "ko": "같이 앉아도 돼?",
-     "read": "안 응오이 쭝 득 콩?"
+     "vi": "Thiệt mà, em đẹp nhất đây luôn á.",
+     "ko": "진짜야, 여기선 네가 제일 예뻐.",
+     "read": "티엣 마, 엠 뎁 녓 더이 루온 아."
     },
     {
      "sp": "B",
-     "vi": "Dạ được, anh ngồi đi.",
-     "ko": "네 그래요, 앉으세요.",
-     "read": "야 득, 안 응오이 디."
+     "vi": "Anh khen quá vậy, em mắc cỡ nè.",
+     "ko": "너무 칭찬하네, 나 부끄러워.",
+     "read": "안 캔 꽈 버이, 엠 막 꺼 네."
     },
     {
      "sp": "A",
-     "vi": "Em xinh nhất quán này đó.",
-     "ko": "너 이 가게에서 제일 예뻐.",
-     "read": "엠 신 녓 꽌 나이 도."
+     "vi": "Mình ngồi nói chuyện một chút được không?",
+     "ko": "우리 잠깐 얘기해도 될까?",
+     "read": "민 응오이 노이 쭈옌 못 쭛 득 콩?"
     },
     {
      "sp": "B",
-     "vi": "Anh khéo nói ghê á!",
-     "ko": "말 참 잘하시네요!",
-     "read": "안 케오 노이 게 아!"
+     "vi": "Được nha, nhưng em đang chờ người đó.",
+     "ko": "돼, 근데 나 그 사람 기다리고 있었어.",
+     "read": "득 냐, 니응 엠 당 쩌 응어이 도."
     },
     {
      "sp": "A",
-     "vi": "Anh mời em một ly nha?",
-     "ko": "한 잔 살게, 괜찮아?",
-     "read": "안 머이 엠 못 리 냐?"
+     "vi": "Á, người đó là ai vậy?",
+     "ko": "어? 그 사람이 누구야?",
+     "read": "아, 응어이 도 라 아이 버이?"
     },
     {
      "sp": "B",
-     "vi": "Dạ thôi, em uống nước thôi à.",
-     "ko": "아니에요, 전 물만요.",
-     "read": "야 토이, 엠 우옹 느억 토이 아."
+     "vi": "Là anh đó! Em đợi anh lâu quá rồi nha.",
+     "ko": "바로 너야! 나 오래 기다렸어.",
+     "read": "라 안 도! 엠 더이 안 러우 꽈 로이 냐."
     }
-   ]
+   ],
+   "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)"
   },
   {
    "id": 2,
@@ -82,53 +83,54 @@
    "lines": [
     {
      "sp": "A",
-     "vi": "Em ơi, chỗ này ngồi được không?",
-     "ko": "저기, 여기 앉아도 돼요?",
-     "read": "엠 어이, 쪼 나이 응오이 득 콩?"
+     "vi": "Em ơi, cafe này ngon quá hả?",
+     "ko": "야, 이 카페 진짜 맛있어?",
+     "read": "엠 어이, 까페 나이 응온 꽈 하?"
     },
     {
      "sp": "B",
-     "vi": "Dạ được, anh ngồi tự nhiên.",
-     "ko": "네 그럼요, 편히 앉으세요.",
-     "read": "야 득, 안 응오이 뜨 니엔."
+     "vi": "Ủa, anh hỏi em làm gì vậy?",
+     "ko": "어? 나한테 뭘 물어보는 거야?",
+     "read": "우어, 안 호이 엠 람 이 버이?"
     },
     {
      "sp": "A",
-     "vi": "Em hay tới quán này hả?",
-     "ko": "이 카페 자주 와요?",
-     "read": "엠 하이 떠이 꽌 나이 하?"
+     "vi": "Không, anh thấy em xinh quá nè.",
+     "ko": "아니, 너 진짜 너무 예뻐 보여서.",
+     "read": "콩, 안 터이 엠 씬 꽈 네."
     },
     {
      "sp": "B",
-     "vi": "Dạ, em tới đây học bài hoài.",
-     "ko": "네, 여기서 자주 공부해요.",
-     "read": "야, 엠 떠이 더이 헙 바이 호아이."
+     "vi": "Anh khen gì vậy, em mắc cỡ nha.",
+     "ko": "뭐라고 칭찬해, 나 부끄러워.",
+     "read": "안 캔 이 버이, 엠 막 꺼 냐."
     },
     {
      "sp": "A",
-     "vi": "Em học gì vậy, giỏi quá.",
-     "ko": "뭐 공부해요? 대단하다.",
-     "read": "엠 헙 이 버이, 요이 꽈."
+     "vi": "Mình ngồi nói chuyện được không?",
+     "ko": "우리 잠깐 얘기해도 될까?",
+     "read": "민 응오이 노이 쭈옌 득 콩?"
     },
     {
      "sp": "B",
-     "vi": "Em học tiếng Hàn nè.",
-     "ko": "한국어 공부해요.",
-     "read": "엠 헙 띠엥 한 네."
+     "vi": "Được nha, nhưng em đang chờ người đó.",
+     "ko": "돼, 근데 나 그 사람 기다리고 있었어.",
+     "read": "득 냐, 니응 엠 당 쩌 응어이 도."
     },
     {
      "sp": "A",
-     "vi": "Trùng hợp ghê, anh người Hàn nè!",
-     "ko": "우연이네, 나 한국 사람이야!",
-     "read": "쭝 헙 게, 안 응어이 한 네!"
+     "vi": "Á, người đó là ai hả?",
+     "ko": "어? 그 사람이 누구야?",
+     "read": "아, 응어이 도 라 아이 하?"
     },
     {
      "sp": "B",
-     "vi": "Thiệt hả? Vậy anh dạy em nha!",
-     "ko": "진짜요? 그럼 가르쳐줘요!",
-     "read": "티엣 하? 버이 안 야이 엠 냐!"
+     "vi": "Là anh đó! Em đợi anh lâu quá rồi nè.",
+     "ko": "바로 너야! 나 오래 기다렸어.",
+     "read": "라 안 도! 엠 더이 안 러우 꽈 로이 네."
     }
-   ]
+   ],
+   "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)"
   },
   {
    "id": 3,
@@ -146,53 +148,54 @@
    "lines": [
     {
      "sp": "A",
-     "vi": "Chào em, anh thấy hồ sơ em dễ thương nên nhắn nè.",
-     "ko": "안녕, 프로필이 귀여워서 메시지했어.",
-     "read": "짜오 엠, 안 터이 호 서 엠 예 트엉 넨 냔 네."
+     "vi": "Chào em nha, em xinh quá à!",
+     "ko": "안녕, 너 진짜 너무 예뻐!",
+     "read": "짜오 엠 냐, 엠 씬 꽈 아!"
     },
     {
      "sp": "B",
-     "vi": "Dạ chào anh, cảm ơn anh nha.",
-     "ko": "안녕하세요, 고마워요.",
-     "read": "야 짜오 안, 깜 언 안 냐."
+     "vi": "Anh nhắn gì vậy, em chưa đọc hết ha?",
+     "ko": "뭐라고 보냈는데, 나 아직 다 안 봤어?",
+     "read": "안 냑 이 버이, 엠 쯔어 덥 헷 하?"
     },
     {
      "sp": "A",
-     "vi": "Em rảnh hay nhắn tin không?",
-     "ko": "시간 날 때 문자 자주 해?",
-     "read": "엠 라인 하이 냔 띤 콩?"
+     "vi": "Không, anh thấy profile em đẹp mà.",
+     "ko": "아니, 프로필 보니까 예쁘더라고.",
+     "read": "콩, 안 터이 프로파일 엠 뎁 마."
     },
     {
      "sp": "B",
-     "vi": "Dạ em hay rep trễ lắm à.",
-     "ko": "저 답장 늦게 해요.",
-     "read": "야 엠 하이 렙 쩨 람 아."
+     "vi": "Anh khen được không, em mắc cỡ nè.",
+     "ko": "칭찬해도 되는 거야, 나 부끄러워.",
+     "read": "안 캔 득 콩, 엠 막 꺼 네."
     },
     {
      "sp": "A",
-     "vi": "Không sao, anh chờ em được.",
-     "ko": "괜찮아, 기다릴 수 있어.",
-     "read": "콩 사오, 안 쩌 엠 득."
+     "vi": "Mình gặp một bữa được không nha?",
+     "ko": "우리 한 번 만나도 될까?",
+     "read": "민 갑 못 브어 득 콩 냐?"
     },
     {
      "sp": "B",
-     "vi": "Anh dẻo miệng ghê ha.",
-     "ko": "입에 발린 말 잘하시네요.",
-     "read": "안 예오 미엥 게 하."
+     "vi": "Được mà, nhưng em đã có hẹn rồi.",
+     "ko": "돼, 근데 나 이미 약속 있어.",
+     "read": "득 마, 니응 엠 다 꼬 헨 로이."
     },
     {
      "sp": "A",
-     "vi": "Thiệt mà. Mình cà phê cuối tuần nha?",
-     "ko": "진심이야. 주말에 커피할까?",
-     "read": "티엣 마. 민 까 페 꾸오이 뚜언 냐?"
+     "vi": "Á, hẹn với ai vậy ha?",
+     "ko": "어? 누구랑 약속이야?",
+     "read": "아, 헨 버이 아이 버이 하?"
     },
     {
      "sp": "B",
-     "vi": "Để em coi lịch đã nha anh.",
-     "ko": "일정 좀 보고요.",
-     "read": "데 엠 꼬이 릭 다 냐 안."
+     "vi": "Hẹn với anh đó! Em đã đợi lâu quá nha.",
+     "ko": "너랑이야! 나 메시지 오래 기다렸어.",
+     "read": "헨 버이 안 도! 엠 다 더이 러우 꽈 냐."
     }
-   ]
+   ],
+   "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)"
   },
   {
    "id": 4,
@@ -210,53 +213,54 @@
    "lines": [
     {
      "sp": "A",
-     "vi": "Hôm nay em mặc đồ đẹp quá.",
-     "ko": "오늘 옷 진짜 예쁘다.",
-     "read": "홈 나이 엠 막 도 데쁘 꽈."
+     "vi": "Em xinh quá đó nha!",
+     "ko": "너 거기 진짜 너무 예뻐!",
+     "read": "엠 씬 꽈 도 냐!"
     },
     {
      "sp": "B",
-     "vi": "Dạ, em mới mua đó anh.",
-     "ko": "이거 새로 산 거예요.",
-     "read": "야, 엠 머이 무어 도 안."
+     "vi": "Anh khen gì vậy, em xấu lắm mà.",
+     "ko": "뭐라고 칭찬해, 나 별로인데.",
+     "read": "안 캔 이 버이, 엠 써우 람 마."
     },
     {
      "sp": "A",
-     "vi": "Nụ cười em dễ thương lắm.",
-     "ko": "미소가 진짜 귀여워.",
-     "read": "누 끄어이 엠 예 트엉 람."
+     "vi": "Không, em đẹp nhất đây hả?",
+     "ko": "아니야, 여기선 네가 제일 예뻐?",
+     "read": "콩, 엠 뎁 녓 더이 하?"
     },
     {
      "sp": "B",
-     "vi": "Anh nhìn cũng bảnh mà.",
-     "ko": "오빠도 멋진데요.",
-     "read": "안 닌 꿍 바인 마."
+     "vi": "Anh cũng đẹp lắm đó, em thấy.",
+     "ko": "너도 진짜 잘생겼어, 내가 봤어.",
+     "read": "안 꿍 뎁 람 도, 엠 터이."
     },
     {
      "sp": "A",
-     "vi": "Vậy hả? Em làm anh quê rồi nè.",
-     "ko": "그래? 너 때문에 부끄럽잖아.",
-     "read": "버이 하? 엠 람 안 꿰 로이 네."
+     "vi": "Thật hả, anh mắc cỡ quá nha.",
+     "ko": "진짜야? 나 너무 부끄러워.",
+     "read": "텃 하, 안 막 꺼 꽈 냐."
     },
     {
      "sp": "B",
-     "vi": "Hì, đừng có xạo nha.",
-     "ko": "히, 거짓말 마요.",
-     "read": "히, 등 꼬 사오 냐."
+     "vi": "Thôi, mình nói chuyện được không?",
+     "ko": "그만하고, 우리 얘기해도 될까?",
+     "read": "토이, 민 노이 쭈옌 득 콩?"
     },
     {
      "sp": "A",
-     "vi": "Anh nói thiệt lòng đó.",
-     "ko": "진심으로 하는 말이야.",
-     "read": "안 노이 티엣 롱 도."
+     "vi": "Được mà, nhưng em đang nhìn ai đó?",
+     "ko": "돼, 근데 너 누구 보고 있어?",
+     "read": "득 마, 니응 엠 당 년 아이 도?"
     },
     {
      "sp": "B",
-     "vi": "Dạ, em tin anh một chút thôi à.",
-     "ko": "조금만 믿을게요.",
-     "read": "야, 엠 띤 안 못 쭛 토이 아."
+     "vi": "Nhìn anh đó! Em thích anh từ lâu rồi nha.",
+     "ko": "너 보고 있었어! 나 오래전부터 너 좋아했어.",
+     "read": "년 안 도! 엠 틱 안 뜨 러우 로이 냐."
     }
-   ]
+   ],
+   "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)"
   },
   {
    "id": 5,
@@ -274,53 +278,54 @@
    "lines": [
     {
      "sp": "A",
-     "vi": "Cho anh xin số em được không?",
-     "ko": "번호 좀 알려줄 수 있어?",
-     "read": "쩌 안 신 소 엠 득 콩?"
+     "vi": "Em ơi, xin số em được không nha?",
+     "ko": "야, 번호 좀 알려줄 수 있어?",
+     "read": "엠 어이, 씬 쏘 엠 득 콩 냐?"
     },
     {
      "sp": "B",
-     "vi": "Dạ… để em coi đã nha.",
-     "ko": "음… 생각 좀 해볼게요.",
-     "read": "야… 데 엠 꼬이 다 냐."
+     "vi": "Anh xin số làm gì vậy nè?",
+     "ko": "번호 왜 물어보는 거야?",
+     "read": "안 씬 쏘 람 이 버이 네?"
     },
     {
      "sp": "A",
-     "vi": "Anh hứa không spam đâu.",
-     "ko": "스팸 안 보낼게, 약속.",
-     "read": "안 흐어 콩 스팸 더우."
+     "vi": "Để nhắn tin cho em, được không?",
+     "ko": "너한테 문자 하려고, 괜찮아?",
+     "read": "데 냑 띤 쪼 엠, 득 콩?"
     },
     {
      "sp": "B",
-     "vi": "Hì, anh nói nghe cưng ghê.",
-     "ko": "히, 말 귀엽게 하시네요.",
-     "read": "히, 안 노이 응에 끙 게."
+     "vi": "Được nha, nhưng em đã có số anh rồi.",
+     "ko": "돼, 근데 나 이미 너 번호 있어.",
+     "read": "득 냐, 니응 엠 다 꼬 쏘 안 로이."
     },
     {
      "sp": "A",
-     "vi": "Vậy em cho anh nha?",
-     "ko": "그럼 알려주는 거지?",
-     "read": "버이 엠 쩌 안 냐?"
+     "vi": "Ủa, số anh đâu vậy?",
+     "ko": "어? 내 번호 어디서 났어?",
+     "read": "우어, 쏘 안 더우 버이?"
     },
     {
      "sp": "B",
-     "vi": "Thôi được, số em nè.",
-     "ko": "그래요, 제 번호예요.",
-     "read": "토이 득, 소 엠 네."
+     "vi": "Bạn em cho số anh cho em đó.",
+     "ko": "내 친구가 너 번호 줬어.",
+     "read": "반 엠 쪼 쏘 안 쪼 엠 도."
     },
     {
      "sp": "A",
-     "vi": "Yes! Anh nhắn em liền nha.",
-     "ko": "좋아! 바로 문자할게.",
-     "read": "예스! 안 냔 엠 리엔 냐."
+     "vi": "Vậy hả, em nhắn cho anh liền nha?",
+     "ko": "그래? 그럼 나 바로 문자 보내?",
+     "read": "버이 하, 엠 냑 쪼 안 리엔 냐?"
     },
     {
      "sp": "B",
-     "vi": "Dạ, nhớ lịch sự đó anh.",
-     "ko": "네, 매너 지키세요.",
-     "read": "야, 녀 릭 스 도 안."
+     "vi": "Em đã nhắn rồi đó, anh check điện thoại đi nè!",
+     "ko": "나 이미 보냈어, 폰 확인해 봐!",
+     "read": "엠 다 냑 로이 도, 안 첵 디엔 토아이 디 네!"
     }
-   ]
+   ],
+   "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)"
   },
   {
    "id": 6,
@@ -338,53 +343,54 @@
    "lines": [
     {
      "sp": "A",
-     "vi": "Nhạc này hay nè, nhảy với anh hông?",
-     "ko": "이 노래 좋다, 나랑 춤출래?",
-     "read": "냑 나이 하이 네, 냐이 버이 안 홍?"
+     "vi": "Em ơi, uống một ly với anh được hông nè?",
+     "ko": "야, 나랑 한 잔 할래?",
+     "read": "엠 어이, 우옹 못 리 버이 안 득 홍 네?"
     },
     {
      "sp": "B",
-     "vi": "Dạ em nhảy dở lắm à.",
-     "ko": "저 춤 못 춰요.",
-     "read": "야 엠 냐이 여 람 아."
+     "vi": "Anh mời gì vậy, em không uống à?",
+     "ko": "뭘 권하는 거야, 나 안 마시는데?",
+     "read": "안 머이 이 버이, 엠 콩 우옹 아?"
     },
     {
      "sp": "A",
-     "vi": "Không sao, anh dắt em.",
-     "ko": "괜찮아, 내가 리드할게.",
-     "read": "콩 사오, 안 얏 엠."
+     "vi": "Không, anh thấy em đẹp quá mà.",
+     "ko": "아니, 너 너무 예뻐 보여서.",
+     "read": "콩, 안 터이 엠 뎁 꽈 마."
     },
     {
      "sp": "B",
-     "vi": "Vậy anh đừng cười em nha.",
-     "ko": "그럼 비웃지 마요.",
-     "read": "버이 안 등 끄어이 엠 냐."
+     "vi": "Vậy hả, anh muốn gì nha?",
+     "ko": "그래? 뭐 하고 싶어?",
+     "read": "버이 하, 안 무온 이 냐?"
     },
     {
      "sp": "A",
-     "vi": "Anh đâu dám. Em đáng yêu mà.",
-     "ko": "그럴 리가. 너 사랑스러운데.",
-     "read": "안 더우 얌. 엠 당 이에우 마."
+     "vi": "Mình nhảy một bài đi được không?",
+     "ko": "우리 한 곡 춤추러 갈까?",
+     "read": "민 냐이 못 바이 디 득 콩?"
     },
     {
      "sp": "B",
-     "vi": "Anh dẻo thiệt đó!",
-     "ko": "진짜 능청스럽네요!",
-     "read": "안 예오 티엣 도!"
+     "vi": "Được nha, nhưng em nhảy dở lắm thôi.",
+     "ko": "돼, 근데 나 춤 엄청 못 춰.",
+     "read": "득 냐, 니응 엠 냐이 여 람 토이."
     },
     {
      "sp": "A",
-     "vi": "Đi, một bài thôi nha.",
-     "ko": "가자, 한 곡만.",
-     "read": "디, 못 바이 토이 냐."
+     "vi": "Dở hông? Anh dạy em được mà.",
+     "ko": "못 춰? 내가 가르쳐 줄게.",
+     "read": "여 홍? 안 야이 엠 득 마."
     },
     {
      "sp": "B",
-     "vi": "Thôi được, một bài thôi đó.",
-     "ko": "좋아요, 딱 한 곡만요.",
-     "read": "토이 득, 못 바이 토이 도."
+     "vi": "Vậy thì anh phải nhảy với em suốt đêm nè!",
+     "ko": "그럼 너 나랑 밤새 춤춰야 해!",
+     "read": "버이 티 안 파이 냐이 버이 엠 쑤옷 뎀 네!"
     }
-   ]
+   ],
+   "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)"
   },
   {
    "id": 7,
@@ -402,53 +408,54 @@
    "lines": [
     {
      "sp": "A",
-     "vi": "Em ở quận mấy vậy?",
-     "ko": "몇 군에 살아?",
-     "read": "엠 어 꾸언 머이 버이?"
+     "vi": "Em ở đâu vậy, gần đây mấy phút?",
+     "ko": "너 어디 살아, 여기서 몇 분이야?",
+     "read": "엠 어 더우 버이, 건 더이 머이 풋?"
     },
     {
      "sp": "B",
-     "vi": "Dạ em ở Phú Nhuận. Còn anh?",
-     "ko": "푸년에 살아요. 오빠는요?",
-     "read": "야 엠 어 푸 뉴언. 꼰 안?"
+     "vi": "Em ở quận 1, còn anh ở đâu à?",
+     "ko": "나 1군에 살아, 너는 어디 살아?",
+     "read": "엠 어 꾸언 못, 꼰 안 어 더우 아?"
     },
     {
      "sp": "A",
-     "vi": "Anh ở quận 1, gần à.",
-     "ko": "난 1군, 가까워.",
-     "read": "안 어 꾸언 못, 건 아."
+     "vi": "Anh ở gần đó, em làm gì vậy?",
+     "ko": "나 그 근처야, 너 뭐 해?",
+     "read": "안 어 건 도, 엠 람 이 버이?"
     },
     {
      "sp": "B",
-     "vi": "Vậy hả, gần xịt luôn.",
-     "ko": "그래요? 완전 가깝네요.",
-     "read": "버이 하, 건 싯 루온."
+     "vi": "Em làm gì cho vui, còn anh làm gì?",
+     "ko": "나 그냥 뭐 해, 너는 뭐 해?",
+     "read": "엠 람 이 쪼 부이, 꼰 안 람 이?"
     },
     {
      "sp": "A",
-     "vi": "Em làm gì cho biết với.",
-     "ko": "무슨 일 하는지 알려줘.",
-     "read": "엠 람 이 쩌 비엣 버이."
+     "vi": "Anh làm gì đó, em thích gì nè?",
+     "ko": "나 뭐 해, 너 뭐 좋아해?",
+     "read": "안 람 이 도, 엠 틱 이 네?"
     },
     {
      "sp": "B",
-     "vi": "Em làm spa, còn anh?",
-     "ko": "저 스파에서 일해요, 오빠는?",
-     "read": "엠 람 스파, 꼰 안?"
+     "vi": "Em thích gì đó, anh cho em biết được không?",
+     "ko": "나 뭐 좋아해, 너가 알려줄래?",
+     "read": "엠 틱 이 도, 안 쪼 엠 비엣 득 콩?"
     },
     {
      "sp": "A",
-     "vi": "Anh kinh doanh nhỏ thôi.",
-     "ko": "작은 사업 해.",
-     "read": "안 낀 요아인 뇨 토이."
+     "vi": "Ủa, em muốn biết gì vậy?",
+     "ko": "어? 뭘 알고 싶은데?",
+     "read": "우어, 엠 무온 비엣 이 버이?"
     },
     {
      "sp": "B",
-     "vi": "Nghe ngầu đó anh!",
-     "ko": "멋진데요!",
-     "read": "응에 응어우 도 안!"
+     "vi": "Em muốn biết anh ở đâu đó, để em qua chơi nha!",
+     "ko": "너 어디 사는지 알고 싶어, 놀러 갈게!",
+     "read": "엠 무온 비엣 안 어 더우 도, 데 엠 꽈 쩌이 냐!"
     }
-   ]
+   ],
+   "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)"
   },
   {
    "id": 8,
@@ -466,53 +473,54 @@
    "lines": [
     {
      "sp": "A",
-     "vi": "Tối mai em rảnh không?",
-     "ko": "내일 저녁 시간 돼?",
-     "read": "또이 마이 엠 라인 콩?"
+     "vi": "Em ơi, cuối tuần đi chơi được không nha?",
+     "ko": "야, 주말에 놀러 갈래?",
+     "read": "엠 어이, 꾸오이 뚜언 디 쩌이 득 콩 냐?"
     },
     {
      "sp": "B",
-     "vi": "Dạ chắc rảnh, chi vậy anh?",
-     "ko": "아마 한가해요, 왜요?",
-     "read": "야 짝 라인, 찌 버이 안?"
+     "vi": "Đi chơi đâu vậy, anh muốn gì ha?",
+     "ko": "어디 놀러 가, 뭐 하고 싶어?",
+     "read": "디 쩌이 더우 버이, 안 무온 이 하?"
     },
     {
      "sp": "A",
-     "vi": "Mình đi ăn tối nha?",
-     "ko": "같이 저녁 먹을까?",
-     "read": "민 디 안 또이 냐?"
+     "vi": "Đi đâu cũng được, em thích gì đó.",
+     "ko": "어디든 괜찮아, 너 뭐 좋아해?",
+     "read": "디 더우 꿍 득, 엠 틱 이 도."
     },
     {
      "sp": "B",
-     "vi": "Đi đâu vậy anh?",
-     "ko": "어디 가는데요?",
-     "read": "디 더우 버이 안?"
+     "vi": "Em thích cafe lắm, anh mời được không?",
+     "ko": "나 카페 진짜 좋아해, 네가 살게?",
+     "read": "엠 틱 까페 람, 안 머이 득 콩?"
     },
     {
      "sp": "A",
-     "vi": "Anh biết quán lẩu ngon lắm.",
-     "ko": "맛있는 훠궈집 알아.",
-     "read": "안 비엣 꽌 러우 응온 람."
+     "vi": "Được nha, mình gặp ở đâu vậy?",
+     "ko": "돼, 우리 어디서 만날까?",
+     "read": "득 냐, 민 갑 어 더우 버이?"
     },
     {
      "sp": "B",
-     "vi": "Nghe hấp dẫn ha.",
-     "ko": "솔깃하네요.",
-     "read": "응에 헙 연 하."
+     "vi": "Gặp ở chỗ đó, em biết chỗ ngon lắm.",
+     "ko": "그 자리에서 만나, 나 맛있는 곳 알아.",
+     "read": "갑 어 쪼 도, 엠 비엣 쪼 응온 람."
     },
     {
      "sp": "A",
-     "vi": "Vậy chốt nha, anh đón em.",
-     "ko": "그럼 정하자, 데리러 갈게.",
-     "read": "버이 쫏 냐, 안 던 엠."
+     "vi": "Chỗ đó ở đâu ha, em chỉ đường được không?",
+     "ko": "그 자리 어디야, 길 알려줄래?",
+     "read": "쪼 도 어 더우 하, 엠 찌 드엉 득 콩?"
     },
     {
      "sp": "B",
-     "vi": "Dạ, em chờ anh đó!",
-     "ko": "네, 기다릴게요!",
-     "read": "야, 엠 쩌 안 도!"
+     "vi": "Em đã đặt chỗ rồi đó, anh chỉ cần đến nha!",
+     "ko": "나 이미 자리 예약했어, 너 그냥 오면 돼!",
+     "read": "엠 다 닷 쪼 로이 도, 안 찌 껀 덴 냐!"
     }
-   ]
+   ],
+   "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)"
   },
   {
    "id": 9,
@@ -530,53 +538,54 @@
    "lines": [
     {
      "sp": "A",
-     "vi": "Sao nãy giờ em ít nói vậy?",
-     "ko": "아까부터 왜 말이 없어?",
-     "read": "사오 나이 여 엠 잇 노이 버이?"
+     "vi": "Em làm gì đó, sao không nhìn anh vậy?",
+     "ko": "너 뭐 해, 왜 나 안 봐?",
+     "read": "엠 람 이 도, 싸오 콩 년 안 버이?"
     },
     {
      "sp": "B",
-     "vi": "Em đang thử anh đó.",
-     "ko": "오빠 시험하는 중이에요.",
-     "read": "엠 당 트 안 도."
+     "vi": "Anh nói gì vậy, em bận mà.",
+     "ko": "뭐라고, 나 바빠.",
+     "read": "안 노이 이 버이, 엠 번 마."
     },
     {
      "sp": "A",
-     "vi": "Trời, thử gì mà hồi hộp vậy.",
-     "ko": "이런, 뭘 시험해 긴장되게.",
-     "read": "쩌이, 트 이 마 호이 헙 버이."
+     "vi": "Bận gì đó, mình nói chuyện được không nha?",
+     "ko": "뭐가 바빠, 우리 얘기해도 될까?",
+     "read": "번 이 도, 민 노이 쭈옌 득 콩 냐?"
     },
     {
      "sp": "B",
-     "vi": "Coi anh kiên nhẫn cỡ nào.",
-     "ko": "얼마나 인내심 있나 보려고요.",
-     "read": "꼬이 안 끼엔 년 꺼 나오."
+     "vi": "Được sao, anh muốn gì vậy?",
+     "ko": "왜, 뭐 하고 싶어?",
+     "read": "득 싸오, 안 무온 이 버이?"
     },
     {
      "sp": "A",
-     "vi": "Anh chờ em cả đêm cũng được.",
-     "ko": "밤새 기다려도 돼.",
-     "read": "안 쩌 엠 까 뎀 꿍 득."
+     "vi": "Anh muốn gặp em đi, được không?",
+     "ko": "나 너 만나고 싶어, 괜찮아?",
+     "read": "안 무온 갑 엠 디, 득 콩?"
     },
     {
      "sp": "B",
-     "vi": "Xạo ghê, ai tin.",
-     "ko": "거짓말, 누가 믿어요.",
-     "read": "사오 게, 아이 띤."
+     "vi": "Gặp làm gì đó, em chưa quyết định mà.",
+     "ko": "만나서 뭐 해, 나 아직 결정 안 했어.",
+     "read": "갑 람 이 도, 엠 쯔어 꾸이엣 딘 마."
     },
     {
      "sp": "A",
-     "vi": "Thiệt mà, anh lì lắm đó.",
-     "ko": "진짜야, 나 끈질겨.",
-     "read": "티엣 마, 안 리 람 도."
+     "vi": "Sao vậy, em không thích anh hả?",
+     "ko": "왜 그래, 나 안 좋아해?",
+     "read": "싸오 버이, 엠 콩 틱 안 하?"
     },
     {
      "sp": "B",
-     "vi": "Hì, vậy ráng đi nha.",
-     "ko": "히, 그럼 버텨봐요.",
-     "read": "히, 버이 랑 디 냐."
+     "vi": "Thích lắm đó, nên mới chơi với anh nha!",
+     "ko": "엄청 좋아해서 장난친 거야!",
+     "read": "틱 람 도, 넨 머이 쩌이 버이 안 냐!"
     }
-   ]
+   ],
+   "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)"
   },
   {
    "id": 10,
@@ -594,53 +603,54 @@
    "lines": [
     {
      "sp": "A",
-     "vi": "Trễ rồi, anh đưa em về nha.",
-     "ko": "늦었네, 데려다줄게.",
-     "read": "쩨 로이, 안 드어 엠 베 냐."
+     "vi": "Em về nhà đi, anh tiễn em được không nha?",
+     "ko": "너 집 가, 내가 바래다줄까?",
+     "read": "엠 베 냐 디, 안 띠엔 엠 득 콩 냐?"
     },
     {
      "sp": "B",
-     "vi": "Dạ thôi, em tự về được mà.",
-     "ko": "아니에요, 혼자 갈 수 있어요.",
-     "read": "야 토이, 엠 뜨 베 득 마."
+     "vi": "Tiễn làm gì, em về một mình được mà.",
+     "ko": "바래다주긴 뭘, 나 혼자 갈 수 있어.",
+     "read": "띠엔 람 이, 엠 베 못 민 득 마."
     },
     {
      "sp": "A",
-     "vi": "Anh lo cho em mà, đi chung đi.",
-     "ko": "걱정돼서 그래, 같이 가자.",
-     "read": "안 로 쩌 엠 마, 디 쭝 디."
+     "vi": "Vậy lần sau mình gặp lại ha?",
+     "ko": "그럼 다음에 다시 볼까?",
+     "read": "버이 런 싸우 민 갑 라이 하?"
     },
     {
      "sp": "B",
-     "vi": "Anh ga lăng ghê ha.",
-     "ko": "매너 좋으시네요.",
-     "read": "안 가 랑 게 하."
+     "vi": "Lần sau gặp đi, em nhớ anh rồi nha.",
+     "ko": "다음에 만나자, 나 너 벌써 그리워.",
+     "read": "런 싸우 갑 디, 엠 녀 안 로이 냐."
     },
     {
      "sp": "A",
-     "vi": "Mai anh nhắn em nha?",
-     "ko": "내일 문자해도 돼?",
-     "read": "마이 안 냔 엠 냐?"
+     "vi": "Em nhớ anh rồi hả, anh cũng vậy nghen.",
+     "ko": "벌써 그리워? 나도 그래.",
+     "read": "엠 녀 안 로이 하, 안 꿍 버이 응엔."
     },
     {
      "sp": "B",
-     "vi": "Dạ, nhắn em nghen.",
-     "ko": "네, 문자하세요.",
-     "read": "야, 냔 엠 응엔."
+     "vi": "Vậy thì đừng về vội, ở lại chút đi.",
+     "ko": "그럼 급하게 가지 말고, 좀 더 있어.",
+     "read": "버이 티 등 베 보이, 어 라이 쭛 디."
     },
     {
      "sp": "A",
-     "vi": "Tối nay vui ghê. Hẹn em lần sau.",
-     "ko": "오늘 즐거웠어. 다음에 봐.",
-     "read": "또이 나이 부이 게. 헨 엠 런 사우."
+     "vi": "Ở lại làm gì vậy, em muốn gì ha?",
+     "ko": "왜 더 있어, 뭐 하고 싶어?",
+     "read": "어 라이 람 이 버이, 엠 무온 이 하?"
     },
     {
      "sp": "B",
-     "vi": "Dạ, anh về cẩn thận nha!",
-     "ko": "네, 조심히 가요!",
-     "read": "야, 안 베 껀 턴 냐!"
+     "vi": "Em muốn anh tiễn em về nhà luôn nghen, đi đi!",
+     "ko": "나 집까지 바래다줘, 가자!",
+     "read": "엠 무온 안 띠엔 엠 베 냐 루온 응엔, 디 디!"
     }
-   ]
+   ],
+   "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)"
   }
  ]
 }

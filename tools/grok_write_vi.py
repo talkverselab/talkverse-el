@@ -99,7 +99,8 @@ def bprompt(b, i):
     return (f"[{b}-{i}] 남자 학습자판 8줄 새로 쓰기(채팅 첫 메시지 규칙대로). 종류: {kind}\n"
             f"인물: A = {who['A']}, B = {who['B']}\n상황: {x['topic']} — {x['title']}\n"
             + (f"반전: 마지막 쪽에서 {tw}\n" if tw else '반전: 마지막 쪽에 한 번(유형은 자유)\n')
-            + f"화자 순서: {order}\n" + (f"넣을 낱말: {' · '.join(x['targets'])}" if x.get('targets') else ''))
+            + f"화자 순서: {order}\n" + (f"넣을 낱말: {' · '.join(x['targets'])}\n" if x.get('targets') else '')
+            + "출력: 줄마다 `번호 화자 (감정): 베트남어 / 한국어` — 한국어 뜻을 꼭 ` / ` 뒤에 붙일 것.")
 
 
 def btake(b, i, ans):
@@ -130,7 +131,12 @@ def btake(b, i, ans):
             raise SystemExit(f'{b}-{i} 독음 없음: ' + ' '.join(sorted(miss)))
     x['lines'] = [{'sp': g[n][0], 'vi': g[n][2], 'ko': g[n][3], **({'read': reading(g[n][2], D, set())} if rd else {})} for n in sorted(g)]
     x['grok'] = '2026-11-19 Grok 작성(뼈대만 주고 새로 씀)'
-    open(p, 'w', encoding='utf-8').write(json.dumps(d, ensure_ascii=False, indent=1) + '\n')
+    nl = '\r\n' if b'\r\n' in open(p, 'rb').read(4096) else '\n'  # 옛 묶음은 CRLF — 줄 끝을 그대로 둔다
+    if b == 'r2':  # 손으로 맞춘 촘촘한 꼴 그대로
+        from r2_json_vi import dump
+        open(p, 'w', encoding='utf-8', newline=nl).write(dump(d))
+    else:
+        open(p, 'w', encoding='utf-8', newline=nl).write(json.dumps(d, ensure_ascii=False, indent=1) + '\n')
     print(f'{b}-{i} 가져옴')
 
 
