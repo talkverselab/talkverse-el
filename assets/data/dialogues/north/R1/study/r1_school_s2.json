@@ -33,83 +33,27 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Hôm nay ông vào lớp tiếng Việt với tôi nhé?",
-   "rd": "홈 나이 옹 바오 럽 띠엥 비엣 버이 또이 녜?",
-   "ko": "오늘 나랑 베트남어 수업 들어갈래?",
+   "tl": "Vào ngồi phía sau đi, đừng có nói nhiều.",
+   "rd": "바오 응오이 피어 싸우 디, 등 꼬 노이 니에우.",
+   "ko": "뒤에 앉아, 말 많이 하지 마.",
    "tags": [
-    "expr:vào"
+    "expr:vào",
+    "expr:đừng có"
    ],
    "twist": false,
    "lemmas": [
-    [
-     "Hôm nay",
-     "hôm nay",
-     "홈 나이"
-    ],
-    [
-     "lớp",
-     "lớp",
-     "럽"
-    ],
-    [
-     "tiếng",
-     "tiếng",
-     "띠엥"
-    ],
-    [
-     "Việt",
-     "việt",
-     "비엣"
-    ]
-   ],
-   "emotion": "cheerful",
-   "note": "ông – tôi = 친구끼리(북부에서도 장난스럽게) · vào lớp = 수업에 들어가다",
-   "tl_f": "Hôm nay bà vào lớp tiếng Việt với tôi nhé?",
-   "rd_f": "홈 나이 바 바오 럽 띠엥 비엣 버이 또이 녜?",
-   "emoji": "😄"
-  },
-  {
-   "num": 2,
-   "speaker": "A",
-   "tl": "Được thật không đấy? Tôi ngồi im đằng sau nhé.",
-   "rd": "득 텃 콩 더이? 또이 응오이 임 당 싸우 녜.",
-   "ko": "진짜 들어가도 돼? 난 뒤에서 조용히 있을게.",
-   "tags": [],
-   "twist": false,
-   "lemmas": [
-    [
-     "thật",
-     "thật",
-     "텃"
-    ],
     [
      "ngồi",
      "ngồi",
      "응오이"
     ],
     [
-     "đằng",
-     "đằng",
-     "당"
-    ]
-   ],
-   "emotion": "polite",
-   "note": "được thật không đấy = 진짜 돼?",
-   "emoji": "😊"
-  },
-  {
-   "num": 3,
-   "speaker": "B",
-   "tl": "Ừ. Đừng có nói gì nhé, thầy khó tính lắm.",
-   "rd": "으. 등 꼬 노이 지 녜, 터이 코 띤 람.",
-   "ko": "응. 아무 말도 하지 마, 선생님 엄청 까다로워.",
-   "tags": [
-    "expr:đừng có"
-   ],
-   "twist": false,
-   "lemmas": [
+     "phía",
+     "phía",
+     "피어"
+    ],
     [
-     "Đừng",
+     "đừng",
      "đừng",
      "등"
     ],
@@ -119,66 +63,36 @@
      "노이"
     ],
     [
-     "gì",
-     "gì",
-     "지"
-    ],
-    [
-     "thầy",
-     "thầy",
-     "터이"
-    ],
-    [
-     "khó",
-     "khó",
-     "코"
-    ],
-    [
-     "tính",
-     "tính",
-     "띤"
+     "nhiều",
+     "nhiều",
+     "니에우"
     ]
    ],
-   "emotion": "teasing",
-   "note": "đừng có … = 절대 ~하지 마 · khó tính = 까다롭다"
+   "emotion": "cheerful"
   },
   {
-   "num": 4,
+   "num": 2,
    "speaker": "A",
-   "tl": "Ơ… sao thầy cứ nhìn tôi thế nhỉ?",
-   "rd": "어… 싸오 터이 끄 년 또이 테 니?",
-   "ko": "어… 왜 선생님이 자꾸 날 보시지?",
-   "tags": [
-    "expr:thế nhỉ"
-   ],
+   "tl": "Ừ, mình ngồi im thôi.",
+   "rd": "으, 민 응오이 임 토이.",
+   "ko": "응, 나 조용히 있을게.",
+   "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "thầy",
-     "thầy",
-     "터이"
-    ],
-    [
-     "cứ",
-     "cứ",
-     "끄"
-    ],
-    [
-     "nhìn",
-     "nhìn",
-     "년"
+     "ngồi",
+     "ngồi",
+     "응오이"
     ]
    ],
-   "emotion": "surprised",
-   "note": "cứ nhìn = 자꾸 보다 · thế nhỉ = 왜 그러지(북부)",
-   "emoji": "😮"
+   "emotion": "shy"
   },
   {
-   "num": 5,
+   "num": 3,
    "speaker": "B",
-   "tl": "Thầy hỏi ông có phải sinh viên mới không kìa.",
-   "rd": "터이 호이 옹 꼬 파이 씬 비엔 머이 콩 끼어.",
-   "ko": "선생님이 너 새로 온 학생이냐고 묻잖아.",
+   "tl": "Thầy hỏi gì thì trả lời ngắn thôi nhé.",
+   "rd": "터이 호이 지 티 짜 러이 응안 토이 녜.",
+   "ko": "선생님이 뭐 물으면 짧게만 대답해.",
    "tags": [],
    "twist": false,
    "lemmas": [
@@ -193,63 +107,112 @@
      "호이"
     ],
     [
-     "phải",
-     "phải",
-     "파이"
+     "gì",
+     "gì",
+     "지"
     ],
     [
-     "sinh viên",
-     "sinh viên",
-     "씬 비엔"
+     "trả lời",
+     "trả lời",
+     "짜 러이"
     ],
     [
-     "mới",
-     "mới",
-     "머이"
+     "ngắn",
+     "ngắn",
+     "응안"
     ]
    ],
    "emotion": "amused",
-   "note": "có phải … không = ~ 맞아? · kìa = 저기 봐",
-   "tl_f": "Thầy hỏi bà có phải sinh viên mới không kìa.",
-   "rd_f": "터이 호이 바 꼬 파이 씬 비엔 머이 콩 끼어."
+   "emoji": "😆"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Được. Mình biết \"vâng\" với \"không\".",
+   "rd": "득. 민 비엣 \"벙\" 버이 \"콩\".",
+   "ko": "알겠어. 나 \"네\"랑 \"아니요\"는 알아.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ]
+   ],
+   "emotion": "polite"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Thế nhỉ? Đừng có nhầm đấy.",
+   "rd": "테 니? 등 꼬 념 더이.",
+   "ko": "그렇지? 헷갈리지 마.",
+   "tags": [
+    "expr:đừng có",
+    "expr:thế nhỉ"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "nhầm",
+     "nhầm",
+     "념"
+    ]
+   ],
+   "emotion": "teasing",
+   "emoji": "😜"
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Dạ… vâng ạ! À chết, dạ không phải đâu ạ!",
-   "rd": "자… 벙 아! 아 쩻, 자 콩 파이 더우 아!",
-   "ko": "네… 네 맞아요! 아차, 아니, 아니에요!",
+   "tl": "Thầy hỏi \"đúng không?\" mình nói \"không phải\"...",
+   "rd": "터이 호이 \"둥 콩?\" 민 노이 \"콩 파이\"...",
+   "ko": "선생님이 \"맞지?\" 하시길래 내가 \"아니야\"라고...",
    "tags": [
     "expr:không phải"
    ],
    "twist": false,
    "lemmas": [
     [
-     "chết",
-     "chết",
-     "쩻"
+     "Thầy",
+     "thầy",
+     "터이"
+    ],
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ],
+    [
+     "đúng",
+     "đúng",
+     "둥"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
     ],
     [
      "phải",
      "phải",
      "파이"
-    ],
-    [
-     "đâu",
-     "đâu",
-     "더우"
     ]
    ],
-   "emotion": "flustered",
-   "note": "vâng ạ ↔ không phải 를 헷갈림 · à chết = 아차",
-   "emoji": "😅"
+   "emotion": "flustered"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Thôi xong! Thầy gọi ông lên bảng, cả lớp cười kìa!",
-   "rd": "토이 쏭! 터이 고이 옹 렌 방, 까 럽 끄어이 끼어!",
-   "ko": "헐! 선생님이 너 칠판 앞으로 나오래, 다들 웃잖아!",
+   "tl": "Thôi xong! Thầy gọi cậu lên bảng rồi kìa!",
+   "rd": "토이 쏭! 터이 고이 꺼우 렌 방 조이 끼어!",
+   "ko": "끝났다! 선생님이 너를 칠판 앞으로 부르셨어!",
    "tags": [
     "expr:thôi xong"
    ],
@@ -269,66 +232,40 @@
      "bảng",
      "bảng",
      "방"
-    ],
-    [
-     "cả",
-     "cả",
-     "까"
-    ],
-    [
-     "lớp",
-     "lớp",
-     "럽"
-    ],
-    [
-     "cười",
-     "cười",
-     "끄어이"
     ]
    ],
-   "emotion": "shout",
    "note": "thôi xong = 망했다(북부 구어) · lên bảng = 칠판 앞에 나가다",
-   "tl_f": "Thôi xong! Thầy gọi bà lên bảng, cả lớp cười kìa!",
-   "rd_f": "토이 쏭! 터이 고이 바 렌 방, 까 럽 끄어이 끼어!"
+   "emotion": "surprised",
+   "tl_f": "Thôi xong! Thầy gọi bạn lên bảng rồi kìa!",
+   "rd_f": "토이 쏭! 터이 고이 반 렌 방 조이 끼어!"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Thế… tôi dạy tiếng Hàn cho cả lớp luôn nhé!",
-   "rd": "테… 또이 자이 띠엥 한 쪼 까 럽 루온 녜!",
-   "ko": "그럼… 내가 반 전체에 한국어 가르쳐 줄게!",
+   "tl": "{name} chỉ muốn ngồi im mà. Sao lại thế này!",
+   "rd": "{name} 찌 무온 응오이 임 마. 싸오 라이 테 나이!",
+   "ko": "{name}은 그냥 조용히 있고 싶었는데. 왜 이렇게 됐어!",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "dạy",
-     "dạy",
-     "자이"
+     "chỉ",
+     "chỉ",
+     "찌"
     ],
     [
-     "tiếng",
-     "tiếng",
-     "띠엥"
+     "muốn",
+     "muốn",
+     "무온"
     ],
     [
-     "Hàn",
-     "hàn",
-     "한"
-    ],
-    [
-     "cả",
-     "cả",
-     "까"
-    ],
-    [
-     "lớp",
-     "lớp",
-     "럽"
+     "ngồi",
+     "ngồi",
+     "응오이"
     ]
    ],
-   "emotion": "amused",
-   "note": "luôn = 아예",
-   "emoji": "😆"
+   "emotion": "worried",
+   "emoji": "😟"
   }
  ],
  "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_school_s2_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_school_s2_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정",

@@ -2,28 +2,22 @@ twist 6
 read au=아우 cốc=꼭 gay=가이 giồi=조이 ngay=응아이 nhé=녜 thiên=티엔 thật=텃 thế=테 vào=바오 vâng=벙 ôi=오이 đấy=더이 ơ=어
 expr cô ơi|có ngay|nhé|không|này
 note 1 cho cháu = 저 주세요 · cái = (빵) 하나
-note 2 có ngay = 바로 나와요 · ăn được cay = 매운 거 먹을 수 있다
 note 3 giỏi = 잘하다
-note 4 thật nhiều = 듬뿍 · cho … vào = 넣다(북부)
-note 5 đỏ au = 새빨갛다
-note 6 카오스 시작: ớt chỉ thiên = 하늘고추(아주 매운 품종)
-note 7 cho cháu xin cốc nước = 물 한 잔 주세요 · cốc = 컵(북부)
-note 8 nước mía = 사탕수수 주스 · đỏ gay = (얼굴이) 시뻘겋다
 [m]
-1 A polite | Cô ơi cho cháu một cái bánh mì ạ. | 아주머니, 반미 하나 주세요.
-2 B cheerful | Có ngay đây! Cháu có ăn được cay không? | 금방 해 줄게! 매운 거 먹을 수 있어?
-3 A cheerful | Vâng, cháu ăn cay giỏi lắm cô ạ. | 네, 저 매운 거 잘 먹어요.
-4 B amused | Thế cô cho thật nhiều ớt vào nhé. | 그럼 고추 듬뿍 넣어 줄게.
-5 A surprised | Vâng… ơ sao đỏ au thế này hả cô? | 네… 어, 왜 이렇게 새빨개요?
-6 B teasing | Ớt chỉ thiên đấy! Người Việt ăn còn khóc. | 쥐똥고추야! 베트남 사람도 먹으면 운다니까.
-7 A shout | Ôi giồi ôi cay quá! Cho cháu xin cốc nước! | 아이고 너무 매워요! 물 한 컵만 주세요!
-8 B amused | Đây, nước mía đây. Mặt đỏ gay lên rồi kìa! | 자, 사탕수수 주스 여기. 얼굴 새빨개진 것 좀 봐!
+1 A cheerful | Cô ơi, cho cháu một cái bánh mì nhé. | 아주머니, 반미 하나 주세요.
+2 B polite | Được rồi. Cháu muốn thêm ớt không? | 알겠어요. 고추 더 넣을까요?
+3 A excited | Có ngay ạ! Cháu ăn cay giỏi lắm. | 바로 넣어 주세요! 저 매운 거 잘 먹어요.
+4 B amused | Ớt Việt Nam cay lắm đấy. Cháu chắc không? | 베트남 고추 엄청 매워요. 확실해요?
+5 A neutral | Không sao đâu cô. Cho nhiều vào này. | 괜찮아요, 아주머니. 많이 넣어 주세요.
+6 B surprised | Ôi, cháu ăn một miếng đã khóc rồi à? | 어머, 한 입 먹자마자 울어요?
+7 A flustered | Cay quá cô ơi! {name} không ngờ thế. | 너무 매워요, 아주머니! {name}은 이럴 줄 몰랐어요.
+8 B gentle | Thôi, cô lấy nước cho cháu nhé. Lần sau ít ớt thôi. | 자, 물 가져다 줄게요. 다음엔 고추 적게.
 [f]
-1 A polite | Cô ơi cho cháu một cái bánh mì ạ. | 아주머니, 반미 하나 주세요.
-2 B cheerful | Có ngay đây! Cháu có ăn được cay không? | 금방 해 줄게! 매운 거 먹을 수 있어?
-3 A cheerful | Vâng, cháu ăn cay giỏi lắm cô ạ. | 네, 저 매운 거 잘 먹어요.
-4 B amused | Thế cô cho thật nhiều ớt vào nhé. | 그럼 고추 듬뿍 넣어 줄게.
-5 A surprised | Vâng… ơ sao đỏ au thế này hả cô? | 네… 어, 왜 이렇게 새빨개요?
-6 B teasing | Ớt chỉ thiên đấy! Người Việt ăn còn khóc. | 쥐똥고추야! 베트남 사람도 먹으면 운다니까.
-7 A shout | Ôi giồi ôi cay quá! Cho cháu xin cốc nước! | 아이고 너무 매워요! 물 한 컵만 주세요!
-8 B amused | Đây, nước mía đây. Mặt đỏ gay lên rồi kìa! | 자, 사탕수수 주스 여기. 얼굴 새빨개진 것 좀 봐!
+1 A cheerful | Cô ơi, cho cháu một cái bánh mì nhé. | 아주머니, 반미 하나 주세요.
+2 B polite | Được rồi. Cháu muốn thêm ớt không? | 알겠어요. 고추 더 넣을까요?
+3 A excited | Có ngay ạ! Cháu ăn cay giỏi lắm. | 바로 넣어 주세요! 저 매운 거 잘 먹어요.
+4 B amused | Ớt Việt Nam cay lắm đấy. Cháu chắc không? | 베트남 고추 엄청 매워요. 확실해요?
+5 A neutral | Không sao đâu cô. Cho nhiều vào này. | 괜찮아요, 아주머니. 많이 넣어 주세요.
+6 B surprised | Ôi, cháu ăn một miếng đã khóc rồi à? | 어머, 한 입 먹자마자 울어요?
+7 A flustered | Cay quá cô ơi! {name} không ngờ thế. | 너무 매워요, 아주머니! {name}은 이럴 줄 몰랐어요.
+8 B gentle | Thôi, cô lấy nước cho cháu nhé. Lần sau ít ớt thôi. | 자, 물 가져다 줄게요. 다음엔 고추 적게.

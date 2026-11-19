@@ -1,29 +1,23 @@
 twist 7
-read cậu=꺼우 nhé=녜 nhỉ=니 thật=텃 thế=테 to=또 tớ=떠 ôi=오이 đấy=더이
+read cậu=꺼우 nhé=녜 nhỉ=니 thật=텃 thế=테 to=또 tớ=떠 ôi=오이 đấy=더이 ngôn=응온 ngữ=응으 trao=짜오
 expr cậu|tớ|à|thật á|khó
-note 1 cậu ơi = 저기(북부 또래 호칭) · à = ~야?
-note 2 đúng rồi = 맞아 · hay thế = 어떻게 그렇게
-note 3 nãy = 아까 · đọc to = 크게 읽다
-note 4 ngại = 창피하다(북부) · tớ = 나(북부 또래)
-note 5 tớ dạy …, cậu dạy … = 내가 ~ 가르쳐 줄게, 너는 ~
-note 6 thật á = 진짜?(북부) · nhỉ = ~할까?
-note 7 반전: 사랑 고백 문장을 배우자고 함
-note 8 câu đấy = 그 말(북부 đấy) · khó dạy = 가르치기 어렵다
+note 1 à = ~야?
+note 6 thật á = 진짜?(북부)
 [m]
-1 B cheerful | Cậu ơi, cậu là người Hàn à? | 저기요, 한국 사람이에요?
-2 A surprised | Đúng rồi. Sao cậu biết hay thế? | 맞아요. 근데 어떻게 그렇게 잘 아세요?
-3 B amused | Tại nãy cậu đọc to quá đấy. | 아까 엄청 크게 소리 내서 읽더라고요.
-4 A flustered | Ôi, ngại thế… tớ đang học thôi. | 헐, 창피해라… 공부 중이거든요.
-5 B teasing | Tớ dạy tiếng Việt, cậu dạy tiếng Hàn nhé? | 제가 베트남어 알려 줄 테니, 한국어 알려 줄래요?
-6 A polite | Thật á? Thế… học câu nào trước nhỉ? | 진짜요? 그럼… 어떤 말부터 배울까요?
-7 B shy | Dạy tớ câu "Em thích anh" trước đi. | '오빠 좋아해요'부터 알려 줘요.
-8 A flustered | Hả?… câu đấy… khó dạy lắm đấy! | 네?… 그 말은… 가르치기 엄청 어려운데요!
+1 B cheerful | Cậu người Hàn đúng không? Tớ muốn trao đổi ngôn ngữ. | 너 한국 사람 맞지? 나 언어 교환하고 싶어.
+2 A surprised | Ừ, được chứ. Cậu nói tiếng Hàn được à? | 응, 좋아. 너 한국말 할 줄 알아?
+3 B shy | Tớ mới học. Cậu dạy tớ câu đầu tiên nhé. | 나 이제 배워. 첫 문장 가르쳐 줘.
+4 A polite | Cậu muốn học câu gì? | 어떤 문장 배우고 싶어?
+5 B excited | Câu "tớ thích cậu" đi. Khó không? | 나 너 좋아해" 문장으로. 어려워?
+6 A flustered | Câu đó... hơi khó nói thật á. | 그 문장... 말하기 좀 어려워.
+7 B gentle | Thật á? Tớ chỉ muốn học thôi. Cậu đỏ mặt rồi kìa. | 정말? 나 그냥 공부만 하고 싶었는데. 너 얼굴 빨개졌네.
+8 A shy | {name} sẽ dạy cậu câu khác trước nhé. | {name}은 다른 문장부터 가르쳐 줄게.
 [f]
-1 B cheerful | Cậu ơi, cậu là người Hàn à? | 저기요, 한국 사람이에요?
-2 A surprised | Đúng rồi. Sao cậu biết hay thế? | 맞아요. 근데 어떻게 그렇게 잘 아세요?
-3 B amused | Tại nãy cậu đọc to quá đấy. | 아까 엄청 크게 소리 내서 읽더라고요.
-4 A flustered | Ôi, ngại thế… tớ đang học thôi. | 헐, 창피해라… 공부 중이거든요.
-5 B teasing | Tớ dạy tiếng Việt, cậu dạy tiếng Hàn nhé? | 제가 베트남어 알려 줄 테니, 한국어 알려 줄래요?
-6 A polite | Thật á? Thế… học câu nào trước nhỉ? | 진짜요? 그럼… 어떤 말부터 배울까요?
-7 B shy | Dạy tớ câu "Anh thích em" trước đi. | '너 좋아해'부터 알려 줘요.
-8 A flustered | Hả?… câu đấy… khó dạy lắm đấy! | 네?… 그 말은… 가르치기 엄청 어려운데요!
+1 B cheerful | Cậu người Hàn đúng không? Tớ muốn trao đổi ngôn ngữ. | 너 한국 사람 맞지? 나 언어 교환하고 싶어.
+2 A surprised | Ừ, được chứ. Cậu nói tiếng Hàn được à? | 응, 좋아. 너 한국말 할 줄 알아?
+3 B shy | Tớ mới học. Cậu dạy tớ câu đầu tiên nhé. | 나 이제 배워. 첫 문장 가르쳐 줘.
+4 A polite | Cậu muốn học câu gì? | 어떤 문장 배우고 싶어?
+5 B excited | Câu "tớ thích cậu" đi. Khó không? | 나 너 좋아해" 문장으로. 어려워?
+6 A flustered | Câu đó... hơi khó nói thật á. | 그 문장... 말하기 좀 어려워.
+7 B gentle | Thật á? Tớ chỉ muốn học thôi. Cậu đỏ mặt rồi kìa. | 정말? 나 그냥 공부만 하고 싶었는데. 너 얼굴 빨개졌네.
+8 A shy | {name} sẽ dạy cậu câu khác trước nhé. | {name}은 다른 문장부터 가르쳐 줄게.

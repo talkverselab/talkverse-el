@@ -1,0 +1,29 @@
+twist 6
+read chầu=쩌우 cơ=꺼 khao=카오 nhé=녜 nhầm=념 thế=테 tầng=떵 vào=바오 vâng=벙 ơ=어
+expr chị ơi|tầng|nhầm|cơ mà|khao
+note 1 sân thượng = 옥상 · ở đâu thế ạ = 어디예요(북부 공손)
+note 2 tầng = 층 · đằng kia kìa = 저기요
+note 3 em cảm ơn chị ạ = 감사합니다(공손)
+note 4 반전 시작: phòng họp = 회의실 · ơ kìa = 어머
+note 5 tưởng = ~인 줄 알다 · bảo = 말하다(북부)
+note 6 thôi chết = 큰일 · nhầm = 착각하다 · hai mốt = 21(구어)
+note 7 cơ mà = 근데(북부) · sếp = 상사
+note 8 chầu = 한 턴(한 번 쏘기) · khao = 한턱내다
+[m]
+1 A polite | Chị ơi, quán cà phê sân thượng ở đâu thế ạ? | 저기요, 옥상 카페가 어디예요?
+2 B polite | Tầng mười hai em nhé, thang máy ở đằng kia kìa. | 12층이에요, 엘리베이터는 저기 있어요.
+3 A polite | Vâng, em cảm ơn chị ạ. Tầng mười hai… | 네, 감사합니다. 12층…
+4 B surprised | Ơ kìa, sao em lại vào phòng họp công ty chị? | 어머, 왜 저희 회사 회의실로 들어오셨어요?
+5 A flustered | Ơ, em tưởng chị bảo tầng mười hai mà ạ… | 어, 12층이라고 하신 줄 알았는데요…
+6 B flustered | Thôi chết, chị nhầm! Tầng hai mốt cơ! | 어머 세상에, 제가 착각했어요! 21층이에요!
+7 A amused | Cơ mà sếp chị bảo em ngồi họp luôn rồi ạ… | 근데 상사분이 저더러 그냥 앉아서 회의하재요…
+8 B cheerful | Thôi đi, chị dẫn lên. Chầu cà phê này chị khao! | 아이고 가요, 제가 데려다줄게요. 커피는 제가 쏠게요!
+[f]
+1 A polite | Chị ơi, quán cà phê sân thượng ở đâu thế ạ? | 언니, 옥상 카페가 어디예요?
+2 B polite | Tầng mười hai em nhé, thang máy ở đằng kia kìa. | 12층이에요, 엘리베이터는 저기 있어요.
+3 A polite | Vâng, em cảm ơn chị ạ. Tầng mười hai… | 네, 감사합니다. 12층…
+4 B surprised | Ơ kìa, sao em lại vào phòng họp công ty chị? | 어머, 왜 저희 회사 회의실로 들어오셨어요?
+5 A flustered | Ơ, em tưởng chị bảo tầng mười hai mà ạ… | 어, 12층이라고 하신 줄 알았는데요…
+6 B flustered | Thôi chết, chị nhầm! Tầng hai mốt cơ! | 어머 세상에, 제가 착각했어요! 21층이에요!
+7 A amused | Cơ mà sếp chị bảo em ngồi họp luôn rồi ạ… | 근데 상사분이 저더러 그냥 앉아서 회의하재요…
+8 B cheerful | Thôi đi, chị dẫn lên. Chầu cà phê này chị khao! | 아이고 가요, 제가 데려다줄게요. 커피는 제가 쏠게요!

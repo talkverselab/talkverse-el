@@ -34,118 +34,23 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Tối nay đi ăn ốc với tớ không?",
-   "rd": "또이 나이 디 안 옥 버이 떠 콩?",
-   "ko": "오늘 밤 나랑 고둥 먹으러 갈래?",
-   "note": "tớ = 나(북부 친구 사이) · ốc = 고둥 요리",
+   "tl": "Đi ăn hải sản uống bia đi, tối nay vui nhé!",
+   "rd": "디 안 하이 산 우옹 비어 디, 또이 나이 부이 녜!",
+   "ko": "해산물 먹으러 가자, 오늘 밤 즐겁게!",
    "tags": [
-    "expr:không"
+    "expr:nhé"
    ],
    "twist": false,
    "lemmas": [
-    [
-     "Tối",
-     "tối",
-     "또이"
-    ],
-    [
-     "ăn ốc",
-     "ăn ốc",
-     "안 옥"
-    ]
-   ],
-   "emotion": "cheerful"
-  },
-  {
-   "num": 2,
-   "speaker": "A",
-   "tl": "Ốc là gì thế? Có ăn được không đấy?",
-   "rd": "옥 라 지 테? 꼬 안 득 콩 더이?",
-   "ko": "고둥이 뭐야? 먹을 수 있는 거 맞아?",
-   "note": "là gì thế = 뭐야(북부)",
-   "tags": [
-    "expr:không",
-    "expr:thế"
-   ],
-   "twist": false,
-   "lemmas": [
-    [
-     "Ốc",
-     "ốc",
-     "옥"
-    ],
-    [
-     "gì",
-     "gì",
-     "지"
-    ],
     [
      "ăn",
      "ăn",
      "안"
-    ]
-   ],
-   "emotion": "surprised",
-   "emoji": "😲"
-  },
-  {
-   "num": 3,
-   "speaker": "B",
-   "tl": "Ngon cực luôn! Ốc với bia hơi là chuẩn bài đấy.",
-   "rd": "응온 끅 루온! 옥 버이 비어 허이 라 쭈언 바이 더이.",
-   "ko": "진짜 맛있어! 고둥에 생맥주가 딱이지.",
-   "note": "cực = 엄청 · bia hơi = 하노이 생맥주 · chuẩn bài = 딱이다(구어)",
-   "tags": [
-    "expr:ơ"
-   ],
-   "twist": false,
-   "lemmas": [
-    [
-     "cực",
-     "cực",
-     "끅"
     ],
     [
-     "Ốc",
-     "ốc",
-     "옥"
-    ],
-    [
-     "hơi",
-     "hơi",
-     "허이"
-    ],
-    [
-     "chuẩn",
-     "chuẩn",
-     "쭈언"
-    ],
-    [
-     "bài",
-     "bài",
-     "바이"
-    ]
-   ],
-   "emotion": "excited",
-   "emoji": "😆"
-  },
-  {
-   "num": 4,
-   "speaker": "A",
-   "tl": "Ừ đi, cơ mà tớ uống ít thôi nhé.",
-   "rd": "으 디, 꺼 마 떠 우옹 잇 토이 녜.",
-   "ko": "응 가자, 대신 난 조금만 마실게.",
-   "note": "ít thôi = 조금만 · cơ mà = 근데",
-   "tags": [
-    "expr:nhé",
-    "expr:ơ"
-   ],
-   "twist": false,
-   "lemmas": [
-    [
-     "cơ",
-     "cơ",
-     "꺼"
+     "hải sản",
+     "hải sản",
+     "하이 산"
     ],
     [
      "uống",
@@ -153,20 +58,140 @@
      "우옹"
     ],
     [
-     "ít",
-     "ít",
-     "잇"
+     "tối",
+     "tối",
+     "또이"
     ]
    ],
    "emotion": "cheerful",
    "emoji": "😄"
   },
   {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Được. Mình cũng muốn thử món ở đây thế.",
+   "rd": "득. 민 꿍 무온 트 먼 어 더이 테.",
+   "ko": "좋아. 나도 여기 음식 먹어보고 싶었어.",
+   "tags": [
+    "expr:thế"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "thử",
+     "thử",
+     "트"
+    ],
+    [
+     "món",
+     "món",
+     "먼"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ]
+   ],
+   "emotion": "excited",
+   "tl_f": "Được thôi. Mình cũng muốn thử món ở đây thế.",
+   "rd_f": "득 토이. 민 꿍 무온 트 먼 어 더이 테.",
+   "emoji": "😆"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Cầm cốc bia lên. Không uống thì không được đâu.",
+   "rd": "껌 꼭 비어 렌. 콩 우옹 티 콩 득 더우.",
+   "ko": "맥주잔 들어. 안 마시면 안 돼.",
+   "tags": [
+    "expr:không"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cầm cốc",
+     "cầm cốc",
+     "껌 꼭"
+    ],
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ]
+   ],
+   "emotion": "amused",
+   "tl_f": "Cầm cốc bia lên nào. Không uống thì phí lắm.",
+   "rd_f": "껌 꼭 비어 렌 나오. 콩 우옹 티 피 람.",
+   "ko_f": "맥주잔 들어. 안 마시면 아깝잖아.",
+   "lemmas_f": [
+    [
+     "Cầm cốc",
+     "cầm cốc",
+     "껌 꼭"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "phí",
+     "phí",
+     "피"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Ừ, mình uống chậm thôi nhé bạn.",
+   "rd": "으, 민 우옹 쩜 토이 녜 반.",
+   "ko": "응, 나 천천히 마실게.",
+   "tags": [
+    "expr:nhé"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "chậm",
+     "chậm",
+     "쩜"
+    ]
+   ],
+   "emotion": "polite"
+  },
+  {
    "num": 5,
    "speaker": "B",
-   "tl": "Một hai ba, dô!",
-   "rd": "못 하이 바, 조!",
-   "ko": "하나 둘 셋, 요!",
+   "tl": "Dô một cái nào! Uống hết đi!",
+   "rd": "조 못 까이 나오! 우옹 헷 디!",
+   "ko": "도 한 번! 다 마셔!",
    "note": "dô = 건배 구호(마시자!)",
    "tags": [
     "expr:dô"
@@ -174,22 +199,57 @@
    "twist": false,
    "lemmas": [
     [
-     "dô",
+     "Dô",
      "dô",
      "조"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "Uống",
+     "uống",
+     "우옹"
     ]
    ],
-   "emotion": "shout"
+   "emotion": "excited",
+   "tl_f": "Dô một cái đi! Uống hết một hơi nào!",
+   "rd_f": "조 못 까이 디! 우옹 헷 못 허이 나오!",
+   "ko_f": "도 한 번! 한 번에 다 마셔!",
+   "lemmas_f": [
+    [
+     "Dô",
+     "dô",
+     "조"
+    ],
+    [
+     "Uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "một hơi",
+     "một hơi",
+     "못 허이"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ]
+   ]
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Dô! Ơ sao cậu nốc cạn luôn thế?",
-   "rd": "조! 어 싸오 꺼우 녹 깐 루온 테?",
-   "ko": "요! 어 왜 잔을 다 비워?",
-   "note": "dô 는 원샷하자는 뜻 · cậu = 너(북부) · nốc cạn = 들이켜 비우다",
+   "tl": "Ơ, dô là uống cạn thế à? {name} không biết!",
+   "rd": "어, 조 라 우옹 깐 테 아? {name} 콩 비엣!",
+   "ko": "어, 도가 다 비우라는 뜻이야? {name}은 몰랐어!",
    "tags": [
     "twist:의외 사실",
+    "expr:không",
     "expr:thế",
     "expr:ơ",
     "expr:dô"
@@ -197,96 +257,99 @@
    "twist": true,
    "lemmas": [
     [
-     "Dô",
+     "dô",
      "dô",
      "조"
     ],
     [
-     "Ơ sao",
-     "ơ sao",
-     "어 싸오"
-    ],
-    [
-     "nốc",
-     "nốc",
-     "녹"
+     "uống",
+     "uống",
+     "우옹"
     ],
     [
      "cạn",
      "cạn",
      "깐"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
     ]
    ],
-   "emotion": "surprised",
-   "emoji": "😮"
+   "emotion": "surprised"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Đến lượt cậu đấy, trăm phần trăm đi nhé!",
-   "rd": "덴 르엇 꺼우 더이, 짬 펀 짬 디 녜!",
-   "ko": "네 차례야, 무조건 원샷이다!",
-   "note": "đến lượt = ~ 차례 · trăm phần trăm = 원샷(100%)",
+   "tl": "Ha ha, thế mà cậu vẫn uống được nhỉ.",
+   "rd": "하 하, 테 마 꺼우 번 우옹 득 니.",
+   "ko": "하하, 그런데도 마시네.",
    "tags": [
-    "expr:nhé"
-   ],
-   "twist": false,
-   "lemmas": [
-    [
-     "lượt",
-     "lượt",
-     "르엇"
-    ],
-    [
-     "trăm",
-     "trăm",
-     "짬"
-    ],
-    [
-     "phần trăm",
-     "phần trăm",
-     "펀 짬"
-    ]
-   ],
-   "emotion": "teasing",
-   "emoji": "😏"
-  },
-  {
-   "num": 8,
-   "speaker": "A",
-   "tl": "Thế từ giờ tớ chỉ \"chạm cốc\" thôi nhé!",
-   "rd": "테 뜨 저 떠 찌 \"짬 꼭\" 토이 녜!",
-   "ko": "그럼 이제부터 난 '잔 부딪치기'만 할래!",
-   "note": "chạm cốc = 잔 부딪치기(가볍게 건배)",
-   "tags": [
-    "expr:nhé",
     "expr:thế"
    ],
    "twist": false,
    "lemmas": [
     [
-     "từ",
-     "từ",
-     "뜨"
+     "vẫn",
+     "vẫn",
+     "번"
     ],
     [
-     "giờ",
-     "giờ",
-     "저"
-    ],
-    [
-     "chỉ",
-     "chỉ",
-     "찌"
-    ],
-    [
-     "chạm cốc",
-     "chạm cốc",
-     "짬 꼭"
+     "uống",
+     "uống",
+     "우옹"
     ]
    ],
    "emotion": "amused",
+   "tl_f": "Ha ha, thế mà bạn vẫn uống được nhỉ.",
+   "rd_f": "하 하, 테 마 반 번 우옹 득 니.",
    "emoji": "😆"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Lần sau phải nói trước nhé. Không thì mình chết mất!",
+   "rd": "런 싸우 파이 노이 쯔억 녜. 콩 티 민 쩻 멋!",
+   "ko": "다음엔 미리 말해 줘. 안 그러면 나 죽어!",
+   "tags": [
+    "expr:không",
+    "expr:nhé"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Lần",
+     "lần",
+     "런"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ],
+    [
+     "chết",
+     "chết",
+     "쩻"
+    ],
+    [
+     "mất",
+     "mất",
+     "멋"
+    ]
+   ],
+   "emotion": "teasing"
   }
  ],
  "twist_type": "reveal",

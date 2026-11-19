@@ -32,10 +32,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Bà ơi, cho cháu xin mật khẩu wifi với ạ.",
-   "rd": "바 어이, 쪼 짜우 씬 멋 커우 와이파이 버이 아.",
-   "ko": "할머니, 와이파이 비밀번호 좀 알려 주세요.",
-   "note": "cho cháu xin … với ạ = ~ 좀 주세요(공손)",
+   "tl": "Bà ơi, mật khẩu wifi là gì ạ?",
+   "rd": "바 어이, 멋 커우 와이파이 라 지 아?",
+   "ko": "할머니, 와이파이 비밀번호가 뭐예요?",
    "tags": [
     "expr:bà ơi"
    ],
@@ -45,6 +44,11 @@
      "mật khẩu",
      "mật khẩu",
      "멋 커우"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
     ]
    ],
    "emotion": "polite",
@@ -53,135 +57,157 @@
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Viết liền \"bathuongchau\", không dấu cháu nhé.",
-   "rd": "비엣 리엔 \"바트엉짜우\", 콩 저우 짜우 녜.",
-   "ko": "‘바트엉짜우’ 붙여 써, 성조는 빼고.",
-   "note": "viết liền = 붙여 쓰다 · dấu = 성조 부호",
+   "tl": "Là \"cháu yêu bà\" nhé. Dễ nhớ lắm.",
+   "rd": "라 \"짜우 이에우 바\" 녜. 제 녀 람.",
+   "ko": "손주가 할머니를 사랑해\"야. 기억하기 쉬워.",
    "tags": [
     "expr:nhé"
    ],
    "twist": false,
    "lemmas": [
     [
-     "Viết",
-     "viết",
-     "비엣"
+     "yêu",
+     "yêu",
+     "이에우"
     ],
     [
-     "liền",
-     "liền",
-     "리엔"
+     "Dễ",
+     "dễ",
+     "제"
     ],
     [
-     "dấu",
-     "dấu",
-     "저우"
+     "nhớ",
+     "nhớ",
+     "녀"
     ]
    ],
-   "emotion": "gentle",
-   "emoji": "🥰"
+   "emotion": "gentle"
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Vâng, bathuongchau. Ơ, không vào được bà ơi.",
-   "rd": "벙, 바트엉짜우. 어, 콩 바오 득 바 어이.",
-   "ko": "네, 바트엉짜우. 어, 안 들어가져요 할머니.",
-   "note": "không vào được = 안 들어가져요",
-   "tags": [
-    "expr:bà ơi"
-   ],
+   "tl": "Dễ thương quá ạ. Cảm ơn bà.",
+   "rd": "제 트엉 꽈 아. 깜 언 바.",
+   "ko": "너무 다정해요. 감사합니다.",
+   "tags": [],
    "twist": false,
-   "lemmas": [],
-   "segs": [
+   "lemmas": [
     [
-     "polite",
-     "Vâng, bathuongchau."
+     "Dễ thương",
+     "dễ thương",
+     "제 트엉"
     ],
     [
-     "surprised",
-     "Ơ, không vào được bà ơi."
+     "Cảm ơn",
+     "cảm ơn",
+     "깜 언"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 4,
    "speaker": "B",
-   "tl": "À bà đổi rồi! Giờ là \"bathuongchaunhieu\" nhé.",
-   "rd": "아 바 도이 조이! 저 라 \"바트엉짜우니에우\" 녜.",
-   "ko": "아 참, 바꿨지! 이제 ‘바트엉짜우니에우’야.",
-   "note": "đổi = 바꾸다",
+   "tl": "Cả nhà dùng được hết nhé.",
+   "rd": "까 냐 중 득 헷 녜.",
+   "ko": "온 가족이 다 쓸 수 있어.",
    "tags": [
-    "expr:nhé",
-    "expr:rồi"
+    "expr:nhé"
    ],
    "twist": false,
    "lemmas": [
     [
-     "đổi",
-     "đổi",
-     "도이"
+     "Cả",
+     "cả",
+     "까"
     ],
     [
-     "Giờ",
-     "giờ",
-     "저"
+     "nhà",
+     "nhà",
+     "냐"
+    ],
+    [
+     "dùng",
+     "dùng",
+     "중"
     ]
    ],
-   "emotion": "amused",
-   "emoji": "😂"
+   "emotion": "cheerful",
+   "emoji": "😊"
   },
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Vâng được rồi ạ! Sao bà lại đổi thế ạ?",
-   "rd": "벙 득 조이 아! 싸오 바 라이 도이 테 아?",
-   "ko": "네, 됐어요! 근데 왜 바꾸셨어요?",
-   "note": "lại = 또·다시",
+   "tl": "Vâng ạ. Cháu kết nối được rồi.",
+   "rd": "벙 아. 짜우 껫 노이 득 조이.",
+   "ko": "네. 연결됐어요.",
    "tags": [
     "expr:rồi"
    ],
    "twist": false,
    "lemmas": [
     [
-     "đổi",
-     "đổi",
-     "도이"
+     "kết nối",
+     "kết nối",
+     "껫 노이"
     ]
    ],
-   "segs": [
-    [
-     "cheerful",
-     "Vâng được rồi ạ!"
-    ],
-    [
-     "surprised",
-     "Sao bà lại đổi thế ạ?"
-    ]
-   ],
-   "emoji": "😲"
+   "emotion": "polite"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Tại hàng xóm toàn dùng chùa thôi.",
-   "rd": "따이 항 쏨 또안 중 쭈어 토이.",
-   "ko": "이웃들이 허구한 날 공짜로 써대서.",
-   "note": "dùng chùa = 공짜로 쓰다(북부 구어) · toàn = 늘",
-   "tags": [
-    "expr:toàn"
-   ],
+   "tl": "Hàng xóm cũng hay hỏi mật khẩu lắm.",
+   "rd": "항 쏨 꿍 하이 호이 멋 커우 람.",
+   "ko": "이웃들도 비밀번호를 자주 물어봐.",
+   "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Tại",
-     "tại",
-     "따이"
-    ],
-    [
-     "hàng xóm",
+     "Hàng xóm",
      "hàng xóm",
      "항 쏨"
+    ],
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ],
+    [
+     "mật khẩu",
+     "mật khẩu",
+     "멋 커우"
+    ]
+   ],
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Ôi, cả phố toàn dùng mật khẩu của bà rồi! Thôi chết!",
+   "rd": "오이, 까 포 또안 중 멋 커우 꾸어 바 조이! 토이 쩻!",
+   "ko": "어머, 동네 사람들이 전부 할머니 비밀번호를 쓰고 있어요! 큰일났어요!",
+   "tags": [
+    "expr:toàn",
+    "expr:rồi",
+    "expr:thôi chết"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "Ôi",
+     "ôi",
+     "오이"
+    ],
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "phố",
+     "phố",
+     "포"
     ],
     [
      "toàn",
@@ -194,77 +220,47 @@
      "중"
     ],
     [
-     "chùa",
-     "chùa",
-     "쭈어"
-    ]
-   ],
-   "emotion": "teasing"
-  },
-  {
-   "num": 7,
-   "speaker": "A",
-   "tl": "Ơ, sao vẫn hai chục người đang dùng thế ạ?",
-   "rd": "어, 싸오 번 하이 쭉 응어이 당 중 테 아?",
-   "ko": "어, 왜 아직도 스무 명이나 쓰고 있어요?",
-   "note": "hai chục = 스물 · vẫn = 아직도",
-   "tags": [],
-   "twist": true,
-   "lemmas": [
-    [
-     "vẫn",
-     "vẫn",
-     "번"
+     "mật khẩu",
+     "mật khẩu",
+     "멋 커우"
     ],
-    [
-     "chục",
-     "chục",
-     "쭉"
-    ],
-    [
-     "người",
-     "người",
-     "응어이"
-    ],
-    [
-     "dùng",
-     "dùng",
-     "중"
-    ]
-   ],
-   "emotion": "surprised",
-   "emoji": "😮"
-  },
-  {
-   "num": 8,
-   "speaker": "B",
-   "tl": "Thôi chết! Bà lại đi mách cả xóm rồi!",
-   "rd": "토이 쩻! 바 라이 디 마익 까 쏨 조이!",
-   "ko": "아차! 내가 동네방네 다 일러 줬네!",
-   "note": "thôi chết = 아차 · mách = 일러 주다",
-   "tags": [
-    "expr:rồi",
-    "expr:thôi chết"
-   ],
-   "twist": false,
-   "lemmas": [
     [
      "chết",
      "chết",
      "쩻"
-    ],
-    [
-     "mách cả",
-     "mách cả",
-     "마익 까"
-    ],
-    [
-     "xóm",
-     "xóm",
-     "쏨"
     ]
    ],
-   "emotion": "flustered"
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Không sao đâu. Bà đổi thành \"cháu {name} yêu bà\" nhé.",
+   "rd": "콩 싸오 더우. 바 도이 탄 \"짜우 {name} 이에우 바\" 녜.",
+   "ko": "괜찮아. \"손주 {name}이 할머니를 사랑해\"로 바꿀게.",
+   "tags": [
+    "expr:nhé"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "đổi",
+     "đổi",
+     "도이"
+    ],
+    [
+     "thành",
+     "thành",
+     "탄"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
   }
  ],
  "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_home_s2_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정",

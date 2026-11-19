@@ -31,146 +31,134 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Cháu gọi xe à? Đội mũ vào đi cháu.",
-   "rd": "짜우 고이 쎄 아? 도이 무 바오 디 짜우.",
-   "ko": "오토바이 부른 거지? 헬멧 써.",
+   "tl": "Cháu đi đâu thế? Đội mũ vào nhé.",
+   "rd": "짜우 디 더우 테? 도이 무 바오 녜.",
+   "ko": "어디 가? 헬멧 써.",
    "tags": [
     "expr:cháu",
     "expr:mũ"
    ],
    "twist": false,
    "lemmas": [
-    [
-     "gọi",
-     "gọi",
-     "고이"
-    ],
-    [
-     "Đội",
-     "đội",
-     "도이"
-    ],
-    [
-     "mũ",
-     "mũ",
-     "무"
-    ]
-   ],
-   "emotion": "cheerful",
-   "note": "gọi xe = 차 부르다 · mũ = 헬멧(북부, 남부는 nón)"
-  },
-  {
-   "num": 2,
-   "speaker": "A",
-   "tl": "Vâng, cháu cảm ơn. Mà mũ này hơi chật chú ạ.",
-   "rd": "벙, 짜우 깜 언. 마 무 나이 허이 쩟 쭈 아.",
-   "ko": "네, 고맙습니다. 근데 헬멧이 좀 작아요 아저씨.",
-   "tags": [
-    "expr:cháu",
-    "expr:mũ"
-   ],
-   "twist": false,
-   "lemmas": [
-    [
-     "cảm ơn",
-     "cảm ơn",
-     "깜 언"
-    ],
-    [
-     "mũ",
-     "mũ",
-     "무"
-    ],
-    [
-     "hơi",
-     "hơi",
-     "허이"
-    ],
-    [
-     "chật",
-     "chật",
-     "쩟"
-    ]
-   ],
-   "emotion": "polite",
-   "note": "chật = 꽉 끼다 · chú ạ = 아저씨(공손)",
-   "emoji": "🙏"
-  },
-  {
-   "num": 3,
-   "speaker": "B",
-   "tl": "Đội tạm đi! Mà app bị lỗi rồi, cháu đi đâu đấy?",
-   "rd": "도이 땀 디! 마 앱 비 로이 조이, 짜우 디 더우 더이?",
-   "ko": "일단 그냥 써! 근데 앱이 오류 났네, 어디 가?",
-   "tags": [
-    "expr:cháu",
-    "expr:tạm"
-   ],
-   "twist": false,
-   "lemmas": [
-    [
-     "Đội",
-     "đội",
-     "도이"
-    ],
-    [
-     "tạm",
-     "tạm",
-     "땀"
-    ],
-    [
-     "bị",
-     "bị",
-     "비"
-    ],
-    [
-     "lỗi",
-     "lỗi",
-     "로이"
-    ],
     [
      "đâu",
      "đâu",
      "더우"
+    ],
+    [
+     "Đội",
+     "đội",
+     "도이"
+    ],
+    [
+     "mũ",
+     "mũ",
+     "무"
     ]
    ],
-   "emotion": "amused",
-   "note": "đội tạm = 일단 쓰다 · bị lỗi = 오류 나다",
-   "emoji": "😆"
+   "note": "mũ = 헬멧(북부, 남부는 nón)",
+   "emotion": "cheerful",
+   "emoji": "😊"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Cháu đi Hồ Tây ạ. Cảm ơn chú.",
+   "rd": "짜우 디 호 떠이 아. 깜 언 쭈.",
+   "ko": "서호로 가요. 감사합니다.",
+   "tags": [
+    "expr:cháu"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hồ Tây",
+     "hồ tây",
+     "호 떠이"
+    ],
+    [
+     "Cảm ơn",
+     "cảm ơn",
+     "깜 언"
+    ]
+   ],
+   "note": "chú ạ = 아저씨(공손)",
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Hồ Tây à? Gần đây thôi.",
+   "rd": "호 떠이 아? 건 더이 토이.",
+   "ko": "서호? 여기서 가까워.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hồ Tây",
+     "hồ tây",
+     "호 떠이"
+    ],
+    [
+     "Gần",
+     "gần",
+     "건"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Dạ, cho cháu ra Hồ… Hà Tây nhé chú.",
-   "rd": "자, 쪼 짜우 자 호… 하 떠이 녜 쭈.",
-   "ko": "호… 하떠이로 가 주세요, 아저씨.",
+   "tl": "Không, cháu nói Hà Tây cơ. Tạm đi xa một chút.",
+   "rd": "콩, 짜우 노이 하 떠이 꺼. 땀 디 싸 못 쭛.",
+   "ko": "아니, 하떠이라고 했어요. 좀 멀리 가 주세요.",
    "tags": [
     "twist:말실수",
-    "expr:cháu"
+    "expr:cháu",
+    "expr:tạm",
+    "expr:cơ"
    ],
    "twist": true,
    "lemmas": [
     [
-     "Hồ",
-     "hồ",
-     "호"
+     "nói",
+     "nói",
+     "노이"
     ],
     [
-     "Hà Tây",
-     "hà tây",
-     "하 떠이"
+     "Hà Tây cơ",
+     "hà tây cơ",
+     "하 떠이 꺼"
+    ],
+    [
+     "Tạm",
+     "tạm",
+     "땀"
+    ],
+    [
+     "một chút",
+     "một chút",
+     "못 쭛"
     ]
    ],
-   "emotion": "polite",
-   "note": "Hồ Tây(서호)를 Hà Tây로 잘못 말함"
+   "emotion": "flustered"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Hà Tây á? Xa thế, ba trăm nghìn đấy nhé!",
-   "rd": "하 떠이 아? 싸 테, 바 짬 응인 더이 녜!",
-   "ko": "하떠이? 엄청 먼데, 30만 동이다!",
-   "tags": [],
+   "tl": "Hà Tây? Đó là vùng ngoại thành cũ đấy. Nhầm rồi cháu.",
+   "rd": "하 떠이? 도 라 붕 응오아이 탄 꾸 더이. 념 조이 짜우.",
+   "ko": "하떠이? 그건 옛 외곽 지역이야. 잘못 말한 거야.",
+   "tags": [
+    "expr:cháu",
+    "expr:nhầm"
+   ],
    "twist": false,
    "lemmas": [
     [
@@ -179,98 +167,44 @@
      "하 떠이"
     ],
     [
-     "á",
-     "á",
-     "아"
+     "vùng",
+     "vùng",
+     "붕"
     ],
     [
-     "trăm",
-     "trăm",
-     "짬"
+     "ngoại thành",
+     "ngoại thành",
+     "응오아이 탄"
     ],
     [
-     "nghìn",
-     "nghìn",
-     "응인"
+     "cũ",
+     "cũ",
+     "꾸"
+    ],
+    [
+     "Nhầm",
+     "nhầm",
+     "념"
     ]
    ],
-   "emotion": "surprised",
-   "note": "xa thế = 그렇게 멀어 · ba trăm nghìn = 30만(북부 nghìn)",
-   "emoji": "😲"
+   "emotion": "surprised"
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Vâng… vâng ạ. Ơ, sao lại ra đường cao tốc hả chú?",
-   "rd": "벙… 벙 아. 어, 싸오 라이 자 드엉 까오 똑 하 쭈?",
-   "ko": "네… 알겠어요. 어, 왜 고속도로로 나가요 아저씨?",
-   "tags": [],
-   "twist": false,
-   "lemmas": [
-    [
-     "đường cao tốc",
-     "đường cao tốc",
-     "드엉 까오 똑"
-    ]
-   ],
-   "segs": [
-    [
-     "polite",
-     "Vâng… vâng ạ."
-    ],
-    [
-     "surprised",
-     "Ơ, sao lại ra đường cao tốc hả chú?"
-    ]
-   ],
-   "note": "đường cao tốc = 고속도로"
-  },
-  {
-   "num": 7,
-   "speaker": "B",
-   "tl": "Thì đi Hà Tây chẳng đi đường này à!",
-   "rd": "티 디 하 떠이 짱 디 드엉 나이 아!",
-   "ko": "하떠이 가려면 이 길로 가야지!",
-   "tags": [],
-   "twist": false,
-   "lemmas": [
-    [
-     "Hà Tây",
-     "hà tây",
-     "하 떠이"
-    ],
-    [
-     "chẳng",
-     "chẳng",
-     "짱"
-    ],
-    [
-     "đường",
-     "đường",
-     "드엉"
-    ]
-   ],
-   "emotion": "teasing",
-   "note": "chẳng … à = ~ 아니고 뭐야(북부 반문)",
-   "emoji": "😜"
-  },
-  {
-   "num": 8,
-   "speaker": "A",
-   "tl": "Chết, cháu nhầm! Hồ Tây cơ chú ơi, quay lại giúp cháu!",
-   "rd": "쩻, 짜우 념! 호 떠이 꺼 쭈 어이, 꽈이 라이 줍 짜우!",
-   "ko": "아차, 잘못 말했어요! 호떠이요 아저씨, 돌아가 주세요!",
+   "tl": "Ôi, {name} nhầm tên. Cháu muốn đi hồ lớn ấy ạ.",
+   "rd": "오이, {name} 념 뗀. 짜우 무온 디 호 런 어이 아.",
+   "ko": "어머, {name}이 이름을 잘못 말했어요. 큰 호수로 가고 싶어요.",
    "tags": [
     "expr:cháu",
-    "expr:nhầm",
-    "expr:cơ"
+    "expr:nhầm"
    ],
    "twist": false,
    "lemmas": [
     [
-     "Chết",
-     "chết",
-     "쩻"
+     "Ôi",
+     "ôi",
+     "오이"
     ],
     [
      "nhầm",
@@ -278,18 +212,95 @@
      "념"
     ],
     [
-     "Hồ Tây cơ",
-     "hồ tây cơ",
-     "호 떠이 꺼"
+     "tên",
+     "tên",
+     "뗀"
     ],
     [
-     "giúp",
-     "giúp",
-     "줍"
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "hồ",
+     "hồ",
+     "호"
+    ],
+    [
+     "lớn",
+     "lớn",
+     "런"
+    ],
+    [
+     "ấy",
+     "ấy",
+     "어이"
     ]
    ],
-   "emotion": "flustered",
-   "note": "chết = 아차 · nhầm = 잘못 알다(북부) · cơ = 정정 말끝"
+   "emotion": "worried",
+   "emoji": "😟"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Được, chú hiểu rồi. Đi Hồ Tây nhé.",
+   "rd": "득, 쭈 히에우 조이. 디 호 떠이 녜.",
+   "ko": "알겠어, 이해했어. 서호로 가자.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hiểu",
+     "hiểu",
+     "히에우"
+    ],
+    [
+     "Hồ Tây",
+     "hồ tây",
+     "호 떠이"
+    ]
+   ],
+   "emotion": "amused",
+   "emoji": "😂"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Cảm ơn chú. Lần sau cháu nói rõ hơn.",
+   "rd": "깜 언 쭈. 런 싸우 짜우 노이 조 헌.",
+   "ko": "감사합니다. 다음엔 더 정확히 말할게요.",
+   "tags": [
+    "expr:cháu"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cảm ơn",
+     "cảm ơn",
+     "깜 언"
+    ],
+    [
+     "Lần",
+     "lần",
+     "런"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "rõ",
+     "rõ",
+     "조"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ]
+   ],
+   "emotion": "shy"
   }
  ],
  "twist_type": "chaos",

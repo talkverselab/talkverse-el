@@ -1,0 +1,29 @@
+twist 6
+read bát=밧 chơi=쩌이 mãi=마이 nhé=녜 quý=꾸이 thế=테 tranh=짜인 vâng=벙 ôi=오이 đấy=더이 ơ=어 ự=으
+expr ra|nhà|ai cũng|thấy chưa|nhiều quá
+note 1 ra = 나오다 · cả nhà = 온 가족 · đợi mãi = 한참 기다리다
+note 2 đông = 사람이 많다 · thế = 북부 말끝
+note 3 con cháu = 자손 · về chơi = 놀러 오다
+note 4 chào cả nhà = 온 가족에게 인사
+note 5 thấy chưa = 봤지 · tranh nhau gắp = 서로 앞다퉈 집어 주다
+note 6 카오스: đầy ự = 넘치게 가득 · nhiều quá = 너무 많아요
+note 7 người một nhà = 한식구 · quý = 아끼다 — 심쿵(다정함)
+note 8 ăn sạch = 남김없이 먹다
+[m]
+1 B cheerful | Ra ăn cơm đi cháu, cả nhà đợi mãi. | 나와서 밥 먹어, 온 식구가 한참 기다렸어.
+2 A surprised | Vâng ạ! Ơ sao hôm nay đông thế hả bà? | 네! 어, 오늘 왜 이렇게 사람이 많아요, 할머니?
+3 B gentle | Con cháu bà về chơi đấy. Ngồi xuống đi cháu. | 할머니 자식 손주들 놀러 왔어. 어서 앉아.
+4 A polite | Vâng… cháu chào cả nhà ạ. | 네… 모두 안녕하세요.
+5 B amused | Thấy chưa, ai cũng tranh nhau gắp cho cháu kìa. | 봤지, 다들 너한테 반찬 집어 주려고 난리네.
+6 A tsukkomi | Ôi… đầy ự cả bát rồi! Nhiều quá bà ơi! | 아이고… 밥그릇이 수북해요! 너무 많아요, 할머니!
+7 B gentle | Cứ ăn đi. Người một nhà cả, bà quý cháu lắm. | 그냥 먹어. 다 한식구인데 뭐, 할머니가 너 참 예뻐해.
+8 A cheerful | Vâng… thế cháu ăn sạch chỗ này nhé bà! | 네… 그럼 저 이거 남김없이 다 먹을게요, 할머니!
+[f]
+1 B cheerful | Ra ăn cơm đi cháu, cả nhà đợi mãi. | 나와서 밥 먹어, 온 식구가 한참 기다렸어.
+2 A surprised | Vâng ạ! Ơ sao hôm nay đông thế hả bà? | 네! 어, 오늘 왜 이렇게 사람이 많아요, 할머니?
+3 B gentle | Con cháu bà về chơi đấy. Ngồi xuống đi cháu. | 할머니 자식 손주들 놀러 왔어. 어서 앉아.
+4 A polite | Vâng… cháu chào cả nhà ạ. | 네… 모두 안녕하세요.
+5 B amused | Thấy chưa, ai cũng tranh nhau gắp cho cháu kìa. | 봤지, 다들 너한테 반찬 집어 주려고 난리네.
+6 A tsukkomi | Ôi… đầy ự cả bát rồi! Nhiều quá bà ơi! | 아이고… 밥그릇이 수북해요! 너무 많아요, 할머니!
+7 B gentle | Cứ ăn đi. Người một nhà cả, bà quý cháu lắm. | 그냥 먹어. 다 한식구인데 뭐, 할머니가 너 참 예뻐해.
+8 A cheerful | Vâng… thế cháu ăn sạch chỗ này nhé bà! | 네… 그럼 저 이거 남김없이 다 먹을게요, 할머니!

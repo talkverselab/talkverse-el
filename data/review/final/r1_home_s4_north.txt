@@ -1,29 +1,23 @@
 twist 7
-read cơ=꺼 khoe=코애 khua=쿠어 nhé=녜 thế=테 vâng=벙 đấy=더이 ơ=어
+read cơ=꺼 khoe=코애 khua=쿠어 nhé=녜 thế=테 vâng=벙 đấy=더이 ơ=어 già=야 hiệu=히에우
 expr mẹ|quên mất|không sao|luôn
-note 1 gọi hình = 영상통화(구어) · bên Hàn = 한국 쪽
-note 2 mẹ = 엄마 · cái nào = 어디 한번(재촉)
-note 3 cơ mà = 근데(북부)
-note 4 không sao = 괜찮아 · khua tay múa chân = 손짓 발짓
-note 5 cứ … suốt = 계속 ~만
-note 6 khoe = 자랑하다 · thích mê = 푹 빠지다
-note 7 반전: 학습자는 뒷전(무시) · quên mất = 까맣게 잊다
-note 8 ở đấy luôn = 거기 아예 살아 — 카오스 한 방
+note 2 mẹ = 엄마
+note 7 quên mất = 까맣게 잊다
 [m]
-1 A polite | Bà ơi, cháu gọi hình cho mẹ bên Hàn nhé ạ. | 할머니, 한국에 있는 엄마한테 영상통화할게요.
-2 B cheerful | Ừ, gọi đi! Cho bà chào mẹ cháu cái nào. | 그래, 걸어 봐! 할머니도 엄마한테 인사 좀 하자.
-3 A gentle | Vâng… cơ mà mẹ cháu không biết tiếng Việt đâu ạ. | 네… 근데 엄마는 베트남어 아예 몰라요.
-4 B amused | Không sao! Bà với mẹ cháu khua tay múa chân. | 괜찮아! 할머니랑 엄마는 손짓 발짓으로 하면 돼.
-5 A surprised | Ơ… sao hai bà cứ cười suốt thế ạ? | 어… 왜 두 분이 계속 웃기만 하세요?
-6 B excited | Bà khoe đồ ăn đây này, mẹ cháu thích mê! | 음식 자랑하는 중인데, 너희 엄마가 완전 좋아해!
-7 A tsukkomi | Mẹ ơi? Mẹ… mẹ quên mất con rồi à? | 엄마? 엄마… 저 잊으셨어요?
-8 B teasing | Mẹ cháu bảo: "Ở đấy luôn đi, đừng về nữa!" | 엄마가 ‘거기서 그냥 살아, 다신 오지 마!’래.
+1 A cheerful | Bà ơi, mẹ cháu gọi video. Bà chào mẹ được không ạ? | 할머니, 엄마가 영상통화 중이에요. 엄마한테 인사해 주실래요?
+2 B excited | Được chứ! Bà muốn gặp mẹ cháu lắm. | 물론이지! 할머니도 엄마 보고 싶었어.
+3 A polite | Mẹ ơi, đây là bà chủ nhà. Bà tốt lắm ạ. | 엄마, 이쪽은 집주인 할머니예요. 정말 친절하세요.
+4 B cheerful | Chào mẹ cháu! Bà nấu ăn ngon lắm nhé. | 손주 엄마 안녕! 할머니가 요리 정말 잘해.
+5 A amused | Hai người nói chuyện vui quá. | 두 분 이야기 정말 재미있네요.
+6 B excited | Bà quên tiếng Hàn rồi. Không sao, ra hiệu được luôn! | 할머니 한국말 잊어버리셨어. 괜찮아, 몸짓으로 하면 돼!
+7 A surprised | Ơ, bà với mẹ nói chuyện quên mất cháu luôn à? | 어, 할머니랑 엄마가 이야기하시다 저를 완전히 잊으셨어요?
+8 B gentle | Không sao đâu cháu. Hai bà già đang vui mà. | 괜찮아. 두 할머니가 즐거워하고 있잖아.
 [f]
-1 A polite | Bà ơi, cháu gọi hình cho mẹ bên Hàn nhé ạ. | 할머니, 한국에 있는 엄마한테 영상통화할게요.
-2 B cheerful | Ừ, gọi đi! Cho bà chào mẹ cháu cái nào. | 그래, 걸어 봐! 할머니도 엄마한테 인사 좀 하자.
-3 A gentle | Vâng… cơ mà mẹ cháu không biết tiếng Việt đâu ạ. | 네… 근데 엄마는 베트남어 아예 몰라요.
-4 B amused | Không sao! Bà với mẹ cháu khua tay múa chân. | 괜찮아! 할머니랑 엄마는 손짓 발짓으로 하면 돼.
-5 A surprised | Ơ… sao hai bà cứ cười suốt thế ạ? | 어… 왜 두 분이 계속 웃기만 하세요?
-6 B excited | Bà khoe đồ ăn đây này, mẹ cháu thích mê! | 음식 자랑하는 중인데, 너희 엄마가 완전 좋아해!
-7 A tsukkomi | Mẹ ơi? Mẹ… mẹ quên mất con rồi à? | 엄마? 엄마… 저 잊으셨어요?
-8 B teasing | Mẹ cháu bảo: "Ở đấy luôn đi, đừng về nữa!" | 엄마가 ‘거기서 그냥 살아, 다신 오지 마!’래.
+1 A cheerful | Bà ơi, mẹ cháu gọi video. Bà chào mẹ được không ạ? | 할머니, 엄마가 영상통화 중이에요. 엄마한테 인사해 주실래요?
+2 B excited | Được chứ! Bà muốn gặp mẹ cháu lắm. | 물론이지! 할머니도 엄마 보고 싶었어.
+3 A polite | Mẹ ơi, đây là bà chủ nhà. Bà tốt lắm ạ. | 엄마, 이쪽은 집주인 할머니예요. 정말 친절하세요.
+4 B cheerful | Chào mẹ cháu! Bà nấu ăn ngon lắm nhé. | 손주 엄마 안녕! 할머니가 요리 정말 잘해.
+5 A amused | Hai người nói chuyện vui quá. | 두 분 이야기 정말 재미있네요.
+6 B excited | Bà quên tiếng Hàn rồi. Không sao, ra hiệu được luôn! | 할머니 한국말 잊어버리셨어. 괜찮아, 몸짓으로 하면 돼!
+7 A surprised | Ơ, bà với mẹ nói chuyện quên mất cháu luôn à? | 어, 할머니랑 엄마가 이야기하시다 저를 완전히 잊으셨어요?
+8 B gentle | Không sao đâu cháu. Hai bà già đang vui mà. | 괜찮아. 두 할머니가 즐거워하고 있잖아.

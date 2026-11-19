@@ -33,18 +33,23 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Em ơi, cốc trà sữa này của em à?",
-   "rd": "엠 어이, 꼭 짜 스어 나이 꾸어 엠 아?",
-   "ko": "얘, 이 밀크티 네 거니?",
+   "tl": "Em ơi, chị nhận nhầm cốc trà sữa của em rồi.",
+   "rd": "엠 어이, 찌 년 념 꼭 짜 스어 꾸어 엠 조이.",
+   "ko": "야, 내가 네 밀크티를 잘못 받았네.",
    "tags": [
     "expr:cốc"
    ],
    "twist": false,
    "lemmas": [
     [
-     "cốc",
-     "cốc",
-     "꼭"
+     "nhận",
+     "nhận",
+     "년"
+    ],
+    [
+     "nhầm cốc",
+     "nhầm cốc",
+     "념 꼭"
     ],
     [
      "trà",
@@ -57,303 +62,221 @@
      "스어"
     ]
    ],
-   "emotion": "polite",
    "note": "cốc = 컵(북부, 남부는 ly) · của em à = 네 거야?",
-   "emoji": "🙏"
+   "emotion": "polite"
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Không ạ, em gọi cà phê đen cơ chị ơi.",
-   "rd": "콩 아, 엠 고이 까 페 댄 꺼 찌 어이.",
-   "ko": "아니요, 전 블랙커피 시켰는데요.",
+   "tl": "Ơ, cốc của em cơ à?",
+   "rd": "어, 꼭 꾸어 엠 꺼 아?",
+   "ko": "어, 제 컵이에요?",
    "tags": [
+    "expr:cốc",
     "expr:cơ"
    ],
    "twist": false,
    "lemmas": [
-    [
-     "gọi",
-     "gọi",
-     "고이"
-    ],
-    [
-     "cà phê",
-     "cà phê",
-     "까 페"
-    ],
-    [
-     "đen cơ",
-     "đen cơ",
-     "댄 꺼"
-    ]
-   ],
-   "emotion": "polite",
-   "note": "cơ = 북부 정정 말끝(~인데요)"
-  },
-  {
-   "num": 3,
-   "speaker": "B",
-   "tl": "Thế chắc của chị rồi. Ơ, trên cốc ghi gì này.",
-   "rd": "테 짝 꾸어 찌 조이. 어, 쩬 꼭 기 지 나이.",
-   "ko": "그럼 내 건가 보네. 어, 컵에 뭐라고 적혀 있네.",
-   "tags": [
-    "expr:cốc",
-    "expr:chắc"
-   ],
-   "twist": false,
-   "lemmas": [
-    [
-     "Thế chắc",
-     "thế chắc",
-     "테 짝"
-    ],
-    [
-     "trên",
-     "trên",
-     "쩬"
-    ],
     [
      "cốc",
      "cốc",
      "꼭"
     ],
     [
-     "gì",
-     "gì",
-     "지"
+     "cơ",
+     "cơ",
+     "꺼"
     ]
    ],
-   "segs": [
+   "note": "cơ = 북부 정정 말끝(~인데요)",
+   "emotion": "surprised",
+   "emoji": "😲"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Có tờ giấy nhỏ dán ở đáy cốc đấy.",
+   "rd": "꼬 떠 저이 뇨 잔 어 다이 꼭 더이.",
+   "ko": "컵 바닥에 작은 메모가 붙어 있어.",
+   "tags": [
+    "expr:cốc"
+   ],
+   "twist": false,
+   "lemmas": [
     [
-     "polite",
-     "Thế chắc của chị rồi."
+     "tờ",
+     "tờ",
+     "떠"
     ],
     [
-     "surprised",
-     "Ơ, trên cốc ghi gì này."
+     "giấy",
+     "giấy",
+     "저이"
+    ],
+    [
+     "nhỏ",
+     "nhỏ",
+     "뇨"
+    ],
+    [
+     "dán",
+     "dán",
+     "잔"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đáy cốc",
+     "đáy cốc",
+     "다이 꼭"
     ]
    ],
-   "note": "chắc … rồi = ~인가 보다 · ghi = 적다",
-   "emoji": "😲"
+   "emotion": "amused",
+   "emoji": "😂"
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Ghi gì thế chị? Em không nhìn rõ ạ.",
-   "rd": "기 지 테 찌? 엠 콩 년 조 아.",
-   "ko": "뭐라고 적혀 있어요? 잘 안 보여요.",
+   "tl": "Giấy gì thế chị?",
+   "rd": "저이 지 테 찌?",
+   "ko": "무슨 메모예요?",
    "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "Giấy",
+     "giấy",
+     "저이"
+    ],
     [
      "gì",
      "gì",
      "지"
-    ],
-    [
-     "nhìn",
-     "nhìn",
-     "년"
-    ],
-    [
-     "rõ",
-     "rõ",
-     "조"
     ]
    ],
-   "emotion": "surprised",
-   "note": "không nhìn rõ = 잘 안 보이다",
-   "emoji": "😲"
+   "emotion": "neutral"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "\"Anh đẹp trai bàn số năm.\"",
-   "rd": "\"안 뎁 짜이 반 쏘 남.\"",
-   "ko": "'5번 테이블 잘생긴 오빠'래.",
-   "tags": [],
+   "tl": "Chắc là của nhân viên viết cho em.",
+   "rd": "짝 라 꾸어 년 비엔 비엣 쪼 엠.",
+   "ko": "점원이 너한테 쓴 거 같은데.",
+   "tags": [
+    "expr:chắc"
+   ],
    "twist": false,
    "lemmas": [
     [
-     "đẹp trai",
-     "đẹp trai",
-     "뎁 짜이"
+     "Chắc",
+     "chắc",
+     "짝"
     ],
     [
-     "bàn",
-     "bàn",
-     "반"
+     "nhân viên",
+     "nhân viên",
+     "년 비엔"
     ],
     [
-     "số",
-     "số",
-     "쏘"
+     "viết",
+     "viết",
+     "비엣"
     ]
    ],
-   "emotion": "teasing",
-   "note": "",
-   "tl_f": "\"Chị xinh gái bàn số năm.\"",
-   "rd_f": "\"찌 씬 가이 반 쏘 남.\"",
-   "ko_f": "'5번 테이블 예쁜 언니'래.",
-   "lemmas_f": [
-    [
-     "xinh gái",
-     "xinh gái",
-     "씬 가이"
-    ],
-    [
-     "bàn",
-     "bàn",
-     "반"
-    ],
-    [
-     "số",
-     "số",
-     "쏘"
-    ]
-   ]
+   "emotion": "teasing"
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Ơ, bàn số năm là bàn em mà! Thật á chị?",
-   "rd": "어, 반 쏘 남 라 반 엠 마! 텃 아 찌?",
-   "ko": "어, 5번 테이블 제 자리인데요! 진짜요?",
-   "tags": [],
+   "tl": "Em kết anh đấy”… ngại quá chị ơi!",
+   "rd": "엠 껫 안 더이”… 응아이 꽈 찌 어이!",
+   "ko": "오빠 마음에 들어요”라니… 너무 민망해요!",
+   "tags": [
+    "expr:kết",
+    "expr:ngại"
+   ],
    "twist": true,
    "lemmas": [
-    [
-     "bàn",
-     "bàn",
-     "반"
-    ],
-    [
-     "số",
-     "số",
-     "쏘"
-    ],
-    [
-     "bàn",
-     "bàn",
-     "반"
-    ],
-    [
-     "Thật",
-     "thật",
-     "텃"
-    ],
-    [
-     "á",
-     "á",
-     "아"
-    ]
-   ],
-   "emotion": "surprised",
-   "note": "thật á = 진짜요?(북부)"
-  },
-  {
-   "num": 7,
-   "speaker": "B",
-   "tl": "Nhân viên kết em rồi đấy! Nhìn em cũng đáng yêu mà.",
-   "rd": "년 비엔 껫 엠 조이 더이! 년 엠 꿍 당 이에우 마.",
-   "ko": "직원이 너 찜했나 보네! 누나가 봐도 넌 귀엽긴 해.",
-   "tags": [
-    "expr:kết"
-   ],
-   "twist": false,
-   "lemmas": [
-    [
-     "Nhân viên",
-     "nhân viên",
-     "년 비엔"
-    ],
     [
      "kết",
      "kết",
      "껫"
     ],
     [
-     "Nhìn",
-     "nhìn",
-     "년"
-    ],
-    [
-     "đáng",
-     "đáng",
-     "당"
-    ],
-    [
-     "yêu",
-     "yêu",
-     "이에우"
+     "ngại",
+     "ngại",
+     "응아이"
     ]
    ],
-   "segs": [
+   "emotion": "flustered",
+   "tl_f": "Anh kết em đấy”… ngại quá chị ơi!",
+   "rd_f": "안 껫 엠 더이”… 응아이 꽈 찌 어이!",
+   "ko_f": "마음에 들어요”라니… 너무 민망해요!"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Hay thật, chị chưa thấy ai được thế bao giờ.",
+   "rd": "하이 텃, 찌 쯔어 터이 아이 득 테 바오 저.",
+   "ko": "대박이네, 이런 일 처음 봐.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
     [
-     "amused",
-     "Nhân viên kết em rồi đấy!"
+     "thật",
+     "thật",
+     "텃"
     ],
     [
-     "teasing",
-     "Nhìn em cũng đáng yêu mà."
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "bao giờ",
+     "bao giờ",
+     "바오 저"
     ]
    ],
-   "note": "kết = 마음에 들다(북부 구어, 찜하다)",
-   "ko_f": "직원이 너 찜했나 보네! 언니가 봐도 넌 귀엽긴 해.",
-   "emoji": "😏"
+   "emotion": "cheerful"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Ôi chị đừng uống cốc đấy nhé! Em ngại chết mất.",
-   "rd": "오이 찌 등 우옹 꼭 더이 녜! 엠 응아이 쩻 멋.",
-   "ko": "아 누나, 그 컵 마시지 마세요! 부끄러워 죽겠어요.",
+   "tl": "Chị đừng kể ai nhé, em ngại lắm.",
+   "rd": "찌 등 께 아이 녜, 엠 응아이 람.",
+   "ko": "아무한테도 말하지 마세요, 진짜 부끄러워요.",
    "tags": [
-    "expr:cốc",
     "expr:ngại"
    ],
    "twist": false,
    "lemmas": [
-    [
-     "Ôi",
-     "ôi",
-     "오이"
-    ],
     [
      "đừng",
      "đừng",
      "등"
     ],
     [
-     "uống",
-     "uống",
-     "우옹"
-    ],
-    [
-     "cốc",
-     "cốc",
-     "꼭"
+     "kể",
+     "kể",
+     "께"
     ],
     [
      "ngại",
      "ngại",
      "응아이"
-    ],
-    [
-     "chết",
-     "chết",
-     "쩻"
-    ],
-    [
-     "mất",
-     "mất",
-     "멋"
     ]
    ],
-   "emotion": "flustered",
-   "note": "đừng … nhé = ~하지 마요 · ngại chết mất = 부끄러워 죽겠다",
-   "ko_f": "아 언니, 그 컵 마시지 마세요! 부끄러워 죽겠어요."
+   "note": "đừng … nhé = ~하지 마요",
+   "emotion": "shy"
   }
  ],
  "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_office_s2_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_office_s2_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정",

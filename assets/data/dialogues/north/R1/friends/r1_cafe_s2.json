@@ -25,156 +25,250 @@
   "hay",
   "nhé",
   "à",
-  "luôn",
-  "mà"
+  "luôn"
  ],
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Anh ăn tái hay chín đấy ạ?",
-   "rd": "안 안 따이 하이 찐 더이 아?",
-   "ko": "퍼는 살짝 익힌 고기로 드려요, 익힌 걸로 드려요?",
-   "note": "tái = 살짝 익힌 · chín = 익힌 · đấy ạ = 북부 공손한 물음 끝",
+   "tl": "Anh muốn ăn phở gì ạ? Phở bò hay phở gà nhé?",
+   "rd": "안 무온 안 퍼 지 아? 퍼 보 하이 퍼 가 녜?",
+   "ko": "어떤 퍼 드시겠어요? 소고기 퍼나 닭고기 퍼요?",
    "tags": [
-    "expr:hay"
-   ],
-   "twist": false,
-   "lemmas": [
-    [
-     "ăn tái",
-     "ăn tái",
-     "안 따이"
-    ]
-   ],
-   "emotion": "polite",
-   "tl_f": "Chị ăn tái hay chín đấy ạ?",
-   "rd_f": "찌 안 따이 하이 찐 더이 아?",
-   "emoji": "😊"
-  },
-  {
-   "num": 2,
-   "speaker": "A",
-   "tl": "Ừm… cái nào ngon hơn hả em?",
-   "rd": "음… 까이 나오 응온 헌 하 엠?",
-   "ko": "음… 어느 쪽이 더 맛있어요?",
-   "note": "cái nào = 어느 것 · hả em = 물음 말끝",
-   "tags": [
+    "expr:hay",
+    "expr:nhé",
     "expr:à"
    ],
    "twist": false,
    "lemmas": [
     [
-     "Ừm",
-     "ừm",
-     "음"
+     "muốn",
+     "muốn",
+     "무온"
     ],
     [
-     "nào",
-     "nào",
-     "나오"
+     "ăn phở",
+     "ăn phở",
+     "안 퍼"
     ],
     [
-     "hơn",
-     "hơn",
-     "헌"
-    ]
-   ],
-   "emotion": "polite"
-  },
-  {
-   "num": 3,
-   "speaker": "B",
-   "tl": "Tái đi anh, thịt mềm lắm ạ.",
-   "rd": "따이 디 안, 팃 멤 람 아.",
-   "ko": "따이 드세요, 고기가 엄청 부드러워요.",
-   "note": "mềm = 부드럽다 · lắm = 매우",
-   "tags": [],
-   "twist": false,
-   "lemmas": [
-    [
-     "Tái",
-     "tái",
-     "따이"
+     "gì",
+     "gì",
+     "지"
     ],
     [
-     "thịt",
-     "thịt",
-     "팃"
+     "Phở bò",
+     "phở bò",
+     "퍼 보"
     ],
     [
-     "mềm",
-     "mềm",
-     "멤"
+     "phở",
+     "phở",
+     "퍼"
+    ],
+    [
+     "gà",
+     "gà",
+     "가"
     ]
    ],
    "emotion": "cheerful",
-   "tl_f": "Tái đi chị, thịt mềm lắm ạ.",
-   "rd_f": "따이 디 찌, 팃 멤 람 아.",
+   "tl_f": "Chị muốn ăn phở gì ạ? Phở bò hay phở gà nhé?",
+   "rd_f": "찌 무온 안 퍼 지 아? 퍼 보 하이 퍼 가 녜?",
    "emoji": "😄"
   },
   {
-   "num": 4,
+   "num": 2,
    "speaker": "A",
-   "tl": "Thế cho anh bát tái nhé.",
-   "rd": "테 쪼 안 밧 따이 녜.",
-   "ko": "그럼 따이 한 그릇 주세요.",
-   "note": "thế = 그럼(북부) · bát = 그릇(북부, 남부는 tô)",
+   "tl": "Cho anh một tô phở bò nhé.",
+   "rd": "쪼 안 못 또 퍼 보 녜.",
+   "ko": "소고기 퍼 하나 주세요.",
    "tags": [
     "expr:nhé"
    ],
    "twist": false,
    "lemmas": [
     [
-     "bát",
-     "bát",
-     "밧"
+     "tô",
+     "tô",
+     "또"
     ],
     [
-     "tái",
-     "tái",
-     "따이"
+     "phở",
+     "phở",
+     "퍼"
+    ],
+    [
+     "bò",
+     "bò",
+     "보"
     ]
    ],
    "emotion": "polite",
-   "tl_f": "Thế cho chị bát tái nhé.",
-   "rd_f": "테 쪼 찌 밧 따이 녜.",
+   "tl_f": "Cho chị một tô phở bò nhé.",
+   "rd_f": "쪼 찌 못 또 퍼 보 녜.",
    "emoji": "🙏"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Rau sống để bên cạnh ạ. Anh lấy vừa phải thôi nhé.",
+   "rd": "자우 쏭 데 벤 까인 아. 안 러이 브어 파이 토이 녜.",
+   "ko": "생채소는 옆에 있어요. 적당히 넣으세요.",
+   "tags": [
+    "expr:nhé"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "sống",
+     "sống",
+     "쏭"
+    ],
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "bên",
+     "bên",
+     "벤"
+    ],
+    [
+     "cạnh",
+     "cạnh",
+     "까인"
+    ],
+    [
+     "lấy",
+     "lấy",
+     "러이"
+    ],
+    [
+     "vừa",
+     "vừa",
+     "브어"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ]
+   ],
+   "emotion": "polite",
+   "tl_f": "Rau sống để bên cạnh ạ. Chị lấy vừa phải thôi nhé.",
+   "rd_f": "자우 쏭 데 벤 까인 아. 찌 러이 브어 파이 토이 녜.",
+   "emoji": "😊"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Cảm ơn em. Rau này trông ngon quá à.",
+   "rd": "깜 언 엠. 자우 나이 쫑 응온 꽈 아.",
+   "ko": "고마워요. 이 채소 정말 맛있어 보이네요.",
+   "tags": [
+    "expr:à"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cảm ơn",
+     "cảm ơn",
+     "깜 언"
+    ],
+    [
+     "trông",
+     "trông",
+     "쫑"
+    ]
+   ],
+   "emotion": "excited",
+   "emoji": "😆"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Vâng, rau của anh đây ạ.",
-   "rd": "벙, 자우 꾸어 안 더이 아.",
-   "ko": "네, 채소 여기 있어요.",
-   "note": "rau = 채소(곁들이는 허브)",
-   "tags": [],
+   "tl": "Anh bỏ từ từ thôi ạ. Đừng bỏ nhiều quá nhé.",
+   "rd": "안 보 뜨 뜨 토이 아. 등 보 니에우 꽈 녜.",
+   "ko": "조금씩 넣으세요. 너무 많이 넣지 마시고요.",
+   "tags": [
+    "expr:nhé"
+   ],
    "twist": false,
    "lemmas": [
     [
-     "đây",
-     "đây",
-     "더이"
+     "bỏ",
+     "bỏ",
+     "보"
+    ],
+    [
+     "từ từ",
+     "từ từ",
+     "뜨 뜨"
+    ],
+    [
+     "Đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "bỏ",
+     "bỏ",
+     "보"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
     ]
    ],
-   "emotion": "gentle",
-   "tl_f": "Vâng, rau của chị đây ạ.",
-   "rd_f": "벙, 자우 꾸어 찌 더이 아.",
-   "emoji": "😌"
+   "emotion": "polite",
+   "tl_f": "Chị bỏ từ từ thôi ạ. Đừng bỏ nhiều quá nhé.",
+   "rd_f": "찌 보 뜨 뜨 토이 아. 등 보 니에우 꽈 녜.",
+   "emoji": "🙏"
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Cho cả rổ vào bát luôn à em?",
-   "rd": "쪼 까 조 바오 밧 루온 아 엠?",
-   "ko": "바구니째로 다 그릇에 넣는 거예요?",
-   "note": "rổ = 바구니 · cả … luôn = 통째로 다",
+   "tl": "Ừ, mình bỏ hết vào luôn được không?",
+   "rd": "으, 민 보 헷 바오 루온 득 콩?",
+   "ko": "응, 전부 다 넣어도 돼요?",
    "tags": [
     "expr:à",
     "expr:luôn"
    ],
    "twist": false,
    "lemmas": [
+    [
+     "bỏ",
+     "bỏ",
+     "보"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ôi, anh bỏ cả rổ rau vào tô à? Nhiều quá!",
+   "rd": "오이, 안 보 까 조 자우 바오 또 아? 니에우 꽈!",
+   "ko": "어머, 채소 바구니째 다 넣으셨어요? 너무 많아요!",
+   "tags": [
+    "expr:à"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "Ôi",
+     "ôi",
+     "오이"
+    ],
+    [
+     "bỏ",
+     "bỏ",
+     "보"
+    ],
     [
      "cả",
      "cả",
@@ -186,29 +280,9 @@
      "조"
     ],
     [
-     "bát",
-     "bát",
-     "밧"
-    ]
-   ],
-   "emotion": "surprised"
-  },
-  {
-   "num": 7,
-   "speaker": "B",
-   "tl": "Ơ kìa, anh đổ hết vào rồi à? Nhiều thế!",
-   "rd": "어 끼어, 안 도 헷 바오 조이 아? 니에우 테!",
-   "ko": "어머, 벌써 다 부으셨어요? 엄청 많네요!",
-   "note": "nhiều thế = 엄청 많네(북부)",
-   "tags": [
-    "expr:à"
-   ],
-   "twist": true,
-   "lemmas": [
-    [
-     "đổ",
-     "đổ",
-     "도"
+     "tô",
+     "tô",
+     "또"
     ],
     [
      "Nhiều",
@@ -216,59 +290,39 @@
      "니에우"
     ]
    ],
-   "segs": [
-    [
-     "surprised",
-     "Ơ kìa, anh đổ hết vào rồi à?"
-    ],
-    [
-     "amused",
-     "Nhiều thế!"
-    ]
-   ],
-   "tl_f": "Ơ kìa, chị đổ hết vào rồi à? Nhiều thế!",
-   "rd_f": "어 끼어, 찌 도 헷 바오 조이 아? 니에우 테!",
-   "segs_f": [
-    [
-     "surprised",
-     "Ơ kìa, chị đổ hết vào rồi à?"
-    ],
-    [
-     "amused",
-     "Nhiều thế!"
-    ]
-   ],
-   "emoji": "😂"
+   "emotion": "surprised",
+   "tl_f": "Ôi, chị bỏ cả rổ rau vào tô à? Nhiều quá!",
+   "rd_f": "오이, 찌 보 까 조 자우 바오 또 아? 니에우 꽈!"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Ngon mà! Mai cho anh thêm rổ nữa nhé!",
-   "rd": "응온 마! 마이 쪼 안 템 조 느어 녜!",
-   "ko": "맛있잖아요! 내일은 한 바구니 더 주세요!",
-   "note": "thêm … nữa = 더",
+   "tl": "{name} tưởng bỏ hết được. Xin lỗi em nhé.",
+   "rd": "{name} 뜨엉 보 헷 득. 씬 로이 엠 녜.",
+   "ko": "{name}은 다 넣어도 되는 줄 알았어요. 죄송해요.",
    "tags": [
-    "expr:nhé",
-    "expr:à",
-    "expr:mà"
+    "expr:nhé"
    ],
    "twist": false,
    "lemmas": [
     [
-     "thêm",
-     "thêm",
-     "템"
+     "tưởng",
+     "tưởng",
+     "뜨엉"
     ],
     [
-     "rổ",
-     "rổ",
-     "조"
+     "bỏ",
+     "bỏ",
+     "보"
+    ],
+    [
+     "Xin lỗi",
+     "xin lỗi",
+     "씬 로이"
     ]
    ],
-   "emotion": "amused",
-   "tl_f": "Ngon mà! Mai cho chị thêm rổ nữa nhé!",
-   "rd_f": "응온 마! 마이 쪼 찌 템 조 느어 녜!",
-   "emoji": "😂"
+   "emotion": "flustered",
+   "emoji": "😅"
   }
  ],
  "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_cafe_s2_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정",

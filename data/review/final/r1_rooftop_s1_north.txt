@@ -1,29 +1,22 @@
 twist 6
-read chuẩn=쭈언 chạm=짬 cơ=꺼 cậu=꺼우 cốc=꼭 cực=끅 nhé=녜 nốc=녹 thế=테 tớ=떠 đấy=더이 ơ=어
+read chuẩn=쭈언 chạm=짬 cơ=꺼 cậu=꺼우 cốc=꼭 cực=끅 nhé=녜 nốc=녹 thế=테 tớ=떠 đấy=더이 ơ=어 nhỉ=니
 expr không|nhé|thế|ơ|dô
-note 1 tớ = 나(북부 친구 사이) · ốc = 고둥 요리
-note 2 là gì thế = 뭐야(북부)
-note 3 cực = 엄청 · bia hơi = 하노이 생맥주 · chuẩn bài = 딱이다(구어)
-note 4 ít thôi = 조금만 · cơ mà = 근데
 note 5 dô = 건배 구호(마시자!)
-note 6 반전: dô 는 원샷하자는 뜻 · cậu = 너(북부) · nốc cạn = 들이켜 비우다
-note 7 đến lượt = ~ 차례 · trăm phần trăm = 원샷(100%)
-note 8 chạm cốc = 잔 부딪치기(가볍게 건배)
 [m]
-1 B cheerful | Tối nay đi ăn ốc với tớ không? | 오늘 밤 나랑 고둥 먹으러 갈래?
-2 A surprised | Ốc là gì thế? Có ăn được không đấy? | 고둥이 뭐야? 먹을 수 있는 거 맞아?
-3 B excited | Ngon cực luôn! Ốc với bia hơi là chuẩn bài đấy. | 진짜 맛있어! 고둥에 생맥주가 딱이지.
-4 A cheerful | Ừ đi, cơ mà tớ uống ít thôi nhé. | 응 가자, 대신 난 조금만 마실게.
-5 B shout | Một hai ba, dô! | 하나 둘 셋, 요!
-6 A surprised | Dô! Ơ sao cậu nốc cạn luôn thế? | 요! 어 왜 잔을 다 비워?
-7 B teasing | Đến lượt cậu đấy, trăm phần trăm đi nhé! | 네 차례야, 무조건 원샷이다!
-8 A amused | Thế từ giờ tớ chỉ "chạm cốc" thôi nhé! | 그럼 이제부터 난 '잔 부딪치기'만 할래!
+1 B cheerful | Đi ăn hải sản uống bia đi, tối nay vui nhé! | 해산물 먹으러 가자, 오늘 밤 즐겁게!
+2 A excited | Được. Mình cũng muốn thử món ở đây thế. | 좋아. 나도 여기 음식 먹어보고 싶었어.
+3 B amused | Cầm cốc bia lên. Không uống thì không được đâu. | 맥주잔 들어. 안 마시면 안 돼.
+4 A polite | Ừ, mình uống chậm thôi nhé bạn. | 응, 나 천천히 마실게.
+5 B excited | Dô một cái nào! Uống hết đi! | 도 한 번! 다 마셔!
+6 A surprised | Ơ, dô là uống cạn thế à? {name} không biết! | 어, 도가 다 비우라는 뜻이야? {name}은 몰랐어!
+7 B amused | Ha ha, thế mà cậu vẫn uống được nhỉ. | 하하, 그런데도 마시네.
+8 A teasing | Lần sau phải nói trước nhé. Không thì mình chết mất! | 다음엔 미리 말해 줘. 안 그러면 나 죽어!
 [f]
-1 B cheerful | Tối nay đi ăn ốc với tớ không? | 오늘 밤 나랑 고둥 먹으러 갈래?
-2 A surprised | Ốc là gì thế? Có ăn được không đấy? | 고둥이 뭐야? 먹을 수 있는 거 맞아?
-3 B excited | Ngon cực luôn! Ốc với bia hơi là chuẩn bài đấy. | 진짜 맛있어! 고둥에 생맥주가 딱이지.
-4 A cheerful | Ừ đi, cơ mà tớ uống ít thôi nhé. | 응 가자, 대신 난 조금만 마실게.
-5 B shout | Một hai ba, dô! | 하나 둘 셋, 요!
-6 A surprised | Dô! Ơ sao cậu nốc cạn luôn thế? | 요! 어 왜 잔을 다 비워?
-7 B teasing | Đến lượt cậu đấy, trăm phần trăm đi nhé! | 네 차례야, 무조건 원샷이다!
-8 A amused | Thế từ giờ tớ chỉ "chạm cốc" thôi nhé! | 그럼 이제부터 난 '잔 부딪치기'만 할래!
+1 B cheerful | Đi ăn hải sản uống bia đi, tối nay vui nhé! | 해산물 먹으러 가자, 오늘 밤 즐겁게!
+2 A excited | Được thôi. Mình cũng muốn thử món ở đây thế. | 좋아. 나도 여기 음식 먹어보고 싶었어.
+3 B amused | Cầm cốc bia lên nào. Không uống thì phí lắm. | 맥주잔 들어. 안 마시면 아깝잖아.
+4 A polite | Ừ, mình uống chậm thôi nhé bạn. | 응, 나 천천히 마실게.
+5 B excited | Dô một cái đi! Uống hết một hơi nào! | 도 한 번! 한 번에 다 마셔!
+6 A surprised | Ơ, dô là uống cạn thế à? {name} không biết! | 어, 도가 다 비우라는 뜻이야? {name}은 몰랐어!
+7 B amused | Ha ha, thế mà bạn vẫn uống được nhỉ. | 하하, 그런데도 마시네.
+8 A teasing | Lần sau phải nói trước nhé. Không thì mình chết mất! | 다음엔 미리 말해 줘. 안 그러면 나 죽어!

@@ -33,45 +33,24 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Tối nay đi hát karaoke không ông?",
-   "rd": "또이 나이 디 핫 까라오께 콩 옹?",
-   "ko": "오늘 밤에 노래방 갈래?",
+   "tl": "Hát một bài đi, không hát thì chán lắm!",
+   "rd": "핫 못 바이 디, 콩 핫 티 짠 람!",
+   "ko": "노래 한 곡 해, 안 하면 심심해!",
    "tags": [
-    "expr:không"
-   ],
-   "twist": false,
-   "lemmas": [
-    [
-     "Tối",
-     "tối",
-     "또이"
-    ],
-    [
-     "hát",
-     "hát",
-     "핫"
-    ]
-   ],
-   "emotion": "cheerful",
-   "note": "đi hát karaoke = 노래방 가다 · không = ~할래?(물음 끝)",
-   "tl_f": "Tối nay đi hát karaoke không bà?",
-   "rd_f": "또이 나이 디 핫 까라오께 콩 바?"
-  },
-  {
-   "num": 2,
-   "speaker": "A",
-   "tl": "Được thôi, nhưng tôi hát chán lắm đấy.",
-   "rd": "득 토이, 니응 또이 핫 짠 람 더이.",
-   "ko": "좋아, 근데 나 노래 엄청 못해.",
-   "tags": [
+    "expr:không",
     "expr:chán"
    ],
    "twist": false,
    "lemmas": [
     [
-     "nhưng",
-     "nhưng",
-     "니응"
+     "Hát",
+     "hát",
+     "핫"
+    ],
+    [
+     "bài",
+     "bài",
+     "바이"
     ],
     [
      "hát",
@@ -84,41 +63,39 @@
      "짠"
     ]
    ],
-   "emotion": "shy",
-   "note": "được thôi = 좋아 · hát chán = 노래가 별로다 · đấy = 북부 말끝(강조)",
-   "emoji": "☺️"
+   "note": "không = ~할래?(물음 끝)",
+   "emotion": "cheerful"
   },
   {
-   "num": 3,
-   "speaker": "B",
-   "tl": "Lo gì, bọn mình đứa nào chả hát chán.",
-   "rd": "로 지, 본 민 드어 나오 짜 핫 짠.",
-   "ko": "걱정 마, 우리 다 못 부르잖아.",
+   "num": 2,
+   "speaker": "A",
+   "tl": "Mình hát dở lắm. Chả muốn hát đâu.",
+   "rd": "민 핫 저 람. 짜 무온 핫 더우.",
+   "ko": "나 노래 정말 못 해. 하기 싫어.",
    "tags": [
-    "expr:chán",
     "expr:chả"
    ],
    "twist": false,
    "lemmas": [
     [
-     "gì",
-     "gì",
-     "지"
+     "hát",
+     "hát",
+     "핫"
     ],
     [
-     "đứa",
-     "đứa",
-     "드어"
+     "dở",
+     "dở",
+     "저"
     ],
     [
-     "nào",
-     "nào",
-     "나오"
-    ],
-    [
-     "chả",
+     "Chả",
      "chả",
      "짜"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
     ],
     [
      "hát",
@@ -126,22 +103,20 @@
      "핫"
     ],
     [
-     "chán",
-     "chán",
-     "짠"
+     "đâu",
+     "đâu",
+     "더우"
     ]
    ],
-   "emotion": "amused",
-   "note": "lo gì = 걱정 마 · bọn mình = 우리(북부 구어) · chả = 안(북부 구어 부정)"
+   "emotion": "shy"
   },
   {
-   "num": 4,
-   "speaker": "A",
-   "tl": "Thế tôi hát bài tiếng Hàn đấy nhé.",
-   "rd": "테 또이 핫 바이 띠엥 한 더이 녜.",
-   "ko": "그럼 나 한국 노래 부를게.",
+   "num": 3,
+   "speaker": "B",
+   "tl": "Thôi mà, hát một bài Hàn đi nhé.",
+   "rd": "토이 마, 핫 못 바이 한 디 녜.",
+   "ko": "에이, 한국 노래 한 곡만 해 봐.",
    "tags": [
-    "expr:thế",
     "expr:nhé"
    ],
    "twist": false,
@@ -157,31 +132,54 @@
      "바이"
     ],
     [
-     "tiếng",
-     "tiếng",
-     "띠엥"
-    ],
-    [
      "Hàn",
      "hàn",
      "한"
     ]
    ],
-   "emotion": "cheerful",
-   "note": "thế = 그럼(북부) · nhé = ~할게(북부 말끝)",
-   "emoji": "😄"
+   "emotion": "teasing",
+   "emoji": "😏"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Ừ thì... mình hát tạm nhé.",
+   "rd": "으 티... 민 핫 땀 녜.",
+   "ko": "그럼... 그냥 한번 해 볼게.",
+   "tags": [
+    "expr:nhé"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "hát",
+     "hát",
+     "핫"
+    ],
+    [
+     "tạm",
+     "tạm",
+     "땀"
+    ]
+   ],
+   "note": "nhé = ~할게(북부 말끝)",
+   "emotion": "flustered",
+   "emoji": "😳"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Ơ kìa! Sao bọn phòng bên sang hết đây thế?",
-   "rd": "어 끼어! 싸오 본 퐁 벤 상 헷 더이 테?",
-   "ko": "헐! 왜 옆방 애들이 다 이리로 오지?",
-   "tags": [
-    "expr:thế"
-   ],
+   "tl": "Ơ, người phòng bên chạy sang! Tưởng cậu ca sĩ Hàn!",
+   "rd": "어, 응어이 퐁 벤 짜이 상! 뜨엉 꺼우 까 씨 한!",
+   "ko": "어, 옆방 사람들이 달려와! 네가 한국 가수인 줄 아나 봐!",
+   "tags": [],
    "twist": true,
    "lemmas": [
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
     [
      "phòng",
      "phòng",
@@ -193,52 +191,12 @@
      "벤"
     ],
     [
-     "đây",
-     "đây",
-     "더이"
-    ]
-   ],
-   "emotion": "surprised",
-   "note": "ơ kìa = 어라 · phòng bên = 옆방 · sang = 건너오다 · thế = 왜 ~야",
-   "emoji": "😮"
-  },
-  {
-   "num": 6,
-   "speaker": "A",
-   "tl": "Ơ, họ sang xin chụp ảnh với tôi à?",
-   "rd": "어, 호 상 씬 쭙 아인 버이 또이 아?",
-   "ko": "어, 나랑 사진 찍고 싶어 하는 거야?",
-   "tags": [],
-   "twist": false,
-   "lemmas": [
-    [
-     "chụp",
-     "chụp",
-     "쭙"
+     "chạy",
+     "chạy",
+     "짜이"
     ],
     [
-     "ảnh",
-     "ảnh",
-     "아인"
-    ]
-   ],
-   "emotion": "surprised",
-   "note": "xin chụp ảnh = 사진 부탁하다(ảnh = 사진, 북부) · à = 그런 거야?",
-   "emoji": "😮"
-  },
-  {
-   "num": 7,
-   "speaker": "B",
-   "tl": "Họ tưởng ông là ca sĩ Hàn đấy! Giọng hay thế...",
-   "rd": "호 뜨엉 옹 라 까 씨 한 더이! 정 하이 테...",
-   "ko": "널 한국 가수인 줄 아나 봐! 목소리 진짜 좋다...",
-   "tags": [
-    "expr:thế"
-   ],
-   "twist": false,
-   "lemmas": [
-    [
-     "tưởng",
+     "Tưởng",
      "tưởng",
      "뜨엉"
     ],
@@ -251,35 +209,115 @@
      "Hàn",
      "hàn",
      "한"
-    ],
-    [
-     "Giọng",
-     "giọng",
-     "정"
     ]
    ],
-   "emotion": "excited",
-   "note": "tưởng = ~인 줄 알다 · ca sĩ = 가수 · giọng hay = 목소리가 좋다",
-   "tl_f": "Họ tưởng bà là ca sĩ Hàn đấy! Giọng hay thế...",
-   "rd_f": "호 뜨엉 바 라 까 씨 한 더이! 정 하이 테...",
-   "emoji": "😆"
+   "note": "phòng bên = 옆방 · sang = 건너오다 · thế = 왜 ~야",
+   "emotion": "surprised",
+   "tl_f": "Ơ, người phòng bên chạy sang! Tưởng bạn ca sĩ Hàn!",
+   "rd_f": "어, 응어이 퐁 벤 짜이 상! 뜨엉 반 까 씨 한!"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "{name} không phải ca sĩ đâu! Đừng nhìn mình thế!",
+   "rd": "{name} 콩 파이 까 씨 더우! 등 년 민 테!",
+   "ko": "{name}은 가수 아니야! 그렇게 보지 마!",
+   "tags": [
+    "expr:không",
+    "expr:thế"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "ca sĩ",
+     "ca sĩ",
+     "까 씨"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "Đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "nhìn",
+     "nhìn",
+     "년"
+    ]
+   ],
+   "emotion": "flustered",
+   "emoji": "😳"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ha ha, hát hay thế mà chả chịu nhận.",
+   "rd": "하 하, 핫 하이 테 마 짜 찌우 년.",
+   "ko": "하하, 이렇게 잘하면서 인정 안 하네.",
+   "tags": [
+    "expr:chả",
+    "expr:thế"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "hát",
+     "hát",
+     "핫"
+    ],
+    [
+     "chả",
+     "chả",
+     "짜"
+    ],
+    [
+     "chịu",
+     "chịu",
+     "찌우"
+    ],
+    [
+     "nhận",
+     "nhận",
+     "년"
+    ]
+   ],
+   "emotion": "amused"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Thế tôi ký tên xong rồi hát tiếp nhé!",
-   "rd": "테 또이 끼 뗀 쏭 조이 핫 띠엡 녜!",
-   "ko": "그럼 사인해 주고 더 부를게!",
+   "tl": "Lần sau đừng bắt hát nữa nhé. Không thì chết mất!",
+   "rd": "런 싸우 등 밧 핫 느어 녜. 콩 티 쩻 멋!",
+   "ko": "다음엔 노래 시키지 마. 안 그러면 나 죽어!",
    "tags": [
-    "expr:thế",
+    "expr:không",
     "expr:nhé"
    ],
    "twist": false,
    "lemmas": [
     [
-     "ký tên",
-     "ký tên",
-     "끼 뗀"
+     "Lần",
+     "lần",
+     "런"
+    ],
+    [
+     "đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "bắt",
+     "bắt",
+     "밧"
     ],
     [
      "hát",
@@ -287,14 +325,17 @@
      "핫"
     ],
     [
-     "tiếp",
-     "tiếp",
-     "띠엡"
+     "chết",
+     "chết",
+     "쩻"
+    ],
+    [
+     "mất",
+     "mất",
+     "멋"
     ]
    ],
-   "emotion": "amused",
-   "note": "ký tên = 사인하다 · hát tiếp = 계속 부르다",
-   "emoji": "😆"
+   "emotion": "teasing"
   }
  ],
  "review": "2026-11-04 Grok 재작성(새 대화방, data/review/dialogues/r1_rooftop_s3_grok_rewrite2.md) 반영 — 남부 구어 보강·심쿵 한 줄. 그 전: 2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_rooftop_s3_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정",

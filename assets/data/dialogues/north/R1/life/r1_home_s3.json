@@ -23,7 +23,6 @@
  "flags": [],
  "expressions": [
   "vâng",
-  "ai",
   "đâu",
   "thôi chết"
  ],
@@ -31,87 +30,16 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Em chào anh, anh nhận phòng phải không ạ?",
-   "rd": "엠 짜오 안, 안 년 퐁 파이 콩 아?",
-   "ko": "안녕하세요, 체크인하시나요?",
-   "note": "nhận phòng = 체크인 · phải không = 맞죠?",
+   "tl": "Anh check-in một mình à? Phòng đã sẵn sàng rồi ạ.",
+   "rd": "안 첵인 못 민 아? 퐁 다 산 상 조이 아.",
+   "ko": "혼자 체크인하시나요? 방 준비됐어요.",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "chào",
-     "chào",
-     "짜오"
-    ],
-    [
-     "nhận",
-     "nhận",
-     "년"
-    ],
-    [
-     "phòng",
-     "phòng",
-     "퐁"
-    ],
-    [
-     "phải",
-     "phải",
-     "파이"
-    ]
-   ],
-   "emotion": "polite",
-   "tl_f": "Em chào chị, chị nhận phòng phải không ạ?",
-   "rd_f": "엠 짜오 찌, 찌 년 퐁 파이 콩 아?",
-   "emoji": "🙏"
-  },
-  {
-   "num": 2,
-   "speaker": "A",
-   "tl": "Ừ, anh đặt trước rồi, tên {name} em nhé.",
-   "rd": "으, 안 닷 쯔억 조이, 뗀 {name} 엠 녜.",
-   "ko": "네, 미리 예약했어요. 이름은 {name}이에요.",
-   "note": "đặt trước = 미리 예약하다",
-   "tags": [],
-   "twist": false,
-   "lemmas": [
-    [
-     "đặt",
-     "đặt",
-     "닷"
-    ],
-    [
-     "trước",
-     "trước",
-     "쯔억"
-    ],
-    [
-     "tên",
-     "tên",
-     "뗀"
-    ]
-   ],
-   "emotion": "polite",
-   "tl_f": "Ừ, chị đặt trước rồi, tên {name} em nhé.",
-   "rd_f": "으, 찌 닷 쯔억 조이, 뗀 {name} 엠 녜.",
-   "emoji": "😊"
-  },
-  {
-   "num": 3,
-   "speaker": "B",
-   "tl": "Vâng, có đây rồi ạ. Phòng đôi hai người anh nhé.",
-   "rd": "벙, 꼬 더이 조이 아. 퐁 도이 하이 응어이 안 녜.",
-   "ko": "네, 확인됐어요. 2인 더블룸이세요.",
-   "note": "phòng đôi = 더블룸",
-   "tags": [
-    "expr:vâng",
-    "expr:ai"
-   ],
-   "twist": false,
-   "lemmas": [
-    [
-     "đây",
-     "đây",
-     "더이"
+     "check-in",
+     "check-in",
+     "첵인"
     ],
     [
      "Phòng",
@@ -119,147 +47,210 @@
      "퐁"
     ],
     [
-     "đôi",
-     "đôi",
-     "도이"
-    ],
-    [
-     "người",
-     "người",
-     "응어이"
+     "sẵn sàng",
+     "sẵn sàng",
+     "산 상"
     ]
    ],
    "emotion": "cheerful",
-   "tl_f": "Vâng, có đây rồi ạ. Phòng đôi hai người chị nhé.",
-   "rd_f": "벙, 꼬 더이 조이 아. 퐁 도이 하이 응어이 찌 녜.",
-   "emoji": "😄"
+   "tl_f": "Chị check-in một mình à? Phòng đã sẵn sàng rồi ạ.",
+   "rd_f": "찌 첵인 못 민 아? 퐁 다 산 상 조이 아.",
+   "emoji": "😊"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Vâng ạ. Cho anh phòng thường thôi.",
+   "rd": "벙 아. 쪼 안 퐁 트엉 토이.",
+   "ko": "네. 일반 방으로 주세요.",
+   "tags": [
+    "expr:vâng"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "phòng",
+     "phòng",
+     "퐁"
+    ],
+    [
+     "thường",
+     "thường",
+     "트엉"
+    ]
+   ],
+   "emotion": "polite",
+   "tl_f": "Vâng ạ. Cho chị phòng thường thôi.",
+   "rd_f": "벙 아. 쪼 찌 퐁 트엉 토이."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Em đưa anh phòng đặc biệt nhé.",
+   "rd": "엠 드어 안 퐁 닥 비엣 녜.",
+   "ko": "특별 방으로 안내해 드릴게요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đưa",
+     "đưa",
+     "드어"
+    ],
+    [
+     "phòng",
+     "phòng",
+     "퐁"
+    ],
+    [
+     "đặc biệt",
+     "đặc biệt",
+     "닥 비엣"
+    ]
+   ],
+   "emotion": "polite",
+   "tl_f": "Em đưa chị phòng đặc biệt nhé.",
+   "rd_f": "엠 드어 찌 퐁 닥 비엣 녜.",
+   "emoji": "😊"
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Hả, hai người á? Anh đi có một mình thôi.",
-   "rd": "하, 하이 응어이 아? 안 디 꼬 못 민 토이.",
-   "ko": "에, 두 명이요? 저 혼자 왔는데요.",
-   "note": "có một mình = 혼자뿐",
-   "tags": [
-    "expr:ai"
-   ],
+   "tl": "Phòng đặc biệt là phòng gì ạ?",
+   "rd": "퐁 닥 비엣 라 퐁 지 아?",
+   "ko": "특별 방이 어떤 방이에요?",
+   "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "người",
-     "người",
-     "응어이"
+     "Phòng",
+     "phòng",
+     "퐁"
     ],
     [
-     "á",
-     "á",
-     "아"
+     "đặc biệt",
+     "đặc biệt",
+     "닥 비엣"
+    ],
+    [
+     "phòng",
+     "phòng",
+     "퐁"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
     ]
    ],
    "emotion": "surprised",
-   "tl_f": "Hả, hai người á? Chị đi có một mình thôi.",
-   "rd_f": "하, 하이 응어이 아? 찌 디 꼬 못 민 토이."
-  },
-  {
-   "num": 5,
-   "speaker": "B",
-   "tl": "Ơ, thế vừa nãy ai dặn trải hoa hồng nhỉ?",
-   "rd": "어, 테 브어 나이 아이 잔 짜이 호아 홍 니?",
-   "ko": "어, 그럼 아까 장미꽃 깔아 달란 분은 누구지?",
-   "note": "vừa nãy = 아까(북부) · dặn = 부탁해 두다 · trải = 깔다",
-   "tags": [
-    "expr:ai"
-   ],
-   "twist": false,
-   "lemmas": [
+   "tl_f": "Phòng đặc biệt là phòng gì ạ? Ai đặt thế?",
+   "rd_f": "퐁 닥 비엣 라 퐁 지 아? 아이 닷 테?",
+   "ko_f": "특별 방이 어떤 방이에요? 누가 예약한 거예요?",
+   "lemmas_f": [
     [
-     "vừa",
-     "vừa",
-     "브어"
+     "Phòng",
+     "phòng",
+     "퐁"
     ],
     [
-     "nãy",
-     "nãy",
-     "나이"
+     "đặc biệt",
+     "đặc biệt",
+     "닥 비엣"
     ],
     [
-     "dặn",
-     "dặn",
-     "잔"
+     "phòng",
+     "phòng",
+     "퐁"
     ],
     [
-     "trải",
-     "trải",
-     "짜이"
-    ],
-    [
-     "hoa hồng",
-     "hoa hồng",
-     "호아 홍"
-    ]
-   ],
-   "emotion": "flustered",
-   "emoji": "😅"
-  },
-  {
-   "num": 6,
-   "speaker": "A",
-   "tl": "Hoa hồng nào? Anh có đặt cái đấy đâu!",
-   "rd": "호아 홍 나오? 안 꼬 닷 까이 더이 더우!",
-   "ko": "무슨 장미요? 전 그런 거 시킨 적 없어요!",
-   "note": "có … đâu = 전혀 ~ 안 했어 · cái đấy = 그거(북부)",
-   "tags": [
-    "expr:đâu"
-   ],
-   "twist": false,
-   "lemmas": [
-    [
-     "Hoa hồng",
-     "hoa hồng",
-     "호아 홍"
-    ],
-    [
-     "nào",
-     "nào",
-     "나오"
+     "gì",
+     "gì",
+     "지"
     ],
     [
      "đặt",
      "đặt",
      "닷"
-    ],
-    [
-     "đâu",
-     "đâu",
-     "더우"
     ]
    ],
-   "emotion": "flustered",
-   "tl_f": "Hoa hồng nào? Chị có đặt cái đấy đâu!",
-   "rd_f": "호아 홍 나오? 찌 꼬 닷 까이 더이 더우!"
+   "emoji": "😮"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Phòng trang trí hoa hồng đầy đủ ạ.",
+   "rd": "퐁 짱 찌 화 홍 더이 두 아.",
+   "ko": "장미꽃으로 가득 장식된 방이에요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Phòng",
+     "phòng",
+     "퐁"
+    ],
+    [
+     "trang trí",
+     "trang trí",
+     "짱 찌"
+    ],
+    [
+     "hoa hồng",
+     "hoa hồng",
+     "화 홍"
+    ],
+    [
+     "đầy đủ",
+     "đầy đủ",
+     "더이 두"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Sao lại hoa hồng thế? Anh đi một mình mà.",
+   "rd": "싸오 라이 화 홍 테? 안 디 못 민 마.",
+   "ko": "왜 장미꽃이에요? 혼자 왔는데.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hoa hồng",
+     "hoa hồng",
+     "화 홍"
+    ]
+   ],
+   "emotion": "neutral",
+   "tl_f": "Sao lại hoa hồng thế? Chị đi một mình mà.",
+   "rd_f": "싸오 라이 화 홍 테? 찌 디 못 민 마.",
+   "ko_f": "왜 장미를 가져왔어? 혼자 다니는데.",
+   "emoji": "🙂"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Thôi chết, em xếp nhầm anh sang phòng tân hôn rồi!",
-   "rd": "토이 쩻, 엠 쎕 념 안 상 퐁 떤 혼 조이!",
-   "ko": "아차, 제가 신혼부부 방으로 잘못 배정했어요!",
-   "note": "thôi chết = 아차 · nhầm = 잘못 · phòng tân hôn = 신혼 방",
+   "tl": "Ôi thôi chết! Em nhầm phòng tuần trăng mật rồi ạ!",
+   "rd": "오이 토이 쩻! 엠 념 퐁 뚜언 짱 멋 조이 아!",
+   "ko": "어머 큰일났어요! 신혼여행 방으로 잘못 배정했어요!",
+   "note": "thôi chết = 아차 · nhầm = 잘못",
    "tags": [
     "expr:thôi chết"
    ],
    "twist": true,
    "lemmas": [
     [
+     "Ôi",
+     "ôi",
+     "오이"
+    ],
+    [
      "chết",
      "chết",
      "쩻"
-    ],
-    [
-     "xếp",
-     "xếp",
-     "쎕"
     ],
     [
      "nhầm",
@@ -272,45 +263,57 @@
      "퐁"
     ],
     [
-     "tân hôn",
-     "tân hôn",
-     "떤 혼"
+     "tuần trăng mật",
+     "tuần trăng mật",
+     "뚜언 짱 멋"
     ]
    ],
    "emotion": "surprised",
-   "tl_f": "Thôi chết, em xếp nhầm chị sang phòng tân hôn rồi!",
-   "rd_f": "토이 쩻, 엠 쎕 념 찌 상 퐁 떤 혼 조이!"
+   "emoji": "😮"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Thôi cứ để đấy. Chỗ hoa kia cho anh xin luôn nhé!",
-   "rd": "토이 끄 데 더이. 쪼 호아 끼어 쪼 안 씬 루온 녜!",
-   "ko": "그냥 두세요. 저 꽃들은 제가 다 가질게요!",
-   "note": "cứ để đấy = 그냥 둬요 · cho anh xin luôn = 저 주세요",
-   "tags": [],
+   "tl": "{name} không cần phòng đó đâu. Đổi phòng khác được không?",
+   "rd": "{name} 콩 껀 퐁 도 더우. 도이 퐁 칵 득 콩?",
+   "ko": "{name}은 그 방 필요 없어요. 다른 방으로 바꿔 주세요.",
+   "tags": [
+    "expr:đâu"
+   ],
    "twist": false,
    "lemmas": [
     [
-     "cứ",
-     "cứ",
-     "끄"
+     "cần",
+     "cần",
+     "껀"
     ],
     [
-     "để",
-     "để",
-     "데"
+     "phòng",
+     "phòng",
+     "퐁"
     ],
     [
-     "Chỗ",
-     "chỗ",
-     "쪼"
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "Đổi",
+     "đổi",
+     "도이"
+    ],
+    [
+     "phòng",
+     "phòng",
+     "퐁"
+    ],
+    [
+     "khác",
+     "khác",
+     "칵"
     ]
    ],
-   "emotion": "amused",
-   "tl_f": "Thôi cứ để đấy. Chỗ hoa kia cho chị xin luôn nhé!",
-   "rd_f": "토이 끄 데 더이. 쪼 호아 끼어 쪼 찌 씬 루온 녜!",
-   "emoji": "😆"
+   "emotion": "flustered"
   }
  ],
  "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_home_s3_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정",

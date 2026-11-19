@@ -22,7 +22,6 @@
  "twist_type": "slip",
  "flags": [],
  "expressions": [
-  "lấy cho",
   "làm sao",
   "xem",
   "bây giờ",
@@ -32,23 +31,21 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Chị ơi, lấy cho em ít thuốc với ạ.",
-   "rd": "찌 어이, 러이 쪼 엠 잇 투옥 버이 아.",
-   "ko": "저기요, 약 좀 주세요.",
-   "tags": [
-    "expr:lấy cho"
-   ],
+   "tl": "Chị ơi, cháu đau bụng quá. Cho cháu thuốc được không ạ?",
+   "rd": "찌 어이, 짜우 다우 붕 꽈. 쪼 짜우 투옥 득 콩 아?",
+   "ko": "언니, 배가 너무 아파요. 약 좀 주세요.",
+   "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "lấy",
-     "lấy",
-     "러이"
+     "đau",
+     "đau",
+     "다우"
     ],
     [
-     "ít",
-     "ít",
-     "잇"
+     "bụng",
+     "bụng",
+     "붕"
     ],
     [
      "thuốc",
@@ -56,60 +53,61 @@
      "투옥"
     ]
    ],
-   "emotion": "polite",
-   "note": "lấy cho em … với ạ = ~ 좀 주세요(북부 공손) · thuốc = 약",
-   "emoji": "🙏"
+   "note": "thuốc = 약",
+   "emotion": "worried",
+   "tl_f": "Chị ơi, em đau bụng quá. Cho em thuốc được không ạ?",
+   "rd_f": "찌 어이, 엠 다우 붕 꽈. 쪼 엠 투옥 득 콩 아?",
+   "emoji": "😟"
   },
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Em bị làm sao đấy? Nói chị nghe xem.",
-   "rd": "엠 비 람 싸오 더이? 노이 찌 응에 쎔.",
-   "ko": "어디가 안 좋아요? 말해 봐요.",
-   "tags": [
-    "expr:làm sao",
-    "expr:xem"
-   ],
-   "twist": false,
-   "lemmas": [
-    [
-     "bị",
-     "bị",
-     "비"
-    ],
-    [
-     "làm sao",
-     "làm sao",
-     "람 싸오"
-    ],
-    [
-     "Nói",
-     "nói",
-     "노이"
-    ]
-   ],
-   "emotion": "polite",
-   "note": "bị làm sao đấy = 어디가 안 좋아?(북부) · nói … nghe xem = 말해 봐"
-  },
-  {
-   "num": 3,
-   "speaker": "A",
-   "tl": "Dạ hôm qua em lỡ ăn nhiều quá ạ.",
-   "rd": "자 홈 꽈 엠 러 안 니에우 꽈 아.",
-   "ko": "어제 너무 많이 먹어버렸어요.",
+   "tl": "Đau bụng à? Ăn gì nhiều thế?",
+   "rd": "다우 붕 아? 안 지 니에우 테?",
+   "ko": "배가 아프다고요? 뭘 많이 먹었어요?",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "hôm qua",
-     "hôm qua",
-     "홈 꽈"
+     "Đau",
+     "đau",
+     "다우"
     ],
     [
-     "lỡ",
-     "lỡ",
-     "러"
+     "bụng",
+     "bụng",
+     "붕"
     ],
+    [
+     "Ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ]
+   ],
+   "emotion": "polite",
+   "emoji": "😊"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Cháu ăn quá nhiều. Bây giờ khó chịu lắm.",
+   "rd": "짜우 안 꽈 니에우. 버이 저 코 찌우 람.",
+   "ko": "너무 많이 먹었어요. 지금 힘들어요.",
+   "tags": [
+    "expr:bây giờ"
+   ],
+   "twist": false,
+   "lemmas": [
     [
      "ăn",
      "ăn",
@@ -119,59 +117,69 @@
      "nhiều",
      "nhiều",
      "니에우"
-    ]
-   ],
-   "emotion": "polite",
-   "note": "lỡ = 그만 ~해 버리다 · nhiều quá = 너무 많이",
-   "emoji": "🙏"
-  },
-  {
-   "num": 4,
-   "speaker": "B",
-   "tl": "Thế bây giờ đang đau ở chỗ nào?",
-   "rd": "테 버이 저 당 다우 어 쪼 나오?",
-   "ko": "그래서 지금 어디가 아파요?",
-   "tags": [
-    "expr:bây giờ"
-   ],
-   "twist": false,
-   "lemmas": [
+    ],
     [
-     "bây giờ",
+     "Bây giờ",
      "bây giờ",
      "버이 저"
     ],
     [
-     "đau",
-     "đau",
-     "다우"
-    ],
-    [
-     "ở",
-     "ở",
-     "어"
-    ],
-    [
-     "chỗ",
-     "chỗ",
-     "쪼"
-    ],
-    [
-     "nào",
-     "nào",
-     "나오"
+     "khó chịu",
+     "khó chịu",
+     "코 찌우"
     ]
    ],
-   "emotion": "polite",
-   "note": "thế = 그럼(북부) · chỗ nào = 어디"
+   "note": "nhiều quá = 너무 많이",
+   "emotion": "flustered",
+   "tl_f": "Em ăn quá nhiều. Bây giờ khó chịu lắm.",
+   "rd_f": "엠 안 꽈 니에우. 버이 저 코 찌우 람."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Để chị xem. Cháu nói rõ hơn được không?",
+   "rd": "데 찌 쌤. 짜우 노이 조 헌 득 콩?",
+   "ko": "제가 볼게요. 좀 더 자세히 말해 주세요.",
+   "tags": [
+    "expr:xem"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Để",
+     "để",
+     "데"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "rõ",
+     "rõ",
+     "조"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Để chị xem. Em nói rõ hơn được không?",
+   "rd_f": "데 찌 쌤. 엠 노이 조 헌 득 콩?"
   },
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Dạ em đau bún. Đau bún lắm chị ạ.",
-   "rd": "자 엠 다우 분. 다우 분 람 찌 아.",
-   "ko": "저… 분이 아파요. 분이 엄청 아파요.",
-   "tags": [],
+   "tl": "Cháu đau bún lắm chị ơi. Làm sao bây giờ?",
+   "rd": "짜우 다우 분 람 찌 어이. 람 싸오 버이 저?",
+   "ko": "국수가 너무 아파요, 언니. 이제 어떡하죠?",
+   "tags": [
+    "expr:làm sao",
+    "expr:bây giờ"
+   ],
    "twist": true,
    "lemmas": [
     [
@@ -180,93 +188,85 @@
      "다우 분"
     ],
     [
-     "Đau bún",
-     "đau bún",
-     "다우 분"
+     "Làm sao",
+     "làm sao",
+     "람 싸오"
+    ],
+    [
+     "bây giờ",
+     "bây giờ",
+     "버이 저"
     ]
    ],
-   "emotion": "flustered",
-   "note": "bụng(배)을 bún(쌀국수)으로 잘못 말함 — 성조·받침 차이",
-   "emoji": "😅"
+   "emotion": "neutral",
+   "tl_f": "Em đau bún lắm chị ơi. Làm sao bây giờ?",
+   "rd_f": "엠 다우 분 람 찌 어이. 람 싸오 버이 저?"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Bún á? Lại còn thèm ăn bún nữa cơ à?",
-   "rd": "분 아? 라이 꼰 탬 안 분 느어 꺼 아?",
-   "ko": "분이요? 또 분이 먹고 싶다고요?",
+   "tl": "Đau bún à? Cháu muốn ăn bún nữa hả?",
+   "rd": "다우 분 아? 짜우 무온 안 분 느어 하?",
+   "ko": "국수가 아프다고요? 국수 더 먹고 싶다는 거예요?",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Bún á",
-     "bún á",
-     "분 아"
+     "Đau",
+     "đau",
+     "다우"
     ],
     [
-     "còn",
-     "còn",
-     "꼰"
+     "bún",
+     "bún",
+     "분"
     ],
     [
-     "thèm",
-     "thèm",
-     "탬"
+     "muốn",
+     "muốn",
+     "무온"
     ],
     [
      "ăn bún",
      "ăn bún",
      "안 분"
-    ],
-    [
-     "cơ",
-     "cơ",
-     "꺼"
     ]
    ],
+   "note": "á = 되물음",
    "emotion": "surprised",
-   "note": "á = 되물음 · thèm = 당기다 · cơ à = 북부 놀람(~라고?)",
+   "tl_f": "Đau bún à? Em muốn ăn bún nữa hả?",
+   "rd_f": "다우 분 아? 엠 무온 안 분 느어 하?",
    "emoji": "😮"
   },
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Dạ không! Bụng cơ! Cái bụng đây này chị ơi!",
-   "rd": "자 콩! 붕 꺼! 까이 붕 더이 나이 찌 어이!",
-   "ko": "아니요! 배요! 이 배라고요!",
+   "tl": "Không phải! {name} nói nhầm. Ý là đau bụng!",
+   "rd": "콩 파이! {name} 노이 념. 이 라 다우 붕!",
+   "ko": "아니에요! {name}이 잘못 말했어요. 배가 아프다는 뜻이에요!",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Bụng cơ",
-     "bụng cơ",
-     "붕 꺼"
+     "phải",
+     "phải",
+     "파이"
     ],
     [
-     "bụng",
-     "bụng",
-     "붕"
+     "nói",
+     "nói",
+     "노이"
     ],
     [
-     "đây",
-     "đây",
-     "더이"
-    ]
-   ],
-   "emotion": "shout",
-   "note": "cơ = 북부 정정 말끝(~라니까) · đây này = 여기 이거"
-  },
-  {
-   "num": 8,
-   "speaker": "B",
-   "tl": "À đau bụng. Uống thuốc đi, đừng ăn bún nữa nhé!",
-   "rd": "아 다우 붕. 우옹 투옥 디, 등 안 분 느어 녜!",
-   "ko": "아, 배가 아프구나. 약 먹고 분은 그만 먹어요!",
-   "tags": [
-    "expr:đừng"
-   ],
-   "twist": false,
-   "lemmas": [
+     "nhầm",
+     "nhầm",
+     "념"
+    ],
+    [
+     "Ý",
+     "ý",
+     "이"
+    ],
     [
      "đau",
      "đau",
@@ -276,11 +276,30 @@
      "bụng",
      "bụng",
      "붕"
+    ]
+   ],
+   "emotion": "flustered"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ha ha, đừng lo. Chị lấy thuốc tiêu hóa cho cháu nhé.",
+   "rd": "하 하, 등 로. 찌 러이 투옥 띠에우 화 쪼 짜우 녜.",
+   "ko": "하하, 걱정 마세요. 소화제 가져다 줄게요.",
+   "tags": [
+    "expr:đừng"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "đừng",
+     "đừng",
+     "등"
     ],
     [
-     "Uống",
-     "uống",
-     "우옹"
+     "lấy",
+     "lấy",
+     "러이"
     ],
     [
      "thuốc",
@@ -288,23 +307,14 @@
      "투옥"
     ],
     [
-     "đừng",
-     "đừng",
-     "등"
-    ],
-    [
-     "ăn",
-     "ăn",
-     "안"
-    ],
-    [
-     "bún",
-     "bún",
-     "분"
+     "tiêu hóa",
+     "tiêu hóa",
+     "띠에우 화"
     ]
    ],
    "emotion": "amused",
-   "note": "đau bụng = 배가 아프다 · đừng … nữa nhé = 이제 ~하지 마",
+   "tl_f": "Ha ha, đừng lo. Chị lấy thuốc tiêu hóa cho em nhé.",
+   "rd_f": "하 하, 등 로. 찌 러이 투옥 띠에우 화 쪼 엠 녜.",
    "emoji": "😂"
   }
  ],

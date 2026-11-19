@@ -1,29 +1,23 @@
 twist 6
-read cậu=꺼우 dùng=중 hẳn=한 kèo=깨오 nhé=녜 thật=텃 thế=테 tớ=떠 đấy=더이 ơ=어
+read cậu=꺼우 dùng=중 hẳn=한 kèo=깨오 nhé=녜 thật=텃 thế=테 tớ=떠 đấy=더이 ơ=어 luyện=루이엔 ý=이
 expr chúng mình|tụi mình|khác gì|hẳn|chốt kèo
 note 1 khác gì nhau = 뭐가 달라 · cậu ơi = 북부 또래 호칭
-note 2 như nhau = 똑같다 · trong Nam = 남부(북부 사람이 남쪽을 가리킬 때)
-note 3 ngoài Bắc = 북부(북부 쪽에서 말할 때 ngoài)
-note 4 tình cảm = 다정하다 · hơn hẳn = 훨씬
-note 5 tập nói = 말 연습하다 · chúng mình = 우리(북부)
-note 6 반전: 연습 문장을 진짜 초대로 받아들임 · đi luôn = 당장 가자
-note 7 đặt câu = 문장 만들기
-note 8 chốt kèo = 약속 확정(구어) · không biết đâu = 몰라
+note 5 chúng mình = 우리(북부)
 [m]
-1 A polite | Cậu ơi, "tụi mình" với "chúng mình" khác gì nhau? | '뚜이민'이랑 '쭝민'은 뭐가 달라?
-2 B cheerful | Như nhau thôi. Trong Nam mới hay nói "tụi mình". | 똑같아. 남부에서나 '뚜이민'을 자주 쓰지.
-3 A surprised | Thế ngoài Bắc mình thì nói sao? | 그럼 여기 북부에선 뭐라고 해?
-4 B teasing | Ngoài này dùng "chúng mình", nghe tình cảm hơn hẳn. | 여기선 '쭝민' 쓰지, 훨씬 다정하게 들리거든.
-5 A polite | Thế tớ tập nói nhé: "Chúng mình đi ăn đi!" | 그럼 연습해 볼게: '우리 밥 먹으러 가자!'
-6 B surprised>excited | Ơ… cậu rủ tớ đi ăn thật đấy à? Đi luôn! | 어… 나한테 진짜 밥 먹자고? 당장 가자!
-7 A flustered | Ơ kìa, tớ chỉ tập đặt câu thôi mà! | 아니 잠깐, 난 그냥 문장 연습한 건데!
-8 B cheerful | Không biết đâu, tớ chốt kèo rồi đấy nhé! | 몰라, 난 이미 콜했어!
+1 A neutral | Cậu ơi, "chúng mình" với "tụi mình" khác gì nhau? | 야, "우리"를 chúng mình이랑 tụi mình으로 어떻게 달라?
+2 B cheerful | Chúng mình là Bắc, tụi mình là Nam. Hẳn khác đấy. | Chúng mình은 북부, tụi mình은 남부야. 확실히 달라.
+3 A polite | Thế mình nói "chúng mình đi ăn" được không? | 그럼 "우리 밥 먹으러 가자"라고 해도 돼?
+4 B amused | Được chứ. Cậu nói tự nhiên lắm. | 물론이지. 자연스럽게 잘하네.
+5 A excited | Chúng mình đi ăn tối nay nhé? | 우리 오늘 저녁 먹으러 가자?
+6 B surprised | Ơ, cậu chốt kèo luôn à? Tớ tưởng cậu chỉ luyện thôi. | 어, 바로 약속 잡는 거야? 나 그냥 연습인 줄 알았는데.
+7 A flustered | {name} chỉ muốn luyện câu thôi mà. Nhưng đi cũng được. | {name}은 그냥 문장 연습하고 싶었을 뿐인데. 그래도 가도 돼.
+8 B gentle | Được, chúng mình đi nhé. Tớ thích ý này. | 좋아, 우리 가자. 이 제안 마음에 들어.
 [f]
-1 A polite | Cậu ơi, "tụi mình" với "chúng mình" khác gì nhau? | '뚜이민'이랑 '쭝민'은 뭐가 달라?
-2 B cheerful | Như nhau thôi. Trong Nam mới hay nói "tụi mình". | 똑같아. 남부에서나 '뚜이민'을 자주 쓰지.
-3 A surprised | Thế ngoài Bắc mình thì nói sao? | 그럼 여기 북부에선 뭐라고 해?
-4 B teasing | Ngoài này dùng "chúng mình", nghe tình cảm hơn hẳn. | 여기선 '쭝민' 쓰지, 훨씬 다정하게 들리거든.
-5 A polite | Thế tớ tập nói nhé: "Chúng mình đi ăn đi!" | 그럼 연습해 볼게: '우리 밥 먹으러 가자!'
-6 B surprised>excited | Ơ… cậu rủ tớ đi ăn thật đấy à? Đi luôn! | 어… 나한테 진짜 밥 먹자고? 당장 가자!
-7 A flustered | Ơ kìa, tớ chỉ tập đặt câu thôi mà! | 아니 잠깐, 난 그냥 문장 연습한 건데!
-8 B cheerful | Không biết đâu, tớ chốt kèo rồi đấy nhé! | 몰라, 난 이미 콜했어!
+1 A neutral | Cậu ơi, "chúng mình" với "tụi mình" khác gì nhau? | 야, "우리"를 chúng mình이랑 tụi mình으로 어떻게 달라?
+2 B cheerful | Chúng mình là Bắc, tụi mình là Nam. Hẳn khác đấy. | Chúng mình은 북부, tụi mình은 남부야. 확실히 달라.
+3 A polite | Thế mình nói "chúng mình đi ăn" được không? | 그럼 "우리 밥 먹으러 가자"라고 해도 돼?
+4 B amused | Được chứ. Cậu nói tự nhiên lắm. | 물론이지. 자연스럽게 잘하네.
+5 A excited | Chúng mình đi ăn tối nay nhé? | 우리 오늘 저녁 먹으러 가자?
+6 B surprised | Ơ, cậu chốt kèo luôn à? Tớ tưởng cậu chỉ luyện thôi. | 어, 바로 약속 잡는 거야? 나 그냥 연습인 줄 알았는데.
+7 A flustered | {name} chỉ muốn luyện câu thôi mà. Nhưng đi cũng được. | {name}은 그냥 문장 연습하고 싶었을 뿐인데. 그래도 가도 돼.
+8 B gentle | Được, chúng mình đi nhé. Tớ thích ý này. | 좋아, 우리 가자. 이 제안 마음에 들어.

@@ -31,56 +31,19 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Bà ơi, cháu gọi hình cho mẹ bên Hàn nhé ạ.",
-   "rd": "바 어이, 짜우 고이 힌 쪼 메 벤 한 녜 아.",
-   "ko": "할머니, 한국에 있는 엄마한테 영상통화할게요.",
-   "note": "gọi hình = 영상통화(구어) · bên Hàn = 한국 쪽",
+   "tl": "Bà ơi, mẹ cháu gọi video. Bà chào mẹ được không ạ?",
+   "rd": "바 어이, 메 짜우 고이 비데오. 바 짜오 메 득 콩 아?",
+   "ko": "할머니, 엄마가 영상통화 중이에요. 엄마한테 인사해 주실래요?",
    "tags": [
     "expr:mẹ"
    ],
    "twist": false,
    "lemmas": [
-    [
-     "gọi",
-     "gọi",
-     "고이"
-    ],
-    [
-     "hình",
-     "hình",
-     "힌"
-    ],
     [
      "mẹ",
      "mẹ",
      "메"
     ],
-    [
-     "bên",
-     "bên",
-     "벤"
-    ],
-    [
-     "Hàn",
-     "hàn",
-     "한"
-    ]
-   ],
-   "emotion": "polite",
-   "emoji": "😊"
-  },
-  {
-   "num": 2,
-   "speaker": "B",
-   "tl": "Ừ, gọi đi! Cho bà chào mẹ cháu cái nào.",
-   "rd": "으, 고이 디! 쪼 바 짜오 메 짜우 까이 나오.",
-   "ko": "그래, 걸어 봐! 할머니도 엄마한테 인사 좀 하자.",
-   "note": "mẹ = 엄마 · cái nào = 어디 한번(재촉)",
-   "tags": [
-    "expr:mẹ"
-   ],
-   "twist": false,
-   "lemmas": [
     [
      "gọi",
      "gọi",
@@ -95,137 +58,56 @@
      "mẹ",
      "mẹ",
      "메"
-    ],
-    [
-     "nào",
-     "nào",
-     "나오"
     ]
    ],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Được chứ! Bà muốn gặp mẹ cháu lắm.",
+   "rd": "득 쯔! 바 무온 갑 메 짜우 람.",
+   "ko": "물론이지! 할머니도 엄마 보고 싶었어.",
+   "note": "mẹ = 엄마",
+   "tags": [
+    "expr:mẹ"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "gặp",
+     "gặp",
+     "갑"
+    ],
+    [
+     "mẹ",
+     "mẹ",
+     "메"
+    ]
+   ],
+   "emotion": "excited"
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Vâng… cơ mà mẹ cháu không biết tiếng Việt đâu ạ.",
-   "rd": "벙… 꺼 마 메 짜우 콩 비엣 띠엥 비엣 더우 아.",
-   "ko": "네… 근데 엄마는 베트남어 아예 몰라요.",
-   "note": "cơ mà = 근데(북부)",
+   "tl": "Mẹ ơi, đây là bà chủ nhà. Bà tốt lắm ạ.",
+   "rd": "메 어이, 더이 라 바 쭈 냐. 바 똣 람 아.",
+   "ko": "엄마, 이쪽은 집주인 할머니예요. 정말 친절하세요.",
    "tags": [
     "expr:mẹ"
    ],
    "twist": false,
    "lemmas": [
     [
-     "cơ",
-     "cơ",
-     "꺼"
-    ],
-    [
-     "mẹ",
+     "Mẹ",
      "mẹ",
      "메"
-    ],
-    [
-     "biết",
-     "biết",
-     "비엣"
-    ],
-    [
-     "tiếng",
-     "tiếng",
-     "띠엥"
-    ],
-    [
-     "Việt",
-     "việt",
-     "비엣"
-    ],
-    [
-     "đâu",
-     "đâu",
-     "더우"
-    ]
-   ],
-   "emotion": "gentle",
-   "emoji": "🥰"
-  },
-  {
-   "num": 4,
-   "speaker": "B",
-   "tl": "Không sao! Bà với mẹ cháu khua tay múa chân.",
-   "rd": "콩 싸오! 바 버이 메 짜우 쿠어 따이 무어 쩐.",
-   "ko": "괜찮아! 할머니랑 엄마는 손짓 발짓으로 하면 돼.",
-   "note": "không sao = 괜찮아 · khua tay múa chân = 손짓 발짓",
-   "tags": [
-    "expr:mẹ",
-    "expr:không sao"
-   ],
-   "twist": false,
-   "lemmas": [
-    [
-     "mẹ",
-     "mẹ",
-     "메"
-    ],
-    [
-     "múa",
-     "múa",
-     "무어"
-    ],
-    [
-     "chân",
-     "chân",
-     "쩐"
-    ]
-   ],
-   "emotion": "amused"
-  },
-  {
-   "num": 5,
-   "speaker": "A",
-   "tl": "Ơ… sao hai bà cứ cười suốt thế ạ?",
-   "rd": "어… 싸오 하이 바 끄 끄어이 쑤옷 테 아?",
-   "ko": "어… 왜 두 분이 계속 웃기만 하세요?",
-   "note": "cứ … suốt = 계속 ~만",
-   "tags": [],
-   "twist": false,
-   "lemmas": [
-    [
-     "cứ",
-     "cứ",
-     "끄"
-    ],
-    [
-     "cười",
-     "cười",
-     "끄어이"
-    ],
-    [
-     "suốt",
-     "suốt",
-     "쑤옷"
-    ]
-   ],
-   "emotion": "surprised",
-   "emoji": "😮"
-  },
-  {
-   "num": 6,
-   "speaker": "B",
-   "tl": "Bà khoe đồ ăn đây này, mẹ cháu thích mê!",
-   "rd": "바 코애 도 안 더이 나이, 메 짜우 틱 메!",
-   "ko": "음식 자랑하는 중인데, 너희 엄마가 완전 좋아해!",
-   "note": "khoe = 자랑하다 · thích mê = 푹 빠지다",
-   "tags": [
-    "expr:mẹ"
-   ],
-   "twist": false,
-   "lemmas": [
-    [
-     "đồ ăn",
-     "đồ ăn",
-     "도 안"
     ],
     [
      "đây",
@@ -233,14 +115,107 @@
      "더이"
     ],
     [
+     "chủ",
+     "chủ",
+     "쭈"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ],
+    [
+     "tốt",
+     "tốt",
+     "똣"
+    ]
+   ],
+   "emotion": "polite",
+   "emoji": "😊"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Chào mẹ cháu! Bà nấu ăn ngon lắm nhé.",
+   "rd": "짜오 메 짜우! 바 너우 안 응온 람 녜.",
+   "ko": "손주 엄마 안녕! 할머니가 요리 정말 잘해.",
+   "tags": [
+    "expr:mẹ"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chào",
+     "chào",
+     "짜오"
+    ],
+    [
      "mẹ",
      "mẹ",
      "메"
     ],
     [
-     "thích mê",
-     "thích mê",
-     "틱 메"
+     "nấu ăn",
+     "nấu ăn",
+     "너우 안"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Hai người nói chuyện vui quá.",
+   "rd": "하이 응어이 노이 쭈옌 부이 꽈.",
+   "ko": "두 분 이야기 정말 재미있네요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "nói chuyện",
+     "nói chuyện",
+     "노이 쭈옌"
+    ]
+   ],
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Bà quên tiếng Hàn rồi. Không sao, ra hiệu được luôn!",
+   "rd": "바 꾸엔 띠엥 한 조이. 콩 싸오, 자 히에우 득 루온!",
+   "ko": "할머니 한국말 잊어버리셨어. 괜찮아, 몸짓으로 하면 돼!",
+   "tags": [
+    "expr:không sao",
+    "expr:luôn"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "quên",
+     "quên",
+     "꾸엔"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "Hàn",
+     "hàn",
+     "한"
+    ],
+    [
+     "ra hiệu",
+     "ra hiệu",
+     "자 히에우"
     ]
    ],
    "emotion": "excited"
@@ -248,30 +223,26 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Mẹ ơi? Mẹ… mẹ quên mất con rồi à?",
-   "rd": "메 어이? 메… 메 꾸엔 멋 꼰 조이 아?",
-   "ko": "엄마? 엄마… 저 잊으셨어요?",
+   "tl": "Ơ, bà với mẹ nói chuyện quên mất cháu luôn à?",
+   "rd": "어, 바 버이 메 노이 쭈옌 꾸엔 멋 짜우 루온 아?",
+   "ko": "어, 할머니랑 엄마가 이야기하시다 저를 완전히 잊으셨어요?",
    "note": "quên mất = 까맣게 잊다",
    "tags": [
     "expr:mẹ",
-    "expr:quên mất"
+    "expr:quên mất",
+    "expr:luôn"
    ],
    "twist": true,
    "lemmas": [
     [
-     "Mẹ",
+     "mẹ",
      "mẹ",
      "메"
     ],
     [
-     "Mẹ",
-     "mẹ",
-     "메"
-    ],
-    [
-     "mẹ",
-     "mẹ",
-     "메"
+     "nói chuyện",
+     "nói chuyện",
+     "노이 쭈옌"
     ],
     [
      "quên",
@@ -284,44 +255,33 @@
      "멋"
     ]
    ],
-   "emotion": "tsukkomi",
-   "emoji": "😅"
+   "emotion": "surprised",
+   "emoji": "😲"
   },
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Mẹ cháu bảo: \"Ở đấy luôn đi, đừng về nữa!\"",
-   "rd": "메 짜우 바오: \"어 더이 루온 디, 등 베 느어!\"",
-   "ko": "엄마가 ‘거기서 그냥 살아, 다신 오지 마!’래.",
-   "note": "ở đấy luôn = 거기 아예 살아",
+   "tl": "Không sao đâu cháu. Hai bà già đang vui mà.",
+   "rd": "콩 싸오 더우 짜우. 하이 바 자 당 부이 마.",
+   "ko": "괜찮아. 두 할머니가 즐거워하고 있잖아.",
    "tags": [
-    "expr:mẹ",
-    "expr:luôn"
+    "expr:không sao"
    ],
    "twist": false,
    "lemmas": [
     [
-     "Mẹ",
-     "mẹ",
-     "메"
+     "đâu",
+     "đâu",
+     "더우"
     ],
     [
-     "bảo",
-     "bảo",
-     "바오"
-    ],
-    [
-     "Ở",
-     "ở",
-     "어"
-    ],
-    [
-     "đừng",
-     "đừng",
-     "등"
+     "bà già",
+     "bà già",
+     "바 자"
     ]
    ],
-   "emotion": "teasing"
+   "emotion": "gentle",
+   "emoji": "😌"
   }
  ],
  "review": "2026-11-04 Grok 재작성(data/review/dialogues/r1_home_s4_grok_rewrite2.md) 반영 — 5·6번 보강. 그 전: 2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_home_s4_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정",

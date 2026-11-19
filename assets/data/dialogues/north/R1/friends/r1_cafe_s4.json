@@ -24,7 +24,6 @@
  "flags": [],
  "expressions": [
   "này",
-  "toàn",
   "ngay",
   "mượn",
   "nhé"
@@ -33,46 +32,38 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Ôi giồi ôi, mưa to thế!",
-   "rd": "오이 조이 오이, 므어 또 테!",
-   "ko": "아이고, 비 엄청 쏟아지네!",
-   "note": "ôi giồi ôi = 아이고(하노이 구어) · mưa to = 큰비(북부)",
-   "tags": [],
+   "tl": "Mưa to thế này. Em có chỗ đứng không?",
+   "rd": "므어 또 테 나이. 엠 꼬 쪼 등 콩?",
+   "ko": "비가 이렇게 많이 오네. 설 자리 있어?",
+   "note": "mưa to = 큰비(북부)",
+   "tags": [
+    "expr:này"
+   ],
    "twist": false,
    "lemmas": [
     [
-     "Ôi",
-     "ôi",
-     "오이"
-    ],
-    [
-     "giồi",
-     "giồi",
-     "조이"
-    ],
-    [
-     "ôi",
-     "ôi",
-     "오이"
-    ],
-    [
-     "mưa",
+     "Mưa",
      "mưa",
      "므어"
+    ],
+    [
+     "chỗ đứng",
+     "chỗ đứng",
+     "쪼 등"
     ]
    ],
    "emotion": "surprised",
-   "emoji": "😲"
+   "tl_f": "Mưa to thế này. Anh có chỗ đứng không?",
+   "rd_f": "므어 또 테 나이. 안 꼬 쪼 등 콩?"
   },
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Anh đứng dịch vào đây với em này.",
-   "rd": "안 등 직 바오 더이 버이 엠 나이.",
-   "ko": "이쪽 제 옆으로 좀 들어오세요.",
-   "note": "dịch vào = 안쪽으로 비켜 들어오다",
+   "tl": "Anh đứng đây đi. Em nhường chỗ cho anh nhé.",
+   "rd": "안 등 더이 디. 엠 니으엉 쪼 쪼 안 녜.",
+   "ko": "여기 서세요. 자리 양보할게요.",
    "tags": [
-    "expr:này"
+    "expr:nhé"
    ],
    "twist": false,
    "lemmas": [
@@ -82,132 +73,183 @@
      "등"
     ],
     [
-     "dịch",
-     "dịch",
-     "직"
-    ],
-    [
      "đây",
      "đây",
      "더이"
+    ],
+    [
+     "nhường",
+     "nhường",
+     "니으엉"
+    ],
+    [
+     "chỗ",
+     "chỗ",
+     "쪼"
     ]
    ],
    "emotion": "gentle",
-   "tl_f": "Em đứng dịch vào đây với anh này.",
-   "rd_f": "엠 등 직 바오 더이 버이 안 나이.",
-   "ko_f": "이쪽 내 옆으로 좀 들어와요.",
+   "tl_f": "Em đứng đây đi. Anh nhường chỗ cho em nhé.",
+   "rd_f": "엠 등 더이 디. 안 니으엉 쪼 쪼 엠 녜.",
+   "ko_f": "여기 서요. 자리 양보할게요.",
    "emoji": "🥰"
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Cảm ơn em. Mưa Hà Nội toàn thế này à?",
-   "rd": "깜 언 엠. 므어 하 노이 또안 테 나이 아?",
-   "ko": "고마워요. 하노이 비는 원래 늘 이래요?",
-   "note": "toàn = 늘·온통 · thế này = 이렇게(북부)",
-   "tags": [
-    "expr:này",
-    "expr:toàn"
-   ],
+   "tl": "Không cần đâu. Em cũng ướt mà.",
+   "rd": "콩 껀 더우. 엠 꿍 으엇 마.",
+   "ko": "괜찮아. 너도 젖잖아.",
+   "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Cảm ơn",
-     "cảm ơn",
-     "깜 언"
+     "cần",
+     "cần",
+     "껀"
     ],
     [
-     "Mưa",
-     "mưa",
-     "므어"
+     "đâu",
+     "đâu",
+     "더우"
     ],
     [
-     "Hà Nội",
-     "hà nội",
-     "하 노이"
-    ],
-    [
-     "toàn",
-     "toàn",
-     "또안"
+     "ướt",
+     "ướt",
+     "으엇"
     ]
    ],
    "emotion": "polite",
-   "tl_f": "Vâng, cảm ơn anh. Mưa Hà Nội toàn thế ạ?",
-   "rd_f": "벙, 깜 언 안. 므어 하 노이 또안 테 아?",
-   "ko_f": "네, 고마워요. 하노이 비는 원래 늘 이래요?",
-   "lemmas_f": [
-    [
-     "cảm ơn",
-     "cảm ơn",
-     "깜 언"
-    ],
-    [
-     "Mưa",
-     "mưa",
-     "므어"
-    ],
-    [
-     "Hà Nội",
-     "hà nội",
-     "하 노이"
-    ],
-    [
-     "toàn",
-     "toàn",
-     "또안"
-    ]
-   ],
+   "tl_f": "Không cần đâu. Anh cũng ướt mà.",
+   "rd_f": "콩 껀 더우. 안 꿍 으엇 마.",
    "emoji": "🙏"
   },
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Vâng, mưa tí rồi tạnh ngay ấy mà.",
-   "rd": "벙, 므어 띠 조이 딴 응아이 어이 마.",
-   "ko": "네, 잠깐 오다 금방 그쳐요.",
-   "note": "tí = 잠깐 · tạnh = (비가) 그치다 · ấy mà = ~거든요",
+   "tl": "Em mang hai cái ô này. Một cái cho anh luôn.",
+   "rd": "엠 망 하이 까이 오 나이. 못 까이 쪼 안 루온.",
+   "ko": "우산 두 개 가져왔어요. 하나 드릴게요.",
+   "tags": [
+    "expr:này"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "ô",
+     "ô",
+     "오"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Anh mang hai cái ô này. Một cái cho em luôn.",
+   "rd_f": "안 망 하이 까이 오 나이. 못 까이 쪼 엠 루온."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Sao em mang hai cái thế?",
+   "rd": "싸오 엠 망 하이 까이 테?",
+   "ko": "왜 우산을 두 개나 가져왔어?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [],
+   "emotion": "surprised",
+   "tl_f": "Sao anh mang hai cái thế?",
+   "rd_f": "싸오 안 망 하이 까이 테?",
+   "emoji": "😮"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Em nghĩ hôm nay có thể gặp anh ngay.",
+   "rd": "엠 응이 홈 나이 꼬 테 갑 안 응아이.",
+   "ko": "오늘 만날 수도 있겠다 싶어서요.",
    "tags": [
     "expr:ngay"
    ],
    "twist": false,
    "lemmas": [
     [
-     "mưa tí",
-     "mưa tí",
-     "므어 띠"
+     "nghĩ",
+     "nghĩ",
+     "응이"
     ],
     [
-     "tạnh",
-     "tạnh",
-     "딴"
+     "hôm nay",
+     "hôm nay",
+     "홈 나이"
     ],
     [
-     "ấy",
-     "ấy",
-     "어이"
+     "có thể",
+     "có thể",
+     "꼬 테"
+    ],
+    [
+     "gặp",
+     "gặp",
+     "갑"
     ]
    ],
-   "emotion": "cheerful",
-   "tl_f": "Ừ, mưa tí rồi tạnh ngay ấy mà.",
-   "rd_f": "으, 므어 띠 조이 딴 응아이 어이 마.",
-   "ko_f": "응, 잠깐 오다 금방 그쳐요.",
-   "emoji": "😊"
+   "emotion": "shy",
+   "tl_f": "Anh nghĩ hôm nay có thể gặp em ngay.",
+   "rd_f": "안 응이 홈 나이 꼬 테 갑 엠 응아이."
   },
   {
-   "num": 5,
+   "num": 7,
    "speaker": "A",
-   "tl": "Ơ, sao em mang tận hai cái ô thế?",
-   "rd": "어, 싸오 엠 망 떤 하이 까이 오 테?",
-   "ko": "어, 근데 왜 우산을 두 개나 챙겼어요?",
-   "note": "tận = ~씩이나 · ô = 우산(북부, 남부는 dù)",
+   "tl": "Ôi, {name} không ngờ em chuẩn bị thế. Cảm ơn em.",
+   "rd": "오이, {name} 콩 응어 엠 쭈언 비 테. 깜 언 엠.",
+   "ko": "어머, {name}은 네가 이렇게 준비할 줄 몰랐어. 고마워.",
    "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Ôi",
+     "ôi",
+     "오이"
+    ],
+    [
+     "ngờ",
+     "ngờ",
+     "응어"
+    ],
+    [
+     "chuẩn bị",
+     "chuẩn bị",
+     "쭈언 비"
+    ],
+    [
+     "Cảm ơn",
+     "cảm ơn",
+     "깜 언"
+    ]
+   ],
+   "emotion": "flustered",
+   "tl_f": "Ôi, {name} không ngờ anh chuẩn bị thế. Cảm ơn anh.",
+   "rd_f": "오이, {name} 콩 응어 안 쭈언 비 테. 깜 언 안."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Không sao. Lần sau anh mượn ô của em nhé.",
+   "rd": "콩 싸오. 런 싸우 안 므언 오 꾸어 엠 녜.",
+   "ko": "괜찮아요. 다음엔 제 우산 빌리세요.",
+   "tags": [
+    "expr:mượn",
+    "expr:nhé"
+   ],
    "twist": false,
    "lemmas": [
     [
-     "tận",
-     "tận",
-     "떤"
+     "Lần",
+     "lần",
+     "런"
+    ],
+    [
+     "mượn",
+     "mượn",
+     "므언"
     ],
     [
      "ô",
@@ -215,113 +257,10 @@
      "오"
     ]
    ],
-   "emotion": "surprised",
-   "tl_f": "Ơ, sao anh mang tận hai cái ô thế?",
-   "rd_f": "어, 싸오 안 망 떤 하이 까이 오 테?",
-   "emoji": "😮"
-  },
-  {
-   "num": 6,
-   "speaker": "B",
-   "tl": "Thì… nhỡ ai cần còn cho mượn chứ.",
-   "rd": "티… 녀 아이 껀 꼰 쪼 므언 쯔.",
-   "ko": "그냥… 혹시 누가 필요할까 봐서요.",
-   "note": "nhỡ = 혹시(북부) · cho mượn = 빌려주다",
-   "tags": [
-    "expr:mượn"
-   ],
-   "twist": false,
-   "lemmas": [
-    [
-     "nhỡ",
-     "nhỡ",
-     "녀"
-    ],
-    [
-     "cần",
-     "cần",
-     "껀"
-    ],
-    [
-     "còn",
-     "còn",
-     "꼰"
-    ],
-    [
-     "mượn",
-     "mượn",
-     "므언"
-    ]
-   ],
-   "emotion": "shy",
-   "emoji": "😳"
-  },
-  {
-   "num": 7,
-   "speaker": "A",
-   "tl": "Thế… người đấy là anh đúng không?",
-   "rd": "테… 응어이 더이 라 안 둥 콩?",
-   "ko": "그럼… 그 사람이 저 맞죠?",
-   "note": "",
-   "tags": [],
-   "twist": true,
-   "lemmas": [
-    [
-     "người",
-     "người",
-     "응어이"
-    ],
-    [
-     "đúng",
-     "đúng",
-     "둥"
-    ]
-   ],
-   "emotion": "teasing",
-   "tl_f": "Thế… người đấy là em đúng không?",
-   "rd_f": "테… 응어이 더이 라 엠 둥 콩?"
-  },
-  {
-   "num": 8,
-   "speaker": "B",
-   "tl": "Ơ kìa… làm gì có! Mai trả ô ở đây nhé.",
-   "rd": "어 끼어… 람 지 꼬! 마이 짜 오 어 더이 녜.",
-   "ko": "아니 참… 무슨 소리예요! 내일 여기서 우산 돌려줘요.",
-   "note": "làm gì có = 그럴 리가 · trả = 돌려주다",
-   "tags": [
-    "expr:nhé"
-   ],
-   "twist": false,
-   "lemmas": [
-    [
-     "làm",
-     "làm",
-     "람"
-    ],
-    [
-     "gì",
-     "gì",
-     "지"
-    ],
-    [
-     "trả ô",
-     "trả ô",
-     "짜 오"
-    ],
-    [
-     "ở",
-     "ở",
-     "어"
-    ],
-    [
-     "đây",
-     "đây",
-     "더이"
-    ]
-   ],
-   "emotion": "flustered",
-   "ko_f": "아 참… 무슨 소리예요! 내일 여기서 우산 돌려줘요.",
-   "emoji": "😅"
+   "emotion": "gentle",
+   "tl_f": "Không sao. Lần sau em mượn ô của anh nhé.",
+   "rd_f": "콩 싸오. 런 싸우 엠 므언 오 꾸어 안 녜.",
+   "emoji": "😌"
   }
  ],
  "review": "2026-11-04 남부판(Grok 반영본)에서 북부식으로 옮김. Gemini 남부·북부 검수 대기 · Gemini 북부 검수 반영(data/review/dialogues/r1_cafe_s4_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정",

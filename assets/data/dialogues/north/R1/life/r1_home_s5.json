@@ -32,16 +32,26 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Ra ăn cơm đi cháu, cả nhà đợi mãi.",
-   "rd": "자 안 껌 디 짜우, 까 냐 더이 마이.",
-   "ko": "나와서 밥 먹어, 온 식구가 한참 기다렸어.",
-   "note": "ra = 나오다 · cả nhà = 온 가족 · đợi mãi = 한참 기다리다",
+   "tl": "Cả nhà ra ăn cơm đi! Hôm nay có khách đặc biệt.",
+   "rd": "까 냐 자 안 껌 디! 홈 나이 꼬 칵 닥 비엣.",
+   "ko": "온 가족 나와서 밥 먹어! 오늘 특별한 손님이 있어.",
+   "note": "ra = 나오다 · cả nhà = 온 가족",
    "tags": [
     "expr:ra",
     "expr:nhà"
    ],
    "twist": false,
    "lemmas": [
+    [
+     "Cả",
+     "cả",
+     "까"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ],
     [
      "ăn",
      "ăn",
@@ -53,24 +63,19 @@
      "껌"
     ],
     [
-     "cả",
-     "cả",
-     "까"
+     "Hôm nay",
+     "hôm nay",
+     "홈 나이"
     ],
     [
-     "nhà",
-     "nhà",
-     "냐"
+     "khách",
+     "khách",
+     "칵"
     ],
     [
-     "đợi",
-     "đợi",
-     "더이"
-    ],
-    [
-     "mãi",
-     "mãi",
-     "마이"
+     "đặc biệt",
+     "đặc biệt",
+     "닥 비엣"
     ]
    ],
    "emotion": "cheerful"
@@ -78,50 +83,51 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Vâng ạ! Ơ sao hôm nay đông thế hả bà?",
-   "rd": "벙 아! 어 싸오 홈 나이 동 테 하 바?",
-   "ko": "네! 어, 오늘 왜 이렇게 사람이 많아요, 할머니?",
-   "note": "đông = 사람이 많다 · thế = 북부 말끝",
+   "tl": "Cảm ơn bà. Cháu ngồi đây được không ạ?",
+   "rd": "깜 언 바. 짜우 응오이 더이 득 콩 아?",
+   "ko": "감사합니다. 여기 앉아도 될까요?",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Ơ sao",
-     "ơ sao",
-     "어 싸오"
+     "Cảm ơn",
+     "cảm ơn",
+     "깜 언"
     ],
     [
-     "hôm nay",
-     "hôm nay",
-     "홈 나이"
+     "ngồi",
+     "ngồi",
+     "응오이"
     ],
     [
-     "đông",
-     "đông",
-     "동"
+     "đây",
+     "đây",
+     "더이"
     ]
    ],
-   "emotion": "surprised"
+   "emotion": "polite",
+   "emoji": "🙏"
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Con cháu bà về chơi đấy. Ngồi xuống đi cháu.",
-   "rd": "꼰 짜우 바 베 쩌이 더이. 응오이 쑤옹 디 짜우.",
-   "ko": "할머니 자식 손주들 놀러 왔어. 어서 앉아.",
-   "note": "con cháu = 자손 · về chơi = 놀러 오다",
-   "tags": [],
+   "tl": "Được chứ. Ai cũng muốn gặp cháu lắm.",
+   "rd": "득 쯔. 아이 꿍 무온 갑 짜우 람.",
+   "ko": "물론이지. 다들 너를 보고 싶어 해.",
+   "tags": [
+    "expr:ai cũng"
+   ],
    "twist": false,
    "lemmas": [
     [
-     "chơi",
-     "chơi",
-     "쩌이"
+     "muốn",
+     "muốn",
+     "무온"
     ],
     [
-     "Ngồi",
-     "ngồi",
-     "응오이"
+     "gặp",
+     "gặp",
+     "갑"
     ]
    ],
    "emotion": "gentle"
@@ -129,43 +135,107 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Vâng… cháu chào cả nhà ạ.",
-   "rd": "벙… 짜우 짜오 까 냐 아.",
-   "ko": "네… 모두 안녕하세요.",
-   "note": "chào cả nhà = 온 가족에게 인사",
-   "tags": [
-    "expr:nhà"
-   ],
+   "tl": "Cháu cũng vui được gặp mọi người.",
+   "rd": "짜우 꿍 부이 득 갑 모이 응어이.",
+   "ko": "저도 여러분을 만나서 기뻐요.",
+   "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "chào",
-     "chào",
-     "짜오"
+     "gặp",
+     "gặp",
+     "갑"
     ],
     [
-     "cả",
-     "cả",
-     "까"
+     "mọi",
+     "mọi",
+     "모이"
     ],
     [
-     "nhà",
-     "nhà",
-     "냐"
+     "người",
+     "người",
+     "응어이"
     ]
    ],
-   "emotion": "polite",
-   "emoji": "😊"
+   "emotion": "shy"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Thấy chưa, ai cũng tranh nhau gắp cho cháu kìa.",
-   "rd": "터이 쯔어, 아이 꿍 짜인 냐우 갑 쪼 짜우 끼어.",
-   "ko": "봤지, 다들 너한테 반찬 집어 주려고 난리네.",
-   "note": "thấy chưa = 봤지 · tranh nhau gắp = 서로 앞다퉈 집어 주다",
+   "tl": "Các con ơi, cho cháu thêm thịt với rau đi!",
+   "rd": "깍 꼰 어이, 쪼 짜우 템 팃 버이 자우 디!",
+   "ko": "얘들아, 손주에게 고기랑 채소 더 올려 줘!",
    "tags": [
-    "expr:ra",
+    "expr:ra"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "thịt",
+     "thịt",
+     "팃"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Ôi, bát cơm của cháu thành núi rồi! Nhiều quá ạ!",
+   "rd": "오이, 밧 껌 꾸어 짜우 탄 누이 조이! 니에우 꽈 아!",
+   "ko": "어머, 제 밥그릇이 산이 됐어요! 너무 많아요!",
+   "note": "nhiều quá = 너무 많아요",
+   "tags": [
+    "expr:nhiều quá"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "Ôi",
+     "ôi",
+     "오이"
+    ],
+    [
+     "bát",
+     "bát",
+     "밧"
+    ],
+    [
+     "cơm",
+     "cơm",
+     "껌"
+    ],
+    [
+     "thành",
+     "thành",
+     "탄"
+    ],
+    [
+     "núi",
+     "núi",
+     "누이"
+    ],
+    [
+     "Nhiều",
+     "nhiều",
+     "니에우"
+    ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😮"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Thấy chưa? Ai cũng thương cháu nên cho nhiều thế.",
+   "rd": "터이 쯔어? 아이 꿍 트엉 짜우 넨 쪼 니에우 테.",
+   "ko": "봤지? 다들 너를 아껴서 많이 주는 거야.",
+   "tags": [
     "expr:ai cũng",
     "expr:thấy chưa"
    ],
@@ -182,89 +252,49 @@
      "쯔어"
     ],
     [
-     "gắp",
-     "gắp",
-     "갑"
-    ]
-   ],
-   "emotion": "amused"
-  },
-  {
-   "num": 6,
-   "speaker": "A",
-   "tl": "Ôi… đầy ự cả bát rồi! Nhiều quá bà ơi!",
-   "rd": "오이… 더이 으 까 밧 조이! 니에우 꽈 바 어이!",
-   "ko": "아이고… 밥그릇이 수북해요! 너무 많아요, 할머니!",
-   "note": "đầy ự = 넘치게 가득 · nhiều quá = 너무 많아요",
-   "tags": [
-    "expr:nhiều quá"
-   ],
-   "twist": true,
-   "lemmas": [
-    [
-     "Ôi",
-     "ôi",
-     "오이"
+     "thương",
+     "thương",
+     "트엉"
     ],
     [
-     "đầy",
-     "đầy",
-     "더이"
+     "nên",
+     "nên",
+     "넨"
     ],
     [
-     "ự",
-     "ự",
-     "으"
-    ],
-    [
-     "cả",
-     "cả",
-     "까"
-    ],
-    [
-     "bát",
-     "bát",
-     "밧"
-    ],
-    [
-     "Nhiều",
+     "nhiều",
      "nhiều",
      "니에우"
     ]
    ],
-   "emotion": "tsukkomi"
+   "emotion": "amused",
+   "emoji": "😂"
   },
   {
-   "num": 7,
-   "speaker": "B",
-   "tl": "Cứ ăn đi. Người một nhà cả, bà quý cháu lắm.",
-   "rd": "끄 안 디. 응어이 못 냐 까, 바 꾸이 짜우 람.",
-   "ko": "그냥 먹어. 다 한식구인데 뭐, 할머니가 너 참 예뻐해.",
-   "note": "người một nhà = 한식구 · quý = 아끼다",
+   "num": 8,
+   "speaker": "A",
+   "tl": "{name} ăn không hết mất. Cảm ơn cả nhà nhé!",
+   "rd": "{name} 안 콩 헷 멋. 깜 언 까 냐 녜!",
+   "ko": "{name}은 다 못 먹겠어요. 온 가족 감사합니다!",
    "tags": [
     "expr:nhà"
    ],
    "twist": false,
    "lemmas": [
     [
-     "Cứ",
-     "cứ",
-     "끄"
-    ],
-    [
      "ăn",
      "ăn",
      "안"
     ],
     [
-     "Người",
-     "người",
-     "응어이"
+     "mất",
+     "mất",
+     "멋"
     ],
     [
-     "nhà",
-     "nhà",
-     "냐"
+     "Cảm ơn",
+     "cảm ơn",
+     "깜 언"
     ],
     [
      "cả",
@@ -272,40 +302,13 @@
      "까"
     ],
     [
-     "quý",
-     "quý",
-     "꾸이"
+     "nhà",
+     "nhà",
+     "냐"
     ]
    ],
-   "emotion": "gentle"
-  },
-  {
-   "num": 8,
-   "speaker": "A",
-   "tl": "Vâng… thế cháu ăn sạch chỗ này nhé bà!",
-   "rd": "벙… 테 짜우 안 삭 쪼 나이 녜 바!",
-   "ko": "네… 그럼 저 이거 남김없이 다 먹을게요, 할머니!",
-   "note": "ăn sạch = 남김없이 먹다",
-   "tags": [],
-   "twist": false,
-   "lemmas": [
-    [
-     "ăn",
-     "ăn",
-     "안"
-    ],
-    [
-     "sạch",
-     "sạch",
-     "삭"
-    ],
-    [
-     "chỗ",
-     "chỗ",
-     "쪼"
-    ]
-   ],
-   "emotion": "cheerful"
+   "emotion": "flustered",
+   "emoji": "😅"
   }
  ],
  "review": "2026-11-04 남부판(Grok 반영본)에서 북부식으로 옮김. Gemini 남부·북부 검수 대기 · Gemini 북부 검수 반영(data/review/dialogues/r1_home_s5_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정",

@@ -1,29 +1,23 @@
 twist 6
-read ngay=응아이 nhé=녜 quả=꽈 thật=텃 thế=테 vào=바오 đấy=더이 ối=오이
+read ngay=응아이 nhé=녜 quả=꽈 thật=텃 thế=테 vào=바오 đấy=더이 ối=오이 vỏ=버 ôi=오이
 expr cô ơi|quả|thử|ngay|mang
-note 1 quả = 과일(북부, 남부는 trái) · thế ạ = 북부 공손한 물음 끝
-note 2 đấy cháu = 북부 말끝 + 호칭(손아래 cháu)
-note 3 cháu thấy = 맡아 보니 · lạ lạ = 좀 이상한
-note 4 ăn thử = 먹어 보다 · mê ngay = 바로 빠지다
-note 5 ngon thật = 진짜 맛있다(북부, 남부는 thiệt)
-note 6 반전: ối = 어머(북부 감탄) · mang … vào = 가지고 들어가다 · có … đâu = ~할 리가
-note 7 phải = ~해야 하다 · ngồi ăn hết = 앉아서 다 먹다
-note 8 ừ = 응(북부) · từ từ = 천천히
+note 1 quả = 과일(북부, 남부는 trái)
+note 6 mang … vào = 가지고 들어가다
 [m]
-1 A polite | Cô ơi, quả này là quả gì thế ạ? | 아주머니, 이 과일 뭐예요?
-2 B cheerful | Sầu riêng đấy cháu. Thơm lắm nhé! | 두리안이야. 엄청 향긋해!
-3 A polite | Thơm ạ? Cháu thấy mùi hơi lạ lạ. | 향긋해요? 냄새가 좀 이상한데요.
-4 B teasing | Ăn thử đi, một miếng là mê ngay! | 먹어 봐, 한 입이면 바로 빠져!
-5 A excited | Ngon thật ạ! Cô cho cháu một quả về khách sạn. | 진짜 맛있다! 하나 주세요, 호텔 가져가게요.
-6 B surprised | Ối, khách sạn có cho mang sầu riêng vào đâu! | 헉, 호텔엔 두리안 못 가지고 들어가!
-7 A flustered | Thế cháu phải ngồi ăn hết ở đây ạ? | 그럼 여기서 다 먹고 가야 돼요?
-8 B amused | Ừ! Cô lấy ghế cho, ngồi ăn từ từ nhé! | 응! 의자 줄 테니까 앉아서 천천히 먹어!
+1 A neutral | Cô ơi, quả này là gì ạ? Mùi lạ quá. | 아주머니, 이 과일은 뭐예요? 냄새가 이상해요.
+2 B cheerful | Đây là sầu riêng. Cháu thử một miếng ngay đi! | 두리안이에요. 바로 한 조각 먹어 봐!
+3 A surprised | Ngon quá cô ơi! Cháu muốn mua mang về. | 너무 맛있어요, 아주머니! 사 가지고 가고 싶어요.
+4 B amused | Được, cô gói cho cháu nhé. Ăn ở khách sạn được không? | 알겠어요, 싸 줄게요. 호텔에서 먹어도 돼요?
+5 A excited | Được chứ ạ. Cháu mang về phòng ăn. | 물론이죠. 방에 가져가서 먹을게요.
+6 B surprised | Ôi, khách sạn cấm mang sầu riêng vào đấy! Mùi nặng lắm. | 어머, 호텔은 두리안 반입 금지예요! 냄새가 강해요.
+7 A flustered | Thật ạ? {name} không biết. Làm sao bây giờ? | 정말요? {name}은 몰랐어요. 이제 어떡하죠?
+8 B gentle | Thôi, cháu ăn hết ở đây rồi mang vỏ về nhé. | 자, 여기서 다 먹고 껍질만 가져가세요.
 [f]
-1 A polite | Cô ơi, quả này là quả gì thế ạ? | 아주머니, 이 과일 뭐예요?
-2 B cheerful | Sầu riêng đấy cháu. Thơm lắm nhé! | 두리안이야. 엄청 향긋해!
-3 A polite | Thơm ạ? Cháu thấy mùi hơi lạ lạ. | 향긋해요? 냄새가 좀 이상한데요.
-4 B teasing | Ăn thử đi, một miếng là mê ngay! | 먹어 봐, 한 입이면 바로 빠져!
-5 A excited | Ngon thật ạ! Cô cho cháu một quả về khách sạn. | 진짜 맛있다! 하나 주세요, 호텔 가져가게요.
-6 B surprised | Ối, khách sạn có cho mang sầu riêng vào đâu! | 헉, 호텔엔 두리안 못 가지고 들어가!
-7 A flustered | Thế cháu phải ngồi ăn hết ở đây ạ? | 그럼 여기서 다 먹고 가야 돼요?
-8 B amused | Ừ! Cô lấy ghế cho, ngồi ăn từ từ nhé! | 응! 의자 줄 테니까 앉아서 천천히 먹어!
+1 A neutral | Cô ơi, quả này là gì ạ? Mùi lạ quá. | 아주머니, 이 과일은 뭐예요? 냄새가 이상해요.
+2 B cheerful | Đây là sầu riêng. Cháu thử một miếng ngay đi! | 두리안이에요. 바로 한 조각 먹어 봐!
+3 A surprised | Ngon quá cô ơi! Cháu muốn mua mang về. | 너무 맛있어요, 아주머니! 사 가지고 가고 싶어요.
+4 B amused | Được, cô gói cho cháu nhé. Ăn ở khách sạn được không? | 알겠어요, 싸 줄게요. 호텔에서 먹어도 돼요?
+5 A excited | Được chứ ạ. Cháu mang về phòng ăn. | 물론이죠. 방에 가져가서 먹을게요.
+6 B surprised | Ôi, khách sạn cấm mang sầu riêng vào đấy! Mùi nặng lắm. | 어머, 호텔은 두리안 반입 금지예요! 냄새가 강해요.
+7 A flustered | Thật ạ? {name} không biết. Làm sao bây giờ? | 정말요? {name}은 몰랐어요. 이제 어떡하죠?
+8 B gentle | Thôi, cháu ăn hết ở đây rồi mang vỏ về nhé. | 자, 여기서 다 먹고 껍질만 가져가세요.

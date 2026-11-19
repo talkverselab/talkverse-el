@@ -32,12 +32,13 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Cô ơi cho cháu một cái bánh mì ạ.",
-   "rd": "꼬 어이 쪼 짜우 못 까이 반 미 아.",
+   "tl": "Cô ơi, cho cháu một cái bánh mì nhé.",
+   "rd": "꼬 어이, 쪼 짜우 못 까이 반 미 녜.",
    "ko": "아주머니, 반미 하나 주세요.",
    "note": "cho cháu = 저 주세요 · cái = (빵) 하나",
    "tags": [
-    "expr:cô ơi"
+    "expr:cô ơi",
+    "expr:nhé"
    ],
    "twist": false,
    "lemmas": [
@@ -47,43 +48,48 @@
      "반 미"
     ]
    ],
-   "emotion": "polite",
-   "emoji": "😊"
+   "emotion": "cheerful",
+   "emoji": "😄"
   },
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Có ngay đây! Cháu có ăn được cay không?",
-   "rd": "꼬 응아이 더이! 짜우 꼬 안 득 까이 콩?",
-   "ko": "금방 해 줄게! 매운 거 먹을 수 있어?",
-   "note": "có ngay = 바로 나와요 · ăn được cay = 매운 거 먹을 수 있다",
+   "tl": "Được rồi. Cháu muốn thêm ớt không?",
+   "rd": "득 조이. 짜우 무온 템 엇 콩?",
+   "ko": "알겠어요. 고추 더 넣을까요?",
    "tags": [
-    "expr:có ngay",
     "expr:không"
    ],
    "twist": false,
    "lemmas": [
     [
-     "đây",
-     "đây",
-     "더이"
+     "muốn",
+     "muốn",
+     "무온"
     ],
     [
-     "ăn",
-     "ăn",
-     "안"
+     "thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "ớt",
+     "ớt",
+     "엇"
     ]
    ],
-   "emotion": "cheerful"
+   "emotion": "polite"
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Vâng, cháu ăn cay giỏi lắm cô ạ.",
-   "rd": "벙, 짜우 안 까이 조이 람 꼬 아.",
-   "ko": "네, 저 매운 거 잘 먹어요.",
+   "tl": "Có ngay ạ! Cháu ăn cay giỏi lắm.",
+   "rd": "꼬 응아이 아! 짜우 안 까이 조이 람.",
+   "ko": "바로 넣어 주세요! 저 매운 거 잘 먹어요.",
    "note": "giỏi = 잘하다",
-   "tags": [],
+   "tags": [
+    "expr:có ngay"
+   ],
    "twist": false,
    "lemmas": [
     [
@@ -97,74 +103,18 @@
      "조이"
     ]
    ],
-   "emotion": "cheerful",
-   "emoji": "😄"
+   "emotion": "excited"
   },
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Thế cô cho thật nhiều ớt vào nhé.",
-   "rd": "테 꼬 쪼 텃 니에우 엇 바오 녜.",
-   "ko": "그럼 고추 듬뿍 넣어 줄게.",
-   "note": "thật nhiều = 듬뿍 · cho … vào = 넣다(북부)",
+   "tl": "Ớt Việt Nam cay lắm đấy. Cháu chắc không?",
+   "rd": "엇 비엣 남 까이 람 더이. 짜우 짝 콩?",
+   "ko": "베트남 고추 엄청 매워요. 확실해요?",
    "tags": [
-    "expr:nhé"
+    "expr:không"
    ],
    "twist": false,
-   "lemmas": [
-    [
-     "thật",
-     "thật",
-     "텃"
-    ],
-    [
-     "nhiều",
-     "nhiều",
-     "니에우"
-    ],
-    [
-     "ớt",
-     "ớt",
-     "엇"
-    ]
-   ],
-   "emotion": "amused",
-   "emoji": "😂"
-  },
-  {
-   "num": 5,
-   "speaker": "A",
-   "tl": "Vâng… ơ sao đỏ au thế này hả cô?",
-   "rd": "벙… 어 싸오 도 아우 테 나이 하 꼬?",
-   "ko": "네… 어, 왜 이렇게 새빨개요?",
-   "note": "đỏ au = 새빨갛다",
-   "tags": [
-    "expr:này"
-   ],
-   "twist": false,
-   "lemmas": [
-    [
-     "ơ sao",
-     "ơ sao",
-     "어 싸오"
-    ],
-    [
-     "đỏ au",
-     "đỏ au",
-     "도 아우"
-    ]
-   ],
-   "emotion": "surprised"
-  },
-  {
-   "num": 6,
-   "speaker": "B",
-   "tl": "Ớt chỉ thiên đấy! Người Việt ăn còn khóc.",
-   "rd": "엇 찌 티엔 더이! 응어이 비엣 안 꼰 콕.",
-   "ko": "쥐똥고추야! 베트남 사람도 먹으면 운다니까.",
-   "note": "ớt chỉ thiên = 하늘고추(아주 매운 품종)",
-   "tags": [],
-   "twist": true,
    "lemmas": [
     [
      "Ớt",
@@ -172,52 +122,52 @@
      "엇"
     ],
     [
-     "chỉ",
-     "chỉ",
-     "찌"
+     "Việt Nam",
+     "việt nam",
+     "비엣 남"
     ],
     [
-     "thiên",
-     "thiên",
-     "티엔"
-    ],
-    [
-     "Người",
-     "người",
-     "응어이"
-    ],
-    [
-     "Việt",
-     "việt",
-     "비엣"
-    ],
-    [
-     "ăn",
-     "ăn",
-     "안"
-    ],
-    [
-     "còn",
-     "còn",
-     "꼰"
-    ],
-    [
-     "khóc",
-     "khóc",
-     "콕"
+     "chắc",
+     "chắc",
+     "짝"
     ]
    ],
-   "emotion": "teasing"
+   "emotion": "amused"
   },
   {
-   "num": 7,
+   "num": 5,
    "speaker": "A",
-   "tl": "Ôi giồi ôi cay quá! Cho cháu xin cốc nước!",
-   "rd": "오이 조이 오이 까이 꽈! 쪼 짜우 씬 꼭 느억!",
-   "ko": "아이고 너무 매워요! 물 한 컵만 주세요!",
-   "note": "cho cháu xin cốc nước = 물 한 잔 주세요 · cốc = 컵(북부)",
-   "tags": [],
+   "tl": "Không sao đâu cô. Cho nhiều vào này.",
+   "rd": "콩 싸오 더우 꼬. 쪼 니에우 바오 나이.",
+   "ko": "괜찮아요, 아주머니. 많이 넣어 주세요.",
+   "tags": [
+    "expr:không",
+    "expr:này"
+   ],
    "twist": false,
+   "lemmas": [
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ]
+   ],
+   "emotion": "neutral",
+   "emoji": "🙂"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ôi, cháu ăn một miếng đã khóc rồi à?",
+   "rd": "오이, 짜우 안 못 미엥 다 콕 조이 아?",
+   "ko": "어머, 한 입 먹자마자 울어요?",
+   "tags": [],
+   "twist": true,
    "lemmas": [
     [
      "Ôi",
@@ -225,42 +175,60 @@
      "오이"
     ],
     [
-     "giồi",
-     "giồi",
-     "조이"
+     "ăn",
+     "ăn",
+     "안"
     ],
     [
-     "ôi",
-     "ôi",
-     "오이"
+     "miếng",
+     "miếng",
+     "미엥"
     ],
     [
-     "cốc",
-     "cốc",
-     "꼭"
-    ],
-    [
-     "nước",
-     "nước",
-     "느억"
+     "khóc",
+     "khóc",
+     "콕"
     ]
    ],
-   "emotion": "shout"
+   "emotion": "surprised",
+   "emoji": "😮"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Cay quá cô ơi! {name} không ngờ thế.",
+   "rd": "까이 꽈 꼬 어이! {name} 콩 응어 테.",
+   "ko": "너무 매워요, 아주머니! {name}은 이럴 줄 몰랐어요.",
+   "tags": [
+    "expr:cô ơi",
+    "expr:không"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "ngờ",
+     "ngờ",
+     "응어"
+    ]
+   ],
+   "emotion": "flustered",
+   "emoji": "😅"
   },
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Đây, nước mía đây. Mặt đỏ gay lên rồi kìa!",
-   "rd": "더이, 느억 미어 더이. 맛 도 가이 렌 조이 끼어!",
-   "ko": "자, 사탕수수 주스 여기. 얼굴 새빨개진 것 좀 봐!",
-   "note": "nước mía = 사탕수수 주스 · đỏ gay = (얼굴이) 시뻘겋다",
-   "tags": [],
+   "tl": "Thôi, cô lấy nước cho cháu nhé. Lần sau ít ớt thôi.",
+   "rd": "토이, 꼬 러이 느억 쪼 짜우 녜. 런 싸우 잇 엇 토이.",
+   "ko": "자, 물 가져다 줄게요. 다음엔 고추 적게.",
+   "tags": [
+    "expr:nhé"
+   ],
    "twist": false,
    "lemmas": [
     [
-     "Đây",
-     "đây",
-     "더이"
+     "lấy",
+     "lấy",
+     "러이"
     ],
     [
      "nước",
@@ -268,27 +236,22 @@
      "느억"
     ],
     [
-     "mía",
-     "mía",
-     "미어"
+     "Lần",
+     "lần",
+     "런"
     ],
     [
-     "đây",
-     "đây",
-     "더이"
+     "ít",
+     "ít",
+     "잇"
     ],
     [
-     "Mặt",
-     "mặt",
-     "맛"
-    ],
-    [
-     "đỏ gay",
-     "đỏ gay",
-     "도 가이"
+     "ớt",
+     "ớt",
+     "엇"
     ]
    ],
-   "emotion": "amused"
+   "emotion": "gentle"
   }
  ],
  "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김(ớt chỉ thiên = 북부 쥐똥고추). Gemini 북부 검수 반영(data/review/dialogues/r1_market_s2_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정",

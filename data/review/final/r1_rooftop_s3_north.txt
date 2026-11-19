@@ -1,29 +1,24 @@
 twist 5
-read bọn=본 chán=짠 chả=짜 nhé=녜 sang=상 thế=테 đấy=더이 ơ=어 ảnh=아인
+read bọn=본 chán=짠 chả=짜 nhé=녜 sang=상 thế=테 đấy=더이 ơ=어 ảnh=아인 cậu=꺼우 tạm=땀
 expr không|chán|chả|thế|nhé
-note 1 đi hát karaoke = 노래방 가다 · không = ~할래?(물음 끝)
-note 2 được thôi = 좋아 · hát chán = 노래가 별로다 · đấy = 북부 말끝(강조)
-note 3 lo gì = 걱정 마 · bọn mình = 우리(북부 구어) · chả = 안(북부 구어 부정)
-note 4 thế = 그럼(북부) · nhé = ~할게(북부 말끝)
-note 5 반전 시작: ơ kìa = 어라 · phòng bên = 옆방 · sang = 건너오다 · thế = 왜 ~야
-note 6 xin chụp ảnh = 사진 부탁하다(ảnh = 사진, 북부) · à = 그런 거야?
-note 7 tưởng = ~인 줄 알다 · ca sĩ = 가수 · giọng hay = 목소리가 좋다
-note 8 ký tên = 사인하다 · hát tiếp = 계속 부르다
+note 1 không = ~할래?(물음 끝)
+note 4 nhé = ~할게(북부 말끝)
+note 5 phòng bên = 옆방 · sang = 건너오다 · thế = 왜 ~야
 [m]
-1 B cheerful | Tối nay đi hát karaoke không ông? | 오늘 밤에 노래방 갈래?
-2 A shy | Được thôi, nhưng tôi hát chán lắm đấy. | 좋아, 근데 나 노래 엄청 못해.
-3 B amused | Lo gì, bọn mình đứa nào chả hát chán. | 걱정 마, 우리 다 못 부르잖아.
-4 A cheerful | Thế tôi hát bài tiếng Hàn đấy nhé. | 그럼 나 한국 노래 부를게.
-5 B surprised | Ơ kìa! Sao bọn phòng bên sang hết đây thế? | 헐! 왜 옆방 애들이 다 이리로 오지?
-6 A surprised | Ơ, họ sang xin chụp ảnh với tôi à? | 어, 나랑 사진 찍고 싶어 하는 거야?
-7 B excited | Họ tưởng ông là ca sĩ Hàn đấy! Giọng hay thế... | 널 한국 가수인 줄 아나 봐! 목소리 진짜 좋다...
-8 A amused | Thế tôi ký tên xong rồi hát tiếp nhé! | 그럼 사인해 주고 더 부를게!
+1 B cheerful | Hát một bài đi, không hát thì chán lắm! | 노래 한 곡 해, 안 하면 심심해!
+2 A shy | Mình hát dở lắm. Chả muốn hát đâu. | 나 노래 정말 못 해. 하기 싫어.
+3 B teasing | Thôi mà, hát một bài Hàn đi nhé. | 에이, 한국 노래 한 곡만 해 봐.
+4 A flustered | Ừ thì... mình hát tạm nhé. | 그럼... 그냥 한번 해 볼게.
+5 B surprised | Ơ, người phòng bên chạy sang! Tưởng cậu ca sĩ Hàn! | 어, 옆방 사람들이 달려와! 네가 한국 가수인 줄 아나 봐!
+6 A flustered | {name} không phải ca sĩ đâu! Đừng nhìn mình thế! | {name}은 가수 아니야! 그렇게 보지 마!
+7 B amused | Ha ha, hát hay thế mà chả chịu nhận. | 하하, 이렇게 잘하면서 인정 안 하네.
+8 A teasing | Lần sau đừng bắt hát nữa nhé. Không thì chết mất! | 다음엔 노래 시키지 마. 안 그러면 나 죽어!
 [f]
-1 B cheerful | Tối nay đi hát karaoke không bà? | 오늘 밤에 노래방 갈래?
-2 A shy | Được thôi, nhưng tôi hát chán lắm đấy. | 좋아, 근데 나 노래 엄청 못해.
-3 B amused | Lo gì, bọn mình đứa nào chả hát chán. | 걱정 마, 우리 다 못 부르잖아.
-4 A cheerful | Thế tôi hát bài tiếng Hàn đấy nhé. | 그럼 나 한국 노래 부를게.
-5 B surprised | Ơ kìa! Sao bọn phòng bên sang hết đây thế? | 헐! 왜 옆방 애들이 다 이리로 오지?
-6 A surprised | Ơ, họ sang xin chụp ảnh với tôi à? | 어, 나랑 사진 찍고 싶어 하는 거야?
-7 B excited | Họ tưởng bà là ca sĩ Hàn đấy! Giọng hay thế... | 널 한국 가수인 줄 아나 봐! 목소리 진짜 좋다...
-8 A amused | Thế tôi ký tên xong rồi hát tiếp nhé! | 그럼 사인해 주고 더 부를게!
+1 B cheerful | Hát một bài đi, không hát thì chán lắm! | 노래 한 곡 해, 안 하면 심심해!
+2 A shy | Mình hát dở lắm. Chả muốn hát đâu. | 나 노래 정말 못 해. 하기 싫어.
+3 B teasing | Thôi mà, hát một bài Hàn đi nhé. | 에이, 한국 노래 한 곡만 해 봐.
+4 A flustered | Ừ thì... mình hát tạm nhé. | 그럼... 그냥 한번 해 볼게.
+5 B surprised | Ơ, người phòng bên chạy sang! Tưởng bạn ca sĩ Hàn! | 어, 옆방 사람들이 달려와! 네가 한국 가수인 줄 아나 봐!
+6 A flustered | {name} không phải ca sĩ đâu! Đừng nhìn mình thế! | {name}은 가수 아니야! 그렇게 보지 마!
+7 B amused | Ha ha, hát hay thế mà chả chịu nhận. | 하하, 이렇게 잘하면서 인정 안 하네.
+8 A teasing | Lần sau đừng bắt hát nữa nhé. Không thì chết mất! | 다음엔 노래 시키지 마. 안 그러면 나 죽어!

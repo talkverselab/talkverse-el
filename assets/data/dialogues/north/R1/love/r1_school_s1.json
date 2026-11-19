@@ -33,11 +33,12 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Cậu ơi, cậu là người Hàn à?",
-   "rd": "꺼우 어이, 꺼우 라 응어이 한 아?",
-   "ko": "저기요, 한국 사람이에요?",
+   "tl": "Cậu người Hàn đúng không? Tớ muốn trao đổi ngôn ngữ.",
+   "rd": "꺼우 응어이 한 둥 콩? 떠 무온 짜오 도이 응온 응으.",
+   "ko": "너 한국 사람 맞지? 나 언어 교환하고 싶어.",
    "tags": [
     "expr:cậu",
+    "expr:tớ",
     "expr:à"
    ],
    "twist": false,
@@ -51,131 +52,47 @@
      "Hàn",
      "hàn",
      "한"
-    ]
-   ],
-   "emotion": "cheerful",
-   "note": "cậu ơi = 저기(북부 또래 호칭) · à = ~야?",
-   "emoji": "😊"
-  },
-  {
-   "num": 2,
-   "speaker": "A",
-   "tl": "Đúng rồi. Sao cậu biết hay thế?",
-   "rd": "둥 조이. 싸오 꺼우 비엣 하이 테?",
-   "ko": "맞아요. 근데 어떻게 그렇게 잘 아세요?",
-   "tags": [
-    "expr:cậu"
-   ],
-   "twist": false,
-   "lemmas": [
+    ],
     [
-     "Đúng",
+     "đúng",
      "đúng",
      "둥"
     ],
     [
-     "biết",
-     "biết",
-     "비엣"
-    ]
-   ],
-   "emotion": "surprised",
-   "note": "đúng rồi = 맞아 · hay thế = 어떻게 그렇게",
-   "emoji": "😲"
-  },
-  {
-   "num": 3,
-   "speaker": "B",
-   "tl": "Tại nãy cậu đọc to quá đấy.",
-   "rd": "따이 나이 꺼우 덥 또 꽈 더이.",
-   "ko": "아까 엄청 크게 소리 내서 읽더라고요.",
-   "tags": [
-    "expr:cậu"
-   ],
-   "twist": false,
-   "lemmas": [
-    [
-     "Tại",
-     "tại",
-     "따이"
+     "muốn",
+     "muốn",
+     "무온"
     ],
     [
-     "nãy",
-     "nãy",
-     "나이"
+     "trao đổi",
+     "trao đổi",
+     "짜오 도이"
     ],
     [
-     "đọc",
-     "đọc",
-     "덥"
+     "ngôn ngữ",
+     "ngôn ngữ",
+     "응온 응으"
     ]
    ],
-   "emotion": "amused",
-   "note": "nãy = 아까 · đọc to = 크게 읽다",
-   "emoji": "😆"
+   "note": "à = ~야?",
+   "emotion": "cheerful"
   },
   {
-   "num": 4,
+   "num": 2,
    "speaker": "A",
-   "tl": "Ôi, ngại thế… tớ đang học thôi.",
-   "rd": "오이, 응아이 테… 떠 당 혹 토이.",
-   "ko": "헐, 창피해라… 공부 중이거든요.",
-   "tags": [
-    "expr:tớ"
-   ],
-   "twist": false,
-   "lemmas": [
-    [
-     "Ôi",
-     "ôi",
-     "오이"
-    ],
-    [
-     "ngại",
-     "ngại",
-     "응아이"
-    ],
-    [
-     "học",
-     "học",
-     "혹"
-    ]
-   ],
-   "emotion": "flustered",
-   "note": "ngại = 창피하다(북부) · tớ = 나(북부 또래)"
-  },
-  {
-   "num": 5,
-   "speaker": "B",
-   "tl": "Tớ dạy tiếng Việt, cậu dạy tiếng Hàn nhé?",
-   "rd": "떠 자이 띠엥 비엣, 꺼우 자이 띠엥 한 녜?",
-   "ko": "제가 베트남어 알려 줄 테니, 한국어 알려 줄래요?",
+   "tl": "Ừ, được chứ. Cậu nói tiếng Hàn được à?",
+   "rd": "으, 득 쯔. 꺼우 노이 띠엥 한 득 아?",
+   "ko": "응, 좋아. 너 한국말 할 줄 알아?",
    "tags": [
     "expr:cậu",
-    "expr:tớ",
     "expr:à"
    ],
    "twist": false,
    "lemmas": [
     [
-     "dạy",
-     "dạy",
-     "자이"
-    ],
-    [
-     "tiếng",
-     "tiếng",
-     "띠엥"
-    ],
-    [
-     "Việt",
-     "việt",
-     "비엣"
-    ],
-    [
-     "dạy",
-     "dạy",
-     "자이"
+     "nói",
+     "nói",
+     "노이"
     ],
     [
      "tiếng",
@@ -188,31 +105,65 @@
      "한"
     ]
    ],
-   "emotion": "teasing",
-   "note": "tớ dạy …, cậu dạy … = 내가 ~ 가르쳐 줄게, 너는 ~",
-   "emoji": "😏"
+   "emotion": "surprised",
+   "emoji": "😲"
   },
   {
-   "num": 6,
-   "speaker": "A",
-   "tl": "Thật á? Thế… học câu nào trước nhỉ?",
-   "rd": "텃 아? 테… 혹 꺼우 나오 쯔억 니?",
-   "ko": "진짜요? 그럼… 어떤 말부터 배울까요?",
+   "num": 3,
+   "speaker": "B",
+   "tl": "Tớ mới học. Cậu dạy tớ câu đầu tiên nhé.",
+   "rd": "떠 머이 혹. 꺼우 자이 떠 꺼우 더우 띠엔 녜.",
+   "ko": "나 이제 배워. 첫 문장 가르쳐 줘.",
    "tags": [
-    "expr:à",
-    "expr:thật á"
+    "expr:cậu",
+    "expr:tớ"
    ],
    "twist": false,
    "lemmas": [
     [
-     "Thật",
-     "thật",
-     "텃"
+     "mới",
+     "mới",
+     "머이"
     ],
     [
-     "á",
-     "á",
-     "아"
+     "học",
+     "học",
+     "혹"
+    ],
+    [
+     "dạy",
+     "dạy",
+     "자이"
+    ],
+    [
+     "câu",
+     "câu",
+     "꺼우"
+    ],
+    [
+     "đầu tiên",
+     "đầu tiên",
+     "더우 띠엔"
+    ]
+   ],
+   "emotion": "shy",
+   "emoji": "☺️"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Cậu muốn học câu gì?",
+   "rd": "꺼우 무온 혹 꺼우 지?",
+   "ko": "어떤 문장 배우고 싶어?",
+   "tags": [
+    "expr:cậu"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "muốn",
+     "muốn",
+     "무온"
     ],
     [
      "học",
@@ -225,38 +176,28 @@
      "꺼우"
     ],
     [
-     "nào",
-     "nào",
-     "나오"
-    ],
-    [
-     "trước",
-     "trước",
-     "쯔억"
+     "gì",
+     "gì",
+     "지"
     ]
    ],
-   "emotion": "polite",
-   "note": "thật á = 진짜?(북부) · nhỉ = ~할까?",
-   "emoji": "😊"
+   "emotion": "polite"
   },
   {
-   "num": 7,
+   "num": 5,
    "speaker": "B",
-   "tl": "Dạy tớ câu \"Em thích anh\" trước đi.",
-   "rd": "자이 떠 꺼우 \"엠 틱 안\" 쯔억 디.",
-   "ko": "'오빠 좋아해요'부터 알려 줘요.",
+   "tl": "Câu \"tớ thích cậu\" đi. Khó không?",
+   "rd": "꺼우 \"떠 틱 꺼우\" 디. 코 콩?",
+   "ko": "나 너 좋아해\" 문장으로. 어려워?",
    "tags": [
-    "expr:tớ"
+    "expr:cậu",
+    "expr:tớ",
+    "expr:khó"
    ],
-   "twist": true,
+   "twist": false,
    "lemmas": [
     [
-     "Dạy",
-     "dạy",
-     "자이"
-    ],
-    [
-     "câu",
+     "Câu",
      "câu",
      "꺼우"
     ],
@@ -266,32 +207,34 @@
      "틱"
     ],
     [
-     "trước",
-     "trước",
-     "쯔억"
+     "Khó",
+     "khó",
+     "코"
     ]
    ],
-   "emotion": "shy",
-   "note": "",
-   "tl_f": "Dạy tớ câu \"Anh thích em\" trước đi.",
-   "rd_f": "자이 떠 꺼우 \"안 틱 엠\" 쯔억 디.",
-   "ko_f": "'너 좋아해'부터 알려 줘요."
+   "emotion": "excited"
   },
   {
-   "num": 8,
+   "num": 6,
    "speaker": "A",
-   "tl": "Hả?… câu đấy… khó dạy lắm đấy!",
-   "rd": "하?… 꺼우 더이… 코 자이 람 더이!",
-   "ko": "네?… 그 말은… 가르치기 엄청 어려운데요!",
+   "tl": "Câu đó... hơi khó nói thật á.",
+   "rd": "꺼우 도... 허이 코 노이 텃 아.",
+   "ko": "그 문장... 말하기 좀 어려워.",
    "tags": [
+    "expr:thật á",
     "expr:khó"
    ],
    "twist": false,
    "lemmas": [
     [
-     "câu",
+     "Câu",
      "câu",
      "꺼우"
+    ],
+    [
+     "hơi",
+     "hơi",
+     "허이"
     ],
     [
      "khó",
@@ -299,14 +242,105 @@
      "코"
     ],
     [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "thật",
+     "thật",
+     "텃"
+    ],
+    [
+     "á",
+     "á",
+     "아"
+    ]
+   ],
+   "note": "thật á = 진짜?(북부)",
+   "emotion": "flustered",
+   "emoji": "😳"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Thật á? Tớ chỉ muốn học thôi. Cậu đỏ mặt rồi kìa.",
+   "rd": "텃 아? 떠 찌 무온 혹 토이. 꺼우 도 맛 조이 끼어.",
+   "ko": "정말? 나 그냥 공부만 하고 싶었는데. 너 얼굴 빨개졌네.",
+   "tags": [
+    "expr:cậu",
+    "expr:tớ",
+    "expr:thật á"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "Thật",
+     "thật",
+     "텃"
+    ],
+    [
+     "á",
+     "á",
+     "아"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "học",
+     "học",
+     "혹"
+    ],
+    [
+     "đỏ mặt",
+     "đỏ mặt",
+     "도 맛"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "{name} sẽ dạy cậu câu khác trước nhé.",
+   "rd": "{name} 쌔 자이 꺼우 꺼우 칵 쯔억 녜.",
+   "ko": "{name}은 다른 문장부터 가르쳐 줄게.",
+   "tags": [
+    "expr:cậu"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
      "dạy",
      "dạy",
      "자이"
+    ],
+    [
+     "câu",
+     "câu",
+     "꺼우"
+    ],
+    [
+     "khác",
+     "khác",
+     "칵"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
     ]
    ],
-   "emotion": "flustered",
-   "note": "câu đấy = 그 말(북부 đấy) · khó dạy = 가르치기 어렵다",
-   "emoji": "😳"
+   "emotion": "shy",
+   "emoji": "☺️"
   }
  ],
  "review": "2026-11-03 남부판(Gemini 반영본)에서 북부식으로 옮김. Gemini 북부 검수 반영(data/review/dialogues/r1_school_s1_north_gemini.md) — 「Em thích anh」 지적은 의도한 심쿵이라 유지 / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정",

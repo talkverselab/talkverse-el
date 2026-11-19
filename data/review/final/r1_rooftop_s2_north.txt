@@ -1,29 +1,23 @@
 twist 6
-read cực=끅 kỷ=끼 mũ=무 nhé=녜 niệm=니엠 thế=테 đáng=당 đấy=더이 đắt=닷 ơ=어
+read cực=끅 kỷ=끼 mũ=무 nhé=녜 niệm=니엠 thế=테 đáng=당 đấy=더이 đắt=닷 ơ=어 cậu=꺼우 nghìn=응인 váy=바이 vâng=벙 ôi=오이
 expr bao nhiêu|đắt thế|được không|thêm|luôn
 note 1 bao nhiêu = 얼마
-note 2 trăm rưỡi = 15만(구어) · đẹp cực = 엄청 예뻐
 note 3 được không = 돼요?
-note 4 kỷ niệm = 기념으로 덤 주다 · mũ = 모자(북부)
-note 5 có cần … đâu = 전혀 필요 없다
-note 6 카오스: 깎을수록 더 받음 · tặng = 선물로 주다
-note 7 bớt tiền = 값을 깎다 · lại = 오히려
-note 8 rủ = 같이 가자고 부르다 — 장사 수완 한 방
 [m]
-1 A polite | Cô ơi, áo này bao nhiêu thế ạ? | 아주머니, 이 셔츠 얼마예요?
-2 B cheerful | Trăm rưỡi thôi cháu ơi. Đẹp cực! | 십오만 동이야. 진짜 예뻐!
-3 A polite | Đắt thế cô. Một trăm thôi được không ạ? | 비싸네요 아주머니. 십만 동만 하면 안 돼요?
-4 B gentle | Một trăm thì cô kỷ niệm thêm cái mũ nhé. | 십만 동이면 모자도 하나 서비스로 줄게.
-5 A flustered | Ơ… cháu có cần mũ đâu cô. | 어… 저 모자는 필요 없는데요.
-6 B excited | Thế cô tặng luôn cái quần với đôi dép! | 그럼 바지랑 슬리퍼까지 그냥 줄게!
-7 A surprised | Ơ kìa cô, bớt tiền mà lại thêm đồ ạ? | 아니 아주머니, 값을 깎았는데 물건을 더 주셔요?
-8 B amused | Thấy cháu đáng yêu đấy. Mai rủ bạn qua nhé! | 네가 귀엽잖아. 내일 친구들 데리고 와!
+1 A polite | Cô ơi, cái áo này bao nhiêu một cái ạ? | 아주머니, 이 옷 한 벌에 얼마예요?
+2 B cheerful | Hai trăm nghìn một cái nhé cậu. Đẹp lắm đấy! | 20만 동 한 벌이에요. 엄청 예뻐요!
+3 A surprised | Đắt thế ạ. Bớt xuống một trăm năm mươi được không cô? | 이렇게 비싸요. 15만 동으로 좀 깎아 주세요, 아주머니.
+4 B amused | Được, cô bớt cho. Lại thêm cái quần nữa nhé! | 알겠어요, 깎아 줄게요. 바지 하나 더 얹어 줄게요!
+5 A excited | Vâng ạ. Thế chỉ lấy áo thôi được không cô? | 네. 그럼 옷만 가져가도 될까요, 아주머니?
+6 B cheerful | Không được đâu! Cô thêm luôn cái mũ và khăn cho cậu. | 안 돼요! 모자랑 스카프까지 다 얹어 줄게요.
+7 A flustered | Ôi, nhiều quá cô ơi. {name} không cần nhiều thế. | 어머, 너무 많아요, 아주머니. {name}은 이렇게 많이 필요 없어요.
+8 B amused | Ha ha, cậu bớt giá giỏi nên cô cho thêm luôn! | 하하, 흥정 잘하니까 아주머니가 더 주는 거예요!
 [f]
-1 A polite | Cô ơi, áo này bao nhiêu thế ạ? | 아주머니, 이 셔츠 얼마예요?
-2 B cheerful | Trăm rưỡi thôi cháu ơi. Đẹp cực! | 십오만 동이야. 진짜 예뻐!
-3 A polite | Đắt thế cô. Một trăm thôi được không ạ? | 비싸네요 아주머니. 십만 동만 하면 안 돼요?
-4 B gentle | Một trăm thì cô kỷ niệm thêm cái mũ nhé. | 십만 동이면 모자도 하나 서비스로 줄게.
-5 A flustered | Ơ… cháu có cần mũ đâu cô. | 어… 저 모자는 필요 없는데요.
-6 B excited | Thế cô tặng luôn cái quần với đôi dép! | 그럼 바지랑 슬리퍼까지 그냥 줄게!
-7 A surprised | Ơ kìa cô, bớt tiền mà lại thêm đồ ạ? | 아니 아주머니, 값을 깎았는데 물건을 더 주셔요?
-8 B amused | Thấy cháu đáng yêu đấy. Mai rủ bạn qua nhé! | 네가 귀엽잖아. 내일 친구들 데리고 와!
+1 A polite | Cô ơi, cái áo này bao nhiêu một cái ạ? | 아주머니, 이 옷 한 벌에 얼마예요?
+2 B cheerful | Hai trăm nghìn một cái nhé em. Đẹp lắm đấy! | 20만 동 한 벌이에요. 엄청 예뻐요!
+3 A surprised | Đắt thế ạ. Bớt xuống một trăm năm mươi được không cô? | 이렇게 비싸요. 15만 동으로 좀 깎아 주세요, 아주머니.
+4 B amused | Được, cô bớt cho. Lại thêm cái váy nữa nhé! | 알겠어요, 깎아 줄게요. 치마 하나 더 얹어 줄게요!
+5 A excited | Vâng ạ. Thế chỉ lấy áo thôi được không cô? | 네. 그럼 옷만 가져가도 될까요, 아주머니?
+6 B cheerful | Không được đâu! Cô thêm luôn cái mũ và khăn cho em. | 안 돼요! 모자랑 스카프까지 다 얹어 줄게요.
+7 A flustered | Ôi, nhiều quá cô ơi. {name} không cần nhiều thế. | 어머, 너무 많아요, 아주머니. {name}은 이렇게 많이 필요 없어요.
+8 B amused | Ha ha, em bớt giá giỏi nên cô cho thêm luôn! | 하하, 흥정 잘하니까 아주머니가 더 주는 거예요!

@@ -31,49 +31,29 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Chú ơi, cho cháu thuê xe máy một ngày nhé.",
-   "rd": "쭈 어이, 쪼 짜우 투에 쎄 마이 못 응아이 녜.",
-   "ko": "아저씨, 오토바이 하루만 빌려주세요.",
+   "tl": "Chú ơi, em muốn thuê một chiếc xe số ạ.",
+   "rd": "쭈 어이, 엠 무온 투에 못 찌엑 쎄 쏘 아.",
+   "ko": "아저씨, 기어 오토바이 하나 빌리고 싶어요.",
    "tags": [
-    "expr:thuê"
+    "expr:thuê",
+    "expr:xe số"
    ],
    "twist": false,
    "lemmas": [
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
     [
      "thuê",
      "thuê",
      "투에"
     ],
     [
-     "xe máy",
-     "xe máy",
-     "쎄 마이"
-    ],
-    [
-     "ngày",
-     "ngày",
-     "응아이"
-    ]
-   ],
-   "emotion": "polite",
-   "note": "thuê xe máy = 오토바이를 빌리다",
-   "emoji": "😊"
-  },
-  {
-   "num": 2,
-   "speaker": "B",
-   "tl": "Ừ được. Thế cháu biết đi xe số không đấy?",
-   "rd": "으 득. 테 짜우 비엣 디 쎄 쏘 콩 더이?",
-   "ko": "어 그래. 근데 기어 오토바이 탈 줄은 알아?",
-   "tags": [
-    "expr:xe số"
-   ],
-   "twist": false,
-   "lemmas": [
-    [
-     "biết",
-     "biết",
-     "비엣"
+     "chiếc",
+     "chiếc",
+     "찌엑"
     ],
     [
      "số",
@@ -81,119 +61,94 @@
      "쏘"
     ]
    ],
-   "emotion": "cheerful",
-   "note": "xe số = 기어 오토바이 · đi xe = 타다",
+   "emotion": "polite",
    "emoji": "😊"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Cháu lái xe máy bao giờ chưa?",
+   "rd": "짜우 라이 쎄 마이 바오 저 쯔어?",
+   "ko": "오토바이 타 본 적 있어?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "lái xe máy",
+     "lái xe máy",
+     "라이 쎄 마이"
+    ],
+    [
+     "bao giờ",
+     "bao giờ",
+     "바오 저"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ]
+   ],
+   "emotion": "polite"
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Vâng biết ạ! Ở Hàn cháu đi xe đạp suốt.",
-   "rd": "벙 비엣 아! 어 한 짜우 디 쎄 답 쑤옷.",
-   "ko": "네 알죠! 한국에서 자전거 맨날 탔거든요.",
+   "tl": "Em chỉ đi xe đạp thôi chú ạ.",
+   "rd": "엠 찌 디 쎄 답 토이 쭈 아.",
+   "ko": "자전거만 타 봤어요.",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "biết",
-     "biết",
-     "비엣"
-    ],
-    [
-     "Ở",
-     "ở",
-     "어"
-    ],
-    [
-     "Hàn",
-     "hàn",
-     "한"
+     "chỉ",
+     "chỉ",
+     "찌"
     ],
     [
      "xe đạp",
      "xe đạp",
      "쎄 답"
-    ],
-    [
-     "suốt",
-     "suốt",
-     "쑤옷"
     ]
    ],
-   "emotion": "cheerful",
-   "note": "suốt = 맨날 · xe đạp = 자전거"
+   "note": "xe đạp = 자전거",
+   "emotion": "stiff",
+   "emoji": "😬"
   },
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Hả, xe đạp á? Xe đạp làm gì có máy!",
-   "rd": "하, 쎄 답 아? 쎄 답 람 지 꼬 마이!",
-   "ko": "어, 자전거? 자전거에 무슨 엔진이 있다고 그래!",
-   "tags": [],
+   "tl": "Cẩn thận cái phanh nhé, xe này nặng đấy.",
+   "rd": "껀 턴 까이 파인 녜, 쎄 나이 낭 더이.",
+   "ko": "브레이크 조심해, 이 차 좀 무거워.",
+   "tags": [
+    "expr:phanh"
+   ],
    "twist": false,
    "lemmas": [
     [
-     "xe đạp",
-     "xe đạp",
-     "쎄 답"
+     "Cẩn thận",
+     "cẩn thận",
+     "껀 턴"
     ],
     [
-     "á",
-     "á",
-     "아"
-    ],
-    [
-     "Xe đạp",
-     "xe đạp",
-     "쎄 답"
-    ],
-    [
-     "làm gì",
-     "làm gì",
-     "람 지"
-    ],
-    [
-     "máy",
-     "máy",
-     "마이"
+     "nặng",
+     "nặng",
+     "낭"
     ]
    ],
-   "segs": [
-    [
-     "surprised",
-     "Hả, xe đạp á?"
-    ],
-    [
-     "tsukkomi",
-     "Xe đạp làm gì có máy!"
-    ]
-   ],
-   "note": "làm gì có = ~ 있을 리가(강한 부정)"
+   "emotion": "worried",
+   "emoji": "😟"
   },
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Không sao đâu ạ, để cháu lượn thử một vòng nhé.",
-   "rd": "콩 싸오 더우 아, 데 짜우 르언 트 못 봉 녜.",
-   "ko": "괜찮아요, 제가 한 바퀴 살짝 돌아볼게요.",
+   "tl": "Vâng ạ, em thử một vòng nhé.",
+   "rd": "벙 아, 엠 트 못 봉 녜.",
+   "ko": "네, 한 바퀴만 타 볼게요.",
    "tags": [],
    "twist": false,
    "lemmas": [
-    [
-     "đâu",
-     "đâu",
-     "더우"
-    ],
-    [
-     "để",
-     "để",
-     "데"
-    ],
-    [
-     "lượn",
-     "lượn",
-     "르언"
-    ],
     [
      "thử",
      "thử",
@@ -205,19 +160,18 @@
      "봉"
     ]
    ],
-   "emotion": "polite",
-   "note": "lượn = 한 바퀴 돌다(북부 구어) · một vòng = 한 바퀴",
-   "emoji": "🙏"
+   "note": "một vòng = 한 바퀴",
+   "emotion": "excited",
+   "emoji": "😆"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Ấy chết! Phanh lại! Đâm vào hàng bánh mì kìa!",
-   "rd": "어이 쩻! 파인 라이! 덤 바오 항 반 미 끼어!",
-   "ko": "어이쿠 큰일 난다! 브레이크 밟아! 반미 가게 박잖아!",
+   "tl": "Ấy chết! Cháu lao thẳng vào quán bánh mì rồi!",
+   "rd": "어이 쩻! 짜우 라오 탕 바오 꽌 반 미 조이!",
+   "ko": "아이고! 반미 가게로 그대로 들어가 버렸네!",
    "tags": [
-    "expr:ấy chết",
-    "expr:phanh"
+    "expr:ấy chết"
    ],
    "twist": true,
    "lemmas": [
@@ -232,14 +186,14 @@
      "쩻"
     ],
     [
-     "Đâm",
-     "đâm",
-     "덤"
+     "thẳng",
+     "thẳng",
+     "탕"
     ],
     [
-     "hàng",
-     "hàng",
-     "항"
+     "quán",
+     "quán",
+     "꽌"
     ],
     [
      "bánh mì",
@@ -247,52 +201,49 @@
      "반 미"
     ]
    ],
-   "emotion": "shout",
-   "note": "ấy chết = 어이쿠 · phanh = 브레이크(북부) · đâm vào = 들이받다"
+   "note": "ấy chết = 어이쿠",
+   "emotion": "shout"
   },
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Chú ơi… cháu phi vào hàng rồi, bánh mì bay tứ tung!",
-   "rd": "쭈 어이… 짜우 피 바오 항 조이, 반 미 바이 뜨 뚱!",
-   "ko": "아저씨… 이미 가게로 돌진해서 반미가 사방에 날아다녀요!",
-   "tags": [],
+   "tl": "Em xin lỗi chú, phanh không kịp ạ.",
+   "rd": "엠 씬 로이 쭈, 파인 콩 낍 아.",
+   "ko": "죄송해요, 브레이크를 못 밟았어요.",
+   "tags": [
+    "expr:phanh"
+   ],
    "twist": false,
    "lemmas": [
     [
-     "hàng",
-     "hàng",
-     "항"
+     "xin lỗi",
+     "xin lỗi",
+     "씬 로이"
     ],
     [
-     "bánh mì",
-     "bánh mì",
-     "반 미"
-    ],
-    [
-     "tứ tung",
-     "tứ tung",
-     "뜨 뚱"
+     "kịp",
+     "kịp",
+     "낍"
     ]
    ],
    "emotion": "flustered",
-   "note": "phi vào = 돌진하다 · tứ tung = 사방으로"
+   "emoji": "😅"
   },
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Thôi, để chú đèo, cháu ngồi sau ôm bánh mì đi!",
-   "rd": "토이, 데 쭈 대오, 짜우 응오이 싸우 옴 반 미 디!",
-   "ko": "에휴 됐다, 아저씨가 태워줄 테니 뒤에 앉아 반미나 안고 가!",
+   "tl": "Thôi được rồi, lần sau đèo chú đi cùng cho chắc nhé.",
+   "rd": "토이 득 조이, 런 싸우 대오 쭈 디 꿍 쪼 짝 녜.",
+   "ko": "됐다, 다음엔 아저씨랑 같이 타자.",
    "tags": [
     "expr:đèo"
    ],
    "twist": false,
    "lemmas": [
     [
-     "để",
-     "để",
-     "데"
+     "lần",
+     "lần",
+     "런"
     ],
     [
      "đèo",
@@ -300,23 +251,19 @@
      "대오"
     ],
     [
-     "ngồi",
-     "ngồi",
-     "응오이"
+     "cùng",
+     "cùng",
+     "꿍"
     ],
     [
-     "ôm",
-     "ôm",
-     "옴"
-    ],
-    [
-     "bánh mì",
-     "bánh mì",
-     "반 미"
+     "chắc",
+     "chắc",
+     "짝"
     ]
    ],
+   "note": "đèo = 뒤에 태우다(북부)",
    "emotion": "amused",
-   "note": "đèo = 뒤에 태우다(북부)"
+   "emoji": "😆"
   }
  ],
  "review": "2026-11-04 남부판(Grok 반영본)에서 북부식으로 옮김. Gemini 남부·북부 검수 대기 · 남부 Gemini 반영분 옮김 · Gemini 북부 검수 반영(data/review/dialogues/r1_moto_s5_north_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정",
