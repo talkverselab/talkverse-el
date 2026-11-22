@@ -7,6 +7,7 @@ import '../widgets/dialect_toggle.dart';
 import '../widgets/home_map.dart';
 import '../widgets/learner_setup_dialog.dart';
 import '../widgets/today_cut.dart';
+import '../widgets/curriculum_card.dart';
 import '../widgets/dream_sky.dart';
 import '../data/repositories/dialogue_repository.dart';
 import 'about_screen.dart';
@@ -206,6 +207,8 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
                     onTap: () => _push(const FunctionWordScreen())),
               ]),
               // 우리 동네 지도(Grok UX 시안 03 길거리 지도형) — 장소 핀 = 주제
+              _sec('커리큘럼', 'curriculum'),
+              const CurriculumCard(),
               _sec('회화', 'conversation'),
               const HomeMap(),
               const SizedBox(height: 14),
