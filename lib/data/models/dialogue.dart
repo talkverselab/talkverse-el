@@ -1,5 +1,6 @@
 import '../../core/app_prefs.dart';
 import '../../services/dialogue_audio.dart';
+import '../../services/content_sync.dart' show AudioLine;
 
 /// 문장 내용어 하나 — 표면형(문장 속 철자)·기본형(소문자, 단어장 조회 키)·한글 독음. `tools/add_lemmas_vi.py` 가 채운다(2026-11-04).
 class Lemma {
@@ -50,15 +51,21 @@ class DialogueLine {
 
   static bool get _f => AppPrefs.isFemale;
   bool get isA => sp == 'A';
-  bool get hasName => DialogueAudio.line(ep, num) == null && (vi.contains('{name}') || ko.contains('{name}'));
-  String get viText => DialogueAudio.line(ep, num)?.text ?? AppPrefs.fill(_f ? (viF ?? vi) : vi);
+  /// 지금 대사와 맞는 녹음 한 줄 — 녹음이 없거나 대사가 바뀌어 옛 녹음과 다르면 null(기기 TTS·지금 대사로 넘어감).
+  AudioLine? get audio {
+    final a = DialogueAudio.line(ep, num);
+    return a != null && DialogueAudio.sameText(a.text, _f ? (viF ?? vi) : vi) ? a : null;
+  }
+
+  bool get hasName => audio == null && (vi.contains('{name}') || ko.contains('{name}'));
+  String get viText => audio?.text ?? AppPrefs.fill(_f ? (viF ?? vi) : vi);
   String get viShow {
     final e = _f ? (emojiF ?? emojiM) : emojiM;
     return e == null || e.isEmpty ? viText : '$viText $e';
   }
 
-  String get koText => DialogueAudio.line(ep, num)?.ko ?? AppPrefs.fill(_f ? (koF ?? ko) : ko, hangul: true);
-  String get readText => DialogueAudio.line(ep, num)?.rd ?? AppPrefs.fill(_f ? (readF ?? read) : read, hangul: true);
+  String get koText => audio?.ko ?? AppPrefs.fill(_f ? (koF ?? ko) : ko, hangul: true);
+  String get readText => audio?.rd ?? AppPrefs.fill(_f ? (readF ?? read) : read, hangul: true);
   List<Lemma> get lemmas => _f ? (lemmasF ?? lemmasM) : lemmasM;
 
   /// 이 줄을 남자 목소리로 읽을지.

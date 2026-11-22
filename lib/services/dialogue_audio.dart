@@ -23,6 +23,22 @@ class DialogueAudio {
   static AudioLine? line(String? episode, int turn) =>
       episode == null ? null : ContentSync.instance.audioIndex[AppPrefs.regionKey]?[episode]?[turn]?[AppPrefs.isFemale ? 'f' : 'm'];
 
+  /// 녹음 문장과 지금 대사가 같은지 — 대소문자·구두점·공백은 무시, 대사의 {name} 자리는 녹음의 어떤 이름과도 맞는다.
+  static bool sameText(String rec, String script) {
+    String n(String s) => s.toLowerCase().replaceAll(RegExp(r'[^\p{L}\p{N}]+', unicode: true), '');
+    final parts = script.split('{name}').map(n).toList();
+    final r = n(rec);
+    if (parts.length == 1) return r == parts[0];
+    if (!r.startsWith(parts.first) || !r.endsWith(parts.last)) return false;
+    var at = parts.first.length;
+    for (final p in parts.sublist(1, parts.length - 1)) {
+      final i = r.indexOf(p, at);
+      if (i < 0) return false;
+      at = i + p.length;
+    }
+    return at <= r.length - parts.last.length;
+  }
+
   /// 음성을 끝까지 재생한다. 음성이 없거나 재생에 실패하면 false(부르는 쪽이 기존 음성으로 넘긴다).
   Future<bool> play(String? episode, int turn, {double rate = 1.0}) async {
     final l = line(episode, turn);
@@ -69,6 +85,6 @@ class DialogueAudio {
 
 /// 대사 한 줄 읽기: 생성 음성이 있으면 그것, 없으면 기존 음성. 끝날 때까지 기다린다.
 Future<void> speakLine(DialogueLine l, {double rate = 1.0}) async {
-  if (await DialogueAudio.instance.play(l.ep, l.num, rate: rate)) return;
+  if (l.audio != null && await DialogueAudio.instance.play(l.ep, l.num, rate: rate)) return; // 녹음이 지금 대사와 다르면 기기 TTS
   await SpeechService.instance.speakAndWait(l.viText, gender: l.maleVoice ? Gender.male : Gender.female, rate: rate);
 }
