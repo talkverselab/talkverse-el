@@ -158,10 +158,10 @@
 "dialogues/south/R1/work/r1_office_s7.json": "2a2e94b4315e",
 "dialogues/south/R1/work/r1_office_s8.json": "a94e300ccf85",
 "dialogues/south/index.json": "5b87891c42fb",
-"dialogues/vi_flirt_dialogues.json": "7179f12d3424",
+"dialogues/vi_flirt_dialogues.json": "b02928773635",
 "dialogues/vi_r1_dialogues.json": "42a7c4e73032",
 "dialogues/vi_r2_dialogues.json": "c5f9146477ab",
 "grammar/sense_course.json": "e9a49170236b"
 },
-"rev": 4
+"rev": 5
 }
