@@ -44,24 +44,24 @@ void main() {
     expect(st.reviewQueueSize, 1);
   });
 
-  test('시험 80% 통과면 코스 완료·레벨 다 통과 시 다음 레벨, 미달이면 틀린 편만 다시', () async {
+  test('시험 80% 통과면 코스 완료, 미달이면 틀린 편만 다시', () async {
     await st.setLevel('R1');
     await st.startCourse(['r:a', 'r:b']);
     await st.finishPractice('r:a', [], {});
     await st.finishPractice('r:b', [], {});
     expect(st.readyForExam, isTrue);
-    expect(await st.finishExam(7, 10, {'r:b'}, levelIds: ['r:a', 'r:b'], nextLevel: 'R2'), 70);
+    expect(await st.finishExam(7, 10, {'r:b'}), 70);
     expect(st.practiced, {'r:a'});
     expect(st.readyForExam, isFalse);
     await st.finishPractice('r:b', [], {});
-    expect(await st.finishExam(8, 10, {}, levelIds: ['r:a', 'r:b'], nextLevel: 'R2'), 80);
+    expect(await st.finishExam(8, 10, {}), 80);
     expect(st.hasCourse, isFalse);
     expect(st.passedDialogues, {'r:a', 'r:b'});
-    expect(st.level, 'R2');
+    expect(st.level, 'R1'); // 레벨 잠금·자동 이동 없음
   });
 
   test('오늘 분량·연속 일수', () async {
-    await st.setDailyGoal('light');
+    await st.setDailyGoal(1);
     await st.startCourse(['r:a', 'r:b']);
     expect(st.todayDone, isFalse);
     await st.finishPractice('r:a', ['r:a#0'], {});
@@ -74,6 +74,18 @@ void main() {
     expect(st.streak, 2);
     clock = DateTime(2026, 11, 25, 9);
     expect(st.streak, 0);
+  });
+
+  test('시험 문제 수·저장 형식(today:{day,new,review})', () async {
+    expect(CurriculumStore.examPerDialogue(3), 10);
+    expect(CurriculumStore.examPerDialogue(5), 6);
+    expect(CurriculumStore.examPerDialogue(10), 3);
+    expect(CurriculumStore.examPerDialogue(20), 3);
+    await st.startCourse(['r:a']);
+    await st.finishPractice('r:a', ['r:a#1'], {});
+    final j = st.toJson();
+    expect(j.contains('"today":{"day":"2026-11-22","new":1,"review":0}'), isTrue);
+    expect(j.contains('"dailyGoal":2'), isTrue);
   });
 
   test('추천 = 통과 안 한 편, 주제 겹치지 않게', () {

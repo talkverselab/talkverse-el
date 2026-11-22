@@ -13,6 +13,7 @@ import '../data/repositories/dialogue_repository.dart';
 import 'about_screen.dart';
 import 'alphabet_screen.dart';
 import 'chat_list_screen.dart';
+import 'custom_script_screen.dart' show kCustomScriptLive, CustomScriptEntryCard;
 import 'dialect_select_screen.dart';
 import 'flashcard_screen.dart';
 import 'function_word_screen.dart';
@@ -210,6 +211,8 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
               _sec('커리큘럼', 'curriculum'),
               const CurriculumCard(),
               _sec('회화', 'conversation'),
+              // AI 회화 작성(맞춤 회화) — 작성기가 켜지고 사용자가 정할 때까지 숨김(CURRICULUM_SPEC §11)
+              if (kCustomScriptLive) ...[const CustomScriptEntryCard(), const SizedBox(height: 14)],
               const HomeMap(),
               const SizedBox(height: 14),
               // 「오늘의 컷 / 이어서 읽기」(Grok UX 시안 01)

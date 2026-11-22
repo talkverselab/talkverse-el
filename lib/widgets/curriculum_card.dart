@@ -41,10 +41,10 @@ class _CurriculumCardState extends State<CurriculumCard> {
     final total = doneN + due + newLeft;
     final finished = started && due == 0 && newLeft == 0;
     final sub = !started
-        ? '레벨에서 다이얼로그를 골라 연습·복습 · 80% 넘으면 다음 코스'
+        ? '레벨에서 다이얼로그를 골라 연습 · 80% 넘으면 다음 코스'
         : finished
             ? '오늘 분량 끝${st.streak > 0 ? ' · 🔥 ${st.streak}일 연속' : ''}'
-            : '오늘: 복습 $due · 새 편 $newLeft${st.streak > 0 ? ' · 🔥 ${st.streak}일' : ''}';
+            : '오늘: 복습 $due · 새 편 $newLeft';
     return GestureDetector(
       onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const CurriculumScreen())),
       child: Container(

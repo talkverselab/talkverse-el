@@ -26,50 +26,54 @@ final curLevels = [
 ];
 
 CurLevel _levelOf(String? code) => curLevels.firstWhere((l) => l.code == code, orElse: () => curLevels.first);
-String? _nextLevel(String code) {
-  final i = curLevels.indexWhere((l) => l.code == code);
-  return i >= 0 && i + 1 < curLevels.length ? curLevels[i + 1].code : null;
-}
-
-String dialogueIdOf(DialogueRepository r, Dialogue d) => '${r.key}:${d.ref}';
-String lineIdOf(String did, int i) => '$did#$i';
+/// 편 id = 새 회화는 편 id(r1_cafe_s1), 챗 대화는 r2_<번호>. lineId = `<편id>#<턴번호>`(일본어 기준 §10).
+String dialogueIdOf(DialogueRepository r, Dialogue d) => d.key ?? '${r.key}_${d.id}';
+int turnOf(DialogueLine l, int i) => l.num > 0 ? l.num : i + 1;
+DialogueRepository repoOfDialogueId(String did) => did.startsWith('r2_') ? DialogueRepository.r2 : DialogueRepository.fresh;
 
 // ───────────────────────── 문제 ─────────────────────────
 
 class CurQ {
   final String lineId, dialogueId;
   final DialogueLine line;
-  final bool viToKo; // true = 베트남어 보고 뜻 고르기, false = 뜻 보고 베트남어 고르기
+  final bool blank; // false = 뜻 고르기(4지선다), true = 빈칸 낱말 고르기
+  final String prompt; // 보여 줄 줄(빈칸이면 ＿＿)
   final List<String> options;
   final int answer;
-  const CurQ(this.lineId, this.dialogueId, this.line, this.viToKo, this.options, this.answer);
+  const CurQ(this.lineId, this.dialogueId, this.line, this.blank, this.prompt, this.options, this.answer);
 }
 
-/// 줄들로 4지선다 문제를 만든다. 오답 보기는 [pool] 의 다른 줄에서.
+/// 일본어 기준(ja buildQuestions)과 같게: 뜻 고르기와 빈칸 낱말을 번갈아(빈칸은 낱말 표면형이 있는 줄만),
+/// 오답 보기는 같은 레벨 다른 편([pool])에서. 오답 보기가 3개 안 되면 그 줄은 건너뛴다.
 List<CurQ> makeQuestions(List<(String lineId, String did, DialogueLine line)> lines, List<DialogueLine> pool, int max, Random rnd) {
   final usable = lines.where((e) => e.$3.viText.trim().isNotEmpty && e.$3.koText.trim().isNotEmpty).toList()..shuffle(rnd);
+  final kos = <String>{for (final e in lines) e.$3.koText.trim(), for (final l in pool) l.koText.trim()}..removeWhere((x) => x.isEmpty);
+  final words = <String>{for (final e in lines) for (final m in e.$3.lemmas) m.surface, for (final l in pool) for (final m in l.lemmas) m.surface}
+    ..removeWhere((x) => x.trim().isEmpty);
   final out = <CurQ>[];
-  for (final e in usable.take(max)) {
-    final viToKo = out.length.isEven;
-    String text(DialogueLine l) => viToKo ? l.koText : l.viText;
-    final ans = text(e.$3);
-    final others = <String>{};
-    final cand = [...pool]..shuffle(rnd);
-    for (final l in cand) {
-      final t = text(l);
-      if (t.trim().isEmpty || t == ans) continue;
-      others.add(t);
-      if (others.length >= 3) break;
+  for (final e in usable) {
+    if (out.length >= max) break;
+    final vi = e.$3.viText;
+    final lem = e.$3.lemmas.where((m) => m.surface.length >= 2 && vi.contains(m.surface)).toList();
+    if (out.length.isOdd && lem.isNotEmpty && words.length >= 4) {
+      final m = lem[rnd.nextInt(lem.length)];
+      final wrong = (words.toList()..removeWhere((w) => w.toLowerCase() == m.surface.toLowerCase())..shuffle(rnd)).take(3).toList();
+      final ch = [m.surface, ...wrong]..shuffle(rnd);
+      out.add(CurQ(e.$1, e.$2, e.$3, true, vi.replaceFirst(m.surface, '＿＿'), ch, ch.indexOf(m.surface)));
+      continue;
     }
-    final opts = [ans, ...others]..shuffle(rnd);
-    out.add(CurQ(e.$1, e.$2, e.$3, viToKo, opts, opts.indexOf(ans)));
+    final right = e.$3.koText.trim();
+    final wrong = (kos.toList()..remove(right)..shuffle(rnd)).take(3).toList();
+    if (wrong.length < 3) continue;
+    final ch = [right, ...wrong]..shuffle(rnd);
+    out.add(CurQ(e.$1, e.$2, e.$3, false, e.$3.viShow, ch, ch.indexOf(right)));
   }
   return out;
 }
 
 List<(String, String, DialogueLine)> _linesOf(DialogueRepository r, Dialogue d) {
   final did = dialogueIdOf(r, d);
-  return [for (var i = 0; i < d.lines.length; i++) (lineIdOf(did, i), did, d.lines[i])];
+  return [for (var i = 0; i < d.lines.length; i++) ('$did#${turnOf(d.lines[i], i)}', did, d.lines[i])];
 }
 
 // ───────────────────────── 메인 화면 ─────────────────────────
@@ -174,29 +178,48 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
     final ds = [for (final id in st.courseIds) _byId(id)].whereType<Dialogue>().toList();
     if (ds.isEmpty) return;
     final rnd = Random();
-    final per = (30 ~/ ds.length).clamp(3, 10);
-    final pool = [for (final d in _all) ...d.lines];
-    final qs = <CurQ>[for (final d in ds) ...makeQuestions(_linesOf(lv.repo, d), pool, per, rnd)]..shuffle(rnd);
+    final per = CurriculumStore.examPerDialogue(ds.length);
+    final qs = <CurQ>[for (final d in ds) ...makeQuestions(_linesOf(lv.repo, d), _poolExcept(d), per, rnd)]..shuffle(rnd);
     final qs30 = qs.take(30).toList();
     await _open(_QuizScreen(
       title: '코스 시험',
       questions: qs30,
       onFinish: (wrong) async {
         final wrongD = {for (final q in wrong) q.dialogueId};
-        return st.finishExam(qs30.length - wrong.length, qs30.length, wrongD,
-            levelIds: _levelIds, nextLevel: _nextLevel(lv.code));
+        return st.finishExam(qs30.length - wrong.length, qs30.length, wrongD);
       },
-      resultText: (score) => score >= CurriculumStore.passPercent
-          ? '통과! $score점 — 코스 완료. 다음 코스를 골라 보세요.'
-          : '$score점 — 80점부터 통과예요. 틀린 편을 다시 연습한 뒤 다시 시험을 봐요.',
+      resultTitle: (score) => score >= CurriculumStore.passPercent ? '코스 통과!' : '조금만 더',
+      resultText: (score, _) => score >= CurriculumStore.passPercent
+          ? '$score점 — 80점을 넘었어요. 다음 코스를 골라요.'
+          : '$score점 — 80점이 넘어야 통과예요. 틀린 편만 다시 연습하고 시험을 봐요.',
     ));
-    if (st.level != lv.code) await _reload();
+  }
+
+  /// 오답 보기 = 같은 레벨 다른 편의 줄.
+  List<DialogueLine> _poolExcept(Dialogue d) => [for (final x in _all) if (!identical(x, d)) ...x.lines];
+
+  bool get _levelDone => _all.isNotEmpty && _levelIds.every(st.passedDialogues.contains);
+  CurLevel? get _next {
+    final i = curLevels.indexWhere((l) => l.code == lv.code);
+    return i >= 0 && i + 1 < curLevels.length ? curLevels[i + 1] : null;
+  }
+
+  Widget _nextLevelCard() {
+    final n = _next;
+    if (!_levelDone || n == null) return const SizedBox.shrink();
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 12),
+      child: _card(
+        onTap: () => _chooseLevel(n),
+        child: Text('${lv.code} 편을 모두 통과했어요 → ${n.code} 로', style: const TextStyle(color: AppTheme.langVi, fontWeight: FontWeight.w800)),
+      ),
+    );
   }
 
   Future<void> _review() async {
     final due = st.dueToday;
     if (due.isEmpty) return;
-    // 줄 id = 저장소키:편ref#줄번호 — 저장소별로 원고를 읽어 찾는다
+    // lineId = <편id>#<턴번호> — 편 id 로 저장소(새 회화·챗)를 정해 원고를 읽어 찾는다
     final found = <(String, String, DialogueLine)>[];
     final pool = <DialogueLine>[];
     final missing = <String>[];
@@ -204,24 +227,20 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
     for (final id in due) {
       final hash = id.lastIndexOf('#');
       final did = hash < 0 ? id : id.substring(0, hash);
-      final idx = int.tryParse(hash < 0 ? '' : id.substring(hash + 1));
-      final colon = did.indexOf(':');
-      final repo = colon < 0 ? null : DialogueRepository.byKey(did.substring(0, colon));
-      if (repo == null || idx == null) {
-        missing.add(id);
-        continue;
-      }
+      final turn = int.tryParse(hash < 0 ? '' : id.substring(hash + 1));
+      final repo = repoOfDialogueId(did);
       var ds = byRepo[repo.key];
       if (ds == null) {
         ds = byRepo[repo.key] = await repo.load().catchError((_) => <Dialogue>[]);
         pool.addAll([for (final d in ds) ...d.lines]);
       }
       final d = ds.where((d) => dialogueIdOf(repo, d) == did).firstOrNull;
-      if (d == null || idx >= d.lines.length) {
+      final i = d == null || turn == null ? -1 : [for (var k = 0; k < d.lines.length; k++) turnOf(d.lines[k], k)].indexOf(turn);
+      if (d == null || i < 0) {
         missing.add(id);
         continue;
       }
-      found.add((id, did, d.lines[idx]));
+      found.add((id, did, d.lines[i]));
     }
     if (missing.isNotEmpty) await st.dropReview(missing);
     final qs = makeQuestions(found, pool, found.length, Random());
@@ -239,7 +258,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
       questions: qs,
       onAnswer: (q, ok) => st.answerReview(q.lineId, ok),
       onFinish: (wrong) async => CurriculumStore.score(qs.length - wrong.length, qs.length),
-      resultText: (score) => '복습 끝 — $score점. 틀린 줄은 내일 다시 나와요.',
+      resultText: (_, _) => '복습 끝 — 틀린 줄은 내일 다시 나와요.',
     ));
   }
 
@@ -264,9 +283,9 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
   Widget _levelPicker() {
     final first = st.level == null;
     return ListView(padding: const EdgeInsets.all(20), children: [
-      const Text('회화 레벨을 고르세요', style: TextStyle(color: AppTheme.ink, fontSize: 20, fontWeight: FontWeight.w800)),
+      const Text('회화 레벨을 골라요', style: TextStyle(color: AppTheme.ink, fontSize: 20, fontWeight: FontWeight.w800)),
       const SizedBox(height: 6),
-      const Text('레벨 안에서 다이얼로그를 골라 코스를 만들어요. 처음이면 가장 낮은 레벨부터.', style: TextStyle(color: AppTheme.muted, fontSize: 13)),
+      const Text('처음이면 가장 낮은 레벨부터 권해요. 문법 레벨과는 따로예요.', style: TextStyle(color: AppTheme.muted, fontSize: 13)),
       const SizedBox(height: 16),
       for (final l in curLevels)
         Padding(
@@ -308,10 +327,12 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
     return _card(
       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
         Row(children: [
-          Text(due == 0 && newLeft == 0 ? '오늘 분량 끝' : '오늘: 복습 $due · 새 편 $newLeft', style: const TextStyle(color: AppTheme.ink, fontSize: 16, fontWeight: FontWeight.w800)),
+          Text(due == 0 && newLeft == 0 ? '오늘 분량 끝' : '오늘 분량', style: const TextStyle(color: AppTheme.ink, fontSize: 16, fontWeight: FontWeight.w800)),
           const Spacer(),
           if (st.streak > 0) Text('🔥 ${st.streak}일 연속', style: const TextStyle(color: AppTheme.ink2, fontSize: 12.5, fontWeight: FontWeight.w600)),
         ]),
+        const SizedBox(height: 4),
+        Text('오늘: 복습 $due · 새 편 $newLeft', style: const TextStyle(color: AppTheme.ink2, fontSize: 13)),
         const SizedBox(height: 10),
         ClipRRect(
           borderRadius: BorderRadius.circular(6),
@@ -321,11 +342,11 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
         Row(children: [
           const Text('하루 목표', style: TextStyle(color: AppTheme.muted, fontSize: 12)),
           const SizedBox(width: 8),
-          for (final g in CurriculumStore.goals.keys)
+          for (final g in CurriculumStore.goalLabels.keys)
             Padding(
               padding: const EdgeInsets.only(right: 6),
               child: ChoiceChip(
-                label: Text('${CurriculumStore.goalLabels[g]} ${CurriculumStore.goals[g]}', style: const TextStyle(fontSize: 12)),
+                label: Text(CurriculumStore.goalLabels[g]!, style: const TextStyle(fontSize: 12)),
                 selected: st.dailyGoal == g,
                 onSelected: (_) => st.setDailyGoal(g),
                 visualDensity: VisualDensity.compact,
@@ -334,7 +355,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
         ]),
         if (due > 0) ...[
           const SizedBox(height: 8),
-          SizedBox(width: double.infinity, child: FilledButton(onPressed: _review, child: Text('복습 $due줄 하기'))),
+          SizedBox(width: double.infinity, child: FilledButton(onPressed: _review, child: Text('복습 $due줄 시작'))),
         ],
       ]),
     );
@@ -350,7 +371,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
         const Spacer(),
         TextButton(onPressed: () => setState(() => _confirmNew = true), child: const Text('새 코스')),
       ]),
-      if (scores.isNotEmpty) Text('지난 시험 ${scores.last}점 — 틀린 편을 다시 연습하세요', style: const TextStyle(color: AppTheme.muted, fontSize: 12.5)),
+      Text('연습 ${pr.where(ids.contains).length}/${ids.length}${scores.isEmpty ? '' : ' · 지난 시험 ${scores.last}점'}', style: const TextStyle(color: AppTheme.muted, fontSize: 12.5)),
       const SizedBox(height: 8),
       for (final id in ids)
         Builder(builder: (_) {
@@ -359,12 +380,17 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
           return Padding(
             padding: const EdgeInsets.only(bottom: 8),
             child: _card(
-              onTap: d == null ? null : () => _open(_PracticeScreen(repo: lv.repo, dialogue: d, pool: [for (final x in _all) ...x.lines])),
+              onTap: d == null ? null : () => _open(_PracticeScreen(repo: lv.repo, dialogue: d, pool: _poolExcept(d))),
               child: Row(children: [
                 Icon(done ? Icons.check_circle : Icons.radio_button_unchecked, color: done ? AppTheme.langVi : AppTheme.muted),
                 const SizedBox(width: 12),
-                Expanded(child: Text(d?.title ?? '(이 방언에 없는 편)', style: const TextStyle(color: AppTheme.ink, fontWeight: FontWeight.w700))),
-                Text(done ? '연습 끝' : '연습하기', style: TextStyle(color: done ? AppTheme.muted : AppTheme.accent, fontSize: 12.5, fontWeight: FontWeight.w600)),
+                Expanded(
+                  child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                    Text(d?.title ?? '(이 방언에 없는 편)', style: const TextStyle(color: AppTheme.ink, fontWeight: FontWeight.w700)),
+                    if (d != null) Text('${d.topic} · ${d.lines.length}줄', style: const TextStyle(color: AppTheme.muted, fontSize: 12)),
+                  ]),
+                ),
+                if (!done) _chip('연습', AppTheme.pink),
               ]),
             ),
           );
@@ -374,7 +400,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
         width: double.infinity,
         child: FilledButton(
           onPressed: st.readyForExam ? _exam : null,
-          child: Text(st.readyForExam ? '코스 시험 보기' : '모든 편을 연습하면 코스 시험이 열려요'),
+          child: Text(st.readyForExam ? '코스 시험 보기 (80% 이상 통과)' : '모든 편을 연습하면 시험이 열려요'),
         ),
       ),
     ];
@@ -384,7 +410,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
           const Text('지금 코스를 그만두고 새로 고를까요?', style: TextStyle(color: AppTheme.ink, fontSize: 16, fontWeight: FontWeight.w800)),
           const SizedBox(height: 6),
-          const Text('연습한 기록과 복습 줄은 남고, 이 코스의 시험 기록만 사라져요.', style: TextStyle(color: AppTheme.muted, fontSize: 13)),
+          const Text('연습한 표시와 시험 점수는 사라져요. 통과한 편과 복습 줄은 남아요.', style: TextStyle(color: AppTheme.muted, fontSize: 13)),
           const SizedBox(height: 12),
           Row(children: [
             Expanded(child: OutlinedButton(onPressed: () => setState(() => _confirmNew = false), child: const Text('계속하기'))),
@@ -404,13 +430,16 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
     final passed = st.passedDialogues;
     if (_all.isEmpty) return [const Text('이 레벨에 회화가 아직 없어요.', style: TextStyle(color: AppTheme.muted))];
     return [
+      _nextLevelCard(),
       const Text('다이얼로그 고르기', style: TextStyle(color: AppTheme.ink, fontSize: 16, fontWeight: FontWeight.w800)),
+      const SizedBox(height: 4),
+      const Text('이 편들로 연습하고, 코스 시험에서 80% 이상이면 다음 코스로 넘어가요.', style: TextStyle(color: AppTheme.muted, fontSize: 12.5)),
       const SizedBox(height: 8),
       Row(children: [
         for (final n in const [3, 5, 10])
           Padding(
             padding: const EdgeInsets.only(right: 6),
-            child: ChoiceChip(label: Text('$n개'), selected: _pickN == n, onSelected: (_) => setState(() => _pickN = n)),
+            child: ChoiceChip(label: Text('$n편'), selected: _pickN == n, onSelected: (_) => setState(() => _pickN = n)),
           ),
         const Spacer(),
         TextButton(onPressed: _recommend, child: const Text('추천으로 채우기')),
@@ -432,13 +461,13 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
               }
             }),
             title: Text(d.title, style: const TextStyle(color: AppTheme.ink, fontWeight: FontWeight.w600)),
-            subtitle: Text('${d.topic}${passed.contains(id) ? ' · ✓ 통과' : ''}', style: const TextStyle(color: AppTheme.muted, fontSize: 12)),
+            subtitle: Text('${d.topic} · ${d.lines.length}줄${passed.contains(id) ? ' · 통과' : ''}', style: const TextStyle(color: AppTheme.muted, fontSize: 12)),
           );
         }),
       const SizedBox(height: 10),
       SizedBox(
         width: double.infinity,
-        child: FilledButton(onPressed: _picked.isEmpty ? null : _start, child: Text('코스 시작 (${_picked.length}/$_pickN)')),
+        child: FilledButton(onPressed: _picked.isEmpty ? null : _start, child: Text('${_picked.length}/$_pickN편으로 코스 시작')),
       ),
     ];
   }
@@ -490,7 +519,7 @@ class _PracticeScreen extends StatelessWidget {
       body: Column(children: [
         const Padding(
           padding: EdgeInsets.fromLTRB(16, 0, 16, 6),
-          child: Text('① 전체 듣기 → 줄을 눌러 따라 말하기 → ② 확인 문제', style: TextStyle(color: AppTheme.muted, fontSize: 12.5)),
+          child: Text('① 전체 듣기 ② 줄을 눌러 따라 말하기 ③ 확인 문제', style: TextStyle(color: AppTheme.muted, fontSize: 12.5)),
         ),
         Expanded(child: EpisodePlayPane(dialogue: dialogue, autoPlay: false)),
         SafeArea(
@@ -512,11 +541,11 @@ class _PracticeScreen extends StatelessWidget {
                         await CurriculumStore.instance.finishPractice(did, [for (final l in lines) l.$1], {for (final q in wrong) q.lineId});
                         return CurriculumStore.score(qs.length - wrong.length, qs.length);
                       },
-                      resultText: (s) => '연습 끝 — $s점. 이 편의 줄은 내일부터 복습에 나와요.',
+                      resultText: (s, c) => '${qs.length}문제 중 $c개 맞힘 · $s점',
                     ),
                   ));
                 },
-                child: const Text('② 확인 문제 풀기'),
+                child: const Text('확인 문제'),
               ),
             ),
           ),
@@ -533,8 +562,9 @@ class _QuizScreen extends StatefulWidget {
   final List<CurQ> questions;
   final Future<void> Function(CurQ q, bool ok)? onAnswer;
   final Future<int> Function(List<CurQ> wrong) onFinish;
-  final String Function(int score) resultText;
-  const _QuizScreen({required this.title, required this.questions, this.onAnswer, required this.onFinish, required this.resultText});
+  final String Function(int score, int correct) resultText;
+  final String Function(int score)? resultTitle;
+  const _QuizScreen({required this.title, required this.questions, this.onAnswer, required this.onFinish, required this.resultText, this.resultTitle});
 
   @override
   State<_QuizScreen> createState() => _QuizScreenState();
@@ -602,30 +632,36 @@ class _QuizScreenState extends State<_QuizScreen> {
   Widget _result() => Padding(
         padding: const EdgeInsets.all(24),
         child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
-          Text('${_score!}점', style: const TextStyle(color: AppTheme.ink, fontSize: 44, fontWeight: FontWeight.w900)),
+          if (widget.questions.isEmpty)
+            const Text('이 편은 만들 문제가 없어요.', style: TextStyle(color: AppTheme.ink2, fontSize: 15))
+          else ...[
+            if (widget.resultTitle != null) Text(widget.resultTitle!(_score!), style: const TextStyle(color: AppTheme.ink, fontSize: 22, fontWeight: FontWeight.w800)),
+            Text('${_score!}점', style: const TextStyle(color: AppTheme.ink, fontSize: 44, fontWeight: FontWeight.w900)),
+          ],
           const SizedBox(height: 10),
-          Text(widget.resultText(_score!), textAlign: TextAlign.center, style: const TextStyle(color: AppTheme.ink2, fontSize: 15, height: 1.45)),
+          if (widget.questions.isNotEmpty) Text(widget.resultText(_score!, widget.questions.length - _wrong.length), textAlign: TextAlign.center, style: const TextStyle(color: AppTheme.ink2, fontSize: 15, height: 1.45)),
           const SizedBox(height: 24),
-          FilledButton(onPressed: () => Navigator.of(context).maybePop(), child: const Text('돌아가기')),
+          FilledButton(onPressed: () => Navigator.of(context).maybePop(), child: const Text('마침')),
         ]),
       );
 
   Widget _question() {
-    final prompt = q.viToKo ? q.line.viShow : q.line.koText;
+    final prompt = q.prompt;
     return ListView(padding: const EdgeInsets.all(20), children: [
       LinearProgressIndicator(value: (_i + 1) / widget.questions.length, backgroundColor: AppTheme.line, color: AppTheme.langVi),
       const SizedBox(height: 6),
-      Text('${_i + 1} / ${widget.questions.length} · ${q.viToKo ? '뜻 고르기' : '베트남어 고르기'}', style: const TextStyle(color: AppTheme.muted, fontSize: 12)),
+      Text('${_i + 1} / ${widget.questions.length} · ${q.blank ? '빈칸에 들어갈 말은?' : '뜻으로 맞는 것을 고르세요.'}', style: const TextStyle(color: AppTheme.muted, fontSize: 12)),
       const SizedBox(height: 16),
       Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
         Expanded(
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text(prompt, style: const TextStyle(color: AppTheme.ink, fontSize: 21, fontWeight: FontWeight.w800, height: 1.35)),
-            if (q.viToKo && AppPrefs.showRead.value && q.line.readText.isNotEmpty)
+            if (q.blank) Padding(padding: const EdgeInsets.only(top: 4), child: Text(q.line.koText, style: const TextStyle(color: AppTheme.muted, fontSize: 13))),
+            if (!q.blank && AppPrefs.showRead.value && q.line.readText.isNotEmpty)
               Padding(padding: const EdgeInsets.only(top: 4), child: Text(q.line.readText, style: const TextStyle(color: AppTheme.muted, fontSize: 13))),
           ]),
         ),
-        if (q.viToKo) IconButton(onPressed: () => speakLine(q.line), icon: const Icon(Icons.volume_up_rounded, color: AppTheme.accent)),
+        if (!q.blank) IconButton(onPressed: () => speakLine(q.line), icon: const Icon(Icons.volume_up_rounded, color: AppTheme.accent)),
       ]),
       const SizedBox(height: 18),
       for (var k = 0; k < q.options.length; k++)
@@ -651,7 +687,7 @@ class _QuizScreenState extends State<_QuizScreen> {
           ),
         ),
       if (_chosen != null) ...[
-        if (!q.viToKo) Padding(padding: const EdgeInsets.only(bottom: 8), child: Text(q.line.koText, style: const TextStyle(color: AppTheme.muted, fontSize: 13))),
+        if (q.blank) Padding(padding: const EdgeInsets.only(bottom: 8), child: Text(q.line.viText, style: const TextStyle(color: AppTheme.ink2, fontSize: 14, fontWeight: FontWeight.w600))),
         FilledButton(onPressed: _next, child: Text(_i + 1 < widget.questions.length ? '다음' : '결과 보기')),
       ],
     ]);

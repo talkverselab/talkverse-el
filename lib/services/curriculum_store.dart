@@ -7,15 +7,15 @@ import '../core/embed_env.dart';
 
 /// 토크버스 커리큘럼 — 전 언어 공통 기준 `~/talkverse/CURRICULUM_SPEC.md`(2026-11-22, uk 정함).
 /// 회화 레벨에서 다이얼로그를 골라 코스 → 편마다 연습·확인 문제 → 간격 반복 복습(1·3·7일) → 코스 시험 80% 이상이면 통과.
-/// 저장 키 `curriculum_v1`(통합 앱에서는 언어 접두가 붙는다 — [pk]). 형식은 문서 §7 그대로 + `today`(오늘 한 분량).
+/// 저장 키 `vi_curriculum_v1`([pk]). 형식은 문서 §7 + §10 `today:{day,new,review}` — 일본어 기준 구현(ja ceb91c3)과 같다.
+/// lineId = `<편id>#<턴번호>`. 레벨 잠금 없음.
 class CurriculumStore {
   CurriculumStore._();
   static final CurriculumStore instance = CurriculumStore._();
 
   static const intervals = [1, 3, 7]; // 간격 반복(일)
   static const passPercent = 80;
-  static const goals = {'light': 1, 'normal': 2, 'focus': 3}; // 하루 새 편 수
-  static const goalLabels = {'light': '가볍게', 'normal': '보통', 'focus': '집중'};
+  static const goalLabels = {1: '가볍게', 2: '보통', 3: '집중'}; // dailyGoal = 하루 새 편 수
 
   /// 시계 — 시험에서 바꾼다.
   DateTime Function() now = DateTime.now;
@@ -25,12 +25,12 @@ class CurriculumStore {
 
   static Map<String, dynamic> _empty() => {
         'level': null,
-        'dailyGoal': 'normal',
+        'dailyGoal': 2,
         'course': null,
         'passedDialogues': <String>[],
         'review': <Map<String, dynamic>>[],
         'streak': {'count': 0, 'lastDay': null},
-        'today': {'day': null, 'newDone': 0, 'reviewDone': 0},
+        'today': {'day': null, 'new': 0, 'review': 0},
       };
 
   static String get _key => pk('curriculum_v1');
@@ -75,10 +75,14 @@ class CurriculumStore {
     await _save();
   }
 
-  String get dailyGoal => goals.containsKey(_s['dailyGoal']) ? _s['dailyGoal'] as String : 'normal';
-  int get dailyNew => goals[dailyGoal]!;
-  Future<void> setDailyGoal(String g) async {
-    if (!goals.containsKey(g)) return;
+  int get dailyGoal {
+    final g = _s['dailyGoal'];
+    return g is num && goalLabels.containsKey(g.toInt()) ? g.toInt() : 2;
+  }
+
+  int get dailyNew => dailyGoal;
+  Future<void> setDailyGoal(int g) async {
+    if (!goalLabels.containsKey(g)) return;
     _s['dailyGoal'] = g;
     await _save();
   }
@@ -129,26 +133,28 @@ class CurriculumStore {
     final c = _course;
     if (c == null) return;
     final pr = practiced;
-    final isNew = !pr.contains(dialogueId) && !passedDialogues.contains(dialogueId);
+    final isNew = courseIds.contains(dialogueId) && !pr.contains(dialogueId);
     pr.add(dialogueId);
     c['practiced'] = pr.toList();
     for (final l in lineIds) {
       _enqueue(l, reset: wrong.contains(l));
     }
     _rollToday();
-    if (isNew) (_s['today'] as Map)['newDone'] = newDoneToday + 1;
+    if (isNew) (_s['today'] as Map)['new'] = newDoneToday + 1;
     _checkStreak();
     await _save();
   }
+
+  /// 코스 시험 편당 문제 수 = max(3, min(10, 30÷편수)), 전체 30 상한.
+  static int examPerDialogue(int n) => n <= 0 ? 0 : (30 ~/ n).clamp(3, 10);
 
   /// 점수 = 정답 수 / 문제 수, 소수점 버림.
   static int score(int correct, int total) => total <= 0 ? 0 : (correct * 100) ~/ total;
   static bool passes(int correct, int total) => score(correct, total) >= passPercent;
 
-  /// 코스 시험 결과. 통과면 코스 완료·통과 편 기록, 그 레벨을 다 통과했으면 다음 레벨로([levelIds]·[nextLevel]).
+  /// 코스 시험 결과. 통과면 코스 완료·통과 편 기록(레벨은 바꾸지 않음 — 다 통과하면 화면에 「→ 다음 레벨로」 카드).
   /// 미달이면 틀린 편([wrongDialogues])만 다시 연습하게 practiced 에서 뺀다. 반환 = 점수.
-  Future<int> finishExam(int correct, int total, Set<String> wrongDialogues,
-      {List<String> levelIds = const [], String? nextLevel}) async {
+  Future<int> finishExam(int correct, int total, Set<String> wrongDialogues) async {
     final c = _course;
     if (c == null) return 0;
     final sc = score(correct, total);
@@ -157,7 +163,6 @@ class CurriculumStore {
       c['passedAt'] = today;
       final passed = passedDialogues..addAll(courseIds);
       _s['passedDialogues'] = passed.toList();
-      if (nextLevel != null && levelIds.isNotEmpty && levelIds.every(passed.contains)) _s['level'] = nextLevel;
     } else {
       c['practiced'] = practiced.where((d) => !wrongDialogues.contains(d)).toList();
     }
@@ -204,7 +209,7 @@ class CurriculumStore {
     }
     _s['review'] = q;
     _rollToday();
-    (_s['today'] as Map)['reviewDone'] = reviewDoneToday + 1;
+    (_s['today'] as Map)['review'] = reviewDoneToday + 1;
     _checkStreak();
     if (save) await _save();
   }
@@ -221,17 +226,17 @@ class CurriculumStore {
   // ───── 오늘 분량·연속 ─────
   void _rollToday() {
     final t = _s['today'] as Map? ?? {};
-    if (t['day'] != today) _s['today'] = {'day': today, 'newDone': 0, 'reviewDone': 0};
+    if (t['day'] != today) _s['today'] = {'day': today, 'new': 0, 'review': 0};
   }
 
   int get newDoneToday {
     final t = _s['today'] as Map?;
-    return t == null || t['day'] != today ? 0 : (t['newDone'] as num).toInt();
+    return t == null || t['day'] != today ? 0 : ((t['new'] as num?) ?? 0).toInt();
   }
 
   int get reviewDoneToday {
     final t = _s['today'] as Map?;
-    return t == null || t['day'] != today ? 0 : (t['reviewDone'] as num).toInt();
+    return t == null || t['day'] != today ? 0 : ((t['review'] as num?) ?? 0).toInt();
   }
 
   /// 오늘 남은 새 편(목표 − 한 것). 남은 편이 없으면(레벨 끝) 0.
