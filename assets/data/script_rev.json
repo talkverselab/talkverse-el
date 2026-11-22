@@ -162,8 +162,8 @@
 "dialogues/vi_r1_dialogues.json": "42a7c4e73032",
 "dialogues/vi_r2_dialogues.json": "c5f9146477ab",
 "functionwords/vi_functionwords.json": "8c16302f905d",
-"grammar/sense_course.json": "e9a49170236b",
+"grammar/sense_course.json": "d6f8f6607a08",
 "particles/vi_particles.json": "7bcbf5da5387"
 },
-"rev": 6
+"rev": 7
 }

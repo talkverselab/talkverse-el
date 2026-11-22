@@ -19,9 +19,21 @@ void main() {
     expect(SenseCourse.flat(d).length, 2);
   });
 
-  test('앱 안 원고: 언어감각 10급 틀이 있고, 문법 파일이 서버 원고 기준표에 들어 있다', () {
+  test('서버 원고의 급 목록을 그대로 — 빠지면 안 보이고 더해지면 보인다(묶음 목록은 서버를 못 받을 때만)', () {
+    Map<String, dynamic> lv(String id, int n) => {'id': id, 'title': id, 'lessons': [for (var i = 0; i < n; i++) {'id': '$id-$i'}]};
+    final bundled = {'levels': [lv('L1', 1), lv('L2', 1), lv('L3', 1)]};
+    final serverFewer = {'levels': [lv('L1', 1), lv('L3', 1)]};
+    final serverMore = {'levels': [lv('L1', 1), lv('L2', 1), lv('L3', 1), lv('L16', 2)]};
+    // ScriptSync 는 서버 판을 받으면 그 파일 전체를 돌려준다 — 화면은 받은 파일의 급만 그린다
+    expect(SenseCourse.visibleLevels(serverFewer).map((l) => l['id']), ['L1', 'L3']);
+    expect(SenseCourse.visibleLevels(serverMore).map((l) => l['id']), ['L1', 'L2', 'L3', 'L16']);
+    expect(SenseCourse.visibleLevels(bundled).map((l) => l['id']), ['L1', 'L2', 'L3']);
+  });
+
+  test('앱 안 원고: 언어감각 15급 틀이 있고, 문법 파일이 서버 원고 기준표에 들어 있다', () {
     final d = json.decode(File('assets/data/grammar/sense_course.json').readAsStringSync()) as Map<String, dynamic>;
-    expect((d['levels'] as List).length, 10);
+    expect((d['levels'] as List).length, 15); // 틀 15급(11-23), 회차 없는 급은 숨김
+    expect(SenseCourse.visibleLevels(d).length, 10);
     final base = json.decode(File('assets/data/script_rev.json').readAsStringSync()) as Map<String, dynamic>;
     final files = (base['files'] as Map).keys;
     expect(files, containsAll(['grammar/sense_course.json', 'particles/vi_particles.json', 'functionwords/vi_functionwords.json']));
