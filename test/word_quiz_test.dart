@@ -14,9 +14,9 @@ void main() {
     expect(m.every((s) => s.length == 'cà phê'.length), isTrue);
   });
 
-  test('언어감각 원고 — 10급, 급마다 외울 대화 10줄, 표시 번호가 양쪽 같음', () {
+  test('언어감각 원고 — 내용 있는 10급(틀 15급), 급마다 외울 대화 10줄, 표시 번호가 양쪽 같음', () {
     final d = json.decode(File('assets/data/grammar/sense_course.json').readAsStringSync()) as Map<String, dynamic>;
-    final levels = (d['levels'] as List).cast<Map<String, dynamic>>();
+    final levels = [for (final lv in (d['levels'] as List).cast<Map<String, dynamic>>()) if ((lv['lessons'] as List? ?? const []).isNotEmpty) lv];
     expect(levels.length, 10);
     final mark = RegExp(r'\{[^|}]+\|(\d+)\}');
     for (final lv in levels) {

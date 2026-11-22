@@ -9,6 +9,7 @@ import '../data/models/dialogue.dart';
 import '../data/repositories/dialogue_repository.dart';
 import '../screens/episode_screen.dart';
 import 'today_cut.dart';
+import '../core/embed_env.dart';
 import '../services/script_sync.dart';
 
 /// 홈 지도 — Grok UX 시안 03 「길거리 지도형」(사용자 선택 2026-11-02, `data/review/uxui/sian_03.md`).
