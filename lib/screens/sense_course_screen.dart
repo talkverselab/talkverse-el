@@ -50,9 +50,13 @@ class SenseCourse {
     await p.setStringList(pk(_kDoneKey), s.toList());
   }
 
+  /// 보일 급 — 회차가 없는 급은 숨긴다(「준비 중」을 보이지 않음). 서버 원고에 회차가 생기면 저절로 나타난다(2026-11-23 사용자 지시 「스텝 10까지 미리 만들고 DB 업데이트로 갱신」).
+  static List<Map<String, dynamic>> visibleLevels(Map<String, dynamic> d) =>
+      [for (final lv in (d['levels'] as List? ?? const []).cast<Map<String, dynamic>>()) if ((lv['lessons'] as List? ?? const []).isNotEmpty) lv];
+
   /// 모든 회차를 순서대로 (레벨, 회차) 쌍으로.
   static List<(Map<String, dynamic>, Map<String, dynamic>)> flat(Map<String, dynamic> d) => [
-        for (final lv in (d['levels'] as List).cast<Map<String, dynamic>>())
+        for (final lv in visibleLevels(d))
           for (final ls in (lv['lessons'] as List).cast<Map<String, dynamic>>()) (lv, ls),
       ];
 }
@@ -112,7 +116,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
           style: const TextStyle(fontSize: 12, color: _C.muted)),
     ];
     var i = 0;
-    for (final lv in (d['levels'] as List).cast<Map<String, dynamic>>()) {
+    for (final lv in SenseCourse.visibleLevels(d)) {
       children.add(Padding(
         padding: const EdgeInsets.fromLTRB(2, 18, 2, 8),
         child: Text('${lv['id']}  ${lv['title']}',

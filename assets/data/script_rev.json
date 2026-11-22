@@ -161,7 +161,9 @@
 "dialogues/vi_flirt_dialogues.json": "b02928773635",
 "dialogues/vi_r1_dialogues.json": "42a7c4e73032",
 "dialogues/vi_r2_dialogues.json": "c5f9146477ab",
-"grammar/sense_course.json": "e9a49170236b"
+"functionwords/vi_functionwords.json": "8c16302f905d",
+"grammar/sense_course.json": "e9a49170236b",
+"particles/vi_particles.json": "7bcbf5da5387"
 },
-"rev": 5
+"rev": 6
 }
