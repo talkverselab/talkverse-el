@@ -50,7 +50,7 @@ class _SyncScreenState extends State<SyncScreen> {
                 builder: (context, p, _) => Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.stretch, children: [
                   const Text('베트남어 유니버스', textAlign: TextAlign.center, style: TextStyle(fontSize: 26, fontWeight: FontWeight.w900, color: AppTheme.ink, letterSpacing: -0.6)),
                   const SizedBox(height: 28),
-                  const Text('그림 준비 중', textAlign: TextAlign.center, style: TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: AppTheme.ink)),
+                  const Text('그림 내려받는 중', textAlign: TextAlign.center, style: TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: AppTheme.ink)),
                   const SizedBox(height: 8),
                   const Text('처음 한 번만 그림을 내려받습니다. 다음부터는 바로 열립니다.', textAlign: TextAlign.center, style: TextStyle(fontSize: 13, color: AppTheme.ink2, height: 1.5)),
                   const SizedBox(height: 22),

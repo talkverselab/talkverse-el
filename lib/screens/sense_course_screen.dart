@@ -344,8 +344,7 @@ class _Memorize extends StatelessWidget {
     const jaStyle = TextStyle(fontSize: 19, fontWeight: FontWeight.w800, color: _C.sumi, height: 1.45);
     const koStyle = TextStyle(fontSize: 14, color: _C.sumi, height: 1.45);
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-      LessonVideo(url: video),
-      const SizedBox(height: 12),
+      if (video.isNotEmpty) ...[LessonVideo(url: video), const SizedBox(height: 12)], // 영상 없으면 칸째 숨김(심사 2.1)
       Container(
         padding: const EdgeInsets.all(12),
         decoration: BoxDecoration(color: _C.washiDeep, borderRadius: BorderRadius.circular(10)),

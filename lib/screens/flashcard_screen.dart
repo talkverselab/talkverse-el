@@ -58,7 +58,8 @@ class _FlashcardScreenState extends State<FlashcardScreen>
       if (!mounted) return;
       setState(() {
         _all = v;
-        _selectStage(widget.initialStage);
+        final has = _stages.map((t) => t.$1).where((s) => v.any((e) => e.stage == s)).toList();
+        _selectStage(has.isEmpty || has.contains(widget.initialStage) ? widget.initialStage : has.first);
       });
     });
   }
@@ -186,7 +187,7 @@ class _FlashcardScreenState extends State<FlashcardScreen>
       scrollDirection: Axis.horizontal,
       padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
       child: Row(
-        children: _stages.map((t) {
+        children: _stages.where((t) => countOf(t.$1) > 0).map((t) { // 문장 없는 단계는 숨김(심사 2.1)
           final active = t.$1 == _stage;
           final cnt = countOf(t.$1);
           return Padding(
@@ -256,7 +257,7 @@ class _FlashcardScreenState extends State<FlashcardScreen>
           child: Text(
               done
                   ? '이 단계 $_known문장 다 알아요! 🎉\n단계 탭을 다시 누르면 처음부터.'
-                  : '이 단계는 준비 중이에요.',
+                  : '',
               textAlign: TextAlign.center,
               style: const TextStyle(
                   color: AppTheme.ink2, fontSize: 16, height: 1.5)),

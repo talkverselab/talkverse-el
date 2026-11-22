@@ -68,14 +68,12 @@ class _ChatListScreenState extends State<ChatListScreen> {
                 if (_northMissing)
                   const Padding(
                     padding: EdgeInsets.fromLTRB(20, 0, 20, 6),
-                    child: Text('북부판 회화는 준비 중이에요 — 지금은 남부판을 보여 드려요.',
+                    child: Text('이 묶음은 남부판만 있어요.',
                         style: TextStyle(color: AppTheme.muted, fontSize: 12)),
                   ),
                 Expanded(
                   child: _all.isEmpty
-                      ? const Center(
-                          child: Text('준비 중이에요.',
-                              style: TextStyle(color: AppTheme.muted)))
+                      ? const SizedBox.shrink() // 심사 2.1: 빈 목록에 자리표시 문구를 두지 않는다
                       : ListView.builder(
                           padding: const EdgeInsets.fromLTRB(16, 6, 16, 20),
                           itemCount: _all.length,
