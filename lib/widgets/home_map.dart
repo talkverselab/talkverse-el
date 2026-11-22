@@ -9,7 +9,7 @@ import '../data/models/dialogue.dart';
 import '../data/repositories/dialogue_repository.dart';
 import '../screens/episode_screen.dart';
 import 'today_cut.dart';
-import '../core/embed_env.dart';
+import '../services/script_sync.dart';
 
 /// 홈 지도 — Grok UX 시안 03 「길거리 지도형」(사용자 선택 2026-11-02, `data/review/uxui/sian_03.md`).
 /// 점토 미니어처 동네 그림(`assets/images/home_map.jpg`, 글자·핀 없음) 위에 장소 핀 8개(= 주제 8개)를 얹는다.
@@ -32,7 +32,8 @@ class MapPlace {
       );
 
   static Future<List<MapPlace>>? _cache;
-  static Future<List<MapPlace>> load() => _cache ??= loadAssetString('assets/data/map_places.json').then(
+  // 서버 원고가 있으면 그것(장소별 편 목록을 새 빌드 없이 바꿈, 2026-11-23)
+  static Future<List<MapPlace>> load() => _cache ??= ScriptSync.instance.load('map_places.json').then(
         (raw) => [for (final p in (json.decode(raw)['places'] as List)) MapPlace.fromJson(p as Map<String, dynamic>)],
       );
 }
@@ -222,7 +223,7 @@ class _PlacePanel extends StatelessWidget {
                 Expanded(
                   child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                     Text(place.name, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900, color: AppTheme.ink)),
-                    Text('주제 · ${place.topic} · ${place.episodes.length}편 · ${AppPrefs.label}', style: const TextStyle(fontSize: 12, color: AppTheme.muted)),
+                    Text('주제 · ${place.topic} · ${eps?.length ?? place.episodes.length}편 · ${AppPrefs.label}', style: const TextStyle(fontSize: 12, color: AppTheme.muted)),
                   ]),
                 ),
               ]),

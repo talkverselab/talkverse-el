@@ -157,13 +157,14 @@
 "dialogues/south/R1/work/r1_office_s6.json": "082bd84c7a63",
 "dialogues/south/R1/work/r1_office_s7.json": "2a2e94b4315e",
 "dialogues/south/R1/work/r1_office_s8.json": "a94e300ccf85",
-"dialogues/south/index.json": "5b87891c42fb",
+"dialogues/south/index.json": "64ce55ccccb8",
 "dialogues/vi_flirt_dialogues.json": "b02928773635",
 "dialogues/vi_r1_dialogues.json": "42a7c4e73032",
 "dialogues/vi_r2_dialogues.json": "c5f9146477ab",
 "functionwords/vi_functionwords.json": "8c16302f905d",
 "grammar/sense_course.json": "d6f8f6607a08",
+"map_places.json": "c3414efa11c4",
 "particles/vi_particles.json": "7bcbf5da5387"
 },
-"rev": 7
+"rev": 9
 }
