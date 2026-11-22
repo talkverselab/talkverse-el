@@ -14,7 +14,7 @@ ANS = "[...document.querySelectorAll('model-response')].map(e=>e.innerText)"
 BOX = "document.querySelector('rich-textarea .ql-editor, div[contenteditable=true]')"
 BUSY = "!!document.querySelector('button[aria-label*=\"중지\"], button[aria-label*=\"Stop\"]')"
 SEND = "(()=>{const b=document.querySelector('button.send-button, button[aria-label*=\"보내기\"], button[aria-label*=\"Send\"]');if(b)b.click()})()"
-MODEL = "[...document.querySelectorAll('button')].map(b=>b.innerText.trim()).filter(t=>/Flash|Pro|Argon/.test(t))[0]||''"
+MODEL = "[...document.querySelectorAll('button')].map(b=>(b.getAttribute('aria-label')||'').includes('모드 선택')?(b.getAttribute('aria-label')||''):b.innerText.trim()).filter(t=>/Flash|Pro|Argon|모드 선택/.test(t))[0]||''"  # 2026-11-23 새 화면 「모드 선택 … 현재 심층 분석 모드」(talkverse-hu b4445a6)
 
 
 def browser(method, **params):
@@ -34,10 +34,11 @@ def run(c):
         if model and c.ev("!!" + BOX): break
     else:
         return 'BLOCKED' if 'google.com/sorry' in (c.ev('location.href') or '') else 'NOINPUT'
-    if 'Lite' in model:  # 새 탭이 Flash-Lite 로 열리면 그 탭에서 Pro 를 고른다(한도면 Pro 가 안 골라져 BADMODEL)
-        c.ev("[...document.querySelectorAll('button')].find(b=>/Flash|Pro|Argon/.test(b.innerText.trim())&&b.innerText.length<20)?.click()"); time.sleep(2)
-        c.ev("[...document.querySelectorAll('[role=menuitem],[role=option],[role=menuitemradio]')].find(e=>/Pro/.test(e.innerText)&&!/Flash/.test(e.innerText))?.click()"); time.sleep(2)
+    if 'Lite' in model or ('모드 선택' in model and '심층 분석' not in model):  # 검수는 Pro / 새 화면은 「심층 분석」 — 이 탭에서 고른다(한도면 안 골라져 BADMODEL)
+        c.ev("[...document.querySelectorAll('button')].find(b=>(b.getAttribute('aria-label')||'').includes('모드 선택')||(/Flash|Pro|Argon/.test(b.innerText.trim())&&b.innerText.length<20))?.click()"); time.sleep(2)
+        c.ev("[...document.querySelectorAll('[role=menuitem],[role=option],[role=menuitemradio],.mat-mdc-menu-item')].find(e=>(/심층 분석/.test(e.innerText)||(/Pro/.test(e.innerText)&&!/Flash/.test(e.innerText)))&&!/한도/.test(e.innerText))?.click()"); time.sleep(2)
         model = (c.ev(MODEL) or '').strip()
+    if 'Lite' in model or ('모드 선택' in model and '심층 분석' not in model): return 'BADMODEL ' + model
     if 'Lite' in model: return 'BADMODEL ' + model
     c.ev(BOX + ".focus()")
     c.call('Input.insertText', text=open(src, encoding='utf-8').read().strip()); time.sleep(1)
