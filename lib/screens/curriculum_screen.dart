@@ -339,20 +339,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
           child: LinearProgressIndicator(value: total == 0 ? 1 : doneN / total, minHeight: 8, backgroundColor: AppTheme.line, color: AppTheme.langVi),
         ),
         const SizedBox(height: 12),
-        Row(children: [
-          const Text('하루 목표', style: TextStyle(color: AppTheme.muted, fontSize: 12)),
-          const SizedBox(width: 8),
-          for (final g in CurriculumStore.goalLabels.keys)
-            Padding(
-              padding: const EdgeInsets.only(right: 6),
-              child: ChoiceChip(
-                label: Text(CurriculumStore.goalLabels[g]!, style: const TextStyle(fontSize: 12)),
-                selected: st.dailyGoal == g,
-                onSelected: (_) => st.setDailyGoal(g),
-                visualDensity: VisualDensity.compact,
-              ),
-            ),
-        ]),
+        DailyGoalBar(goal: st.dailyGoal, onGoal: st.setDailyGoal),
         if (due > 0) ...[
           const SizedBox(height: 8),
           SizedBox(width: double.infinity, child: FilledButton(onPressed: _review, child: Text('복습 $due줄 시작'))),
@@ -435,15 +422,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
       const SizedBox(height: 4),
       const Text('이 편들로 연습하고, 코스 시험에서 80% 이상이면 다음 코스로 넘어가요.', style: TextStyle(color: AppTheme.muted, fontSize: 12.5)),
       const SizedBox(height: 8),
-      Row(children: [
-        for (final n in const [3, 5, 10])
-          Padding(
-            padding: const EdgeInsets.only(right: 6),
-            child: ChoiceChip(label: Text('$n편'), selected: _pickN == n, onSelected: (_) => setState(() => _pickN = n)),
-          ),
-        const Spacer(),
-        TextButton(onPressed: _recommend, child: const Text('추천으로 채우기')),
-      ]),
+      CoursePickBar(count: _pickN, onCount: (n) => setState(() => _pickN = n), onRecommend: _recommend),
       const SizedBox(height: 4),
       for (final d in _all)
         Builder(builder: (_) {
@@ -495,6 +474,51 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
         padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
         decoration: BoxDecoration(color: bg, borderRadius: BorderRadius.circular(10)),
         child: Text(t, style: const TextStyle(color: AppTheme.ink, fontSize: 11.5, fontWeight: FontWeight.w700)),
+      );
+}
+
+// ───────────────────────── 줄 위젯(좁은 폭에서 줄바꿈) ─────────────────────────
+
+/// 코스 고르기 3·5·10편 칩 + 「추천으로 채우기」 — 300px 폭(아이패드 분할 등)에서 넘치지 않게 Wrap(mn c774c05 지적, 2026-11-22).
+class CoursePickBar extends StatelessWidget {
+  final int count;
+  final ValueChanged<int> onCount;
+  final VoidCallback onRecommend;
+  const CoursePickBar({super.key, required this.count, required this.onCount, required this.onRecommend});
+
+  @override
+  Widget build(BuildContext context) => Wrap(
+        spacing: 6,
+        runSpacing: 4,
+        crossAxisAlignment: WrapCrossAlignment.center,
+        children: [
+          for (final n in const [3, 5, 10]) ChoiceChip(label: Text('$n편'), selected: count == n, onSelected: (_) => onCount(n)),
+          TextButton(onPressed: onRecommend, child: const Text('추천으로 채우기')),
+        ],
+      );
+}
+
+/// 하루 목표(가볍게·보통·집중) — 같은 이유로 Wrap.
+class DailyGoalBar extends StatelessWidget {
+  final int goal;
+  final ValueChanged<int> onGoal;
+  const DailyGoalBar({super.key, required this.goal, required this.onGoal});
+
+  @override
+  Widget build(BuildContext context) => Wrap(
+        spacing: 6,
+        runSpacing: 4,
+        crossAxisAlignment: WrapCrossAlignment.center,
+        children: [
+          const Text('하루 목표', style: TextStyle(color: AppTheme.muted, fontSize: 12)),
+          for (final g in CurriculumStore.goalLabels.keys)
+            ChoiceChip(
+              label: Text(CurriculumStore.goalLabels[g]!, style: const TextStyle(fontSize: 12)),
+              selected: goal == g,
+              onSelected: (_) => onGoal(g),
+              visualDensity: VisualDensity.compact,
+            ),
+        ],
       );
 }
 
