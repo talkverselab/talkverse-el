@@ -14,7 +14,7 @@ ANS = "[...document.querySelectorAll('model-response')].map(e=>e.innerText)"
 BOX = "document.querySelector('rich-textarea .ql-editor, div[contenteditable=true]')"
 BUSY = "!!document.querySelector('button[aria-label*=\"중지\"], button[aria-label*=\"Stop\"]')"
 SEND = "(()=>{const b=document.querySelector('button.send-button, button[aria-label*=\"보내기\"], button[aria-label*=\"Send\"]');if(b)b.click()})()"
-MODEL = "[...document.querySelectorAll('button')].map(b=>(b.getAttribute('aria-label')||'').includes('모드 선택')?(b.getAttribute('aria-label')||''):b.innerText.trim()).filter(t=>/Flash|Pro|Argon|모드 선택/.test(t))[0]||''"  # 2026-11-23 새 화면 「모드 선택 … 현재 심층 분석 모드」(talkverse-hu b4445a6)
+MODEL = "[...document.querySelectorAll('button')].map(b=>{const l=b.getAttribute('aria-label')||'';return l.includes('모드 선택')?(l+' '+b.innerText.trim()):b.innerText.trim()}).filter(t=>/Flash|Pro|Argon|Neon|Hydrogen|Carbon|카본|모드 선택/.test(t))[0]||''"  # 2026-11-23 새 화면: 단추 「모드 선택 …」, 글자 「Neon」(= 심층 분석 4)
 
 
 def browser(method, **params):
@@ -35,13 +35,13 @@ def run(c):
     else:
         return 'BLOCKED' if 'google.com/sorry' in (c.ev('location.href') or '') else 'NOINPUT'
     # 로그인 판정(uk 11-23): 계정 단추가 있고 「로그인」 단추가 0개일 때만. 로그아웃이면 재시도 없이 멈춘다(gemini_batch 가 LOGOUT 에서 전부 멈춤)
-    if c.ev("[...document.querySelectorAll('a,button')].filter(e=>/^(로그인|Sign in)$/.test((e.innerText||'').trim())).length") or not c.ev("!!document.querySelector('a[aria-label*=\"Google 계정\"], a[aria-label*=\"Google Account\"], img.gb_P, [data-ogsr-up] img')"):
+    if c.ev("[...document.querySelectorAll('a,button')].filter(e=>/^(로그인|Sign in)$/.test((e.innerText||'').trim())).length") or not c.ev("[...document.querySelectorAll('a,button')].some(e=>/Google 계정|Google Account|계정:|Account:/.test(e.getAttribute('aria-label')||'')||/SignOutOptions|myaccount/.test(e.getAttribute('href')||''))"):
         return 'LOGOUT'
-    if 'Lite' in model or ('모드 선택' in model and '심층 분석' not in model):  # 검수는 Pro / 새 화면은 「심층 분석」 — 이 탭에서 고른다(한도면 안 골라져 BADMODEL)
+    if 'Lite' in model or ('모드 선택' in model and not any(k in model for k in ('심층 분석', 'Neon'))):  # 검수는 Pro / 새 화면은 「심층 분석」 — 이 탭에서 고른다(한도면 안 골라져 BADMODEL)
         c.ev("[...document.querySelectorAll('button')].find(b=>(b.getAttribute('aria-label')||'').includes('모드 선택')||(/Flash|Pro|Argon/.test(b.innerText.trim())&&b.innerText.length<20))?.click()"); time.sleep(2)
         c.ev("[...document.querySelectorAll('[role=menuitem],[role=option],[role=menuitemradio],.mat-mdc-menu-item')].find(e=>(/심층 분석/.test(e.innerText)||(/Pro/.test(e.innerText)&&!/Flash/.test(e.innerText)))&&!/한도/.test(e.innerText))?.click()"); time.sleep(2)
         model = (c.ev(MODEL) or '').strip()
-    if 'Lite' in model or ('모드 선택' in model and '심층 분석' not in model): return 'BADMODEL ' + model
+    if 'Lite' in model or ('모드 선택' in model and not any(k in model for k in ('심층 분석', 'Neon'))): return 'BADMODEL ' + model
     if 'Lite' in model: return 'BADMODEL ' + model
     c.ev(BOX + ".focus()")
     c.call('Input.insertText', text=open(src, encoding='utf-8').read().strip()); time.sleep(1)
