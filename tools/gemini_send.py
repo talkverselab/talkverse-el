@@ -2,7 +2,7 @@
 """Gemini(M4 Chrome, GEMINI_CDP_PORT 기본 9226 — ssh -L 터널)에 프롬프트 파일을 보내고 답을 저장한다.
   /usr/bin/python3 tools/gemini_send.py <프롬프트> <저장>
 건마다 전용 백그라운드 탭을 열고 끝나면 닫는다(새 창은 M4 화면을 가린다) — 그래서 여러 건을 동시에 돌릴 수 있다(tools/gemini_batch.py).
-마지막 줄: OK <저장> | TIMEOUT | NOINPUT | BLOCKED(Google 로봇 확인) | NOSEND | BADMODEL <모델> | REFUSED <답 앞부분>
+마지막 줄: OK <저장> | LOGOUT(구글 로그아웃 — 사용자가 M4 에서 로그인해야 함) | TIMEOUT | NOINPUT | BLOCKED(Google 로봇 확인) | NOSEND | BADMODEL <모델> | REFUSED <답 앞부분>
 모델은 Pro 여야 한다(2026-11-06: 기본 Flash-Lite 는 거절·끊긴 답이 많았다 — 화면 왼쪽 아래 선택기에서 3.1 Pro). 저장 파일 첫 줄에 모델을 남긴다.
 왜 전용 창인가(2026-11-06): 한 탭을 새 채팅으로 돌리면 옛 채팅이 남은 사이에 글을 넣었다가 화면이 바뀌며 글이 사라져, 질문 없이 5분을 기다리는 TIMEOUT 이 났다."""
 import json, os, sys, time, urllib.request
@@ -34,6 +34,9 @@ def run(c):
         if model and c.ev("!!" + BOX): break
     else:
         return 'BLOCKED' if 'google.com/sorry' in (c.ev('location.href') or '') else 'NOINPUT'
+    # 로그인 판정(uk 11-23): 계정 단추가 있고 「로그인」 단추가 0개일 때만. 로그아웃이면 재시도 없이 멈춘다(gemini_batch 가 LOGOUT 에서 전부 멈춤)
+    if c.ev("[...document.querySelectorAll('a,button')].filter(e=>/^(로그인|Sign in)$/.test((e.innerText||'').trim())).length") or not c.ev("!!document.querySelector('a[aria-label*=\"Google 계정\"], a[aria-label*=\"Google Account\"], img.gb_P, [data-ogsr-up] img')"):
+        return 'LOGOUT'
     if 'Lite' in model or ('모드 선택' in model and '심층 분석' not in model):  # 검수는 Pro / 새 화면은 「심층 분석」 — 이 탭에서 고른다(한도면 안 골라져 BADMODEL)
         c.ev("[...document.querySelectorAll('button')].find(b=>(b.getAttribute('aria-label')||'').includes('모드 선택')||(/Flash|Pro|Argon/.test(b.innerText.trim())&&b.innerText.length<20))?.click()"); time.sleep(2)
         c.ev("[...document.querySelectorAll('[role=menuitem],[role=option],[role=menuitemradio],.mat-mdc-menu-item')].find(e=>(/심층 분석/.test(e.innerText)||(/Pro/.test(e.innerText)&&!/Flash/.test(e.innerText)))&&!/한도/.test(e.innerText))?.click()"); time.sleep(2)
