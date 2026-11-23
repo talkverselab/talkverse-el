@@ -163,12 +163,12 @@ class CurriculumStore {
 
   /// 코스 시험 결과. 통과면 코스 완료·통과 편 기록(레벨은 바꾸지 않음 — 다 통과하면 화면에 「→ 다음 레벨로」 카드).
   /// 미달이면 틀린 편([wrongDialogues])만 다시 연습하게 practiced 에서 뺀다. 반환 = 점수.
-  Future<int> finishExam(int correct, int total, Set<String> wrongDialogues) async {
+  Future<int> finishExam(int correct, int total, Set<String> wrongDialogues, {int pass = passPercent}) async {
     final c = _course;
     if (c == null) return 0;
     final sc = score(correct, total);
     c['examScores'] = [...examScores, sc];
-    if (sc >= passPercent) {
+    if (sc >= pass) {
       c['passedAt'] = today;
       final passed = passedDialogues..addAll(courseIds);
       _s['passedDialogues'] = passed.toList();

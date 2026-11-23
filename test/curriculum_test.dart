@@ -90,6 +90,14 @@ void main() {
     expect(j.contains('"dailyGoal":2'), isTrue);
   });
 
+  test('단계 pass 값을 따른다(없으면 80)', () async {
+    await st.startCourse(['r:a']);
+    await st.finishPractice('r:a', [], {});
+    expect(await st.finishExam(7, 10, {}, pass: 70), 70);
+    expect(st.hasCourse, isFalse);
+    expect(CurriculumConfig.parse('{"stages":[{"n":1,"dialogueIds":["x"],"pass":70},{"n":2,"dialogueIds":["y"]}]}')!.$2.map((s) => s.pass), [70, 80]);
+  });
+
   test('단계 번호 — 옛 R 값은 1~5 로 읽는다', () async {
     st.fromJson('{"level":"R1"}');
     expect(st.level, '1');

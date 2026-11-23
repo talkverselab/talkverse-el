@@ -210,6 +210,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
     if (ds.isEmpty) return;
     final rnd = Random();
     final per = CurriculumStore.examPerDialogue(ds.length);
+    final pass = lv.pass; // 단계 JSON 의 pass(없으면 80)
     final qs = <CurQ>[for (final d in ds) ...makeQuestions(_linesOf(_r(d), d), _poolExcept(d), per, rnd)]..shuffle(rnd);
     final qs30 = qs.take(30).toList();
     await _open(_QuizScreen(
@@ -217,12 +218,12 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
       questions: qs30,
       onFinish: (wrong) async {
         final wrongD = {for (final q in wrong) q.dialogueId};
-        return st.finishExam(qs30.length - wrong.length, qs30.length, wrongD);
+        return st.finishExam(qs30.length - wrong.length, qs30.length, wrongD, pass: pass);
       },
-      resultTitle: (score) => score >= CurriculumStore.passPercent ? '코스 통과!' : '조금만 더',
-      resultText: (score, _) => score >= CurriculumStore.passPercent
-          ? '$score점 — 80점을 넘었어요. 다음 코스를 골라요.'
-          : '$score점 — 80점이 넘어야 통과예요. 틀린 편만 다시 연습하고 시험을 봐요.',
+      resultTitle: (score) => score >= pass ? '코스 통과!' : '조금만 더',
+      resultText: (score, _) => score >= pass
+          ? '$score점 — $pass점을 넘었어요. 다음 코스를 골라요.'
+          : '$score점 — $pass점이 넘어야 통과예요. 틀린 편만 다시 연습하고 시험을 봐요.',
     ));
   }
 
@@ -423,7 +424,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
         width: double.infinity,
         child: FilledButton(
           onPressed: st.readyForExam ? _exam : null,
-          child: Text(st.readyForExam ? '코스 시험 보기 (80% 이상 통과)' : '모든 편을 연습하면 시험이 열려요'),
+          child: Text(st.readyForExam ? '코스 시험 보기 (${lv.pass}% 이상 통과)' : '모든 편을 연습하면 시험이 열려요'),
         ),
       ),
     ];
@@ -456,7 +457,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
       _nextLevelCard(),
       const Text('다이얼로그 고르기', style: TextStyle(color: AppTheme.ink, fontSize: 16, fontWeight: FontWeight.w800)),
       const SizedBox(height: 4),
-      const Text('이 편들로 연습하고, 코스 시험에서 80% 이상이면 다음 코스로 넘어가요.', style: TextStyle(color: AppTheme.muted, fontSize: 12.5)),
+      Text('이 편들로 연습하고, 코스 시험에서 ${lv.pass}% 이상이면 다음 코스로 넘어가요.', style: const TextStyle(color: AppTheme.muted, fontSize: 12.5)),
       const SizedBox(height: 8),
       CoursePickBar(count: _pickN, options: lv.pick, onCount: (n) => setState(() => _pickN = n), onRecommend: _recommend),
       const SizedBox(height: 4),
