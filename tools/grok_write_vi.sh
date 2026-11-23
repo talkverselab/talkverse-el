@@ -40,8 +40,8 @@ for id in "$@"; do
   if [ -n "$B" ]; then
     base=data/review/dialogues/bundle_${B}_${id}_$SUF; python3 tools/grok_write_vi.py $BPR $B $id > "$tmp/p"
     for try in 1 2 3; do
-      one "$tmp/p" "$base.md"; sleep 15
-      grep -qiE '한도|limit reached|rate limit' "$base.md" && { echo "LIMIT $B-$id"; exit 2; }
+      o=$(one "$tmp/p" "$base.md"); echo "$o"; sleep 15
+      { grep -qiE '한도|limit reached|rate limit' "$base.md" || echo "$o" | grep -qiE '한도에 도달|limit reached|rate limit'; } && { echo "LIMIT $B-$id"; rm -f "$base.md"; exit 2; }
       python3 tools/grok_write_vi.py bcheck $B $id "$base.md" && break
       echo "RETRY $B-$id $try"
     done
@@ -50,8 +50,8 @@ for id in "$@"; do
   for g in m f; do
     python3 tools/grok_write_vi.py $PR "$id" $g $NORTH > "$tmp/p_$g"
     for try in 1 2 3; do
-      one "$tmp/p_$g" "${base}_$g.md"; sleep 15
-      grep -qiE '한도|limit reached|rate limit' "${base}_$g.md" && { echo "LIMIT $id"; exit 2; }
+      o=$(one "$tmp/p_$g" "${base}_$g.md"); echo "$o"; sleep 15
+      { grep -qiE '한도|limit reached|rate limit' "${base}_$g.md" || echo "$o" | grep -qiE '한도에 도달|limit reached|rate limit'; } && { echo "LIMIT $id"; rm -f "${base}_$g.md"; exit 2; }
       ok8 "$id" "$NORTH" "${base}_$g.md" && break
       echo "RETRY $id $g $try"
     done
