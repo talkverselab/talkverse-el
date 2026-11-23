@@ -4,6 +4,8 @@
 #   GROK_PER_CHAT(기본 25)편마다 새 규칙 채팅(uk: 20~30편마다 새 방). 답은 data/review/dialogues/<id>_north_grokw_{m,f}.md
 #   줄 수·화자 순서가 뼈대와 다르면(끊김) 같은 채팅에서 두 번까지 다시. 받으면 grok_write_vi.py take.
 cd "$(dirname "$0")/.."
+# FIX=1: Gemini 지적 반영(2026-11-23) — 지금 대사 + Gemini 답(fprompt·bfprompt), 답은 *_grokfix*.md
+PR=prompt; BPR=bprompt; SUF=grokw; [ "$FIX" = 1 ] && { PR=fprompt; BPR=bfprompt; SUF=grokfix; }
 NORTH=; B=; RF=tools/prompts/grok_rules_north_vi.md
 [ "$1" = --north ] && { NORTH=--north; shift; }
 [ "$1" = --bundle ] && { B=$2; shift 2; RF=tools/prompts/grok_rules_south_vi.md; }   # 옛 묶음: --bundle r1|r2|flirt <번호> ...
@@ -34,9 +36,9 @@ ok8() { python3 tools/grok_write_vi.py check "$1" "$3" $2 >/dev/null; }
 [ -z "$CHAT" ] && { echo "NOCHAT"; exit 1; }
 for id in "$@"; do
   [ "$N" -ge "$PER" ] && { new_chat; N=0; }
-  tmp=$(mktemp -d); base=data/review/dialogues/${id}${NORTH:+_north}_grokw
+  tmp=$(mktemp -d); base=data/review/dialogues/${id}${NORTH:+_north}_$SUF
   if [ -n "$B" ]; then
-    base=data/review/dialogues/bundle_${B}_${id}_grokw; python3 tools/grok_write_vi.py bprompt $B $id > "$tmp/p"
+    base=data/review/dialogues/bundle_${B}_${id}_$SUF; python3 tools/grok_write_vi.py $BPR $B $id > "$tmp/p"
     for try in 1 2 3; do
       one "$tmp/p" "$base.md"; sleep 15
       grep -qiE '한도|limit reached|rate limit' "$base.md" && { echo "LIMIT $B-$id"; exit 2; }
@@ -46,7 +48,7 @@ for id in "$@"; do
     rm -rf "$tmp"; N=$((N+1)); echo "GOT $B-$id"; continue
   fi
   for g in m f; do
-    python3 tools/grok_write_vi.py prompt "$id" $g $NORTH > "$tmp/p_$g"
+    python3 tools/grok_write_vi.py $PR "$id" $g $NORTH > "$tmp/p_$g"
     for try in 1 2 3; do
       one "$tmp/p_$g" "${base}_$g.md"; sleep 15
       grep -qiE '한도|limit reached|rate limit' "${base}_$g.md" && { echo "LIMIT $id"; exit 2; }

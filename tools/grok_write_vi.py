@@ -79,6 +79,40 @@ def take(eid, pm, pf, north):
     print(f"{eid} 가져옴 · 메모 {len(notes)}줄" + (f" · 빠진 표현 {','.join(lost)}" if lost else ''))
 
 
+# ── Gemini 지적 반영(2026-11-23 uk 「vi Grok 차례」) — 지금 대사 + Gemini 답을 주고 지적된 줄만 고쳐 8줄 다시 ──
+FIXTAIL = ("\n\n위 원어민 검수 지적 중 이 판({who})에 해당하는 줄만 자연스러운 구어로 고치고, 지적 없는 줄은 그대로 두세요. "
+           "줄 수·화자 순서·반전 위치는 바꾸지 마세요(반전의 웃음은 살리되 무례하지 않게). 출력은 8줄 전부, 줄마다 `번호 화자 (감정): 베트남어 / 한국어` 꼴로만(설명 없이).")
+
+
+def gem(path):
+    t = Path(path).read_text(encoding='utf-8')
+    t = re.sub(r'^<!--.*?-->\s*', '', t).replace('Gemini의 응답', '').strip()
+    return t
+
+
+def fprompt(eid, g, north):
+    e = ep(eid, north); f = g == 'f'
+    k = lambda t, x: (t.get(x + '_f') or t[x]) if f else t[x]
+    cur = '\n'.join(f"{t['num']} {t['speaker']} ({(t.get('emotion_f') if f else None) or t.get('emotion') or 'neutral'}): {k(t, 'tl')} / {k(t, 'ko')}" for t in e['turns'])
+    ga = R / f"data/review/dialogues/{eid}_north2_gemini.md"
+    return (f"[{eid}-{'N' if north else 'S'}-{g.upper()}-FIX] {'여자' if f else '남자'} 학습자판 대사 다듬기({'북부(하노이)' if north else '남부(호찌민)'} 구어).\n"
+            f"인물: {roles(e, f)}\n장면: {(e.get('scene_f') or e['scene']) if f else e['scene']}\n\n지금 대사:\n{cur}\n\n원어민 검수 지적(남=남자 학습자판, 여=여자 학습자판):\n{gem(ga)}"
+            + FIXTAIL.format(who='「여」' if f else '「남」'))
+
+
+def bfprompt(b, i):
+    _, d = bload(b); x = next(x for x in d['dialogues'] if x['id'] == int(i))
+    cur = '\n'.join(f"{n} {l['sp']} (neutral): {l['vi']} / {l['ko']}" for n, l in enumerate(x['lines'], 1))
+    ga = R / f"data/review/dialogues/bundle_{b}_{i}_gemini.md"
+    return (f"[{b}-{i}-FIX] 남자 학습자판 대사 다듬기(남부(호찌민) 구어). 상황: {x['topic']} — {x['title']}\n\n지금 대사:\n{cur}\n\n원어민 검수 지적:\n{gem(ga)}"
+            + FIXTAIL.format(who='한 판'))
+
+
+def nfind(path):
+    """Gemini 답의 지적 개수 합(「N개」)."""
+    return sum(int(x) for x in re.findall(r'(?:^|\n)\s*(\d+)\s*개', Path(path).read_text(encoding='utf-8')))
+
+
 # ── 옛 묶음(vi_r1·vi_r2·vi_flirt, 남부·남자 학습자 한 벌) ──
 BUNDLE = {'r1': 'vi_r1_dialogues.json', 'r2': 'vi_r2_dialogues.json', 'flirt': 'vi_flirt_dialogues.json'}
 BREADS = R / 'data/review/bundle_reads.txt'  # 사전에 없는 낱말 독음(read k=v …)
@@ -130,7 +164,7 @@ def btake(b, i, ans):
         if miss:
             raise SystemExit(f'{b}-{i} 독음 없음: ' + ' '.join(sorted(miss)))
     x['lines'] = [{'sp': g[n][0], 'vi': g[n][2], 'ko': g[n][3], **({'read': reading(g[n][2], D, set())} if rd else {})} for n in sorted(g)]
-    x['grok'] = '2026-11-19 Grok 작성(뼈대만 주고 새로 씀)'
+    # 작업 기록 칸은 공개 원고에 넣지 않는다(심사 점검 11-23 F) — 기록은 data/review/dialogues 의 답 파일
     nl = '\r\n' if b'\r\n' in open(p, 'rb').read(4096) else '\n'  # 옛 묶음은 CRLF — 줄 끝을 그대로 둔다
     if b == 'r2':  # 손으로 맞춘 촘촘한 꼴 그대로
         from r2_json_vi import dump
@@ -147,6 +181,12 @@ if __name__ == '__main__':
     elif a[0] == 'check':  # 줄 수·화자 순서가 뼈대와 같으면 0
         e = ep(a[1], north); g = grab(a[2])
         sys.exit(0 if [(n, g[n][0]) for n in sorted(g)] == [(t['num'], t['speaker']) for t in e['turns']] else 1)
+    elif a[0] == 'fprompt':
+        print(fprompt(a[1], a[2], north))
+    elif a[0] == 'bfprompt':
+        print(bfprompt(a[1], a[2]))
+    elif a[0] == 'nfind':
+        print(nfind(a[1]))
     elif a[0] == 'bprompt':
         print(bprompt(a[1], a[2]))
     elif a[0] == 'bcheck':
