@@ -92,6 +92,7 @@ flutter:
     - assets/data/words/
     - assets/data/freq/
     - assets/data/script_rev.json
+    - assets/data/curriculum_vi.json
     - assets/data/grammar/
     - assets/data/dialogues/
     - assets/data/dialogues/south/

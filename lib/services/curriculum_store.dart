@@ -69,9 +69,18 @@ class CurriculumStore {
   String _plusDays(int n) => dayOf(DateTime(now().year, now().month, now().day + n));
 
   // ───── 레벨·목표 ─────
-  String? get level => _s['level'] as String?;
+  /// 단계 번호(1~5, §12). 옛 값 R0·R1 → 1, R2 → 2 … 로 읽는다.
+  String? get level {
+    final v = _s['level'];
+    if (v == null) return null;
+    if (v is num) return '${v.toInt()}';
+    final m = RegExp(r'^R(\d)$').firstMatch('$v');
+    if (m != null) return '${int.parse(m.group(1)!).clamp(1, 5)}';
+    return '$v';
+  }
+
   Future<void> setLevel(String l) async {
-    _s['level'] = l;
+    _s['level'] = int.tryParse(l) ?? l;
     await _save();
   }
 

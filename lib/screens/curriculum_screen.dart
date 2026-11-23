@@ -6,6 +6,7 @@ import '../core/app_prefs.dart';
 import '../core/theme.dart';
 import '../data/models/dialogue.dart';
 import '../data/repositories/dialogue_repository.dart';
+import '../services/curriculum_config.dart';
 import '../services/curriculum_store.dart';
 import '../services/dialogue_audio.dart';
 import '../widgets/episode_play_pane.dart';
@@ -13,19 +14,26 @@ import '../widgets/episode_play_pane.dart';
 /// 토크버스 커리큘럼 — 기준 `~/talkverse/CURRICULUM_SPEC.md`(전 언어 같은 메뉴).
 /// 레벨 고르기 → 다이얼로그 3·5·10개 골라 코스 → 편마다 듣기·확인 문제 → 복습(1·3·7일) → 코스 시험 80% 이상 통과.
 
-/// 이 앱의 회화 레벨(있는 것만). R1 = 새 회화(방언별), R2 = 챗 대화.
+/// 단계(CURRICULUM_SPEC §12): 서버·앱 안 JSON 의 stages 를 그대로 — [ids] = 그 단계 편 id(앱에 없는 id 는 건너뜀).
+/// JSON 이 없거나 비면 옛 회화 레벨(R1 새 회화 전부 · R2 챗 전부, [ids] = null)로.
 class CurLevel {
-  final String code, label;
-  final DialogueRepository repo;
-  const CurLevel(this.code, this.label, this.repo);
+  final String code, label, desc;
+  final List<String>? ids;
+  final List<int> pick;
+  final int pass;
+  const CurLevel(this.code, this.label, {this.desc = '', this.ids, this.pick = const [3, 5, 10], this.pass = 80});
 }
 
-final curLevels = [
-  CurLevel('R1', '기초 회화', DialogueRepository.fresh),
-  CurLevel('R2', '챗 대화', DialogueRepository.r2),
-];
+const _legacyLevels = [CurLevel('1', '기초 회화'), CurLevel('2', '챗 대화')];
+
+List<CurLevel> get curLevels {
+  final st = CurriculumConfig.instance.stages;
+  if (st.isEmpty) return _legacyLevels;
+  return [for (final s in st) CurLevel('${s.n}', s.title, desc: s.desc, ids: s.dialogueIds, pick: s.pick, pass: s.pass)];
+}
 
 CurLevel _levelOf(String? code) => curLevels.firstWhere((l) => l.code == code, orElse: () => curLevels.first);
+
 /// 편 id = 새 회화는 편 id(r1_cafe_s1), 챗 대화는 r2_<번호>. lineId = `<편id>#<턴번호>`(일본어 기준 §10).
 String dialogueIdOf(DialogueRepository r, Dialogue d) => d.key ?? '${r.key}_${d.id}';
 int turnOf(DialogueLine l, int i) => l.num > 0 ? l.num : i + 1;
@@ -91,6 +99,9 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
   bool _pickLevel = false;
   bool _confirmNew = false; // 「새 코스」 — 지금 코스를 버릴지 화면 안에서 묻기
   List<Dialogue> _all = const [];
+  final Map<Dialogue, DialogueRepository> _repoOf = Map.identity();
+  DialogueRepository _r(Dialogue d) => _repoOf[d] ?? DialogueRepository.fresh;
+  String _id(Dialogue d) => dialogueIdOf(_r(d), d);
   int _pickN = 5;
   final Set<String> _picked = {};
 
@@ -117,17 +128,37 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
 
   Future<void> _init() async {
     await st.ensureLoaded();
+    await CurriculumConfig.instance.ensureLoaded();
     _pickLevel = st.level == null;
     await _reload();
   }
 
   Future<void> _reload() async {
     setState(() => _loading = true);
-    List<Dialogue> all;
-    try {
-      all = await lv.repo.load();
-    } catch (_) {
-      all = const [];
+    // 단계 편 = 새 회화(방언별)·챗 대화에서 id 로 찾는다. 옛 레벨(ids 없음)은 1 = 새 회화 전부, 2 = 챗 전부
+    final all = <Dialogue>[];
+    _repoOf.clear();
+    final l = lv;
+    Future<List<Dialogue>> load(DialogueRepository r) => r.load().catchError((_) => <Dialogue>[]);
+    if (l.ids == null) {
+      final r = l.code == '2' ? DialogueRepository.r2 : DialogueRepository.fresh;
+      for (final d in await load(r)) {
+        all.add(d);
+        _repoOf[d] = r;
+      }
+    } else {
+      final byId = <String, (DialogueRepository, Dialogue)>{};
+      for (final r in [DialogueRepository.fresh, DialogueRepository.r2]) {
+        for (final d in await load(r)) {
+          byId[dialogueIdOf(r, d)] = (r, d);
+        }
+      }
+      for (final id in l.ids!) {
+        final e = byId[id];
+        if (e == null) continue; // 앱에 없는 편(북부판 없음 등)은 건너뜀
+        all.add(e.$2);
+        _repoOf[e.$2] = e.$1;
+      }
     }
     if (!mounted) return;
     setState(() {
@@ -138,12 +169,12 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
 
   Dialogue? _byId(String did) {
     for (final d in _all) {
-      if (dialogueIdOf(lv.repo, d) == did) return d;
+      if (_id(d) == did) return d;
     }
     return null;
   }
 
-  List<String> get _levelIds => [for (final d in _all) dialogueIdOf(lv.repo, d)];
+  List<String> get _levelIds => [for (final d in _all) _id(d)];
 
   Future<void> _chooseLevel(CurLevel l) async {
     await st.setLevel(l.code);
@@ -153,14 +184,14 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
   }
 
   void _recommend() {
-    final ids = CurriculumStore.recommend([for (final d in _all) (dialogueIdOf(lv.repo, d), d.topic)], st.passedDialogues, _pickN);
+    final ids = CurriculumStore.recommend([for (final d in _all) (_id(d), d.topic)], st.passedDialogues, _pickN);
     setState(() => _picked
       ..clear()
       ..addAll(ids));
   }
 
   Future<void> _start() async {
-    final ids = [for (final d in _all) if (_picked.contains(dialogueIdOf(lv.repo, d))) dialogueIdOf(lv.repo, d)];
+    final ids = [for (final d in _all) if (_picked.contains(_id(d))) _id(d)];
     if (ids.isEmpty) return;
     await st.startCourse(ids);
     setState(() {
@@ -179,7 +210,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
     if (ds.isEmpty) return;
     final rnd = Random();
     final per = CurriculumStore.examPerDialogue(ds.length);
-    final qs = <CurQ>[for (final d in ds) ...makeQuestions(_linesOf(lv.repo, d), _poolExcept(d), per, rnd)]..shuffle(rnd);
+    final qs = <CurQ>[for (final d in ds) ...makeQuestions(_linesOf(_r(d), d), _poolExcept(d), per, rnd)]..shuffle(rnd);
     final qs30 = qs.take(30).toList();
     await _open(_QuizScreen(
       title: '코스 시험',
@@ -211,7 +242,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
       padding: const EdgeInsets.only(bottom: 12),
       child: _card(
         onTap: () => _chooseLevel(n),
-        child: Text('${lv.code} 편을 모두 통과했어요 → ${n.code} 로', style: const TextStyle(color: AppTheme.langVi, fontWeight: FontWeight.w800)),
+        child: Text('${lv.label} 편을 모두 통과했어요 → ${n.label} 로', style: const TextStyle(color: AppTheme.langVi, fontWeight: FontWeight.w800)),
       ),
     );
   }
@@ -283,7 +314,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
   Widget _levelPicker() {
     final first = st.level == null;
     return ListView(padding: const EdgeInsets.all(20), children: [
-      const Text('회화 레벨을 골라요', style: TextStyle(color: AppTheme.ink, fontSize: 20, fontWeight: FontWeight.w800)),
+      const Text('단계를 골라요', style: TextStyle(color: AppTheme.ink, fontSize: 20, fontWeight: FontWeight.w800)),
       const SizedBox(height: 6),
       const Text('처음이면 가장 낮은 레벨부터 권해요. 문법 레벨과는 따로예요.', style: TextStyle(color: AppTheme.muted, fontSize: 13)),
       const SizedBox(height: 16),
@@ -295,7 +326,12 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
             child: Row(children: [
               _badge(l.code),
               const SizedBox(width: 12),
-              Expanded(child: Text(l.label, style: const TextStyle(color: AppTheme.ink, fontSize: 16, fontWeight: FontWeight.w700))),
+              Expanded(
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Text(l.label, style: const TextStyle(color: AppTheme.ink, fontSize: 16, fontWeight: FontWeight.w700)),
+                  if (l.desc.isNotEmpty) Text(l.desc, style: const TextStyle(color: AppTheme.muted, fontSize: 12)),
+                ]),
+              ),
               if (first && l == curLevels.first) _chip('추천', AppTheme.green),
               if (!first && st.level == l.code) _chip('지금', AppTheme.purple),
             ]),
@@ -367,7 +403,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
           return Padding(
             padding: const EdgeInsets.only(bottom: 8),
             child: _card(
-              onTap: d == null ? null : () => _open(_PracticeScreen(repo: lv.repo, dialogue: d, pool: _poolExcept(d))),
+              onTap: d == null ? null : () => _open(_PracticeScreen(repo: _r(d), dialogue: d, pool: _poolExcept(d))),
               child: Row(children: [
                 Icon(done ? Icons.check_circle : Icons.radio_button_unchecked, color: done ? AppTheme.langVi : AppTheme.muted),
                 const SizedBox(width: 12),
@@ -422,11 +458,11 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
       const SizedBox(height: 4),
       const Text('이 편들로 연습하고, 코스 시험에서 80% 이상이면 다음 코스로 넘어가요.', style: TextStyle(color: AppTheme.muted, fontSize: 12.5)),
       const SizedBox(height: 8),
-      CoursePickBar(count: _pickN, onCount: (n) => setState(() => _pickN = n), onRecommend: _recommend),
+      CoursePickBar(count: _pickN, options: lv.pick, onCount: (n) => setState(() => _pickN = n), onRecommend: _recommend),
       const SizedBox(height: 4),
       for (final d in _all)
         Builder(builder: (_) {
-          final id = dialogueIdOf(lv.repo, d);
+          final id = _id(d);
           final on = _picked.contains(id);
           return CheckboxListTile(
             contentPadding: EdgeInsets.zero,
@@ -482,9 +518,10 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
 /// 코스 고르기 3·5·10편 칩 + 「추천으로 채우기」 — 300px 폭(아이패드 분할 등)에서 넘치지 않게 Wrap(mn c774c05 지적, 2026-11-22).
 class CoursePickBar extends StatelessWidget {
   final int count;
+  final List<int> options;
   final ValueChanged<int> onCount;
   final VoidCallback onRecommend;
-  const CoursePickBar({super.key, required this.count, required this.onCount, required this.onRecommend});
+  const CoursePickBar({super.key, required this.count, this.options = const [3, 5, 10], required this.onCount, required this.onRecommend});
 
   @override
   Widget build(BuildContext context) => Wrap(
@@ -492,7 +529,7 @@ class CoursePickBar extends StatelessWidget {
         runSpacing: 4,
         crossAxisAlignment: WrapCrossAlignment.center,
         children: [
-          for (final n in const [3, 5, 10]) ChoiceChip(label: Text('$n편'), selected: count == n, onSelected: (_) => onCount(n)),
+          for (final n in options) ChoiceChip(label: Text('$n편'), selected: count == n, onSelected: (_) => onCount(n)),
           TextButton(onPressed: onRecommend, child: const Text('추천으로 채우기')),
         ],
       );
