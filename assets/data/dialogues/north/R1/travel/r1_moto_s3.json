@@ -22,17 +22,14 @@
  "flags": [],
  "expressions": [
   "sang",
-  "nhầm",
-  "xem nào",
-  "tự dưng",
-  "cơ à"
+  "xem nào"
  ],
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Anh sang Việt Nam lần này ở bao lâu ạ?",
-   "rd": "안 상 비엣 남 런 나이 어 바오 러우 아?",
+   "tl": "Anh sang Việt Nam lần này ở bao lâu?",
+   "rd": "안 상 비엣 남 런 나이 어 바오 러우?",
    "ko": "이번에 베트남 오셔서 얼마나 머무르실 건가요?",
    "tags": [
     "expr:sang"
@@ -62,9 +59,8 @@
    ],
    "note": "sang = (외국에서) 건너오다(북부)",
    "emotion": "polite",
-   "tl_f": "Chị sang Việt Nam lần này ở bao lâu ạ?",
-   "rd_f": "찌 상 비엣 남 런 나이 어 바오 러우 아?",
-   "emoji": "😊"
+   "tl_f": "Chị sang Việt Nam lần này ở bao lâu?",
+   "rd_f": "찌 상 비엣 남 런 나이 어 바오 러우?"
   },
   {
    "num": 2,
@@ -93,9 +89,9 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Xem nào, hộ chiếu của anh đây ạ.",
-   "rd": "쌤 나오, 호 찌에우 꾸어 안 더이 아.",
-   "ko": "어디 보자, 여권이요.",
+   "tl": "Xem nào, hộ chiếu của anh đây.",
+   "rd": "쌤 나오, 호 찌에우 꾸어 안 더이.",
+   "ko": "어디 보자, 여권 여기 있습니다.",
    "tags": [
     "expr:xem nào"
    ],
@@ -118,30 +114,27 @@
     ]
    ],
    "emotion": "polite",
-   "tl_f": "Xem nào, hộ chiếu của chị đây ạ.",
-   "rd_f": "쌤 나오, 호 찌에우 꾸어 찌 더이 아.",
-   "emoji": "😊"
+   "tl_f": "Xem nào, hộ chiếu của chị đây.",
+   "rd_f": "쌤 나오, 호 찌에우 꾸어 찌 더이."
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Vâng, em không nhầm đâu ạ.",
-   "rd": "벙, 엠 콩 념 더우 아.",
-   "ko": "네, 착각한 거 아니에요.",
-   "tags": [
-    "expr:nhầm"
-   ],
+   "tl": "Vâng, đúng là hộ chiếu của em ạ.",
+   "rd": "벙, 둥 라 호 찌에우 꾸어 엠 아.",
+   "ko": "네, 제 여권 맞아요.",
+   "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "nhầm",
-     "nhầm",
-     "념"
+     "đúng",
+     "đúng",
+     "둥"
     ],
     [
-     "đâu",
-     "đâu",
-     "더우"
+     "hộ chiếu",
+     "hộ chiếu",
+     "호 찌에우"
     ]
    ],
    "emotion": "stiff",
@@ -170,19 +163,12 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Tự dưng em thích ở đây quá, một tháng được không ạ?",
-   "rd": "뜨 증 엠 틱 어 더이 꽈, 못 탕 득 콩 아?",
-   "ko": "갑자기 여기가 너무 좋아져서, 한 달 있어도 될까요?",
-   "tags": [
-    "expr:tự dưng"
-   ],
+   "tl": "Em thích ở đây rồi, ở một tháng được không ạ?",
+   "rd": "엠 틱 어 더이 조이, 어 못 탕 득 콩 아?",
+   "ko": "여기가 좋아져서요, 한 달 있어도 될까요?",
+   "tags": [],
    "twist": true,
    "lemmas": [
-    [
-     "Tự dưng",
-     "tự dưng",
-     "뜨 증"
-    ],
     [
      "thích",
      "thích",
@@ -199,56 +185,62 @@
      "더이"
     ],
     [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
      "tháng",
      "tháng",
      "탕"
     ]
    ],
-   "note": "tự dưng = 갑자기(북부)",
    "emotion": "excited",
    "emoji": "🤩"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Cơ à? Anh đổi ý nhanh thế ạ?",
-   "rd": "꺼 아? 안 도이 이 냔 테 아?",
-   "ko": "어? 마음이 그렇게 빨리 바뀌셨나요?",
-   "tags": [
-    "expr:cơ à"
-   ],
+   "tl": "Anh đổi ý nhanh thế?",
+   "rd": "안 도이 이 냔 테?",
+   "ko": "마음이 그렇게 빨리 바뀌셨나요?",
+   "tags": [],
    "twist": false,
    "lemmas": [
-    [
-     "Cơ",
-     "cơ",
-     "꺼"
-    ],
     [
      "đổi ý",
      "đổi ý",
      "도이 이"
     ]
    ],
-   "note": "cơ à = 북부 놀람",
    "emotion": "surprised",
-   "tl_f": "Cơ à? Chị đổi ý nhanh thế ạ?",
-   "rd_f": "꺼 아? 찌 도이 이 냔 테 아?",
+   "tl_f": "Chị đổi ý nhanh thế?",
+   "rd_f": "찌 도이 이 냔 테?",
    "emoji": "😲"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Vâng ạ, em quyết rồi!",
-   "rd": "벙 아, 엠 꾸이엣 조이!",
-   "ko": "네, 이미 결정했어요!",
+   "tl": "Vâng ạ, em muốn ở một tháng.",
+   "rd": "벙 아, 엠 무온 어 못 탕.",
+   "ko": "네, 한 달 머물고 싶어요.",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "quyết",
-     "quyết",
-     "꾸이엣"
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "tháng",
+     "tháng",
+     "탕"
     ]
    ],
    "emotion": "cheerful"

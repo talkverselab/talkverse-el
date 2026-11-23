@@ -24,7 +24,6 @@
  "flags": [],
  "expressions": [
   "cốc",
-  "cơ",
   "chắc",
   "kết",
   "ngại"
@@ -35,7 +34,7 @@
    "speaker": "B",
    "tl": "Em ơi, chị nhận nhầm cốc trà sữa của em rồi.",
    "rd": "엠 어이, 찌 년 념 꼭 짜 스어 꾸어 엠 조이.",
-   "ko": "야, 내가 네 밀크티를 잘못 받았네.",
+   "ko": "저기, 내가 네 밀크티를 잘못 받았네.",
    "tags": [
     "expr:cốc"
    ],
@@ -68,12 +67,11 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Ơ, cốc của em cơ à?",
-   "rd": "어, 꼭 꾸어 엠 꺼 아?",
+   "tl": "Ơ, cốc của em ạ?",
+   "rd": "어, 꼭 꾸어 엠 아?",
    "ko": "어, 제 컵이에요?",
    "tags": [
-    "expr:cốc",
-    "expr:cơ"
+    "expr:cốc"
    ],
    "twist": false,
    "lemmas": [
@@ -81,14 +79,8 @@
      "cốc",
      "cốc",
      "꼭"
-    ],
-    [
-     "cơ",
-     "cơ",
-     "꺼"
     ]
    ],
-   "note": "cơ = 북부 정정 말끝(~인데요)",
    "emotion": "surprised",
    "emoji": "😲"
   },
@@ -140,8 +132,8 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Giấy gì thế chị?",
-   "rd": "저이 지 테 찌?",
+   "tl": "Giấy gì thế chị ạ?",
+   "rd": "저이 지 테 찌 아?",
    "ko": "무슨 메모예요?",
    "tags": [],
    "twist": false,
@@ -157,7 +149,8 @@
      "지"
     ]
    ],
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "emoji": "🙂"
   },
   {
    "num": 5,
@@ -191,8 +184,8 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Em kết anh đấy”… ngại quá chị ơi!",
-   "rd": "엠 껫 안 더이”… 응아이 꽈 찌 어이!",
+   "tl": "Người ta ghi là “Em kết anh đấy”… ngại quá chị ơi!",
+   "rd": "응어이 따 기 라 “엠 껫 안 더이”… 응아이 꽈 찌 어이!",
    "ko": "오빠 마음에 들어요”라니… 너무 민망해요!",
    "tags": [
     "expr:kết",
@@ -200,6 +193,11 @@
    ],
    "twist": true,
    "lemmas": [
+    [
+     "Người",
+     "người",
+     "응어이"
+    ],
     [
      "kết",
      "kết",
@@ -212,15 +210,32 @@
     ]
    ],
    "emotion": "flustered",
-   "tl_f": "Anh kết em đấy”… ngại quá chị ơi!",
-   "rd_f": "안 껫 엠 더이”… 응아이 꽈 찌 어이!",
-   "ko_f": "마음에 들어요”라니… 너무 민망해요!"
+   "tl_f": "Người ta ghi là “Anh kết em đấy”… ngại quá chị ơi!",
+   "rd_f": "응어이 따 기 라 “안 껫 엠 더이”… 응아이 꽈 찌 어이!",
+   "ko_f": "오빠가 마음에 들어요”라니… 너무 민망해요!",
+   "lemmas_f": [
+    [
+     "Người",
+     "người",
+     "응어이"
+    ],
+    [
+     "Anh kết",
+     "anh kết",
+     "안 껫"
+    ],
+    [
+     "ngại",
+     "ngại",
+     "응아이"
+    ]
+   ]
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Hay thật, chị chưa thấy ai được thế bao giờ.",
-   "rd": "하이 텃, 찌 쯔어 터이 아이 득 테 바오 저.",
+   "tl": "Hay thật, lần đầu chị thấy thế.",
+   "rd": "하이 텃, 런 더우 찌 터이 테.",
    "ko": "대박이네, 이런 일 처음 봐.",
    "tags": [],
    "twist": false,
@@ -231,28 +246,29 @@
      "텃"
     ],
     [
-     "chưa",
-     "chưa",
-     "쯔어"
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "đầu",
+     "đầu",
+     "더우"
     ],
     [
      "thấy",
      "thấy",
      "터이"
-    ],
-    [
-     "bao giờ",
-     "bao giờ",
-     "바오 저"
     ]
    ],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "emoji": "😄"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Chị đừng kể ai nhé, em ngại lắm.",
-   "rd": "찌 등 께 아이 녜, 엠 응아이 람.",
+   "tl": "Chị đừng kể ai ạ, em ngại lắm.",
+   "rd": "찌 등 께 아이 아, 엠 응아이 람.",
    "ko": "아무한테도 말하지 마세요, 진짜 부끄러워요.",
    "tags": [
     "expr:ngại"
@@ -275,7 +291,6 @@
      "응아이"
     ]
    ],
-   "note": "đừng … nhé = ~하지 마요",
    "emotion": "shy"
   }
  ],

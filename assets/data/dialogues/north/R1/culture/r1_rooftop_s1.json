@@ -27,19 +27,16 @@
   "không",
   "nhé",
   "thế",
-  "ơ",
-  "dô"
+  "ơ"
  ],
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Đi ăn hải sản uống bia đi, tối nay vui nhé!",
-   "rd": "디 안 하이 산 우옹 비어 디, 또이 나이 부이 녜!",
-   "ko": "해산물 먹으러 가자, 오늘 밤 즐겁게!",
-   "tags": [
-    "expr:nhé"
-   ],
+   "tl": "Đi ăn hải sản uống bia đi, tối nay vui nào!",
+   "rd": "디 안 하이 산 우옹 비어 디, 또이 나이 부이 나오!",
+   "ko": "해산물 먹으러 가자, 오늘 밤 신나게!",
+   "tags": [],
    "twist": false,
    "lemmas": [
     [
@@ -61,20 +58,22 @@
      "tối",
      "tối",
      "또이"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
     ]
    ],
-   "emotion": "cheerful",
-   "emoji": "😄"
+   "emotion": "cheerful"
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Được. Mình cũng muốn thử món ở đây thế.",
-   "rd": "득. 민 꿍 무온 트 먼 어 더이 테.",
+   "tl": "Được. Mình cũng muốn thử món ở đây.",
+   "rd": "득. 민 꿍 무온 트 먼 어 더이.",
    "ko": "좋아. 나도 여기 음식 먹어보고 싶었어.",
-   "tags": [
-    "expr:thế"
-   ],
+   "tags": [],
    "twist": false,
    "lemmas": [
     [
@@ -104,16 +103,15 @@
     ]
    ],
    "emotion": "excited",
-   "tl_f": "Được thôi. Mình cũng muốn thử món ở đây thế.",
-   "rd_f": "득 토이. 민 꿍 무온 트 먼 어 더이 테.",
-   "emoji": "😆"
+   "tl_f": "Được thôi. Mình cũng muốn thử món ở đây.",
+   "rd_f": "득 토이. 민 꿍 무온 트 먼 어 더이."
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Cầm cốc bia lên. Không uống thì không được đâu.",
-   "rd": "껌 꼭 비어 렌. 콩 우옹 티 콩 득 더우.",
-   "ko": "맥주잔 들어. 안 마시면 안 돼.",
+   "tl": "Cầm cốc bia lên đi. Không uống thì không được đâu.",
+   "rd": "껌 꼭 비어 렌 디. 콩 우옹 티 콩 득 더우.",
+   "ko": "맥주잔 들어 봐. 안 마시면 안 돼.",
    "tags": [
     "expr:không"
    ],
@@ -138,7 +136,7 @@
    "emotion": "amused",
    "tl_f": "Cầm cốc bia lên nào. Không uống thì phí lắm.",
    "rd_f": "껌 꼭 비어 렌 나오. 콩 우옹 티 피 람.",
-   "ko_f": "맥주잔 들어. 안 마시면 아깝잖아.",
+   "ko_f": "맥주잔 들어 봐. 안 마시면 아깝잖아.",
    "lemmas_f": [
     [
      "Cầm cốc",
@@ -165,8 +163,8 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Ừ, mình uống chậm thôi nhé bạn.",
-   "rd": "으, 민 우옹 쩜 토이 녜 반.",
+   "tl": "Ừ, mình uống chậm thôi nhé.",
+   "rd": "으, 민 우옹 쩜 토이 녜.",
    "ko": "응, 나 천천히 마실게.",
    "tags": [
     "expr:nhé"
@@ -184,23 +182,21 @@
      "쩜"
     ]
    ],
-   "emotion": "polite"
+   "emotion": "polite",
+   "emoji": "😊"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Dô một cái nào! Uống hết đi!",
+   "tl": "Zô một cái nào! Uống hết đi!",
    "rd": "조 못 까이 나오! 우옹 헷 디!",
-   "ko": "도 한 번! 다 마셔!",
-   "note": "dô = 건배 구호(마시자!)",
-   "tags": [
-    "expr:dô"
-   ],
+   "ko": "짠 하자! 다 마셔!",
+   "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Dô",
-     "dô",
+     "Zô",
+     "zô",
      "조"
     ],
     [
@@ -215,13 +211,13 @@
     ]
    ],
    "emotion": "excited",
-   "tl_f": "Dô một cái đi! Uống hết một hơi nào!",
+   "tl_f": "Zô một cái đi! Uống hết một hơi nào!",
    "rd_f": "조 못 까이 디! 우옹 헷 못 허이 나오!",
-   "ko_f": "도 한 번! 한 번에 다 마셔!",
+   "ko_f": "짠 하자! 한 번에 다 마셔!",
    "lemmas_f": [
     [
-     "Dô",
-     "dô",
+     "Zô",
+     "zô",
      "조"
     ],
     [
@@ -244,21 +240,20 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Ơ, dô là uống cạn thế à? {name} không biết!",
-   "rd": "어, 조 라 우옹 깐 테 아? {name} 콩 비엣!",
-   "ko": "어, 도가 다 비우라는 뜻이야? {name}은 몰랐어!",
+   "tl": "Ơ, zô là uống hết cốc thế à? Mình không biết!",
+   "rd": "어, 조 라 우옹 헷 꼭 테 아? 민 콩 비엣!",
+   "ko": "어, 짠이 다 비우라는 뜻이야? 몰랐어!",
    "tags": [
     "twist:의외 사실",
     "expr:không",
     "expr:thế",
-    "expr:ơ",
-    "expr:dô"
+    "expr:ơ"
    ],
    "twist": true,
    "lemmas": [
     [
-     "dô",
-     "dô",
+     "zô",
+     "zô",
      "조"
     ],
     [
@@ -267,9 +262,9 @@
      "우옹"
     ],
     [
-     "cạn",
-     "cạn",
-     "깐"
+     "hết cốc",
+     "hết cốc",
+     "헷 꼭"
     ],
     [
      "biết",
@@ -302,8 +297,6 @@
     ]
    ],
    "emotion": "amused",
-   "tl_f": "Ha ha, thế mà bạn vẫn uống được nhỉ.",
-   "rd_f": "하 하, 테 마 반 번 우옹 득 니.",
    "emoji": "😆"
   },
   {

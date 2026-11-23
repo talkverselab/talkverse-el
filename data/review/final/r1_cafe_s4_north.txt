@@ -1,22 +1,22 @@
 twist 7
 read dịch=직 giồi=조이 hà=하 mang=망 ngay=응아이 nhé=녜 nhỡ=녀 nội=노이 thế=테 to=또 tận=떤 vào=바오 vâng=벙 ô=오 ôi=오이 đấy=더이 ơ=어 ấy=어이 chuẩn=쭈언 nghĩ=응이 ướt=으엇
-expr này|ngay|mượn|nhé
+expr này|mượn|nhé
 note 1 mưa to = 큰비(북부)
 [m]
-1 A surprised | Mưa to thế này. Em có chỗ đứng không? | 비가 이렇게 많이 오네. 설 자리 있어?
-2 B gentle | Anh đứng đây đi. Em nhường chỗ cho anh nhé. | 여기 서세요. 자리 양보할게요.
+1 A surprised | Mưa to thế này. Em có chỗ trú không? | 비가 이렇게 많이 오네. 피할 곳 있어?
+2 B gentle | Anh đứng vào đây đi. Em để chỗ này cho anh nhé. | 여기 들어오세요. 이 자리 드릴게요.
 3 A polite | Không cần đâu. Em cũng ướt mà. | 괜찮아. 너도 젖잖아.
-4 B cheerful | Em mang hai cái ô này. Một cái cho anh luôn. | 우산 두 개 가져왔어요. 하나 드릴게요.
+4 B cheerful | Em mang hai cái ô. Cái này anh cầm nhé. | 우산 두 개 가져왔어요. 이거 받으세요.
 5 A surprised | Sao em mang hai cái thế? | 왜 우산을 두 개나 가져왔어?
-6 B shy | Em nghĩ hôm nay có thể gặp anh ngay. | 오늘 만날 수도 있겠다 싶어서요.
-7 A flustered | Ôi, {name} không ngờ em chuẩn bị thế. Cảm ơn em. | 어머, {name}은 네가 이렇게 준비할 줄 몰랐어. 고마워.
+6 B shy | Em nghĩ hôm nay có thể gặp anh. | 오늘 만날 수도 있겠다 싶어서요.
+7 A flustered | Ôi, anh không ngờ em chuẩn bị thế. Cảm ơn em. | 아, 네가 이렇게 준비할 줄 몰랐어. 고마워.
 8 B gentle | Không sao. Lần sau anh mượn ô của em nhé. | 괜찮아요. 다음엔 제 우산 빌리세요.
 [f]
-1 A surprised | Mưa to thế này. Anh có chỗ đứng không? | 비가 이렇게 많이 오네. 설 자리 있어?
-2 B gentle | Em đứng đây đi. Anh nhường chỗ cho em nhé. | 여기 서요. 자리 양보할게요.
-3 A polite | Không cần đâu. Anh cũng ướt mà. | 괜찮아. 너도 젖잖아.
-4 B cheerful | Anh mang hai cái ô này. Một cái cho em luôn. | 우산 두 개 가져왔어요. 하나 드릴게요.
-5 A surprised | Sao anh mang hai cái thế? | 왜 우산을 두 개나 가져왔어?
-6 B shy | Anh nghĩ hôm nay có thể gặp em ngay. | 오늘 만날 수도 있겠다 싶어서요.
-7 A flustered | Ôi, {name} không ngờ anh chuẩn bị thế. Cảm ơn anh. | 어머, {name}은 네가 이렇게 준비할 줄 몰랐어. 고마워.
-8 B gentle | Không sao. Lần sau em mượn ô của anh nhé. | 괜찮아요. 다음엔 제 우산 빌리세요.
+1 A surprised | Mưa to thế này. Anh có chỗ trú không ạ? | 비가 이렇게 많이 오네. 오빠 피할 곳 있어요?
+2 B gentle | Em đứng vào đây đi. Anh để chỗ này cho em nhé. | 여기 들어와. 이 자리 줄게.
+3 A polite | Không cần đâu ạ. Anh cũng ướt mà. | 괜찮아요. 오빠도 젖잖아요.
+4 B cheerful | Anh mang hai cái ô. Cái này em cầm nhé. | 우산 두 개 가져왔어. 이거 받아.
+5 A surprised | Sao anh mang hai cái thế ạ? | 왜 우산 두 개나 가져오셨어요?
+6 B shy | Anh nghĩ hôm nay có thể gặp em. | 오늘 만날 수도 있겠다 싶어서.
+7 A flustered | Ôi, em không ngờ anh chuẩn bị thế. Cảm ơn anh. | 어머, 오빠가 이렇게 준비할 줄 몰랐어요. 고마워요.
+8 B gentle | Không sao. Lần sau em mượn ô của anh nhé. | 괜찮아. 다음엔 내 우산 빌려.

@@ -69,8 +69,8 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Mình hát dở lắm. Chả muốn hát đâu.",
-   "rd": "민 핫 저 람. 짜 무온 핫 더우.",
+   "tl": "Mình hát kém lắm. Chả muốn hát đâu.",
+   "rd": "민 핫 깸 람. 짜 무온 핫 더우.",
    "ko": "나 노래 정말 못 해. 하기 싫어.",
    "tags": [
     "expr:chả"
@@ -83,9 +83,9 @@
      "핫"
     ],
     [
-     "dở",
-     "dở",
-     "저"
+     "kém",
+     "kém",
+     "깸"
     ],
     [
      "Chả",
@@ -145,7 +145,7 @@
    "speaker": "A",
    "tl": "Ừ thì... mình hát tạm nhé.",
    "rd": "으 티... 민 핫 땀 녜.",
-   "ko": "그럼... 그냥 한번 해 볼게.",
+   "ko": "그럼... 대충 한번 부를게.",
    "tags": [
     "expr:nhé"
    ],
@@ -169,8 +169,8 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Ơ, người phòng bên chạy sang! Tưởng cậu ca sĩ Hàn!",
-   "rd": "어, 응어이 퐁 벤 짜이 상! 뜨엉 꺼우 까 씨 한!",
+   "tl": "Ơ, người phòng bên chạy sang! Tưởng cậu là ca sĩ Hàn!",
+   "rd": "어, 응어이 퐁 벤 짜이 상! 뜨엉 꺼우 라 까 씨 한!",
    "ko": "어, 옆방 사람들이 달려와! 네가 한국 가수인 줄 아나 봐!",
    "tags": [],
    "twist": true,
@@ -211,17 +211,15 @@
      "한"
     ]
    ],
-   "note": "phòng bên = 옆방 · sang = 건너오다 · thế = 왜 ~야",
-   "emotion": "surprised",
-   "tl_f": "Ơ, người phòng bên chạy sang! Tưởng bạn ca sĩ Hàn!",
-   "rd_f": "어, 응어이 퐁 벤 짜이 상! 뜨엉 반 까 씨 한!"
+   "note": "phòng bên = 옆방 · sang = 건너오다",
+   "emotion": "surprised"
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "{name} không phải ca sĩ đâu! Đừng nhìn mình thế!",
-   "rd": "{name} 콩 파이 까 씨 더우! 등 년 민 테!",
-   "ko": "{name}은 가수 아니야! 그렇게 보지 마!",
+   "tl": "Mình không phải ca sĩ đâu! Đừng nhìn mình thế!",
+   "rd": "민 콩 파이 까 씨 더우! 등 년 민 테!",
+   "ko": "나는 가수 아니야! 그렇게 보지 마!",
    "tags": [
     "expr:không",
     "expr:thế"

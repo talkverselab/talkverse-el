@@ -79,8 +79,8 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Cho anh một ly cà phê sữa đá nhé.",
-   "rd": "쪼 안 못 리 까 페 스어 다 녜.",
+   "tl": "Cho anh một cốc nâu đá nhé.",
+   "rd": "쪼 안 못 꼭 너우 다 녜.",
    "ko": "연유 아이스커피 한 잔 주세요.",
    "tags": [
     "expr:nhé"
@@ -88,14 +88,14 @@
    "twist": false,
    "lemmas": [
     [
-     "cà phê",
-     "cà phê",
-     "까 페"
+     "cốc",
+     "cốc",
+     "꼭"
     ],
     [
-     "sữa",
-     "sữa",
-     "스어"
+     "nâu",
+     "nâu",
+     "너우"
     ],
     [
      "đá",
@@ -104,8 +104,8 @@
     ]
    ],
    "emotion": "polite",
-   "tl_f": "Cho chị một ly cà phê sữa đá nhé.",
-   "rd_f": "쪼 찌 못 리 까 페 스어 다 녜.",
+   "tl_f": "Cho chị một cốc nâu đá nhé.",
+   "rd_f": "쪼 찌 못 꼭 너우 다 녜.",
    "emoji": "😊"
   },
   {
@@ -197,9 +197,9 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Ôi, {name} nói nhầm. Ý là ít ngọt thôi!",
-   "rd": "오이, {name} 노이 념. 이 라 잇 응옷 토이!",
-   "ko": "어머, {name}이 잘못 말했어요. 덜 달게 해 달라는 뜻이에요!",
+   "tl": "Ôi, anh nói nhầm. Ý là ít ngọt thôi!",
+   "rd": "오이, 안 노이 념. 이 라 잇 응옷 토이!",
+   "ko": "앗, 제가 잘못 말했어요. 덜 달게 해 달라는 뜻이에요!",
    "tags": [],
    "twist": false,
    "lemmas": [
@@ -234,14 +234,17 @@
      "응옷"
     ]
    ],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "tl_f": "Ôi, chị nói nhầm. Ý là ít ngọt thôi!",
+   "rd_f": "오이, 찌 노이 념. 이 라 잇 응옷 토이!",
+   "ko_f": "어머, 제가 잘못 말했어요. 덜 달게 해 달라는 뜻이에요!"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Ha ha, anh nói ngon thành ngọt thế. Được rồi ạ.",
-   "rd": "하 하, 안 노이 응온 탄 응옷 테. 득 조이 아.",
-   "ko": "하하, 맛있다를 달다로 말씀하셨네요. 알겠어요.",
+   "tl": "Ha ha, anh nói ngọt thành ngon thế. Được rồi ạ.",
+   "rd": "하 하, 안 노이 응옷 탄 응온 테. 득 조이 아.",
+   "ko": "하하, 달다를 맛있다로 말씀하셨네요. 알겠어요.",
    "tags": [
     "expr:thế"
    ],
@@ -253,26 +256,26 @@
      "노이"
     ],
     [
-     "thành",
-     "thành",
-     "탄"
-    ],
-    [
      "ngọt",
      "ngọt",
      "응옷"
+    ],
+    [
+     "thành",
+     "thành",
+     "탄"
     ]
    ],
    "emotion": "amused",
-   "tl_f": "Ha ha, chị nói ngon thành ngọt thế. Được rồi ạ.",
-   "rd_f": "하 하, 찌 노이 응온 탄 응옷 테. 득 조이 아.",
+   "tl_f": "Ha ha, chị nói ngọt thành ngon thế. Được rồi ạ.",
+   "rd_f": "하 하, 찌 노이 응옷 탄 응온 테. 득 조이 아.",
    "emoji": "😆"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Cảm ơn em. Lần sau mình cẩn thận hơn nhé.",
-   "rd": "깜 언 엠. 런 싸우 민 껀 턴 헌 녜.",
+   "tl": "Cảm ơn em. Lần sau anh sẽ chú ý hơn nhé.",
+   "rd": "깜 언 엠. 런 싸우 안 쌔 쭈 이 헌 녜.",
    "ko": "고마워요. 다음엔 더 조심할게요.",
    "tags": [
     "expr:nhé"
@@ -290,9 +293,9 @@
      "런"
     ],
     [
-     "cẩn thận",
-     "cẩn thận",
-     "껀 턴"
+     "chú ý",
+     "chú ý",
+     "쭈 이"
     ],
     [
      "hơn",
@@ -301,6 +304,8 @@
     ]
    ],
    "emotion": "shy",
+   "tl_f": "Cảm ơn em. Lần sau chị sẽ chú ý hơn nhé.",
+   "rd_f": "깜 언 엠. 런 싸우 찌 쌔 쭈 이 헌 녜.",
    "emoji": "☺️"
   }
  ],

@@ -32,8 +32,8 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Chú ơi, em chỉ có tờ năm trăm nghìn thôi ạ.",
-   "rd": "쭈 어이, 엠 찌 꼬 떠 남 짬 응인 토이 아.",
+   "tl": "Chú ơi, cháu chỉ có tờ năm trăm nghìn thôi ạ.",
+   "rd": "쭈 어이, 짜우 찌 꼬 떠 남 짬 응인 토이 아.",
    "ko": "아저씨, 저 50만 동짜리밖에 없어요.",
    "tags": [],
    "twist": false,
@@ -89,8 +89,8 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Nhưng em không có tiền lẻ chú ạ.",
-   "rd": "니응 엠 콩 꼬 띠엔 레 쭈 아.",
+   "tl": "Nhưng cháu không có tiền lẻ chú ạ.",
+   "rd": "니응 짜우 콩 꼬 띠엔 레 쭈 아.",
    "ko": "근데 잔돈이 없어서요.",
    "tags": [
     "expr:tiền lẻ"
@@ -161,35 +161,21 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Không cần đâu chú, em xuống cũng được ạ.",
-   "rd": "콩 껀 더우 쭈, 엠 쑤옹 꿍 득 아.",
-   "ko": "괜찮아요, 제가 내릴게요.",
+   "tl": "Dạ thôi chú ạ, cháu xuống cũng được.",
+   "rd": "자 토이 쭈 아, 짜우 쑤옹 꿍 득.",
+   "ko": "아니에요, 제가 내릴게요.",
    "tags": [],
    "twist": false,
-   "lemmas": [
-    [
-     "cần",
-     "cần",
-     "껀"
-    ],
-    [
-     "đâu",
-     "đâu",
-     "더우"
-    ]
-   ],
-   "emotion": "shy",
-   "emoji": "😳"
+   "lemmas": [],
+   "emotion": "shy"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Mọi người ơi, ai có tiền lẻ cho chú mượn một chút!",
-   "rd": "모이 응어이 어이, 아이 꼬 띠엔 레 쪼 쭈 므언 못 쭛!",
-   "ko": "여러분, 잔돈 좀 빌려주실 분 있어요!",
-   "tags": [
-    "expr:tiền lẻ"
-   ],
+   "tl": "Mọi người ơi, ai đổi được tờ này không!",
+   "rd": "모이 응어이 어이, 아이 도이 득 떠 나이 콩!",
+   "ko": "여러분, 이 지폐 바꿔 주실 분 있어요!",
+   "tags": [],
    "twist": true,
    "lemmas": [
     [
@@ -203,19 +189,14 @@
      "응어이"
     ],
     [
-     "tiền lẻ",
-     "tiền lẻ",
-     "띠엔 레"
+     "đổi",
+     "đổi",
+     "도이"
     ],
     [
-     "mượn",
-     "mượn",
-     "므언"
-    ],
-    [
-     "một chút",
-     "một chút",
-     "못 쭛"
+     "tờ",
+     "tờ",
+     "떠"
     ]
    ],
    "emotion": "shout"
@@ -223,8 +204,8 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Chú ơi đừng ạ, em ngại quá.",
-   "rd": "쭈 어이 등 아, 엠 응아이 꽈.",
+   "tl": "Chú ơi đừng ạ, cháu ngại quá.",
+   "rd": "쭈 어이 등 아, 짜우 응아이 꽈.",
    "ko": "아저씨, 그러지 마세요, 너무 민망해요.",
    "tags": [],
    "twist": false,
@@ -246,9 +227,9 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Thôi miễn cho cháu lần này nhé, lên xe đi.",
-   "rd": "토이 미엔 쪼 짜우 런 나이 녜, 렌 쎄 디.",
-   "ko": "이번엔 그냥 타, 올라가.",
+   "tl": "Thôi miễn cho cháu lần này nhé, vào đi.",
+   "rd": "토이 미엔 쪼 짜우 런 나이 녜, 바오 디.",
+   "ko": "이번엔 그냥 타, 안으로 들어가.",
    "tags": [
     "expr:miễn"
    ],

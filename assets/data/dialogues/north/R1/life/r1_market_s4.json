@@ -25,7 +25,6 @@
   "cô ơi",
   "quả",
   "thử",
-  "ngay",
   "mang"
  ],
  "turns": [
@@ -68,12 +67,11 @@
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Đây là sầu riêng. Cháu thử một miếng ngay đi!",
-   "rd": "더이 라 써우 지엥. 짜우 트 못 미엥 응아이 디!",
-   "ko": "두리안이에요. 바로 한 조각 먹어 봐!",
+   "tl": "Đây là sầu riêng. Cháu ăn thử đi!",
+   "rd": "더이 라 써우 지엥. 짜우 안 트 디!",
+   "ko": "두리안이에요. 한 조각 먹어 봐!",
    "tags": [
-    "expr:thử",
-    "expr:ngay"
+    "expr:thử"
    ],
    "twist": false,
    "lemmas": [
@@ -88,14 +86,14 @@
      "써우 지엥"
     ],
     [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
      "thử",
      "thử",
      "트"
-    ],
-    [
-     "miếng",
-     "miếng",
-     "미엥"
     ]
    ],
    "emotion": "cheerful"
@@ -125,7 +123,7 @@
    "speaker": "B",
    "tl": "Được, cô gói cho cháu nhé. Ăn ở khách sạn được không?",
    "rd": "득, 꼬 고이 쪼 짜우 녜. 안 어 칵 산 득 콩?",
-   "ko": "알겠어요, 싸 줄게요. 호텔에서 먹어도 돼요?",
+   "ko": "알겠어요, 싸 줄게요. 호텔에서 먹을 수 있어요?",
    "tags": [],
    "twist": false,
    "lemmas": [
@@ -219,9 +217,9 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Thật ạ? {name} không biết. Làm sao bây giờ?",
-   "rd": "텃 아? {name} 콩 비엣. 람 싸오 버이 저?",
-   "ko": "정말요? {name}은 몰랐어요. 이제 어떡하죠?",
+   "tl": "Thật ạ? Cháu không biết. Làm sao bây giờ?",
+   "rd": "텃 아? 짜우 콩 비엣. 람 싸오 버이 저?",
+   "ko": "정말요? 몰랐어요. 이제 어떡하죠?",
    "tags": [],
    "twist": false,
    "lemmas": [
@@ -246,14 +244,17 @@
      "버이 저"
     ]
    ],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "tl_f": "Thật ạ? {name} không biết. Làm sao bây giờ?",
+   "rd_f": "텃 아? {name} 콩 비엣. 람 싸오 버이 저?",
+   "ko_f": "정말요? {name}은 몰랐어요. 이제 어떡하죠?"
   },
   {
    "num": 8,
    "speaker": "B",
    "tl": "Thôi, cháu ăn hết ở đây rồi mang vỏ về nhé.",
    "rd": "토이, 짜우 안 헷 어 더이 조이 망 버 베 녜.",
-   "ko": "자, 여기서 다 먹고 껍질만 가져가세요.",
+   "ko": "자, 여기서 다 먹고 껍질은 가져가세요.",
    "tags": [
     "expr:mang"
    ],

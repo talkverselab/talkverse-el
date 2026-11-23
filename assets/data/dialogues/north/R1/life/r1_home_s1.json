@@ -23,7 +23,6 @@
  "expressions": [
   "vâng",
   "rồi",
-  "thật",
   "mà",
   "thôi",
   "nhé"
@@ -147,11 +146,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Thôi, ăn thêm bát nữa đi. Ngon thật đấy!",
-   "rd": "토이, 안 템 밧 느어 디. 응온 텃 더이!",
+   "tl": "Thôi, ăn thêm bát nữa đi. Ngon lắm đấy!",
+   "rd": "토이, 안 템 밧 느어 디. 응온 람 더이!",
    "ko": "에이, 한 그릇 더 먹어. 정말 맛있어!",
    "tags": [
-    "expr:thật",
     "expr:thôi"
    ],
    "twist": false,
@@ -170,11 +168,6 @@
      "bát",
      "bát",
      "밧"
-    ],
-    [
-     "thật",
-     "thật",
-     "텃"
     ]
    ],
    "emotion": "cheerful",
@@ -183,22 +176,16 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Bà ơi, cháu thật sự no rồi.",
-   "rd": "바 어이, 짜우 텃 스 노 조이.",
+   "tl": "Bà ơi, cháu no lắm rồi ạ.",
+   "rd": "바 어이, 짜우 노 람 조이 아.",
    "ko": "할머니, 정말 배불러요.",
    "tags": [
-    "expr:rồi",
-    "expr:thật"
+    "expr:rồi"
    ],
    "twist": false,
-   "lemmas": [
-    [
-     "thật sự",
-     "thật sự",
-     "텃 스"
-    ]
-   ],
-   "emotion": "flustered"
+   "lemmas": [],
+   "emotion": "flustered",
+   "emoji": "😅"
   },
   {
    "num": 7,
@@ -239,9 +226,9 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Ôi, {name} ăn không hết mất. Bà thương cháu quá!",
-   "rd": "오이, {name} 안 콩 헷 멋. 바 트엉 짜우 꽈!",
-   "ko": "어머, {name}은 다 못 먹겠어요. 할머니가 너무 잘해주셔요!",
+   "tl": "Ôi, cháu ăn không hết mất ạ. Bà chiều cháu quá!",
+   "rd": "오이, 짜우 안 콩 헷 멋 아. 바 찌에우 짜우 꽈!",
+   "ko": "아, 다 못 먹겠어요. 할머니가 너무 잘해주셔요!",
    "note": "mất = ~해 버리겠다",
    "tags": [],
    "twist": false,
@@ -252,17 +239,23 @@
      "오이"
     ],
     [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
      "mất",
      "mất",
      "멋"
     ],
     [
-     "thương",
-     "thương",
-     "트엉"
+     "chiều",
+     "chiều",
+     "찌에우"
     ]
    ],
-   "emotion": "worried"
+   "emotion": "worried",
+   "ko_f": "어머, 다 못 먹겠어요. 할머니가 너무 잘해주셔요!"
   }
  ],
  "twist_type": "chaos",

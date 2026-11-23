@@ -23,10 +23,8 @@
  "flags": [],
  "expressions": [
   "cô ơi",
-  "có ngay",
   "nhé",
-  "không",
-  "này"
+  "không"
  ],
  "turns": [
   {
@@ -54,9 +52,9 @@
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Được rồi. Cháu muốn thêm ớt không?",
-   "rd": "득 조이. 짜우 무온 템 엇 콩?",
-   "ko": "알겠어요. 고추 더 넣을까요?",
+   "tl": "Vâng. Cháu muốn thêm ớt không?",
+   "rd": "벙. 짜우 무온 템 엇 콩?",
+   "ko": "네. 고추 더 넣을까요?",
    "tags": [
     "expr:không"
    ],
@@ -83,15 +81,23 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Có ngay ạ! Cháu ăn cay giỏi lắm.",
-   "rd": "꼬 응아이 아! 짜우 안 까이 조이 람.",
-   "ko": "바로 넣어 주세요! 저 매운 거 잘 먹어요.",
+   "tl": "Thêm ớt đi cô ạ! Cháu ăn cay giỏi lắm.",
+   "rd": "템 엇 디 꼬 아! 짜우 안 까이 조이 람.",
+   "ko": "고추 넣어 주세요! 저 매운 거 잘 먹어요.",
    "note": "giỏi = 잘하다",
-   "tags": [
-    "expr:có ngay"
-   ],
+   "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "Thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "ớt",
+     "ớt",
+     "엇"
+    ],
     [
      "ăn cay",
      "ăn cay",
@@ -108,9 +114,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Ớt Việt Nam cay lắm đấy. Cháu chắc không?",
-   "rd": "엇 비엣 남 까이 람 더이. 짜우 짝 콩?",
-   "ko": "베트남 고추 엄청 매워요. 확실해요?",
+   "tl": "Ớt Việt Nam cay lắm đấy. Cháu chịu được không?",
+   "rd": "엇 비엣 남 까이 람 더이. 짜우 찌우 득 콩?",
+   "ko": "베트남 고추 엄청 매워요. 견딜 수 있어요?",
    "tags": [
     "expr:không"
    ],
@@ -127,9 +133,9 @@
      "비엣 남"
     ],
     [
-     "chắc",
-     "chắc",
-     "짝"
+     "chịu",
+     "chịu",
+     "찌우"
     ]
    ],
    "emotion": "amused"
@@ -137,12 +143,11 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Không sao đâu cô. Cho nhiều vào này.",
-   "rd": "콩 싸오 더우 꼬. 쪼 니에우 바오 나이.",
-   "ko": "괜찮아요, 아주머니. 많이 넣어 주세요.",
+   "tl": "Không sao đâu cô. Cho nhiều ớt vào ạ.",
+   "rd": "콩 싸오 더우 꼬. 쪼 니에우 엇 바오 아.",
+   "ko": "괜찮아요, 아주머니. 고추 많이 넣어 주세요.",
    "tags": [
-    "expr:không",
-    "expr:này"
+    "expr:không"
    ],
    "twist": false,
    "lemmas": [
@@ -155,6 +160,11 @@
      "nhiều",
      "nhiều",
      "니에우"
+    ],
+    [
+     "ớt",
+     "ớt",
+     "엇"
     ]
    ],
    "emotion": "neutral",
@@ -196,9 +206,9 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Cay quá cô ơi! {name} không ngờ thế.",
-   "rd": "까이 꽈 꼬 어이! {name} 콩 응어 테.",
-   "ko": "너무 매워요, 아주머니! {name}은 이럴 줄 몰랐어요.",
+   "tl": "Cay quá cô ơi! Cháu không ngờ thế.",
+   "rd": "까이 꽈 꼬 어이! 짜우 콩 응어 테.",
+   "ko": "너무 매워요, 아주머니! 이럴 줄 몰랐어요.",
    "tags": [
     "expr:cô ơi",
     "expr:không"

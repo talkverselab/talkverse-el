@@ -24,19 +24,17 @@
  "expressions": [
   "hay",
   "nhé",
-  "à",
-  "luôn"
+  "à"
  ],
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Anh muốn ăn phở gì ạ? Phở bò hay phở gà nhé?",
-   "rd": "안 무온 안 퍼 지 아? 퍼 보 하이 퍼 가 녜?",
+   "tl": "Anh muốn ăn phở gì ạ? Phở bò hay phở gà?",
+   "rd": "안 무온 안 퍼 지 아? 퍼 보 하이 퍼 가?",
    "ko": "어떤 퍼 드시겠어요? 소고기 퍼나 닭고기 퍼요?",
    "tags": [
     "expr:hay",
-    "expr:nhé",
     "expr:à"
    ],
    "twist": false,
@@ -73,25 +71,24 @@
     ]
    ],
    "emotion": "cheerful",
-   "tl_f": "Chị muốn ăn phở gì ạ? Phở bò hay phở gà nhé?",
-   "rd_f": "찌 무온 안 퍼 지 아? 퍼 보 하이 퍼 가 녜?",
-   "emoji": "😄"
+   "tl_f": "Chị muốn ăn phở gì ạ? Phở bò hay phở gà?",
+   "rd_f": "찌 무온 안 퍼 지 아? 퍼 보 하이 퍼 가?"
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Cho anh một tô phở bò nhé.",
-   "rd": "쪼 안 못 또 퍼 보 녜.",
-   "ko": "소고기 퍼 하나 주세요.",
+   "tl": "Cho anh một bát phở bò nhé.",
+   "rd": "쪼 안 못 밧 퍼 보 녜.",
+   "ko": "소고기 퍼 한 그릇 주세요.",
    "tags": [
     "expr:nhé"
    ],
    "twist": false,
    "lemmas": [
     [
-     "tô",
-     "tô",
-     "또"
+     "bát",
+     "bát",
+     "밧"
     ],
     [
      "phở",
@@ -105,8 +102,8 @@
     ]
    ],
    "emotion": "polite",
-   "tl_f": "Cho chị một tô phở bò nhé.",
-   "rd_f": "쪼 찌 못 또 퍼 보 녜.",
+   "tl_f": "Cho chị một bát phở bò nhé.",
+   "rd_f": "쪼 찌 못 밧 퍼 보 녜.",
    "emoji": "🙏"
   },
   {
@@ -164,8 +161,8 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Cảm ơn em. Rau này trông ngon quá à.",
-   "rd": "깜 언 엠. 자우 나이 쫑 응온 꽈 아.",
+   "tl": "Cảm ơn em. Rau này trông ngon quá.",
+   "rd": "깜 언 엠. 자우 나이 쫑 응온 꽈.",
    "ko": "고마워요. 이 채소 정말 맛있어 보이네요.",
    "tags": [
     "expr:à"
@@ -183,25 +180,19 @@
      "쫑"
     ]
    ],
-   "emotion": "excited",
-   "emoji": "😆"
+   "emotion": "excited"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Anh bỏ từ từ thôi ạ. Đừng bỏ nhiều quá nhé.",
-   "rd": "안 보 뜨 뜨 토이 아. 등 보 니에우 꽈 녜.",
+   "tl": "Anh cho từ từ thôi ạ. Đừng cho nhiều quá nhé.",
+   "rd": "안 쪼 뜨 뜨 토이 아. 등 쪼 니에우 꽈 녜.",
    "ko": "조금씩 넣으세요. 너무 많이 넣지 마시고요.",
    "tags": [
     "expr:nhé"
    ],
    "twist": false,
    "lemmas": [
-    [
-     "bỏ",
-     "bỏ",
-     "보"
-    ],
     [
      "từ từ",
      "từ từ",
@@ -213,46 +204,35 @@
      "등"
     ],
     [
-     "bỏ",
-     "bỏ",
-     "보"
-    ],
-    [
      "nhiều",
      "nhiều",
      "니에우"
     ]
    ],
    "emotion": "polite",
-   "tl_f": "Chị bỏ từ từ thôi ạ. Đừng bỏ nhiều quá nhé.",
-   "rd_f": "찌 보 뜨 뜨 토이 아. 등 보 니에우 꽈 녜.",
+   "tl_f": "Chị cho từ từ thôi ạ. Đừng cho nhiều quá nhé.",
+   "rd_f": "찌 쪼 뜨 뜨 토이 아. 등 쪼 니에우 꽈 녜.",
    "emoji": "🙏"
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Ừ, mình bỏ hết vào luôn được không?",
-   "rd": "으, 민 보 헷 바오 루온 득 콩?",
-   "ko": "응, 전부 다 넣어도 돼요?",
+   "tl": "Cho hết vào được không ạ?",
+   "rd": "쪼 헷 바오 득 콩 아?",
+   "ko": "전부 다 넣어도 돼요?",
    "tags": [
-    "expr:à",
-    "expr:luôn"
+    "expr:à"
    ],
    "twist": false,
-   "lemmas": [
-    [
-     "bỏ",
-     "bỏ",
-     "보"
-    ]
-   ],
-   "emotion": "cheerful"
+   "lemmas": [],
+   "emotion": "cheerful",
+   "emoji": "😄"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Ôi, anh bỏ cả rổ rau vào tô à? Nhiều quá!",
-   "rd": "오이, 안 보 까 조 자우 바오 또 아? 니에우 꽈!",
+   "tl": "Ôi, anh cho cả rổ rau vào bát à? Nhiều quá!",
+   "rd": "오이, 안 쪼 까 조 자우 바오 밧 아? 니에우 꽈!",
    "ko": "어머, 채소 바구니째 다 넣으셨어요? 너무 많아요!",
    "tags": [
     "expr:à"
@@ -265,11 +245,6 @@
      "오이"
     ],
     [
-     "bỏ",
-     "bỏ",
-     "보"
-    ],
-    [
      "cả",
      "cả",
      "까"
@@ -280,9 +255,9 @@
      "조"
     ],
     [
-     "tô",
-     "tô",
-     "또"
+     "bát",
+     "bát",
+     "밧"
     ],
     [
      "Nhiều",
@@ -291,15 +266,15 @@
     ]
    ],
    "emotion": "surprised",
-   "tl_f": "Ôi, chị bỏ cả rổ rau vào tô à? Nhiều quá!",
-   "rd_f": "오이, 찌 보 까 조 자우 바오 또 아? 니에우 꽈!"
+   "tl_f": "Ôi, chị cho cả rổ rau vào bát à? Nhiều quá!",
+   "rd_f": "오이, 찌 쪼 까 조 자우 바오 밧 아? 니에우 꽈!"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "{name} tưởng bỏ hết được. Xin lỗi em nhé.",
-   "rd": "{name} 뜨엉 보 헷 득. 씬 로이 엠 녜.",
-   "ko": "{name}은 다 넣어도 되는 줄 알았어요. 죄송해요.",
+   "tl": "Anh tưởng cho hết được. Xin lỗi em nhé.",
+   "rd": "안 뜨엉 쪼 헷 득. 씬 로이 엠 녜.",
+   "ko": "다 넣어도 되는 줄 알았어요. 죄송해요.",
    "tags": [
     "expr:nhé"
    ],
@@ -311,17 +286,14 @@
      "뜨엉"
     ],
     [
-     "bỏ",
-     "bỏ",
-     "보"
-    ],
-    [
      "Xin lỗi",
      "xin lỗi",
      "씬 로이"
     ]
    ],
    "emotion": "flustered",
+   "tl_f": "Chị tưởng cho hết được. Xin lỗi em nhé.",
+   "rd_f": "찌 뜨엉 쪼 헷 득. 씬 로이 엠 녜.",
    "emoji": "😅"
   }
  ],

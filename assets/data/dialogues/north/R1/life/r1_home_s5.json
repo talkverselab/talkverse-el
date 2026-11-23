@@ -135,12 +135,17 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Cháu cũng vui được gặp mọi người.",
-   "rd": "짜우 꿍 부이 득 갑 모이 응어이.",
+   "tl": "Cháu cũng mừng được gặp mọi người ạ.",
+   "rd": "짜우 꿍 믕 득 갑 모이 응어이 아.",
    "ko": "저도 여러분을 만나서 기뻐요.",
    "tags": [],
    "twist": false,
    "lemmas": [
+    [
+     "mừng",
+     "mừng",
+     "믕"
+    ],
     [
      "gặp",
      "gặp",
@@ -157,7 +162,8 @@
      "응어이"
     ]
    ],
-   "emotion": "shy"
+   "emotion": "shy",
+   "emoji": "☺️"
   },
   {
    "num": 5,
@@ -188,7 +194,7 @@
    "speaker": "A",
    "tl": "Ôi, bát cơm của cháu thành núi rồi! Nhiều quá ạ!",
    "rd": "오이, 밧 껌 꾸어 짜우 탄 누이 조이! 니에우 꽈 아!",
-   "ko": "어머, 제 밥그릇이 산이 됐어요! 너무 많아요!",
+   "ko": "우와, 제 밥그릇이 산이 됐어요! 너무 많아요!",
    "note": "nhiều quá = 너무 많아요",
    "tags": [
     "expr:nhiều quá"
@@ -227,6 +233,7 @@
     ]
    ],
    "emotion": "surprised",
+   "ko_f": "어머, 제 밥그릇이 산이 됐어요! 너무 많아요!",
    "emoji": "😮"
   },
   {
@@ -273,9 +280,9 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "{name} ăn không hết mất. Cảm ơn cả nhà nhé!",
-   "rd": "{name} 안 콩 헷 멋. 깜 언 까 냐 녜!",
-   "ko": "{name}은 다 못 먹겠어요. 온 가족 감사합니다!",
+   "tl": "Cháu ăn không hết mất ạ. Cảm ơn cả nhà ạ!",
+   "rd": "짜우 안 콩 헷 멋 아. 깜 언 까 냐 아!",
+   "ko": "다 못 먹겠어요. 온 가족 감사합니다!",
    "tags": [
     "expr:nhà"
    ],

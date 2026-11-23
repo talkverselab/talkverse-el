@@ -64,8 +64,8 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Được thôi. Mình cũng muốn xem thế.",
-   "rd": "득 토이. 민 꿍 무온 쌤 테.",
+   "tl": "Được thôi. Mình cũng muốn xem.",
+   "rd": "득 토이. 민 꿍 무온 쌤.",
    "ko": "좋아. 나도 보고 싶었어.",
    "tags": [],
    "twist": false,
@@ -76,8 +76,7 @@
      "무온"
     ]
    ],
-   "emotion": "excited",
-   "emoji": "🤩"
+   "emotion": "excited"
   },
   {
    "num": 3,
@@ -101,16 +100,14 @@
      "썬 커우"
     ]
    ],
-   "emotion": "amused",
-   "tl_f": "Kìa, anh kia gọi bạn lên sân khấu kìa!",
-   "rd_f": "끼어, 안 끼어 고이 반 렌 썬 커우 끼어!"
+   "emotion": "amused"
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Không, mình không biết nhảy. Đừng gọi mình!",
-   "rd": "콩, 민 콩 비엣 냐이. 등 고이 민!",
-   "ko": "안 돼, 나 춤 못 춰. 부르지 마!",
+   "tl": "Anh ơi, em không biết nhảy. Đừng gọi em!",
+   "rd": "안 어이, 엠 콩 비엣 냐이. 등 고이 엠!",
+   "ko": "형, 저 춤 못 춰요. 부르지 마세요!",
    "tags": [
     "expr:không"
    ],
@@ -235,16 +232,14 @@
     ]
    ],
    "note": "ôi giời = 헐(북부 감탄) · cả phố = 거리 전체",
-   "emotion": "surprised",
-   "tl_f": "Ôi giời, cả phố đang làm theo bạn luôn kìa!",
-   "rd_f": "오이 저이, 까 포 당 람 테오 반 루온 끼어!"
+   "emotion": "surprised"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "{name} chỉ làm thể dục thôi mà! Sao lại thế này!",
-   "rd": "{name} 찌 람 테 죽 토이 마! 싸오 라이 테 나이!",
-   "ko": "{name}은 그냥 체조만 했는데! 왜 이렇게 됐어!",
+   "tl": "Mình chỉ làm thể dục thôi mà! Sao lại thế này!",
+   "rd": "민 찌 람 테 죽 토이 마! 싸오 라이 테 나이!",
+   "ko": "그냥 체조만 했는데! 왜 이렇게 됐어!",
    "tags": [],
    "twist": false,
    "lemmas": [

@@ -31,8 +31,8 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Chú ơi, em muốn thuê một chiếc xe số ạ.",
-   "rd": "쭈 어이, 엠 무온 투에 못 찌엑 쎄 쏘 아.",
+   "tl": "Chú ơi, cháu muốn thuê xe số ạ.",
+   "rd": "쭈 어이, 짜우 무온 투에 쎄 쏘 아.",
    "ko": "아저씨, 기어 오토바이 하나 빌리고 싶어요.",
    "tags": [
     "expr:thuê",
@@ -49,11 +49,6 @@
      "thuê",
      "thuê",
      "투에"
-    ],
-    [
-     "chiếc",
-     "chiếc",
-     "찌엑"
     ],
     [
      "số",
@@ -94,8 +89,8 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Em chỉ đi xe đạp thôi chú ạ.",
-   "rd": "엠 찌 디 쎄 답 토이 쭈 아.",
+   "tl": "Cháu chỉ đi xe đạp thôi chú ạ.",
+   "rd": "짜우 찌 디 쎄 답 토이 쭈 아.",
    "ko": "자전거만 타 봤어요.",
    "tags": [],
    "twist": false,
@@ -143,8 +138,8 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Vâng ạ, em thử một vòng nhé.",
-   "rd": "벙 아, 엠 트 못 봉 녜.",
+   "tl": "Vâng ạ, cháu thử một vòng nhé.",
+   "rd": "벙 아, 짜우 트 못 봉 녜.",
    "ko": "네, 한 바퀴만 타 볼게요.",
    "tags": [],
    "twist": false,
@@ -207,8 +202,8 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Em xin lỗi chú, phanh không kịp ạ.",
-   "rd": "엠 씬 로이 쭈, 파인 콩 낍 아.",
+   "tl": "Cháu xin lỗi chú, phanh không kịp ạ.",
+   "rd": "짜우 씬 로이 쭈, 파인 콩 낍 아.",
    "ko": "죄송해요, 브레이크를 못 밟았어요.",
    "tags": [
     "expr:phanh"
@@ -234,7 +229,7 @@
    "speaker": "B",
    "tl": "Thôi được rồi, lần sau đèo chú đi cùng cho chắc nhé.",
    "rd": "토이 득 조이, 런 싸우 대오 쭈 디 꿍 쪼 짝 녜.",
-   "ko": "됐다, 다음엔 아저씨랑 같이 타자.",
+   "ko": "됐다, 다음엔 아저씨를 뒤에 태우고 가라.",
    "tags": [
     "expr:đèo"
    ],

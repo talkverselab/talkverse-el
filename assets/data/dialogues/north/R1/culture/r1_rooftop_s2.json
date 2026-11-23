@@ -81,15 +81,13 @@
     ]
    ],
    "emotion": "cheerful",
-   "tl_f": "Hai trăm nghìn một cái nhé em. Đẹp lắm đấy!",
-   "rd_f": "하이 짬 응인 못 까이 녜 엠. 뎁 람 더이!",
    "emoji": "😄"
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Đắt thế ạ. Bớt xuống một trăm năm mươi được không cô?",
-   "rd": "닷 테 아. 벗 쑤옹 못 짬 남 므어이 득 콩 꼬?",
+   "tl": "Đắt thế ạ. Bớt cho cháu trăm rưỡi được không cô?",
+   "rd": "닷 테 아. 벗 쪼 짜우 짬 즈어이 득 콩 꼬?",
    "ko": "이렇게 비싸요. 15만 동으로 좀 깎아 주세요, 아주머니.",
    "note": "được không = 돼요?",
    "tags": [
@@ -109,9 +107,14 @@
      "벗"
     ],
     [
-     "một trăm năm mươi",
-     "một trăm năm mươi",
-     "못 짬 남 므어이"
+     "trăm",
+     "trăm",
+     "짬"
+    ],
+    [
+     "rưỡi",
+     "rưỡi",
+     "즈어이"
     ]
    ],
    "emotion": "surprised"
@@ -119,8 +122,8 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Được, cô bớt cho. Lại thêm cái quần nữa nhé!",
-   "rd": "득, 꼬 벗 쪼. 라이 템 까이 꾸언 느어 녜!",
+   "tl": "Được, cô bớt cho. Cho thêm cái quần nữa nhé!",
+   "rd": "득, 꼬 벗 쪼. 쪼 템 까이 꾸언 느어 녜!",
    "ko": "알겠어요, 깎아 줄게요. 바지 하나 더 얹어 줄게요!",
    "tags": [
     "expr:thêm"
@@ -144,26 +147,6 @@
     ]
    ],
    "emotion": "amused",
-   "tl_f": "Được, cô bớt cho. Lại thêm cái váy nữa nhé!",
-   "rd_f": "득, 꼬 벗 쪼. 라이 템 까이 바이 느어 녜!",
-   "ko_f": "알겠어요, 깎아 줄게요. 치마 하나 더 얹어 줄게요!",
-   "lemmas_f": [
-    [
-     "bớt",
-     "bớt",
-     "벗"
-    ],
-    [
-     "thêm",
-     "thêm",
-     "템"
-    ],
-    [
-     "váy",
-     "váy",
-     "바이"
-    ]
-   ],
    "emoji": "😂"
   },
   {
@@ -228,16 +211,14 @@
      "칸"
     ]
    ],
-   "emotion": "cheerful",
-   "tl_f": "Không được đâu! Cô thêm luôn cái mũ và khăn cho em.",
-   "rd_f": "콩 득 더우! 꼬 템 루온 까이 무 바 칸 쪼 엠."
+   "emotion": "cheerful"
   },
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Ôi, nhiều quá cô ơi. {name} không cần nhiều thế.",
-   "rd": "오이, 니에우 꽈 꼬 어이. {name} 콩 껀 니에우 테.",
-   "ko": "어머, 너무 많아요, 아주머니. {name}은 이렇게 많이 필요 없어요.",
+   "tl": "Ôi, nhiều quá cô ơi. Cháu không cần nhiều thế.",
+   "rd": "오이, 니에우 꽈 꼬 어이. 짜우 콩 껀 니에우 테.",
+   "ko": "아이고, 너무 많아요, 아주머니. 이렇게 많이 필요 없어요.",
    "tags": [],
    "twist": false,
    "lemmas": [
@@ -268,8 +249,8 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Ha ha, cậu bớt giá giỏi nên cô cho thêm luôn!",
-   "rd": "하 하, 꺼우 벗 자 조이 넨 꼬 쪼 템 루온!",
+   "tl": "Ha ha, cậu mặc cả giỏi nên cô cho thêm luôn!",
+   "rd": "하 하, 꺼우 막 까 조이 넨 꼬 쪼 템 루온!",
    "ko": "하하, 흥정 잘하니까 아주머니가 더 주는 거예요!",
    "tags": [
     "expr:thêm",
@@ -278,14 +259,9 @@
    "twist": false,
    "lemmas": [
     [
-     "bớt",
-     "bớt",
-     "벗"
-    ],
-    [
-     "giá",
-     "giá",
-     "자"
+     "mặc cả",
+     "mặc cả",
+     "막 까"
     ],
     [
      "giỏi",
@@ -303,9 +279,7 @@
      "템"
     ]
    ],
-   "emotion": "amused",
-   "tl_f": "Ha ha, em bớt giá giỏi nên cô cho thêm luôn!",
-   "rd_f": "하 하, 엠 벗 자 조이 넨 꼬 쪼 템 루온!"
+   "emotion": "amused"
   }
  ],
  "b_gender": "female",

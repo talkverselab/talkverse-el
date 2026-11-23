@@ -4,20 +4,20 @@ expr được không|hộ|kiểu|xinh|nhé
 note 1 chụp ảnh hộ = 사진 찍어 주다(북부: ảnh·hộ, 남부: hình·giùm)
 note 6 xinh = 예쁘다(북부)
 [m]
-1 A polite | Em ơi, chụp ảnh hộ anh được không? | 저기, 사진 좀 찍어 줄 수 있어?
-2 B cheerful | Được chứ. Anh đứng kiểu gì nhé? | 물론이지. 어떤 포즈로 서 있어?
-3 A shy | Anh đứng bình thường thôi. Cảm ơn em. | 그냥 평범하게 서 있을게. 고마워.
-4 B amused | Để em chụp. Ồ, em xinh quá trong ảnh này! | 제가 찍을게요. 어머, 이 사진 속 제가 너무 예뻐요!
+1 A polite | Em ơi, chụp ảnh hộ anh được không ạ? | 저기, 사진 좀 찍어 줄 수 있어요?
+2 B cheerful | Được chứ. Anh đứng kiểu gì nhỉ? | 물론이지. 어떤 포즈로 서 있어요?
+3 A shy | Anh đứng bình thường thôi. Cảm ơn em. | 그냥 평범하게 서 있을게요. 고마워요.
+4 B amused | Để em chụp. Ồ, ảnh này em xinh quá! | 제가 찍을게요. 어머, 이 사진 속 제가 너무 예뻐요!
 5 A surprised | Em chụp ảnh mình à? Anh đâu rồi? | 자기 사진 찍은 거야? 나는 어디 있어?
-6 B shy | Xin lỗi, em vô tình chụp selfie. Anh cũng xinh lắm nhé. | 미안, 실수로 셀카 찍었어요. 형도 예뻐요.
-7 A flustered | {name} không ngờ thế. Em chụp lại được không? | {name}은 이럴 줄 몰랐어. 다시 찍어 줄 수 있어?
+6 B shy | Xin lỗi, em vô tình chụp selfie. Anh cũng đẹp trai lắm. | 미안, 실수로 셀카 찍었어요. 오빠도 잘생겼어요.
+7 A flustered | Anh không ngờ em chụp thế. Em chụp lại được không? | 이럴 줄 몰랐어. 다시 찍어 줄 수 있어?
 8 B gentle | Được, lần này em chụp đúng anh nhé. | 알겠어요, 이번엔 제대로 찍어 줄게요.
 [f]
-1 A polite | Anh ơi, chụp ảnh hộ em được không? | 저기, 사진 좀 찍어 줄 수 있어?
-2 B cheerful | Được chứ. Em đứng kiểu gì nhé? | 물론이지. 어떤 포즈로 서 있어?
-3 A shy | Em đứng bình thường thôi. Cảm ơn anh. | 그냥 평범하게 서 있을게. 고마워.
-4 B amused | Để anh chụp. Ồ, anh xinh quá trong ảnh này! | 제가 찍을게요. 어머, 이 사진 속 제가 너무 예뻐요!
-5 A surprised | Anh chụp ảnh mình à? Em đâu rồi? | 자기 사진 찍은 거야? 나는 어디 있어?
-6 B shy | Xin lỗi, anh vô tình chụp selfie. Em cũng xinh lắm nhé. | 미안, 실수로 셀카 찍었어요. 너도 예뻐요.
-7 A flustered | {name} không ngờ thế. Anh chụp lại được không? | {name}은 이럴 줄 몰랐어. 다시 찍어 줄 수 있어?
-8 B gentle | Được, lần này anh chụp đúng em nhé. | 알겠어요, 이번엔 제대로 찍어 줄게요.
+1 A polite | Anh ơi, chụp ảnh hộ em được không ạ? | 오빠, 사진 좀 찍어 줄 수 있어요?
+2 B cheerful | Được chứ. Em đứng kiểu gì nhỉ? | 물론이지. 어떤 포즈로 서 있어?
+3 A shy | Em đứng bình thường thôi. Cảm ơn anh. | 그냥 평범하게 서 있을게요. 고마워요.
+4 B amused | Để anh chụp. Ồ, ảnh này anh đẹp trai quá! | 제가 찍을게요. 어머, 이 사진 속 제가 너무 잘생겼어요!
+5 A surprised | Anh chụp ảnh mình à? Em đâu rồi? | 자기 사진 찍은 거예요? 저는 어디 있어요?
+6 B shy | Xin lỗi, anh vô tình chụp selfie. Em cũng xinh lắm. | 미안, 실수로 셀카 찍었어. 너도 예쁘다.
+7 A flustered | Em không ngờ anh chụp thế. Anh chụp lại được không ạ? | 이럴 줄 몰랐어요. 다시 찍어 줄 수 있어요?
+8 B gentle | Được, lần này anh chụp đúng em nhé. | 알겠어, 이번엔 제대로 찍어 줄게.

@@ -25,8 +25,7 @@
   "các bà",
   "đâu",
   "thế này",
-  "ơ kìa",
-  "ôi giời"
+  "ơ kìa"
  ],
  "turns": [
   {
@@ -34,7 +33,7 @@
    "speaker": "B",
    "tl": "Cháu ơi, tập thể dục với các bà đi!",
    "rd": "짜우 어이, 떱 테 죽 버이 깍 바 디!",
-   "ko": "손주야, 할머니들이랑 같이 체조해!",
+   "ko": "총각아, 할머니들이랑 같이 체조해!",
    "tags": [
     "expr:các bà"
    ],
@@ -47,13 +46,14 @@
     ]
    ],
    "note": "cháu ơi = 얘야(조부모뻘이 부름) · các bà = 할머니들(북부, 남부는 mấy bà)",
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "ko_f": "아가씨야, 할머니들이랑 같이 체조해!"
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Được ạ. Cháu làm theo được không?",
-   "rd": "득 아. 짜우 람 테오 득 콩?",
+   "tl": "Vâng ạ. Cháu làm theo được không?",
+   "rd": "벙 아. 짜우 람 테오 득 콩?",
    "ko": "네. 따라 해도 될까요?",
    "tags": [],
    "twist": false,
@@ -137,12 +137,11 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Ôi giời, cháu đâu phải thầy đâu!",
-   "rd": "오이 저이, 짜우 더우 파이 터이 더우!",
-   "ko": "어머, 저는 선생님이 아닌데요!",
+   "tl": "Ôi, cháu đâu phải thầy đâu!",
+   "rd": "오이, 짜우 더우 파이 터이 더우!",
+   "ko": "아, 저는 선생님이 아닌데요!",
    "tags": [
-    "expr:đâu",
-    "expr:ôi giời"
+    "expr:đâu"
    ],
    "twist": false,
    "lemmas": [
@@ -172,7 +171,37 @@
      "더우"
     ]
    ],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "tl_f": "Ôi, cháu đâu phải cô giáo đâu!",
+   "rd_f": "오이, 짜우 더우 파이 꼬 자오 더우!",
+   "ko_f": "어머, 저는 선생님이 아닌데요!",
+   "lemmas_f": [
+    [
+     "Ôi",
+     "ôi",
+     "오이"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "cô giáo",
+     "cô giáo",
+     "꼬 자오"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ]
+   ]
   },
   {
    "num": 7,
@@ -216,9 +245,9 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "{name} chỉ làm theo thôi mà. Cảm ơn các bà nhé!",
-   "rd": "{name} 찌 람 테오 토이 마. 깜 언 깍 바 녜!",
-   "ko": "{name}은 그냥 따라 한 건데요. 할머니들 감사합니다!",
+   "tl": "Cháu chỉ làm theo thôi mà. Cảm ơn các bà ạ!",
+   "rd": "짜우 찌 람 테오 토이 마. 깜 언 깍 바 아!",
+   "ko": "그냥 따라 한 건데요. 할머니들 감사합니다!",
    "tags": [
     "expr:các bà"
    ],

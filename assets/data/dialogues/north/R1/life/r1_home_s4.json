@@ -138,7 +138,7 @@
    "speaker": "B",
    "tl": "Chào mẹ cháu! Bà nấu ăn ngon lắm nhé.",
    "rd": "짜오 메 짜우! 바 너우 안 응온 람 녜.",
-   "ko": "손주 엄마 안녕! 할머니가 요리 정말 잘해.",
+   "ko": "애 엄마 안녕! 할머니가 요리 정말 잘해요.",
    "tags": [
     "expr:mẹ"
    ],
@@ -166,16 +166,18 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Hai người nói chuyện vui quá.",
-   "rd": "하이 응어이 노이 쭈옌 부이 꽈.",
-   "ko": "두 분 이야기 정말 재미있네요.",
-   "tags": [],
+   "tl": "Bà với mẹ nói chuyện vui quá.",
+   "rd": "바 버이 메 노이 쭈옌 부이 꽈.",
+   "ko": "할머니랑 엄마 이야기 정말 재미있네요.",
+   "tags": [
+    "expr:mẹ"
+   ],
    "twist": false,
    "lemmas": [
     [
-     "người",
-     "người",
-     "응어이"
+     "mẹ",
+     "mẹ",
+     "메"
     ],
     [
      "nói chuyện",
@@ -188,19 +190,18 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Bà quên tiếng Hàn rồi. Không sao, ra hiệu được luôn!",
-   "rd": "바 꾸엔 띠엥 한 조이. 콩 싸오, 자 히에우 득 루온!",
-   "ko": "할머니 한국말 잊어버리셨어. 괜찮아, 몸짓으로 하면 돼!",
+   "tl": "Bà không biết tiếng Hàn. Không sao, ra hiệu được mà!",
+   "rd": "바 콩 비엣 띠엥 한. 콩 싸오, 자 히에우 득 마!",
+   "ko": "할머니 한국말 몰라. 괜찮아, 몸짓으로 하면 돼!",
    "tags": [
-    "expr:không sao",
-    "expr:luôn"
+    "expr:không sao"
    ],
    "twist": false,
    "lemmas": [
     [
-     "quên",
-     "quên",
-     "꾸엔"
+     "biết",
+     "biết",
+     "비엣"
     ],
     [
      "tiếng",
@@ -218,7 +219,8 @@
      "자 히에우"
     ]
    ],
-   "emotion": "excited"
+   "emotion": "excited",
+   "emoji": "🤩"
   },
   {
    "num": 7,
@@ -261,10 +263,11 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Không sao đâu cháu. Hai bà già đang vui mà.",
-   "rd": "콩 싸오 더우 짜우. 하이 바 자 당 부이 마.",
-   "ko": "괜찮아. 두 할머니가 즐거워하고 있잖아.",
+   "tl": "Không sao đâu cháu. Bà với mẹ đang vui mà.",
+   "rd": "콩 싸오 더우 짜우. 바 버이 메 당 부이 마.",
+   "ko": "괜찮아. 할머니랑 엄마가 즐거워하고 있잖아.",
    "tags": [
+    "expr:mẹ",
     "expr:không sao"
    ],
    "twist": false,
@@ -275,9 +278,9 @@
      "더우"
     ],
     [
-     "bà già",
-     "bà già",
-     "바 자"
+     "mẹ",
+     "mẹ",
+     "메"
     ]
    ],
    "emotion": "gentle",

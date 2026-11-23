@@ -24,7 +24,6 @@
  "flags": [],
  "expressions": [
   "này",
-  "ngay",
   "mượn",
   "nhé"
  ],
@@ -32,9 +31,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Mưa to thế này. Em có chỗ đứng không?",
-   "rd": "므어 또 테 나이. 엠 꼬 쪼 등 콩?",
-   "ko": "비가 이렇게 많이 오네. 설 자리 있어?",
+   "tl": "Mưa to thế này. Em có chỗ trú không?",
+   "rd": "므어 또 테 나이. 엠 꼬 쪼 쭈 콩?",
+   "ko": "비가 이렇게 많이 오네. 피할 곳 있어?",
    "note": "mưa to = 큰비(북부)",
    "tags": [
     "expr:này"
@@ -47,22 +46,30 @@
      "므어"
     ],
     [
-     "chỗ đứng",
-     "chỗ đứng",
-     "쪼 등"
+     "chỗ",
+     "chỗ",
+     "쪼"
+    ],
+    [
+     "trú",
+     "trú",
+     "쭈"
     ]
    ],
    "emotion": "surprised",
-   "tl_f": "Mưa to thế này. Anh có chỗ đứng không?",
-   "rd_f": "므어 또 테 나이. 안 꼬 쪼 등 콩?"
+   "tl_f": "Mưa to thế này. Anh có chỗ trú không ạ?",
+   "rd_f": "므어 또 테 나이. 안 꼬 쪼 쭈 콩 아?",
+   "ko_f": "비가 이렇게 많이 오네. 오빠 피할 곳 있어요?",
+   "emoji_f": "😲"
   },
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Anh đứng đây đi. Em nhường chỗ cho anh nhé.",
-   "rd": "안 등 더이 디. 엠 니으엉 쪼 쪼 안 녜.",
-   "ko": "여기 서세요. 자리 양보할게요.",
+   "tl": "Anh đứng vào đây đi. Em để chỗ này cho anh nhé.",
+   "rd": "안 등 바오 더이 디. 엠 데 쪼 나이 쪼 안 녜.",
+   "ko": "여기 들어오세요. 이 자리 드릴게요.",
    "tags": [
+    "expr:này",
     "expr:nhé"
    ],
    "twist": false,
@@ -78,9 +85,9 @@
      "더이"
     ],
     [
-     "nhường",
-     "nhường",
-     "니으엉"
+     "để",
+     "để",
+     "데"
     ],
     [
      "chỗ",
@@ -89,9 +96,9 @@
     ]
    ],
    "emotion": "gentle",
-   "tl_f": "Em đứng đây đi. Anh nhường chỗ cho em nhé.",
-   "rd_f": "엠 등 더이 디. 안 니으엉 쪼 쪼 엠 녜.",
-   "ko_f": "여기 서요. 자리 양보할게요.",
+   "tl_f": "Em đứng vào đây đi. Anh để chỗ này cho em nhé.",
+   "rd_f": "엠 등 바오 더이 디. 안 데 쪼 나이 쪼 엠 녜.",
+   "ko_f": "여기 들어와. 이 자리 줄게.",
    "emoji": "🥰"
   },
   {
@@ -120,18 +127,20 @@
     ]
    ],
    "emotion": "polite",
-   "tl_f": "Không cần đâu. Anh cũng ướt mà.",
-   "rd_f": "콩 껀 더우. 안 꿍 으엇 마.",
+   "tl_f": "Không cần đâu ạ. Anh cũng ướt mà.",
+   "rd_f": "콩 껀 더우 아. 안 꿍 으엇 마.",
+   "ko_f": "괜찮아요. 오빠도 젖잖아요.",
    "emoji": "🙏"
   },
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Em mang hai cái ô này. Một cái cho anh luôn.",
-   "rd": "엠 망 하이 까이 오 나이. 못 까이 쪼 안 루온.",
-   "ko": "우산 두 개 가져왔어요. 하나 드릴게요.",
+   "tl": "Em mang hai cái ô. Cái này anh cầm nhé.",
+   "rd": "엠 망 하이 까이 오. 까이 나이 안 껌 녜.",
+   "ko": "우산 두 개 가져왔어요. 이거 받으세요.",
    "tags": [
-    "expr:này"
+    "expr:này",
+    "expr:nhé"
    ],
    "twist": false,
    "lemmas": [
@@ -139,11 +148,18 @@
      "ô",
      "ô",
      "오"
+    ],
+    [
+     "cầm",
+     "cầm",
+     "껌"
     ]
    ],
    "emotion": "cheerful",
-   "tl_f": "Anh mang hai cái ô này. Một cái cho em luôn.",
-   "rd_f": "안 망 하이 까이 오 나이. 못 까이 쪼 엠 루온."
+   "tl_f": "Anh mang hai cái ô. Cái này em cầm nhé.",
+   "rd_f": "안 망 하이 까이 오. 까이 나이 엠 껌 녜.",
+   "ko_f": "우산 두 개 가져왔어. 이거 받아.",
+   "emoji": "😊"
   },
   {
    "num": 5,
@@ -155,19 +171,18 @@
    "twist": false,
    "lemmas": [],
    "emotion": "surprised",
-   "tl_f": "Sao anh mang hai cái thế?",
-   "rd_f": "싸오 안 망 하이 까이 테?",
+   "tl_f": "Sao anh mang hai cái thế ạ?",
+   "rd_f": "싸오 안 망 하이 까이 테 아?",
+   "ko_f": "왜 우산 두 개나 가져오셨어요?",
    "emoji": "😮"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Em nghĩ hôm nay có thể gặp anh ngay.",
-   "rd": "엠 응이 홈 나이 꼬 테 갑 안 응아이.",
+   "tl": "Em nghĩ hôm nay có thể gặp anh.",
+   "rd": "엠 응이 홈 나이 꼬 테 갑 안.",
    "ko": "오늘 만날 수도 있겠다 싶어서요.",
-   "tags": [
-    "expr:ngay"
-   ],
+   "tags": [],
    "twist": false,
    "lemmas": [
     [
@@ -192,15 +207,16 @@
     ]
    ],
    "emotion": "shy",
-   "tl_f": "Anh nghĩ hôm nay có thể gặp em ngay.",
-   "rd_f": "안 응이 홈 나이 꼬 테 갑 엠 응아이."
+   "tl_f": "Anh nghĩ hôm nay có thể gặp em.",
+   "rd_f": "안 응이 홈 나이 꼬 테 갑 엠.",
+   "ko_f": "오늘 만날 수도 있겠다 싶어서."
   },
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Ôi, {name} không ngờ em chuẩn bị thế. Cảm ơn em.",
-   "rd": "오이, {name} 콩 응어 엠 쭈언 비 테. 깜 언 엠.",
-   "ko": "어머, {name}은 네가 이렇게 준비할 줄 몰랐어. 고마워.",
+   "tl": "Ôi, anh không ngờ em chuẩn bị thế. Cảm ơn em.",
+   "rd": "오이, 안 콩 응어 엠 쭈언 비 테. 깜 언 엠.",
+   "ko": "아, 네가 이렇게 준비할 줄 몰랐어. 고마워.",
    "tags": [],
    "twist": true,
    "lemmas": [
@@ -226,8 +242,9 @@
     ]
    ],
    "emotion": "flustered",
-   "tl_f": "Ôi, {name} không ngờ anh chuẩn bị thế. Cảm ơn anh.",
-   "rd_f": "오이, {name} 콩 응어 안 쭈언 비 테. 깜 언 안."
+   "tl_f": "Ôi, em không ngờ anh chuẩn bị thế. Cảm ơn anh.",
+   "rd_f": "오이, 엠 콩 응어 안 쭈언 비 테. 깜 언 안.",
+   "ko_f": "어머, 오빠가 이렇게 준비할 줄 몰랐어요. 고마워요."
   },
   {
    "num": 8,
@@ -260,6 +277,7 @@
    "emotion": "gentle",
    "tl_f": "Không sao. Lần sau em mượn ô của anh nhé.",
    "rd_f": "콩 싸오. 런 싸우 엠 므언 오 꾸어 안 녜.",
+   "ko_f": "괜찮아. 다음엔 내 우산 빌려.",
    "emoji": "😌"
   }
  ],

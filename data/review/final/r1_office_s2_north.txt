@@ -1,24 +1,23 @@
+read chiều=찌에우 cốc=꼭 kém=깸 nghịch=응익 zô=조 úi=우이
 twist 6
 read cơ=꺼 cốc=꼭 kết=껫 nhé=녜 thật=텃 thế=테 ôi=오이 đáng=당 đấy=더이 ơ=어 nhầm=념 đáy=다이
-expr cốc|cơ|chắc|kết|ngại
+expr cốc|chắc|kết|ngại
 note 1 cốc = 컵(북부, 남부는 ly) · của em à = 네 거야?
-note 2 cơ = 북부 정정 말끝(~인데요)
-note 8 đừng … nhé = ~하지 마요
 [m]
-1 B polite | Em ơi, chị nhận nhầm cốc trà sữa của em rồi. | 야, 내가 네 밀크티를 잘못 받았네.
-2 A surprised | Ơ, cốc của em cơ à? | 어, 제 컵이에요?
+1 B polite | Em ơi, chị nhận nhầm cốc trà sữa của em rồi. | 저기, 내가 네 밀크티를 잘못 받았네.
+2 A surprised | Ơ, cốc của em ạ? | 어, 제 컵이에요?
 3 B amused | Có tờ giấy nhỏ dán ở đáy cốc đấy. | 컵 바닥에 작은 메모가 붙어 있어.
-4 A neutral | Giấy gì thế chị? | 무슨 메모예요?
+4 A neutral | Giấy gì thế chị ạ? | 무슨 메모예요?
 5 B teasing | Chắc là của nhân viên viết cho em. | 점원이 너한테 쓴 거 같은데.
-6 A flustered | Em kết anh đấy”… ngại quá chị ơi! | 오빠 마음에 들어요”라니… 너무 민망해요!
-7 B cheerful | Hay thật, chị chưa thấy ai được thế bao giờ. | 대박이네, 이런 일 처음 봐.
-8 A shy | Chị đừng kể ai nhé, em ngại lắm. | 아무한테도 말하지 마세요, 진짜 부끄러워요.
+6 A flustered | Người ta ghi là “Em kết anh đấy”… ngại quá chị ơi! | 오빠 마음에 들어요”라니… 너무 민망해요!
+7 B cheerful | Hay thật, lần đầu chị thấy thế. | 대박이네, 이런 일 처음 봐.
+8 A shy | Chị đừng kể ai ạ, em ngại lắm. | 아무한테도 말하지 마세요, 진짜 부끄러워요.
 [f]
-1 B polite | Em ơi, chị nhận nhầm cốc trà sữa của em rồi. | 야, 내가 네 밀크티를 잘못 받았네.
-2 A surprised | Ơ, cốc của em cơ à? | 어, 제 컵이에요?
+1 B polite | Em ơi, chị nhận nhầm cốc trà sữa của em rồi. | 저기, 내가 네 밀크티를 잘못 받았네.
+2 A surprised | Ơ, cốc của em ạ? | 어, 제 컵이에요?
 3 B amused | Có tờ giấy nhỏ dán ở đáy cốc đấy. | 컵 바닥에 작은 메모가 붙어 있어.
-4 A neutral | Giấy gì thế chị? | 무슨 메모예요?
+4 A neutral | Giấy gì thế chị ạ? | 무슨 메모예요?
 5 B teasing | Chắc là của nhân viên viết cho em. | 점원이 너한테 쓴 거 같은데.
-6 A flustered | Anh kết em đấy”… ngại quá chị ơi! | 마음에 들어요”라니… 너무 민망해요!
-7 B cheerful | Hay thật, chị chưa thấy ai được thế bao giờ. | 대박이네, 이런 일 처음 봐.
-8 A shy | Chị đừng kể ai nhé, em ngại lắm. | 아무한테도 말하지 마세요, 진짜 부끄러워요.
+6 A flustered | Người ta ghi là “Anh kết em đấy”… ngại quá chị ơi! | 오빠가 마음에 들어요”라니… 너무 민망해요!
+7 B cheerful | Hay thật, lần đầu chị thấy thế. | 대박이네, 이런 일 처음 봐.
+8 A shy | Chị đừng kể ai ạ, em ngại lắm. | 아무한테도 말하지 마세요, 진짜 부끄러워요.

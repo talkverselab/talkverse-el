@@ -123,26 +123,24 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Dạ... vâng ạ.",
-   "rd": "자... 벙 아.",
-   "ko": "다... 네.",
+   "tl": "Vâng... được.",
+   "rd": "벙... 득.",
+   "ko": "네... 괜찮아요.",
    "tags": [
     "expr:vâng"
    ],
    "twist": false,
    "lemmas": [],
-   "emotion": "neutral",
-   "emoji": "🙂"
+   "emotion": "neutral"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Thế gậy selfie cũng tiện suốt chuyến đi cơ á.",
-   "rd": "테 거이 셀피 꿍 띠엔 쑤옷 쭈이엔 디 꺼 아.",
-   "ko": "그럼 셀카봉도 여행 내내 편할 텐데요.",
+   "tl": "Thế gậy selfie cũng tiện suốt chuyến đi đấy.",
+   "rd": "테 거이 셀피 꿍 띠엔 쑤옷 쭈이엔 디 더이.",
+   "ko": "그럼 셀카봉도 여행 내내 편할 거예요.",
    "tags": [
-    "expr:suốt",
-    "expr:cơ á"
+    "expr:suốt"
    ],
    "twist": false,
    "lemmas": [
@@ -165,11 +163,6 @@
      "chuyến",
      "chuyến",
      "쭈이엔"
-    ],
-    [
-     "cơ á",
-     "cơ á",
-     "꺼 아"
     ]
    ],
    "emotion": "amused",
@@ -178,21 +171,20 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Dạ... dạ được ạ.",
-   "rd": "자... 자 득 아.",
-   "ko": "다... 다 괜찮아요.",
+   "tl": "Ừ... được.",
+   "rd": "으... 득.",
+   "ko": "응... 괜찮아요.",
    "tags": [],
    "twist": false,
    "lemmas": [],
-   "emotion": "flustered",
-   "emoji": "😅"
+   "emotion": "flustered"
   },
   {
    "num": 7,
    "speaker": "B",
    "tl": "Ôi, anh mua cả sạc với gậy luôn! Nhiều thế cơ á.",
    "rd": "오이, 안 무어 까 싹 버이 거이 루온! 니에우 테 꺼 아.",
-   "ko": "어머, 충전기랑 셀카봉까지 다 사셨어요? 너무 많아요.",
+   "ko": "어머, 충전기랑 셀카봉까지 다 사셨어요? 그렇게나 많이요?!",
    "tags": [
     "expr:cơ á"
    ],
@@ -237,9 +229,9 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "{name} chỉ muốn sim thôi mà. Sao lại thành thế này!",
-   "rd": "{name} 찌 무온 씸 토이 마. 싸오 라이 탄 테 나이!",
-   "ko": "{name}은 유심만 사고 싶었는데. 왜 이렇게 됐어요!",
+   "tl": "Mình chỉ muốn sim thôi mà. Sao lại thành thế này!",
+   "rd": "민 찌 무온 씸 토이 마. 싸오 라이 탄 테 나이!",
+   "ko": "유심만 사고 싶었는데. 왜 이렇게 됐어요!",
    "tags": [],
    "twist": false,
    "lemmas": [

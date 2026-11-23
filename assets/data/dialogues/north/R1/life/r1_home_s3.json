@@ -60,8 +60,8 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Vâng ạ. Cho anh phòng thường thôi.",
-   "rd": "벙 아. 쪼 안 퐁 트엉 토이.",
+   "tl": "Vâng. Cho anh phòng thường thôi.",
+   "rd": "벙. 쪼 안 퐁 트엉 토이.",
    "ko": "네. 일반 방으로 주세요.",
    "tags": [
     "expr:vâng"
@@ -80,22 +80,22 @@
     ]
    ],
    "emotion": "polite",
-   "tl_f": "Vâng ạ. Cho chị phòng thường thôi.",
-   "rd_f": "벙 아. 쪼 찌 퐁 트엉 토이."
+   "tl_f": "Vâng. Cho chị phòng thường thôi.",
+   "rd_f": "벙. 쪼 찌 퐁 트엉 토이."
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Em đưa anh phòng đặc biệt nhé.",
-   "rd": "엠 드어 안 퐁 닥 비엣 녜.",
-   "ko": "특별 방으로 안내해 드릴게요.",
+   "tl": "Em xếp cho anh phòng đặc biệt nhé.",
+   "rd": "엠 쎕 쪼 안 퐁 닥 비엣 녜.",
+   "ko": "특별 방으로 배정해 드릴게요.",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "đưa",
-     "đưa",
-     "드어"
+     "xếp",
+     "xếp",
+     "쎕"
     ],
     [
      "phòng",
@@ -109,15 +109,15 @@
     ]
    ],
    "emotion": "polite",
-   "tl_f": "Em đưa chị phòng đặc biệt nhé.",
-   "rd_f": "엠 드어 찌 퐁 닥 비엣 녜.",
+   "tl_f": "Em xếp cho chị phòng đặc biệt nhé.",
+   "rd_f": "엠 쎕 쪼 찌 퐁 닥 비엣 녜.",
    "emoji": "😊"
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Phòng đặc biệt là phòng gì ạ?",
-   "rd": "퐁 닥 비엣 라 퐁 지 아?",
+   "tl": "Phòng đặc biệt là phòng gì?",
+   "rd": "퐁 닥 비엣 라 퐁 지?",
    "ko": "특별 방이 어떤 방이에요?",
    "tags": [],
    "twist": false,
@@ -144,8 +144,8 @@
     ]
    ],
    "emotion": "surprised",
-   "tl_f": "Phòng đặc biệt là phòng gì ạ? Ai đặt thế?",
-   "rd_f": "퐁 닥 비엣 라 퐁 지 아? 아이 닷 테?",
+   "tl_f": "Phòng đặc biệt là phòng gì? Ai đặt thế?",
+   "rd_f": "퐁 닥 비엣 라 퐁 지? 아이 닷 테?",
    "ko_f": "특별 방이 어떤 방이에요? 누가 예약한 거예요?",
    "lemmas_f": [
     [
@@ -174,14 +174,14 @@
      "닷"
     ]
    ],
-   "emoji": "😮"
+   "emoji_f": "😮"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Phòng trang trí hoa hồng đầy đủ ạ.",
-   "rd": "퐁 짱 찌 화 홍 더이 두 아.",
-   "ko": "장미꽃으로 가득 장식된 방이에요.",
+   "tl": "Phòng đầy hoa hồng ạ.",
+   "rd": "퐁 더이 화 홍 아.",
+   "ko": "장미꽃으로 가득 찬 방이에요.",
    "tags": [],
    "twist": false,
    "lemmas": [
@@ -191,19 +191,14 @@
      "퐁"
     ],
     [
-     "trang trí",
-     "trang trí",
-     "짱 찌"
+     "đầy",
+     "đầy",
+     "더이"
     ],
     [
      "hoa hồng",
      "hoa hồng",
      "화 홍"
-    ],
-    [
-     "đầy đủ",
-     "đầy đủ",
-     "더이 두"
     ]
    ],
    "emotion": "cheerful",
@@ -227,7 +222,6 @@
    "emotion": "neutral",
    "tl_f": "Sao lại hoa hồng thế? Chị đi một mình mà.",
    "rd_f": "싸오 라이 화 홍 테? 찌 디 못 민 마.",
-   "ko_f": "왜 장미를 가져왔어? 혼자 다니는데.",
    "emoji": "🙂"
   },
   {
@@ -274,9 +268,9 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "{name} không cần phòng đó đâu. Đổi phòng khác được không?",
-   "rd": "{name} 콩 껀 퐁 도 더우. 도이 퐁 칵 득 콩?",
-   "ko": "{name}은 그 방 필요 없어요. 다른 방으로 바꿔 주세요.",
+   "tl": "Anh không cần phòng đó đâu. Đổi phòng khác được không?",
+   "rd": "안 콩 껀 퐁 도 더우. 도이 퐁 칵 득 콩?",
+   "ko": "그 방 필요 없어요. 다른 방으로 바꿔 주세요.",
    "tags": [
     "expr:đâu"
    ],
@@ -313,7 +307,9 @@
      "칵"
     ]
    ],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "tl_f": "Chị không cần phòng đó đâu. Đổi phòng khác được không?",
+   "rd_f": "찌 콩 껀 퐁 도 더우. 도이 퐁 칵 득 콩?"
   }
  ],
  "b_gender": "male",

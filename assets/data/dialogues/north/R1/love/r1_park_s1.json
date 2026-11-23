@@ -32,9 +32,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Em ơi, chụp ảnh hộ anh được không?",
-   "rd": "엠 어이, 쭙 아인 호 안 득 콩?",
-   "ko": "저기, 사진 좀 찍어 줄 수 있어?",
+   "tl": "Em ơi, chụp ảnh hộ anh được không ạ?",
+   "rd": "엠 어이, 쭙 아인 호 안 득 콩 아?",
+   "ko": "저기, 사진 좀 찍어 줄 수 있어요?",
    "tags": [
     "expr:được không",
     "expr:hộ"
@@ -59,18 +59,19 @@
    ],
    "note": "chụp ảnh hộ = 사진 찍어 주다(북부: ảnh·hộ, 남부: hình·giùm)",
    "emotion": "polite",
-   "tl_f": "Anh ơi, chụp ảnh hộ em được không?",
-   "rd_f": "안 어이, 쭙 아인 호 엠 득 콩?"
+   "tl_f": "Anh ơi, chụp ảnh hộ em được không ạ?",
+   "rd_f": "안 어이, 쭙 아인 호 엠 득 콩 아?",
+   "ko_f": "오빠, 사진 좀 찍어 줄 수 있어요?",
+   "emoji": "😊"
   },
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Được chứ. Anh đứng kiểu gì nhé?",
-   "rd": "득 쯔. 안 등 끼에우 지 녜?",
-   "ko": "물론이지. 어떤 포즈로 서 있어?",
+   "tl": "Được chứ. Anh đứng kiểu gì nhỉ?",
+   "rd": "득 쯔. 안 등 끼에우 지 니?",
+   "ko": "물론이지. 어떤 포즈로 서 있어요?",
    "tags": [
-    "expr:kiểu",
-    "expr:nhé"
+    "expr:kiểu"
    ],
    "twist": false,
    "lemmas": [
@@ -91,8 +92,9 @@
     ]
    ],
    "emotion": "cheerful",
-   "tl_f": "Được chứ. Em đứng kiểu gì nhé?",
-   "rd_f": "득 쯔. 엠 등 끼에우 지 녜?",
+   "tl_f": "Được chứ. Em đứng kiểu gì nhỉ?",
+   "rd_f": "득 쯔. 엠 등 끼에우 지 니?",
+   "ko_f": "물론이지. 어떤 포즈로 서 있어?",
    "emoji": "😊"
   },
   {
@@ -100,7 +102,7 @@
    "speaker": "A",
    "tl": "Anh đứng bình thường thôi. Cảm ơn em.",
    "rd": "안 등 빈 트엉 토이. 깜 언 엠.",
-   "ko": "그냥 평범하게 서 있을게. 고마워.",
+   "ko": "그냥 평범하게 서 있을게요. 고마워요.",
    "tags": [],
    "twist": false,
    "lemmas": [
@@ -127,8 +129,8 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Để em chụp. Ồ, em xinh quá trong ảnh này!",
-   "rd": "데 엠 쭙. 오, 엠 씬 꽈 쫑 아인 나이!",
+   "tl": "Để em chụp. Ồ, ảnh này em xinh quá!",
+   "rd": "데 엠 쭙. 오, 아인 나이 엠 씬 꽈!",
    "ko": "제가 찍을게요. 어머, 이 사진 속 제가 너무 예뻐요!",
    "tags": [
     "expr:xinh"
@@ -157,9 +159,36 @@
     ]
    ],
    "emotion": "amused",
-   "tl_f": "Để anh chụp. Ồ, anh xinh quá trong ảnh này!",
-   "rd_f": "데 안 쭙. 오, 안 씬 꽈 쫑 아인 나이!",
-   "emoji": "😂"
+   "tl_f": "Để anh chụp. Ồ, ảnh này anh đẹp trai quá!",
+   "rd_f": "데 안 쭙. 오, 아인 나이 안 뎁 짜이 꽈!",
+   "ko_f": "제가 찍을게요. 어머, 이 사진 속 제가 너무 잘생겼어요!",
+   "lemmas_f": [
+    [
+     "Để",
+     "để",
+     "데"
+    ],
+    [
+     "chụp",
+     "chụp",
+     "쭙"
+    ],
+    [
+     "Ồ",
+     "ồ",
+     "오"
+    ],
+    [
+     "ảnh",
+     "ảnh",
+     "아인"
+    ],
+    [
+     "đẹp trai",
+     "đẹp trai",
+     "뎁 짜이"
+    ]
+   ]
   },
   {
    "num": 5,
@@ -190,18 +219,16 @@
    ],
    "emotion": "surprised",
    "tl_f": "Anh chụp ảnh mình à? Em đâu rồi?",
-   "rd_f": "안 쭙 아인 민 아? 엠 더우 조이?"
+   "rd_f": "안 쭙 아인 민 아? 엠 더우 조이?",
+   "ko_f": "자기 사진 찍은 거예요? 저는 어디 있어요?"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Xin lỗi, em vô tình chụp selfie. Anh cũng xinh lắm nhé.",
-   "rd": "씬 로이, 엠 보 띤 쭙 셀피. 안 꿍 씬 람 녜.",
-   "ko": "미안, 실수로 셀카 찍었어요. 형도 예뻐요.",
-   "tags": [
-    "expr:xinh",
-    "expr:nhé"
-   ],
+   "tl": "Xin lỗi, em vô tình chụp selfie. Anh cũng đẹp trai lắm.",
+   "rd": "씬 로이, 엠 보 띤 쭙 셀피. 안 꿍 뎁 짜이 람.",
+   "ko": "미안, 실수로 셀카 찍었어요. 오빠도 잘생겼어요.",
+   "tags": [],
    "twist": false,
    "lemmas": [
     [
@@ -218,21 +245,42 @@
      "chụp",
      "chụp",
      "쭙"
+    ],
+    [
+     "đẹp trai",
+     "đẹp trai",
+     "뎁 짜이"
     ]
    ],
    "note": "xinh = 예쁘다(북부)",
    "emotion": "shy",
-   "tl_f": "Xin lỗi, anh vô tình chụp selfie. Em cũng xinh lắm nhé.",
-   "rd_f": "씬 로이, 안 보 띤 쭙 셀피. 엠 꿍 씬 람 녜.",
-   "ko_f": "미안, 실수로 셀카 찍었어요. 너도 예뻐요.",
-   "emoji": "😳"
+   "tl_f": "Xin lỗi, anh vô tình chụp selfie. Em cũng xinh lắm.",
+   "rd_f": "씬 로이, 안 보 띤 쭙 셀피. 엠 꿍 씬 람.",
+   "ko_f": "미안, 실수로 셀카 찍었어. 너도 예쁘다.",
+   "lemmas_f": [
+    [
+     "Xin lỗi",
+     "xin lỗi",
+     "씬 로이"
+    ],
+    [
+     "vô tình",
+     "vô tình",
+     "보 띤"
+    ],
+    [
+     "chụp",
+     "chụp",
+     "쭙"
+    ]
+   ]
   },
   {
    "num": 7,
    "speaker": "A",
-   "tl": "{name} không ngờ thế. Em chụp lại được không?",
-   "rd": "{name} 콩 응어 테. 엠 쭙 라이 득 콩?",
-   "ko": "{name}은 이럴 줄 몰랐어. 다시 찍어 줄 수 있어?",
+   "tl": "Anh không ngờ em chụp thế. Em chụp lại được không?",
+   "rd": "안 콩 응어 엠 쭙 테. 엠 쭙 라이 득 콩?",
+   "ko": "이럴 줄 몰랐어. 다시 찍어 줄 수 있어?",
    "tags": [
     "expr:được không"
    ],
@@ -247,11 +295,18 @@
      "chụp",
      "chụp",
      "쭙"
+    ],
+    [
+     "chụp",
+     "chụp",
+     "쭙"
     ]
    ],
    "emotion": "flustered",
-   "tl_f": "{name} không ngờ thế. Anh chụp lại được không?",
-   "rd_f": "{name} 콩 응어 테. 안 쭙 라이 득 콩?"
+   "tl_f": "Em không ngờ anh chụp thế. Anh chụp lại được không ạ?",
+   "rd_f": "엠 콩 응어 안 쭙 테. 안 쭙 라이 득 콩 아?",
+   "ko_f": "이럴 줄 몰랐어요. 다시 찍어 줄 수 있어요?",
+   "emoji_f": "😅"
   },
   {
    "num": 8,
@@ -283,6 +338,7 @@
    "emotion": "gentle",
    "tl_f": "Được, lần này anh chụp đúng em nhé.",
    "rd_f": "득, 런 나이 안 쭙 둥 엠 녜.",
+   "ko_f": "알겠어, 이번엔 제대로 찍어 줄게.",
    "emoji": "🥰"
   }
  ],
