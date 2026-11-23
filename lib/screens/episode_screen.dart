@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import '../account/entitlement.dart';
+import '../account/locks.dart';
 import '../core/app_prefs.dart';
 import '../core/theme.dart';
 import '../data/models/dialogue.dart';
@@ -55,6 +57,29 @@ class _EpisodeScreenState extends State<EpisodeScreen> {
             ]),
           ),
           const Divider(height: 1, color: AppTheme.line),
+          // 이용권 잠금(PAYWALL_SPEC §2) — 잠긴 편은 리더 대신 안내와 결제 단추
+          if (Locks.repo(widget.repository))
+            Expanded(
+              child: Center(
+                child: Padding(
+                  padding: const EdgeInsets.all(28),
+                  child: Column(mainAxisSize: MainAxisSize.min, children: [
+                    const Icon(Icons.lock_rounded, size: 40, color: AppTheme.muted),
+                    const SizedBox(height: 12),
+                    const Text('이용권으로 열리는 회화예요', style: TextStyle(color: AppTheme.ink, fontSize: 17, fontWeight: FontWeight.w800)),
+                    const SizedBox(height: 16),
+                    FilledButton(
+                      onPressed: () async {
+                        await Entitlement.showPaywall(context);
+                        if (mounted) setState(() {});
+                      },
+                      child: const Text('이용권 보기'),
+                    ),
+                  ]),
+                ),
+              ),
+            )
+          else
           Expanded(child: EpisodePlayPane(dialogue: d, emoji: widget.emoji, autoPlay: widget.autoPlay, onDone: () => AppPrefs.markDone(widget.repository.key, d.ref))),
         ]),
       ),

@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import 'package:flutter/material.dart';
 
+import '../account/locks.dart';
 import '../core/app_prefs.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
@@ -264,7 +265,7 @@ class _PlacePanel extends StatelessWidget {
                                         Text('${repo.label} · ${d.lines.length}줄', style: const TextStyle(fontSize: 11, color: AppTheme.muted)),
                                       ]),
                                     ),
-                                    Icon(isDone ? Icons.check_circle_rounded : Icons.chevron_right_rounded, color: isDone ? AppTheme.langVi : AppTheme.muted),
+                                    Icon(Locks.repo(repo) ? Icons.lock_rounded : isDone ? Icons.check_circle_rounded : Icons.chevron_right_rounded, color: isDone ? AppTheme.langVi : AppTheme.muted),
                                   ]),
                                 ),
                               ),

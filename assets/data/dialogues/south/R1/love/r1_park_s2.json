@@ -3,7 +3,6 @@
  "region": "R1",
  "variant": "south",
  "place": "park",
- "draft": true,
  "purpose": [
   "travel"
  ],
@@ -267,7 +266,6 @@
    "emotion": "shy"
   }
  ],
- "review": "2026-11-03 Grok v2 재작성(data/review/dialogues/r1_park_s2_grok_rewrite2.md): 초안과 거의 같아 말끝만 참고. Gemini 남부 검수 반영(data/review/dialogues/r1_park_s2_gemini.md) / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "f_written": true
 }

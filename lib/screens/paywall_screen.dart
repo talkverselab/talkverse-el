@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../account/account.dart';
 import '../account/purchase.dart';
+import 'custom_script_screen.dart' show kCustomScriptLive;
 import '../core/platform.dart';
 import '../core/theme.dart';
 import '../widgets/legal_links.dart';
@@ -31,8 +32,7 @@ class PaywallScreen extends StatefulWidget {
 
 class _PaywallScreenState extends State<PaywallScreen> {
   String? _sel; // 미리 고르지 않는다
-
-  static String won(int v) => '₩${v.toString().replaceAllMapped(RegExp(r'(\d)(?=(\d{3})+$)'), (m) => '${m[1]},')}';
+  bool _retrying = false;
 
   static String title(Plan p) => switch ((p.bundle, p.months)) {
         (false, 1) => '1개월',
@@ -66,22 +66,44 @@ class _PaywallScreenState extends State<PaywallScreen> {
               child: SingleChildScrollView(
                 padding: EdgeInsets.fromLTRB(20, 0, 20, 16 + bottomInset(context)),
                 child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-                  const Text('베트남어 유니버스', style: TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppTheme.langVi)),
+                  const Text('Talkverse', style: TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppTheme.langVi)),
                   const Text('이용권 선택', style: TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: AppTheme.ink)),
                   const SizedBox(height: 10),
-                  _row('남부·북부 회화와 음성, 단어·문법 과정 전체'),
-                  _row('앞으로 추가되는 회화·장면 그림도 추가 결제 없이'),
-                  _row('로그인하면 아이폰·아이패드·안드로이드 어디서나'),
-                  const SizedBox(height: 4),
-                  const Text('출시 기념 30% 할인가', style: TextStyle(fontSize: 12, fontWeight: FontWeight.w800, color: AppTheme.accentInk)),
+                  // 혜택 = 유료 범위(PAYWALL_SPEC §2, 11-23)
+                  _row('토크버스 커리큘럼 2단계 이상'),
+                  _row('회화 2단계 이상(데이팅앱 채팅 50편)'),
+                  _row('언어감각 익히기 2급 이상'),
+                  if (kCustomScriptLive) _row('나만의 맞춤 회화 만들기'),
+                  _row('로그인하면 다른 기기에서도'),
                   const SizedBox(height: 8),
                   const Text('베트남어', style: TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppTheme.muted)),
                   const SizedBox(height: 6),
-                  for (final p in Purchase.plans.where((x) => !x.bundle)) _planTile(p, busy),
-                  const SizedBox(height: 8),
-                  const Text('종합 패키지 — Talkverse 모든 언어 앱', style: TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppTheme.muted)),
-                  const SizedBox(height: 6),
-                  for (final p in Purchase.plans.where((x) => x.bundle)) _planTile(p, busy),
+                  // 가격은 스토어에서 받은 상품만(코드에 원화를 두지 않음). 하나도 못 받으면 다시 시도·닫기 — 끝없이 돌지 않는다
+                  if (Purchase.products.value.isEmpty) ...[
+                    const Padding(padding: EdgeInsets.symmetric(vertical: 10), child: Text('상품 정보를 불러오지 못했어요. 잠시 뒤 다시 시도해 주세요.', textAlign: TextAlign.center, style: TextStyle(color: AppTheme.muted, fontWeight: FontWeight.w700))),
+                    Row(children: [
+                      Expanded(child: OutlinedButton(onPressed: () => Navigator.maybePop(context), child: const Text('닫기'))),
+                      const SizedBox(width: 10),
+                      Expanded(
+                        child: FilledButton(
+                          onPressed: _retrying
+                              ? null
+                              : () async {
+                                  setState(() => _retrying = true);
+                                  await Purchase.reloadProducts();
+                                  if (mounted) setState(() => _retrying = false);
+                                },
+                          child: Text(_retrying ? '불러오는 중…' : '다시 시도'),
+                        ),
+                      ),
+                    ]),
+                  ] else ...[
+                    for (final p in Purchase.plans.where((x) => !x.bundle && Purchase.price(x.id) != null)) _planTile(p, busy),
+                    const SizedBox(height: 8),
+                    const Text('종합 패키지 — Talkverse 모든 언어 앱', style: TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppTheme.muted)),
+                    const SizedBox(height: 6),
+                    for (final p in Purchase.plans.where((x) => x.bundle && Purchase.price(x.id) != null)) _planTile(p, busy),
+                  ],
                   const SizedBox(height: 10),
                   if (st == 'error')
                     const Padding(padding: EdgeInsets.only(bottom: 8), child: Text('결제를 마치지 못했습니다. 다시 시도해 주세요.', style: TextStyle(color: Colors.redAccent, fontWeight: FontWeight.w700))),
@@ -92,8 +114,8 @@ class _PaywallScreenState extends State<PaywallScreen> {
                       padding: const EdgeInsets.only(bottom: 8),
                       child: Text(
                         sel.lifetime
-                            ? '${title(sel)} · ${selPrice ?? won(sel.krw)} · 한 번 결제, 자동 갱신 없음'
-                            : '${title(sel)} · ${selPrice ?? won(sel.krw)} · 기간이 끝나면 같은 가격으로 자동 갱신됩니다. 갱신 24시간 전까지 해지하면 다음 결제가 되지 않습니다.',
+                            ? '${title(sel)} · ${selPrice ?? ''} · 한 번 결제, 자동 갱신 없음'
+                            : '${title(sel)} · ${selPrice ?? ''} · 기간이 끝나면 같은 가격으로 자동 갱신됩니다. 갱신 24시간 전까지 해지하면 다음 결제가 되지 않습니다.',
                         style: const TextStyle(fontSize: 12, color: AppTheme.ink, height: 1.45, fontWeight: FontWeight.w600),
                       ),
                     ),
@@ -107,8 +129,8 @@ class _PaywallScreenState extends State<PaywallScreen> {
                   const SizedBox(height: 8),
                   Text(
                     isIOS
-                        ? '구독 해지: 아이폰 설정 → 내 이름(Apple ID) → 구독 → 베트남어 유니버스 → 구독 취소'
-                        : '구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → 베트남어 유니버스 → 해지',
+                        ? '구독 해지: 아이폰 설정 → 내 이름(Apple ID) → 구독 → Talkverse → 구독 취소'
+                        : '구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → Talkverse → 해지',
                     textAlign: TextAlign.center,
                     style: const TextStyle(fontSize: 11.5, color: AppTheme.muted, height: 1.4),
                   ),
@@ -121,10 +143,10 @@ class _PaywallScreenState extends State<PaywallScreen> {
                         ? TextButton(onPressed: () => AccountLoginScreen.open(context), child: const Text('로그인하면 다른 기기에서도 이용권이 열립니다 (선택)', style: TextStyle(fontSize: 12.5)))
                         : const Text('로그인됨 — 구매는 Talkverse 계정에 기록되어 다른 기기에서도 열립니다.', textAlign: TextAlign.center, style: TextStyle(fontSize: 12.5, color: AppTheme.muted)),
                   ),
-                  const Text(
-                    '결제는 App Store / Google Play 에서 처리됩니다. 표시 가격은 스토어 가격을 따르며 세금이 포함될 수 있습니다. 숨은 요금은 없습니다.',
+                  Text(
+                    '결제는 ${isIOS ? 'App Store' : 'Google Play'} 에서 처리됩니다. 표시 가격은 스토어 가격을 따르며 세금이 포함될 수 있습니다. 숨은 요금은 없습니다.',
                     textAlign: TextAlign.center,
-                    style: TextStyle(fontSize: 11, color: AppTheme.muted, height: 1.4),
+                    style: const TextStyle(fontSize: 11, color: AppTheme.muted, height: 1.4),
                   ),
                   const LegalLinks(),
                 ]),
@@ -138,8 +160,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
 
   Widget _planTile(Plan p, bool busy) {
     final on = _sel == p.id;
-    final store = Purchase.price(p.id);
-    final price = store ?? won(p.krw);
+    final price = Purchase.price(p.id) ?? '';
     return Padding(
       padding: const EdgeInsets.only(bottom: 6),
       child: Semantics(
@@ -165,10 +186,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                   Text(terms(p), style: const TextStyle(fontSize: 11.5, color: AppTheme.muted)),
                 ]),
               ),
-              Column(crossAxisAlignment: CrossAxisAlignment.end, children: [
-                Text(won(p.listKrw), style: const TextStyle(fontSize: 11.5, color: AppTheme.muted, decoration: TextDecoration.lineThrough)),
-                Text(price, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w900, color: AppTheme.ink)),
-              ]),
+              Text(price, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w900, color: AppTheme.ink)),
             ]),
           ),
         ),

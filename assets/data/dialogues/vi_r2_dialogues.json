@@ -1,605 +1,2404 @@
 {
-  "_note": "R2 챗 대화. 데이팅앱/언어교류앱 '첫 접촉' 상황. 한 다이얼로그=8줄(짧으면 한 줄 2문장), 마지막에 반전(막장·코믹). 각 대화 독립(스토리 안 이어짐). A=anh(남)·B=em(여), 남부 베트남어, R2. 목표 50세트, 청크로 채움(현재 1청크=10). TTS: A=남부 남성·B=남부 여성 vbee. 슬러그=vi 원어(speech_service.dart 규칙).",
   "target": 50,
   "dialogues": [
-    { "id": 1, "topic": "데이팅앱", "title": "프로필 보고 첫 메시지", "twist": "유부남 + 와이프 카톡 옴", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 1,
+      "topic": "데이팅앱",
+      "title": "프로필 보고 첫 메시지",
+      "twist": "유부남 + 와이프 카톡 옴",
       "lines": [
-        {"sp":"A","vi":"Chào em nha, thấy profile em xinh quá vậy.","ko":"안녕, 프로필 보니까 진짜 예쁘네."},
-        {"sp":"B","vi":"Ủa anh nhắn em trước hả? Em thấy anh cũng dễ thương nè.","ko":"어, 오빠가 먼저 보냈네? 나도 오빠 귀여워 보여."},
-        {"sp":"A","vi":"Thiệt hả em? Em ở Sài Gòn hông?","ko":"진짜야? 너 사이공에 살아?"},
-        {"sp":"B","vi":"Ừ em ở đây nè. Anh thích làm gì vậy?","ko":"응, 여기 살아. 오빠 뭐 좋아해?"},
-        {"sp":"A","vi":"Anh... anh thích em rồi nè.","ko":"나... 나 너 좋아하게 됐어."},
-        {"sp":"B","vi":"Ủa thiệt hả? Em cũng thấy anh dễ thương ghê.","ko":"어 진짜? 나도 오빠 진짜 귀여워."},
-        {"sp":"A","vi":"Ủa đợi chút nha, vợ anh nhắn tin tới rồi.","ko":"어 잠깐만, 아내가 메시지 왔어."},
-        {"sp":"B","vi":"Anh có vợ rồi mà còn nhắn em hả? Mắc cười ghê!","ko":"아내 있는데 나한테 보냈어? 웃기네 진짜!"}
+        {
+          "sp": "A",
+          "vi": "Chào em nha, thấy profile em xinh quá vậy.",
+          "ko": "안녕, 프로필 보니까 진짜 예쁘네."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa anh nhắn em trước hả? Em thấy anh cũng dễ thương nè.",
+          "ko": "어, 오빠가 먼저 보냈네? 나도 오빠 귀여워 보여."
+        },
+        {
+          "sp": "A",
+          "vi": "Thiệt hả em? Em ở Sài Gòn hông?",
+          "ko": "진짜야? 너 사이공에 살아?"
+        },
+        {
+          "sp": "B",
+          "vi": "Ừ em ở đây nè. Anh thích làm gì vậy?",
+          "ko": "응, 여기 살아. 오빠 뭐 좋아해?"
+        },
+        {
+          "sp": "A",
+          "vi": "Anh... anh thích em rồi nè.",
+          "ko": "나... 나 너 좋아하게 됐어."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa thiệt hả? Em cũng thấy anh dễ thương ghê.",
+          "ko": "어 진짜? 나도 오빠 진짜 귀여워."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa đợi chút nha, vợ anh nhắn tin tới rồi.",
+          "ko": "어 잠깐만, 아내가 메시지 왔어."
+        },
+        {
+          "sp": "B",
+          "vi": "Anh có vợ rồi mà còn nhắn em hả? Mắc cười ghê!",
+          "ko": "아내 있는데 나한테 보냈어? 웃기네 진짜!"
+        }
       ]
     },
-    { "id": 2, "topic": "언어교류앱", "title": "언어 교환 첫 인사", "twist": "프사가 가짜(catfish)", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 2,
+      "topic": "언어교류앱",
+      "title": "언어 교환 첫 인사",
+      "twist": "프사가 가짜(catfish)",
       "lines": [
-        {"sp":"A","vi":"Chào em nha, mình trao đổi tiếng Hàn-Việt được hông?","ko":"안녕, 우리 한국어-베트남어 교환 해도 돼?"},
-        {"sp":"B","vi":"Ủa anh nhắn em trước hả? Em thấy profile anh dễ thương nè.","ko":"어, 오빠가 먼저 보냈네? 나도 오빠 프로필 귀여워 보여."},
-        {"sp":"A","vi":"Thiệt hả? Em muốn luyện tiếng Hàn vậy.","ko":"진짜야? 너 한국어 연습하고 싶구나."},
-        {"sp":"B","vi":"Ừ, anh dạy em tiếng Hàn đi nha. Em dạy anh tiếng Việt.","ko":"응, 오빠가 나 한국어 가르쳐 줘. 내가 베트남어 가르쳐 줄게."},
-        {"sp":"A","vi":"Anh thích giọng em rồi nè.","ko":"나 너 목소리 좋아하게 됐어."},
-        {"sp":"B","vi":"Ủa thiệt hả anh? Em cũng thấy anh cute ghê.","ko":"어 진짜? 나도 오빠 진짜 귀여워."},
-        {"sp":"A","vi":"Ủa đợi chút nha, hình profile em hình mèo hả?","ko":"어 잠깐만, 너 프로필 사진 고양이 사진이야?"},
-        {"sp":"B","vi":"Ủa anh phát hiện rồi hả? Hình đó em lấy trên mạng vậy, mắc cười ghê!","ko":"어, 오빠가 알아챘네? 그 사진 내가 인터넷에서 가져온 거야, 웃기네 진짜!"}
+        {
+          "sp": "A",
+          "vi": "Chào em nha, mình trao đổi tiếng Hàn-Việt được hông?",
+          "ko": "안녕, 우리 한국어-베트남어 교환 해도 돼?"
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa anh nhắn em trước hả? Em thấy profile anh dễ thương nè.",
+          "ko": "어, 오빠가 먼저 보냈네? 나도 오빠 프로필 귀여워 보여."
+        },
+        {
+          "sp": "A",
+          "vi": "Thiệt hả? Em muốn luyện tiếng Hàn vậy.",
+          "ko": "진짜야? 너 한국어 연습하고 싶구나."
+        },
+        {
+          "sp": "B",
+          "vi": "Ừ, anh dạy em tiếng Hàn đi nha. Em dạy anh tiếng Việt.",
+          "ko": "응, 오빠가 나 한국어 가르쳐 줘. 내가 베트남어 가르쳐 줄게."
+        },
+        {
+          "sp": "A",
+          "vi": "Anh thích giọng em rồi nè.",
+          "ko": "나 너 목소리 좋아하게 됐어."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa thiệt hả anh? Em cũng thấy anh cute ghê.",
+          "ko": "어 진짜? 나도 오빠 진짜 귀여워."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa đợi chút nha, hình profile em hình mèo hả?",
+          "ko": "어 잠깐만, 너 프로필 사진 고양이 사진이야?"
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa anh phát hiện rồi hả? Hình đó em lấy trên mạng vậy, mắc cười ghê!",
+          "ko": "어, 오빠가 알아챘네? 그 사진 내가 인터넷에서 가져온 거야, 웃기네 진짜!"
+        }
       ]
     },
-    { "id": 3, "topic": "데이팅앱", "title": "오늘 밤 만나요", "twist": "여자가 알고보니 자기 bar 호객", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 3,
+      "topic": "데이팅앱",
+      "title": "오늘 밤 만나요",
+      "twist": "여자가 알고보니 자기 bar 호객",
       "lines": [
-        {"sp":"A","vi":"Tối nay mình gặp nhau được hông em?","ko":"오늘 밤에 우리 만날 수 있어?"},
-        {"sp":"B","vi":"Ủa anh muốn gặp em thật vậy hả? Em cũng rảnh nè.","ko":"어, 오빠가 진짜 만나고 싶어? 나도 시간 있어."},
-        {"sp":"A","vi":"Thiệt hả? Em thích quán nào vậy?","ko":"진짜야? 너 어떤 가게 좋아해?"},
-        {"sp":"B","vi":"Anh đến quán em đi nha, em ở đó.","ko":"오빠 내 가게로 와, 나 거기 있어."},
-        {"sp":"A","vi":"Anh thích em rồi nè, muốn gặp mặt.","ko":"나 너 좋아하게 됐어, 만나고 싶어."},
-        {"sp":"B","vi":"Ủa thiệt hả anh? Em cũng thấy anh dễ thương ghê.","ko":"어 진짜? 나도 오빠 진짜 귀여워."},
-        {"sp":"A","vi":"Ủa quán em là bar hả? Em làm gì ở đó?","ko":"어, 너 가게가 바야? 거기서 뭐 해?"},
-        {"sp":"B","vi":"Em mời khách nè anh ơi, đến ủng hộ em đi vậy!","ko":"나 손님 모으는 거야 오빠, 와서 나 응원해 줘!"}
+        {
+          "sp": "A",
+          "vi": "Tối nay mình gặp nhau được hông em?",
+          "ko": "오늘 밤에 우리 만날 수 있어?"
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa anh muốn gặp em thật vậy hả? Em cũng rảnh nè.",
+          "ko": "어, 오빠가 진짜 만나고 싶어? 나도 시간 있어."
+        },
+        {
+          "sp": "A",
+          "vi": "Thiệt hả? Em thích quán nào vậy?",
+          "ko": "진짜야? 너 어떤 가게 좋아해?"
+        },
+        {
+          "sp": "B",
+          "vi": "Anh đến quán em đi nha, em ở đó.",
+          "ko": "오빠 내 가게로 와, 나 거기 있어."
+        },
+        {
+          "sp": "A",
+          "vi": "Anh thích em rồi nè, muốn gặp mặt.",
+          "ko": "나 너 좋아하게 됐어, 만나고 싶어."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa thiệt hả anh? Em cũng thấy anh dễ thương ghê.",
+          "ko": "어 진짜? 나도 오빠 진짜 귀여워."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa quán em là bar hả? Em làm gì ở đó?",
+          "ko": "어, 너 가게가 바야? 거기서 뭐 해?"
+        },
+        {
+          "sp": "B",
+          "vi": "Em mời khách nè anh ơi, đến ủng hộ em đi vậy!",
+          "ko": "나 손님 모으는 거야 오빠, 와서 나 응원해 줘!"
+        }
       ]
     },
-    { "id": 4, "topic": "데이팅앱", "title": "미리 말할게요", "twist": "싱글맘+아기 → 남자는 괜찮다고(훈훈)", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 4,
+      "topic": "데이팅앱",
+      "title": "미리 말할게요",
+      "twist": "싱글맘+아기 → 남자는 괜찮다고(훈훈)",
       "lines": [
-        {"sp":"A","vi":"Anh muốn nói trước nha, anh nghiêm túc vậy.","ko":"나 미리 말하고 싶어, 나 진지해."},
-        {"sp":"B","vi":"Ủa anh nói gì vậy? Em cũng muốn rõ nè.","ko":"어, 오빠가 뭐 말하려고? 나도 분명히 하고 싶어."},
-        {"sp":"A","vi":"Anh thích em rồi, muốn gặp em.","ko":"나 너 좋아하게 됐어, 만나고 싶어."},
-        {"sp":"B","vi":"Thiệt hả anh? Em cũng thấy anh dễ thương ghê.","ko":"진짜야 오빠? 나도 오빠 진짜 귀여워."},
-        {"sp":"A","vi":"Vậy mình gặp nhau được hông?","ko":"그럼 우리 만날 수 있어?"},
-        {"sp":"B","vi":"Ủa đợi chút nha, em có con rồi.","ko":"어 잠깐만, 나 아이 있어."},
-        {"sp":"A","vi":"Không sao đâu em, anh vẫn muốn gặp.","ko":"괜찮아, 나 그래도 만나고 싶어."},
-        {"sp":"B","vi":"Anh thật sự ổn hả? Em cảm ơn anh nè.","ko":"오빠 진짜 괜찮아? 나 고마워."}
+        {
+          "sp": "A",
+          "vi": "Anh muốn nói trước nha, anh nghiêm túc vậy.",
+          "ko": "나 미리 말하고 싶어, 나 진지해."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa anh nói gì vậy? Em cũng muốn rõ nè.",
+          "ko": "어, 오빠가 뭐 말하려고? 나도 분명히 하고 싶어."
+        },
+        {
+          "sp": "A",
+          "vi": "Anh thích em rồi, muốn gặp em.",
+          "ko": "나 너 좋아하게 됐어, 만나고 싶어."
+        },
+        {
+          "sp": "B",
+          "vi": "Thiệt hả anh? Em cũng thấy anh dễ thương ghê.",
+          "ko": "진짜야 오빠? 나도 오빠 진짜 귀여워."
+        },
+        {
+          "sp": "A",
+          "vi": "Vậy mình gặp nhau được hông?",
+          "ko": "그럼 우리 만날 수 있어?"
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa đợi chút nha, em có con rồi.",
+          "ko": "어 잠깐만, 나 아이 있어."
+        },
+        {
+          "sp": "A",
+          "vi": "Không sao đâu em, anh vẫn muốn gặp.",
+          "ko": "괜찮아, 나 그래도 만나고 싶어."
+        },
+        {
+          "sp": "B",
+          "vi": "Anh thật sự ổn hả? Em cảm ơn anh nè.",
+          "ko": "오빠 진짜 괜찮아? 나 고마워."
+        }
       ]
     },
-    { "id": 5, "topic": "채팅", "title": "왜 답이 뜸해", "twist": "여자가 양다리", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 5,
+      "topic": "채팅",
+      "title": "왜 답이 뜸해",
+      "twist": "여자가 양다리",
       "lines": [
-        {"sp":"A","vi":"Em sao trả lời chậm vậy nha?","ko":"너 왜 답장이 이렇게 늦어?"},
-        {"sp":"B","vi":"Ủa anh chờ em hả? Em bận chút nè.","ko":"어, 오빠가 나 기다렸어? 나 좀 바빴어."},
-        {"sp":"A","vi":"Thiệt hả? Anh nhớ em rồi vậy.","ko":"진짜야? 나 너 생각났어."},
-        {"sp":"B","vi":"Ủa anh nói gì vậy? Em cũng nhớ anh nè.","ko":"어, 오빠가 뭐라고? 나도 오빠 생각했어."},
-        {"sp":"A","vi":"Vậy tối nay mình nói chuyện được hông?","ko":"그럼 오늘 밤에 우리 이야기할 수 있어?"},
-        {"sp":"B","vi":"Ủa đợi chút nha, anh kia cũng nhắn em.","ko":"어 잠깐만, 그 오빠도 나한테 메시지 왔어."},
-        {"sp":"A","vi":"Ủa em đang nói chuyện với ai vậy?","ko":"어, 너 지금 누구랑 이야기하고 있어?"},
-        {"sp":"B","vi":"Em có hai anh nè, mắc cười ghê!","ko":"나 오빠 둘 있어, 웃기네 진짜!"}
+        {
+          "sp": "A",
+          "vi": "Em sao trả lời chậm vậy nha?",
+          "ko": "너 왜 답장이 이렇게 늦어?"
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa anh chờ em hả? Em bận chút nè.",
+          "ko": "어, 오빠가 나 기다렸어? 나 좀 바빴어."
+        },
+        {
+          "sp": "A",
+          "vi": "Thiệt hả? Anh nhớ em rồi vậy.",
+          "ko": "진짜야? 나 너 생각났어."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa anh nói gì vậy? Em cũng nhớ anh nè.",
+          "ko": "어, 오빠가 뭐라고? 나도 오빠 생각했어."
+        },
+        {
+          "sp": "A",
+          "vi": "Vậy tối nay mình nói chuyện được hông?",
+          "ko": "그럼 오늘 밤에 우리 이야기할 수 있어?"
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa đợi chút nha, anh kia cũng nhắn em.",
+          "ko": "어 잠깐만, 그 오빠도 나한테 메시지 왔어."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa em đang nói chuyện với ai vậy?",
+          "ko": "어, 너 지금 누구랑 이야기하고 있어?"
+        },
+        {
+          "sp": "B",
+          "vi": "Em có hai anh nè, mắc cười ghê!",
+          "ko": "나 오빠 둘 있어, 웃기네 진짜!"
+        }
       ]
     },
-    { "id": 6, "topic": "채팅", "title": "이제야 연락해요?", "twist": "여자가 연락 재촉·집착", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 6,
+      "topic": "채팅",
+      "title": "이제야 연락해요?",
+      "twist": "여자가 연락 재촉·집착",
       "lines": [
-        {"sp":"A","vi":"Chào em nha, lâu rồi mới nhắn vậy.","ko":"안녕, 오랜만에 연락하네."},
-        {"sp":"B","vi":"Ủa anh mới nhớ em hả? Em chờ mãi nè.","ko":"어, 오빠가 이제야 나 생각났어? 나 계속 기다렸어."},
-        {"sp":"A","vi":"Anh bận chút, nhưng nhớ em thiệt.","ko":"나 좀 바빴어, 그래도 너 진짜 생각났어."},
-        {"sp":"B","vi":"Thiệt hả? Vậy từ giờ anh phải nhắn em nhiều nha.","ko":"진짜야? 그럼 이제부터 오빠가 나한테 많이 연락해야 해."},
-        {"sp":"A","vi":"Em muốn anh nhắn bao nhiêu vậy?","ko":"너 내가 얼마나 연락하길 원해?"},
-        {"sp":"B","vi":"Anh phải trả lời ngay lập tức nè, em không thích chờ.","ko":"오빠가 바로바로 답장해야 해, 나 기다리는 거 싫어."},
-        {"sp":"A","vi":"Ủa em nghiêm túc hả? Anh không làm được vậy.","ko":"어, 너 진지해? 나 그렇게 못 해."},
-        {"sp":"B","vi":"Anh không nhắn là em gọi điện luôn nha, mắc cười ghê!","ko":"오빠가 안 보내면 내가 전화할 거야, 웃기네 진짜!"}
+        {
+          "sp": "A",
+          "vi": "Chào em nha, lâu rồi mới nhắn vậy.",
+          "ko": "안녕, 오랜만에 연락하네."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa anh mới nhớ em hả? Em chờ mãi nè.",
+          "ko": "어, 오빠가 이제야 나 생각났어? 나 계속 기다렸어."
+        },
+        {
+          "sp": "A",
+          "vi": "Anh bận chút, nhưng nhớ em thiệt.",
+          "ko": "나 좀 바빴어, 그래도 너 진짜 생각났어."
+        },
+        {
+          "sp": "B",
+          "vi": "Thiệt hả? Vậy từ giờ anh phải nhắn em nhiều nha.",
+          "ko": "진짜야? 그럼 이제부터 오빠가 나한테 많이 연락해야 해."
+        },
+        {
+          "sp": "A",
+          "vi": "Em muốn anh nhắn bao nhiêu vậy?",
+          "ko": "너 내가 얼마나 연락하길 원해?"
+        },
+        {
+          "sp": "B",
+          "vi": "Anh phải trả lời ngay lập tức nè, em không thích chờ.",
+          "ko": "오빠가 바로바로 답장해야 해, 나 기다리는 거 싫어."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa em nghiêm túc hả? Anh không làm được vậy.",
+          "ko": "어, 너 진지해? 나 그렇게 못 해."
+        },
+        {
+          "sp": "B",
+          "vi": "Anh không nhắn là em gọi điện luôn nha, mắc cười ghê!",
+          "ko": "오빠가 안 보내면 내가 전화할 거야, 웃기네 진짜!"
+        }
       ]
     },
-    { "id": 7, "topic": "언어교류앱", "title": "영상통화로 연습해요", "twist": "알고보니 처자식 있음", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 7,
+      "topic": "언어교류앱",
+      "title": "영상통화로 연습해요",
+      "twist": "알고보니 처자식 있음",
       "lines": [
-        {"sp":"A","vi":"Mình luyện tiếng qua video call được hông em?","ko":"우리 영상통화로 언어 연습해도 돼?"},
-        {"sp":"B","vi":"Ủa anh muốn thấy mặt em hả? Em cũng muốn nè.","ko":"어, 오빠가 내 얼굴 보고 싶어? 나도 보고 싶어."},
-        {"sp":"A","vi":"Thiệt hả? Em nói tiếng Hàn được vậy.","ko":"진짜야? 너 한국어 할 수 있구나."},
-        {"sp":"B","vi":"Ừ, anh dạy em nhiều nha. Em thích giọng anh.","ko":"응, 오빠가 나 많이 가르쳐 줘. 나 오빠 목소리 좋아해."},
-        {"sp":"A","vi":"Anh cũng thích em rồi nè.","ko":"나도 너 좋아하게 됐어."},
-        {"sp":"B","vi":"Ủa thiệt hả anh? Em cũng thấy anh dễ thương ghê.","ko":"어 진짜? 나도 오빠 진짜 귀여워."},
-        {"sp":"A","vi":"Ủa đợi chút nha, em có chồng con rồi hả?","ko":"어 잠깐만, 너 남편이랑 아이 있어?"},
-        {"sp":"B","vi":"Ừ em có rồi nè, video call chỉ để luyện tiếng vậy, mắc cười ghê!","ko":"응 나 있어, 영상통화는 그냥 연습용이야, 웃기네 진짜!"}
+        {
+          "sp": "A",
+          "vi": "Mình luyện tiếng qua video call được hông em?",
+          "ko": "우리 영상통화로 언어 연습해도 돼?"
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa anh muốn thấy mặt em hả? Em cũng muốn nè.",
+          "ko": "어, 오빠가 내 얼굴 보고 싶어? 나도 보고 싶어."
+        },
+        {
+          "sp": "A",
+          "vi": "Thiệt hả? Em nói tiếng Hàn được vậy.",
+          "ko": "진짜야? 너 한국어 할 수 있구나."
+        },
+        {
+          "sp": "B",
+          "vi": "Ừ, anh dạy em nhiều nha. Em thích giọng anh.",
+          "ko": "응, 오빠가 나 많이 가르쳐 줘. 나 오빠 목소리 좋아해."
+        },
+        {
+          "sp": "A",
+          "vi": "Anh cũng thích em rồi nè.",
+          "ko": "나도 너 좋아하게 됐어."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa thiệt hả anh? Em cũng thấy anh dễ thương ghê.",
+          "ko": "어 진짜? 나도 오빠 진짜 귀여워."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa đợi chút nha, em có chồng con rồi hả?",
+          "ko": "어 잠깐만, 너 남편이랑 아이 있어?"
+        },
+        {
+          "sp": "B",
+          "vi": "Ừ em có rồi nè, video call chỉ để luyện tiếng vậy, mắc cười ghê!",
+          "ko": "응 나 있어, 영상통화는 그냥 연습용이야, 웃기네 진짜!"
+        }
       ]
     },
-    { "id": 8, "topic": "데이팅앱", "title": "수상한 남자", "twist": "변태남 → 여자가 일침·차단", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 8,
+      "topic": "데이팅앱",
+      "title": "수상한 남자",
+      "twist": "변태남 → 여자가 일침·차단",
       "lines": [
-        {"sp":"A","vi":"Chào em nha, profile em xinh quá vậy.","ko":"안녕, 프로필 진짜 예쁘네."},
-        {"sp":"B","vi":"Chào anh, anh muốn nói gì vậy?","ko":"안녕, 오빠가 뭐 말하고 싶어?"},
-        {"sp":"A","vi":"Anh muốn biết em mặc gì hôm nay nè.","ko":"나 오늘 너 뭐 입고 있는지 알고 싶어."},
-        {"sp":"B","vi":"Ủa anh hỏi gì vậy? Em không thích kiểu này.","ko":"어, 오빠가 뭘 물어? 나 이런 거 싫어."},
-        {"sp":"A","vi":"Thiệt hả? Anh chỉ tò mò thôi nha.","ko":"진짜야? 나 그냥 궁금했을 뿐이야."},
-        {"sp":"B","vi":"Anh kỳ quá, em không muốn nói chuyện nữa.","ko":"오빠 너무 이상해, 나 더 이상 이야기하기 싫어."},
-        {"sp":"A","vi":"Ủa em giận hả? Anh xin lỗi vậy.","ko":"어, 너 화났어? 나 미안해."},
-        {"sp":"B","vi":"Anh biến đi nha, em chặn anh luôn!","ko":"오빠 꺼져, 나 차단할 거야!"}
+        {
+          "sp": "A",
+          "vi": "Chào em nha, profile em xinh quá vậy.",
+          "ko": "안녕, 프로필 진짜 예쁘네."
+        },
+        {
+          "sp": "B",
+          "vi": "Chào anh, anh muốn nói gì vậy?",
+          "ko": "안녕, 오빠가 뭐 말하고 싶어?"
+        },
+        {
+          "sp": "A",
+          "vi": "Anh muốn biết em mặc gì hôm nay nè.",
+          "ko": "나 오늘 너 뭐 입고 있는지 알고 싶어."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa anh hỏi gì vậy? Em không thích kiểu này.",
+          "ko": "어, 오빠가 뭘 물어? 나 이런 거 싫어."
+        },
+        {
+          "sp": "A",
+          "vi": "Thiệt hả? Anh chỉ tò mò thôi nha.",
+          "ko": "진짜야? 나 그냥 궁금했을 뿐이야."
+        },
+        {
+          "sp": "B",
+          "vi": "Anh kỳ quá, em không muốn nói chuyện nữa.",
+          "ko": "오빠 너무 이상해, 나 더 이상 이야기하기 싫어."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa em giận hả? Anh xin lỗi vậy.",
+          "ko": "어, 너 화났어? 나 미안해."
+        },
+        {
+          "sp": "B",
+          "vi": "Anh biến đi nha, em chặn anh luôn!",
+          "ko": "오빠 꺼져, 나 차단할 거야!"
+        }
       ]
     },
-    { "id": 9, "topic": "데이팅앱", "title": "얼굴 한번 봐요", "twist": "영상통화 켜니 실물 딴판(보정 들통)", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 9,
+      "topic": "데이팅앱",
+      "title": "얼굴 한번 봐요",
+      "twist": "영상통화 켜니 실물 딴판(보정 들통)",
       "lines": [
-        {"sp":"A","vi":"Mình xem mặt nhau một lần được hông em?","ko":"우리 얼굴 한 번 봐도 돼?"},
-        {"sp":"B","vi":"Ủa anh muốn video call hả? Em cũng tò mò nè.","ko":"어, 오빠가 영상통화 하고 싶어? 나도 궁금해."},
-        {"sp":"A","vi":"Thiệt hả? Profile em xinh quá vậy.","ko":"진짜야? 너 프로필 진짜 예뻐."},
-        {"sp":"B","vi":"Ừ, anh bật camera đi nha. Em cũng bật.","ko":"응, 오빠 카메라 켜. 나도 켤게."},
-        {"sp":"A","vi":"Anh thích em rồi nè.","ko":"나 너 좋아하게 됐어."},
-        {"sp":"B","vi":"Ủa thiệt hả? Em cũng thấy anh dễ thương ghê.","ko":"어 진짜? 나도 오빠 진짜 귀여워."},
-        {"sp":"A","vi":"Ủa em bật rồi hả? Hình khác profile quá vậy.","ko":"어, 너 켰어? 사진이랑 너무 다르네."},
-        {"sp":"B","vi":"Ừ em chỉnh filter nhiều nè, mắc cười ghê!","ko":"응 나 필터 많이 썼어, 웃기네 진짜!"}
+        {
+          "sp": "A",
+          "vi": "Mình xem mặt nhau một lần được hông em?",
+          "ko": "우리 얼굴 한 번 봐도 돼?"
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa anh muốn video call hả? Em cũng tò mò nè.",
+          "ko": "어, 오빠가 영상통화 하고 싶어? 나도 궁금해."
+        },
+        {
+          "sp": "A",
+          "vi": "Thiệt hả? Profile em xinh quá vậy.",
+          "ko": "진짜야? 너 프로필 진짜 예뻐."
+        },
+        {
+          "sp": "B",
+          "vi": "Ừ, anh bật camera đi nha. Em cũng bật.",
+          "ko": "응, 오빠 카메라 켜. 나도 켤게."
+        },
+        {
+          "sp": "A",
+          "vi": "Anh thích em rồi nè.",
+          "ko": "나 너 좋아하게 됐어."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa thiệt hả? Em cũng thấy anh dễ thương ghê.",
+          "ko": "어 진짜? 나도 오빠 진짜 귀여워."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa em bật rồi hả? Hình khác profile quá vậy.",
+          "ko": "어, 너 켰어? 사진이랑 너무 다르네."
+        },
+        {
+          "sp": "B",
+          "vi": "Ừ em chỉnh filter nhiều nè, mắc cười ghê!",
+          "ko": "응 나 필터 많이 썼어, 웃기네 진짜!"
+        }
       ]
     },
-    { "id": 10, "topic": "데이팅앱", "title": "어, 우리 매칭됐네", "twist": "알고보니 친척(사촌)", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 10,
+      "topic": "데이팅앱",
+      "title": "어, 우리 매칭됐네",
+      "twist": "알고보니 친척(사촌)",
       "lines": [
-        {"sp":"A","vi":"Ủa mình match nhau rồi nè em!","ko":"어, 우리 매칭됐네!"},
-        {"sp":"B","vi":"Ủa anh cũng thấy em hả? Em thấy anh dễ thương vậy.","ko":"어, 오빠도 나 봤어? 나도 오빠 귀여워 보여."},
-        {"sp":"A","vi":"Thiệt hả? Em ở Sài Gòn hông?","ko":"진짜야? 너 사이공에 살아?"},
-        {"sp":"B","vi":"Ừ em ở đây nè. Anh muốn gặp em vậy.","ko":"응, 여기 살아. 오빠가 나 만나고 싶어?"},
-        {"sp":"A","vi":"Anh thích em rồi nha.","ko":"나 너 좋아하게 됐어."},
-        {"sp":"B","vi":"Ủa thiệt hả anh? Em cũng thấy anh cute ghê.","ko":"어 진짜? 나도 오빠 진짜 귀여워."},
-        {"sp":"A","vi":"Ủa em họ gì vậy? Anh thấy quen quá.","ko":"어, 너 성이 뭐야? 나 너무 익숙해."},
-        {"sp":"B","vi":"Ủa anh là anh họ em hả? Mắc cười ghê vậy!","ko":"어, 오빠가 내 사촌이야? 웃기네 진짜!"}
+        {
+          "sp": "A",
+          "vi": "Ủa mình match nhau rồi nè em!",
+          "ko": "어, 우리 매칭됐네!"
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa anh cũng thấy em hả? Em thấy anh dễ thương vậy.",
+          "ko": "어, 오빠도 나 봤어? 나도 오빠 귀여워 보여."
+        },
+        {
+          "sp": "A",
+          "vi": "Thiệt hả? Em ở Sài Gòn hông?",
+          "ko": "진짜야? 너 사이공에 살아?"
+        },
+        {
+          "sp": "B",
+          "vi": "Ừ em ở đây nè. Anh muốn gặp em vậy.",
+          "ko": "응, 여기 살아. 오빠가 나 만나고 싶어?"
+        },
+        {
+          "sp": "A",
+          "vi": "Anh thích em rồi nha.",
+          "ko": "나 너 좋아하게 됐어."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa thiệt hả anh? Em cũng thấy anh cute ghê.",
+          "ko": "어 진짜? 나도 오빠 진짜 귀여워."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa em họ gì vậy? Anh thấy quen quá.",
+          "ko": "어, 너 성이 뭐야? 나 너무 익숙해."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa anh là anh họ em hả? Mắc cười ghê vậy!",
+          "ko": "어, 오빠가 내 사촌이야? 웃기네 진짜!"
+        }
       ]
     },
-    { "id": 11, "topic": "채팅", "title": "엄마가 아프시대요", "twist": "로맨스 스캠(돈 요구)", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 11,
+      "topic": "채팅",
+      "title": "엄마가 아프시대요",
+      "twist": "로맨스 스캠(돈 요구)",
       "lines": [
-        {"sp":"A","vi":"Mẹ anh nói mẹ ốm vậy, em ổn hông?","ko":"엄마가 아프다고 해서, 너 괜찮아?"},
-        {"sp":"B","vi":"Ủa anh lo cho em hả? Em cũng lo mẹ anh nè.","ko":"어, 오빠가 나 걱정해? 나도 오빠 엄마 걱정돼."},
-        {"sp":"A","vi":"Anh nhớ em rồi, muốn gặp em.","ko":"나 너 생각났어, 만나고 싶어."},
-        {"sp":"B","vi":"Thiệt hả anh? Em cũng thích anh ghê.","ko":"진짜야 오빠? 나도 오빠 진짜 좋아해."},
-        {"sp":"A","vi":"Vậy mình nói chuyện nhiều hơn nha.","ko":"그럼 우리 더 많이 이야기하자."},
-        {"sp":"B","vi":"Ủa em cũng muốn, nhưng mẹ em ốm nặng lắm.","ko":"어 나도 그러고 싶어, 근데 우리 엄마가 많이 아파."},
-        {"sp":"A","vi":"Ủa sao vậy em? Cần giúp gì hông?","ko":"어 왜 그래? 도움이 필요해?"},
-        {"sp":"B","vi":"Anh gửi em chút tiền được hông? Em cần gấp vậy.","ko":"오빠가 나한테 돈 좀 보내줄 수 있어? 나 급해."}
+        {
+          "sp": "A",
+          "vi": "Mẹ anh nói mẹ ốm vậy, em ổn hông?",
+          "ko": "엄마가 아프다고 해서, 너 괜찮아?"
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa anh lo cho em hả? Em cũng lo mẹ anh nè.",
+          "ko": "어, 오빠가 나 걱정해? 나도 오빠 엄마 걱정돼."
+        },
+        {
+          "sp": "A",
+          "vi": "Anh nhớ em rồi, muốn gặp em.",
+          "ko": "나 너 생각났어, 만나고 싶어."
+        },
+        {
+          "sp": "B",
+          "vi": "Thiệt hả anh? Em cũng thích anh ghê.",
+          "ko": "진짜야 오빠? 나도 오빠 진짜 좋아해."
+        },
+        {
+          "sp": "A",
+          "vi": "Vậy mình nói chuyện nhiều hơn nha.",
+          "ko": "그럼 우리 더 많이 이야기하자."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa em cũng muốn, nhưng mẹ em ốm nặng lắm.",
+          "ko": "어 나도 그러고 싶어, 근데 우리 엄마가 많이 아파."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa sao vậy em? Cần giúp gì hông?",
+          "ko": "어 왜 그래? 도움이 필요해?"
+        },
+        {
+          "sp": "B",
+          "vi": "Anh gửi em chút tiền được hông? Em cần gấp vậy.",
+          "ko": "오빠가 나한테 돈 좀 보내줄 수 있어? 나 급해."
+        }
       ]
     },
-    { "id": 12, "topic": "데이팅앱", "title": "경제적 자유 얻고 싶어요?", "twist": "알고보니 다단계 권유", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 12,
+      "topic": "데이팅앱",
+      "title": "경제적 자유 얻고 싶어요?",
+      "twist": "알고보니 다단계 권유",
       "lines": [
-        {"sp":"A","vi":"Em muốn tự do tài chính hông nha?","ko":"너 경제적 자유 얻고 싶어?"},
-        {"sp":"B","vi":"Ủa anh hỏi gì vậy? Em cũng muốn nè.","ko":"어, 오빠가 뭘 물어? 나도 그러고 싶어."},
-        {"sp":"A","vi":"Thiệt hả? Anh có cách hay lắm vậy.","ko":"진짜야? 나 좋은 방법 있어."},
-        {"sp":"B","vi":"Anh kể em nghe đi nha. Em tò mò ghê.","ko":"오빠가 나한테 말해 줘. 나 진짜 궁금해."},
-        {"sp":"A","vi":"Anh thích em rồi, muốn chia sẻ với em.","ko":"나 너 좋아하게 됐어, 너랑 나누고 싶어."},
-        {"sp":"B","vi":"Ủa thiệt hả anh? Em cũng thấy anh dễ thương.","ko":"어 진짜? 나도 오빠 귀여워."},
-        {"sp":"A","vi":"Em tham gia nhóm anh được hông? Kiếm tiền dễ lắm nè.","ko":"너 내 그룹에 들어올 수 있어? 돈 벌기 쉬워."},
-        {"sp":"B","vi":"Ủa anh đang mời em đa cấp hả? Mắc cười ghê vậy!","ko":"어, 오빠가 나 다단계 권유하는 거야? 웃기네 진짜!"}
+        {
+          "sp": "A",
+          "vi": "Em muốn tự do tài chính hông nha?",
+          "ko": "너 경제적 자유 얻고 싶어?"
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa anh hỏi gì vậy? Em cũng muốn nè.",
+          "ko": "어, 오빠가 뭘 물어? 나도 그러고 싶어."
+        },
+        {
+          "sp": "A",
+          "vi": "Thiệt hả? Anh có cách hay lắm vậy.",
+          "ko": "진짜야? 나 좋은 방법 있어."
+        },
+        {
+          "sp": "B",
+          "vi": "Anh kể em nghe đi nha. Em tò mò ghê.",
+          "ko": "오빠가 나한테 말해 줘. 나 진짜 궁금해."
+        },
+        {
+          "sp": "A",
+          "vi": "Anh thích em rồi, muốn chia sẻ với em.",
+          "ko": "나 너 좋아하게 됐어, 너랑 나누고 싶어."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa thiệt hả anh? Em cũng thấy anh dễ thương.",
+          "ko": "어 진짜? 나도 오빠 귀여워."
+        },
+        {
+          "sp": "A",
+          "vi": "Em tham gia nhóm anh được hông? Kiếm tiền dễ lắm nè.",
+          "ko": "너 내 그룹에 들어올 수 있어? 돈 벌기 쉬워."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa anh đang mời em đa cấp hả? Mắc cười ghê vậy!",
+          "ko": "어, 오빠가 나 다단계 권유하는 거야? 웃기네 진짜!"
+        }
       ]
     },
-    { "id": 13, "topic": "데이팅앱", "title": "몇 년생이에요?", "twist": "프사가 10년 전 사진", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 13,
+      "topic": "데이팅앱",
+      "title": "몇 년생이에요?",
+      "twist": "프사가 10년 전 사진",
       "lines": [
-        {"sp":"A","vi":"Em sinh năm bao nhiêu vậy nha?","ko":"너 몇 년생이야?"},
-        {"sp":"B","vi":"Ủa anh hỏi tuổi em hả? Em 2000 nè.","ko":"어, 오빠가 내 나이 물어? 나 2000년생이야."},
-        {"sp":"A","vi":"Thiệt hả? Em trẻ vậy, xinh quá.","ko":"진짜야? 너 젊고 진짜 예쁘네."},
-        {"sp":"B","vi":"Ừ, anh cũng trẻ hông? Em thấy profile anh đẹp.","ko":"응, 오빠도 젊어? 나 오빠 프로필 예뻐 보여."},
-        {"sp":"A","vi":"Anh thích em rồi nè.","ko":"나 너 좋아하게 됐어."},
-        {"sp":"B","vi":"Ủa thiệt hả anh? Em cũng thấy anh dễ thương ghê.","ko":"어 진짜? 나도 오빠 진짜 귀여워."},
-        {"sp":"A","vi":"Ủa hình profile em chụp khi nào vậy?","ko":"어, 너 프로필 사진 언제 찍은 거야?"},
-        {"sp":"B","vi":"Hình đó mười năm trước nè, mắc cười ghê!","ko":"그 사진 10년 전 거야, 웃기네 진짜!"}
+        {
+          "sp": "A",
+          "vi": "Em sinh năm bao nhiêu vậy nha?",
+          "ko": "너 몇 년생이야?"
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa anh hỏi tuổi em hả? Em 2000 nè.",
+          "ko": "어, 오빠가 내 나이 물어? 나 2000년생이야."
+        },
+        {
+          "sp": "A",
+          "vi": "Thiệt hả? Em trẻ vậy, xinh quá.",
+          "ko": "진짜야? 너 젊고 진짜 예쁘네."
+        },
+        {
+          "sp": "B",
+          "vi": "Ừ, anh cũng trẻ hông? Em thấy profile anh đẹp.",
+          "ko": "응, 오빠도 젊어? 나 오빠 프로필 예뻐 보여."
+        },
+        {
+          "sp": "A",
+          "vi": "Anh thích em rồi nè.",
+          "ko": "나 너 좋아하게 됐어."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa thiệt hả anh? Em cũng thấy anh dễ thương ghê.",
+          "ko": "어 진짜? 나도 오빠 진짜 귀여워."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa hình profile em chụp khi nào vậy?",
+          "ko": "어, 너 프로필 사진 언제 찍은 거야?"
+        },
+        {
+          "sp": "B",
+          "vi": "Hình đó mười năm trước nè, mắc cười ghê!",
+          "ko": "그 사진 10년 전 거야, 웃기네 진짜!"
+        }
       ]
     },
-    { "id": 14, "topic": "데이팅앱", "title": "나 투자 쪽 일해", "twist": "자랑하다 백수 들통", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 14,
+      "topic": "데이팅앱",
+      "title": "나 투자 쪽 일해",
+      "twist": "자랑하다 백수 들통",
       "lines": [
-        {"sp":"A","vi":"Anh làm bên đầu tư nha, kiếm khá vậy.","ko":"나 투자 쪽 일해, 꽤 벌어."},
-        {"sp":"B","vi":"Ủa anh giàu hả? Em thích kiểu này nè.","ko":"어, 오빠 부자야? 나 이런 스타일 좋아해."},
-        {"sp":"A","vi":"Thiệt hả? Anh có nhiều dự án hay lắm.","ko":"진짜야? 나 좋은 프로젝트 많아."},
-        {"sp":"B","vi":"Anh kể em nghe đi vậy. Em tò mò ghê.","ko":"오빠가 나한테 말해 줘. 나 진짜 궁금해."},
-        {"sp":"A","vi":"Anh thích em rồi nè, muốn chia sẻ.","ko":"나 너 좋아하게 됐어, 나누고 싶어."},
-        {"sp":"B","vi":"Ủa thiệt hả? Em cũng thấy anh dễ thương.","ko":"어 진짜? 나도 오빠 귀여워."},
-        {"sp":"A","vi":"Ủa đợi chút nha, anh đang thất nghiệp thôi.","ko":"어 잠깐만, 나 지금 백수야."},
-        {"sp":"B","vi":"Ủa anh nói đầu tư mà thất nghiệp hả? Mắc cười ghê vậy!","ko":"어, 투자한다고 하더니 백수야? 웃기네 진짜!"}
+        {
+          "sp": "A",
+          "vi": "Anh làm bên đầu tư nha, kiếm khá vậy.",
+          "ko": "나 투자 쪽 일해, 꽤 벌어."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa anh giàu hả? Em thích kiểu này nè.",
+          "ko": "어, 오빠 부자야? 나 이런 스타일 좋아해."
+        },
+        {
+          "sp": "A",
+          "vi": "Thiệt hả? Anh có nhiều dự án hay lắm.",
+          "ko": "진짜야? 나 좋은 프로젝트 많아."
+        },
+        {
+          "sp": "B",
+          "vi": "Anh kể em nghe đi vậy. Em tò mò ghê.",
+          "ko": "오빠가 나한테 말해 줘. 나 진짜 궁금해."
+        },
+        {
+          "sp": "A",
+          "vi": "Anh thích em rồi nè, muốn chia sẻ.",
+          "ko": "나 너 좋아하게 됐어, 나누고 싶어."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa thiệt hả? Em cũng thấy anh dễ thương.",
+          "ko": "어 진짜? 나도 오빠 귀여워."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa đợi chút nha, anh đang thất nghiệp thôi.",
+          "ko": "어 잠깐만, 나 지금 백수야."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa anh nói đầu tư mà thất nghiệp hả? Mắc cười ghê vậy!",
+          "ko": "어, 투자한다고 하더니 백수야? 웃기네 진짜!"
+        }
       ]
     },
-    { "id": 15, "topic": "데이팅앱", "title": "첫 선물 뭐 해줄까", "twist": "여자가 명품 가방 요구", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 15,
+      "topic": "데이팅앱",
+      "title": "첫 선물 뭐 해줄까",
+      "twist": "여자가 명품 가방 요구",
       "lines": [
-        {"sp":"A","vi":"Anh tặng em món quà đầu tiên gì được nha?","ko":"나 너한테 첫 선물 뭐 해줄까?"},
-        {"sp":"B","vi":"Ủa anh muốn tặng em hả? Em thích quà lắm nè.","ko":"어, 오빠가 나 선물 주고 싶어? 나 선물 진짜 좋아해."},
-        {"sp":"A","vi":"Thiệt hả? Anh thích em rồi vậy.","ko":"진짜야? 나 너 좋아하게 됐어."},
-        {"sp":"B","vi":"Ừ, anh tặng em túi đẹp đi nha.","ko":"응, 오빠가 나 예쁜 가방 선물해 줘."},
-        {"sp":"A","vi":"Túi gì vậy em? Anh muốn em vui.","ko":"어떤 가방이야? 나 너 기쁘게 해주고 싶어."},
-        {"sp":"B","vi":"Em thích túi hàng hiệu ghê, mắc lắm nè.","ko":"나 명품 가방 좋아해, 진짜 비싸."},
-        {"sp":"A","vi":"Ủa em muốn túi đắt vậy hả?","ko":"어, 너 비싼 가방 원하는 거야?"},
-        {"sp":"B","vi":"Ừ anh mua cho em đi nha, không thì thôi vậy!","ko":"응 오빠가 사 줘, 아니면 그만둬!"}
+        {
+          "sp": "A",
+          "vi": "Anh tặng em món quà đầu tiên gì được nha?",
+          "ko": "나 너한테 첫 선물 뭐 해줄까?"
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa anh muốn tặng em hả? Em thích quà lắm nè.",
+          "ko": "어, 오빠가 나 선물 주고 싶어? 나 선물 진짜 좋아해."
+        },
+        {
+          "sp": "A",
+          "vi": "Thiệt hả? Anh thích em rồi vậy.",
+          "ko": "진짜야? 나 너 좋아하게 됐어."
+        },
+        {
+          "sp": "B",
+          "vi": "Ừ, anh tặng em túi đẹp đi nha.",
+          "ko": "응, 오빠가 나 예쁜 가방 선물해 줘."
+        },
+        {
+          "sp": "A",
+          "vi": "Túi gì vậy em? Anh muốn em vui.",
+          "ko": "어떤 가방이야? 나 너 기쁘게 해주고 싶어."
+        },
+        {
+          "sp": "B",
+          "vi": "Em thích túi hàng hiệu ghê, mắc lắm nè.",
+          "ko": "나 명품 가방 좋아해, 진짜 비싸."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa em muốn túi đắt vậy hả?",
+          "ko": "어, 너 비싼 가방 원하는 거야?"
+        },
+        {
+          "sp": "B",
+          "vi": "Ừ anh mua cho em đi nha, không thì thôi vậy!",
+          "ko": "응 오빠가 사 줘, 아니면 그만둬!"
+        }
       ]
     },
-    { "id": 16, "topic": "채팅", "title": "밤늦은 연락", "twist": "취중 연락 + 단톡 오발송", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 16,
+      "topic": "채팅",
+      "title": "밤늦은 연락",
+      "twist": "취중 연락 + 단톡 오발송",
       "lines": [
-        {"sp":"B","vi":"Anh ơi, em nhắn muộn vậy nha.","ko":"오빠, 나 늦게 연락했어."},
-        {"sp":"A","vi":"Ủa em còn thức hả? Sao vậy nè?","ko":"어, 너 아직 안 잤어? 왜 그래?"},
-        {"sp":"B","vi":"Em uống chút rượu, nhớ anh ghê.","ko":"나 술 좀 마셨어, 오빠 진짜 생각나."},
-        {"sp":"A","vi":"Thiệt hả? Anh cũng nhớ em nè.","ko":"진짜야? 나도 너 생각났어."},
-        {"sp":"B","vi":"Anh nói yêu em đi vậy.","ko":"오빠가 나 사랑한다고 말해."},
-        {"sp":"A","vi":"Ủa em say rồi hả? Anh thích em thôi nha.","ko":"어, 너 취했어? 나 그냥 너 좋아해."},
-        {"sp":"B","vi":"Ủa em gửi nhầm nhóm chat rồi!","ko":"어, 나 단체방에 잘못 보냈어!"},
-        {"sp":"A","vi":"Ủa em gửi cả nhóm hả? Mắc cười ghê vậy!","ko":"어, 너 단체방에 보냈어? 웃기네 진짜!"}
+        {
+          "sp": "B",
+          "vi": "Anh ơi, em nhắn muộn vậy nha.",
+          "ko": "오빠, 나 늦게 연락했어."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa em còn thức hả? Sao vậy nè?",
+          "ko": "어, 너 아직 안 잤어? 왜 그래?"
+        },
+        {
+          "sp": "B",
+          "vi": "Em uống chút rượu, nhớ anh ghê.",
+          "ko": "나 술 좀 마셨어, 오빠 진짜 생각나."
+        },
+        {
+          "sp": "A",
+          "vi": "Thiệt hả? Anh cũng nhớ em nè.",
+          "ko": "진짜야? 나도 너 생각났어."
+        },
+        {
+          "sp": "B",
+          "vi": "Anh nói yêu em đi vậy.",
+          "ko": "오빠가 나 사랑한다고 말해."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa em say rồi hả? Anh thích em thôi nha.",
+          "ko": "어, 너 취했어? 나 그냥 너 좋아해."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa em gửi nhầm nhóm chat rồi!",
+          "ko": "어, 나 단체방에 잘못 보냈어!"
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa em gửi cả nhóm hả? Mắc cười ghê vậy!",
+          "ko": "어, 너 단체방에 보냈어? 웃기네 진짜!"
+        }
       ]
     },
-    { "id": 17, "topic": "채팅", "title": "전 여친이 그랬는데", "twist": "전 애인 못 잊음", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 17,
+      "topic": "채팅",
+      "title": "전 여친이 그랬는데",
+      "twist": "전 애인 못 잊음",
       "lines": [
-        {"sp":"A","vi":"Ex anh trước cũng hay nói vậy nha.","ko":"내 전 여친도 그렇게 말하곤 했어."},
-        {"sp":"B","vi":"Ủa anh còn nhớ ex hả? Em khác nè.","ko":"어, 오빠가 전 여친 아직 기억해? 나 달라."},
-        {"sp":"A","vi":"Anh thích em rồi, nhưng nhớ chút vậy.","ko":"나 너 좋아하게 됐어, 근데 좀 생각나."},
-        {"sp":"B","vi":"Thiệt hả? Anh quên em ấy đi nha.","ko":"진짜야? 오빠가 그 사람 잊어."},
-        {"sp":"A","vi":"Em dễ thương ghê, anh muốn gặp.","ko":"너 진짜 귀여워, 나 만나고 싶어."},
-        {"sp":"B","vi":"Ừ, mình gặp nhau được hông anh?","ko":"응, 우리 만날 수 있어 오빠?"},
-        {"sp":"A","vi":"Ủa đợi chút nha, anh vẫn nhớ ex nhiều.","ko":"어 잠깐만, 나 아직 전 여친 많이 생각나."},
-        {"sp":"B","vi":"Ủa anh chưa quên được hả? Mắc cười ghê vậy!","ko":"어, 오빠가 아직 못 잊었어? 웃기네 진짜!"}
+        {
+          "sp": "A",
+          "vi": "Ex anh trước cũng hay nói vậy nha.",
+          "ko": "내 전 여친도 그렇게 말하곤 했어."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa anh còn nhớ ex hả? Em khác nè.",
+          "ko": "어, 오빠가 전 여친 아직 기억해? 나 달라."
+        },
+        {
+          "sp": "A",
+          "vi": "Anh thích em rồi, nhưng nhớ chút vậy.",
+          "ko": "나 너 좋아하게 됐어, 근데 좀 생각나."
+        },
+        {
+          "sp": "B",
+          "vi": "Thiệt hả? Anh quên em ấy đi nha.",
+          "ko": "진짜야? 오빠가 그 사람 잊어."
+        },
+        {
+          "sp": "A",
+          "vi": "Em dễ thương ghê, anh muốn gặp.",
+          "ko": "너 진짜 귀여워, 나 만나고 싶어."
+        },
+        {
+          "sp": "B",
+          "vi": "Ừ, mình gặp nhau được hông anh?",
+          "ko": "응, 우리 만날 수 있어 오빠?"
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa đợi chút nha, anh vẫn nhớ ex nhiều.",
+          "ko": "어 잠깐만, 나 아직 전 여친 많이 생각나."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa anh chưa quên được hả? Mắc cười ghê vậy!",
+          "ko": "어, 오빠가 아직 못 잊었어? 웃기네 진짜!"
+        }
       ]
     },
-    { "id": 18, "topic": "약속", "title": "거의 다 왔어요", "twist": "결국 집에서 안 나옴(노쇼)", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 18,
+      "topic": "약속",
+      "title": "거의 다 왔어요",
+      "twist": "결국 집에서 안 나옴(노쇼)",
       "lines": [
-        {"sp":"A","vi":"Anh gần tới rồi nha em!","ko":"나 거의 다 왔어!"},
-        {"sp":"B","vi":"Ủa anh đến thật hả? Em cũng sẵn sàng nè.","ko":"어, 오빠가 진짜 오는 거야? 나도 준비됐어."},
-        {"sp":"A","vi":"Thiệt hả? Anh muốn gặp em ghê.","ko":"진짜야? 나 너 만나고 싶어 진짜."},
-        {"sp":"B","vi":"Ừ, em mặc đẹp rồi vậy. Anh tới nhanh đi.","ko":"응, 나 예쁘게 입었어. 오빠 빨리 와."},
-        {"sp":"A","vi":"Ủa đợi chút nha, anh vẫn ở nhà.","ko":"어 잠깐만, 나 아직 집에 있어."},
-        {"sp":"B","vi":"Ủa anh nói gần tới mà? Sao vậy?","ko":"어, 거의 다 왔다고 하더니? 왜 그래?"},
-        {"sp":"A","vi":"Anh lười ra ngoài quá, xin lỗi em nè.","ko":"나 나가기 너무 귀찮아, 미안해."},
-        {"sp":"B","vi":"Ủa anh không đi hả? Mắc cười ghê vậy!","ko":"어, 오빠가 안 오는 거야? 웃기네 진짜!"}
+        {
+          "sp": "A",
+          "vi": "Anh gần tới rồi nha em!",
+          "ko": "나 거의 다 왔어!"
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa anh đến thật hả? Em cũng sẵn sàng nè.",
+          "ko": "어, 오빠가 진짜 오는 거야? 나도 준비됐어."
+        },
+        {
+          "sp": "A",
+          "vi": "Thiệt hả? Anh muốn gặp em ghê.",
+          "ko": "진짜야? 나 너 만나고 싶어 진짜."
+        },
+        {
+          "sp": "B",
+          "vi": "Ừ, em mặc đẹp rồi vậy. Anh tới nhanh đi.",
+          "ko": "응, 나 예쁘게 입었어. 오빠 빨리 와."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa đợi chút nha, anh vẫn ở nhà.",
+          "ko": "어 잠깐만, 나 아직 집에 있어."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa anh nói gần tới mà? Sao vậy?",
+          "ko": "어, 거의 다 왔다고 하더니? 왜 그래?"
+        },
+        {
+          "sp": "A",
+          "vi": "Anh lười ra ngoài quá, xin lỗi em nè.",
+          "ko": "나 나가기 너무 귀찮아, 미안해."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa anh không đi hả? Mắc cười ghê vậy!",
+          "ko": "어, 오빠가 안 오는 거야? 웃기네 진짜!"
+        }
       ]
     },
-    { "id": 19, "topic": "데이팅앱", "title": "우리 잘 맞는 것 같아", "twist": "이틀 만에 결혼하자(급발진)", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 19,
+      "topic": "데이팅앱",
+      "title": "우리 잘 맞는 것 같아",
+      "twist": "이틀 만에 결혼하자(급발진)",
       "lines": [
-        {"sp":"A","vi":"Mình hợp nhau quá vậy nha em.","ko":"우리 잘 맞는 것 같아."},
-        {"sp":"B","vi":"Ủa anh thấy vậy hả? Em cũng thấy nè.","ko":"어, 오빠가 그렇게 생각해? 나도 그래."},
-        {"sp":"A","vi":"Anh thích em rồi, nói chuyện vui ghê.","ko":"나 너 좋아하게 됐어, 이야기하는 거 진짜 즐거워."},
-        {"sp":"B","vi":"Thiệt hả? Em cũng thích anh vậy.","ko":"진짜야? 나도 오빠 좋아해."},
-        {"sp":"A","vi":"Vậy mình gặp nhau sớm được hông?","ko":"그럼 우리 빨리 만날 수 있어?"},
-        {"sp":"B","vi":"Ừ, em muốn gặp anh nè.","ko":"응, 나 오빠 만나고 싶어."},
-        {"sp":"A","vi":"Ủa hay là mình cưới luôn đi? Hai ngày nữa.","ko":"어, 아니면 우리 그냥 결혼할까? 이틀 후에."},
-        {"sp":"B","vi":"Ủa anh nghiêm túc hả? Mắc cười ghê vậy!","ko":"어, 오빠 진지해? 웃기네 진짜!"}
+        {
+          "sp": "A",
+          "vi": "Mình hợp nhau quá vậy nha em.",
+          "ko": "우리 잘 맞는 것 같아."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa anh thấy vậy hả? Em cũng thấy nè.",
+          "ko": "어, 오빠가 그렇게 생각해? 나도 그래."
+        },
+        {
+          "sp": "A",
+          "vi": "Anh thích em rồi, nói chuyện vui ghê.",
+          "ko": "나 너 좋아하게 됐어, 이야기하는 거 진짜 즐거워."
+        },
+        {
+          "sp": "B",
+          "vi": "Thiệt hả? Em cũng thích anh vậy.",
+          "ko": "진짜야? 나도 오빠 좋아해."
+        },
+        {
+          "sp": "A",
+          "vi": "Vậy mình gặp nhau sớm được hông?",
+          "ko": "그럼 우리 빨리 만날 수 있어?"
+        },
+        {
+          "sp": "B",
+          "vi": "Ừ, em muốn gặp anh nè.",
+          "ko": "응, 나 오빠 만나고 싶어."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa hay là mình cưới luôn đi? Hai ngày nữa.",
+          "ko": "어, 아니면 우리 그냥 결혼할까? 이틀 후에."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa anh nghiêm túc hả? Mắc cười ghê vậy!",
+          "ko": "어, 오빠 진지해? 웃기네 진짜!"
+        }
       ]
     },
-    { "id": 20, "topic": "언어교류앱", "title": "주말엔 모임 가요", "twist": "알고보니 포교(종교 권유)", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 20,
+      "topic": "언어교류앱",
+      "title": "주말엔 모임 가요",
+      "twist": "알고보니 포교(종교 권유)",
       "lines": [
-        {"sp":"A","vi":"Cuối tuần em có đi gặp mặt hông nha?","ko":"주말에 모임 갈 거야?"},
-        {"sp":"B","vi":"Ủa anh mời em hả? Em cũng rảnh nè.","ko":"어, 오빠가 나 초대하는 거야? 나도 시간 있어."},
-        {"sp":"A","vi":"Thiệt hả? Anh thích nói chuyện với em.","ko":"진짜야? 나 너랑 이야기하는 거 좋아해."},
-        {"sp":"B","vi":"Ừ, em cũng thích anh vậy. Đi cùng anh đi.","ko":"응, 나도 오빠 좋아해. 같이 가자."},
-        {"sp":"A","vi":"Vậy mình luyện tiếng ở đó được nè.","ko":"그럼 거기서 언어 연습할 수 있어."},
-        {"sp":"B","vi":"Em muốn gặp anh ghê.","ko":"나 오빠 만나고 싶어 진짜."},
-        {"sp":"A","vi":"Ủa buổi gặp mặt là để nói về đức tin hả?","ko":"어, 모임이 신앙 이야기하는 거야?"},
-        {"sp":"B","vi":"Ừ anh đến nghe giảng nha, mắc cười ghê vậy!","ko":"응 오빠 와서 설교 들어, 웃기네 진짜!"}
+        {
+          "sp": "A",
+          "vi": "Cuối tuần em có đi gặp mặt hông nha?",
+          "ko": "주말에 모임 갈 거야?"
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa anh mời em hả? Em cũng rảnh nè.",
+          "ko": "어, 오빠가 나 초대하는 거야? 나도 시간 있어."
+        },
+        {
+          "sp": "A",
+          "vi": "Thiệt hả? Anh thích nói chuyện với em.",
+          "ko": "진짜야? 나 너랑 이야기하는 거 좋아해."
+        },
+        {
+          "sp": "B",
+          "vi": "Ừ, em cũng thích anh vậy. Đi cùng anh đi.",
+          "ko": "응, 나도 오빠 좋아해. 같이 가자."
+        },
+        {
+          "sp": "A",
+          "vi": "Vậy mình luyện tiếng ở đó được nè.",
+          "ko": "그럼 거기서 언어 연습할 수 있어."
+        },
+        {
+          "sp": "B",
+          "vi": "Em muốn gặp anh ghê.",
+          "ko": "나 오빠 만나고 싶어 진짜."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa buổi gặp mặt là để nói về đức tin hả?",
+          "ko": "어, 모임이 신앙 이야기하는 거야?"
+        },
+        {
+          "sp": "B",
+          "vi": "Ừ anh đến nghe giảng nha, mắc cười ghê vậy!",
+          "ko": "응 오빠 와서 설교 들어, 웃기네 진짜!"
+        }
       ]
     },
-    { "id": 21, "topic": "데이팅앱", "title": "어디서 일해요?", "twist": "알고보니 같은 회사 옆 부서", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 21,
+      "topic": "데이팅앱",
+      "title": "어디서 일해요?",
+      "twist": "알고보니 같은 회사 옆 부서",
       "lines": [
-        {"sp":"A","vi":"Em làm việc ở đâu vậy nha?","ko":"너 어디서 일해?"},
-        {"sp":"B","vi":"Ủa anh hỏi việc em hả? Em làm văn phòng nè.","ko":"어, 오빠가 내 일 물어? 나 사무실에서 일해."},
-        {"sp":"A","vi":"Thiệt hả? Anh cũng làm văn phòng vậy.","ko":"진짜야? 나도 사무실에서 일해."},
-        {"sp":"B","vi":"Ừ, em thích công việc nè. Anh làm gì?","ko":"응, 나 일 좋아해. 오빠는 뭐 해?"},
-        {"sp":"A","vi":"Anh thích em rồi, muốn biết thêm.","ko":"나 너 좋아하게 됐어, 더 알고 싶어."},
-        {"sp":"B","vi":"Em cũng thấy anh dễ thương ghê.","ko":"나도 오빠 진짜 귀여워."},
-        {"sp":"A","vi":"Ủa em làm công ty nào vậy? Anh thấy quen.","ko":"어, 너 어느 회사야? 나 익숙해."},
-        {"sp":"B","vi":"Ủa anh cùng công ty em hả? Phòng bên cạnh nè, mắc cười ghê!","ko":"어, 오빠가 나랑 같은 회사야? 옆 부서야, 웃기네 진짜!"}
+        {
+          "sp": "A",
+          "vi": "Em làm việc ở đâu vậy nha?",
+          "ko": "너 어디서 일해?"
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa anh hỏi việc em hả? Em làm văn phòng nè.",
+          "ko": "어, 오빠가 내 일 물어? 나 사무실에서 일해."
+        },
+        {
+          "sp": "A",
+          "vi": "Thiệt hả? Anh cũng làm văn phòng vậy.",
+          "ko": "진짜야? 나도 사무실에서 일해."
+        },
+        {
+          "sp": "B",
+          "vi": "Ừ, em thích công việc nè. Anh làm gì?",
+          "ko": "응, 나 일 좋아해. 오빠는 뭐 해?"
+        },
+        {
+          "sp": "A",
+          "vi": "Anh thích em rồi, muốn biết thêm.",
+          "ko": "나 너 좋아하게 됐어, 더 알고 싶어."
+        },
+        {
+          "sp": "B",
+          "vi": "Em cũng thấy anh dễ thương ghê.",
+          "ko": "나도 오빠 진짜 귀여워."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa em làm công ty nào vậy? Anh thấy quen.",
+          "ko": "어, 너 어느 회사야? 나 익숙해."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa anh cùng công ty em hả? Phòng bên cạnh nè, mắc cười ghê!",
+          "ko": "어, 오빠가 나랑 같은 회사야? 옆 부서야, 웃기네 진짜!"
+        }
       ]
     },
-    { "id": 22, "topic": "언어교류앱", "title": "베트남 사람이에요?", "twist": "한국인이 번역기 쓴 거 들통", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 22,
+      "topic": "언어교류앱",
+      "title": "베트남 사람이에요?",
+      "twist": "한국인이 번역기 쓴 거 들통",
       "lines": [
-        {"sp":"A","vi":"Em là người Việt hông nha?","ko":"너 베트남 사람이야?"},
-        {"sp":"B","vi":"Ủa anh hỏi gì vậy? Em Việt Nam nè.","ko":"어, 오빠가 뭘 물어? 나 베트남 사람이야."},
-        {"sp":"A","vi":"Thiệt hả? Anh muốn luyện tiếng Việt.","ko":"진짜야? 나 베트남어 연습하고 싶어."},
-        {"sp":"B","vi":"Ừ, em dạy anh nha. Anh nói được rồi vậy.","ko":"응, 내가 오빠 가르쳐 줄게. 오빠 이미 잘하네."},
-        {"sp":"A","vi":"Anh thích em rồi nè.","ko":"나 너 좋아하게 됐어."},
-        {"sp":"B","vi":"Em cũng thấy anh dễ thương ghê.","ko":"나도 오빠 진짜 귀여워."},
-        {"sp":"A","vi":"Ủa sao câu anh kỳ vậy?","ko":"어, 왜 내 문장이 이상해?"},
-        {"sp":"B","vi":"Ủa anh dùng máy dịch hả? Mắc cười ghê vậy!","ko":"어, 오빠가 번역기 쓴 거야? 웃기네 진짜!"}
+        {
+          "sp": "A",
+          "vi": "Em là người Việt hông nha?",
+          "ko": "너 베트남 사람이야?"
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa anh hỏi gì vậy? Em Việt Nam nè.",
+          "ko": "어, 오빠가 뭘 물어? 나 베트남 사람이야."
+        },
+        {
+          "sp": "A",
+          "vi": "Thiệt hả? Anh muốn luyện tiếng Việt.",
+          "ko": "진짜야? 나 베트남어 연습하고 싶어."
+        },
+        {
+          "sp": "B",
+          "vi": "Ừ, em dạy anh nha. Anh nói được rồi vậy.",
+          "ko": "응, 내가 오빠 가르쳐 줄게. 오빠 이미 잘하네."
+        },
+        {
+          "sp": "A",
+          "vi": "Anh thích em rồi nè.",
+          "ko": "나 너 좋아하게 됐어."
+        },
+        {
+          "sp": "B",
+          "vi": "Em cũng thấy anh dễ thương ghê.",
+          "ko": "나도 오빠 진짜 귀여워."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa sao câu anh kỳ vậy?",
+          "ko": "어, 왜 내 문장이 이상해?"
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa anh dùng máy dịch hả? Mắc cười ghê vậy!",
+          "ko": "어, 오빠가 번역기 쓴 거야? 웃기네 진짜!"
+        }
       ]
     },
-    { "id": 23, "topic": "채팅", "title": "일주일째 잠수", "twist": "온라인인 거 들키고 변명", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 23,
+      "topic": "채팅",
+      "title": "일주일째 잠수",
+      "twist": "온라인인 거 들키고 변명",
       "lines": [
-        {"sp":"B","vi":"Anh sao biến mất một tuần vậy nha?","ko":"오빠 왜 일주일째 잠수했어?"},
-        {"sp":"A","vi":"Ủa em nhắn anh hả? Anh bận quá nè.","ko":"어, 너가 나 보냈어? 나 너무 바빴어."},
-        {"sp":"B","vi":"Thiệt hả? Em thấy anh online suốt vậy.","ko":"진짜야? 나 오빠 계속 온라인인 거 봤어."},
-        {"sp":"A","vi":"Anh nhớ em rồi, xin lỗi nha.","ko":"나 너 생각났어, 미안해."},
-        {"sp":"B","vi":"Ừ, anh trả lời em đi vậy.","ko":"응, 오빠가 나한테 답장해."},
-        {"sp":"A","vi":"Anh thích em nè, sẽ nhắn nhiều hơn.","ko":"나 너 좋아해, 더 많이 연락할게."},
-        {"sp":"B","vi":"Ủa anh đang online mà không trả lời?","ko":"어, 오빠가 온라인인데 답장 안 해?"},
-        {"sp":"A","vi":"Anh quên điện thoại ở nhà vậy, mắc cười ghê!","ko":"나 휴대폰 집에 두고 왔어, 웃기네 진짜!"}
+        {
+          "sp": "B",
+          "vi": "Anh sao biến mất một tuần vậy nha?",
+          "ko": "오빠 왜 일주일째 잠수했어?"
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa em nhắn anh hả? Anh bận quá nè.",
+          "ko": "어, 너가 나 보냈어? 나 너무 바빴어."
+        },
+        {
+          "sp": "B",
+          "vi": "Thiệt hả? Em thấy anh online suốt vậy.",
+          "ko": "진짜야? 나 오빠 계속 온라인인 거 봤어."
+        },
+        {
+          "sp": "A",
+          "vi": "Anh nhớ em rồi, xin lỗi nha.",
+          "ko": "나 너 생각났어, 미안해."
+        },
+        {
+          "sp": "B",
+          "vi": "Ừ, anh trả lời em đi vậy.",
+          "ko": "응, 오빠가 나한테 답장해."
+        },
+        {
+          "sp": "A",
+          "vi": "Anh thích em nè, sẽ nhắn nhiều hơn.",
+          "ko": "나 너 좋아해, 더 많이 연락할게."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa anh đang online mà không trả lời?",
+          "ko": "어, 오빠가 온라인인데 답장 안 해?"
+        },
+        {
+          "sp": "A",
+          "vi": "Anh quên điện thoại ở nhà vậy, mắc cười ghê!",
+          "ko": "나 휴대폰 집에 두고 왔어, 웃기네 진짜!"
+        }
       ]
     },
-    { "id": 24, "topic": "데이팅앱", "title": "돈 걱정 말고 시켜", "twist": "계산할 때 더치페이 요구", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 24,
+      "topic": "데이팅앱",
+      "title": "돈 걱정 말고 시켜",
+      "twist": "계산할 때 더치페이 요구",
       "lines": [
-        {"sp":"A","vi":"Em đừng lo tiền nha, gọi gì cũng được.","ko":"돈 걱정 말고 원하는 거 시켜."},
-        {"sp":"B","vi":"Ủa anh trả hết hả? Em thích vậy nè.","ko":"어, 오빠가 다 내는 거야? 나 좋아해."},
-        {"sp":"A","vi":"Thiệt hả? Anh muốn em vui vậy.","ko":"진짜야? 나 너 기쁘게 해주고 싶어."},
-        {"sp":"B","vi":"Ừ, em gọi món đắt nè. Anh ổn hông?","ko":"응, 나 비싼 거 시킬게. 오빠 괜찮아?"},
-        {"sp":"A","vi":"Anh thích em rồi, gọi thoải mái đi.","ko":"나 너 좋아하게 됐어, 편하게 시켜."},
-        {"sp":"B","vi":"Em cũng thấy anh dễ thương ghê.","ko":"나도 오빠 진짜 귀여워."},
-        {"sp":"A","vi":"Ủa tính tiền rồi hả? Mình chia đôi nha.","ko":"어, 계산할 때야? 우리 더치페이 하자."},
-        {"sp":"B","vi":"Ủa anh nói đừng lo tiền mà? Mắc cười ghê vậy!","ko":"어, 돈 걱정 말라고 하더니? 웃기네 진짜!"}
+        {
+          "sp": "A",
+          "vi": "Em đừng lo tiền nha, gọi gì cũng được.",
+          "ko": "돈 걱정 말고 원하는 거 시켜."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa anh trả hết hả? Em thích vậy nè.",
+          "ko": "어, 오빠가 다 내는 거야? 나 좋아해."
+        },
+        {
+          "sp": "A",
+          "vi": "Thiệt hả? Anh muốn em vui vậy.",
+          "ko": "진짜야? 나 너 기쁘게 해주고 싶어."
+        },
+        {
+          "sp": "B",
+          "vi": "Ừ, em gọi món đắt nè. Anh ổn hông?",
+          "ko": "응, 나 비싼 거 시킬게. 오빠 괜찮아?"
+        },
+        {
+          "sp": "A",
+          "vi": "Anh thích em rồi, gọi thoải mái đi.",
+          "ko": "나 너 좋아하게 됐어, 편하게 시켜."
+        },
+        {
+          "sp": "B",
+          "vi": "Em cũng thấy anh dễ thương ghê.",
+          "ko": "나도 오빠 진짜 귀여워."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa tính tiền rồi hả? Mình chia đôi nha.",
+          "ko": "어, 계산할 때야? 우리 더치페이 하자."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa anh nói đừng lo tiền mà? Mắc cười ghê vậy!",
+          "ko": "어, 돈 걱정 말라고 하더니? 웃기네 진짜!"
+        }
       ]
     },
-    { "id": 25, "topic": "데이팅앱", "title": "키 180에 의사", "twist": "실물 보니 키도 직업도 거짓", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 25,
+      "topic": "데이팅앱",
+      "title": "키 180에 의사",
+      "twist": "실물 보니 키도 직업도 거짓",
       "lines": [
-        {"sp":"A","vi":"Anh cao 180, làm bác sĩ nha em.","ko":"나 키 180에 의사야."},
-        {"sp":"B","vi":"Ủa anh cao và bác sĩ hả? Em thích vậy nè.","ko":"어, 오빠가 키 크고 의사야? 나 좋아해."},
-        {"sp":"A","vi":"Thiệt hả? Anh muốn gặp em ghê.","ko":"진짜야? 나 너 만나고 싶어 진짜."},
-        {"sp":"B","vi":"Ừ, em cũng muốn thấy anh thật vậy.","ko":"응, 나도 오빠 실물 보고 싶어."},
-        {"sp":"A","vi":"Anh thích em rồi nè.","ko":"나 너 좋아하게 됐어."},
-        {"sp":"B","vi":"Em cũng thấy anh dễ thương.","ko":"나도 오빠 귀여워."},
-        {"sp":"A","vi":"Ủa gặp rồi hả? Anh không cao 180, cũng không phải bác sĩ.","ko":"어, 만났지? 나 키 180 아니고, 의사도 아니야."},
-        {"sp":"B","vi":"Ủa anh nói dối hết hả? Mắc cười ghê vậy!","ko":"어, 오빠가 다 거짓말이야? 웃기네 진짜!"}
+        {
+          "sp": "A",
+          "vi": "Anh cao 180, làm bác sĩ nha em.",
+          "ko": "나 키 180에 의사야."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa anh cao và bác sĩ hả? Em thích vậy nè.",
+          "ko": "어, 오빠가 키 크고 의사야? 나 좋아해."
+        },
+        {
+          "sp": "A",
+          "vi": "Thiệt hả? Anh muốn gặp em ghê.",
+          "ko": "진짜야? 나 너 만나고 싶어 진짜."
+        },
+        {
+          "sp": "B",
+          "vi": "Ừ, em cũng muốn thấy anh thật vậy.",
+          "ko": "응, 나도 오빠 실물 보고 싶어."
+        },
+        {
+          "sp": "A",
+          "vi": "Anh thích em rồi nè.",
+          "ko": "나 너 좋아하게 됐어."
+        },
+        {
+          "sp": "B",
+          "vi": "Em cũng thấy anh dễ thương.",
+          "ko": "나도 오빠 귀여워."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa gặp rồi hả? Anh không cao 180, cũng không phải bác sĩ.",
+          "ko": "어, 만났지? 나 키 180 아니고, 의사도 아니야."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa anh nói dối hết hả? Mắc cười ghê vậy!",
+          "ko": "어, 오빠가 다 거짓말이야? 웃기네 진짜!"
+        }
       ]
     },
-    { "id": 26, "topic": "데이팅앱", "title": "어느 학교 다녀?", "twist": "알고보니 고등학생 → 어른답게 정리", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 26,
+      "topic": "데이팅앱",
+      "title": "어느 학교 다녀?",
+      "twist": "알고보니 고등학생 → 어른답게 정리",
       "lines": [
-        {"sp":"A","vi":"Em đang học trường nào vậy? Kể anh nghe nha.","ko":"너는 어느 학교 다녀? 얘기해 봐."},
-        {"sp":"B","vi":"Ủa, hỏi trường học liền vậy hả anh? Em học trường đại học nè.","ko":"어? 학교부터 물어봐? 나 대학교 다녀."},
-        {"sp":"A","vi":"Đại học nào vậy em? Anh cũng từng học đại học mà.","ko":"어느 대학이야? 나도 대학 다녔거든."},
-        {"sp":"B","vi":"Trường em ở quận 1 nha, hơi mắc học phí ghê.","ko":"1군에 있는 학교야, 학비가 좀 비싸."},
-        {"sp":"A","vi":"Nghe hay vậy! Em thích ngành nào nhất?","ko":"멋지다! 제일 좋아하는 과가 뭐야?"},
-        {"sp":"B","vi":"Anh ơi, thật ra em còn học cấp 3 thôi... mới lớp 11 nè.","ko":"오빠, 사실 나 아직 고등학생이야... 11학년."},
-        {"sp":"A","vi":"Ủa thiệt hả? Vậy anh dừng ở đây nha, em còn nhỏ.","ko":"어 진짜야? 그럼 여기서 그만할게, 아직 어리잖아."},
-        {"sp":"B","vi":"Cảm ơn anh hiểu chuyện vậy. Em xin lỗi nha.","ko":"이해해 줘서 고마워. 미안해."}
+        {
+          "sp": "A",
+          "vi": "Em đang học trường nào vậy? Kể anh nghe nha.",
+          "ko": "너는 어느 학교 다녀? 얘기해 봐."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa, hỏi trường học liền vậy hả anh? Em học trường đại học nè.",
+          "ko": "어? 학교부터 물어봐? 나 대학교 다녀."
+        },
+        {
+          "sp": "A",
+          "vi": "Đại học nào vậy em? Anh cũng từng học đại học mà.",
+          "ko": "어느 대학이야? 나도 대학 다녔거든."
+        },
+        {
+          "sp": "B",
+          "vi": "Trường em ở quận 1 nha, hơi mắc học phí ghê.",
+          "ko": "1군에 있는 학교야, 학비가 좀 비싸."
+        },
+        {
+          "sp": "A",
+          "vi": "Nghe hay vậy! Em thích ngành nào nhất?",
+          "ko": "멋지다! 제일 좋아하는 과가 뭐야?"
+        },
+        {
+          "sp": "B",
+          "vi": "Anh ơi, thật ra em còn học cấp 3 thôi... mới lớp 11 nè.",
+          "ko": "오빠, 사실 나 아직 고등학생이야... 11학년."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa thiệt hả? Vậy anh dừng ở đây nha, em còn nhỏ.",
+          "ko": "어 진짜야? 그럼 여기서 그만할게, 아직 어리잖아."
+        },
+        {
+          "sp": "B",
+          "vi": "Cảm ơn anh hiểu chuyện vậy. Em xin lỗi nha.",
+          "ko": "이해해 줘서 고마워. 미안해."
+        }
       ]
     },
-    { "id": 27, "topic": "약속", "title": "우리 둘만 봐요", "twist": "혼자 온다더니 친구들 데려와 한턱 떠넘김", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 27,
+      "topic": "약속",
+      "title": "우리 둘만 봐요",
+      "twist": "혼자 온다더니 친구들 데려와 한턱 떠넘김",
       "lines": [
-        {"sp":"A","vi":"Em nói chỉ hai tụi mình thôi nha, anh hóng lắm.","ko":"우리 둘만이라고 했지, 진짜 기대돼."},
-        {"sp":"B","vi":"Ủa, anh nhớ thiệt đó hông? Em đi một mình nè.","ko":"어, 진짜 기억해? 나 혼자 갈게."},
-        {"sp":"A","vi":"Vậy tối nay mình gặp ở quán cà phê vậy?","ko":"그럼 오늘 밤 카페에서 만나자?"},
-        {"sp":"B","vi":"Được nha, em mặc đồ đẹp cho anh xem luôn.","ko":"좋아, 예쁘게 입고 갈게."},
-        {"sp":"A","vi":"Ghê vậy, anh cũng chuẩn bị sẵn rồi nè.","ko":"오, 나도 준비 다 했어."},
-        {"sp":"B","vi":"Anh ơi, thiệt ra em dẫn mấy đứa bạn theo luôn... tụi nó cũng muốn đi.","ko":"오빠, 사실 친구들 몇 명 데려왔어... 걔네도 가고 싶다 해서."},
-        {"sp":"A","vi":"Ủa hả? Vậy anh phải bao cả đám luôn hông?","ko":"어? 그럼 내가 다 사야 하는 거야?"},
-        {"sp":"B","vi":"Cảm ơn anh nha, hôm nay anh bao hết đi!","ko":"고마워, 오늘은 오빠가 다 사줘!"}
+        {
+          "sp": "A",
+          "vi": "Em nói chỉ hai tụi mình thôi nha, anh hóng lắm.",
+          "ko": "우리 둘만이라고 했지, 진짜 기대돼."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa, anh nhớ thiệt đó hông? Em đi một mình nè.",
+          "ko": "어, 진짜 기억해? 나 혼자 갈게."
+        },
+        {
+          "sp": "A",
+          "vi": "Vậy tối nay mình gặp ở quán cà phê vậy?",
+          "ko": "그럼 오늘 밤 카페에서 만나자?"
+        },
+        {
+          "sp": "B",
+          "vi": "Được nha, em mặc đồ đẹp cho anh xem luôn.",
+          "ko": "좋아, 예쁘게 입고 갈게."
+        },
+        {
+          "sp": "A",
+          "vi": "Ghê vậy, anh cũng chuẩn bị sẵn rồi nè.",
+          "ko": "오, 나도 준비 다 했어."
+        },
+        {
+          "sp": "B",
+          "vi": "Anh ơi, thiệt ra em dẫn mấy đứa bạn theo luôn... tụi nó cũng muốn đi.",
+          "ko": "오빠, 사실 친구들 몇 명 데려왔어... 걔네도 가고 싶다 해서."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa hả? Vậy anh phải bao cả đám luôn hông?",
+          "ko": "어? 그럼 내가 다 사야 하는 거야?"
+        },
+        {
+          "sp": "B",
+          "vi": "Cảm ơn anh nha, hôm nay anh bao hết đi!",
+          "ko": "고마워, 오늘은 오빠가 다 사줘!"
+        }
       ]
     },
-    { "id": 28, "topic": "데이팅앱", "title": "MBTI 뭐예요?", "twist": "궁합 안 맞다고 점쟁이한테 물어봄", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 28,
+      "topic": "데이팅앱",
+      "title": "MBTI 뭐예요?",
+      "twist": "궁합 안 맞다고 점쟁이한테 물어봄",
       "lines": [
-        {"sp":"A","vi":"Em MBTI gì vậy? Kể anh nghe nha.","ko":"너 MBTI 뭐야? 알려줘."},
-        {"sp":"B","vi":"Ủa, hỏi MBTI liền vậy hả? Em là ENFP nè.","ko":"어, MBTI부터 물어봐? 나 ENFP야."},
-        {"sp":"A","vi":"ENFP thiệt hả? Anh là INTJ nè, nghe hợp không?","ko":"ENFP 진짜? 나는 INTJ인데, 잘 맞아?"},
-        {"sp":"B","vi":"Hợp ghê đó anh, em thích người trầm tính nha.","ko":"잘 맞을 것 같아, 나 차분한 사람 좋아해."},
-        {"sp":"A","vi":"Vậy mình nói chuyện thêm đi em, anh cũng thích.","ko":"그럼 더 얘기하자, 나도 좋아."},
-        {"sp":"B","vi":"Anh ơi, em hỏi thầy bói rồi... nói tụi mình không hợp thiệt.","ko":"오빠, 나 점쟁이한테 물어봤어... 우리 안 맞는대."},
-        {"sp":"A","vi":"Ủa thiệt hả? Thầy bói nói vậy luôn?","ko":"어 진짜? 점쟁이가 그렇게 말해?"},
-        {"sp":"B","vi":"Ừ, em tin vậy. Mình dừng ở đây nha.","ko":"응, 나 믿어. 여기서 그만하자."}
+        {
+          "sp": "A",
+          "vi": "Em MBTI gì vậy? Kể anh nghe nha.",
+          "ko": "너 MBTI 뭐야? 알려줘."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa, hỏi MBTI liền vậy hả? Em là ENFP nè.",
+          "ko": "어, MBTI부터 물어봐? 나 ENFP야."
+        },
+        {
+          "sp": "A",
+          "vi": "ENFP thiệt hả? Anh là INTJ nè, nghe hợp không?",
+          "ko": "ENFP 진짜? 나는 INTJ인데, 잘 맞아?"
+        },
+        {
+          "sp": "B",
+          "vi": "Hợp ghê đó anh, em thích người trầm tính nha.",
+          "ko": "잘 맞을 것 같아, 나 차분한 사람 좋아해."
+        },
+        {
+          "sp": "A",
+          "vi": "Vậy mình nói chuyện thêm đi em, anh cũng thích.",
+          "ko": "그럼 더 얘기하자, 나도 좋아."
+        },
+        {
+          "sp": "B",
+          "vi": "Anh ơi, em hỏi thầy bói rồi... nói tụi mình không hợp thiệt.",
+          "ko": "오빠, 나 점쟁이한테 물어봤어... 우리 안 맞는대."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa thiệt hả? Thầy bói nói vậy luôn?",
+          "ko": "어 진짜? 점쟁이가 그렇게 말해?"
+        },
+        {
+          "sp": "B",
+          "vi": "Ừ, em tin vậy. Mình dừng ở đây nha.",
+          "ko": "응, 나 믿어. 여기서 그만하자."
+        }
       ]
     },
-    { "id": 29, "topic": "데이팅앱", "title": "커피 한잔 해요", "twist": "알고보니 유튜브 콘텐츠 촬영 중", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 29,
+      "topic": "데이팅앱",
+      "title": "커피 한잔 해요",
+      "twist": "알고보니 유튜브 콘텐츠 촬영 중",
       "lines": [
-        {"sp":"A","vi":"Em uống cà phê với anh một ly nha?","ko":"나랑 커피 한 잔 할까?"},
-        {"sp":"B","vi":"Ủa, mời cà phê liền vậy hả anh? Em thích lắm nè.","ko":"어, 바로 커피 사? 나 좋아해."},
-        {"sp":"A","vi":"Vậy mình gặp ở quán gần nhà em đi.","ko":"그럼 집 근처 카페에서 만나자."},
-        {"sp":"B","vi":"Được nha, em mặc đồ đẹp cho anh xem.","ko":"좋아, 예쁘게 입고 갈게."},
-        {"sp":"A","vi":"Ghê vậy, anh cũng chuẩn bị sẵn rồi.","ko":"오, 나도 준비 다 했어."},
-        {"sp":"B","vi":"Anh ơi, thiệt ra em đang quay YouTube nè...","ko":"오빠, 사실 나 유튜브 찍고 있어..."},
-        {"sp":"A","vi":"Ủa hả? Em quay anh luôn hông vậy?","ko":"어? 나도 찍는 거야?"},
-        {"sp":"B","vi":"Ừ, cảm ơn anh nha, clip này chắc hay ghê!","ko":"응, 고마워, 이 클립 대박일 거야!"}
+        {
+          "sp": "A",
+          "vi": "Em uống cà phê với anh một ly nha?",
+          "ko": "나랑 커피 한 잔 할까?"
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa, mời cà phê liền vậy hả anh? Em thích lắm nè.",
+          "ko": "어, 바로 커피 사? 나 좋아해."
+        },
+        {
+          "sp": "A",
+          "vi": "Vậy mình gặp ở quán gần nhà em đi.",
+          "ko": "그럼 집 근처 카페에서 만나자."
+        },
+        {
+          "sp": "B",
+          "vi": "Được nha, em mặc đồ đẹp cho anh xem.",
+          "ko": "좋아, 예쁘게 입고 갈게."
+        },
+        {
+          "sp": "A",
+          "vi": "Ghê vậy, anh cũng chuẩn bị sẵn rồi.",
+          "ko": "오, 나도 준비 다 했어."
+        },
+        {
+          "sp": "B",
+          "vi": "Anh ơi, thiệt ra em đang quay YouTube nè...",
+          "ko": "오빠, 사실 나 유튜브 찍고 있어..."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa hả? Em quay anh luôn hông vậy?",
+          "ko": "어? 나도 찍는 거야?"
+        },
+        {
+          "sp": "B",
+          "vi": "Ừ, cảm ơn anh nha, clip này chắc hay ghê!",
+          "ko": "응, 고마워, 이 클립 대박일 거야!"
+        }
       ]
     },
-    { "id": 30, "topic": "데이팅앱", "title": "다 맞춰줄게", "twist": "계산서 보고 인색하게 돌변", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 30,
+      "topic": "데이팅앱",
+      "title": "다 맞춰줄게",
+      "twist": "계산서 보고 인색하게 돌변",
       "lines": [
-        {"sp":"A","vi":"Em muốn gì anh đều chiều hết nha.","ko":"네가 원하는 거 다 맞춰줄게."},
-        {"sp":"B","vi":"Ủa thiệt hả anh? Em thích nghe vậy lắm nè.","ko":"어 진짜? 그런 말 진짜 좋아."},
-        {"sp":"A","vi":"Ừ, ăn gì cũng được, anh bao luôn.","ko":"응, 뭐 먹든 내가 다 살게."},
-        {"sp":"B","vi":"Vậy mình đi ăn hải sản đi anh, em thèm ghê.","ko":"그럼 해산물 먹으러 가자, 나 엄청 땡겨."},
-        {"sp":"A","vi":"Được nha, em chọn quán đi, anh theo.","ko":"좋아, 네가 가게 골라, 나 따라갈게."},
-        {"sp":"B","vi":"Quán này ngon lắm, chắc mắc chút nhưng đáng.","ko":"여기 맛있어, 좀 비싸도 괜찮아."},
-        {"sp":"A","vi":"Ủa hoá đơn này bao nhiêu vậy? Mắc ghê, chia đôi đi.","ko":"어 계산서가 얼마야? 너무 비싸, 반반 하자."},
-        {"sp":"B","vi":"Anh nói chiều hết mà, giờ vậy hả?","ko":"다 맞춰준다고 하더니 이제 이래?"}
+        {
+          "sp": "A",
+          "vi": "Em muốn gì anh đều chiều hết nha.",
+          "ko": "네가 원하는 거 다 맞춰줄게."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa thiệt hả anh? Em thích nghe vậy lắm nè.",
+          "ko": "어 진짜? 그런 말 진짜 좋아."
+        },
+        {
+          "sp": "A",
+          "vi": "Ừ, ăn gì cũng được, anh bao luôn.",
+          "ko": "응, 뭐 먹든 내가 다 살게."
+        },
+        {
+          "sp": "B",
+          "vi": "Vậy mình đi ăn hải sản đi anh, em thèm ghê.",
+          "ko": "그럼 해산물 먹으러 가자, 나 엄청 땡겨."
+        },
+        {
+          "sp": "A",
+          "vi": "Được nha, em chọn quán đi, anh theo.",
+          "ko": "좋아, 네가 가게 골라, 나 따라갈게."
+        },
+        {
+          "sp": "B",
+          "vi": "Quán này ngon lắm, chắc mắc chút nhưng đáng.",
+          "ko": "여기 맛있어, 좀 비싸도 괜찮아."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa hoá đơn này bao nhiêu vậy? Mắc ghê, chia đôi đi.",
+          "ko": "어 계산서가 얼마야? 너무 비싸, 반반 하자."
+        },
+        {
+          "sp": "B",
+          "vi": "Anh nói chiều hết mà, giờ vậy hả?",
+          "ko": "다 맞춰준다고 하더니 이제 이래?"
+        }
       ]
     },
-    { "id": 31, "topic": "데이팅앱", "title": "누구랑 친해요?", "twist": "알고보니 절친의 여친", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 31,
+      "topic": "데이팅앱",
+      "title": "누구랑 친해요?",
+      "twist": "알고보니 절친의 여친",
       "lines": [
-        {"sp":"A","vi":"Em thân với ai nhất vậy? Kể anh nghe nha.","ko":"너 누구랑 제일 친해? 알려줘."},
-        {"sp":"B","vi":"Ủa, hỏi thân ai liền hả anh? Em có mấy đứa bạn thân nè.","ko":"어, 바로 물어봐? 나 친한 친구 몇 명 있어."},
-        {"sp":"A","vi":"Bạn thân nam hay nữ vậy em? Anh tò mò ghê.","ko":"남자 친구야 여자 친구야? 궁금하다."},
-        {"sp":"B","vi":"Có một anh bạn thân lắm, tụi em hay đi chơi.","ko":"남자 친한 친구 한 명 있어, 자주 놀아."},
-        {"sp":"A","vi":"Vậy em thích kiểu người như vậy hông?","ko":"그럼 그런 스타일 좋아해?"},
-        {"sp":"B","vi":"Anh ơi, thật ra anh đó là bạn thân của anh... em là bạn gái ổng nè.","ko":"오빠, 사실 그 사람은 오빠 절친이야... 나 그 사람 여자친구."},
-        {"sp":"A","vi":"Ủa thiệt hả? Vậy anh dừng ngay nha, không được.","ko":"어 진짜? 그럼 바로 그만할게, 안 돼."},
-        {"sp":"B","vi":"Cảm ơn anh hiểu chuyện vậy. Em xin lỗi nha.","ko":"이해해 줘서 고마워. 미안해."}
+        {
+          "sp": "A",
+          "vi": "Em thân với ai nhất vậy? Kể anh nghe nha.",
+          "ko": "너 누구랑 제일 친해? 알려줘."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa, hỏi thân ai liền hả anh? Em có mấy đứa bạn thân nè.",
+          "ko": "어, 바로 물어봐? 나 친한 친구 몇 명 있어."
+        },
+        {
+          "sp": "A",
+          "vi": "Bạn thân nam hay nữ vậy em? Anh tò mò ghê.",
+          "ko": "남자 친구야 여자 친구야? 궁금하다."
+        },
+        {
+          "sp": "B",
+          "vi": "Có một anh bạn thân lắm, tụi em hay đi chơi.",
+          "ko": "남자 친한 친구 한 명 있어, 자주 놀아."
+        },
+        {
+          "sp": "A",
+          "vi": "Vậy em thích kiểu người như vậy hông?",
+          "ko": "그럼 그런 스타일 좋아해?"
+        },
+        {
+          "sp": "B",
+          "vi": "Anh ơi, thật ra anh đó là bạn thân của anh... em là bạn gái ổng nè.",
+          "ko": "오빠, 사실 그 사람은 오빠 절친이야... 나 그 사람 여자친구."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa thiệt hả? Vậy anh dừng ngay nha, không được.",
+          "ko": "어 진짜? 그럼 바로 그만할게, 안 돼."
+        },
+        {
+          "sp": "B",
+          "vi": "Cảm ơn anh hiểu chuyện vậy. Em xin lỗi nha.",
+          "ko": "이해해 줘서 고마워. 미안해."
+        }
       ]
     },
-    { "id": 32, "topic": "채팅", "title": "넌 나한테 특별해", "twist": "수십 명한테 복붙한 멘트", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 32,
+      "topic": "채팅",
+      "title": "넌 나한테 특별해",
+      "twist": "수십 명한테 복붙한 멘트",
       "lines": [
-        {"sp":"A","vi":"Em đặc biệt với anh lắm nha, thật đó.","ko":"너는 나한테 진짜 특별해."},
-        {"sp":"B","vi":"Ủa, anh nói vậy với em thôi hông?","ko":"어, 나한테만 그런 말하는 거야?"},
-        {"sp":"A","vi":"Ừ nè, em khác mấy người kia ghê.","ko":"응, 너는 다른 애들이랑 달라."},
-        {"sp":"B","vi":"Anh nói ngọt vậy em thích lắm nha.","ko":"그렇게 달콤하게 말하니까 좋아."},
-        {"sp":"A","vi":"Vậy mình gặp nhau đi em, anh hóng.","ko":"그럼 만나자, 나 기대돼."},
-        {"sp":"B","vi":"Anh ơi, em thấy anh gửi câu này cho mấy chục người luôn nè.","ko":"오빠, 나 보니까 오빠가 이 말 수십 명한테 보냈더라."},
-        {"sp":"A","vi":"Ủa thiệt hả? Anh copy paste thôi mà.","ko":"어 진짜? 그냥 복붙한 건데."},
-        {"sp":"B","vi":"Vậy em cũng không đặc biệt gì hết hả?","ko":"그럼 나도 별로 특별하지 않은 거야?"}
+        {
+          "sp": "A",
+          "vi": "Em đặc biệt với anh lắm nha, thật đó.",
+          "ko": "너는 나한테 진짜 특별해."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa, anh nói vậy với em thôi hông?",
+          "ko": "어, 나한테만 그런 말하는 거야?"
+        },
+        {
+          "sp": "A",
+          "vi": "Ừ nè, em khác mấy người kia ghê.",
+          "ko": "응, 너는 다른 애들이랑 달라."
+        },
+        {
+          "sp": "B",
+          "vi": "Anh nói ngọt vậy em thích lắm nha.",
+          "ko": "그렇게 달콤하게 말하니까 좋아."
+        },
+        {
+          "sp": "A",
+          "vi": "Vậy mình gặp nhau đi em, anh hóng.",
+          "ko": "그럼 만나자, 나 기대돼."
+        },
+        {
+          "sp": "B",
+          "vi": "Anh ơi, em thấy anh gửi câu này cho mấy chục người luôn nè.",
+          "ko": "오빠, 나 보니까 오빠가 이 말 수십 명한테 보냈더라."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa thiệt hả? Anh copy paste thôi mà.",
+          "ko": "어 진짜? 그냥 복붙한 건데."
+        },
+        {
+          "sp": "B",
+          "vi": "Vậy em cũng không đặc biệt gì hết hả?",
+          "ko": "그럼 나도 별로 특별하지 않은 거야?"
+        }
       ]
     },
-    { "id": 33, "topic": "데이팅앱", "title": "달랏에서 찍은 사진", "twist": "역검색으로 사진 도용 들통", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 33,
+      "topic": "데이팅앱",
+      "title": "달랏에서 찍은 사진",
+      "twist": "역검색으로 사진 도용 들통",
       "lines": [
-        {"sp":"A","vi":"Em ơi, ảnh này em chụp ở Đà Lạt hả? Đẹp ghê.","ko":"야, 이 사진 달랏에서 찍은 거야? 예쁘다."},
-        {"sp":"B","vi":"Ừ nha, em đi chơi với tụi bạn tuần trước nè.","ko":"응, 지난주에 친구들이랑 놀러 갔어."},
-        {"sp":"A","vi":"Vậy em thích Đà Lạt lắm hông? Anh cũng muốn đi.","ko":"달랏 진짜 좋아해? 나도 가고 싶다."},
-        {"sp":"B","vi":"Thích ghê luôn, anh đến thì em dẫn đi chơi nha.","ko":"엄청 좋아해, 오빠 오면 내가 안내해 줄게."},
-        {"sp":"A","vi":"Nghe hay vậy, em mặc đẹp trong ảnh nè.","ko":"좋다, 사진 속 너 옷도 예쁘다."},
-        {"sp":"B","vi":"Cảm ơn anh nha, em chọn góc chụp kỹ lắm.","ko":"고마워, 나 각도 잘 골라서 찍었어."},
-        {"sp":"A","vi":"Ủa, anh tìm ngược ảnh này... không phải em chụp thiệt hả?","ko":"어, 내가 역검색 해봤는데... 네가 찍은 거 아니야?"},
-        {"sp":"B","vi":"Anh ơi, em xin lỗi nha, ảnh đó em lấy từ mạng.","ko":"오빠, 미안해, 그 사진 인터넷에서 가져온 거야."}
+        {
+          "sp": "A",
+          "vi": "Em ơi, ảnh này em chụp ở Đà Lạt hả? Đẹp ghê.",
+          "ko": "야, 이 사진 달랏에서 찍은 거야? 예쁘다."
+        },
+        {
+          "sp": "B",
+          "vi": "Ừ nha, em đi chơi với tụi bạn tuần trước nè.",
+          "ko": "응, 지난주에 친구들이랑 놀러 갔어."
+        },
+        {
+          "sp": "A",
+          "vi": "Vậy em thích Đà Lạt lắm hông? Anh cũng muốn đi.",
+          "ko": "달랏 진짜 좋아해? 나도 가고 싶다."
+        },
+        {
+          "sp": "B",
+          "vi": "Thích ghê luôn, anh đến thì em dẫn đi chơi nha.",
+          "ko": "엄청 좋아해, 오빠 오면 내가 안내해 줄게."
+        },
+        {
+          "sp": "A",
+          "vi": "Nghe hay vậy, em mặc đẹp trong ảnh nè.",
+          "ko": "좋다, 사진 속 너 옷도 예쁘다."
+        },
+        {
+          "sp": "B",
+          "vi": "Cảm ơn anh nha, em chọn góc chụp kỹ lắm.",
+          "ko": "고마워, 나 각도 잘 골라서 찍었어."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa, anh tìm ngược ảnh này... không phải em chụp thiệt hả?",
+          "ko": "어, 내가 역검색 해봤는데... 네가 찍은 거 아니야?"
+        },
+        {
+          "sp": "B",
+          "vi": "Anh ơi, em xin lỗi nha, ảnh đó em lấy từ mạng.",
+          "ko": "오빠, 미안해, 그 사진 인터넷에서 가져온 거야."
+        }
       ]
     },
-    { "id": 34, "topic": "데이팅앱", "title": "돈 관리 좀 알려줘", "twist": "알고보니 보험 영업", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 34,
+      "topic": "데이팅앱",
+      "title": "돈 관리 좀 알려줘",
+      "twist": "알고보니 보험 영업",
       "lines": [
-        {"sp":"A","vi":"Em ơi, anh muốn học cách quản lý tiền, chỉ anh với nha.","ko":"야, 나 돈 관리 좀 배우고 싶은데, 알려줘."},
-        {"sp":"B","vi":"Ủa, anh hỏi tiền liền vậy hả? Em biết một chút nè.","ko":"어, 돈부터 물어봐? 나 조금 알아."},
-        {"sp":"A","vi":"Vậy em tiết kiệm sao cho khéo vậy? Kể nghe.","ko":"그럼 너 어떻게 저축 잘해? 말해봐."},
-        {"sp":"B","vi":"Em hay để dành mỗi tháng, không tiêu nhiều nha.","ko":"나 매달 조금씩 모아, 많이 안 써."},
-        {"sp":"A","vi":"Nghe hay ghê, em chỉ anh chi tiết đi.","ko":"멋지다, 자세히 알려줘."},
-        {"sp":"B","vi":"Anh ơi, thiệt ra em làm bảo hiểm... em có gói hay lắm nè.","ko":"오빠, 사실 나 보험 영업이야... 좋은 상품 있어."},
-        {"sp":"A","vi":"Ủa hả? Vậy em đang bán bảo hiểm cho anh luôn hông?","ko":"어? 그럼 나한테 보험 팔려고 한 거야?"},
-        {"sp":"B","vi":"Ừ, anh mua đi nha, lợi nhiều ghê luôn!","ko":"응, 사, 이득 엄청 많아!"}
+        {
+          "sp": "A",
+          "vi": "Em ơi, anh muốn học cách quản lý tiền, chỉ anh với nha.",
+          "ko": "야, 나 돈 관리 좀 배우고 싶은데, 알려줘."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa, anh hỏi tiền liền vậy hả? Em biết một chút nè.",
+          "ko": "어, 돈부터 물어봐? 나 조금 알아."
+        },
+        {
+          "sp": "A",
+          "vi": "Vậy em tiết kiệm sao cho khéo vậy? Kể nghe.",
+          "ko": "그럼 너 어떻게 저축 잘해? 말해봐."
+        },
+        {
+          "sp": "B",
+          "vi": "Em hay để dành mỗi tháng, không tiêu nhiều nha.",
+          "ko": "나 매달 조금씩 모아, 많이 안 써."
+        },
+        {
+          "sp": "A",
+          "vi": "Nghe hay ghê, em chỉ anh chi tiết đi.",
+          "ko": "멋지다, 자세히 알려줘."
+        },
+        {
+          "sp": "B",
+          "vi": "Anh ơi, thiệt ra em làm bảo hiểm... em có gói hay lắm nè.",
+          "ko": "오빠, 사실 나 보험 영업이야... 좋은 상품 있어."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa hả? Vậy em đang bán bảo hiểm cho anh luôn hông?",
+          "ko": "어? 그럼 나한테 보험 팔려고 한 거야?"
+        },
+        {
+          "sp": "B",
+          "vi": "Ừ, anh mua đi nha, lợi nhiều ghê luôn!",
+          "ko": "응, 사, 이득 엄청 많아!"
+        }
       ]
     },
-    { "id": 35, "topic": "데이팅앱", "title": "진지하게 만나요", "twist": "다음 달에 결혼함", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 35,
+      "topic": "데이팅앱",
+      "title": "진지하게 만나요",
+      "twist": "다음 달에 결혼함",
       "lines": [
-        {"sp":"A","vi":"Anh muốn gặp em nghiêm túc nha, không chơi đâu.","ko":"나 진지하게 만나고 싶어, 장난 아니야."},
-        {"sp":"B","vi":"Ủa, anh nói vậy thiệt hả? Em cũng thích nghe nè.","ko":"어, 진짜로 말해? 나도 좋아."},
-        {"sp":"A","vi":"Ừ, mình hẹn đi ăn tối đi em, anh bao.","ko":"응, 저녁 먹으러 가자, 내가 살게."},
-        {"sp":"B","vi":"Được nha, em mặc đẹp cho anh xem luôn.","ko":"좋아, 예쁘게 입고 갈게."},
-        {"sp":"A","vi":"Ghê vậy, anh hóng gặp em lắm.","ko":"오, 나 진짜 기대돼."},
-        {"sp":"B","vi":"Anh ơi, tháng sau em cưới rồi nè...","ko":"오빠, 다음 달에 나 결혼해..."},
-        {"sp":"A","vi":"Ủa thiệt hả? Vậy sao em còn nhắn anh vậy?","ko":"어 진짜? 그럼 왜 나한테 연락해?"},
-        {"sp":"B","vi":"Em xin lỗi nha, anh tìm người khác đi.","ko":"미안해, 다른 사람 찾아봐."}
+        {
+          "sp": "A",
+          "vi": "Anh muốn gặp em nghiêm túc nha, không chơi đâu.",
+          "ko": "나 진지하게 만나고 싶어, 장난 아니야."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa, anh nói vậy thiệt hả? Em cũng thích nghe nè.",
+          "ko": "어, 진짜로 말해? 나도 좋아."
+        },
+        {
+          "sp": "A",
+          "vi": "Ừ, mình hẹn đi ăn tối đi em, anh bao.",
+          "ko": "응, 저녁 먹으러 가자, 내가 살게."
+        },
+        {
+          "sp": "B",
+          "vi": "Được nha, em mặc đẹp cho anh xem luôn.",
+          "ko": "좋아, 예쁘게 입고 갈게."
+        },
+        {
+          "sp": "A",
+          "vi": "Ghê vậy, anh hóng gặp em lắm.",
+          "ko": "오, 나 진짜 기대돼."
+        },
+        {
+          "sp": "B",
+          "vi": "Anh ơi, tháng sau em cưới rồi nè...",
+          "ko": "오빠, 다음 달에 나 결혼해..."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa thiệt hả? Vậy sao em còn nhắn anh vậy?",
+          "ko": "어 진짜? 그럼 왜 나한테 연락해?"
+        },
+        {
+          "sp": "B",
+          "vi": "Em xin lỗi nha, anh tìm người khác đi.",
+          "ko": "미안해, 다른 사람 찾아봐."
+        }
       ]
     },
-    { "id": 36, "topic": "채팅", "title": "곧 회사 차려", "twist": "알고보니 빚 돌려막기", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 36,
+      "topic": "채팅",
+      "title": "곧 회사 차려",
+      "twist": "알고보니 빚 돌려막기",
       "lines": [
-        {"sp":"A","vi":"Em ơi, anh sắp lập công ty nè, hay không?","ko":"야, 나 곧 회사 차려, 어때?"},
-        {"sp":"B","vi":"Ủa thiệt hả anh? Nghe ghê luôn nè.","ko":"어 진짜? 멋지다."},
-        {"sp":"A","vi":"Ừ, làm ăn lớn, em ủng hộ anh nha.","ko":"응, 크게 할 거야, 응원해 줘."},
-        {"sp":"B","vi":"Em ủng hộ hết mình nha, anh giỏi ghê.","ko":"나 열심히 응원할게, 오빠 잘하네."},
-        {"sp":"A","vi":"Cảm ơn em, sau này anh bao em ăn ngon.","ko":"고마워, 나중에 맛있는 거 사줄게."},
-        {"sp":"B","vi":"Anh ơi, thật ra anh đang xoay nợ nè... không phải lập công ty.","ko":"오빠, 사실 나 빚 돌려막고 있어... 회사 차리는 거 아니야."},
-        {"sp":"A","vi":"Ủa hả? Vậy anh nói lập công ty để làm gì vậy?","ko":"어? 그럼 회사 차린다고 한 이유가 뭐야?"},
-        {"sp":"B","vi":"Em xin lỗi nha, anh đừng tin những lời đó.","ko":"미안해, 그런 말 믿지 마."}
+        {
+          "sp": "A",
+          "vi": "Em ơi, anh sắp lập công ty nè, hay không?",
+          "ko": "야, 나 곧 회사 차려, 어때?"
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa thiệt hả anh? Nghe ghê luôn nè.",
+          "ko": "어 진짜? 멋지다."
+        },
+        {
+          "sp": "A",
+          "vi": "Ừ, làm ăn lớn, em ủng hộ anh nha.",
+          "ko": "응, 크게 할 거야, 응원해 줘."
+        },
+        {
+          "sp": "B",
+          "vi": "Em ủng hộ hết mình nha, anh giỏi ghê.",
+          "ko": "나 열심히 응원할게, 오빠 잘하네."
+        },
+        {
+          "sp": "A",
+          "vi": "Cảm ơn em, sau này anh bao em ăn ngon.",
+          "ko": "고마워, 나중에 맛있는 거 사줄게."
+        },
+        {
+          "sp": "B",
+          "vi": "Anh ơi, thật ra anh đang xoay nợ nè... không phải lập công ty.",
+          "ko": "오빠, 사실 나 빚 돌려막고 있어... 회사 차리는 거 아니야."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa hả? Vậy anh nói lập công ty để làm gì vậy?",
+          "ko": "어? 그럼 회사 차린다고 한 이유가 뭐야?"
+        },
+        {
+          "sp": "B",
+          "vi": "Em xin lỗi nha, anh đừng tin những lời đó.",
+          "ko": "미안해, 그런 말 믿지 마."
+        }
       ]
     },
-    { "id": 37, "topic": "데이팅앱", "title": "우리 집 놀러 와", "twist": "전 여친과 아직 동거 중", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 37,
+      "topic": "데이팅앱",
+      "title": "우리 집 놀러 와",
+      "twist": "전 여친과 아직 동거 중",
       "lines": [
-        {"sp":"A","vi":"Em ơi, đến nhà anh chơi đi, anh nấu ăn cho.","ko":"야, 우리 집 놀러 와, 내가 요리해 줄게."},
-        {"sp":"B","vi":"Ủa thiệt hả anh? Em thích nhà anh lắm nè.","ko":"어 진짜? 오빠 집 가고 싶어."},
-        {"sp":"A","vi":"Ừ nha, nhà anh rộng, tụi mình thoải mái.","ko":"응, 집 넓어서 우리 편할 거야."},
-        {"sp":"B","vi":"Vậy em mang trái cây đến nha, anh thích gì?","ko":"그럼 나 과일 가져갈게, 뭐 좋아해?"},
-        {"sp":"A","vi":"Em mang gì cũng được, anh hóng gặp em.","ko":"뭐든 좋아, 나 진짜 기대돼."},
-        {"sp":"B","vi":"Anh ơi, em thấy ảnh ex anh trong nhà nè...","ko":"오빠, 나 집에 전 여친 사진 봤어..."},
-        {"sp":"A","vi":"Ủa hả? Thật ra anh còn ở chung với ex nè.","ko":"어? 사실 나 아직 전 여친이랑 같이 살아."},
-        {"sp":"B","vi":"Vậy sao anh mời em đến nhà vậy?","ko":"그럼 왜 나 집에 초대했어?"}
+        {
+          "sp": "A",
+          "vi": "Em ơi, đến nhà anh chơi đi, anh nấu ăn cho.",
+          "ko": "야, 우리 집 놀러 와, 내가 요리해 줄게."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa thiệt hả anh? Em thích nhà anh lắm nè.",
+          "ko": "어 진짜? 오빠 집 가고 싶어."
+        },
+        {
+          "sp": "A",
+          "vi": "Ừ nha, nhà anh rộng, tụi mình thoải mái.",
+          "ko": "응, 집 넓어서 우리 편할 거야."
+        },
+        {
+          "sp": "B",
+          "vi": "Vậy em mang trái cây đến nha, anh thích gì?",
+          "ko": "그럼 나 과일 가져갈게, 뭐 좋아해?"
+        },
+        {
+          "sp": "A",
+          "vi": "Em mang gì cũng được, anh hóng gặp em.",
+          "ko": "뭐든 좋아, 나 진짜 기대돼."
+        },
+        {
+          "sp": "B",
+          "vi": "Anh ơi, em thấy ảnh ex anh trong nhà nè...",
+          "ko": "오빠, 나 집에 전 여친 사진 봤어..."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa hả? Thật ra anh còn ở chung với ex nè.",
+          "ko": "어? 사실 나 아직 전 여친이랑 같이 살아."
+        },
+        {
+          "sp": "B",
+          "vi": "Vậy sao anh mời em đến nhà vậy?",
+          "ko": "그럼 왜 나 집에 초대했어?"
+        }
       ]
     },
-    { "id": 38, "topic": "채팅", "title": "주말에 만나자", "twist": "맨날 강아지 핑계로 회피", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 38,
+      "topic": "채팅",
+      "title": "주말에 만나자",
+      "twist": "맨날 강아지 핑계로 회피",
       "lines": [
-        {"sp":"A","vi":"Em ơi, cuối tuần mình gặp nhau đi nha.","ko":"야, 주말에 만나자."},
-        {"sp":"B","vi":"Ủa, anh muốn gặp em thiệt hả?","ko":"어, 진짜 만나고 싶어?"},
-        {"sp":"A","vi":"Ừ nè, anh hóng gặp em lắm ghê.","ko":"응, 나 진짜 기대돼."},
-        {"sp":"B","vi":"Được nha, nhưng em phải hỏi chó trước đã.","ko":"좋아, 근데 나 먼저 강아지한테 물어봐야 해."},
-        {"sp":"A","vi":"Chó em quyết định luôn hả? Hay vậy.","ko":"강아지가 결정해? 재밌네."},
-        {"sp":"B","vi":"Anh ơi, chó em không cho đi nè, nó nhớ em lắm.","ko":"오빠, 강아지가 못 가게 해, 나 너무 보고 싶어 해서."},
-        {"sp":"A","vi":"Ủa hả? Lần nào cũng chó vậy hông?","ko":"어? 맨날 강아지 핑계야?"},
-        {"sp":"B","vi":"Ừ, em xin lỗi nha, lần sau đi.","ko":"응, 미안해, 다음에 하자."}
+        {
+          "sp": "A",
+          "vi": "Em ơi, cuối tuần mình gặp nhau đi nha.",
+          "ko": "야, 주말에 만나자."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa, anh muốn gặp em thiệt hả?",
+          "ko": "어, 진짜 만나고 싶어?"
+        },
+        {
+          "sp": "A",
+          "vi": "Ừ nè, anh hóng gặp em lắm ghê.",
+          "ko": "응, 나 진짜 기대돼."
+        },
+        {
+          "sp": "B",
+          "vi": "Được nha, nhưng em phải hỏi chó trước đã.",
+          "ko": "좋아, 근데 나 먼저 강아지한테 물어봐야 해."
+        },
+        {
+          "sp": "A",
+          "vi": "Chó em quyết định luôn hả? Hay vậy.",
+          "ko": "강아지가 결정해? 재밌네."
+        },
+        {
+          "sp": "B",
+          "vi": "Anh ơi, chó em không cho đi nè, nó nhớ em lắm.",
+          "ko": "오빠, 강아지가 못 가게 해, 나 너무 보고 싶어 해서."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa hả? Lần nào cũng chó vậy hông?",
+          "ko": "어? 맨날 강아지 핑계야?"
+        },
+        {
+          "sp": "B",
+          "vi": "Ừ, em xin lỗi nha, lần sau đi.",
+          "ko": "응, 미안해, 다음에 하자."
+        }
       ]
     },
-    { "id": 39, "topic": "데이팅앱", "title": "영상통화로 봐요", "twist": "사진은 새파란데 실물 중년", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 39,
+      "topic": "데이팅앱",
+      "title": "영상통화로 봐요",
+      "twist": "사진은 새파란데 실물 중년",
       "lines": [
-        {"sp":"A","vi":"Em ơi, mình gọi video đi nha, anh muốn thấy mặt em.","ko":"야, 영상통화 하자, 얼굴 보고 싶어."},
-        {"sp":"B","vi":"Ủa, gọi video liền vậy hả? Em cũng thích nè.","ko":"어, 바로 영상통화? 나도 좋아."},
-        {"sp":"A","vi":"Ừ, ảnh em đẹp ghê, chắc ngoài đời còn đẹp hơn.","ko":"응, 사진 예쁘다, 실물은 더 예쁘겠지."},
-        {"sp":"B","vi":"Em cũng muốn thấy anh nha, anh có đẹp như ảnh không?","ko":"나도 오빠 보고 싶어, 사진처럼 예뻐?"},
-        {"sp":"A","vi":"Anh chuẩn bị sẵn rồi, em gọi đi.","ko":"나 준비 다 했어, 전화해."},
-        {"sp":"B","vi":"Anh ơi, thiệt ra ảnh đó em hồi trẻ nè... giờ em lớn rồi.","ko":"오빠, 사실 그 사진은 나 어릴 때야... 지금 나 나이 들었어."},
-        {"sp":"A","vi":"Ủa hả? Vậy em bao nhiêu tuổi thật vậy?","ko":"어? 그럼 진짜 나이가 몇 살이야?"},
-        {"sp":"B","vi":"Em bốn mươi rồi nha, anh đừng giận.","ko":"나 마흔이야, 화내지 마."}
+        {
+          "sp": "A",
+          "vi": "Em ơi, mình gọi video đi nha, anh muốn thấy mặt em.",
+          "ko": "야, 영상통화 하자, 얼굴 보고 싶어."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa, gọi video liền vậy hả? Em cũng thích nè.",
+          "ko": "어, 바로 영상통화? 나도 좋아."
+        },
+        {
+          "sp": "A",
+          "vi": "Ừ, ảnh em đẹp ghê, chắc ngoài đời còn đẹp hơn.",
+          "ko": "응, 사진 예쁘다, 실물은 더 예쁘겠지."
+        },
+        {
+          "sp": "B",
+          "vi": "Em cũng muốn thấy anh nha, anh có đẹp như ảnh không?",
+          "ko": "나도 오빠 보고 싶어, 사진처럼 예뻐?"
+        },
+        {
+          "sp": "A",
+          "vi": "Anh chuẩn bị sẵn rồi, em gọi đi.",
+          "ko": "나 준비 다 했어, 전화해."
+        },
+        {
+          "sp": "B",
+          "vi": "Anh ơi, thiệt ra ảnh đó em hồi trẻ nè... giờ em lớn rồi.",
+          "ko": "오빠, 사실 그 사진은 나 어릴 때야... 지금 나 나이 들었어."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa hả? Vậy em bao nhiêu tuổi thật vậy?",
+          "ko": "어? 그럼 진짜 나이가 몇 살이야?"
+        },
+        {
+          "sp": "B",
+          "vi": "Em bốn mươi rồi nha, anh đừng giận.",
+          "ko": "나 마흔이야, 화내지 마."
+        }
       ]
     },
-    { "id": 40, "topic": "직장", "title": "내가 매니저야", "twist": "사장이 알바생 압박 → 신고 경고", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 40,
+      "topic": "직장",
+      "title": "내가 매니저야",
+      "twist": "사장이 알바생 압박 → 신고 경고",
       "lines": [
-        {"sp":"A","vi":"Em ơi, anh là manager ở công ty nè, hay không?","ko":"야, 나 회사에서 매니저야, 어때?"},
-        {"sp":"B","vi":"Ủa, manager thiệt hả anh? Nghe ghê lắm nè.","ko":"어, 진짜 매니저야? 멋지다."},
-        {"sp":"A","vi":"Ừ nha, anh quản lý cả đám, em thích hông?","ko":"응, 나 사람들 다 관리해, 좋아?"},
-        {"sp":"B","vi":"Em thích người có trách nhiệm nha, anh giỏi ghê.","ko":"책임감 있는 사람 좋아해, 오빠 잘하네."},
-        {"sp":"A","vi":"Vậy mình hẹn đi ăn tối đi em, anh bao.","ko":"그럼 저녁 먹으러 가자, 내가 살게."},
-        {"sp":"B","vi":"Anh ơi, em nghe sếp anh ép nhân viên part-time nè...","ko":"오빠, 나 듣기로 사장이 알바생 압박한다던데..."},
-        {"sp":"A","vi":"Ủa hả? Vậy em định làm gì vậy?","ko":"어? 그럼 너 어떻게 하려고?"},
-        {"sp":"B","vi":"Em sẽ báo cáo nha, đừng ép tụi nó nữa.","ko":"나 신고할 거야, 더 이상 압박하지 마."}
+        {
+          "sp": "A",
+          "vi": "Em ơi, anh là manager ở công ty nè, hay không?",
+          "ko": "야, 나 회사에서 매니저야, 어때?"
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa, manager thiệt hả anh? Nghe ghê lắm nè.",
+          "ko": "어, 진짜 매니저야? 멋지다."
+        },
+        {
+          "sp": "A",
+          "vi": "Ừ nha, anh quản lý cả đám, em thích hông?",
+          "ko": "응, 나 사람들 다 관리해, 좋아?"
+        },
+        {
+          "sp": "B",
+          "vi": "Em thích người có trách nhiệm nha, anh giỏi ghê.",
+          "ko": "책임감 있는 사람 좋아해, 오빠 잘하네."
+        },
+        {
+          "sp": "A",
+          "vi": "Vậy mình hẹn đi ăn tối đi em, anh bao.",
+          "ko": "그럼 저녁 먹으러 가자, 내가 살게."
+        },
+        {
+          "sp": "B",
+          "vi": "Anh ơi, em nghe sếp anh ép nhân viên part-time nè...",
+          "ko": "오빠, 나 듣기로 사장이 알바생 압박한다던데..."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa hả? Vậy em định làm gì vậy?",
+          "ko": "어? 그럼 너 어떻게 하려고?"
+        },
+        {
+          "sp": "B",
+          "vi": "Em sẽ báo cáo nha, đừng ép tụi nó nữa.",
+          "ko": "나 신고할 거야, 더 이상 압박하지 마."
+        }
       ]
     },
-    { "id": 41, "topic": "채팅", "title": "이름 나이 직업이 뭐야", "twist": "취조하듯 신상 캐물음", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 41,
+      "topic": "채팅",
+      "title": "이름 나이 직업이 뭐야",
+      "twist": "취조하듯 신상 캐물음",
       "lines": [
-        {"sp":"A","vi":"Em tên gì, bao nhiêu tuổi, làm nghề gì vậy?","ko":"너 이름이 뭐야, 몇 살이야, 직업이 뭐야?"},
-        {"sp":"B","vi":"Ủa, hỏi hết một lượt vậy hả anh? Em tên Lan, hai mươi tư nè.","ko":"어, 한 번에 다 물어봐? 나 이름 란, 스물네 살이야."},
-        {"sp":"A","vi":"Lan hả, nghe dễ thương ghê. Em làm gì vậy?","ko":"란이야, 귀엽다. 뭐 해?"},
-        {"sp":"B","vi":"Em làm văn phòng nha, anh thì sao?","ko":"나 사무직이야, 오빠는?"},
-        {"sp":"A","vi":"Anh làm IT nè, mình hợp không em?","ko":"나 IT야, 우리 잘 맞아?"},
-        {"sp":"B","vi":"Anh ơi, em hỏi thêm nha, nhà anh ở đâu, có xe không, lương bao nhiêu?","ko":"오빠, 나 더 물어볼게, 집 어디야, 차 있어, 월급 얼마야?"},
-        {"sp":"A","vi":"Ủa hả? Em hỏi như cảnh sát vậy, nhiều ghê.","ko":"어? 경찰처럼 물어보네, 너무 많아."},
-        {"sp":"B","vi":"Em cần biết hết nha, không thì không nói chuyện tiếp.","ko":"나 다 알아야 해, 아니면 더 안 해."}
+        {
+          "sp": "A",
+          "vi": "Em tên gì, bao nhiêu tuổi, làm nghề gì vậy?",
+          "ko": "너 이름이 뭐야, 몇 살이야, 직업이 뭐야?"
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa, hỏi hết một lượt vậy hả anh? Em tên Lan, hai mươi tư nè.",
+          "ko": "어, 한 번에 다 물어봐? 나 이름 란, 스물네 살이야."
+        },
+        {
+          "sp": "A",
+          "vi": "Lan hả, nghe dễ thương ghê. Em làm gì vậy?",
+          "ko": "란이야, 귀엽다. 뭐 해?"
+        },
+        {
+          "sp": "B",
+          "vi": "Em làm văn phòng nha, anh thì sao?",
+          "ko": "나 사무직이야, 오빠는?"
+        },
+        {
+          "sp": "A",
+          "vi": "Anh làm IT nè, mình hợp không em?",
+          "ko": "나 IT야, 우리 잘 맞아?"
+        },
+        {
+          "sp": "B",
+          "vi": "Anh ơi, em hỏi thêm nha, nhà anh ở đâu, có xe không, lương bao nhiêu?",
+          "ko": "오빠, 나 더 물어볼게, 집 어디야, 차 있어, 월급 얼마야?"
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa hả? Em hỏi như cảnh sát vậy, nhiều ghê.",
+          "ko": "어? 경찰처럼 물어보네, 너무 많아."
+        },
+        {
+          "sp": "B",
+          "vi": "Em cần biết hết nha, không thì không nói chuyện tiếp.",
+          "ko": "나 다 알아야 해, 아니면 더 안 해."
+        }
       ]
     },
-    { "id": 42, "topic": "채팅", "title": "너 생각만 해", "twist": "더 어린 여동생 소개해 달라고(환승)", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 42,
+      "topic": "채팅",
+      "title": "너 생각만 해",
+      "twist": "더 어린 여동생 소개해 달라고(환승)",
       "lines": [
-        {"sp":"A","vi":"Em ơi, anh chỉ nghĩ về em thôi nha, thật đó.","ko":"야, 나 너만 생각해, 진짜야."},
-        {"sp":"B","vi":"Ủa, anh nói vậy với em thôi hông?","ko":"어, 나한테만 그런 말하는 거야?"},
-        {"sp":"A","vi":"Ừ nè, em khác mấy người kia ghê.","ko":"응, 너는 다른 애들이랑 달라."},
-        {"sp":"B","vi":"Anh ngọt vậy em thích lắm nha.","ko":"그렇게 달콤하니까 좋아."},
-        {"sp":"A","vi":"Vậy mình gặp nhau đi em, anh hóng.","ko":"그럼 만나자, 나 기대돼."},
-        {"sp":"B","vi":"Anh ơi, em có em gái nhỏ hơn nè... anh quen em ấy đi.","ko":"오빠, 나 더 어린 여동생 있어... 걔랑 사귀어."},
-        {"sp":"A","vi":"Ủa hả? Anh nói nghĩ em mà em giới thiệu em gái luôn?","ko":"어? 너만 생각한다고 했는데 여동생 소개해?"},
-        {"sp":"B","vi":"Ừ nha, em gái em dễ thương hơn nhiều.","ko":"응, 내 여동생이 훨씬 귀여워."}
+        {
+          "sp": "A",
+          "vi": "Em ơi, anh chỉ nghĩ về em thôi nha, thật đó.",
+          "ko": "야, 나 너만 생각해, 진짜야."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa, anh nói vậy với em thôi hông?",
+          "ko": "어, 나한테만 그런 말하는 거야?"
+        },
+        {
+          "sp": "A",
+          "vi": "Ừ nè, em khác mấy người kia ghê.",
+          "ko": "응, 너는 다른 애들이랑 달라."
+        },
+        {
+          "sp": "B",
+          "vi": "Anh ngọt vậy em thích lắm nha.",
+          "ko": "그렇게 달콤하니까 좋아."
+        },
+        {
+          "sp": "A",
+          "vi": "Vậy mình gặp nhau đi em, anh hóng.",
+          "ko": "그럼 만나자, 나 기대돼."
+        },
+        {
+          "sp": "B",
+          "vi": "Anh ơi, em có em gái nhỏ hơn nè... anh quen em ấy đi.",
+          "ko": "오빠, 나 더 어린 여동생 있어... 걔랑 사귀어."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa hả? Anh nói nghĩ em mà em giới thiệu em gái luôn?",
+          "ko": "어? 너만 생각한다고 했는데 여동생 소개해?"
+        },
+        {
+          "sp": "B",
+          "vi": "Ừ nha, em gái em dễ thương hơn nhiều.",
+          "ko": "응, 내 여동생이 훨씬 귀여워."
+        }
       ]
     },
-    { "id": 43, "topic": "데이팅앱", "title": "진지한 사람 찾아요", "twist": "결혼정보회사 가입 영업", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 43,
+      "topic": "데이팅앱",
+      "title": "진지한 사람 찾아요",
+      "twist": "결혼정보회사 가입 영업",
       "lines": [
-        {"sp":"A","vi":"Em ơi, anh đang tìm người nghiêm túc nha.","ko":"야, 나 진지한 사람 찾고 있어."},
-        {"sp":"B","vi":"Ủa, anh nói vậy thiệt hả? Em cũng vậy nè.","ko":"어, 진짜야? 나도 그래."},
-        {"sp":"A","vi":"Vậy mình nói chuyện thêm đi em, anh thích.","ko":"그럼 더 얘기하자, 나 좋아."},
-        {"sp":"B","vi":"Được nha, em thích người có trách nhiệm ghê.","ko":"좋아, 나 책임감 있는 사람 좋아해."},
-        {"sp":"A","vi":"Anh có trách nhiệm lắm nè, em tin anh đi.","ko":"나 책임감 많아, 믿어봐."},
-        {"sp":"B","vi":"Anh ơi, em làm ở công ty mai mối nè... anh đăng ký đi.","ko":"오빠, 나 결혼정보회사에서 일해... 가입해."},
-        {"sp":"A","vi":"Ủa hả? Vậy em đang bán dịch vụ cho anh luôn hông?","ko":"어? 그럼 나한테 서비스 팔려고 한 거야?"},
-        {"sp":"B","vi":"Ừ nha, anh mua gói này đi, chắc chắn tìm được người!","ko":"응, 이 패키지 사, 꼭 사람 찾을 거야!"}
+        {
+          "sp": "A",
+          "vi": "Em ơi, anh đang tìm người nghiêm túc nha.",
+          "ko": "야, 나 진지한 사람 찾고 있어."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa, anh nói vậy thiệt hả? Em cũng vậy nè.",
+          "ko": "어, 진짜야? 나도 그래."
+        },
+        {
+          "sp": "A",
+          "vi": "Vậy mình nói chuyện thêm đi em, anh thích.",
+          "ko": "그럼 더 얘기하자, 나 좋아."
+        },
+        {
+          "sp": "B",
+          "vi": "Được nha, em thích người có trách nhiệm ghê.",
+          "ko": "좋아, 나 책임감 있는 사람 좋아해."
+        },
+        {
+          "sp": "A",
+          "vi": "Anh có trách nhiệm lắm nè, em tin anh đi.",
+          "ko": "나 책임감 많아, 믿어봐."
+        },
+        {
+          "sp": "B",
+          "vi": "Anh ơi, em làm ở công ty mai mối nè... anh đăng ký đi.",
+          "ko": "오빠, 나 결혼정보회사에서 일해... 가입해."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa hả? Vậy em đang bán dịch vụ cho anh luôn hông?",
+          "ko": "어? 그럼 나한테 서비스 팔려고 한 거야?"
+        },
+        {
+          "sp": "B",
+          "vi": "Ừ nha, anh mua gói này đi, chắc chắn tìm được người!",
+          "ko": "응, 이 패키지 사, 꼭 사람 찾을 거야!"
+        }
       ]
     },
-    { "id": 44, "topic": "데이팅앱", "title": "이번 주말에 만나자", "twist": "알고보니 해외(캐나다) 거주", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 44,
+      "topic": "데이팅앱",
+      "title": "이번 주말에 만나자",
+      "twist": "알고보니 해외(캐나다) 거주",
       "lines": [
-        {"sp":"A","vi":"Em ơi, cuối tuần này mình gặp nhau đi nha.","ko":"야, 이번 주말에 만나자."},
-        {"sp":"B","vi":"Ủa, anh muốn gặp em thiệt hả?","ko":"어, 진짜 만나고 싶어?"},
-        {"sp":"A","vi":"Ừ nè, anh hóng gặp em lắm ghê.","ko":"응, 나 진짜 기대돼."},
-        {"sp":"B","vi":"Được nha, em cũng thích gặp anh.","ko":"좋아, 나도 오빠 만나고 싶어."},
-        {"sp":"A","vi":"Vậy mình hẹn quán cà phê đi em.","ko":"그럼 카페에서 만나자."},
-        {"sp":"B","vi":"Anh ơi, thật ra em đang ở Canada nè...","ko":"오빠, 사실 나 캐나다에 있어..."},
-        {"sp":"A","vi":"Ủa hả? Vậy làm sao gặp cuối tuần được?","ko":"어? 그럼 주말에 어떻게 만나?"},
-        {"sp":"B","vi":"Em xin lỗi nha, anh tìm người gần đi.","ko":"미안해, 가까운 사람 찾아봐."}
+        {
+          "sp": "A",
+          "vi": "Em ơi, cuối tuần này mình gặp nhau đi nha.",
+          "ko": "야, 이번 주말에 만나자."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa, anh muốn gặp em thiệt hả?",
+          "ko": "어, 진짜 만나고 싶어?"
+        },
+        {
+          "sp": "A",
+          "vi": "Ừ nè, anh hóng gặp em lắm ghê.",
+          "ko": "응, 나 진짜 기대돼."
+        },
+        {
+          "sp": "B",
+          "vi": "Được nha, em cũng thích gặp anh.",
+          "ko": "좋아, 나도 오빠 만나고 싶어."
+        },
+        {
+          "sp": "A",
+          "vi": "Vậy mình hẹn quán cà phê đi em.",
+          "ko": "그럼 카페에서 만나자."
+        },
+        {
+          "sp": "B",
+          "vi": "Anh ơi, thật ra em đang ở Canada nè...",
+          "ko": "오빠, 사실 나 캐나다에 있어..."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa hả? Vậy làm sao gặp cuối tuần được?",
+          "ko": "어? 그럼 주말에 어떻게 만나?"
+        },
+        {
+          "sp": "B",
+          "vi": "Em xin lỗi nha, anh tìm người gần đi.",
+          "ko": "미안해, 가까운 사람 찾아봐."
+        }
       ]
     },
-    { "id": 45, "topic": "데이팅앱", "title": "아가씨 참 예쁘네", "twist": "엄마가 아들 대신 채팅", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 45,
+      "topic": "데이팅앱",
+      "title": "아가씨 참 예쁘네",
+      "twist": "엄마가 아들 대신 채팅",
       "lines": [
-        {"sp":"A","vi":"Em ơi, em đẹp ghê vậy, anh thích nha.","ko":"야, 너 진짜 예쁘다, 좋아."},
-        {"sp":"B","vi":"Ủa, anh nói vậy với em thôi hông?","ko":"어, 나한테만 그런 말하는 거야?"},
-        {"sp":"A","vi":"Ừ nè, em khác mấy người kia lắm.","ko":"응, 너는 다른 애들이랑 달라."},
-        {"sp":"B","vi":"Anh ngọt vậy em thích nghe nha.","ko":"그렇게 달콤하니까 좋아."},
-        {"sp":"A","vi":"Vậy mình gặp nhau đi em, anh hóng.","ko":"그럼 만나자, 나 기대돼."},
-        {"sp":"B","vi":"Anh ơi, thật ra mẹ con em đang nhắn nè...","ko":"오빠, 사실 내 엄마가 채팅하고 있어..."},
-        {"sp":"A","vi":"Ủa hả? Mẹ em nhắn thay con trai luôn hả?","ko":"어? 엄마가 아들 대신 채팅한 거야?"},
-        {"sp":"B","vi":"Ừ nha, con trai em bận, anh thông cảm.","ko":"응, 아들 바빠서, 이해해 줘."}
+        {
+          "sp": "A",
+          "vi": "Em ơi, em đẹp ghê vậy, anh thích nha.",
+          "ko": "야, 너 진짜 예쁘다, 좋아."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa, anh nói vậy với em thôi hông?",
+          "ko": "어, 나한테만 그런 말하는 거야?"
+        },
+        {
+          "sp": "A",
+          "vi": "Ừ nè, em khác mấy người kia lắm.",
+          "ko": "응, 너는 다른 애들이랑 달라."
+        },
+        {
+          "sp": "B",
+          "vi": "Anh ngọt vậy em thích nghe nha.",
+          "ko": "그렇게 달콤하니까 좋아."
+        },
+        {
+          "sp": "A",
+          "vi": "Vậy mình gặp nhau đi em, anh hóng.",
+          "ko": "그럼 만나자, 나 기대돼."
+        },
+        {
+          "sp": "B",
+          "vi": "Anh ơi, thật ra mẹ con em đang nhắn nè...",
+          "ko": "오빠, 사실 내 엄마가 채팅하고 있어..."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa hả? Mẹ em nhắn thay con trai luôn hả?",
+          "ko": "어? 엄마가 아들 대신 채팅한 거야?"
+        },
+        {
+          "sp": "B",
+          "vi": "Ừ nha, con trai em bận, anh thông cảm.",
+          "ko": "응, 아들 바빠서, 이해해 줘."
+        }
       ]
     },
-    { "id": 46, "topic": "채팅", "title": "난 진실함을 중요시해", "twist": "사기 전과 고백", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 46,
+      "topic": "채팅",
+      "title": "난 진실함을 중요시해",
+      "twist": "사기 전과 고백",
       "lines": [
-        {"sp":"A","vi":"Em ơi, anh coi trọng sự thật thà lắm nha.","ko":"야, 나 진실함을 정말 중요하게 생각해."},
-        {"sp":"B","vi":"Ủa, anh nói vậy thiệt hả? Em cũng thích người thật.","ko":"어, 진짜야? 나도 진실한 사람 좋아해."},
-        {"sp":"A","vi":"Ừ nè, anh không thích nói dối ghê.","ko":"응, 나 거짓말 싫어해."},
-        {"sp":"B","vi":"Anh tốt vậy em thích nghe nha.","ko":"그렇게 착하니까 좋아."},
-        {"sp":"A","vi":"Vậy mình nói chuyện thêm đi em, anh tin em.","ko":"그럼 더 얘기하자, 나 너 믿어."},
-        {"sp":"B","vi":"Anh ơi, thật ra em từng bị án lừa đảo nè...","ko":"오빠, 사실 나 사기 전과 있어..."},
-        {"sp":"A","vi":"Ủa hả? Em nói thật vậy luôn hả?","ko":"어? 진짜로 말해?"},
-        {"sp":"B","vi":"Ừ, em muốn anh biết trước nha, xin lỗi.","ko":"응, 미리 알려주고 싶었어, 미안해."}
+        {
+          "sp": "A",
+          "vi": "Em ơi, anh coi trọng sự thật thà lắm nha.",
+          "ko": "야, 나 진실함을 정말 중요하게 생각해."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa, anh nói vậy thiệt hả? Em cũng thích người thật.",
+          "ko": "어, 진짜야? 나도 진실한 사람 좋아해."
+        },
+        {
+          "sp": "A",
+          "vi": "Ừ nè, anh không thích nói dối ghê.",
+          "ko": "응, 나 거짓말 싫어해."
+        },
+        {
+          "sp": "B",
+          "vi": "Anh tốt vậy em thích nghe nha.",
+          "ko": "그렇게 착하니까 좋아."
+        },
+        {
+          "sp": "A",
+          "vi": "Vậy mình nói chuyện thêm đi em, anh tin em.",
+          "ko": "그럼 더 얘기하자, 나 너 믿어."
+        },
+        {
+          "sp": "B",
+          "vi": "Anh ơi, thật ra em từng bị án lừa đảo nè...",
+          "ko": "오빠, 사실 나 사기 전과 있어..."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa hả? Em nói thật vậy luôn hả?",
+          "ko": "어? 진짜로 말해?"
+        },
+        {
+          "sp": "B",
+          "vi": "Ừ, em muốn anh biết trước nha, xin lỗi.",
+          "ko": "응, 미리 알려주고 싶었어, 미안해."
+        }
       ]
     },
-    { "id": 47, "topic": "데이팅앱", "title": "반가워요", "twist": "앱에서 3년 전 헤어진 전 애인과 재회", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 47,
+      "topic": "데이팅앱",
+      "title": "반가워요",
+      "twist": "앱에서 3년 전 헤어진 전 애인과 재회",
       "lines": [
-        {"sp":"A","vi":"Chào em nha, anh vui được gặp em.","ko":"안녕, 만나서 반가워."},
-        {"sp":"B","vi":"Ủa, chào anh, em cũng vui nè.","ko":"어, 안녕, 나도 반가워."},
-        {"sp":"A","vi":"Em đẹp ghê vậy, anh thích nha.","ko":"너 진짜 예쁘다, 좋아."},
-        {"sp":"B","vi":"Anh ngọt vậy em thích nghe.","ko":"그렇게 달콤하니까 좋아."},
-        {"sp":"A","vi":"Vậy mình nói chuyện thêm đi em.","ko":"그럼 더 얘기하자."},
-        {"sp":"B","vi":"Anh ơi, em nhận ra anh rồi... tụi mình chia tay ba năm trước nè.","ko":"오빠, 나 오빠 알아봤어... 우리 3년 전에 헤어졌어."},
-        {"sp":"A","vi":"Ủa thiệt hả? Vậy sao anh không nhớ em?","ko":"어 진짜? 그럼 왜 나 기억 못 해?"},
-        {"sp":"B","vi":"Em nhớ anh nha, nhưng thôi đi.","ko":"나 오빠 기억해, 하지만 그만하자."}
+        {
+          "sp": "A",
+          "vi": "Chào em nha, anh vui được gặp em.",
+          "ko": "안녕, 만나서 반가워."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa, chào anh, em cũng vui nè.",
+          "ko": "어, 안녕, 나도 반가워."
+        },
+        {
+          "sp": "A",
+          "vi": "Em đẹp ghê vậy, anh thích nha.",
+          "ko": "너 진짜 예쁘다, 좋아."
+        },
+        {
+          "sp": "B",
+          "vi": "Anh ngọt vậy em thích nghe.",
+          "ko": "그렇게 달콤하니까 좋아."
+        },
+        {
+          "sp": "A",
+          "vi": "Vậy mình nói chuyện thêm đi em.",
+          "ko": "그럼 더 얘기하자."
+        },
+        {
+          "sp": "B",
+          "vi": "Anh ơi, em nhận ra anh rồi... tụi mình chia tay ba năm trước nè.",
+          "ko": "오빠, 나 오빠 알아봤어... 우리 3년 전에 헤어졌어."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa thiệt hả? Vậy sao anh không nhớ em?",
+          "ko": "어 진짜? 그럼 왜 나 기억 못 해?"
+        },
+        {
+          "sp": "B",
+          "vi": "Em nhớ anh nha, nhưng thôi đi.",
+          "ko": "나 오빠 기억해, 하지만 그만하자."
+        }
       ]
     },
-    { "id": 48, "topic": "데이팅앱", "title": "내가 운동 도와줄게", "twist": "알고보니 PT 등록 영업", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 48,
+      "topic": "데이팅앱",
+      "title": "내가 운동 도와줄게",
+      "twist": "알고보니 PT 등록 영업",
       "lines": [
-        {"sp":"A","vi":"Em ơi, anh giúp em tập gym nha, anh biết cách.","ko":"야, 나 운동 도와줄게, 나 방법 알아."},
-        {"sp":"B","vi":"Ủa, anh tập giỏi thiệt hả? Em thích nè.","ko":"어, 진짜 잘해? 나 좋아."},
-        {"sp":"A","vi":"Ừ nè, anh chỉ em bài tập hiệu quả ghê.","ko":"응, 나 효과적인 운동 알려줄게."},
-        {"sp":"B","vi":"Anh tốt vậy em cảm ơn nha.","ko":"그렇게 착하니까 고마워."},
-        {"sp":"A","vi":"Vậy mình hẹn tập cùng đi em, anh hóng.","ko":"그럼 같이 운동하자, 나 기대돼."},
-        {"sp":"B","vi":"Anh ơi, thật ra em là PT nè... anh đăng ký lớp đi.","ko":"오빠, 사실 나 PT야... 수업 등록해."},
-        {"sp":"A","vi":"Ủa hả? Vậy anh giúp em mà em bán lớp luôn?","ko":"어? 내가 도와준다고 했는데 수업 팔아?"},
-        {"sp":"B","vi":"Ừ nha, anh mua gói này đi, chắc chắn đẹp!","ko":"응, 이 패키지 사, 꼭 예뻐질 거야!"}
+        {
+          "sp": "A",
+          "vi": "Em ơi, anh giúp em tập gym nha, anh biết cách.",
+          "ko": "야, 나 운동 도와줄게, 나 방법 알아."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa, anh tập giỏi thiệt hả? Em thích nè.",
+          "ko": "어, 진짜 잘해? 나 좋아."
+        },
+        {
+          "sp": "A",
+          "vi": "Ừ nè, anh chỉ em bài tập hiệu quả ghê.",
+          "ko": "응, 나 효과적인 운동 알려줄게."
+        },
+        {
+          "sp": "B",
+          "vi": "Anh tốt vậy em cảm ơn nha.",
+          "ko": "그렇게 착하니까 고마워."
+        },
+        {
+          "sp": "A",
+          "vi": "Vậy mình hẹn tập cùng đi em, anh hóng.",
+          "ko": "그럼 같이 운동하자, 나 기대돼."
+        },
+        {
+          "sp": "B",
+          "vi": "Anh ơi, thật ra em là PT nè... anh đăng ký lớp đi.",
+          "ko": "오빠, 사실 나 PT야... 수업 등록해."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa hả? Vậy anh giúp em mà em bán lớp luôn?",
+          "ko": "어? 내가 도와준다고 했는데 수업 팔아?"
+        },
+        {
+          "sp": "B",
+          "vi": "Ừ nha, anh mua gói này đi, chắc chắn đẹp!",
+          "ko": "응, 이 패키지 사, 꼭 예뻐질 거야!"
+        }
       ]
     },
-    { "id": 49, "topic": "채팅", "title": "무슨 책 읽어요?", "twist": "친구가 대신 채팅해준 거 들통", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 49,
+      "topic": "채팅",
+      "title": "무슨 책 읽어요?",
+      "twist": "친구가 대신 채팅해준 거 들통",
       "lines": [
-        {"sp":"A","vi":"Em ơi, em đang đọc sách gì vậy?","ko":"야, 너 무슨 책 읽고 있어?"},
-        {"sp":"B","vi":"Ủa, anh hỏi sách liền hả? Em đọc truyện nè.","ko":"어, 바로 책 물어봐? 나 소설 읽어."},
-        {"sp":"A","vi":"Truyện gì vậy em, kể anh nghe nha.","ko":"무슨 소설이야, 말해줘."},
-        {"sp":"B","vi":"Em thích sách lãng mạn ghê, anh thích không?","ko":"나 로맨스 좋아해, 오빠는?"},
-        {"sp":"A","vi":"Anh cũng thích nè, mình nói thêm đi.","ko":"나도 좋아, 더 얘기하자."},
-        {"sp":"B","vi":"Anh ơi, thật ra bạn em nhắn thay em nè...","ko":"오빠, 사실 내 친구가 대신 채팅했어..."},
-        {"sp":"A","vi":"Ủa hả? Vậy em không đọc sách thật hả?","ko":"어? 그럼 너 진짜 책 안 읽은 거야?"},
-        {"sp":"B","vi":"Em xin lỗi nha, bạn em giúp em thôi.","ko":"미안해, 친구가 도와준 거야."}
+        {
+          "sp": "A",
+          "vi": "Em ơi, em đang đọc sách gì vậy?",
+          "ko": "야, 너 무슨 책 읽고 있어?"
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa, anh hỏi sách liền hả? Em đọc truyện nè.",
+          "ko": "어, 바로 책 물어봐? 나 소설 읽어."
+        },
+        {
+          "sp": "A",
+          "vi": "Truyện gì vậy em, kể anh nghe nha.",
+          "ko": "무슨 소설이야, 말해줘."
+        },
+        {
+          "sp": "B",
+          "vi": "Em thích sách lãng mạn ghê, anh thích không?",
+          "ko": "나 로맨스 좋아해, 오빠는?"
+        },
+        {
+          "sp": "A",
+          "vi": "Anh cũng thích nè, mình nói thêm đi.",
+          "ko": "나도 좋아, 더 얘기하자."
+        },
+        {
+          "sp": "B",
+          "vi": "Anh ơi, thật ra bạn em nhắn thay em nè...",
+          "ko": "오빠, 사실 내 친구가 대신 채팅했어..."
+        },
+        {
+          "sp": "A",
+          "vi": "Ủa hả? Vậy em không đọc sách thật hả?",
+          "ko": "어? 그럼 너 진짜 책 안 읽은 거야?"
+        },
+        {
+          "sp": "B",
+          "vi": "Em xin lỗi nha, bạn em giúp em thôi.",
+          "ko": "미안해, 친구가 도와준 거야."
+        }
       ]
     },
-    { "id": 50, "topic": "데이팅앱", "title": "말주변은 없지만", "twist": "반전 없는 게 반전 — 진짜 진국", "grok": "2026-11-19 Grok 작성(뼈대만 주고 새로 씀)",
+    {
+      "id": 50,
+      "topic": "데이팅앱",
+      "title": "말주변은 없지만",
+      "twist": "반전 없는 게 반전 — 진짜 진국",
       "lines": [
-        {"sp":"A","vi":"Em ơi, anh không giỏi nói nha, nhưng anh thật.","ko":"야, 나 말주변 없어, 근데 진짜야."},
-        {"sp":"B","vi":"Ủa, anh nói vậy mà em thấy ngọt nè.","ko":"어, 그렇게 말하면서 달콤하네."},
-        {"sp":"A","vi":"Anh chỉ muốn gặp em thôi, không có gì khác.","ko":"나 그냥 너 만나고 싶어, 다른 거 없어."},
-        {"sp":"B","vi":"Anh đơn giản vậy em thích ghê.","ko":"그렇게 단순하니까 좋아."},
-        {"sp":"A","vi":"Vậy mình hẹn đi ăn đi em, anh bao.","ko":"그럼 밥 먹으러 가자, 내가 살게."},
-        {"sp":"B","vi":"Được nha, em cũng muốn gặp anh thiệt.","ko":"좋아, 나도 오빠 진짜 만나고 싶어."},
-        {"sp":"A","vi":"Anh không có trò gì đâu, em tin anh đi.","ko":"나 수작 없어, 믿어봐."},
-        {"sp":"B","vi":"Ừ, anh thật vậy em thích lắm nha.","ko":"응, 진짜 착하니까 엄청 좋아."}
+        {
+          "sp": "A",
+          "vi": "Em ơi, anh không giỏi nói nha, nhưng anh thật.",
+          "ko": "야, 나 말주변 없어, 근데 진짜야."
+        },
+        {
+          "sp": "B",
+          "vi": "Ủa, anh nói vậy mà em thấy ngọt nè.",
+          "ko": "어, 그렇게 말하면서 달콤하네."
+        },
+        {
+          "sp": "A",
+          "vi": "Anh chỉ muốn gặp em thôi, không có gì khác.",
+          "ko": "나 그냥 너 만나고 싶어, 다른 거 없어."
+        },
+        {
+          "sp": "B",
+          "vi": "Anh đơn giản vậy em thích ghê.",
+          "ko": "그렇게 단순하니까 좋아."
+        },
+        {
+          "sp": "A",
+          "vi": "Vậy mình hẹn đi ăn đi em, anh bao.",
+          "ko": "그럼 밥 먹으러 가자, 내가 살게."
+        },
+        {
+          "sp": "B",
+          "vi": "Được nha, em cũng muốn gặp anh thiệt.",
+          "ko": "좋아, 나도 오빠 진짜 만나고 싶어."
+        },
+        {
+          "sp": "A",
+          "vi": "Anh không có trò gì đâu, em tin anh đi.",
+          "ko": "나 수작 없어, 믿어봐."
+        },
+        {
+          "sp": "B",
+          "vi": "Ừ, anh thật vậy em thích lắm nha.",
+          "ko": "응, 진짜 착하니까 엄청 좋아."
+        }
       ]
     }
   ]

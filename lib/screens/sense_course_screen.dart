@@ -1,3 +1,6 @@
+import '../account/entitlement.dart';
+import '../account/locks.dart';
+import '../services/curriculum_config.dart';
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
@@ -79,6 +82,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
   }
 
   Future<void> _load() async {
+    await CurriculumConfig.instance.ensureLoaded(); // 무료 급 수(서버 freeSenseLevels)
     final d = await SenseCourse.load();
     final done = await SenseCourse.done();
     if (!mounted) return;
@@ -89,6 +93,17 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
   }
 
   Future<void> _open(int index) async {
+    // 이용권 잠금(PAYWALL_SPEC §2): 언어감각 2급부터 — 잠긴 급은 결제 화면
+    final d = _data;
+    if (d != null) {
+      final lv = SenseCourse.flat(d)[index].$1;
+      if (Locks.senseLevel(SenseCourse.visibleLevels(d).indexOf(lv))) {
+        await Entitlement.showPaywall(context);
+        if (mounted) setState(() {});
+        return;
+      }
+    }
+    if (!mounted) return;
     await _openFull(context, (_) => SenseLessonScreen(index: index));
     _load();
   }
@@ -116,11 +131,15 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
           style: const TextStyle(fontSize: 12, color: _C.muted)),
     ];
     var i = 0;
+    var li = 0;
     for (final lv in SenseCourse.visibleLevels(d)) {
+      final locked = Locks.senseLevel(li++);
       children.add(Padding(
         padding: const EdgeInsets.fromLTRB(2, 18, 2, 8),
-        child: Text('${lv['id']}  ${lv['title']}',
-            style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: _C.sumi)),
+        child: Row(children: [
+          Expanded(child: Text('${lv['id']}  ${lv['title']}', style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: _C.sumi))),
+          if (locked) const Icon(Icons.lock_rounded, size: 18, color: _C.muted),
+        ]),
       ));
       var n = 1;
       for (final ls in (lv['lessons'] as List).cast<Map<String, dynamic>>()) {
@@ -216,7 +235,9 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
     while (nextIdx < all.length && all[nextIdx].$2['kind'] == 'ref') {
       nextIdx++;
     }
-    if (nextIdx < all.length) {
+    final d = SenseCourse._cache;
+    final lockedNext = d != null && nextIdx < all.length && Locks.senseLevel(SenseCourse.visibleLevels(d).indexOf(all[nextIdx].$1));
+    if (nextIdx < all.length && !lockedNext) {
       Navigator.of(context).pushReplacement(
           MaterialPageRoute(builder: (_) => SenseLessonScreen(index: nextIdx)));
     } else {

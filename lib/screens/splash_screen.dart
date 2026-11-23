@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 
 import '../core/theme.dart';
+import '../core/embed_env.dart';
+import 'dialect_select_screen.dart';
 import 'login_screen.dart';
 
 /// 첫 화면 — daydream 종이톤: 브랜드 마크 + 잔잔한 로딩. 일정 시간 후 로그인으로.
@@ -27,7 +29,8 @@ class _SplashScreenState extends State<SplashScreen>
       Navigator.of(context).pushReplacement(
         PageRouteBuilder<void>(
           transitionDuration: const Duration(milliseconds: 600),
-          pageBuilder: (context, a, secondary) => const LoginScreen(),
+          // 통합 앱에서는 로그인 화면(실제 로그인 없는 시작 화면)을 건너뛴다 — 심사 점검 11-23(통합 앱 계정은 Talkverse 쪽에서)
+          pageBuilder: (context, a, secondary) => Embed.embedded ? const DialectSelectScreen() : const LoginScreen(),
           transitionsBuilder: (context, a, secondary, child) =>
               FadeTransition(opacity: a, child: child),
         ),

@@ -287,7 +287,6 @@
   }
  ],
  "twist_type": "emotion",
- "review": "2026-11-03 남부판에서 북부식으로 옮김(같은 내용·같은 장면 컷). Gemini 북부 검수 반영 + 남부 호칭 전환 구조 맞춤 / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-06 Gemini 3.1 Pro 재검수 반영 / 2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "speakers_f": {
   "A": "{name}",

@@ -1,5 +1,4 @@
 {
-  "_note": "새 회화(공통 원칙, 2026-11-03~) 남부판 편 목록 — 경로는 assets/data/dialogues/south/ 기준. 북부판이 생기면 index_north.json.",
   "episodes": [
     "R1/friends/r1_cafe_s1.json",
     "R1/life/r1_market_s1.json",

@@ -1,205 +1,389 @@
 {
-  "_note": "남부 어감종결사(공통+남부형). 북부 전용(nhé·nhỉ·ư·cơ·thế·đấy·này) 제외",
   "particles": [
     {
-      "particle": "ơi", "emoji": "🙋", "region": "common",
+      "particle": "ơi",
+      "emoji": "🙋",
+      "region": "common",
       "nuance": "부름·호격",
       "ko": "이름/호칭 + 아·야!  ·  모르는 사람엔 \"저기요\"",
       "examples": [
-        {"vi": "Anh ơi!", "ko": "저기요!/오빠!"},
-        {"vi": "Cha ơi!", "ko": "아빠!"},
-        {"vi": "Trời ơi!", "ko": "세상에!"}
+        {
+          "vi": "Anh ơi!",
+          "ko": "저기요!/오빠!"
+        },
+        {
+          "vi": "Cha ơi!",
+          "ko": "아빠!"
+        },
+        {
+          "vi": "Trời ơi!",
+          "ko": "세상에!"
+        }
       ]
     },
     {
-      "particle": "đi", "emoji": "👉", "region": "common",
+      "particle": "đi",
+      "emoji": "👉",
+      "region": "common",
       "nuance": "명령·권유",
       "ko": "~해(라)!  ·  청유 ~하자",
       "examples": [
-        {"vi": "Ăn đi!", "ko": "먹어!"},
-        {"vi": "Ăn cơm đi anh.", "ko": "밥 먹어, 오빠"},
-        {"vi": "Mình đi thôi!", "ko": "우리 가자!"}
+        {
+          "vi": "Ăn đi!",
+          "ko": "먹어!"
+        },
+        {
+          "vi": "Ăn cơm đi anh.",
+          "ko": "밥 먹어, 오빠"
+        },
+        {
+          "vi": "Mình đi thôi!",
+          "ko": "우리 가자!"
+        }
       ]
     },
     {
-      "particle": "vậy", "emoji": "🤔", "region": "south",
+      "particle": "vậy",
+      "emoji": "🤔",
+      "region": "south",
       "nuance": "의문 강조 (북부: thế)",
       "ko": "~야?/~어?  (강조하면 \"도대체\")",
       "examples": [
-        {"vi": "Sao vậy?", "ko": "왜 그래?"},
-        {"vi": "Cái này là cái gì vậy?", "ko": "이건 뭐야?"},
-        {"vi": "Anh đi đâu vậy?", "ko": "어디 가?"}
+        {
+          "vi": "Sao vậy?",
+          "ko": "왜 그래?"
+        },
+        {
+          "vi": "Cái này là cái gì vậy?",
+          "ko": "이건 뭐야?"
+        },
+        {
+          "vi": "Anh đi đâu vậy?",
+          "ko": "어디 가?"
+        }
       ]
     },
     {
-      "particle": "hả", "emoji": "😦", "region": "common",
+      "particle": "hả",
+      "emoji": "😦",
+      "region": "common",
       "nuance": "되물음·반문",
       "ko": "~라고?/~야?  (따질 땐 \"~냐?!\" 😤)",
       "examples": [
-        {"vi": "Thật hả?", "ko": "진짜?"},
-        {"vi": "Con gái hả?", "ko": "정말 딸이야?"}
+        {
+          "vi": "Thật hả?",
+          "ko": "진짜?"
+        },
+        {
+          "vi": "Con gái hả?",
+          "ko": "정말 딸이야?"
+        }
       ]
     },
     {
-      "particle": "à", "emoji": "💡", "region": "common",
+      "particle": "à",
+      "emoji": "💡",
+      "region": "common",
       "nuance": "가벼운 깨달음·확인",
       "ko": "~구나/~네",
       "examples": [
-        {"vi": "Vậy à?", "ko": "그렇구나?"},
-        {"vi": "Dễ thương quá à!", "ko": "귀엽다!"}
+        {
+          "vi": "Vậy à?",
+          "ko": "그렇구나?"
+        },
+        {
+          "vi": "Dễ thương quá à!",
+          "ko": "귀엽다!"
+        }
       ]
     },
     {
-      "particle": "mà", "emoji": "🙄", "region": "common",
+      "particle": "mà",
+      "emoji": "🙄",
+      "region": "common",
       "nuance": "강조·반박 (알잖아)",
       "ko": "~잖아(요)",
       "examples": [
-        {"vi": "Con biết mà.", "ko": "나도 알잖아"},
-        {"vi": "Xe cũng có con nít mà.", "ko": "아기가 타고 있잖아요"}
+        {
+          "vi": "Con biết mà.",
+          "ko": "나도 알잖아"
+        },
+        {
+          "vi": "Xe cũng có con nít mà.",
+          "ko": "아기가 타고 있잖아요"
+        }
       ]
     },
     {
-      "particle": "đó", "emoji": "👆", "region": "south",
+      "particle": "đó",
+      "emoji": "👆",
+      "region": "south",
       "nuance": "환기·지적 (북부: đấy)",
       "ko": "~야/~라니까",
       "examples": [
-        {"vi": "Xong rồi đó.", "ko": "다 됐어"},
-        {"vi": "Mình đang sai đó.", "ko": "이건 잘못하는 거야"}
+        {
+          "vi": "Xong rồi đó.",
+          "ko": "다 됐어"
+        },
+        {
+          "vi": "Mình đang sai đó.",
+          "ko": "이건 잘못하는 거야"
+        }
       ]
     },
     {
-      "particle": "nha", "emoji": "🥰", "region": "south",
+      "particle": "nha",
+      "emoji": "🥰",
+      "region": "south",
       "nuance": "부드러운 권유·다짐 (북부: nhé)",
       "ko": "~해 응?  ·  ~할게  ·  ~줘",
       "examples": [
-        {"vi": "Mai gặp nha!", "ko": "내일 봐!"},
-        {"vi": "Đợi em nha.", "ko": "나 기다려 줘"},
-        {"vi": "Nhớ tối nay nha.", "ko": "오늘 (약속) 잊지 마, 응?"}
+        {
+          "vi": "Mai gặp nha!",
+          "ko": "내일 봐!"
+        },
+        {
+          "vi": "Đợi em nha.",
+          "ko": "나 기다려 줘"
+        },
+        {
+          "vi": "Nhớ tối nay nha.",
+          "ko": "오늘 (약속) 잊지 마, 응?"
+        }
       ]
     },
     {
-      "particle": "nè", "emoji": "👋", "region": "south",
+      "particle": "nè",
+      "emoji": "👋",
+      "region": "south",
       "nuance": "주의환기 (자, 봐)",
       "ko": "문두 \"자,/봐,\" + 친근 어미",
       "examples": [
-        {"vi": "Xong rồi nè.", "ko": "자, 다 됐다"},
-        {"vi": "Ngoan nè.", "ko": "자, 착하지"}
+        {
+          "vi": "Xong rồi nè.",
+          "ko": "자, 다 됐다"
+        },
+        {
+          "vi": "Ngoan nè.",
+          "ko": "자, 착하지"
+        }
       ]
     },
     {
-      "particle": "chứ", "emoji": "😏", "region": "common",
+      "particle": "chứ",
+      "emoji": "😏",
+      "region": "common",
       "nuance": "당연·확신",
       "ko": "~지(요)  ·  당위 ~해야지",
       "examples": [
-        {"vi": "Biết chứ.", "ko": "알지"},
-        {"vi": "Về phải vui chứ.", "ko": "행복해야지"}
+        {
+          "vi": "Biết chứ.",
+          "ko": "알지"
+        },
+        {
+          "vi": "Về phải vui chứ.",
+          "ko": "행복해야지"
+        }
       ]
     },
     {
-      "particle": "thôi", "emoji": "🤏", "region": "common",
+      "particle": "thôi",
+      "emoji": "🤏",
+      "region": "common",
       "nuance": "한정·단념",
       "ko": "~할 뿐/그냥~  ·  단념 \"됐어/그만\"",
       "examples": [
-        {"vi": "Vậy thôi.", "ko": "그게 다야"},
-        {"vi": "Anh chỉ nói sự thật thôi.", "ko": "진실을 말했을 뿐이야"}
+        {
+          "vi": "Vậy thôi.",
+          "ko": "그게 다야"
+        },
+        {
+          "vi": "Anh chỉ nói sự thật thôi.",
+          "ko": "진실을 말했을 뿐이야"
+        }
       ]
     },
     {
-      "particle": "ha", "emoji": "😄", "region": "south",
+      "particle": "ha",
+      "emoji": "😄",
+      "region": "south",
       "nuance": "동의 구함·감탄 (북부: nhỉ)",
       "ko": "~네/~다, 그치?",
       "examples": [
-        {"vi": "Ngon quá ha.", "ko": "맛있네, 그치?"},
-        {"vi": "Đúng là con của ba Quân ha.", "ko": "그 아버지에 그 딸이네"}
+        {
+          "vi": "Ngon quá ha.",
+          "ko": "맛있네, 그치?"
+        },
+        {
+          "vi": "Đúng là con của ba Quân ha.",
+          "ko": "그 아버지에 그 딸이네"
+        }
       ]
     },
     {
-      "particle": "nghen", "emoji": "🥺", "region": "south",
+      "particle": "nghen",
+      "emoji": "🥺",
+      "region": "south",
       "nuance": "정 깊은 당부",
       "ko": "꼭 ~해 응  ·  ~할게",
       "examples": [
-        {"vi": "Nhớ qua nghen.", "ko": "꼭 와줘"},
-        {"vi": "Vô nhà nghen.", "ko": "들어와요, 응"}
+        {
+          "vi": "Nhớ qua nghen.",
+          "ko": "꼭 와줘"
+        },
+        {
+          "vi": "Vô nhà nghen.",
+          "ko": "들어와요, 응"
+        }
       ]
     },
     {
-      "particle": "ạ", "emoji": "🙇", "region": "common",
+      "particle": "ạ",
+      "emoji": "🙇",
+      "region": "common",
       "nuance": "공손",
       "ko": "문장을 존댓말로 (~요/~습니다)",
       "examples": [
-        {"vi": "Con chào cô chú ạ!", "ko": "어르신, 안녕하세요"},
-        {"vi": "Dạ, rồi ạ.", "ko": "네, 알겠습니다"}
+        {
+          "vi": "Con chào cô chú ạ!",
+          "ko": "어르신, 안녕하세요"
+        },
+        {
+          "vi": "Dạ, rồi ạ.",
+          "ko": "네, 알겠습니다"
+        }
       ]
     },
     {
-      "particle": "hen", "emoji": "😉", "region": "south",
+      "particle": "hen",
+      "emoji": "😉",
+      "region": "south",
       "nuance": "가벼운 확인·동의",
       "ko": "~해 응?/그치?",
       "examples": [
-        {"vi": "Vậy hen!", "ko": "그렇게 하자, 응?"}
+        {
+          "vi": "Vậy hen!",
+          "ko": "그렇게 하자, 응?"
+        }
       ]
     },
     {
-      "particle": "nhé", "emoji": "😊", "region": "north",
+      "particle": "nhé",
+      "emoji": "😊",
+      "region": "north",
       "nuance": "다정한 권유 (남부: nha)",
       "ko": "~해(요)  ·  ~할게",
       "examples": [
-        {"vi": "Cẩn thận nhé.", "ko": "조심해"},
-        {"vi": "Tạm biệt nhé!", "ko": "갈게요!"},
-        {"vi": "Đợi ở đây nhé.", "ko": "여기서 기다리세요"}
+        {
+          "vi": "Cẩn thận nhé.",
+          "ko": "조심해"
+        },
+        {
+          "vi": "Tạm biệt nhé!",
+          "ko": "갈게요!"
+        },
+        {
+          "vi": "Đợi ở đây nhé.",
+          "ko": "여기서 기다리세요"
+        }
       ]
     },
     {
-      "particle": "nhỉ", "emoji": "🤔", "region": "north",
+      "particle": "nhỉ",
+      "emoji": "🤔",
+      "region": "north",
       "nuance": "추측·동의 구함 (남부: ha)",
       "ko": "~지?/~을까?",
       "examples": [
-        {"vi": "Ở đâu nhỉ?", "ko": "어디 있지?"},
-        {"vi": "Đi tiếp nhỉ?", "ko": "갈까?"}
+        {
+          "vi": "Ở đâu nhỉ?",
+          "ko": "어디 있지?"
+        },
+        {
+          "vi": "Đi tiếp nhỉ?",
+          "ko": "갈까?"
+        }
       ]
     },
     {
-      "particle": "ư", "emoji": "😲", "region": "north",
+      "particle": "ư",
+      "emoji": "😲",
+      "region": "north",
       "nuance": "놀란 되물음",
       "ko": "~라고(요)?/~요?",
       "examples": [
-        {"vi": "Bốn người ư?", "ko": "네 명이라고?"},
-        {"vi": "Hạ Long ư?", "ko": "하롱이라고요?"}
+        {
+          "vi": "Bốn người ư?",
+          "ko": "네 명이라고?"
+        },
+        {
+          "vi": "Hạ Long ư?",
+          "ko": "하롱이라고요?"
+        }
       ]
     },
     {
-      "particle": "thế", "emoji": "🤔", "region": "north",
+      "particle": "thế",
+      "emoji": "🤔",
+      "region": "north",
       "nuance": "의문 강조 (남부: vậy)",
       "ko": "~야?/~어?  (강조 \"도대체\")",
       "examples": [
-        {"vi": "Sao thế?", "ko": "왜 그래?"},
-        {"vi": "Cái gì thế?", "ko": "이게 뭐야?"}
+        {
+          "vi": "Sao thế?",
+          "ko": "왜 그래?"
+        },
+        {
+          "vi": "Cái gì thế?",
+          "ko": "이게 뭐야?"
+        }
       ]
     },
     {
-      "particle": "đấy", "emoji": "👆", "region": "north",
+      "particle": "đấy",
+      "emoji": "👆",
+      "region": "north",
       "nuance": "환기·지적 (남부: đó)",
       "ko": "~야/~라니까",
       "examples": [
-        {"vi": "Của tôi đấy.", "ko": "내 거야"},
-        {"vi": "Cẩn thận đấy!", "ko": "조심해!"}
+        {
+          "vi": "Của tôi đấy.",
+          "ko": "내 거야"
+        },
+        {
+          "vi": "Cẩn thận đấy!",
+          "ko": "조심해!"
+        }
       ]
     },
     {
-      "particle": "này", "emoji": "👋", "region": "north",
+      "particle": "này",
+      "emoji": "👋",
+      "region": "north",
       "nuance": "주의환기 (남부: nè)",
       "ko": "자,/저기, ~",
       "examples": [
-        {"vi": "Này, đi đâu đấy?", "ko": "야, 어디 가?"}
+        {
+          "vi": "Này, đi đâu đấy?",
+          "ko": "야, 어디 가?"
+        }
       ]
     },
     {
-      "particle": "cơ", "emoji": "🥺", "region": "north",
+      "particle": "cơ",
+      "emoji": "🥺",
+      "region": "north",
       "nuance": "응석·강조",
       "ko": "~란 말이야/~인데",
       "examples": [
-        {"vi": "Không, cái kia cơ!", "ko": "아니, 저거란 말이야!"},
-        {"vi": "Em muốn cái đỏ cơ.", "ko": "난 빨간 게 좋단 말이야"}
+        {
+          "vi": "Không, cái kia cơ!",
+          "ko": "아니, 저거란 말이야!"
+        },
+        {
+          "vi": "Em muốn cái đỏ cơ.",
+          "ko": "난 빨간 게 좋단 말이야"
+        }
       ]
     }
   ]

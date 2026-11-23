@@ -1,5 +1,4 @@
 {
-  "_note": "홈 지도(Grok UX 시안 03 길거리 지도형, 사용자 선택 2026-11-02)의 장소 8곳. 주제 = 공통 회화 규칙의 8개 주제. episodes = 이미 있는 편을 장소별로 묶은 것('<저장소키>:<id>', 저장소키 r1·flirt·r2). x·y = 지도 그림(assets/images/home_map.jpg) 위 핀 위치(0~1 비율).",
   "places": [
     {
       "id": "cafe",

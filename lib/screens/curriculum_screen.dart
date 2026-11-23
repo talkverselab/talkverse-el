@@ -2,6 +2,8 @@ import 'dart:math';
 
 import 'package:flutter/material.dart';
 
+import '../account/entitlement.dart';
+import '../account/locks.dart';
 import '../core/app_prefs.dart';
 import '../core/theme.dart';
 import '../data/models/dialogue.dart';
@@ -21,15 +23,17 @@ class CurLevel {
   final List<String>? ids;
   final List<int> pick;
   final int pass;
-  const CurLevel(this.code, this.label, {this.desc = '', this.ids, this.pick = const [3, 5, 10], this.pass = 80});
+  final bool free; // 이용권 없이 열림(PAYWALL_SPEC §2)
+  const CurLevel(this.code, this.label, {this.desc = '', this.ids, this.pick = const [3, 5, 10], this.pass = 80, this.free = true});
+  bool get locked => Locks.stage(free);
 }
 
-const _legacyLevels = [CurLevel('1', '기초 회화'), CurLevel('2', '챗 대화')];
+const _legacyLevels = [CurLevel('1', '기초 회화'), CurLevel('2', '챗 대화', free: false)];
 
 List<CurLevel> get curLevels {
   final st = CurriculumConfig.instance.stages;
   if (st.isEmpty) return _legacyLevels;
-  return [for (final s in st) CurLevel('${s.n}', s.title, desc: s.desc, ids: s.dialogueIds, pick: s.pick, pass: s.pass)];
+  return [for (final s in st) CurLevel('${s.n}', s.title, desc: s.desc, ids: s.dialogueIds, pick: s.pick, pass: s.pass, free: s.free)];
 }
 
 CurLevel _levelOf(String? code) => curLevels.firstWhere((l) => l.code == code, orElse: () => curLevels.first);
@@ -177,6 +181,11 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
   List<String> get _levelIds => [for (final d in _all) _id(d)];
 
   Future<void> _chooseLevel(CurLevel l) async {
+    if (l.locked) {
+      // 잠긴 단계 — 숨기지 않고 결제 화면으로(PAYWALL_SPEC §3)
+      await Entitlement.showPaywall(context);
+      if (!mounted || l.locked) return setState(() {});
+    }
     await st.setLevel(l.code);
     _picked.clear();
     setState(() => _pickLevel = false);
@@ -306,7 +315,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
       ),
       body: _loading && !_pickLevel
           ? const Center(child: CircularProgressIndicator())
-          : _pickLevel
+          : _pickLevel || lv.locked // 지금 단계가 잠겼으면(이용권 끝남 등) 단계 고르기로
               ? _levelPicker()
               : _main(),
     );
@@ -333,6 +342,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
                   if (l.desc.isNotEmpty) Text(l.desc, style: const TextStyle(color: AppTheme.muted, fontSize: 12)),
                 ]),
               ),
+              if (l.locked) const Icon(Icons.lock_rounded, color: AppTheme.muted, size: 20),
               if (first && l == curLevels.first) _chip('추천', AppTheme.green),
               if (!first && st.level == l.code) _chip('지금', AppTheme.purple),
             ]),

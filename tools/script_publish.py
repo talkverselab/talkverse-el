@@ -77,6 +77,9 @@ def main():
     print(f'기준 rev {base["rev"]} — 바뀜 {len(chg)} 새로 {len(add)} 빠짐 {len(rem)}')
     if '--publish' not in sys.argv or not (chg or add or rem):
         return
+    # 작업 기록 칸(AI 이름·출처)이 남은 원고는 올리지 않는다(심사 점검 11-23 F) — 남았으면 python3 tools/strip_records.py
+    if subprocess.run([sys.executable, str(ROOT / 'tools/strip_records.py'), '--check'], cwd=ROOT).returncode != 0:
+        sys.exit(1)
     if subprocess.run([sys.executable, str(ROOT / 'tools/turn_lock.py')], cwd=ROOT).returncode != 0:
         sys.exit('턴 번호 잠금 경고 — 번호를 다시 매기지 말고 고친 뒤 다시')
     for p in chg + add:

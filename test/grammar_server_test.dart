@@ -38,4 +38,25 @@ void main() {
     final files = (base['files'] as Map).keys;
     expect(files, containsAll(['grammar/sense_course.json', 'particles/vi_particles.json', 'functionwords/vi_functionwords.json']));
   });
+
+  test('앱 묶음 원고에 작업 기록 칸(AI 이름·출처)이 없다 — 심사 점검 11-23', () {
+    const keys = {'review', 'grok', 'grok_rewrite', 'draft', 'prev', 'src', '_note'};
+    final bad = <String>[];
+    void walk(Object? o, String f) {
+      if (o is Map) {
+        for (final e in o.entries) {
+          if (keys.contains(e.key)) bad.add('$f#${e.key}');
+          walk(e.value, f);
+        }
+      } else if (o is List) {
+        for (final v in o) {
+          walk(v, f);
+        }
+      }
+    }
+    for (final f in Directory('assets/data').listSync(recursive: true).whereType<File>().where((f) => f.path.endsWith('.json') && !f.path.endsWith('script_rev.json'))) {
+      walk(json.decode(f.readAsStringSync().replaceFirst('\uFEFF', '')), f.path);
+    }
+    expect(bad, isEmpty);
+  });
 }

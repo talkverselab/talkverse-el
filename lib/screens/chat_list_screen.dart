@@ -1,3 +1,4 @@
+import '../account/locks.dart';
 import 'package:flutter/material.dart';
 
 import '../core/app_prefs.dart';
@@ -177,7 +178,7 @@ class _ChatListScreenState extends State<ChatListScreen> {
                     ],
                   ),
                 ),
-                const Icon(Icons.chevron_right_rounded, color: AppTheme.muted),
+                Icon(Locks.repo(_repo) ? Icons.lock_rounded : Icons.chevron_right_rounded, color: AppTheme.muted),
               ],
             ),
           ),

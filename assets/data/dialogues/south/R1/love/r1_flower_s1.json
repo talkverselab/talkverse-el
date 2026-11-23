@@ -3,7 +3,6 @@
  "region": "R1",
  "variant": "south",
  "place": "flower",
- "draft": true,
  "purpose": [
   "love"
  ],
@@ -22,7 +21,6 @@
  "twist_type": "emotion",
  "flags": [],
  "expressions": [],
- "review": "2026-11-06 초안, Grok 재작성 대기 / 2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정",
  "b_gender": "female",
  "turns": [
   {

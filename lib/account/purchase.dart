@@ -59,6 +59,14 @@ class Purchase {
     final raw = p.getString(pk('iap_owned2'));
     final m = <String, int>{if (raw != null) ...(jsonDecode(raw) as Map).map((k, v) => MapEntry('$k', (v as num).toInt()))};
     if ((p.getStringList(pk('iap_owned')) ?? const []).contains(code)) m['lang_${code}_life'] = 0; // 옛 저장 방식(평생 하나)
+    // PAYWALL_SPEC §4(11-23): <언어>_entitlement_v1 · 종합은 언어 공통 all_entitlement_v1 에도 — 통합 앱에서 언어를 바꿔도 유효
+    for (final k in [pk('entitlement_v1'), 'all_entitlement_v1']) {
+      final r = p.getString(k);
+      if (r == null) continue;
+      try {
+        (jsonDecode(r) as Map).forEach((id, v) => m['$id'] = (v as num).toInt());
+      } catch (_) {}
+    }
     owned.value = m;
     Account.user.addListener(_onAccount);
     if (kIsWeb || !(Platform.isIOS || Platform.isAndroid)) return;
@@ -68,7 +76,20 @@ class Purchase {
       if (!await InAppPurchase.instance.isAvailable()) return;
       final r = await InAppPurchase.instance.queryProductDetails({for (final x in list) x.id});
       products.value = {for (final d in r.productDetails) d.id: d};
+      // 시작 때 복원 조회(§4) — 안드로이드만 조용히. iOS 는 Apple ID 확인 창이 뜰 수 있어 「구매 복원」 단추로만
+      if (Platform.isAndroid && !Embed.embedded) await InAppPurchase.instance.restorePurchases();
     } catch (_) {}
+  }
+
+  /// 상품 정보를 스토어에서 다시 받는다(결제 화면 「다시 시도」). 받은 상품 수.
+  static Future<int> reloadProducts() async {
+    if (kIsWeb || !(Platform.isIOS || Platform.isAndroid)) return 0;
+    try {
+      if (!await InAppPurchase.instance.isAvailable()) return 0;
+      final r = await InAppPurchase.instance.queryProductDetails({for (final x in plans) x.id});
+      products.value = {for (final d in r.productDetails) d.id: d};
+    } catch (_) {}
+    return products.value.length;
   }
 
   /// 스토어 표시 가격(예 ₩3,900). 상품을 못 받았으면 null.
@@ -152,6 +173,9 @@ class Purchase {
     if (!keep) owned.value = {...owned.value, id: exp};
     final p = await SharedPreferences.getInstance();
     await p.setString(pk('iap_owned2'), jsonEncode(owned.value));
+    await p.setString(pk('entitlement_v1'), jsonEncode({for (final e in owned.value.entries) if (e.key.startsWith('lang_$lang') || e.key.startsWith('all_')) e.key: e.value}));
+    final all = {for (final e in owned.value.entries) if (e.key.startsWith('all_')) e.key: e.value};
+    if (all.isNotEmpty) await p.setString('all_entitlement_v1', jsonEncode(all));
     // 서버로 보낼 영수증 — 로그인 전이면 쌓아 두었다가 로그인 때 보낸다
     final rec = {
       'platform': Platform.isIOS ? 'ios' : 'android',
