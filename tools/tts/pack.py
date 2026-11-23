@@ -49,11 +49,15 @@ def main():
     UP = '--upload' in sys.argv; a = [x for x in sys.argv[1:] if x != '--upload']; wav, eps = a[0], a[1:]
     tmp = tempfile.mkdtemp(); q = lambda s: "'" + s.replace("'", "''") + "'"
     mf = f'{R}/data/tts/audio_{L.LANG}.json'
+    qf = f'{wav}/qa.json'; QA = json.load(open(qf, encoding='utf-8')) if os.path.exists(qf) else {}
+    low = lambda ep, num, tag, n: any(QA.get(f'{ep}/{num:02d}_{i}_{tag}.wav', {}).get('sim', 1) < QA.get(f'{ep}/{num:02d}_{i}_{tag}.wav', {}).get('min', 0) for i in range(n))
     for ep in eps:
-        rows = []
+        rows = []; drop = []
         for t in L.turns(ep):
             for g in 'mf':
                 x = t[g]; tag = 'c' if t['same'] else g; f = f"{tmp}/{ep}_{t['num']:02d}_{g}.mp4"
+                if low(ep, t['num'], tag, len(x['segs'])):   # 재생성 세 번 뒤에도 합격선(min) 미달 → 목록에 넣지 않음(앱은 기기 TTS)
+                    drop.append(f"{t['num']}{g}"); continue
                 d = build(wav, ep, t['num'], tag, len(x['segs']), f, tmp)
                 rows.append(dict(turn=t['num'], voice=g, speaker=x['voice'], emotion='+'.join(s[0] for s in x['segs']), key=f"audio/{L.LANG}/{ep}/{t['num']:02d}_{g}.mp4",
                                  sha1=hashlib.sha1(open(f, 'rb').read()).hexdigest(), ms=int(d * 1000), text=x['text'], reading=x['reading'], rd=x['rd'], ko=x['ko'], f=f))
@@ -73,6 +77,8 @@ def main():
         M = json.load(open(mf, encoding='utf-8')) if os.path.exists(mf) else {}
         M[ep] = [{k: v for k, v in r.items() if k not in ('f', 'text', 'reading', 'rd', 'ko')} for r in rows]
         json.dump(M, open(mf, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+        if drop:
+            print('불합격', ep, ' '.join(drop), flush=True)
         print(ep, len(rows), '줄', sum(r['ms'] for r in rows) // 1000, '초', '올림' if UP else '안 올림', flush=True)
 
 

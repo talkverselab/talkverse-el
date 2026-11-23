@@ -7,6 +7,7 @@ import difflib, glob, json, os, re, shutil, subprocess, sys
 import mlx_whisper
 import ttslib as L
 M = 'mlx-community/whisper-large-v3-turbo'
+MIN = float(os.environ.get('QA_MIN', '0.72'))   # 합격선(uk 2026-11-23 바뀐 줄 0.85). 이 값으로 새로 잰 조각엔 min 을 남겨 pack.py 가 미달 줄을 목록에서 뺀다
 norm = lambda s: re.sub(r'[\W_]+', '', s.lower(), flags=re.U)   # 베트남어: 성조 부호 포함 소문자, 공백·문장부호 제거
 
 
@@ -46,12 +47,14 @@ def main():
                 q.update(sim=0.0, ok=False); bad += 1; continue
             if 'sim' not in q:
                 q['sim'], q['dur'] = score(f, text)
+                if MIN != 0.72:
+                    q['min'] = MIN
             for c in sorted(glob.glob(f'{wav}/retake/{k[:-4]}.t*.wav')):          # 받아 온 재생성본 중 더 나은 것을 본 파일로
                 s, d = score(c, text)
                 if s > q['sim']:
                     shutil.copy(c, f); q['sim'], q['dur'] = s, d
                 os.remove(c)
-            q['ok'] = q['sim'] >= 0.72
+            q['ok'] = q['sim'] >= q.get('min', 0.72)
             if not q['ok']:
                 bad += 1
                 if q['tries'] < 3:
