@@ -21,8 +21,8 @@
 "dialogues/north/R1/love/r1_park_s2.json": "dc85b044d64e",
 "dialogues/north/R1/love/r1_park_s3.json": "a4fc727bae47",
 "dialogues/north/R1/love/r1_school_s1.json": "4f86c3cf8586",
-"dialogues/north/R1/study/r1_school_s2.json": "b422c4a87bfc",
-"dialogues/north/R1/study/r1_school_s3.json": "8b0f0be30820",
+"dialogues/north/R1/study/r1_school_s2.json": "0b703511de59",
+"dialogues/north/R1/study/r1_school_s3.json": "ed2c3d762e5d",
 "dialogues/north/R1/travel/r1_moto_s1.json": "97f01aa492b9",
 "dialogues/north/R1/travel/r1_moto_s2.json": "ff172023d573",
 "dialogues/north/R1/travel/r1_moto_s3.json": "227bc0621431",
@@ -159,12 +159,12 @@
 "dialogues/south/R1/work/r1_office_s8.json": "f47aff05bb61",
 "dialogues/south/index.json": "f43ba50b033f",
 "dialogues/vi_flirt_dialogues.json": "4891d4b977e2",
-"dialogues/vi_r1_dialogues.json": "7f5f3fa6b14f",
+"dialogues/vi_r1_dialogues.json": "9130b0bea284",
 "dialogues/vi_r2_dialogues.json": "aca363707f69",
 "functionwords/vi_functionwords.json": "4155d726af57",
 "grammar/sense_course.json": "d6f8f6607a08",
 "map_places.json": "f26e62fc87ca",
 "particles/vi_particles.json": "7c4405f08fd9"
 },
-"rev": 11
+"rev": 12
 }

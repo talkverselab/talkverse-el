@@ -42,7 +42,6 @@ lỡ,러,7,Tại… lỡ có ai cần thì em cho mượn.,south
 chữ,쯔,7,Dạ bấm rồi. Máy hiện chữ gì vậy cô?,south
 khỏi,코이,7,Thôi khỏi đổi. Bông hồng đó để anh giữ luôn nha!,south
 đỏ,도,7,Dạ ủa sao đỏ lè hết vậy cô?,south
-chịu,찌우,6,"Ha ha, hát hay thế mà chả chịu nhận.",north
 thành,탄,6,"Ha ha, anh nói ngọt thành ngon thế. Được rồi ạ.",north
 toàn,또안,6,"Ôi, cả phố toàn dùng mật khẩu của bà rồi! Thôi chết!",north
 gần,건,6,Hồ Tây à? Gần đây thôi.,north
@@ -115,7 +114,7 @@ nặng,낭,3,"Ôi, khách sạn cấm mang sầu riêng vào đấy! Mùi nặng
 đẹp trai,뎁 짜이,3,"Để anh chụp. Ồ, ảnh này anh đẹp trai quá!",north
 tập thể dục,떱 테 죽,3,"Cháu ơi, tập thể dục với các bà đi!",north
 đầu tiên,더우 띠엔,3,Tớ mới học. Cậu dạy tớ câu đầu tiên nhé.,north
-nhưng,니응,3,{name} chỉ muốn luyện câu thôi mà. Nhưng đi cũng được.,north
+nhưng,니응,3,Mình chỉ muốn luyện câu thôi mà. Nhưng đi cũng được.,north
 hồ tây,호 떠이,3,Cháu đi Hồ Tây ạ. Cảm ơn chú.,north
 vòng,봉,3,"Vâng ạ, cháu thử một vòng nhé.",north
 tầng,떵,3,Ở tầng mười hai đấy em.,north
@@ -167,7 +166,7 @@ lạ,라,2,"Cô ơi, quả này là gì ạ? Mùi lạ quá.",north
 hộ,호,2,"Em ơi, chụp ảnh hộ anh được không ạ?",north
 lung tung,룽 뚱,2,Xin lỗi nhé. Nó hay chạy lung tung.,north
 bảng,방,2,Thôi xong! Thầy gọi cậu lên bảng rồi kìa!,north
-bắc,박,2,"Chúng mình là Bắc, tụi mình là Nam. Hẳn khác đấy.",north
+bắc,박,2,"Chúng mình là Bắc, tụi mình là Nam. Khác hẳn đấy.",north
 tự nhiên,뜨 니엔,2,Được chứ. Cậu nói tự nhiên lắm.,north
 chốt,쫏,2,"Ơ, cậu chốt kèo luôn à? Tớ tưởng cậu chỉ luyện thôi.",north
 luyện,루이엔,2,"Ơ, cậu chốt kèo luôn à? Tớ tưởng cậu chỉ luyện thôi.",north
@@ -284,10 +283,10 @@ trao đổi,짜오 도이,1,Cậu người Hàn đúng không? Tớ muốn trao 
 ngôn ngữ,응온 응으,1,Cậu người Hàn đúng không? Tớ muốn trao đổi ngôn ngữ.,north
 đỏ mặt,도 맛,1,Thật á? Tớ chỉ muốn học thôi. Cậu đỏ mặt rồi kìa.,north
 phía,피어,1,"Vào ngồi phía sau đi, đừng có nói nhiều.",north
-hẳn,한,1,"Chúng mình là Bắc, tụi mình là Nam. Hẳn khác đấy.",north
+hẳn,한,1,"Chúng mình là Bắc, tụi mình là Nam. Khác hẳn đấy.",north
 kèo,깨오,1,"Ơ, cậu chốt kèo luôn à? Tớ tưởng cậu chỉ luyện thôi.",north
 tớ tưởng,떠 뜨엉,1,"Ơ, cậu chốt kèo luôn à? Tớ tưởng cậu chỉ luyện thôi.",north
-thích ý,틱 이,1,"Được, chúng mình đi nhé. Tớ thích ý này.",north
+thích ý,틱 이,1,"Được, chúng mình đi nhé. Tớ thích ý cậu đấy.",north
 hà tây cơ,하 떠이 꺼,1,Dạ không ạ. Cháu nói Hà Tây cơ. Đi xa hơn một chút.,north
 hà tây,하 떠이,1,Hà Tây? Ở ngoài kia kìa. Nhầm rồi cháu.,north
 củ,꾸,1,Anh có cần củ sạc không ạ?,north

@@ -25,7 +25,6 @@
  "expressions": [
   "vào",
   "đừng có",
-  "thế nhỉ",
   "không phải",
   "thôi xong"
  ],
@@ -145,12 +144,11 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Thế nhỉ? Đừng có nhầm đấy.",
-   "rd": "테 니? 등 꼬 념 더이.",
-   "ko": "그렇지? 헷갈리지 마.",
+   "tl": "Thế à? Đừng có nhầm đấy.",
+   "rd": "테 아? 등 꼬 념 더이.",
+   "ko": "그래? 헷갈리지 마.",
    "tags": [
-    "expr:đừng có",
-    "expr:thế nhỉ"
+    "expr:đừng có"
    ],
    "twist": false,
    "lemmas": [
@@ -171,9 +169,9 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Thầy hỏi \"đúng không?\" mình nói \"không phải\"...",
-   "rd": "터이 호이 \"둥 콩?\" 민 노이 \"콩 파이\"...",
-   "ko": "선생님이 \"맞지?\" 하시길래 내가 \"아니야\"라고...",
+   "tl": "Thầy hỏi \"đúng không?\" mình nói \"không phải ạ\"...",
+   "rd": "터이 호이 \"둥 콩?\" 민 노이 \"콩 파이 아\"...",
+   "ko": "선생님이 \"맞지?\" 하시길래 내가 \"아니에요\"라고...",
    "tags": [
     "expr:không phải"
    ],
@@ -205,7 +203,8 @@
      "파이"
     ]
    ],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "emoji": "😅"
   },
   {
    "num": 7,
@@ -235,16 +234,14 @@
     ]
    ],
    "note": "thôi xong = 망했다(북부 구어) · lên bảng = 칠판 앞에 나가다",
-   "emotion": "surprised",
-   "tl_f": "Thôi xong! Thầy gọi bạn lên bảng rồi kìa!",
-   "rd_f": "토이 쏭! 터이 고이 반 렌 방 조이 끼어!"
+   "emotion": "surprised"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "{name} chỉ muốn ngồi im mà. Sao lại thế này!",
-   "rd": "{name} 찌 무온 응오이 임 마. 싸오 라이 테 나이!",
-   "ko": "{name}은 그냥 조용히 있고 싶었는데. 왜 이렇게 됐어!",
+   "tl": "Mình chỉ muốn ngồi im mà. Sao lại thế này!",
+   "rd": "민 찌 무온 응오이 임 마. 싸오 라이 테 나이!",
+   "ko": "나는 그냥 조용히 있고 싶었는데. 왜 이렇게 됐어!",
    "tags": [],
    "twist": false,
    "lemmas": [
@@ -265,6 +262,9 @@
     ]
    ],
    "emotion": "worried",
+   "tl_f": "{name} chỉ muốn ngồi im mà. Sao lại thế này!",
+   "rd_f": "{name} 찌 무온 응오이 임 마. 싸오 라이 테 나이!",
+   "ko_f": "{name}은 그냥 조용히 있고 싶었는데. 왜 이렇게 됐어!",
    "emoji": "😟"
   }
  ],
