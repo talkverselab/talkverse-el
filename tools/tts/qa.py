@@ -57,7 +57,7 @@ def main():
             q['ok'] = q['sim'] >= q.get('min', 0.72)
             if not q['ok']:
                 bad += 1
-                if q['tries'] < 3:
+                if jobs_out and q['tries'] < 3:   # --jobs 없이 채점만 할 때는 시도 수를 올리지 않는다
                     q['tries'] += 1
                     jobs.append({'out': f"{L.LANG}/retake/{k[:-4]}.t{q['tries']}.wav", 'text': text, 'language': 'Vietnamese', 'reference': f'out/ref_{L.LANG}/{voice}_{emo}.wav', 'seed': 42 + 97 * q['tries']})
     json.dump(Q, open(qf, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
