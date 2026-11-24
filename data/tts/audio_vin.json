@@ -1551,6 +1551,15 @@
 "ms": 3300
 },
 {
+"turn": 7,
+"voice": "m",
+"speaker": "am",
+"emotion": "flustered",
+"key": "audio/vin/r1_market_s1/07_m.mp4",
+"sha1": "794d5e3b4565da3ba9536a2b556b6d6f4ab05816",
+"ms": 3600
+},
+{
 "turn": 8,
 "voice": "m",
 "speaker": "woman_m",
