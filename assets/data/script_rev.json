@@ -94,7 +94,7 @@
 "dialogues/south/R1/love/r1_chat_s13.json": "79825df1ba0a",
 "dialogues/south/R1/love/r1_chat_s16.json": "68d0b798ed7d",
 "dialogues/south/R1/love/r1_chat_s17.json": "2bcff160c15b",
-"dialogues/south/R1/love/r1_chat_s4.json": "92b9b14335c9",
+"dialogues/south/R1/love/r1_chat_s4.json": "7bc7d666423a",
 "dialogues/south/R1/love/r1_chat_s7.json": "0b595db066a7",
 "dialogues/south/R1/love/r1_chat_s9.json": "2d5a3bcd0d1a",
 "dialogues/south/R1/love/r1_cinema_s1.json": "28bafa0081ea",
@@ -158,13 +158,13 @@
 "dialogues/south/R1/work/r1_office_s7.json": "a593158a240e",
 "dialogues/south/R1/work/r1_office_s8.json": "f47aff05bb61",
 "dialogues/south/index.json": "f43ba50b033f",
-"dialogues/vi_flirt_dialogues.json": "a188a8acd57f",
+"dialogues/vi_flirt_dialogues.json": "775985a3d993",
 "dialogues/vi_r1_dialogues.json": "9130b0bea284",
-"dialogues/vi_r2_dialogues.json": "48072b7f94f0",
+"dialogues/vi_r2_dialogues.json": "6101734d2aba",
 "functionwords/vi_functionwords.json": "4155d726af57",
 "grammar/sense_course.json": "d6f8f6607a08",
 "map_places.json": "f26e62fc87ca",
 "particles/vi_particles.json": "7c4405f08fd9"
 },
-"rev": 16
+"rev": 17
 }

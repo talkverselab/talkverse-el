@@ -127,7 +127,7 @@ def bprompt(b, i):
     _, d = bload(b); x = next(x for x in d['dialogues'] if x['id'] == int(i))
     who = {'A': '학습자(한국인 남성 20대, anh)', 'B': '베트남 여성 20대(em)'}
     order = ' '.join(f"{n}{l['sp']}" for n, l in enumerate(x['lines'], 1))
-    kind = {'r1': '여행 기초 회화(R1, 한 줄 3~12음절)', 'r2': '데이팅앱·언어교환앱 채팅 메시지(R2, 한 줄 최대 2문장, 채팅 말투)',
+    kind = {'r1': '여행 기초 회화(R1, 한 줄 3~12음절)', 'r2': '언어교류앱 채팅 메시지(R2, 한 줄 최대 2문장, 채팅 말투)',
             'flirt': '작업·플러팅 회화(R1, 한 줄 3~12음절)'}[b]
     tw = x.get('twist')
     return (f"[{b}-{i}] 남자 학습자판 8줄 새로 쓰기(채팅 첫 메시지 규칙대로). 종류: {kind}\n"

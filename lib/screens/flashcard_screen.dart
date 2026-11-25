@@ -9,7 +9,7 @@ import '../data/repositories/sentence_repository.dart';
 import '../widgets/dream_sky.dart';
 
 /// R1 회화 플래시카드 — 1·2단계=기능어+종결사 통합(빈도순), 3·4단계=응용,
-/// 5~8단계=플러팅(데이팅·클럽 첫만남, anh→em 고정).
+/// 5~8단계=플러팅(첫만남, anh→em 고정).
 /// 앞=한국어(뜻) → 탭하면 3D 플립 → 뒤=베트남어(정답). 빈도순·난이도순.
 class FlashcardScreen extends StatefulWidget {
   final int initialStage; // 여정에서 장애물 단계로 진입

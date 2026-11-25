@@ -8,7 +8,7 @@ import '../../services/script_sync.dart';
 /// 8줄 다이얼로그 JSON을 에셋에서 한 번 로드해 캐싱.
 /// R1(기초회화 상황 다이얼로그)·R2(챗 첫접촉)를 각각의 인스턴스로 제공.
 class DialogueRepository {
-  /// R2 챗(데이팅앱 첫접촉, 반전).
+  /// R2 챗(언어교류앱 채팅, 반전).
   static final DialogueRepository r2 = DialogueRepository._(
     'assets/data/dialogues/vi_r2_dialogues.json',
     'r2',
@@ -22,7 +22,7 @@ class DialogueRepository {
     '기초 회화',
   );
 
-  /// 플러팅(클럽·카페·데이팅앱 첫접촉~데이트, 8줄).
+  /// 플러팅(축제·카페·언어교류앱 첫 인사~데이트, 8줄).
   static final DialogueRepository flirt = DialogueRepository._(
     'assets/data/dialogues/vi_flirt_dialogues.json',
     'flirt',

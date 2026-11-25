@@ -1,7 +1,7 @@
 {
   "target": 50,
   "dialogues": [
-    { "id": 1, "topic": "앱 채팅", "title": "프로필 보고 첫 메시지", "twist": "알고 보니 같은 학원 옆자리 사람",
+    { "id": 1, "topic": "언어교류앱", "title": "프로필 보고 첫 메시지", "twist": "알고 보니 같은 학원 옆자리 사람",
       "lines": [
         {"sp":"A","vi":"Chào em nha, profile em dễ thương quá.","ko":"안녕, 프로필 진짜 귀엽다."},
         {"sp":"B","vi":"Cảm ơn anh, anh cũng hay ghê.","ko":"고마워요, 오빠도 괜찮네요."},
@@ -25,7 +25,7 @@
         {"sp":"B","vi":"Ủa anh phát hiện rồi hả? Hình đó em lấy trên mạng vậy, mắc cười ghê!","ko":"어, 오빠가 알아챘네? 그 사진 내가 인터넷에서 가져온 거야, 웃기네 진짜!"}
       ]
     },
-    { "id": 3, "topic": "앱 채팅", "title": "오늘 저녁에 만나요", "twist": "알고 보니 자기네 쌀국수 가게 홍보",
+    { "id": 3, "topic": "언어교류앱", "title": "오늘 저녁에 만나요", "twist": "알고 보니 자기네 쌀국수 가게 홍보",
       "lines": [
         {"sp":"A","vi":"Tối nay mình gặp nhau được hông em?","ko":"오늘 저녁에 만날 수 있어?"},
         {"sp":"B","vi":"Được nha, anh muốn ăn gì không?","ko":"돼요, 오빠 뭐 먹고 싶어요?"},
@@ -37,7 +37,7 @@
         {"sp":"B","vi":"Haha đúng rồi, anh tới ủng hộ em nha.","ko":"하하 맞아요, 오빠 와서 응원해 주세요."}
       ]
     },
-    { "id": 4, "topic": "앱 채팅", "title": "미리 말할게요", "twist": "싱글맘+아기 → 남자는 괜찮다고(훈훈)",
+    { "id": 4, "topic": "언어교류앱", "title": "미리 말할게요", "twist": "싱글맘+아기 → 남자는 괜찮다고(훈훈)",
       "lines": [
         {"sp":"A","vi":"Anh muốn nói trước nha, anh nghiêm túc vậy.","ko":"나 미리 말하고 싶어, 나 진지해."},
         {"sp":"B","vi":"Ủa anh nói gì vậy? Em cũng muốn rõ nè.","ko":"어, 오빠가 뭐 말하려고? 나도 분명히 하고 싶어."},
@@ -85,7 +85,7 @@
         {"sp":"B","vi":"Gia đình em đang xem mình đó, mắc ghê nha.","ko":"우리 가족이 보고 있어요, 부끄러워요."}
       ]
     },
-    { "id": 8, "topic": "앱 채팅", "title": "수상한 사람", "twist": "주소·비밀번호를 캐묻는 사람 → 일침·차단",
+    { "id": 8, "topic": "언어교류앱", "title": "수상한 사람", "twist": "주소·비밀번호를 캐묻는 사람 → 일침·차단",
       "lines": [
         {"sp":"A","vi":"Chào em, profile em hay ghê.","ko":"안녕, 프로필 괜찮네."},
         {"sp":"B","vi":"Cảm ơn anh nha, anh ở đâu vậy?","ko":"고마워요, 오빠는 어디 살아요?"},
@@ -97,7 +97,7 @@
         {"sp":"B","vi":"Khoan đã anh, em chỉ đùa thôi mà.","ko":"잠깐만요 오빠, 저 그냥 장난이에요."}
       ]
     },
-    { "id": 9, "topic": "앱 채팅", "title": "얼굴 한번 봐요", "twist": "영상통화 켜니 실물 딴판(보정 들통)",
+    { "id": 9, "topic": "언어교류앱", "title": "얼굴 한번 봐요", "twist": "영상통화 켜니 실물 딴판(보정 들통)",
       "lines": [
         {"sp":"A","vi":"Mình xem mặt nhau một lần được hông em?","ko":"우리 얼굴 한 번 봐도 돼?"},
         {"sp":"B","vi":"Ủa anh muốn video call hả? Em cũng tò mò nè.","ko":"어, 오빠가 영상통화 하고 싶어? 나도 궁금해."},
@@ -109,9 +109,9 @@
         {"sp":"B","vi":"Ừ em chỉnh filter nhiều nè, mắc cười ghê!","ko":"응 나 필터 많이 썼어, 웃기네 진짜!"}
       ]
     },
-    { "id": 10, "topic": "앱 채팅", "title": "어, 우리 매칭됐네", "twist": "알고보니 친척(사촌)",
+    { "id": 10, "topic": "언어교류앱", "title": "어, 우리 연결됐네", "twist": "알고보니 친척(사촌)",
       "lines": [
-        {"sp":"A","vi":"Ủa mình match nhau rồi nè em!","ko":"어, 우리 매칭됐네!"},
+        {"sp":"A","vi":"Ủa mình match nhau rồi nè em!","ko":"어, 우리 연결됐네!"},
         {"sp":"B","vi":"Ủa anh cũng thấy em hả? Em thấy anh dễ thương vậy.","ko":"어, 오빠도 나 봤어? 나도 오빠 귀여워 보여."},
         {"sp":"A","vi":"Thiệt hả? Em ở Sài Gòn hông?","ko":"진짜야? 너 사이공에 살아?"},
         {"sp":"B","vi":"Ừ em ở đây nè. Anh muốn gặp em vậy.","ko":"응, 여기 살아. 오빠가 나 만나고 싶어?"},
@@ -133,7 +133,7 @@
         {"sp":"B","vi":"Anh gửi em chút tiền được hông? Em cần gấp vậy.","ko":"오빠가 나한테 돈 좀 보내줄 수 있어? 나 급해."}
       ]
     },
-    { "id": 12, "topic": "앱 채팅", "title": "경제적 자유 얻고 싶어요?", "twist": "알고보니 다단계 권유",
+    { "id": 12, "topic": "언어교류앱", "title": "경제적 자유 얻고 싶어요?", "twist": "알고보니 다단계 권유",
       "lines": [
         {"sp":"A","vi":"Em muốn tự do tài chính hông nha?","ko":"너 경제적 자유 얻고 싶어?"},
         {"sp":"B","vi":"Ủa anh hỏi gì vậy? Em cũng muốn nè.","ko":"어, 오빠가 뭘 물어? 나도 그러고 싶어."},
@@ -145,7 +145,7 @@
         {"sp":"B","vi":"Ủa anh đang mời em đa cấp hả? Mắc cười ghê vậy!","ko":"어, 오빠가 나 다단계 권유하는 거야? 웃기네 진짜!"}
       ]
     },
-    { "id": 13, "topic": "앱 채팅", "title": "몇 년생이에요?", "twist": "프사가 10년 전 사진",
+    { "id": 13, "topic": "언어교류앱", "title": "몇 년생이에요?", "twist": "프사가 10년 전 사진",
       "lines": [
         {"sp":"A","vi":"Em sinh năm bao nhiêu vậy nha?","ko":"너 몇 년생이야?"},
         {"sp":"B","vi":"Ủa anh hỏi tuổi em hả? Em 2000 nè.","ko":"어, 오빠가 내 나이 물어? 나 2000년생이야."},
@@ -157,7 +157,7 @@
         {"sp":"B","vi":"Hình đó mười năm trước nè, mắc cười ghê!","ko":"그 사진 10년 전 거야, 웃기네 진짜!"}
       ]
     },
-    { "id": 14, "topic": "앱 채팅", "title": "나 투자 쪽 일해", "twist": "자랑하다 백수 들통",
+    { "id": 14, "topic": "언어교류앱", "title": "나 투자 쪽 일해", "twist": "자랑하다 백수 들통",
       "lines": [
         {"sp":"A","vi":"Anh làm bên đầu tư nha, kiếm khá vậy.","ko":"나 투자 쪽 일해, 꽤 벌어."},
         {"sp":"B","vi":"Ủa anh giàu hả? Em thích kiểu này nè.","ko":"어, 오빠 부자야? 나 이런 스타일 좋아해."},
@@ -169,7 +169,7 @@
         {"sp":"B","vi":"Ủa anh nói đầu tư mà thất nghiệp hả? Mắc cười ghê vậy!","ko":"어, 투자한다고 하더니 백수야? 웃기네 진짜!"}
       ]
     },
-    { "id": 15, "topic": "앱 채팅", "title": "첫 선물 뭐 해줄까", "twist": "여자가 명품 가방 요구",
+    { "id": 15, "topic": "언어교류앱", "title": "첫 선물 뭐 해줄까", "twist": "여자가 명품 가방 요구",
       "lines": [
         {"sp":"A","vi":"Anh tặng em món quà đầu tiên gì được nha?","ko":"나 너한테 첫 선물 뭐 해줄까?"},
         {"sp":"B","vi":"Ủa anh muốn tặng em hả? Em thích quà lắm nè.","ko":"어, 오빠가 나 선물 주고 싶어? 나 선물 진짜 좋아해."},
@@ -217,7 +217,7 @@
         {"sp":"B","vi":"Ủa anh không đi hả? Mắc cười ghê vậy!","ko":"어, 오빠가 안 오는 거야? 웃기네 진짜!"}
       ]
     },
-    { "id": 19, "topic": "앱 채팅", "title": "우리 잘 맞는 것 같아", "twist": "이틀 만에 결혼하자(급발진)",
+    { "id": 19, "topic": "언어교류앱", "title": "우리 잘 맞는 것 같아", "twist": "이틀 만에 결혼하자(급발진)",
       "lines": [
         {"sp":"A","vi":"Mình hợp nhau quá vậy nha em.","ko":"우리 잘 맞는 것 같아."},
         {"sp":"B","vi":"Ủa anh thấy vậy hả? Em cũng thấy nè.","ko":"어, 오빠가 그렇게 생각해? 나도 그래."},
@@ -241,7 +241,7 @@
         {"sp":"B","vi":"Ừ anh đến nghe giảng nha, mắc cười ghê vậy!","ko":"응 오빠 와서 설교 들어, 웃기네 진짜!"}
       ]
     },
-    { "id": 21, "topic": "앱 채팅", "title": "어디서 일해요?", "twist": "알고보니 같은 회사 옆 부서",
+    { "id": 21, "topic": "언어교류앱", "title": "어디서 일해요?", "twist": "알고보니 같은 회사 옆 부서",
       "lines": [
         {"sp":"A","vi":"Em làm việc ở đâu vậy nha?","ko":"너 어디서 일해?"},
         {"sp":"B","vi":"Ủa anh hỏi việc em hả? Em làm văn phòng nè.","ko":"어, 오빠가 내 일 물어? 나 사무실에서 일해."},
@@ -277,7 +277,7 @@
         {"sp":"A","vi":"Anh quên điện thoại ở nhà vậy, mắc cười ghê!","ko":"나 휴대폰 집에 두고 왔어, 웃기네 진짜!"}
       ]
     },
-    { "id": 24, "topic": "앱 채팅", "title": "돈 걱정 말고 시켜", "twist": "계산할 때 더치페이 요구",
+    { "id": 24, "topic": "언어교류앱", "title": "돈 걱정 말고 시켜", "twist": "계산할 때 더치페이 요구",
       "lines": [
         {"sp":"A","vi":"Em đừng lo tiền nha, gọi gì cũng được.","ko":"돈 걱정 말고 원하는 거 시켜."},
         {"sp":"B","vi":"Ủa anh trả hết hả? Em thích vậy nè.","ko":"어, 오빠가 다 내는 거야? 나 좋아해."},
@@ -289,7 +289,7 @@
         {"sp":"B","vi":"Ủa anh nói đừng lo tiền mà? Mắc cười ghê vậy!","ko":"어, 돈 걱정 말라고 하더니? 웃기네 진짜!"}
       ]
     },
-    { "id": 25, "topic": "앱 채팅", "title": "키 180에 의사", "twist": "실물 보니 키도 직업도 거짓",
+    { "id": 25, "topic": "언어교류앱", "title": "키 180에 의사", "twist": "실물 보니 키도 직업도 거짓",
       "lines": [
         {"sp":"A","vi":"Anh cao 180, làm bác sĩ nha em.","ko":"나 키 180에 의사야."},
         {"sp":"B","vi":"Ủa anh cao và bác sĩ hả? Em thích vậy nè.","ko":"어, 오빠가 키 크고 의사야? 나 좋아해."},
@@ -301,7 +301,7 @@
         {"sp":"B","vi":"Ủa anh nói dối hết hả? Mắc cười ghê vậy!","ko":"어, 오빠가 다 거짓말이야? 웃기네 진짜!"}
       ]
     },
-    { "id": 26, "topic": "앱 채팅", "title": "어느 학교 다녀?", "twist": "알고보니 고등학생 → 어른답게 정리",
+    { "id": 26, "topic": "언어교류앱", "title": "어느 학교 다녀?", "twist": "알고보니 고등학생 → 어른답게 정리",
       "lines": [
         {"sp":"A","vi":"Em đang học trường nào vậy? Kể anh nghe nha.","ko":"너는 어느 학교 다녀? 얘기해 봐."},
         {"sp":"B","vi":"Ủa, hỏi trường học liền vậy hả anh? Em học trường đại học nè.","ko":"어? 학교부터 물어봐? 나 대학교 다녀."},
@@ -325,7 +325,7 @@
         {"sp":"B","vi":"Cảm ơn anh nha, hôm nay anh bao hết đi!","ko":"고마워, 오늘은 오빠가 다 사줘!"}
       ]
     },
-    { "id": 28, "topic": "앱 채팅", "title": "MBTI 뭐예요?", "twist": "궁합 안 맞다고 점쟁이한테 물어봄",
+    { "id": 28, "topic": "언어교류앱", "title": "MBTI 뭐예요?", "twist": "궁합 안 맞다고 점쟁이한테 물어봄",
       "lines": [
         {"sp":"A","vi":"Em MBTI gì vậy? Kể anh nghe nha.","ko":"너 MBTI 뭐야? 알려줘."},
         {"sp":"B","vi":"Ủa, hỏi MBTI liền vậy hả? Em là ENFP nè.","ko":"어, MBTI부터 물어봐? 나 ENFP야."},
@@ -337,7 +337,7 @@
         {"sp":"B","vi":"Ừ, em tin vậy. Mình dừng ở đây nha.","ko":"응, 나 믿어. 여기서 그만하자."}
       ]
     },
-    { "id": 29, "topic": "앱 채팅", "title": "커피 한잔 해요", "twist": "알고보니 유튜브 콘텐츠 촬영 중",
+    { "id": 29, "topic": "언어교류앱", "title": "커피 한잔 해요", "twist": "알고보니 유튜브 콘텐츠 촬영 중",
       "lines": [
         {"sp":"A","vi":"Em uống cà phê với anh một ly nha?","ko":"나랑 커피 한 잔 할까?"},
         {"sp":"B","vi":"Ủa, mời cà phê liền vậy hả anh? Em thích lắm nè.","ko":"어, 바로 커피 사? 나 좋아해."},
@@ -349,7 +349,7 @@
         {"sp":"B","vi":"Ừ, cảm ơn anh nha, clip này chắc hay ghê!","ko":"응, 고마워, 이 클립 대박일 거야!"}
       ]
     },
-    { "id": 30, "topic": "앱 채팅", "title": "다 맞춰줄게", "twist": "계산서 보고 인색하게 돌변",
+    { "id": 30, "topic": "언어교류앱", "title": "다 맞춰줄게", "twist": "계산서 보고 인색하게 돌변",
       "lines": [
         {"sp":"A","vi":"Em muốn gì anh đều chiều hết nha.","ko":"네가 원하는 거 다 맞춰줄게."},
         {"sp":"B","vi":"Ủa thiệt hả anh? Em thích nghe vậy lắm nè.","ko":"어 진짜? 그런 말 진짜 좋아."},
@@ -361,7 +361,7 @@
         {"sp":"B","vi":"Anh nói chiều hết mà, giờ vậy hả?","ko":"다 맞춰준다고 하더니 이제 이래?"}
       ]
     },
-    { "id": 31, "topic": "앱 채팅", "title": "누구랑 친해요?", "twist": "알고보니 절친의 여친",
+    { "id": 31, "topic": "언어교류앱", "title": "누구랑 친해요?", "twist": "알고보니 절친의 여친",
       "lines": [
         {"sp":"A","vi":"Em thân với ai nhất vậy? Kể anh nghe nha.","ko":"너 누구랑 제일 친해? 알려줘."},
         {"sp":"B","vi":"Ủa, hỏi thân ai liền hả anh? Em có mấy đứa bạn thân nè.","ko":"어, 바로 물어봐? 나 친한 친구 몇 명 있어."},
@@ -385,7 +385,7 @@
         {"sp":"B","vi":"Vậy em cũng không đặc biệt gì hết hả?","ko":"그럼 나도 별로 특별하지 않은 거야?"}
       ]
     },
-    { "id": 33, "topic": "앱 채팅", "title": "달랏에서 찍은 사진", "twist": "역검색으로 사진 도용 들통",
+    { "id": 33, "topic": "언어교류앱", "title": "달랏에서 찍은 사진", "twist": "역검색으로 사진 도용 들통",
       "lines": [
         {"sp":"A","vi":"Em ơi, ảnh này em chụp ở Đà Lạt hả? Đẹp ghê.","ko":"야, 이 사진 달랏에서 찍은 거야? 예쁘다."},
         {"sp":"B","vi":"Ừ nha, em đi chơi với tụi bạn tuần trước nè.","ko":"응, 지난주에 친구들이랑 놀러 갔어."},
@@ -397,7 +397,7 @@
         {"sp":"B","vi":"Anh ơi, em xin lỗi nha, ảnh đó em lấy từ mạng.","ko":"오빠, 미안해, 그 사진 인터넷에서 가져온 거야."}
       ]
     },
-    { "id": 34, "topic": "앱 채팅", "title": "돈 관리 좀 알려줘", "twist": "알고보니 보험 영업",
+    { "id": 34, "topic": "언어교류앱", "title": "돈 관리 좀 알려줘", "twist": "알고보니 보험 영업",
       "lines": [
         {"sp":"A","vi":"Em ơi, anh muốn học cách quản lý tiền, chỉ anh với nha.","ko":"야, 나 돈 관리 좀 배우고 싶은데, 알려줘."},
         {"sp":"B","vi":"Ủa, anh hỏi tiền liền vậy hả? Em biết một chút nè.","ko":"어, 돈부터 물어봐? 나 조금 알아."},
@@ -409,7 +409,7 @@
         {"sp":"B","vi":"Ừ, anh mua đi nha, lợi nhiều ghê luôn!","ko":"응, 사, 이득 엄청 많아!"}
       ]
     },
-    { "id": 35, "topic": "앱 채팅", "title": "진지하게 친해져요", "twist": "다음 달에 유학을 떠남",
+    { "id": 35, "topic": "언어교류앱", "title": "진지하게 친해져요", "twist": "다음 달에 유학을 떠남",
       "lines": [
         {"sp":"A","vi":"Em ơi, mình quen lâu rồi, muốn thân hơn nha.","ko":"야, 우리 오래 알았잖아, 더 친해지고 싶어."},
         {"sp":"B","vi":"Anh nói vậy em cũng vui ghê.","ko":"오빠가 그렇게 말하니 저도 기뻐요."},
@@ -433,7 +433,7 @@
         {"sp":"B","vi":"Em xin lỗi nha, anh đừng tin những lời đó.","ko":"미안해, 그런 말 믿지 마."}
       ]
     },
-    { "id": 37, "topic": "앱 채팅", "title": "우리 동네 놀러 와", "twist": "알고 보니 엄마 식당 일손이 필요했음",
+    { "id": 37, "topic": "언어교류앱", "title": "우리 동네 놀러 와", "twist": "알고 보니 엄마 식당 일손이 필요했음",
       "lines": [
         {"sp":"A","vi":"Em ơi, cuối tuần này qua chỗ anh chơi nha.","ko":"야, 이번 주말에 오빠 동네 놀러 와."},
         {"sp":"B","vi":"Được luôn, chỗ anh có gì vui không?","ko":"좋아요, 오빠 동네에 뭐 재밌는 거 있어요?"},
@@ -457,7 +457,7 @@
         {"sp":"B","vi":"Ừ, em xin lỗi nha, lần sau đi.","ko":"응, 미안해, 다음에 하자."}
       ]
     },
-    { "id": 39, "topic": "앱 채팅", "title": "영상통화로 봐요", "twist": "사진은 새파란데 실물 중년",
+    { "id": 39, "topic": "언어교류앱", "title": "영상통화로 봐요", "twist": "사진은 새파란데 실물 중년",
       "lines": [
         {"sp":"A","vi":"Em ơi, mình gọi video đi nha, anh muốn thấy mặt em.","ko":"야, 영상통화 하자, 얼굴 보고 싶어."},
         {"sp":"B","vi":"Ủa, gọi video liền vậy hả? Em cũng thích nè.","ko":"어, 바로 영상통화? 나도 좋아."},
@@ -505,7 +505,7 @@
         {"sp":"B","vi":"Đúng rồi, anh giúp em một chút được hông.","ko":"맞아요, 오빠 저 좀 도와줄래요."}
       ]
     },
-    { "id": 43, "topic": "앱 채팅", "title": "진지한 사람 찾아요", "twist": "결혼정보회사 가입 영업",
+    { "id": 43, "topic": "언어교류앱", "title": "진지한 사람 찾아요", "twist": "결혼정보회사 가입 영업",
       "lines": [
         {"sp":"A","vi":"Em ơi, anh đang tìm người nghiêm túc nha.","ko":"야, 나 진지한 사람 찾고 있어."},
         {"sp":"B","vi":"Ủa, anh nói vậy thiệt hả? Em cũng vậy nè.","ko":"어, 진짜야? 나도 그래."},
@@ -517,7 +517,7 @@
         {"sp":"B","vi":"Ừ nha, anh mua gói này đi, chắc chắn tìm được người!","ko":"응, 이 패키지 사, 꼭 사람 찾을 거야!"}
       ]
     },
-    { "id": 44, "topic": "앱 채팅", "title": "이번 주말에 만나자", "twist": "알고보니 해외(캐나다) 거주",
+    { "id": 44, "topic": "언어교류앱", "title": "이번 주말에 만나자", "twist": "알고보니 해외(캐나다) 거주",
       "lines": [
         {"sp":"A","vi":"Em ơi, cuối tuần này mình gặp nhau đi nha.","ko":"야, 이번 주말에 만나자."},
         {"sp":"B","vi":"Ủa, anh muốn gặp em thiệt hả?","ko":"어, 진짜 만나고 싶어?"},
@@ -529,7 +529,7 @@
         {"sp":"B","vi":"Em xin lỗi nha, anh tìm người gần đi.","ko":"미안해, 가까운 사람 찾아봐."}
       ]
     },
-    { "id": 45, "topic": "앱 채팅", "title": "아가씨 참 예쁘네", "twist": "엄마가 아들 대신 채팅",
+    { "id": 45, "topic": "언어교류앱", "title": "아가씨 참 예쁘네", "twist": "엄마가 아들 대신 채팅",
       "lines": [
         {"sp":"A","vi":"Em ơi, em đẹp ghê vậy, anh thích nha.","ko":"야, 너 진짜 예쁘다, 좋아."},
         {"sp":"B","vi":"Ủa, anh nói vậy với em thôi hông?","ko":"어, 나한테만 그런 말하는 거야?"},
@@ -553,7 +553,7 @@
         {"sp":"B","vi":"Ừ, em muốn anh biết trước nha, xin lỗi.","ko":"응, 미리 알려주고 싶었어, 미안해."}
       ]
     },
-    { "id": 47, "topic": "앱 채팅", "title": "반가워요", "twist": "앱에서 3년 전 헤어진 전 애인과 재회",
+    { "id": 47, "topic": "언어교류앱", "title": "반가워요", "twist": "앱에서 3년 전 헤어진 전 애인과 재회",
       "lines": [
         {"sp":"A","vi":"Chào em nha, anh vui được gặp em.","ko":"안녕, 만나서 반가워."},
         {"sp":"B","vi":"Ủa, chào anh, em cũng vui nè.","ko":"어, 안녕, 나도 반가워."},
@@ -565,7 +565,7 @@
         {"sp":"B","vi":"Em nhớ anh nha, nhưng thôi đi.","ko":"나 오빠 기억해, 하지만 그만하자."}
       ]
     },
-    { "id": 48, "topic": "앱 채팅", "title": "내가 운동 도와줄게", "twist": "알고보니 PT 등록 영업",
+    { "id": 48, "topic": "언어교류앱", "title": "내가 운동 도와줄게", "twist": "알고보니 PT 등록 영업",
       "lines": [
         {"sp":"A","vi":"Em ơi, anh giúp em tập gym nha, anh biết cách.","ko":"야, 나 운동 도와줄게, 나 방법 알아."},
         {"sp":"B","vi":"Ủa, anh tập giỏi thiệt hả? Em thích nè.","ko":"어, 진짜 잘해? 나 좋아."},
@@ -589,7 +589,7 @@
         {"sp":"B","vi":"Em xin lỗi nha, bạn em giúp em thôi.","ko":"미안해, 친구가 도와준 거야."}
       ]
     },
-    { "id": 50, "topic": "앱 채팅", "title": "말주변은 없지만", "twist": "반전 없는 게 반전 — 진짜 진국",
+    { "id": 50, "topic": "언어교류앱", "title": "말주변은 없지만", "twist": "반전 없는 게 반전 — 진짜 진국",
       "lines": [
         {"sp":"A","vi":"Em ơi, anh không giỏi nói nha, nhưng anh thật.","ko":"야, 나 말주변 없어, 근데 진짜야."},
         {"sp":"B","vi":"Ủa, anh nói vậy mà em thấy ngọt nè.","ko":"어, 그렇게 말하면서 달콤하네."},
