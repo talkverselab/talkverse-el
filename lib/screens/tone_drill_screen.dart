@@ -75,7 +75,7 @@ class _ToneDrillHubScreenState extends State<ToneDrillHubScreen> {
         _days[w.vi] = await PitchCoach.instance.days(w.vi);
       }
     }
-    for (final p in d.phrasesByAddr.values.expand((x) => x)) {
+    for (final p in d.allPhrases) {
       for (final w in p.words) {
         _days[w.vi] = await PitchCoach.instance.days(w.vi);
       }
@@ -353,7 +353,7 @@ class _ToneRoundScreenState extends State<ToneRoundScreen> {
 
   /// 낱말이 바뀔 때마다 먼저 들려준다.
   void _say() {
-    if (mounted && !_sentence && !_recording) SpeechService.instance.speak(_w.vi);
+    if (mounted && !_sentence && !_recording) speakPhrase(_w.vi);
   }
 
   @override
@@ -587,7 +587,7 @@ class _ToneRoundScreenState extends State<ToneRoundScreen> {
       // 말하기 전에 이 낱말의 목표 곡선부터 보여 준다(지금 방언에서 실제로 내는 모양)
       SizedBox(height: 116, child: CustomPaint(key: const ValueKey('target-graph'), painter: _SylPainter(w.tones, null, _south), size: Size.infinite)),
       const SizedBox(height: 12),
-      _buttons(onListen: () => SpeechService.instance.speak(w.vi), onRecord: _recordWord),
+      _buttons(onListen: () => speakPhrase(w.vi), onRecord: _recordWord),
       if (_recording) Padding(padding: const EdgeInsets.only(top: 8), child: LinearProgressIndicator(value: (_level * 6).clamp(0.0, 1.0))),
       Row(mainAxisAlignment: MainAxisAlignment.spaceBetween, children: [
         TextButton(onPressed: _recording ? null : _next, child: Text('다음 ${widget.unit}')),

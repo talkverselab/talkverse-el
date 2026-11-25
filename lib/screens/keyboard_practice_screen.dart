@@ -10,6 +10,7 @@ import '../core/platform.dart';
 import '../core/speech_service.dart';
 import '../core/theme.dart';
 import '../core/vi_text.dart';
+import '../services/dialogue_audio.dart';
 import '../widgets/self_addr.dart';
 
 /// 키보드 연습(사용자 지시 2026-11-25 「성조 넣는 법만 설명하고 바로 단어 따라 쓰기, 문장 따라 쓰기」).
@@ -30,7 +31,7 @@ class TypeSet {
 class KeyboardData {
   static const wordAsset = 'assets/data/freq/freq_vi.json';
   /// 자주 쓰는 문장은 자기 호칭 판(em·anh·chi·toi)마다 따로 있다.
-  static String sentenceAsset([String? addr]) => 'assets/data/sentences/addr/vi_l0_${addr ?? AppPrefs.addr}.json';
+  static String sentenceAsset([String? addr, bool? south]) => 'assets/data/sentences/addr/vi_l0_${(south ?? AppPrefs.isSouth) ? '' : 'north_'}${addr ?? AppPrefs.addr}.json';
 
   /// 12세 이용가 — 거친 말은 따라 쓰기에 넣지 않는다.
   static const skip = {'mày', 'tao', 'thằng', 'chết'};
@@ -38,7 +39,7 @@ class KeyboardData {
   static const _chunk = 20;
 
   static final Map<String, Future<List<TypeSet>>> _f = {};
-  static Future<List<TypeSet>> load() => _f[AppPrefs.addr] ??= _load(AppPrefs.addr);
+  static Future<List<TypeSet>> load() => _f['${AppPrefs.regionKey}:${AppPrefs.addr}'] ??= _load(AppPrefs.addr, AppPrefs.isSouth);
 
   static List<TypeSet> parse(String words, String sentences) {
     final out = <TypeSet>[];
@@ -60,7 +61,7 @@ class KeyboardData {
     return out;
   }
 
-  static Future<List<TypeSet>> _load(String addr) async => parse(await loadAssetString(wordAsset), await loadAssetString(sentenceAsset(addr)));
+  static Future<List<TypeSet>> _load(String addr, bool south) async => parse(await loadAssetString(wordAsset), await loadAssetString(sentenceAsset(addr, south)));
 }
 
 /// 다 쳐 본 묶음(묶음 id) — 저장 키는 언어 접두.
@@ -88,6 +89,7 @@ class _KeyboardPracticeScreenState extends State<KeyboardPracticeScreen> {
   void initState() {
     super.initState();
     AppPrefs.selfAddr.addListener(_load);
+    AppPrefs.dialectNotifier.addListener(_load);
     _load();
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (mounted) ensureSelfAddr(context);
@@ -97,6 +99,7 @@ class _KeyboardPracticeScreenState extends State<KeyboardPracticeScreen> {
   @override
   void dispose() {
     AppPrefs.selfAddr.removeListener(_load);
+    AppPrefs.dialectNotifier.removeListener(_load);
     super.dispose();
   }
 
@@ -254,6 +257,7 @@ class _TypingScreenState extends State<TypingScreen> {
     _c.dispose();
     _focus.dispose();
     SpeechService.instance.stop();
+    DialogueAudio.instance.stop();
     super.dispose();
   }
 
@@ -261,7 +265,7 @@ class _TypingScreenState extends State<TypingScreen> {
     final ok = viSame(_c.text, _it.vi);
     if (ok != _ok) {
       setState(() => _ok = ok);
-      if (ok) SpeechService.instance.speak(_it.vi);
+      if (ok) speakPhrase(_it.vi);
     } else {
       setState(() {});
     }
@@ -368,7 +372,7 @@ class _TypingScreenState extends State<TypingScreen> {
       ),
       const SizedBox(height: 12),
       Row(children: [
-        TextButton.icon(onPressed: () => SpeechService.instance.speak(it.vi), icon: const Icon(Icons.volume_up, size: 18), label: const Text('듣기')),
+        TextButton.icon(onPressed: () => speakPhrase(it.vi), icon: const Icon(Icons.volume_up, size: 18), label: const Text('듣기')),
         TextButton(onPressed: () => setState(() => _hint = !_hint), child: Text(_hint ? '치는 순서 숨기기' : '치는 순서 보기')),
         const Spacer(),
         FilledButton(

@@ -95,6 +95,8 @@ void main() {
     expect(north, greaterThan(20)); // 북부는 회화가 적어 없는 묶음이 있다
     // 자주 쓰는 짧은 문장 100개 — 길이별 묶음, 겹치지 않고, 성조는 글자의 성조 부호 그대로
     expect(d.phrasesByAddr.keys.toSet(), {'em', 'anh', 'chi', 'toi'});
+    expect(d.phrasesBy.keys.toSet(), {'south', 'north'});
+    expect(d.phrasesBy['north']!['em']!.expand((p) => p.words).length, 100);
     expect(d.phrasesByAddr['anh']!.expand((p) => p.words).length, 98);
     final ph = <String>{};
     for (final p in d.phrasesByAddr['em']!) {

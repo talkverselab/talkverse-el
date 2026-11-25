@@ -5,7 +5,7 @@ import 'package:flutter/material.dart';
 import '../core/app_prefs.dart';
 import '../core/embed_env.dart';
 import '../core/platform.dart';
-import '../core/speech_service.dart';
+import '../services/dialogue_audio.dart';
 import '../core/theme.dart';
 
 /// 북부 발음과의 차이(사용자 지시 2026-11-25) — 자주 쓰는 짧은 문장 200개 중 남부·북부 발음이 갈리는 문장만 모아
@@ -67,7 +67,7 @@ class _NorthDiffScreenState extends State<NorthDiffScreen> {
         foregroundColor: AppTheme.ink,
         surfaceTintColor: Colors.transparent,
         elevation: 0,
-        title: const Text('북부 발음과의 차이', style: TextStyle(color: AppTheme.ink, fontSize: 17, fontWeight: FontWeight.w800)),
+        title: Text(AppPrefs.isSouth ? '북부 발음과의 차이' : '남부 발음과의 차이', style: const TextStyle(color: AppTheme.ink, fontSize: 17, fontWeight: FontWeight.w800)),
       ),
       body: FutureBuilder<(int, Map<String, int>, List<NsDiff>)>(
         future: NsDiff.load(),
@@ -138,8 +138,8 @@ class _NorthDiffScreenState extends State<NorthDiffScreen> {
               ]), style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800, height: 1.35)),
               Text(x.ko, style: const TextStyle(fontSize: 12.5, color: AppTheme.ink2)),
               const SizedBox(height: 6),
-              _line('남부', x.south, AppTheme.langVi),
-              _line('북부', x.north, AppTheme.accentInk),
+              // 지금 고른 방언을 먼저, 견줄 방언을 그 아래에(남부·북부가 같은 자료를 함께 쓴다)
+              if (AppPrefs.isSouth) ...[_line('남부', x.south, AppTheme.langVi), _line('북부', x.north, AppTheme.accentInk)] else ...[_line('북부', x.north, AppTheme.langVi), _line('남부', x.south, AppTheme.accentInk)],
               const SizedBox(height: 4),
               Wrap(spacing: 6, runSpacing: 4, children: [
                 for (final d in x.diffs)
@@ -153,7 +153,7 @@ class _NorthDiffScreenState extends State<NorthDiffScreen> {
           ),
           IconButton(
             tooltip: '듣기',
-            onPressed: () => SpeechService.instance.speak(x.vi),
+            onPressed: () => speakPhrase(x.vi),
             icon: const Icon(Icons.volume_up, color: AppTheme.muted, size: 20),
           ),
         ]),

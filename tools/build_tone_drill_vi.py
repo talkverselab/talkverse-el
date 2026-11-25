@@ -136,9 +136,11 @@ def pick(cell, group, cands, used):
 def phrases():
     """자주 쓰는 짧은 문장 첫 100개(사용자 2026-11-25 「짧은 문장 100개는 성조연습에도 넣어」) — 자기 호칭별로(addr/vi_l0_<키>.json), 길이별 묶음, 묶음마다 문장 4개.
     본보기 음성이 없어 낱말처럼 음절별 목표 곡선과 견준다. 호칭별 자료는 tools/build_l0_addr_vi.py 가 먼저 만든다."""
-    out = {}
+    out = {'south': {}, 'north': {}}
     for f in sorted(glob.glob(f'{ROOT}/assets/data/sentences/addr/vi_l0_*.json')):
         key = os.path.basename(f)[len('vi_l0_'):-len('.json')]
+        dialect = 'north' if key.startswith('north_') else 'south'
+        key = key[len('north_'):] if dialect == 'north' else key
         by = collections.defaultdict(list)
         for x in json.load(open(f, encoding='utf-8'))['sets'][0]['sentences']:
             syl = [core(w) for w in x['vi'].split()]
@@ -150,7 +152,7 @@ def phrases():
             if len(rounds) > 1 and len(rounds[-1]) < 2:   # 하나만 남으면 앞 묶음에 붙인다
                 last = rounds.pop(); rounds[-1] = rounds[-1] + last
             sets.append({'title': f'{n}음절 문장' if n < 5 else '5–6음절 문장', 'rounds': [{'words': r} for r in rounds]})
-        out[key] = sets
+        out[dialect][key] = sets
     return out
 
 

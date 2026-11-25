@@ -66,13 +66,29 @@ void main() {
     expect([em['s131']!['vi'], anh['s131']!['vi'], toi['s131']!['vi']], ['Nhà anh ở đâu?', 'Nhà em ở đâu?', 'Nhà bạn ở đâu?']);
     expect(anh['s212']!['vi'], 'Em nói tiếng Anh được không?');
     expect(toi['s212']!['vi'], 'Bạn nói tiếng Anh được không?');
-    expect([em['s19']!['ko'], anh['s19']!['ko'], toi['s19']!['ko']], ['저는 몰라요.', '나는 몰라.', '저는 몰라요.']);
+    expect(anh['s19']!['ko'], '나는 몰라.');
+    expect(toi['s19']!['ko'], em['s19']!['ko']); // 또래 판은 존댓말 그대로
+    expect((em['s19']!['ko'] as String).endsWith('요.'), isTrue);
     expect(anh['s138']!['ko'], '언제 돌아와?');
-    expect(anh['s42']!['ko'], '먼저 갈게.');
+    expect(anh['s42']!['ko'], '나 먼저 갈게.'); // 「먼저」의 저 는 건드리지 않는다
     for (final m in [em, anh, chi, toi]) {
       for (final x in m.values) {
         expect((x['rd'] as String).split(' ').length, (x['vi'] as String).split(' ').length, reason: x['vi'] as String);
       }
+    }
+    // 북부판 — 같은 id, 남부 말끝·낱말(nha·vậy·hông·vô·coi·mắc·giùm·ly)이 없다
+    Map<String, Map<String, dynamic>> north(String k) => {
+          for (final s in (jsonDecode(File(KeyboardData.sentenceAsset(k, false)).readAsStringSync())['sets'] as List))
+            for (final x in (s['sentences'] as List).cast<Map<String, dynamic>>()) x['id'] as String: x,
+        };
+    final nem = north('em'), nanh = north('anh');
+    expect(nem.keys.toSet(), em.keys.toSet());
+    expect(nanh.keys.toSet(), anh.keys.toSet());
+    expect([nem['s24']!['vi'], nem['s13']!['vi'], nem['s91']!['vi'], nanh['s167']!['vi']], ['Sao thế?', 'Vâng.', 'Đắt quá!', 'Vào nhà đi em.']);
+    expect(nem['s24']!['ko'], em['s24']!['ko']);
+    for (final x in nem.values) {
+      expect(RegExp(r'\b(nha|vậy|hông|vô|coi|mắc|giùm|ly|thiệt|tụi|dạ)\b', caseSensitive: false).hasMatch(x['vi'] as String), isFalse, reason: '${x['id']} ${x['vi']}');
+      expect((x['rd'] as String).contains('?') && !(x['vi'] as String).contains('?'), isFalse, reason: x['vi'] as String);
     }
     for (final x in anh.values.where((x) => x['id'] != 's220')) {
       expect(RegExp(r'요[.?!]|세요|니다|오빠|저는|제가').hasMatch(x['ko'] as String), isFalse, reason: '${x['id']} ${x['ko']}');

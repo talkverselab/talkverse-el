@@ -96,23 +96,28 @@ class DrillPhraseSet {
 }
 
 class ToneDrillData {
-  ToneDrillData(this.combos, [this.phrasesByAddr = const {}]);
+  ToneDrillData(this.combos, [this.phrasesBy = const {}]);
   final List<DrillCombo> combos;
 
-  /// 자주 쓰는 짧은 문장 — 자기 호칭 판(em·anh·chi·toi)마다 따로.
-  final Map<String, List<DrillPhraseSet>> phrasesByAddr;
+  /// 자주 쓰는 짧은 문장 — 방언(south·north) → 자기 호칭 판(em·anh·chi·toi)마다 따로.
+  final Map<String, Map<String, List<DrillPhraseSet>>> phrasesBy;
+  Map<String, List<DrillPhraseSet>> get phrasesByAddr => phrasesBy[AppPrefs.regionKey] ?? phrasesBy['south'] ?? const {};
   List<DrillPhraseSet> get phrases => phrasesByAddr[AppPrefs.addr] ?? phrasesByAddr['em'] ?? const [];
+  Iterable<DrillPhraseSet> get allPhrases => phrasesBy.values.expand((m) => m.values).expand((l) => l);
 
   static ToneDrillData parse(String raw) {
     final j = jsonDecode(raw) as Map<String, dynamic>;
     final phrases = {
-      for (final e in (j['phrases'] as Map<String, dynamic>? ?? const {}).entries)
-        e.key: [
-          for (final p in e.value as List)
-            DrillPhraseSet(p['title'] as String, [
-              for (final r in p['rounds'] as List) DrillRound([for (final w in r['words'] as List) DrillWord.fromJson(w as Map<String, dynamic>)], null, null),
-            ]),
-        ],
+      for (final d in (j['phrases'] as Map<String, dynamic>? ?? const {}).entries)
+        d.key: {
+          for (final e in (d.value as Map<String, dynamic>).entries)
+            e.key: [
+              for (final p in e.value as List)
+                DrillPhraseSet(p['title'] as String, [
+                  for (final r in p['rounds'] as List) DrillRound([for (final w in r['words'] as List) DrillWord.fromJson(w as Map<String, dynamic>)], null, null),
+                ]),
+            ],
+        },
     };
     return ToneDrillData([
       for (final c in j['combos'] as List)

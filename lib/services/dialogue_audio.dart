@@ -39,6 +39,27 @@ class DialogueAudio {
     return at <= r.length - parts.last.length;
   }
 
+  /// 자주 쓰는 문장(서버 음성 목록의 편 id 가 `l0_` 로 시작) — 글자로 찾는다. 지금 방언·학습자 성별 판.
+  /// 서버에 음성을 올리면 앱이 목록을 받아 저절로 쓴다(새 빌드 없이).
+  static Object? _phraseSrc;
+  static Map<String, (String, int)> _phrase = const {};
+  static String _norm(String s) => s.toLowerCase().replaceAll(RegExp(r'[^\p{L}\p{N}]+', unicode: true), '');
+  static (String, int)? phrase(String vi) {
+    final idx = ContentSync.instance.audioIndex[AppPrefs.regionKey];
+    if (idx == null) return null;
+    if (!identical(idx, _phraseSrc)) {
+      _phraseSrc = idx;
+      final g = AppPrefs.isFemale ? 'f' : 'm';
+      _phrase = {
+        for (final e in idx.entries)
+          if (e.key.startsWith('l0_'))
+            for (final t in e.value.entries)
+              if (t.value[g] != null) _norm(t.value[g]!.text): (e.key, t.key),
+      };
+    }
+    return _phrase[_norm(vi)];
+  }
+
   /// 음성을 끝까지 재생한다. 음성이 없거나 재생에 실패하면 false(부르는 쪽이 기존 음성으로 넘긴다).
   Future<bool> play(String? episode, int turn, {double rate = 1.0}) async {
     final l = line(episode, turn);
@@ -87,4 +108,11 @@ class DialogueAudio {
 Future<void> speakLine(DialogueLine l, {double rate = 1.0}) async {
   if (l.audio != null && await DialogueAudio.instance.play(l.ep, l.num, rate: rate)) return; // 녹음이 지금 대사와 다르면 기기 TTS
   await SpeechService.instance.speakAndWait(l.viText, gender: l.maleVoice ? Gender.male : Gender.female, rate: rate);
+}
+
+/// 낱말·짧은 문장 듣기 — 서버에 그 글의 음성이 있으면 그것, 없으면 앱 안 음성·기기 음성([SpeechService]).
+Future<void> speakPhrase(String vi) async {
+  final hit = DialogueAudio.phrase(vi);
+  if (hit != null && await DialogueAudio.instance.play(hit.$1, hit.$2)) return;
+  await SpeechService.instance.speak(vi);
 }

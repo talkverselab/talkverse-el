@@ -69,6 +69,8 @@ def main():
     out = {'_meta': '북부 발음과의 차이 — tools/build_ns_diff_vi.py 가 만든다(손으로 고치지 말 것). 자기 호칭별(addr).', 'addr': {}}
     for f in sorted(glob.glob(f'{ROOT}/assets/data/sentences/addr/vi_l0_*.json')):
         key = os.path.basename(f)[len('vi_l0_'):-len('.json')]
+        if key.startswith('north_'):   # 같은 문장을 두 방언으로 읽어 견주는 자료라 남부판 문장만 쓴다(남부·북부 화면이 함께 씀)
+            continue
         out['addr'][key] = build(f)
         print(key, '문장', out['addr'][key]['total'], '발음이 갈리는 문장', len(out['addr'][key]['items']), out['addr'][key]['count'])
     json.dump(out, open(f'{ROOT}/assets/data/sentences/vi_ns_diff.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
