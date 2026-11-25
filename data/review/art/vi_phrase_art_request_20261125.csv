@@ -1,0 +1,201 @@
+id,set,vi,ko,지금 쓸 수 있는 낱말 그림
+s13,L0,Dạ.,네.,dạ
+s07,L0,Ăn rồi.,먹었어요.,ăn
+s08,L0,Cảm ơn.,고마워요.,ơn
+s14,L0,Dạ không.,아니요.,dạ
+s15,L0,Đúng rồi.,맞아요.,đúng
+s16,L0,Được rồi.,됐어요. · 알겠어요.,
+s17,L0,Không được.,안 돼요.,
+s18,L0,Biết rồi.,알았어요.,biết
+s22,L0,Cũng được.,그것도 괜찮아요.,
+s24,L0,Sao vậy?,왜 그래요?,
+s26,L0,Ai vậy?,누구예요?,
+s27,L0,Khi nào?,언제요?,khi
+s31,L0,Vậy hả?,그래요?,hả
+s41,L0,Đi thôi.,가요.,
+s43,L0,Về nha.,먼저 갈게요. · 집에 갈게요.,nha
+s45,L0,Trời ơi!,세상에!,trời
+s46,L0,Hay quá!,좋네요! · 재밌네요!,hay
+s50,L0,Hết rồi.,다 떨어졌어요. · 끝났어요.,hết
+s52,L0,Không phải.,아니에요.,
+s53,L0,Có chứ.,그럼요.,chứ
+s54,L0,Không có.,없어요.,
+s62,L0,Cái nào?,어느 거예요?,nào
+s66,L0,Có không?,있어요?,
+s67,L0,Được không?,돼요?,
+s68,L0,Đúng không?,맞죠?,đúng
+s69,L0,Còn không?,남았어요?,còn
+s71,L0,Tới chưa?,왔어요? · 도착했어요?,
+s77,L0,Ăn đi.,드세요. · 먹어요.,ăn
+s84,L0,Tới rồi.,왔어요. · 도착했어요.,tới
+s12,L0,Không sao đâu.,괜찮아요.,đâu
+s19,L0,Em không biết.,저 몰라요.,biết
+s23,L0,Cái gì vậy?,뭐예요?,cái
+s25,L0,Ở đâu vậy?,어디예요?,
+s28,L0,Mấy giờ rồi?,몇 시예요?,
+s36,L0,Nói lại đi.,다시 말해 주세요.,
+s38,L0,Từ từ thôi.,천천히 해 주세요.,từ từ
+s40,L0,Đi đâu vậy?,어디 가세요?,đâu
+s56,L0,Không biết nữa.,모르겠어요.,nữa
+s57,L0,Sao cũng được.,어떻게 해도 괜찮아요.,
+s63,L0,Của ai vậy?,누구 거예요?,
+s64,L0,Làm gì vậy?,뭐 하세요?,làm gì
+s65,L0,Làm sao đây?,어떡해요?,đây
+s75,L0,Lại đây nè.,이리 와 보세요.,nè
+s240,L0,Còn nhiều lắm.,아직 많아요.,nhiều
+s243,L0,Em thấy rồi.,저 봤어요.,thấy
+s244,L0,Em cũng vậy.,저도 그래요.,
+s245,L0,Ai nói vậy?,누가 그래요?,nói
+s251,L0,Lên đi anh.,타세요.,lên
+s252,L0,Hai cái nha.,두 개 주세요.,hai
+s09,L0,Cảm ơn nhiều nha.,많이 고마워요.,nhiều
+s32,L0,Có chuyện gì vậy?,무슨 일이에요?,chuyện
+s33,L0,Cho em cái này.,이거 주세요.,này
+s73,L0,Cho em một cái.,하나 주세요.,một
+s82,L0,Để em làm cho.,제가 해 드릴게요.,
+s83,L0,Em về rồi nè.,저 집에 왔어요.,nè
+s104,L0,Anh mới tới hả?,방금 오셨어요?,tới
+s112,L0,Em cũng nghĩ vậy.,저도 그렇게 생각해요.,nghĩ
+s116,L0,Để em nghĩ lại.,다시 생각해 볼게요.,nghĩ
+s124,L0,Cái nào cũng được.,아무거나 괜찮아요.,nào
+s125,L0,Em làm được mà.,저 할 수 있어요.,làm
+s129,L0,Ai mà biết được.,누가 알겠어요.,biết
+s130,L0,Vậy thì thôi nha.,그럼 그만해요.,nha
+s131,L0,Nhà anh ở đâu?,집이 어디예요?,nhà
+s138,L0,Khi nào anh về?,언제 돌아와요?,khi
+s139,L0,Mấy giờ mình đi?,몇 시에 가요?,
+s140,L0,Anh muốn ăn gì?,뭐 먹고 싶어요?,muốn
+s142,L0,Anh có sao không?,괜찮아요?,
+s146,L0,Anh nói gì vậy?,뭐라고 했어요?,nói
+s147,L0,Sao anh biết vậy?,어떻게 알았어요?,biết
+s159,L0,Anh chỉ em với.,좀 알려 주세요.,
+s160,L0,Mình đi ăn đi.,우리 밥 먹으러 가요.,ăn
+s162,L0,Ăn nhiều vô nha.,많이 먹어요.,nhiều
+s163,L0,Đừng nói vậy mà.,그런 말 하지 마요.,đừng
+s167,L0,Vô nhà đi anh.,집으로 들어와요.,vô
+s177,L0,Em đi làm đây.,저 일하러 가요.,đây
+s178,L0,Em về nhà đây.,저 집에 가요.,nhà
+s179,L0,Mình về thôi anh.,우리 이제 가요.,về
+s182,L0,Em ở nhà thôi.,그냥 집에 있어요.,nhà
+s233,L0,Em nói rồi mà.,말했잖아요.,nói
+s234,L0,Anh nghe không?,들려요?,nghe
+s237,L0,Em muốn về nhà.,집에 가고 싶어요.,muốn
+s239,L0,Em không muốn đi.,가기 싫어요.,muốn
+s242,L0,Không có ai hết.,아무도 없어요.,hết
+s247,L0,Anh đi với ai?,누구랑 가요?,
+s248,L0,Vậy được chưa?,이 정도면 됐어요?,
+s249,L0,Để đó cho em.,"거기 둬요, 제가 할게요.",
+s250,L0,Nghe em nói nè.,제 말 좀 들어 봐요.,nghe
+s144,L0,Cái này ăn được không?,이거 먹어도 돼요?,ăn
+s184,L0,Em chưa ăn gì hết.,아직 아무것도 못 먹었어요.,
+s232,L0,Cái này của em mà.,이건 제 거잖아요.,này
+s235,L0,Vậy giờ mình đi đâu?,그럼 이제 어디 가요?,giờ
+s238,L0,Nhà em ở đây nè.,제 집 여기예요.,nhà
+s241,L0,Có một cái thôi à.,딱 하나밖에 없어요.,
+s246,L0,Có ai ở nhà không?,집에 사람 있어요?,nhà
+s207,L0,Được thì em đi.,되면 갈게요.,
+s209,L0,Em ăn ở đây rồi.,여기 이미 먹어 봤어요.,ăn
+s210,L0,Nó nói vậy đó anh.,"걔가 그렇게 말했어요, 오빠.",nói
+s211,L0,Em không nghe gì hết.,저 아예 안 들려요.,nghe
+s214,L0,Trong này có gì vậy anh?,"이 안에 뭐 있어요, 오빠?",
+s222,L0,Tụi mình đi ăn gì đi.,우리 뭐 먹으러 가자요.,ăn
+s51,L0+,Ừ.,응.,ừ
+s01,L0+,Chào bạn.,안녕하세요.,chào
+s02,L0+,Chào anh.,안녕하세요.,chào
+s03,L0+,Khỏe không?,잘 지내요?,khỏe
+s04,L0+,Em khỏe.,저 잘 지내요.,khỏe
+s11,L0+,Xin lỗi nha.,미안해요.,xin lỗi
+s21,L0+,Chắc vậy.,아마 그럴 거예요.,chắc
+s30,L0+,Thiệt hả?,진짜예요?,thiệt
+s37,L0+,Chờ chút nha.,잠깐만요.,chờ
+s47,L0+,Ngon quá!,맛있어요!,ngon
+s48,L0+,Đẹp quá!,예뻐요!,đẹp
+s49,L0+,Mệt quá.,피곤해요.,mệt
+s55,L0+,Hiểu rồi.,알겠어요.,hiểu
+s60,L0+,Kệ đi.,신경 쓰지 마요.,kệ
+s70,L0+,Xong chưa?,다 끝났어요?,xong
+s76,L0+,Ngồi đi.,앉으세요.,ngồi
+s79,L0+,Nhanh lên!,빨리해요!,nhanh
+s81,L0+,Đừng lo.,걱정하지 마요.,lo
+s89,L0+,Vui quá!,신나요!,vui
+s90,L0+,Nóng quá!,더워요!,nóng
+s91,L0+,Mắc quá!,비싸요!,mắc
+s93,L0+,Giỏi quá!,잘했어요!,giỏi
+s06,L0+,Ăn cơm chưa?,밥 먹었어요?,cơm
+s10,L0+,Không có chi.,별말씀을요.,chi
+s20,L0+,Em không hiểu.,저 못 알아들었어요.,hiểu
+s29,L0+,Bao nhiêu tiền?,얼마예요?,bao nhiêu
+s34,L0+,Tính tiền nha.,계산해 주세요.,tính
+s35,L0+,Giúp em với.,좀 도와주세요.,giúp
+s39,L0+,Để em coi.,어디 볼게요.,coi
+s44,L0+,Mai gặp nha.,내일 봐요.,mai
+s58,L0+,Không cần đâu.,신경 쓰지 마세요.,cần
+s59,L0+,Chắc chắn rồi.,당연하죠.,chắn
+s74,L0+,Bớt chút đi.,좀 깎아 주세요.,bớt
+s78,L0+,Uống gì không?,뭐 마실래요?,uống
+s80,L0+,Cẩn thận nha.,조심하세요.,thận
+s85,L0+,Em tới liền.,금방 갈게요.,liền
+s86,L0+,Đợi em với.,저 좀 기다려 주세요.,đợi
+s87,L0+,Chút nữa gặp.,이따 봐요.,chút
+s88,L0+,Hẹn gặp lại.,나중에 또 봐요.,hẹn
+s92,L0+,Dễ thương quá!,너무 귀여워요!,dễ thương
+s94,L0+,Đói bụng quá.,너무 배고파요.,đói
+s96,L0+,Buồn ngủ quá.,너무 졸려요.,buồn
+s99,L0+,Chúc ngủ ngon.,잘 자요.,chúc
+s100,L0+,Chúc mừng nha.,축하드려요.,chúc
+s05,L0+,Lâu quá không gặp.,정말 오랜만이에요.,lâu
+s42,L0+,Em đi trước nha.,저 먼저 갈게요.,trước
+s72,L0+,Cho em hỏi chút.,"잠깐만요, 여쭤볼 게 있어요.",chút
+s102,L0+,Hôm nay sao rồi?,오늘 하루 어땠어요?,hôm nay
+s108,L0+,Cuối tuần vui nha.,주말 즐겁게 보내세요.,tuần
+s110,L0+,Anh tên là gì?,이름이 뭐예요?,tên
+s111,L0+,Anh bao nhiêu tuổi?,연세가 어떻게 되세요?,bao nhiêu
+s113,L0+,Em quên mất rồi.,까먹었어요.,quên
+s120,L0+,Em nói thiệt mà.,진짜로 하는 말이에요.,thiệt
+s121,L0+,Chắc không được đâu.,아마 안 될 것 같아요.,chắc
+s123,L0+,Tùy anh thôi à.,오빠 편한 대로 하세요.,tùy
+s127,L0+,Em nhớ rồi nha.,이제 기억났어요.,nhớ
+s132,L0+,Anh làm nghề gì?,어떤 일 하세요?,nghề
+s141,L0+,Anh có rảnh không?,지금 시간 괜찮으세요?,rảnh
+s148,L0+,Còn bao lâu nữa?,얼마나 더 남았어요?,bao lâu
+s149,L0+,Đi bằng gì vậy?,뭘 타고 가세요?,gì
+s150,L0+,Gần đây có không?,근처에 있어요?,gần
+s151,L0+,Anh thích cái nào?,어느 게 좋아요?,thích
+s161,L0+,Mình đi chung nha.,같이 가요.,chung
+s165,L0+,Để em trả cho.,제가 낼게요.,trả
+s168,L0+,Coi chừng xe nha.,차 조심해요.,chừng
+s169,L0+,Nhớ gọi cho em nha.,꼭 전화해요.,gọi
+s171,L0+,Cho em coi thử.,한번 보여 주세요.,thử
+s172,L0+,Ít đá thôi nha.,얼음 조금만 넣어 주세요.,đá
+s173,L0+,Lấy mang về giùm em.,포장해 주세요.,giùm
+s174,L0+,Em đang trên đường qua.,가는 길이에요.,trên
+s175,L0+,Em sắp tới rồi.,거의 다 왔어요.,
+s176,L0+,Em tới trễ chút nha.,조금 늦을 것 같아요.,trễ
+s180,L0+,Hôm nay em bận rồi.,오늘 바빠요.,hôm nay
+s185,L0+,Em mới dậy.,방금 일어났어요.,dậy
+s186,L0+,Em đi ngủ nha.,저 잘게요.,ngủ
+s187,L0+,Trời mưa rồi kìa.,비 와요!,mưa
+s188,L0+,Kẹt xe quá trời.,차가 엄청 막혀요.,kẹt
+s189,L0+,Em thích cái này.,이게 좋아요.,thích
+s190,L0+,Em không thích lắm.,별로 안 좋아해요.,thích
+s195,L0+,Mắc cười quá trời.,너무 웃겨요.,cười
+s196,L0+,Em nhớ nhà quá.,집이 너무 그리워요.,nhớ
+s105,L0+,Vui được gặp anh.,만나서 반가워요.,vui
+s109,L0+,Em là người Hàn.,저는 한국 사람이에요.,hàn
+s137,L0+,Hôm nay thứ mấy vậy?,오늘 무슨 요일이에요?,hôm nay
+s143,L0+,Nhà vệ sinh ở đâu?,화장실 어디예요?,vệ
+s145,L0+,Em ngồi đây được không?,여기 앉아도 돼요?,ngồi
+s153,L0+,Cho em thêm chút nữa.,조금만 더 주세요.,thêm
+s154,L0+,Cho em ly nước nha.,물 한 잔 주세요.,ly
+s155,L0+,Nói chậm chút được không?,좀 천천히 말해 줄래요?,chậm
+s170,L0+,Nhắn tin cho em nha.,문자 보내 주세요.,nhắn tin
+s205,L0+,Em không biết nói tiếng Việt.,저 베트남어 못 해요.,tiếng
+s206,L0+,Hôm nay em đi không được.,오늘 저 못 가요.,hôm nay
+s212,L0+,Anh nói tiếng Anh được không?,영어 하실 수 있어요?,tiếng
+s213,L0+,Từ đây tới đó bao xa?,여기서 거기까지 얼마나 걸려요?,xa
+s215,L0+,Em đi đường nào vậy?,어느 길로 가야 해요?,đường
+s218,L0+,Cho em hai ly cà phê nha.,커피 두 잔 주세요.,cà phê
+s220,L0+,"Chú ơi, cho con xuống đây nha.","아저씨, 여기서 내려 주세요.",xuống
+s225,L0+,Em muốn tới chỗ này.,여기로 가고 싶어요.,chỗ
+s227,L0+,Em ra ngoài chút nha.,잠깐 나갔다 올게요.,ngoài
+s228,L0+,Em đau bụng rồi nè.,저 배 아파요.,bụng
