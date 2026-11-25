@@ -1,0 +1,63 @@
+rank,level,word,reading,ko,src,src_word,concept,key_512,src_ko
+100,R2,tại,따이,~에서 · ~때문에,zh,在,exist_to_be_alive,zh/512/20006_zai.webp,~에 있다·~에서
+104,R2,từ,뜨,~부터 · 단어,zh,从,from_through,zh/512/20044_cong.webp,~부터·~로부터
+321,R4,dám,얌,감히 ~하다,zh,敢,dare_daring,zh/512/21319_gan.webp,감히 ~하다
+451,R5,ổng,옹,그분,ko,그분,that_person,id/512/1836_that_person.webp,그분
+455,R5,thanh,타인,맑다 · 소리,zh,清,clear,ko/512/9373_makda.webp,맑다·깨끗하다
+462,R5,đều,데우,고르다 · 모두,zh,均,equal,ja/512/12371_hitoshii.webp,모두·고르다
+535,R5,nhắc,냑,언급하다 · 일깨우다,zh,提,carry,ja/512/1233_hakobu.webp,들다·언급하다
+642,R5,cà,까,토마토 · 가지,zh,番茄,tomato,zh/512/9105_fan_qie.webp,토마토
+656,R5,quyền,꾸옌,권리,zh,权,right,ja/512/1828_migi.webp,권리·권력
+711,R5,dặn,연,당부하다,zh,交代,transfer_to_move,zh/512/21464_diao.webp,당부하다·설명하다
+748,R5,phê,페,비준하다 · 취하다,zh,批准,approve_to_ratify,zh/512/21680_pizhun.webp,비준하다·승인하다
+826,R5,khiến,키엔,~하게 만들다,zh,使得,make,ja/512/191_tsukuru.webp,~하게 만들다
+835,R5,nhẹ,녜,가볍다 · 살살,zh,轻,light,ja/512/359_hikari.webp,가볍다
+844,R5,hưởng,흐엉,누리다,zh,享受,enjoy,ja/512/931_tanoshimu.webp,즐기다·누리다
+900,R5,chấp,쩝,따지다 · 받아들이다,ko,따지다,argue,mn/512/823_argue.webp,따지다
+941,R5,chức,쯕,직책,zh,职位,position,ja/512/1753_tachiba.webp,직위·직책
+945,R5,nga,응아,러시아 · 아(이름),zh,俄罗斯,russia,mn/512/901_russia.webp,러시아
+1088,R5,tết,뗏,설날,zh,春节,spring_festival,zh/512/21162_chunjie.webp,설날·춘절
+1124,R5,tuy,뚜이,비록,zh,虽,although,vi/512/355_although.webp,비록
+1137,R5,hàn,한,한국,zh,韩国,korea,mn/512/899_korea.webp,한국
+1150,R5,tùy,뚜이,~에 따라,zh,按照,according_to,ko/512/1742_according_to.webp,~에 따라 (개사)
+1154,R5,ui,우이,아이고(감탄),zh,咳,cough,ja/512/10374_seki.webp,(감탄사) 아이고·이런
+1201,R5,mò,모,더듬다,zh,摸,touch,ja/512/1512_sawaru.webp,만지다·더듬다
+1279,R5,thỉnh,틴,청하다,zh,请,ask,zh/512/283_ask.webp,청하다·부디
+1298,R5,dưa,으아,오이 · 참외,zh,黄瓜,cucumber,zh/512/22940_huanggua.webp,오이
+1327,R5,heo,해오,돼지,zh,猪,pig,mn/512/467_pig.webp,돼지
+1462,R5,tướng,뜨엉,장군 · 생김새,zh,将军,general,hi/512/757_general.webp,장군
+1468,R5,cải,까이,배추 · 고치다,zh,白菜,chinese_cabbage_esp_napa_cabbage_sometim,zh/512/22083_baicai.webp,배추
+1469,R5,mạn,만,가장자리 · 쪽,zh,边,side,th/512/627_side.webp,가장자리·쪽
+1482,R5,tiệt,띠엣,끊다 · 뿌리 뽑다,zh,断,break,ja/512/785_oreru.webp,끊다·자르다
+1496,R5,táo,따오,사과,zh,苹果,apple,zh/512/1301_apple.webp,사과
+1498,R5,xế,쎄,기운(해),ko,기운,energy,ko/512/1222_energy.webp,기운
+1507,R5,hấu,허우,수박(dưa hấu),zh,西瓜,watermelon,zh/512/22903_xigua.webp,수박
+1521,R5,tả,따,묘사하다,zh,描述,describe_description,zh/512/22463_miaoshu.webp,묘사하다
+1526,R5,chánh,짠,주된,zh,主要,main_principal,zh/512/20692_zhuyao.webp,주요한·주된
+1533,R5,chuối,쭈오이,바나나,zh,香蕉,banana,zh/512/21935_xiangjiao.webp,바나나
+1559,R5,cắm,깜,꽂다,zh,插,insert_stick_in,zh/512/23256_cha.webp,꽂다·끼우다
+1566,R5,hang,항,동굴,zh,洞,hole,ja/512/1750_ana.webp,구멍·동굴
+1604,R5,ngây,응아이,멍하다,zh,呆,foolish,zh/512/23093_sha.webp,멍하다·바보 같다
+1607,R5,trọn,쫀,온전한,zh,整,bucket_whole,ko/512/1029_bucket_whole.webp,온전한·정확히
+1708,R5,nhạt,냣,싱겁다 · 옅다,zh,淡,insipid_diluted,zh/512/22649_dan.webp,싱겁다·연하다
+1712,R5,ngành,응아인,분야,zh,领域,field,kk/512/839_field.webp,영역·분야
+1719,R5,thẩm,텀,심사하다,zh,考核,examine_to_check_up_on,zh/512/23981_kaohe.webp,심사하다·평가하다
+1745,R5,lui,루이,물러나다,zh,走开,leave,zh/512/571_leave.webp,물러나다·비키다
+1751,R5,phối,포이,배합하다,zh,配,join_to_fit,zh/512/21476_pei.webp,짝짓다·배합하다
+1839,R5,nhở,녀,일깨우다(nhắc nhở),zh,提醒,remind_to_call_attention_to,zh/512/22240_tixing.webp,일깨우다·알려주다
+1851,R5,hù,후,놀라게 하다,zh,吓,scare,zh/512/2462_scare.webp,놀라게 하다·겁주다
+1856,R5,võ,보,무술,zh,功夫,skill_art,zh/512/21806_gongfu.webp,무술·솜씨
+1857,R5,lang,랑,의원 · 떠돌다,ko,의원,doctor_s_office,ja/512/285_iin.webp,의원
+1869,R5,xả,싸,방출하다,zh,释放,release,ko/512/9561_release.webp,석방하다·방출하다
+1871,R5,cút,꿋,꺼지다,zh,灭,go_out_extinguish,zh/512/9117_mie.webp,꺼지다 · 끄다
+1885,R5,cập,껍,닿다,ko,닿다,touch,ja/512/1512_sawaru.webp,닿다
+1902,R5,thắp,탑,불 붙이다,zh,点燃,ignite_to_set_on_fire,zh/512/23749_dianran.webp,점화하다·불붙이다
+1903,R5,mẽ,매,멋지다,zh,精彩,wonderful,ja/512/1163_subarashii.webp,훌륭하다·멋지다
+1942,R5,gài,가이,채우다,zh,填,princess,my/512/594_princess.webp,채우다·기입하다
+1974,R5,tỏa,토아,퍼지다,zh,传,pass_on_to_spread,zh/512/21410_chuan.webp,전하다·퍼지다
+1995,R5,cán,깐,자루,zh,把,grasp,ko/512/1312_grasp.webp,~을/를 (개사)·자루
+,C,làm gì,람 이,뭐 하다,zh,干什么,what_are_you_doing_what_s_he_up_to,zh/512/20348_ganshenme.webp,뭐 하다
+,C,bạn đọc,반 덥,독자,zh,读者,reader,zh/512/21876_duzhe.webp,독자
+,C,bao lâu,바오 러우,얼마나 오래,zh,多久,how_long_a_long_time,zh/512/20863_duojiu.webp,얼마나 오래
+,C,hàn quốc,한 꾸옥,한국,zh,韩国,korea,mn/512/899_korea.webp,한국
+,C,mật khẩu,멋 커우,비밀번호,zh,密码,cipher_secret_code,zh/512/22450_mima.webp,비밀번호·암호

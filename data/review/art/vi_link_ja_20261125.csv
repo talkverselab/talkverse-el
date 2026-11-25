@@ -1,0 +1,1245 @@
+rank,level,word,reading,ko,concept,ja_word,ja_ko,conf
+8,R1,em,엠,동생(연하 호칭),younger_sister,妹,여동생,고침: 지금 그림은 남동생
+304,R4,thầy,터이,선생님(남),professor,教授,교수,고침: 지금 그림은 여자 선생님
+1,R1,không,콩,아니다 · 없다,no_not_at_all,いいえ,아니요,A
+4,R1,có,꼬,있다 · 가지다,there_is,ある,있다(사물),A
+10,R1,rồi,로이,이미 · 했다,already_again_more,もう,이제/벌써,A
+11,R1,vậy,버이,그러면 · 그렇게,then_well_so,では,그럼/그러면 (정중),B
+16,R1,được,득,~할 수 있다 · 되다,can_do,出来る,할 수 있다,A
+18,R1,sao,싸오,왜 · 어떻게,why_for_what_reason,どうして,왜 · 어째서,A
+35,R1,với,버이,~와 함께,together,一緒,함께,A
+39,R1,để,데,~하기 위해 · 두다,purpose,目的,목적,B
+43,R1,ở,어,~에 있다 · 살다,live_in,住む,살다(거주),B
+44,R1,sẽ,쎄,~할 것이다,future,未来,미래,B
+47,R1,lại,라이,다시 · 오다,redo,やり直す,다시 하다,B
+52,R1,đã,다,이미 ~했다,already_again_more,もう,이제/벌써,B
+61,R1,quá,꽈,너무,very,とても,매우,B
+65,R1,nhưng,니응,그러나,however_but,しかし,그러나 · 하지만,A
+74,R1,và,바,그리고,and_then_after_that,それから,그러고 나서 · 그리고,B
+80,R1,chỉ,찌,단지 · 가리키다,mere_sole_plain,唯,그저 · 단지 · 오직,A
+81,R1,chưa,쯔어,아직 ~않다,yet_still_besides,まだ,아직,A
+89,R1,trong,쫑,안 · ~중에,inside,中,"안, 가운데",A
+96,R2,đang,당,~하는 중이다,in_the_middle_of,最中,한창 · 한창인 때,B
+99,R2,thể,테,몸 · 수 있다,body,身,몸,B
+102,R2,những,능,~들 (복수),plural_suffix,～たち,~들,A
+105,R2,vì,비,~때문에,reason,理由,이유,B
+106,R2,mấy,머이,몇 · 여러,how_many_how_old,いくつ,몇 개 · 몇 살,A
+108,R2,ơn,언,은혜,favor_obligation_debt_of_gratitude,恩,은혜 · 신세,A
+116,R3,cứ,끄,계속 ~하다,continuously,ずっと,"계속, 쭉",A
+120,R3,chắc,짝,아마 · 확실하다,perhaps_probably_maybe,多分,아마,A
+128,R3,thế,테,그렇게 · 세상,that_degree_extent,それほど,그렇게 · 그 정도로,B
+140,R3,hơn,헌,~보다 더,more,もっと,더,A
+142,R3,các,깍,여러 · ~들,plural_suffix,～たち,~들,A
+156,R3,bao,바오,얼마 · 싸다,how_much,いくら,얼마,A
+172,R3,thành,탄,이루다 · 성,accomplish_to_achieve_to_carry_out,遂げる,이루다 · 성취하다 · 완수하다,B
+190,R3,ờ,어,응,yes,ええ,그래/응 (부드러움),A
+242,R4,vừa,브아,~하면서 · 막,simultaneous_same_time,同時,동시,B
+247,R4,kìa,끼어,저기 · 저봐,over_there,向こう,건너편,B
+255,R4,định,딘,~할 작정이다,intention,つもり,작정 · 생각 · 예정,A
+262,R4,do,요,~때문에,cause_reason_fault,所為,탓 · 때문,B
+275,R4,sĩ,씨,선비 · 사,scholar,学者,학자,B
+280,R4,vú,부,젖가슴,chest,胸,가슴,B
+281,R4,hoài,호아이,계속 · 내내,continuously,ずっと,"계속, 쭉",A
+291,R4,kia,끼아,저 · 저쪽,that_one,あれ,저것,B
+293,R4,nội,노이,안 · 내부 · 친할머니,interior_inside_internal,内部,내부,A
+297,R4,vụ,부,사건 · 건,incident_happening_event,出来事,사건 · 일 · 일어난 일,A
+308,R4,giải,야이,풀다 · 상,unfasten_answer_solve,解く,풀다 · (문제를) 풀다 · 해제하다,A
+315,R4,bất,벋,아닌 · 불~,negation_denial,否定,부정,B
+316,R4,toàn,또안,전부,all,全て,전부,A
+328,R4,nổi,노이,~할 수 있다(부정문),can_do,出来る,할 수 있다,B
+329,R4,phụ,푸,돕다,help_out,手伝う,돕다,A
+337,R4,minh,민,밝다,bright_cheerful,明るい,밝다,B
+338,R4,khỏi,코이,~할 필요 없다,useless_needlessness_unnecessariness,無用,무용 · 쓸모없음 · 불필요,B
+340,R4,sắp,쌉,곧 ~하려 하다,before_long_soon,今に,머지않아 · 이제 곧,A
+342,R4,thực,특,실제 · 진짜,in_fact_in_actuality,実際,실제 · 실제로,A
+344,R4,ghê,게,무섭다 · 대단하다,scary,怖い,무섭다,A
+349,R4,hơi,허이,약간,little,ちょっと,"조금, 잠깐",A
+353,R4,từng,뜽,~한 적 있다,experience,経験,경험,B
+356,R4,ạ,아,~요 (존대),polite_courteous_careful,丁寧,정중하다 · 공손하다 · 꼼꼼하다,B
+361,R4,đối,도이,마주하다 · 대~,facing_opposite_across,向かい,맞은편 · 건너편,B
+363,R5,lẽ,레,이치,reason,理由,이유,B
+364,R5,thông,통,통하다,run_to_to_lead_to_to_communicate,通じる,통하다 · 이어지다 · 연락되다,B
+365,R5,trình,찐,제출하다 · 수준,submit,提出,제출,A
+366,R5,sai,사이,틀리다,be_wrong,間違う,틀리다,A
+368,R5,sức,쓱,힘,strength,力,힘,A
+370,R5,âm,엄,소리 · 음,sound,音,소리,A
+373,R5,vị,비,맛 · 분,taste,味,맛,A
+374,R5,khỏe,코에,건강하다,vigorous_healthy_sound,健やか,건강하다 · 튼튼하다,A
+375,R5,quyết,꾸옛,결정하다,decision,決定,결정,A
+381,R5,thay,타이,바꾸다,exchange_to_replace,交換,교환,A
+382,R5,ma,마,귀신,ghost,幽霊,유령,A
+383,R5,món,몬,음식 · 요리,cooking_dish,料理,요리,A
+384,R5,rõ,로,분명하다,obvious_clear,明らか,분명하다 · 명백하다,A
+385,R5,thách,타익,도전하다,challenge_defiance,挑戦,도전,A
+386,R5,nghiệp,응이엡,직업 · 업,occupation_business,職業,직업,A
+387,R5,câu,꺼우,문장 · 낚다,sentence,文,문장 · 글,A
+388,R5,trở,쩌,돌아오다 · 되다,return,戻る,돌아오다,A
+389,R5,đáng,당,~할 만하다,value,価値,가치,B
+390,R5,lưu,르우,저장하다,storage_preservation,貯蔵,저장,A
+391,R5,ngờ,응어,의심하다,doubt,疑う,의심하다,A
+392,R5,mừng,믕,기쁘다,glad,うれしい,기쁘다,A
+394,R5,hạnh,하인,행복,happiness,幸福,행복,A
+396,R5,đêm,뎀,밤,night,夜,밤,A
+398,R5,đổi,도이,바꾸다,swap_exchange,取り替え,교체 · 교환,A
+399,R5,xíu,씨우,조금,little,ちょっと,"조금, 잠깐",A
+400,R5,nhờ,녀,부탁하다 · 덕분에,please,お願いします,부탁드립니다,B
+401,R5,chọn,쫀,고르다,choose,選ぶ,고르다,A
+402,R5,quen,꾸엔,익숙하다 · 알다,get_used_to,慣れる,익숙해지다,A
+404,R5,gần,건,가깝다,near,近い,가깝다,A
+405,R5,kiểu,끼에우,스타일 · 방식,style,スタイル,스타일 · 몸매 · 양식,A
+406,R5,chừng,쯩,쯤 · 정도,approximate,ぐらい,~정도 · ~쯤,A
+407,R5,giỏi,요이,잘하다 · 훌륭하다,be_good_at_skillful,上手,잘하다 · 능숙하다,A
+408,R5,nơi,너이,곳,place,位置,위치,B
+409,R5,bởi,버이,~때문에,cause_reason_fault,所為,탓 · 때문,B
+410,R5,giá,야,가격,price,価格,가격,A
+413,R5,tài,따이,재능 · 재물,talent,才能,재능,A
+415,R5,quý,꾸이,귀하다,precious,貴重,귀중하다,A
+417,R5,hồn,혼,혼 · 영혼,soul,魂,혼 · 영혼,A
+418,R5,giả,야,가짜 · 늙다,imitation_counterfeit,にせ物,가짜 · 모조품,A
+419,R5,suy,쑤이,생각하다,think,思う,생각하다,A
+421,R5,mỗi,모이,~마다,every,毎～,매~ · ~마다,A
+423,R5,giùm,윰,~해 주세요,please_do_for_me,下さい,주세요 · ~해 주세요,A
+424,R5,lẹ,레,빠르다,fast,速い,빠르다,A
+425,R5,ly,리,잔,tumbler_a_glass,コップ,컵,A
+426,R5,càng,깡,~할수록,increasingly_more_and_more,ますます,점점 · 더욱더,B
+428,R5,dưới,유어이,아래,below,下,아래,A
+429,R5,thần,턴,신,god,神,신,A
+430,R5,điên,디엔,미치다,go_crazy,狂う,미치다,A
+431,R5,sẵn,산,준비되다,preparation,支度,준비,B
+433,R5,tháng,탕,달 · 월,month_of_year,～月,달/월,A
+434,R5,thủ,투,지키다 · 우두머리,protect,守る,지키다,A
+435,R5,hội,호이,모임,gathering_meeting_collection,集まり,모임 · 모이는 것,A
+437,R5,hoàn,환,완전히 · 돌려주다,completely,すっかり,완전히,A
+439,R5,bài,바이,과제 · 곡 · 글,lesson,レッスン,레슨 · 수업 · 교습,B
+442,R5,im,임,조용하다,be_silent,黙る,조용히 하다,A
+443,R5,đem,뎀,가져가다,bring,持ってくる,가져오다,B
+444,R5,trò,쪼,놀이 · 제자,play,遊び,놀이,A
+445,R5,biệt,비엣,이별 · 특별,parting_separation_farewell,別れ,이별 · 헤어짐,A
+446,R5,kể,께,들려주다,tell,物語る,이야기하다 · 말해 주다 · 나타내다,A
+448,R5,chứng,쯩,증거 · 증상,evidence,証拠,증거,A
+449,R5,cẩn,껀,조심하다,be_careful_to_pay_attention_to_take_care,気を付ける,조심하다 · 주의하다,A
+450,R5,thăm,탐,방문하다,visit,訪ねる,방문하다,A
+452,R5,phúc,푹,복,good_luck_fortune,幸運,행운,B
+453,R5,kết,껫,맺다 · 끝내다,tie,締める,"매다, 조이다",B
+454,R5,nguyên,응우옌,그대로,without_change_as_it_is,そのまま,그대로,A
+456,R5,chắn,짠,막다,keep_someone_from_doing_to_stop_to_oppos,阻む,막다 · 저지하다 · 가로막다,A
+458,R5,thận,턴,신중하다 · 콩팥,careful_prudent_cautious,慎重,신중함,A
+459,R5,máy,마이,기계,machine,機械,기계,A
+460,R5,dùng,융,사용하다,use,使用,사용,A
+461,R5,trí,찌,지혜,wisdom_wit_intelligence,知恵,지혜 · 슬기,A
+464,R5,trơn,쩐,매끈하다 · 아무것도 없다,slide_to_slip,滑る,미끄러지다,B
+465,R5,hôn,혼,키스하다,kiss,キス,키스,A
+467,R5,may,마이,운이 좋다 · 꿰매다,good_luck_fortune,幸運,행운,A
+468,R5,nhiệm,니엠,맡기다,entrust,任せる,맡기다,A
+469,R5,bay,바이,날다,fly,飛ぶ,날다,A
+470,R5,án,안,판결 · 사건,judicial_decision_judgment_sentence_decr,判決,판결,A
+471,R5,chung,쭝,공동의,commonness_mutual,共通,공통,A
+472,R5,nạn,난,재난,calamity_misfortune,災難,재난 · 불운,A
+473,R5,xác,싹,시체 · 정확하다,corpse,死体,시체,A
+474,R5,trách,짜익,탓하다,blame,責める,비난하다,A
+475,R5,tĩnh,띤,고요하다,quiet,静か,조용함,B
+476,R5,mong,몽,바라다,wish,願う,바라다,A
+477,R5,vẻ,배,모습,figure,姿,모습,A
+480,R5,riêng,리엥,따로 · 개인의,separately_individually,別々,따로따로 · 각각,A
+481,R5,chuẩn,쭈언,표준 · 준비하다,standard,基準,기준,A
+482,R5,giác,약,감각,sense_sensation,センス,센스 · 감각,A
+483,R5,nãy,나이,아까,little_while_ago,さっき,아까,A
+484,R5,máu,마우,피,blood,血液,혈액,A
+485,R5,hứa,흐아,약속하다,promise,約束,약속,A
+486,R5,bóng,봉,공 · 그림자,ball,鞠,공 · 제기 공,A
+488,R5,phim,핌,영화,movie,映画,영화,A
+489,R5,vàng,방,노랗다 · 금,yellow,黄色い,노랗다,A
+490,R5,trang,짱,쪽 · 장식하다,page,ページ,페이지 · 쪽,A
+491,R5,xa,싸,멀다,far,遠い,멀다,A
+492,R5,đề,데,제목 · 문제,title,タイトル,타이틀 · 제목 · 선수권,A
+493,R5,tra,짜,조사하다,investigate,調べる,조사하다,A
+495,R5,đặt,닷,놓다 · 예약하다,put_place,置く,놓다,A
+496,R5,màu,마우,색,color,色,색,A
+497,R5,mơ,머,꿈꾸다,dream,夢,꿈,A
+498,R5,nữ,느,여자,girl,女子,여자,B
+500,R5,giao,야오,넘겨주다,hand_over,渡す,건네다,A
+501,R5,ổn,온,괜찮다,it_s_ok,大丈夫,괜찮음,A
+503,R5,khổ,코,고생하다,hardship,苦労,고생,A
+504,R5,ca,까,노래 · 교대,song,歌,노래,A
+506,R5,xảy,싸이,일어나다,occur,起こる,일어나다 (사건),A
+507,R5,lạ,라,낯설다,strange,奇妙,기묘함,B
+508,R5,pháp,팝,법 · 프랑스,law,法律,법률,A
+510,R5,dẫn,연,이끌다 · 안내하다,be_guided_to_be_shown,導く,이끌다 · 인도하다,A
+511,R5,cầm,껌,쥐다 · 들다,grip,握る,쥐다,A
+512,R5,ngoại,응오아이,바깥 · 외할머니,outside,外,밖,A
+514,R5,tục,뚝,풍속 · 계속,custom_conventional_practice_tradition,しきたり,관례 · 관습 · 전통,A
+515,R5,phút,풋,분,minutes,～分,분/부분,A
+517,R5,thức,특,깨어 있다 · 방식,wake_to_wake_up,覚める,깨다 · 눈뜨다 · 정신이 들다,B
+518,R5,phần,펀,부분,part,部分,부분,A
+519,R5,trực,쯕,곧다 · 당직,straight_direct,まっすぐ,똑바로,B
+523,R5,tỉnh,띤,깨어 있다,wake_to_wake_up,覚める,깨다 · 눈뜨다 · 정신이 들다,A
+525,R5,mắc,막,비싸다,high_expensive,高い,"높다, 비싸다",A
+526,R5,mạng,망,인터넷,internet,ネット,인터넷,A
+527,R5,bảy,바이,일곱,seven,七,일곱 · 7,A
+529,R5,chui,쭈이,기어들다,creep_to_crawl,這う,기다 · 기어가다,B
+531,R5,thu,투,거두다 · 가을,collect,集める,모으다,B
+532,R5,dung,융,담다 · 용납하다,include,込める,담다 · 넣다 · 포함하다,B
+533,R5,cao,까오,높다,high_expensive,高い,"높다, 비싸다",A
+534,R5,phép,펩,허락 · 법,permission,許可,허가,A
+536,R5,năng,낭,능력 · 자주,ability,能力,능력,A
+537,R5,tha,타,용서하다,forgive,許す,용서하다,A
+538,R5,giới,여이,세계 · 경계,world,世界,세계,A
+539,R5,chia,찌아,나누다,divide_to_separate,分ける,나누다,A
+540,R5,xuất,쑷,나오다 · 내다,come_out,出てくる,나오다,A
+541,R5,ty,띠,회사 · 십이지,company,会社,회사,A
+542,R5,vòng,봉,바퀴 · 고리,circle,丸,동그라미 · 원 · 꼬박,B
+544,R5,bước,브억,걸음,one_step,一歩,한 걸음,A
+546,R5,nhi,니,아이,kid,子ども,아이,A
+547,R5,giận,연,화나다,get_angry,怒る,화내다,A
+548,R5,mạnh,만,세다 · 강하다,strong,丈夫,튼튼하다,A
+549,R5,kỹ,끼,꼼꼼하다 · 기술,thoroughness_completeness,徹底,철저,B
+550,R5,mỹ,미,아름답다 · 미국,beautiful,美しい,아름답다,A
+551,R5,vọng,봉,바라다,wish,願う,바라다,B
+552,R5,mười,므어이,열,ten,十,열,A
+553,R5,hướng,흐엉,방향,direction,方向,방향,A
+554,R5,dừng,융,멈추다,stop,止まる,멈추다,A
+555,R5,khai,카이,열다 · 신고하다,open,開く,열다,A
+556,R5,cưới,끄어이,결혼하다,marriage,結婚,결혼,A
+557,R5,đuổi,두오이,쫓다,chase,追う,쫓다,A
+558,R5,thoát,톳,벗어나다,escape_to_run_away,逃げる,도망치다,B
+559,R5,ít,잇,적다,few,少ない,적다,A
+560,R5,gắng,강,노력하다,try_to_aim,努める,노력하다 · 힘쓰다,A
+562,R5,sáu,사우,여섯,six,六,여섯 · 6,A
+563,R5,bọn,본,무리,crowd_flock_herd,群れ,무리 · 떼,B
+565,R5,dụng,융,쓰다,use,使用,사용,A
+567,R5,thỏ,토,토끼,rabbit,うさぎ,토끼,A
+568,R5,già,야,늙다,old_age_the_aged,老い,늙음 · 노년 · 노인,A
+569,R5,buông,부옹,놓다,release,放す,놓아주다,A
+570,R5,tuổi,뚜오이,살 · 나이,years_old,～歳,~살 · ~세,A
+571,R5,dài,야이,길다,long,長い,길다,A
+572,R5,quỷ,꾸이,악마,devil,悪魔,악마,A
+573,R5,chúc,쭉,기원하다,pray_to_wish,祈る,빌다,A
+575,R5,mối,모이,관계 · 건,relationship,関係,관계,B
+577,R5,xấu,써우,못생기다 · 나쁘다,ugly,醜い,보기 흉하다 · 추하다,A
+578,R5,tranh,짜인,그림 · 다투다,picture,絵画,회화,A
+579,R5,nghi,응이,의심하다,doubt,疑う,의심하다,A
+580,R5,gây,게이,일으키다,cause,原因,원인,B
+581,R5,trung,쭝,가운데 · 충성,central_center_middle,中央,중앙 · 중심,A
+582,R5,vũ,부,춤 · 무기,dance,ダンス,댄스,A
+583,R5,thiên,티엔,하늘,heaven_sky,天,하늘 · 천국,A
+585,R5,kế,께,옆 · 다음,next_to,隣,옆,A
+588,R5,quân,꾸언,군대,army_troops,軍隊,군대,A
+589,R5,đọc,덥,읽다,read,読む,읽다,A
+590,R5,trẻ,째,어리다,young,若い,젊다,A
+591,R5,ráng,랑,애쓰다,try_to_aim,努める,노력하다 · 힘쓰다,B
+592,R5,đám,담,무리,crowd_flock_herd,群れ,무리 · 떼,A
+593,R5,ngọc,응옥,옥,gem_jewel,宝石,보석,A
+595,R5,bột,봇,가루,flour_powder,粉,가루,A
+597,R5,địa,디아,땅,land,陸,육지,B
+598,R5,điểm,디엠,점수 · 포인트,marks_points_score,点数,점수,A
+600,R5,quốc,꾸옥,나라,country,国,나라,A
+601,R5,biến,비엔,변하다 · 사라지다,change,変更,변경,A
+602,R5,tử,뜨,죽음 · 아들,death,死,죽음,A
+603,R5,đỏ,도,붉다,red,赤,빨강,A
+604,R5,danh,야인,이름 · 명성,name,名前,이름,A
+606,R5,tức,뜩,화나다 · 즉,get_angry,怒る,화내다,A
+608,R5,thiếm,티엠,숙모,aunt,伯母さん,이모,A
+609,R5,chiếc,찌엑,대(차),counter_for_vehicles_machines,～台,~대,A
+610,R5,mê,메,푹 빠지다,absorbed,夢中,"열중, 푹 빠짐",A
+611,R5,quà,꾸아,선물,gift_a_present,贈り物,선물,A
+612,R5,trốn,쫀,숨다 · 도망치다,hide,隠す,숨기다,B
+613,R5,phong,퐁,바람 · 봉하다,wind,風,바람,A
+615,R5,ước,으억,소원을 빌다,hope_for,願い,소원,A
+618,R5,sản,산,낳다 · 생산,give_birth,生む,낳다,B
+619,R5,xử,쓰,처리하다,processing_treatment_disposition,処理,처리,A
+620,R5,suốt,쑤옷,내내,continuously,ずっと,"계속, 쭉",B
+621,R5,la,라,소리치다 · 나귀,shout_to_cry,叫ぶ,외치다,A
+622,R5,hại,하이,해치다,harm_damage,害する,해치다 · 상하게 하다,A
+623,R5,hẹn,핸,약속하다,appointment,待ち合わせ,만나기로 함 · 약속,A
+624,R5,nóng,농,덥다 · 뜨겁다,hot,熱い,뜨겁다,A
+625,R5,độ,도,정도 · 도,degree,加減,"정도, 간",A
+626,R5,giấu,여우,숨기다,hide,隠す,숨기다,A
+628,R5,kho,꼬,창고 · 조리다,storehouse_warehouse,倉庫,창고,A
+629,R5,quang,꾸앙,빛,beam_light_ray,光線,광선,B
+630,R5,tạo,따오,만들다,make,作る,만들다,A
+631,R5,đông,동,동쪽 · 붐비다,east,東,동쪽,A
+632,R5,phá,파,부수다,destruction,破壊,파괴,A
+633,R5,hương,흐엉,향,aroma_fragrance,香り,향기,A
+636,R5,khu,쿠,구역,district_section,地区,지구 (구역) · 지역,A
+637,R5,dân,연,백성,masses_people,衆,무리 · 대중 · 사람들,B
+640,R5,vấn,번,묻다 · 문제,inquire,尋ねる,묻다 · 여쭙다 · 찾다,A
+641,R5,sơn,선,산 · 칠하다,mountain,山,산,A
+643,R5,tham,탐,탐내다 · 참가하다,greedy,欲張り,욕심쟁이 · 욕심 많음,A
+644,R5,giàu,여우,부유하다,rich_person,お金持ち,부자,A
+645,R5,xưa,쓰어,옛날,old_days,昔,옛날,A
+646,R5,nặng,낭,무겁다,heavy,重い,무겁다,A
+647,R5,vệ,베,지키다,protect,守る,지키다,A
+648,R5,đoạn,도안,구간 · 단락,division_section_area,区画,구획,B
+649,R5,đón,돈,맞이하다,welcome,歓迎,환영,A
+650,R5,nhạc,냑,음악,music,音楽,음악,A
+652,R5,dọn,연,치우다,tidy_up_to_put_away,片付ける,정리하다 · 치우다,A
+653,R5,nhật,녓,해 · 일본,sun,日,"날, 해",B
+655,R5,chiều,찌에우,오후 · 방향,afternoon,午後,오후,A
+658,R5,đá,다,돌 · 얼음 · 차다,stone,石,돌,A
+659,R5,duyên,위엔,인연,fate,運命,운명,B
+660,R5,thẳng,탕,곧다 · 똑바로,straight_direct,まっすぐ,똑바로,A
+661,R5,tiến,띠엔,나아가다,advance,前進,전진,A
+662,R5,tía,띠아,아버지(남부),dad,父さん,아버지,A
+664,R5,giỡn,연,장난치다,romp_to_gambol_to_frolic,ふざける,장난치다 · 까불다 · 농담하다,A
+665,R5,trị,찌,다스리다 · 치료하다,govern_to_manage_to_subdue,治める,다스리다 · 수습하다 · 진정시키다,A
+666,R5,tiêu,띠에우,쓰다(돈) · 끝나다,spend_to_devote_to_waste,費やす,쓰다 · 소비하다 · 허비하다,A
+668,R5,kệ,께,내버려두다,leave_as_is_leave_alone_neglect,放置,방치,A
+669,R5,hiểm,히엠,위험하다,dangerous,危ない,위험하다,A
+670,R5,thảo,타오,풀 · 효성,grass,草,풀,A
+671,R5,thú,투,짐승 · 재미,beast_brute,獣,짐승 · 들짐승,A
+673,R5,lộn,롱,잘못 · 뒤섞이다,mistake,間違い,잘못 · 실수 · 틀림,A
+674,R5,ký,끼,서명하다 · 킬로,signature,署名,서명,A
+675,R5,thiếu,티에우,부족하다,insufficiency_shortage,不足,부족 · 모자람,A
+676,R5,lát,랏,잠시 · 조각,for_a_while,しばらく,잠시,A
+677,R5,cấp,껍,등급 · 지급하다,grade_class,等級,등급,A
+678,R5,chăm,짬,부지런하다 · 돌보다,busily_away,せっせと,부지런히 · 열심히,B
+679,R5,thái,타이,썰다 · 태도,mince_to_carve_to_engrave,刻む,잘게 썰다 · 새기다 · 조각하다,B
+680,R5,khoan,코안,잠깐 · 뚫다,please_wait_a_moment,お待ちください,잠시 기다려 주십시오,B
+681,R5,lương,르엉,월급,salary,給料,급료,A
+682,R5,biểu,비에우,나타내다 · 표,express_to_show,表す,나타내다 · 표현하다 · 드러내다,A
+684,R5,lịch,릭,달력 · 일정,calendar,カレンダー,달력,A
+686,R5,quậy,꾸어이,장난치다,romp_to_gambol_to_frolic,ふざける,장난치다 · 까불다 · 농담하다,B
+687,R5,hy,히,바라다,wish,願う,바라다,B
+691,R5,đặc,닥,특별하다 · 진하다,special,特別,특별,A
+692,R5,quê,꾸에,고향,hometown,故郷,고향,A
+695,R5,phiền,피엔,번거롭다,bother_to_do_tiresome,面倒臭い,매우 귀찮다 · 성가시다,B
+696,R5,thất,텃,잃다 · 일곱,lose_something,無くす,잃어버리다,A
+697,R5,kiểm,끼엠,검사하다,examination,検査,검사,A
+698,R5,thả,타,놓다 · 내려놓다,release,放す,놓아주다,A
+699,R5,leo,레오,오르다,climb,登る,오르다,A
+700,R5,đập,덥,치다 · 깨다,hit,打つ,치다,A
+701,R5,tiệm,띠엠,가게(남부),store,店,가게,A
+703,R5,hắn,한,그놈 · 그,he,彼,"그, 남자친구",B
+704,R5,ác,악,악하다,evil_vice,悪,악 · 나쁨,A
+706,R5,nghề,응에,직업,occupation_business,職業,직업,A
+708,R5,tim,띰,심장,heart,心,마음,B
+709,R5,hư,흐,망가지다 · 버릇없다,break_down,壊れる,고장 나다,A
+710,R5,bạc,박,은 · 돈,silver,銀,은,A
+712,R5,nợ,너,빚지다,debt,借金,빚,A
+713,R5,đôi,도이,쌍 · 한 켤레,pair_couple_set,対,한 쌍 · 짝,A
+714,R5,lực,륵,힘,strength,力,힘,A
+715,R5,sư,스,스승 · 스님,teacher,先生,선생님,B
+716,R5,phạm,팜,범하다,crime,犯罪,범죄,B
+717,R5,lạnh,라인,춥다 · 차갑다,cold,寒い,춥다,A
+719,R5,tám,땀,여덟,eight,八,여덟 · 8,A
+720,R5,mốt,못,모레,day_after_tomorrow,明後日,모레,A
+721,R5,nghiệm,응이엠,경험하다,experience,経験,경험,A
+722,R5,bận,번,바쁘다,busy,忙しい,바쁘다,A
+723,R5,vật,벗,물건,goods,品物,물건,A
+725,R5,ràng,랑,분명하다,obvious_clear,明らか,분명하다 · 명백하다,B
+726,R5,ừm,음,음,hmm,うーん,음~,A
+727,R5,mau,마우,빠르다,fast,速い,빠르다,A
+729,R5,phục,풉,복종하다 · 복,abide_to_obey,従う,따르다 · 복종하다,A
+731,R5,đòi,더이,요구하다,claim_demand_request_application,要請,요청,A
+732,R5,thi,티,시험 · 시,exam,試験,시험,A
+733,R5,chuyển,쭈옌,옮기다 · 송금하다,carry,運ぶ,옮기다,B
+734,R5,thù,투,원수 · 원한,resentment,恨み,원한 · 앙심,A
+736,R5,đầy,더이,가득하다,be_full_to_mature,満ちる,가득 차다 · 차오르다 · 만기가 되다,A
+737,R5,tạm,땀,임시로,for_a_time_temporarily,一時,한때 · 일시 · 임시,A
+739,R5,mãi,마이,계속 · 오래,continuously,ずっと,"계속, 쭉",A
+740,R5,trăm,짬,백,hundred,百,백 · 100,A
+742,R5,tránh,짠,피하다,avoid,避ける,피하다 · 비키다,A
+743,R5,kẻ,께,사람 · 자,person,ひと,사람,B
+744,R5,út,웃,막내,youngest_child,末っ子,막내,A
+745,R5,xuân,쑤언,봄,spring,春,봄,A
+746,R5,du,유,떠돌다 · 여행하다,travel,旅行,여행,B
+749,R5,lợi,러이,이익,profits_gains,利益,이익 · 이윤,A
+750,R5,cũ,꾸,낡은 · 옛,old,古い,오래되다,A
+752,R5,tượng,뜨엉,상 · 조각상,statue_image,像,상,A
+753,R5,lộc,록,복,blessing_benefit,恩恵,은혜 · 혜택,B
+754,R5,cạnh,깐,옆 · 곁,next_to,隣,옆,A
+755,R5,giữa,여아,가운데,central_center_middle,中央,중앙 · 중심,A
+756,R5,đóng,동,닫다 · 내다(돈),close,閉まる,닫히다,B
+757,R5,hạ,하,여름 · 내리다,summer,夏,여름,A
+758,R5,kim,낌,바늘 · 금,needle_hand,針,바늘 · (시계) 바늘,A
+759,R5,đeo,데오,착용하다 · 매다,put_on_to_hang,掛ける,걸다 · (안경을) 쓰다,B
+760,R5,loại,로아이,종류,variety_kind,種類,종류,A
+761,R5,đụng,둥,건드리다,touch,触る,만지다,A
+762,R5,ghé,게,들르다,stop_by_to_drop_in_for_a_short_visit,立ち寄る,들르다 · 다가서다,A
+764,R5,sông,송,강,river,河,강,A
+765,R5,rau,라우,채소,vegetables,野菜,채소,A
+766,R5,ghét,겟,미워하다,hate_to_dislike_to_loathe,嫌う,싫어하다 · 꺼리다,A
+767,R5,rượu,르우,술,alcohol,アルコール,알코올,B
+768,R5,kiện,끼엔,소송하다 · 건,litigation_lawsuit,訴訟,소송,A
+769,R5,chiến,찌엔,싸움 · 전쟁,war,戦争,전쟁,A
+770,R5,tí,띠,조금,little,ちょっと,"조금, 잠깐",A
+773,R5,hiền,히엔,어진 · 순한,calm_gentle_quiet,穏やか,온화하다 · 평온하다 · 차분하다,A
+775,R5,bách,바익,백 · 잣나무,hundred,百,백 · 100,A
+776,R5,cúng,꿍,제사 지내다,deify_to_enshrine,祭る,모시다 · 제사 지내다,B
+777,R5,dối,오이,속이다,deceive,騙す,속이다,A
+779,R5,biển,비엔,바다,sea,海,바다,A
+780,R5,tận,떤,끝 · 다하다,end_the_extremity_the_limit,果て,끝 · 맨 끝 · 말로,A
+781,R5,kì,끼,기간 · 특별한,period,時期,시기,A
+782,R5,lầm,럼,착각하다,mistaken_idea,勘違い,착각,A
+783,R5,ồ,오,오(감탄),oh,あっ,"앗, 아!",A
+785,R5,da,야,피부 · 가죽,skin,肌,피부 · 살결 · 기질,A
+786,R5,bốn,본,넷,four,四,넷 · 사,A
+788,R5,hậu,허우,뒤 · 후,behind,後ろ,뒤,A
+789,R5,mật,멋,꿀 · 비밀,honey,蜂蜜,벌꿀 · 꿀,A
+790,R5,khùng,쿵,미친,go_crazy,狂う,미치다,A
+791,R5,xếp,쎕,정리하다 · 줄 서다,put_things_in_order_to_arrange,揃える,가지런히 하다 · 갖추다 · 맞추다,A
+792,R5,yếu,이에우,약하다,weak,弱い,약하다,A
+793,R5,hải,하이,바다,sea,海,바다,A
+795,R5,hà,하,강 · 하(이름),river,河,강,A
+796,R5,gấp,접,접다 · 급하다,fold,折る,"접다, 부러뜨리다",A
+798,R5,khá,카,꽤 · 괜찮은,considerably_fairly_quite,かなり,꽤 · 상당히,A
+800,R5,khí,키,기운 · 공기,air,空気,공기,B
+801,R5,hộ,호,대신 해 주다,substitute_replacement,代わり,대신 · 대리 · 대체,B
+802,R5,bớt,벗,덜다 · 깎다,cut_down_little_by_little_to_take_a_perc,削る,깎다 · 삭감하다 · 줄이다,A
+804,R5,thiết,티엣,설치하다 · 절실한,install_to_equip_to_mount,据え付ける,설치하다 · 장치하다,A
+805,R5,hoặc,호악,또는,or_otherwise,または,또는 · 혹은,A
+806,R5,khốn,콘,곤란한 · 못된,be_troubled,困る,곤란하다,B
+807,R5,tai,따이,귀,ear,耳,귀,A
+808,R5,tiệc,띠엑,잔치,party,パーティー,파티,A
+809,R5,chậm,쩜,느리다,late_slow,遅い,"늦다, 느리다",A
+810,R5,ruột,룻,창자 · 속,bowels_intestines,腸,장 · 창자,A
+811,R5,thắng,탕,이기다,win,勝ち,승리,A
+812,R5,phía,피어,쪽 · 방향,side,～側,~쪽 · ~측,A
+813,R5,nhẫn,년,반지 · 참다,ring,指輪,반지,A
+814,R5,ngu,응우,어리석은,fool,バカ,바보,A
+815,R5,dự,유,참석하다 · 예상하다,look_out_on_to_face_to_attend,臨む,임하다 · 면하다 · 참석하다,B
+816,R5,hùng,훙,영웅 · 강한,hero,ヒーロー,영웅,A
+817,R5,hệ,헤,계통 · 관계,system,制度,제도,B
+819,R5,ném,냄,던지다,pitch_to_cast_away,投げる,던지다,A
+820,R5,đoàn,도안,단체 · 무리,organization,団体,단체,A
+823,R5,hên,헨,운이 좋다,good_luck_fortune,幸運,행운,A
+824,R5,châu,쩌우,대륙 · 구슬,continent,大陸,대륙,A
+825,R5,phú,푸,부유한,rich_person,お金持ち,부자,B
+828,R5,giản,얀,간단한,simple,簡単,간단함,A
+829,R5,chuyên,쭈옌,전문 · 전념하다,major_speciality,専門,전문 · 전공,A
+831,R5,tổ,또,둥지 · 조,nest_breeding_place,巣,둥지,A
+832,R5,thủy,투이,물,water,水,물,A
+836,R5,nửa,느아,반,half,半分,반,A
+837,R5,nghệ,응에,예술 · 강황,art,芸術,예술,A
+839,R5,vân,번,구름 · 무늬,cloud,雲,구름,A
+840,R5,giám,얌,감독하다 · 살피다,crack_down_to_control_to_supervise,取り締まる,단속하다 · 감독하다,B
+841,R5,tuần,뚜언,주(週),week,週間,주간,A
+845,R5,lựa,르아,고르다,choose,選ぶ,고르다,A
+846,R5,mắn,만,운 좋은,good_luck_fortune,幸運,행운,B
+848,R5,trúng,쭝,맞다 · 당첨되다,be_hit_to_be_successful,当たる,맞다 · 적중하다 · 당첨되다,A
+849,R5,rảnh,란,한가하다,free_time,暇,한가함,A
+850,R5,lượng,르엉,양 · 헤아리다,amount,量,양,A
+851,R5,khán,칸,관람하다,viewing,観覧,관람,A
+852,R5,giang,양,강 · (이름),river,河,강,A
+853,R5,nguy,응우이,위험한,danger,危険,위험,A
+856,R5,khoảng,코앙,약 · 사이,approximate,ぐらい,~정도 · ~쯤,A
+857,R5,độc,독,독 · 홀로,poison,毒,독,A
+858,R5,thai,타이,태아 · 임신,pregnancy,妊娠,임신,B
+859,R5,tờ,떠,장(종이),counter_for_flat_things,～枚,~장,A
+861,R5,cục,꿉,덩어리,lump_perhaps,塊,덩어리 · 뭉치,A
+862,R5,nghèo,응에오,가난한,poor_needy,貧しい,가난하다 · 빈약하다,A
+863,R5,thuật,투엇,기술 · 서술하다,art_technique,技,기술 · 솜씨 · 기예,A
+864,R5,đằng,당,쪽 · 편,side,～側,~쪽 · ~측,A
+865,R5,sơ,써,처음의 · 간략한,beginning,最初,처음,B
+867,R5,giáo,야오,가르침 · 교,teachings_doctrine,教え,가르침 · 교훈,A
+868,R5,tích,띡,쌓다 · 자취,pile_up,積む,쌓다,A
+869,R5,dạo,야오,산책하다,stroll,散歩,산책,A
+870,R5,lành,라인,온순한 · 낫다,calm_gentle_quiet,穏やか,온화하다 · 평온하다 · 차분하다,B
+871,R5,thơ,터,시,poet,詩人,시인,B
+873,R5,dịch,이익,번역하다 · 역병,translate,訳す,번역하다 · 옮기다,A
+874,R5,thuộc,투옥,속하다 · 외우다,belong_to_to_come_under,属する,속하다,A
+875,R5,duy,유이,오직,only_sole_unique,唯一,유일,A
+877,R5,xài,싸이,쓰다(남부),use,使用,사용,A
+878,R5,cãi,까이,다투다,dispute_to_argue_to_fight,争う,다투다 · 싸우다 · 경쟁하다,A
+881,R5,trắng,짱,하얗다,white,白,흰색,A
+883,R5,hiệp,히엡,협력 · 회,cooperation,共同,공동,A
+884,R5,chữ,쯔,글자,letter_character,字,글자,A
+886,R5,miếng,미엥,조각,fragment_broken_piece,破片,파편 · 조각,B
+887,R5,luật,루엇,법,law,法律,법률,A
+888,R5,sắc,싹,색 · 날카로운,color,色,색,A
+889,R5,thua,투아,지다,lose,負ける,지다,A
+890,R5,lệ,레,눈물 · 관례,tears,涙,눈물,A
+891,R5,ngơi,응어이,쉬다,rest,休息,휴식,A
+894,R5,đấu,더우,싸우다 · 겨루다,fight,戦う,싸우다,A
+896,R5,ép,엡,누르다 · 강요하다,push,押す,누르다,A
+897,R5,trễ,쩨,늦다(남부),be_late,遅れる,늦다,A
+898,R5,a,아,아(감탄),ah,あ,아,A
+901,R5,ghi,기,기록하다,record,記録,기록,A
+902,R5,đen,댄,검다,black,黒,검정,A
+903,R5,cản,깐,막다,keep_someone_from_doing_to_stop_to_oppos,阻む,막다 · 저지하다 · 가로막다,A
+904,R5,khám,캄,진찰하다 · 검사하다,examine,診る,진찰하다,A
+905,R5,xui,쑤이,재수 없는,calamity_misfortune,災難,재난 · 불운,B
+906,R5,nhắn,냔,메시지를 보내다,message,メッセージ,메시지,A
+908,R5,khang,캉,건강한 · (이름),healthy_energetic,元気,"건강함, 활기",B
+909,R5,trộm,쫌,훔치다 · 도둑,steal,盗む,훔치다,A
+910,R5,xúc,쑥,푸다 · 감동,scoop,すくう,뜨다 · 건지다 · 퍼내다,A
+911,R5,tắm,땀,목욕하다,bath,お風呂,목욕,A
+912,R5,trưởng,쯔엉,우두머리 · 장,leader_head,～長,~장 (우두머리),A
+913,R5,dòng,용,흐름 · 줄,stream_current,流れ,흐름 · 물살,A
+914,R5,hoang,호앙,황량한 · 야생의,wild,野生,야생,B
+916,R5,nhập,녑,들어가다 · 입력하다,enter,入る,들어가다,A
+917,R5,chất,쩟,물질 · 질,material_substance,物質,물질,A
+918,R5,sửa,스아,고치다,fix,直す,고치다,A
+919,R5,to,또,큰,big,大きい,크다,A
+920,R5,đoán,도안,맞추다 · 추측하다,guess_conjecture,推測,추측,A
+921,R5,rơi,러이,떨어지다,fall,落る,떨어지다,A
+922,R5,cực,끅,극히 · 힘든,quite_very,極,극히 · 아주,A
+923,R5,hèn,헨,비겁한,cowardice_meanness_unfairness,卑怯,비겁,A
+924,R5,che,께,가리다,cover_to_hide_to_conceal,覆う,덮다 · 가리다 · 감싸다,A
+925,R5,thuận,투언,순조로운 · 따르다,doing_well,順調,순조 · 순조롭다,A
+926,R5,hung,훙,흉한 · 사나운,rude_violent_rough,乱暴,난폭함 · 거침,B
+928,R5,tri,찌,알다,know,知る,알다,A
+929,R5,khả,카,가능한,possible,可能,가능,A
+930,R5,ngang,응앙,가로의 · 같은 높이,beside_side_width,横,옆 · 가로,A
+931,R5,lắng,랑,가라앉다 · 귀 기울이다,quieten_down_to_calm_down,静まる,조용해지다 · 가라앉다,B
+932,R5,văn,반,글 · 문학,sentence_text,文章,문장 · 글,B
+933,R5,quản,꽌,관리하다,management,経営,경영,B
+936,R5,mùa,무아,계절,season,季節,계절,A
+937,R5,chửi,쯔이,욕하다,abuse_insult,悪口,욕 · 험담,A
+938,R5,bông,봉,꽃송이 · 솜,flower,花,꽃,A
+942,R5,thiện,티엔,착한,good,いい,좋다,B
+943,R5,lam,람,남색 · (이름),navy_blue_deep_blue,紺,감색 · 남색,B
+944,R5,thờ,터,섬기다 · 모시다,deify_to_enshrine,祭る,모시다 · 제사 지내다,B
+946,R5,lụa,루아,비단,silk,絹,비단 · 명주,A
+947,R5,nít,닛,어린애,kid,子ども,아이,A
+949,R5,dị,이,이상한 · 다른,odd,おかしい,이상하다,A
+951,R5,tầm,땀,범위 · 찾다,extent_scope_range,範囲,범위,A
+952,R5,dõi,요이,뒤쫓다 · 지켜보다,chase_or_run_after_someone,追いかける,뒤쫓다 · 쫓아가다,B
+953,R5,hận,헌,한 · 원망,resentment,恨み,원한 · 앙심,A
+954,R5,bi,비,구슬 · 슬픈,ball_bead,玉,구슬,A
+955,R5,sạch,싸익,깨끗한,clean,清潔,청결하다 · 깨끗하다,A
+956,R5,phí,피,비용,cost_expense,費用,비용,A
+958,R5,say,싸이,취한,get_drunk,酔う,취하다,A
+959,R5,khấu,커우,공제하다,deduction_balance,差し引き,차감 · 공제 · 차액,B
+960,R5,xóm,쏨,동네 · 골목,neighborhood,近所,근처,B
+962,R5,hòa,호아,화합 · 섞다,harmony,調和,조화,A
+963,R5,hiệu,히에우,표시 · 가게,mark,マーク,마크 · 표시 · 상표,A
+964,R5,trải,짜이,펴다 · 겪다,spread_to_extend_to_expand_to_enlarge,広げる,펴다,A
+965,R5,vết,벳,흔적 · 상처,trace,跡,자국 · 흔적 · 터,A
+967,R5,ngọt,응옷,달다,sweet,甘い,달다,A
+968,R5,đồn,돈,소문내다 · 초소,rumor,噂,소문,A
+970,R5,khánh,카인,경사 · (이름),auspicious,めでたい,경사스럽다,B
+971,R5,dấu,여우,도장 · 부호,mark,マーク,마크 · 표시 · 상표,B
+972,R5,căng,깡,팽팽한,tension,緊張,긴장,B
+973,R5,lừa,르아,속이다 · 당나귀,deceive,騙す,속이다,A
+976,R5,bày,바이,늘어놓다,put_side_by_side_to_line_up,並べる,늘어놓다 · 나란히 놓다,A
+977,R5,chục,쭉,열 개 묶음,ten,十,열,B
+979,R5,hoạch,호아익,계획 · 얻다,plan,プラン,플랜,A
+980,R5,chà,짜,어머나,oh_my,あら,어머,A
+981,R5,xanh,싸인,푸른,blue,青,파랑,B
+982,R5,ân,언,은혜,favor_obligation_debt_of_gratitude,恩,은혜 · 신세,A
+985,R5,sanh,싸인,낳다,give_birth,生む,낳다,A
+987,R5,ánh,아인,빛,beam_light_ray,光線,광선,B
+988,R5,xứng,씅,걸맞다,appropriate_adequate_relevance,ふさわしい,어울리다 · 걸맞다,A
+989,R5,rối,로이,헝클어지다,entangle_to_entwine,絡む,얽히다 · 휘감기다 · 시비를 걸다,A
+990,R5,xã,싸,마을 · 사회,village,村,마을,A
+991,R5,giấc,이억,잠 · 꿈,sleep,睡眠,수면,A
+992,R5,cháo,짜오,죽,rice_porridge,おかゆ,죽,A
+993,R5,áp,압,누르다 · 압력,push,押す,누르다,A
+994,R5,mộng,몽,꿈,dream,夢,꿈,A
+995,R5,mức,믁,수준,level,レベル,레벨,A
+996,R5,trưa,쯔어,점심 · 정오,lunch_noon,お昼,점심 · 정오,A
+997,R5,chiếu,찌에우,비추다 · 돗자리,shine_on_to_illuminate,照らす,비추다 · 대조하다,A
+999,R5,dụ,유,유인하다,temptation_allurement_lure,誘惑,유혹,B
+1000,R5,rừng,릉,숲,forest,森,숲,A
+1002,R5,tù,뚜,감옥 · 갇히다,prison,刑務所,교도소,A
+1003,R5,cụ,꾸,어르신,aged_old_person,老人,노인,A
+1004,R5,ngại,응아이,꺼리다,coweringly_hesitantly,おどおど,주뼛주뼛 · 쭈뼛쭈뼛,B
+1005,R5,đào,다오,파다 · 복숭아,dig_to_excavate,掘る,파다 · 캐다,A
+1006,R5,giọng,영,목소리 · 억양,voice,声,목소리,A
+1008,R5,thị,티,시 · 여자 성씨,city,都会,도회,B
+1009,R5,hạn,한,기한 · 가뭄,deadline_term,期限,기한,A
+1010,R5,xây,써이,짓다,build,建てる,세우다,A
+1012,R5,ngân,응언,은 · 울리다,silver,銀,은,A
+1014,R5,kiếp,끼엡,생 · 전생,life,人生,인생,B
+1016,R5,trợ,쩌,돕다,help_out,手伝う,돕다,A
+1017,R5,tôm,똠,새우,shrimp,エビ,새우,A
+1018,R5,cặp,깝,가방 · 짝,bag_basket,バッグ,가방,A
+1019,R5,đức,득,덕,morals,道徳,도덕,B
+1020,R5,phân,펀,나누다 · 똥,divide_to_separate,分ける,나누다,A
+1021,R5,họa,호아,그림 · 재앙,picture,絵画,회화,A
+1022,R5,thừa,트아,남는 · 물려받다,extra_excess_surplus,余分,여분 · 나머지,A
+1023,R5,chế,쩨,만들다 · 놀리다,make,作る,만들다,A
+1024,R5,tiếc,띠엑,아깝다,regrettable,惜しい,아깝다,A
+1026,R5,dính,인,들러붙다,adhere_to_to_keep_close_to,くっつく,달라붙다 · 붙다,A
+1028,R5,tắt,땃,끄다,turn_off_erase,消す,"끄다, 지우다",A
+1030,R5,sương,쓰엉,이슬 · 안개,fog,霧,안개,B
+1032,R5,mát,맛,시원하다,cool_oneself_to_cool_off,涼む,더위를 식히다 · 바람을 쐬다,B
+1035,R5,chấm,쩜,점 · 점수를 주다,mark_score_grade_point_dot,点,점 · 점수,A
+1037,R5,trừ,쯔,빼다 · 제외하고,subtraction,引算,뺄셈,A
+1038,R5,sở,써,관청 · 소,government_office_authorities,官庁,관청,A
+1039,R5,ghen,겐,질투하다,be_jealous_to_be_envious,妬む,시샘하다 · 질투하다,A
+1040,R5,đỉnh,딘,최고다 · 꼭대기,best,最高,최고,A
+1041,R5,tổng,똥,총 · 합계,sum_total_total_amount,合計,합계,A
+1042,R5,tòa,또아,법원 · 건물,courtroom,法廷,법정,A
+1043,R5,you,유,너(영어),you,あなた,당신/너,A
+1045,R5,bye,바이,안녕(작별),bye_bye,バイバイ,안녕 · 바이바이,A
+1046,R5,mồ,모,무덤,grave_tomb,墓,무덤,A
+1048,R5,nhóm,뇸,그룹,group_class,グループ,그룹,A
+1049,R5,xinh,씬,예쁜,pretty,きれいな,예쁜,A
+1050,R5,dẹp,얩,치우다,dislodge_to_put_something_out_of_the_way,退ける,치우다 · 비키게 하다,A
+1051,R5,vực,븍,깊은 구렁,cliff,崖,벼랑 · 절벽,B
+1052,R5,sâu,써우,깊은,deep,深い,깊다,A
+1053,R5,cường,끄엉,강한 · (이름),powerful_strong_vigorous,力強い,힘차다 · 든든하다,A
+1054,R5,phản,판,반대하다 · 배반하다,opposite,反対,반대,A
+1055,R5,đàng,당,길,road,道路,도로,A
+1057,R5,di,이,옮기다 · 남기다,carry,運ぶ,옮기다,B
+1059,R5,mẫu,머우,어머니 · 견본,mother,母,어머니,B
+1060,R5,mợ,머,외숙모,aunt,伯母さん,이모,A
+1061,R5,giường,이엉,침대,bed,ベッド,침대,A
+1062,R5,đích,딕,목표,aim,狙い,겨냥 · 목표 · 노림수,A
+1064,R5,nguyện,응우옌,바라다 · 서원,wish,願う,바라다,A
+1065,R5,đảm,담,맡다 · 담력,undertake_to_take_up_to_take_over,引受る,맡다 · 떠맡다 · 인수하다,A
+1067,R5,tàu,따우,배 · 기차,ship,舟,배,A
+1068,R5,cỡ,꺼,크기 · 쯤,measurement_size_dimension,寸法,치수,A
+1069,R5,thưởng,트엉,상 · 즐기다,prize,賞品,상품 (상으로 주는 물품),B
+1070,R5,vùng,붕,지역,area_region,地域,지역,A
+1071,R5,nhã,냐,우아한,elegant,エレガント,우아함 · 엘레강트,A
+1072,R5,buôn,부온,장사하다,business,商売,장사,A
+1074,R5,đẩy,더이,밀다,push,押す,누르다,A
+1075,R5,ấm,엄,따뜻한,warmth,温暖,온난 · 따뜻함,A
+1076,R5,tệ,떼,나쁜,bad,悪い,나쁘다,A
+1077,R5,sử,쓰,역사,history,歴史,역사,A
+1078,R5,hằng,항,늘 · (이름),always,いつも,언제나,A
+1080,R5,quyên,꾸옌,모금하다 · (이름),fund_raising_collection_of_funds,募金,모금,B
+1081,R5,cướp,끄업,빼앗다,rob_to_deprive,奪う,빼앗다,A
+1082,R5,thèm,템,군침 돌다,appetite,食欲,식욕,B
+1083,R5,ngược,응특,거꾸로의,contrary_opposite_inverse,あべこべ,거꾸로 · 반대 · 뒤바뀜,A
+1084,R5,đẻ,데,낳다,give_birth,生む,낳다,A
+1086,R5,bắn,반,쏘다,shoot,撃つ,쏘다,A
+1087,R5,vẽ,베,그리다,draw,描く,그리다,A
+1091,R5,vâng,벙,네(공손),yes,ええ,그래/응 (부드러움),B
+1092,R5,thiệu,티에우,소개 · (이름),introduction,紹介,소개,A
+1093,R5,canh,까인,국 · 지키다,soup,スープ,수프,A
+1094,R5,cuốn,꾸온,권(책),counter_for_books,～冊,~권,A
+1095,R5,cấm,껌,금지하다,prohibit,禁じる,금하다 · 금지하다,A
+1096,R5,mã,마,코드 · 말,code_cord_chord,コード,코드,A
+1098,R5,sướng,쓰엉,기분 좋다,feels_good,気持ちいい,기분 좋다,A
+1099,R5,trông,쫑,보다 · 돌보다,see_to_look,見れる,보다,A
+1100,R5,cờ,꺼,깃발 · 장기,flag,旗,깃발,A
+1101,R5,phức,픅,복잡한,complexity_complication,複雑,복잡함 · 복잡하다,A
+1102,R5,lối,로이,길 · 방식,road,道路,도로,B
+1103,R5,trại,짜이,막사 · 수용소,camp,キャンプ,캠프,A
+1104,R5,tàn,딴,시들다 · 쇠하다,wither_to_shrivel,しぼむ,시들다 · 오므라들다,A
+1105,R5,tiện,띠엔,편리한,convenient_handy,便利,편리하다,A
+1106,R5,truyền,쭈옌,전하다,be_conveyed,伝わる,전해지다,B
+1107,R5,tỏ,또,나타내다,express_to_show,表す,나타내다 · 표현하다 · 드러내다,A
+1111,R5,chả,짜,아니다(구어) · 고기 완자,nope,ううん,아니,B
+1112,R5,bố,보,아버지,dad,父さん,아버지,A
+1113,R5,mái,마이,지붕,roof,屋根,지붕,A
+1114,R5,luận,루언,논하다,argue_to_discuss,論じる,논하다 · 논의하다,A
+1118,R5,nhục,뉵,치욕스러운,humiliate_oneself,かく,(창피를) 당하다 · (땀을) 흘리다 · 긁다,B
+1119,R5,tươi,뜨어이,신선하다,fresh,新鮮,신선하다,A
+1121,R5,hài,하이,웃기는 · 신발,funny_humorous_comical,滑稽,우스꽝스러움 · 익살스러움,A
+1123,R5,tường,뜨엉,벽 · 자세한,wall,塀,담,B
+1125,R5,hảo,하오,좋은,good,いい,좋다,A
+1126,R5,vầy,버이,이렇게,like_this_this_way,こう,이렇게 · 이와 같이,A
+1127,R5,cháy,짜이,타다,burning_combustion,燃焼,연소,A
+1128,R5,tung,뚱,던져 올리다,pitch_to_cast_away,投げる,던지다,B
+1130,R5,bám,밤,달라붙다,adhere_to_to_keep_close_to,くっつく,달라붙다 · 붙다,A
+1131,R5,hoạt,호앗,활동하는,activity,活躍,활약,B
+1132,R5,mùi,무이,냄새,odor_smell,匂い,냄새,A
+1135,R5,dựng,융,세우다,build,建てる,세우다,A
+1138,R5,nín,닌,참다 · 그치다,bear_to_endure_to_put_up_with,堪える,견디다 · 참다,B
+1139,R5,hô,호,외치다,shout_to_cry,叫ぶ,외치다,A
+1140,R5,xạo,싸오,허풍치다,lie,嘘,거짓말,B
+1141,R5,thuyết,투옛,이론 · 설득하다,theory,説,설 · 학설 · 견해,A
+1142,R5,kỷ,끼,기록 · 세기,record,記録,기록,B
+1143,R5,lẫn,런,섞이다 · 서로,be_mixed_to_be_blended_with,混ざる,섞이다,A
+1144,R5,cắp,깝,훔치다,steal,盗む,훔치다,A
+1145,R5,tôn,똔,높이다 · 종교,show_respect_to_honor,敬う,공경하다 · 존경하다,B
+1146,R5,vinh,빈,영광 · (이름),honor_credit_prestige,名誉,명예,B
+1147,R5,lũ,루,무리 · 홍수,crowd_flock_herd,群れ,무리 · 떼,A
+1148,R5,quanh,꽈인,주위,surroundings,周囲,주위,A
+1149,R5,tố,또,고발하다,sue,訴える,고소하다,B
+1152,R5,trận,쩐,경기 · 싸움,game,競技,경기,A
+1157,R5,chống,쫑,막다 · 방지하다,defend_to_protect_to_prevent,防ぐ,막다 · 방지하다 · 지키다,A
+1159,R5,túi,뚜이,주머니,pocket,ポケット,주머니,A
+1160,R5,hộp,홉,상자,box,箱,상자,A
+1162,R5,rút,룻,줄어들다,shrink_to_be_contracted,縮む,줄어들다 · 오그라들다,B
+1163,R5,cung,꿍,궁 · 활,palace,宮殿,궁전,A
+1164,R5,rủ,루,권하다 · 꼬드기다,invitation,招き,초대 · 초청,B
+1165,R5,khuya,쿠이야,깊은 밤,late_at_night,深夜,심야,A
+1166,R5,thở,터,숨쉬다,breath,呼吸,호흡,A
+1167,R5,kiệt,끼엣,다하다 · 고갈되다,exhaustion_consumption,消耗,소모,B
+1169,R5,quăng,꾸왕,던지다,pitch_to_cast_away,投げる,던지다,A
+1170,R5,đùa,두아,농담하다,joke,冗談,농담,A
+1171,R5,lì,리,고집스러운,tenacious_stubborn,しぶとい,끈질기다 · 고집이 세다,A
+1172,R5,mộ,모,무덤,grave_tomb,墓,무덤,A
+1176,R5,hẳn,한,아예 · 완전히,completely,すっかり,완전히,A
+1177,R5,bực,븍,짜증나는,getting_nervous_irritation,いらいら,초조함,B
+1180,R5,thơm,텀,향기롭다,aroma_fragrance,香り,향기,A
+1181,R5,giây,여이,초,second,秒,초,A
+1183,R5,xét,쎗,살피다 · 판단하다,judgment,判断,판단,B
+1184,R5,buộc,부욱,묶다 · 강요하다,tie,締める,"매다, 조이다",A
+1185,R5,chặt,짯,꽉 · 단단히,firmly,しっかり,단단히,A
+1186,R5,ngộ,응오,귀여운 · 깨닫다,cute,可愛い,귀엽다,B
+1187,R5,trôi,쪼이,흐르다,flow,流れる,흐르다,A
+1188,R5,quái,꾸아이,괴이한,strange,奇妙,기묘함,B
+1189,R5,triển,찌엔,펼치다,develop_expansion,展開,전개 · 펼침,A
+1190,R5,mỏi,모이,피곤하다 · 쑤시다,get_tired,疲れる,지치다,A
+1191,R5,sẻ,새,나누다,divide_to_separate,分ける,나누다,B
+1194,R5,vía,비아,혼 · 기운,soul,魂,혼 · 영혼,B
+1196,R5,gỡ,거,풀다,unfasten_answer_solve,解く,풀다 · (문제를) 풀다 · 해제하다,A
+1197,R5,chai,짜이,병,bottle,瓶,병,A
+1198,R5,chín,찐,아홉 · 익은,nine,九,아홉 · 9,A
+1200,R5,trạng,짱,상태,state,様子,"모습, 상황",B
+1203,R5,lễ,레,예식 · 명절,ceremony,式,식,A
+1204,R5,nghiêm,응이엠,엄한,strict,厳しい,엄하다,A
+1205,R5,phẩm,팜,품 · 물품,goods,品物,물건,B
+1206,R5,kẹt,깻,끼다 · 막히다,get_between_to_be_caught_in,挟まる,끼다 · 사이에 끼이다,A
+1211,R5,thề,테,맹세하다,swear_to_vow,誓う,맹세하다 · 서약하다,A
+1212,R5,tốc,똑,빠른,speedy,すみやか,신속함 · 빠름,A
+1214,R5,khen,켄,칭찬하다,praise,褒める,칭찬하다,A
+1215,R5,khắp,캅,곳곳,here_and_there,所々,여기저기 · 군데군데,B
+1216,R5,đền,덴,변상하다,compensation_reparation,補償,보상,A
+1217,R5,hổ,호,호랑이,tiger,虎,호랑이,A
+1219,R5,bờ,버,기슭 · 둑,shore,岸,"물가, 기슭",A
+1220,R5,mục,묵,항목,item,項目,항목,A
+1221,R5,mũi,무이,코,nose,鼻,코,A
+1223,R5,bê,베,들다 · 송아지,hold,持つ,"들다, 가지다",B
+1224,R5,tùng,뚱,소나무,pine_tree,松,소나무,A
+1225,R5,sổ,소,장부 · 수첩,notebook,ノート,노트,B
+1226,R5,dầu,어우,기름,oil,油,기름,A
+1229,R5,tan,딴,녹다 · 끝나다,melt,溶ける,녹다,A
+1230,R5,tùm,뚬,뒤죽박죽(tùm lum),mess,めちゃくちゃ,엉망진창,B
+1231,R5,làng,랑,마을,village,村,마을,A
+1233,R5,đếm,뎀,세다,count,数える,세다,A
+1235,R5,môi,모이,입술,lip,唇,입술,A
+1236,R5,lung,룽,마구(lung tung),randomly_recklessly_blindly,やたらに,함부로 · 마구 · 무턱대고,B
+1237,R5,can,깐,말리다 · 간,keep_back_to_prevent_to_hold_back,引き止める,붙잡다 · 만류하다 · 말리다,A
+1239,R5,quy,꾸이,규칙,rule,規則,규칙,A
+1240,R5,tây,떠이,서양,europe_and_america_the_west,欧米,구미 · 서양,A
+1241,R5,thúc,툭,재촉하다,urge_to_suggest_to_demand,促す,재촉하다 · 촉구하다 · 촉진하다,A
+1242,R5,bội,보이,배 · 갑절,double,倍,배 · 두 배,A
+1243,R5,tốn,똔,들다(비용),spend_to_devote_to_waste,費やす,쓰다 · 소비하다 · 허비하다,B
+1244,R5,lãnh,라인,받다,receive,もらえる,받다,A
+1245,R5,lập,럽,세우다,establishment_founding,創立,창립,A
+1246,R5,cất,껏,치우다 · 들다,tidy_up_to_put_away,片付ける,정리하다 · 치우다,A
+1247,R5,mộc,목,나무 · 목공,tree,木,나무,A
+1251,R5,nhậu,녀우,술 마시다,drink,飲む,마시다,B
+1252,R5,lệnh,렌,명령,order,命令,명령,A
+1253,R5,khứ,크,지나감(과거),past,過去,과거,A
+1254,R5,pha,파,타다 · 섞다,mix_to_stir,混ぜる,섞다,A
+1255,R5,phước,프억,복,blessing_benefit,恩恵,은혜 · 혜택,B
+1256,R5,khuyên,쿠옌,권하다,recommendation,おすすめ,추천,B
+1257,R5,đạt,닷,이루다,accomplish_to_achieve_to_carry_out,遂げる,이루다 · 성취하다 · 완수하다,A
+1258,R5,ích,익,이익,profits_gains,利益,이익 · 이윤,A
+1259,R5,tủ,뚜,장 · 서랍장,cupboard_cabinet,戸棚,찬장 · 수납장,B
+1260,R5,cõi,꼬이,세계 · 땅,world,世界,세계,A
+1261,R5,dạng,양,모양 · 형태,shape,形,모양,A
+1262,R5,trân,쩐,소중히(trân trọng),important,大事,소중함,B
+1263,R5,binh,빈,군사,soldier,兵隊,병사 · 군대,A
+1264,R5,hữu,흐우,있다 · 벗,there_is,ある,있다(사물),B
+1266,R5,vượt,브엇,넘다,exceed,越える,넘다,A
+1267,R5,truy,쭈이,쫓다,chase,追う,쫓다,A
+1268,R5,chùa,쭈아,절,temple,寺,절,B
+1271,R5,kính,낀,안경 · 유리,glasses,眼鏡,안경,A
+1274,R5,dơ,어,더러운,dirty,汚い,더럽다,A
+1275,R5,hiếp,힙,괴롭히다,bully_to_torment,いじめる,괴롭히다 · 못살게 굴다,A
+1278,R5,kem,깸,크림 · 아이스크림,cream,クリーム,크림,A
+1280,R5,lĩnh,린,받다,receive,もらえる,받다,A
+1282,R5,dịp,입,기회,chance,チャンス,기회,A
+1283,R5,sạn,산,자갈,gravel_ballast_pebbles,砂利,자갈,A
+1285,R5,hối,호이,뉘우치다 · 재촉하다,regret,残念,유감,B
+1286,R5,mây,머이,구름,cloud,雲,구름,A
+1287,R5,né,네,피하다,avoid,避ける,피하다 · 비키다,A
+1288,R5,bồ,보,애인,lover,恋人,연인,A
+1289,R5,nhắm,냠,감다 · 겨누다,close_the_eyes,つぶる,(눈을) 감다,A
+1290,R5,muộn,무온,늦다,be_late,遅れる,늦다,A
+1291,R5,dở,여,맛없다 · 서툴다,bad_tasting,まずい,맛없다,A
+1292,R5,khắc,칵,새기다,carve_to_chisel,彫る,새기다 · 조각하다 · 파다,A
+1293,R5,trao,짜오,건네다,hand_over,渡す,건네다,A
+1294,R5,doanh,야인,영업,sales,営業,영업,A
+1295,R5,hấp,헙,찌다,steam_to_poultice_to_be_sultry,蒸す,찌다,A
+1299,R5,chim,찜,새,bird,トリ,새,A
+1302,R5,lạy,라이,절하다,bow,お辞儀,절,B
+1303,R5,tiểu,띠에우,작은,small,小さい,작다,A
+1304,R5,dứt,읏,끊다,cut,切る,자르다,B
+1305,R5,đứt,듯,끊어지다,snap,切れる,끊어지다,A
+1306,R5,nhầm,념,착각하다,mistaken_idea,勘違い,착각,A
+1307,R5,chạm,짬,닿다,touch,触る,만지다,A
+1308,R5,thang,탕,사다리 · 약재,ladder_stairs,梯子,사다리,A
+1309,R5,kiên,끼엔,굳센,firm_strong,強気,강경함 · 자신만만함,B
+1310,R5,hạng,항,등급,grade_class,等級,등급,A
+1311,R5,cộng,꽁,더하다,add,足す,더하다,A
+1312,R5,gỗ,고,목재,lumber_timber_wood,木材,목재,A
+1313,R5,phù,푸,돕다 · 붓다,help_out,手伝う,돕다,B
+1314,R5,lưỡi,르어이,혀,tongue,舌,혀,A
+1315,R5,mô,모,어디(방언),where,どこ,어디,B
+1318,R5,hầm,험,지하실 · 푹 고다,basement_underground,地下,지하,A
+1320,R5,thím,팀,숙모,aunt,伯母さん,이모,A
+1321,R5,ây,어이,이봐,hey,おおい,어이 · 이봐,A
+1323,R5,hổng,홍,아니다,nope,ううん,아니,A
+1324,R5,mướn,므언,고용하다,hire,雇う,고용하다,A
+1328,R5,bóp,봅,쥐다 · 지갑,grip,握る,쥐다,A
+1329,R5,dũng,융,용감,bravery_heroism_gallantry,勇敢,용감,A
+1330,R5,thà,타,차라리,rather_better_instead,いっそ,차라리 · 오히려,A
+1331,R5,hân,헌,기쁨(hân hạnh),joy_pleasure_rejoicing,喜び,기쁨,B
+1332,R5,nôn,논,토하다,vomit_breathe_out,吐く,"토하다, 내뿜다",A
+1333,R5,bật,벗,켜다,switch,スイッチ,스위치,B
+1334,R5,phật,펏,부처,buddha,仏,부처,A
+1336,R5,nàng,낭,그녀 · 아가씨,young_lady,お嬢さん,"따님, 아가씨",B
+1337,R5,cốt,꼳,뼈 · 핵심,bone,骨,뼈,A
+1338,R5,dưỡng,으엉,기르다,raise,育てる,기르다,A
+1339,R5,thuyền,투옌,배,ship,舟,배,A
+1343,R5,diệp,이엡,잎,leaf,葉,잎,A
+1344,R5,dí,이,갖다 대다,attach,くっつける,붙이다 · 갖다 대다,B
+1345,R5,tăng,땅,늘다,increase,増やす,늘리다,A
+1346,R5,riết,리엣,줄곧,continuously,ずっと,"계속, 쭉",B
+1348,R5,gạt,갓,속이다 · 치우다,deceive,騙す,속이다,A
+1349,R5,lầu,러우,층(남부),counter_for_stories_of_a_building,～階,~층,A
+1350,R5,ảo,아오,허구의,imaginary_fiction_fanciful,架空,가공 · 허구,A
+1351,R5,nỉ,니,모직 · 불평,wool,ウール,양모 · 울,B
+1353,R5,khôn,콘,영리한,clever_shrewd_bright,利口,영리하다 · 똑똑하다,A
+1354,R5,đà,다,기세,force_vigor_momentum,勢い,기세 · 힘 · 세력,A
+1355,R5,rộng,롱,넓다 · 헐렁하다,wide,広い,넓다,A
+1356,R5,loạn,로안,난리 · 어지러운,chaos_confusion_mayhem,混乱,혼란,A
+1357,R5,móc,목,꺼내다 · 걸다,take_out,出す,"내다, 꺼내다",B
+1359,R5,đột,돗,갑자기,suddenly,急に,갑자기,A
+1360,R5,đảo,다오,섬,island,島,섬,A
+1362,R5,bự,브,크다(남부),big,大きい,크다,A
+1366,R5,vong,봉,망하다,be_ruined_to_perish_to_be_destroyed,滅びる,멸망하다 · 망하다,A
+1367,R5,kịch,낏,연극,play_acting,芝居,연극,A
+1368,R5,chê,쩨,흉보다,abuse_insult,悪口,욕 · 험담,B
+1369,R5,tròn,쫀,둥글다,round,円い,둥글다,A
+1370,R5,so,쏘,비교하다,compare,比べる,비교하다 · 견주다,A
+1374,R5,khéo,케오,솜씨 좋은,skillful,器用,손재주가 있다,A
+1375,R5,sầu,써우,근심,worry,心配,걱정,B
+1377,R5,khẩu,커우,입 · 인구,mouth,口,입,A
+1379,R5,rẻ,레,싸다,cheap,安い,싸다,A
+1380,R5,hứng,흥,흥취,interest,興味,흥미,B
+1381,R5,ham,함,탐하다,greedy,欲張り,욕심쟁이 · 욕심 많음,B
+1383,R5,dao,야오,칼,knife,ナイフ,나이프,A
+1385,R5,chữa,쯔아,고치다,fix,直す,고치다,A
+1386,R5,trần,쩐,천장 · 벌거벗은,ceiling,天井,천장,A
+1387,R5,lén,렌,몰래,stealthily_secretly,こっそり,몰래 · 살짝,A
+1388,R5,ướt,으엇,젖은,get_wet,濡れる,젖다,A
+1389,R5,ho,호,기침,cough,咳,기침,A
+1391,R5,chôn,쫀,묻다,bury,埋める,묻다 · 메우다 · 채우다,A
+1392,R5,hông,홍,엉덩이 · 안(구어),buttocks_bottom,尻,엉덩이,B
+1393,R5,vắng,방,한산한 · 없는,empty,空っぽ,텅 빔 · 빈털터리,B
+1394,R5,tê,떼,저린,become_numb,しびれる,저리다 · 마비되다 · 감동하다,A
+1395,R5,thự,트,저택,mansion,屋敷,저택,A
+1397,R5,thoải,토아이,편안한(thoải mái),comfort,楽,편함 · 편안 · 쉬움,A
+1400,R5,đành,단,어쩔 수 없이,can_t_be_helped,仕方ない,어쩔 수 없다,A
+1401,R5,đốt,돗,태우다,burning_combustion,燃焼,연소,B
+1403,R5,ủng,웅,장화,boots,ブーツ,부츠 · 장화,A
+1404,R5,khát,캇,목마른,be_thirsty,渇く,목마르다,A
+1406,R5,tổn,똔,손해,damage_loss,損害,손해 · 피해,A
+1407,R5,giai,야이,남자 · 아름다운,man,男,남자,B
+1408,R5,chối,쪼이,부인하다,deny_to_negate,打ち消す,부정하다 · 지우다 · 없애다,A
+1409,R5,xỉn,씬,취한,get_drunk,酔う,취하다,A
+1410,R5,vườn,브언,정원,garden,庭,정원,A
+1411,R5,xung,쑹,충돌,collision_conflict,衝突,충돌,A
+1412,R5,hóa,호아,변하다,change,変更,변경,A
+1413,R5,sóng,쏭,파도,wave,波,파도,A
+1414,R5,tấn,떤,톤,ton,トン,톤 (무게 단위),A
+1415,R5,đuối,두오이,힘 빠진,be_exhausted_to_be_worn_out,ばてる,지치다 · 녹초가 되다,B
+1417,R5,ức,윽,억울한,frustrating,悔しい,"억울하다, 아쉽다",A
+1418,R5,thác,탁,폭포,waterfall,滝,폭포,A
+1419,R5,nở,너,피다,bloom,咲く,(꽃이) 피다,A
+1420,R5,nhát,냣,겁 많은,cowardice_meanness_unfairness,卑怯,비겁,B
+1421,R5,bại,바이,패하다,defeat_loss,負け,패배 · 짐,A
+1422,R5,trồng,쫑,심다,plant,植える,심다,A
+1423,R5,ứng,응,응하다,respond_to_comply_with,応ずる,응하다 · 따르다,A
+1424,R5,cứng,꿍,딱딱한,harden_to_solidify_to_become_firm,固まる,굳다 · 단단해지다 · 뭉치다,B
+1425,R5,dần,언,점점,gradually_by_degrees,段々,점점 · 차츰,A
+1426,R5,ẩm,엄,축축한,moisture_humidity_dampness,水分,수분,B
+1428,R5,lôi,로이,끌다,drag_along_to_pull_to_prolong,引きずる,질질 끌다 · 끌고 가다 · 오래 끌다,A
+1429,R5,lum,룸,뒤죽박죽(tùm lum),mess,めちゃくちゃ,엉망진창,B
+1430,R5,ấn,언,누르다,push,押す,누르다,A
+1432,R5,rước,르억,맞이하다,welcome,歓迎,환영,B
+1433,R5,lửa,르아,불,fire,火,불,A
+1434,R5,nướng,느엉,굽다,grill,焼く,굽다,A
+1435,R5,gốc,곡,뿌리,root,根,뿌리,A
+1436,R5,khỉ,키,원숭이,monkey,猿,원숭이,A
+1437,R5,mệnh,멘,운명,fate,運命,운명,A
+1438,R5,nối,노이,잇다,connect,繋ぐ,"잇다, 연결하다",A
+1439,R5,rẽ,레,꺾다 · 갈라지다,turn,回る,돌다,B
+1440,R5,súng,쑹,총,gun,銃,총,A
+1441,R5,dục,육,욕망,desire_appetite,欲望,욕망,A
+1443,R5,lỗ,로,구멍 · 손해,hole,穴,구멍,A
+1445,R5,tuyết,뚜옛,눈(雪),snow,雪,눈(날씨),A
+1446,R5,bãi,바이,터 · 해변,beach_seashore,浜,바닷가 · 해변,B
+1447,R5,vội,보이,서두르다,hurry,急ぐ,서두르다,A
+1449,R5,dáng,양,모습,figure,姿,모습,A
+1451,R5,chỉnh,찐,고치다 · 조정하다,fix,直す,고치다,B
+1452,R5,đương,드엉,마땅히 · 현재,present,現在,현재,B
+1454,R5,nguyệt,응우엣,달,moon,月,달,A
+1455,R5,nả,나,얼마(bao nả),how_much,いくら,얼마,B
+1456,R5,tín,띤,믿음,trust,信用,신용,A
+1458,R5,cận,껀,가까운,near,近い,가깝다,A
+1459,R5,chọc,쪽,놀리다,ridicule_to_make_fun_of,からかう,놀리다 · 조롱하다,A
+1460,R5,ngó,응오,쳐다보다,see_to_look,見れる,보다,B
+1461,R5,thợ,터,기술자,artisan_craftsman,職人,장인 · 기술자,A
+1463,R5,rời,러이,떠나다,leave,去る,떠나다,A
+1465,R5,sôi,쏘이,끓다,boil,沸く,끓다,A
+1466,R5,đáo,다오,도착하다,arrive,届く,도착하다,A
+1467,R5,lô,로,구획 · 묶음,division_section_area,区画,구획,B
+1470,R5,xoay,쏘아이,돌리다,rotation_turning,回転,회전,A
+1473,R5,tớ,떠,나(친구끼리),i,私,나,A
+1475,R5,gọn,곤,깔끔한,shapely_clear_neat,すっきり,산뜻함 · 개운함 · 깔끔함,A
+1478,R5,nổ,노,터지다,explosion,爆発,폭발,A
+1479,R5,nhức,늑,쑤시다,pain_ache_sore,痛み,아픔,B
+1480,R5,vỗ,보,치다,clap_clap,パンパン,짝짝(박수),B
+1481,R5,đa,다,많은 · 반얀나무,many,多い,많다,A
+1483,R5,hoan,호안,기쁨,joy_pleasure_rejoicing,喜び,기쁨,A
+1484,R5,thậm,텀,매우,very,とても,매우,B
+1485,R5,khoa,코아,과 · 학과,study_subject_course_of_study,学科,학과,A
+1487,R5,vai,바이,어깨 · 역할,shoulder,肩,어깨,A
+1488,R5,lau,라우,닦다,wipe_to_dry,拭く,닦다,A
+1489,R5,cánh,까인,날개 · 쪽,wing,羽,날개,A
+1490,R5,ổ,오,덩어리 · 둥지,lump_perhaps,塊,덩어리 · 뭉치,B
+1491,R5,lượt,르엇,차례,in_order_in_turn,順々,차례차례 · 순서대로,B
+1493,R5,dại,야이,어리석은,fool,バカ,바보,A
+1494,R5,chuột,쭈옷,쥐,mouse_rat,鼠,쥐,A
+1495,R5,thấp,텁,낮은,low,低～,저~ · 낮은 ~,B
+1497,R5,quảng,꾸앙,넓은,wide,広い,넓다,B
+1499,R5,gạch,깍,벽돌,brick,煉瓦,벽돌,A
+1500,R5,ví,비,지갑 · 비유하다,wallet,財布,지갑,A
+1501,R5,tím,띰,보라색,purple_color_violet,紫,보라색 · 자주색,A
+1504,R5,gánh,간,짊어지다,carry_on_shoulder_to_bear_to_shoulder,担う,메다 · 짊어지다 · (책임을) 떠맡다,A
+1505,R5,cắn,깐,물다,bite_to_chew,噛む,물다,A
+1506,R5,niềm,니엠,감정(niềm vui),emotion,感情,감정,B
+1508,R5,bù,부,보충하다,compensate_for,補う,보충하다 · 보완하다 · 메우다,A
+1510,R5,khởi,커이,시작하다,start,始める,시작하다,A
+1512,R5,mực,믁,먹 · 오징어,ink,墨,먹,B
+1513,R5,vỏ,보,껍질,skin_peel,皮,"껍질, 가죽",A
+1515,R5,nụ,누,꽃봉오리,bud_flower_bud,蕾,꽃봉오리 · 봉오리,A
+1516,R5,trượt,쯔엇,미끄러지다,slide_to_slip,滑る,미끄러지다,A
+1517,R5,hái,하이,따다,pluck_to_pick_to_trim,摘む,따다,A
+1519,R5,giơ,어,들다,lift,持ち上げる,들어 올리다,A
+1520,R5,đống,동,더미,pile_up,積む,쌓다,B
+1523,R5,sáo,싸오,피리,flute_whistle,笛,피리,A
+1524,R5,dư,여,남다,be_left_over,余る,남다,A
+1525,R5,bạch,박,흰,white,白,흰색,A
+1527,R5,rác,락,쓰레기,trash_garbage,ごみ,쓰레기,A
+1528,R5,soát,쏘앗,검사하다,examination,検査,검사,A
+1529,R5,tụ,뚜,모이다,gather,集まる,모이다,A
+1530,R5,nhét,녯,쑤셔 넣다,push_into_to_crowd_into,押し込む,밀어 넣다 · 쑤셔 넣다,A
+1531,R5,cớ,꺼,구실,excuse,口実,구실 · 핑계,A
+1532,R5,chùm,쭘,송이,bunch_bundle,束,다발,B
+1534,R5,chóng,쫑,빠른,fast,速い,빠르다,A
+1535,R5,xích,씩,사슬,chain,鎖,쇠사슬,A
+1537,R5,đâm,담,찌르다 · 부딪히다,stab,刺す,찌르다,A
+1538,R5,dô,요,건배,cheers,乾杯,건배,A
+1540,R5,trèo,째오,오르다,climb,登る,오르다,A
+1541,R5,mờ,머,흐린,dim_faint_vague,薄暗い,어둑하다 · 어스레하다,A
+1545,R5,lò,로,화덕 · 난로,heater,ストーブ,난로,B
+1549,R5,khủng,쿵,무시무시한,terrifying,恐ろしい,무섭다,A
+1550,R5,ói,오이,토하다,vomit_breathe_out,吐く,"토하다, 내뿜다",A
+1551,R5,răng,랑,이(치아),tooth,歯,이,A
+1552,R5,phạt,팟,벌주다,punish_to_penalize,罰する,벌하다 · 처벌하다,A
+1553,R5,lục,룩,녹색 · 뒤지다,green,緑,초록,A
+1554,R5,gan,간,간 · 담력,lever_liver,レバー,간 (요리 재료) · 레버 · 손잡이,B
+1558,R5,khô,코,마른,dry,乾かす,말리다,B
+1561,R5,băng,방,얼음 · 띠,ice_hail,氷,얼음,A
+1562,R5,đắt,닷,비싸다,high_expensive,高い,"높다, 비싸다",A
+1565,R5,quýnh,뀐,허둥대다,be_confused_to_be_flustered,まごつく,당황하다 · 갈팡질팡하다,B
+1567,R5,hâm,험,데우다,warm,暖める,데우다,A
+1568,R5,mềm,멤,부드럽다,soft_tender,柔らかい,부드럽다,A
+1569,R5,sưng,승,붓다,expand_to_swell_to_become_inflated,膨らむ,부풀다 · 불룩해지다,B
+1572,R5,phủ,푸,덮다,cover_to_hide_to_conceal,覆う,덮다 · 가리다 · 감싸다,A
+1575,R5,đạp,답,밟다 · 페달 밟다,step_on_to_tread_on,踏む,밟다,A
+1576,R5,bụi,부이,먼지,dust,埃,먼지,A
+1582,R5,vĩnh,빙,영원한,eternity,永遠,영원,A
+1584,R5,liều,리에우,무모하다,randomly_recklessly_blindly,やたらに,함부로 · 마구 · 무턱대고,B
+1585,R5,tân,떤,새로운,new,新しい,새롭다,A
+1587,R5,cay,까이,맵다,spicy,辛い,맵다,A
+1588,R5,mỡ,머,기름 · 지방,oil,油,기름,B
+1589,R5,giành,아잉,다투어 차지하다,dispute_to_argue_to_fight,争う,다투다 · 싸우다 · 경쟁하다,B
+1592,R5,thượng,트엉,위 · 높은,up,上,위,A
+1595,R5,cởi,꺼이,벗다 · 풀다,take_off,脱ぐ,벗다,A
+1596,R5,hỗ,호,서로,mutual_each_other,互い,서로 · 상호,A
+1597,R5,điệu,디에우,곡조 · 태도,melody,メロディー,멜로디 · 선율,A
+1599,R5,thăng,탕,오르다,ascend_to_go_up_to_climb,上る,오르다,A
+1601,R5,củ,꾸,뿌리채소 · 알뿌리,bulb,球根,구근 · 알뿌리,B
+1602,R5,tách,따익,분리하다 · 찻잔,separation_detachment_segregation,分離,분리,A
+1603,R5,nảy,나이,튀다 · 싹트다,bounce_to_be_encouraged_to_splurge_on,弾む,튀다 · 들뜨다 · 선뜻 쓰다,A
+1605,R5,tịch,띡,고요한,quiet,静か,조용함,B
+1606,R5,que,꾸에,막대,pole_rod_stick,棒,막대기 · 봉,A
+1610,R5,gom,곰,모으다,collect,集める,모으다,A
+1611,R5,gương,그엉,거울,mirror,鏡,거울,A
+1613,R5,rưỡi,르어이,반(半),half,半分,반,A
+1614,R5,siết,씨엣,조이다,tie,締める,"매다, 조이다",A
+1616,R5,trùng,쭝,겹치다,be_piled_up_lie_on_top_of_one_another,重なる,겹치다 · 포개지다,A
+1617,R5,chìm,찜,가라앉다,sink_to_feel_depressed,沈む,가라앉다,A
+1618,R5,rũ,루,늘어뜨리다,hang,ぶらさげる,매달다 · 늘어뜨리다 · 들다,B
+1620,R5,đố,도,수수께끼 내다,riddle,謎,수수께끼,A
+1621,R5,nghiện,응이엔,중독되다,poisoning,中毒,중독,B
+1622,R5,thỏa,토아,만족하다,satisfaction,満足,만족,A
+1623,R5,hôi,호이,냄새나다,stinky_smelly_bad_smelling,臭い,냄새나다,A
+1624,R5,oan,오안,억울하다,frustrating,悔しい,"억울하다, 아쉽다",B
+1625,R5,ngắn,응안,짧다,short,短い,짧다,A
+1626,R5,xuôi,쑤이,순조롭다 · 아래로,doing_well,順調,순조 · 순조롭다,A
+1627,R5,đớn,던,고통스럽다,painful,苦しい,괴롭다,B
+1628,R5,trộn,쫀,섞다,mix_to_stir,混ぜる,섞다,A
+1629,R5,nông,농,얕다 · 농업,shallow_superficial,浅い,얕다,A
+1631,R5,quét,꾸엣,쓸다,sweep_to_brush_to_gather_up,掃く,쓸다,A
+1632,R5,kém,깸,못하다 · 서투르다,fall_behind_to_be_inferior_to,劣る,뒤떨어지다 · 못하다,A
+1633,R5,ái,아이,사랑,romantic_love,恋,"사랑, 연애",A
+1635,R5,bốc,복,집어 들다,take_up_to_pick_up_to_confiscate,取り上げる,집어 들다 · 다루다 · 빼앗다,B
+1636,R5,diệt,이엣,없애다,remove,除く,제거하다,B
+1637,R5,kênh,껭,수로 · 채널,moat_canal,堀,해자 · 수로 · 도랑,B
+1639,R5,giảm,얌,줄이다,decrease,減らす,줄이다,A
+1640,R5,móng,몽,발톱 · 기초,fingernail_or_toenail,爪,손톱 · 발톱,A
+1641,R5,đua,두아,경주하다,race_lace,レース,경주,A
+1642,R5,tồn,똔,남아 있다,remain,残る,남다,B
+1645,R5,quạt,꾸앗,부채 · 선풍기,electric_fan,扇風機,선풍기,B
+1646,R5,tu,뚜,수행하다,pursuit_of_knowledge_training_ascetic_pr,修行,수행 · 수련,B
+1648,R5,biên,비엔,가장자리 · 국경,national_or_state_border,国境,국경,B
+1649,R5,thúi,투이,썩은 냄새나다,stinky_smelly_bad_smelling,臭い,냄새나다,A
+1650,R5,ngựa,응으아,말,horse,馬,말,A
+1651,R5,bạo,바오,난폭한 · 대담한,rude_violent_rough,乱暴,난폭함 · 거침,A
+1652,R5,lãi,라이,이자 · 이익,profits_gains,利益,이익 · 이윤,B
+1653,R5,chiếm,찜,차지하다,capture_to_occupy_to_take_over,乗っ取る,탈취하다 · 빼앗다 · 납치하다,B
+1655,R5,quận,꾸언,군(구역),district_section,地区,지구 (구역) · 지역,B
+1656,R5,lùng,룽,수색하다,search,探す,찾다,B
+1657,R5,sắt,쌋,철,iron,鉄,철,A
+1659,R5,vận,번,운 · 움직임,fortune_luck,運,운 · 운수,A
+1660,R5,trừng,쯩,노려보다,glare_at_to_stare_to_keep_an_eye_on,睨む,노려보다 · 주시하다 · 점찍다,A
+1661,R5,phi,피,날다 · 아닌,fly,飛ぶ,날다,A
+1662,R5,đựng,등,담다,include,込める,담다 · 넣다 · 포함하다,B
+1665,R5,ngăn,응안,막다 · 칸,keep_someone_from_doing_to_stop_to_oppos,阻む,막다 · 저지하다 · 가로막다,A
+1666,R5,lật,럿,뒤집다,turn_inside_out_to_turn_over,裏返す,뒤집다 · 뒤집어 놓다,A
+1669,R5,cu,꾸,비둘기 · 사내아이,pigeon,鳩,비둘기,A
+1670,R5,nghiên,응이엔,연구하다 · 벼루,research,研究,연구,A
+1671,R5,mả,마,무덤,grave_tomb,墓,무덤,A
+1673,R5,rắc,락,뿌리다,sprinkle,撒く,뿌리다,A
+1675,R5,nguồn,응우온,근원,source_origin,源,근원 · 원천,A
+1676,R5,đài,다이,방송국 · 대,bureau,局,"(방송)국, 국",B
+1678,R5,đu,두,매달리다,hang,ぶらさげる,매달다 · 늘어뜨리다 · 들다,B
+1679,R5,nhịn,닌,참다 · 굶다,endure,耐える,견디다 · 참다,A
+1680,R5,ống,옹,관,pipe_channels_official_or_otherwise,パイプ,파이프,A
+1681,R5,nhàng,낭,부드러운(nhẹ nhàng),softly_gently,そっと,살짝 · 살며시 · 가만히,B
+1683,R5,mảnh,마인,조각 · 가냘픈,fragment_broken_piece,破片,파편 · 조각,A
+1684,R5,lội,로이,걸어 건너다 · 헤엄치다,swim,泳ぐ,헤엄치다,B
+1685,R5,vỡ,버,깨지다,break_to_split,割る,"깨다, 나누다",B
+1691,R5,bồng,봉,안다,hold_in_arms,抱える,"안다, 떠안다",A
+1693,R5,kèo,깨오,내기 · 서까래,betting_gambling_a_gamble,賭,내기 · 도박,B
+1695,R5,môn,몬,과목 · 토란,study_subject_course_of_study,学科,학과,B
+1697,R5,lanh,라인,영리하다,clever_shrewd_bright,利口,영리하다 · 똑똑하다,A
+1698,R5,ngã,응아,넘어지다,fall_down_to_fall_over,転ぶ,넘어지다,A
+1699,R5,ghe,게,작은 배,rowing_boat,ボート,보트,B
+1701,R5,lượm,름,줍다,pick_up,拾う,줍다,A
+1702,R5,ấp,업,품다 · 마을,hold_in_arms,抱える,"안다, 떠안다",B
+1704,R5,mổ,모,수술하다 · 가르다,surgery,手術,수술,A
+1706,R5,xóa,쏘아,지우다,turn_off_erase,消す,"끄다, 지우다",A
+1707,R5,sợi,써이,가닥 · 실,thread,糸,실,B
+1709,R5,thụ,투,받다,receive,もらえる,받다,A
+1713,R5,chập,껍,겹치다 · 합선되다,be_piled_up_lie_on_top_of_one_another,重なる,겹치다 · 포개지다,B
+1714,R5,toán,또안,수학 · 무리,mathematics,数学,수학,A
+1715,R5,nát,낫,으스러지다,crush,潰す,으깨다,B
+1716,R5,đuôi,두오이,꼬리,tail,しっぽ,꼬리,A
+1717,R5,đáp,답,답하다 · 착륙하다,answer,答える,대답하다,A
+1720,R5,in,인,인쇄하다,print,刷る,인쇄하다 · 찍다,A
+1721,R5,khẳng,캉,단언하다(khẳng định),claim,主張,주장,B
+1723,R5,dai,야이,질기다,insistent_obstinate,しつこい,끈질기다 · 집요하다 · (맛이) 느끼하다,B
+1724,R5,tộc,똑,민족 · 씨족,race,人種,인종,B
+1725,R5,não,나오,뇌,brain,脳,뇌,A
+1727,R5,gã,가,녀석,fellow_guy_chap,あいつ,녀석 · 놈,A
+1728,R5,tầng,떵,층,counter_for_stories_of_a_building,～階,~층,A
+1729,R5,sò,써,조개,shellfish,貝,조개,A
+1732,R5,e,에,염려하다,worry,心配,걱정,A
+1733,R5,vả,바,게다가,moreover_besides,それに,게다가 · 더구나,A
+1734,R5,thịnh,팅,번영하다,prospering_prosperity_flourishing,繁栄,번영,A
+1737,R5,tà,따,비스듬한 · 사악한,diagonal_oblique,斜め,비스듬함 · 기울어짐 · (기분이) 언짢음,A
+1741,R5,dỗ,요,달래다,sympathize_with_to_console_to_care_for,いたわる,돌보다 · 위로하다 · 소중히 하다,B
+1742,R5,lắc,락,흔들다,shake,振る,흔들다,A
+1743,R5,tháo,타오,풀다 · 분해하다,unfasten_answer_solve,解く,풀다 · (문제를) 풀다 · 해제하다,A
+1744,R5,lúa,루아,벼,rice_plant,稲,벼,A
+1746,R5,năn,난,간청하다(năn nỉ),nag_to_demand,ねだる,조르다 · 졸라 대다,B
+1747,R5,bu,부,엄마 · 달라붙다,mama,ママ,엄마,B
+1750,R5,chứa,쯔아,담다,include,込める,담다 · 넣다 · 포함하다,A
+1753,R5,óc,옥,뇌 · 두뇌,brain,脳,뇌,A
+1754,R5,chặn,짠,막다,keep_someone_from_doing_to_stop_to_oppos,阻む,막다 · 저지하다 · 가로막다,A
+1756,R5,tá,따,열두 개 · 돕다,dozen,ダース,다스 · 열두 개,A
+1757,R5,chốt,쫏,확정하다,fixed_decision,確定,확정,A
+1758,R5,báu,바우,보배,treasure,宝,보물,A
+1759,R5,xu,쑤,푼돈,coins_small_change,小銭,잔돈,B
+1760,R5,gắn,간,붙이다,attach,くっつける,붙이다 · 갖다 대다,A
+1761,R5,sỉ,씨,도매,wholesale_store,問屋,도매상,B
+1763,R5,sa,사,떨어지다,fall,落る,떨어지다,A
+1764,R5,thảm,탐,카펫 · 비참하다,carpet,じゅうたん,양탄자 · 카펫,A
+1765,R5,đê,데,제방,embankment_bank,土手,둑 · 제방,A
+1766,R5,khờ,커,어리숙하다,fool,バカ,바보,B
+1768,R5,khoái,코아이,좋아하다(남부),like,好む,좋아하다,A
+1769,R5,súc,쑥,가축 · 헹구다,domestic_animals_livestock_cattle,家畜,가축,A
+1771,R5,hè,헤,여름,summer,夏,여름,A
+1772,R5,vốn,본,자본 · 원래,funds_capital,資本,자본,A
+1775,R5,treo,쩨오,걸다,hang,ぶらさげる,매달다 · 늘어뜨리다 · 들다,A
+1776,R5,hơ,허,쬐다,scorch_to_roast,あぶる,(불에) 굽다 · 쬐다,B
+1777,R5,lãng,랑,낭비하다 · 물결,waste,無駄,낭비,A
+1778,R5,chặng,짱,구간,division_section_area,区画,구획,B
+1780,R5,chua,쭈아,시다,sour_acid,すっぱい,시다,A
+1781,R5,nhịp,납,박자,rhythm,リズム,리듬,A
+1782,R5,ưng,응,마음에 들다,nice_likable_desirable,好ましい,바람직하다 · 마음에 들다,B
+1783,R5,giãn,얀,늘어지다 · 풀리다,extend_to_stretch_to_reach_out,伸びる,늘어나다,A
+1785,R5,ván,반,널빤지 · 판,board_plank,板,판자,A
+1789,R5,búp,붑,꽃봉오리 · 인형,bud_flower_bud,蕾,꽃봉오리 · 봉오리,A
+1790,R5,nghị,응이,의논 · 의견,discussion_talk,話合い,의논 · 협의,A
+1792,R5,ngán,응안,질리다,get_bored,飽きる,질리다,A
+1794,R5,quẹo,꾸에오,돌다(방향),turn,回る,돌다,A
+1795,R5,côi,꼬이,고아의,orphan,孤児,고아,A
+1796,R5,gãy,가이,부러지다,break,折れる,부러지다,A
+1797,R5,nhăn,난,주름지다,wrinkles_creases,しわ,주름 · 구김살,A
+1798,R5,múc,묵,푸다,scoop,すくう,뜨다 · 건지다 · 퍼내다,A
+1801,R5,thùng,퉁,통 · 상자,box,箱,상자,B
+1802,R5,mồi,모이,미끼 · 먹이,feed_bait,餌,먹이,A
+1803,R5,hãi,하이,두려워하다,become_frightened,怯える,겁먹다 · 무서워하다,A
+1804,R5,ồn,온,시끄럽다,noisy,うるさい,시끄럽다,A
+1805,R5,đè,데,짓누르다,hold_down,押える,"누르다, 잡다",B
+1806,R5,ngón,응온,손가락,finger,指,손가락,A
+1807,R5,nhiệt,니엣,열 · 더위,fever_temperature,熱,열,B
+1812,R5,xương,쓰엉,뼈,bone,骨,뼈,A
+1813,R5,xô,쏘,양동이 · 밀다,bucket_whole,バケツ,양동이,A
+1814,R5,bầm,범,멍들다,birthmark_bruise,あざ,멍 · 반점,A
+1815,R5,mỏ,모,광산 · 부리,mine,鉱山,광산,A
+1816,R5,thối,토이,썩다 · 냄새나다,rot_to_go_bad,腐る,썩다 · 상하다 · 부패하다,A
+1820,R5,kí,끼,킬로 · 서명하다,kilo,キロ,킬로 · 킬로그램,A
+1821,R5,dược,으억,약,medicine,薬,약,A
+1825,R5,tật,떳,결점 · 장애,faults_defect_weakness,欠点,결점 · 단점,A
+1826,R5,lặn,란,잠수하다,diving,潜水,잠수,A
+1827,R5,trì,찌,유지하다,maintenance_preservation,維持,유지,A
+1828,R5,luyện,루옌,단련하다,forge_to_train_to_discipline,鍛える,단련하다 · 벼리다 · 훈련하다,A
+1829,R5,luộc,루옥,삶다,boil_simmer,煮る,삶다,A
+1831,R5,rình,린,엿보다,peek_in_to_look_in,覗く,들여다보다,B
+1832,R5,tráng,짱,헹구다 · 부치다,rinse_to_wash_out,濯ぐ,헹구다 · 가시다,B
+1833,R5,voi,보이,코끼리,elephant,象,코끼리,A
+1834,R5,mạo,마오,무릅쓰다(mạo hiểm),risk_venture_adventure,冒険,모험,B
+1835,R5,tre,쩨,대나무,bamboo,竹,대나무,A
+1840,R5,ngạc,응악,놀라다(ngạc nhiên),be_surprised,びっくりする,깜짝 놀라다,A
+1843,R5,rốt,롯,마지막으로,finally_at_last,とうとう,드디어 · 마침내 · 결국,A
+1845,R5,rầy,러이,꾸짖다,scold,叱る,꾸짖다,A
+1849,R5,ẵm,암,안다,hold_in_arms,抱える,"안다, 떠안다",A
+1850,R5,mỏng,몽,얇다,thin,薄い,얇다,A
+1852,R5,mập,멉,뚱뚱하다,gain_weight,太る,살찌다 · 뚱뚱해지다,B
+1853,R5,ưa,으아,좋아하다,like,好む,좋아하다,A
+1854,R5,tang,땅,상(喪),funeral,葬式,장례식,A
+1855,R5,túy,뚜이,취하다,get_drunk,酔う,취하다,A
+1858,R5,niên,니엔,해 · 연도,year,年,"해, 나이",A
+1859,R5,hoành,호안,가로의,beside_side_width,横,옆 · 가로,B
+1860,R5,phóng,퐁,던지다 · 발사하다,pitch_to_cast_away,投げる,던지다,B
+1862,R5,nhu,뉴,부드러운,soft_tender,柔らかい,부드럽다,B
+1863,R5,bổ,보,몸에 좋다,nourishment_nutrient,養分,양분 · 영양분,B
+1865,R5,trù,쭈,계획하다,plan,プラン,플랜,B
+1866,R5,nể,네,존중하다,respect,尊重,존중,A
+1870,R5,thiệp,티엡,카드,card_curd,カード,카드,A
+1872,R5,ngừng,응응,멈추다,stop,止まる,멈추다,A
+1873,R5,lông,롱,털,hair_fur,髪の毛,머리카락,B
+1874,R5,ưu,으우,우수한,superiority_excellence,優秀,우수함 · 뛰어남,A
+1875,R5,mông,몽,엉덩이,buttocks_bottom,尻,엉덩이,A
+1876,R5,rách,락,찢어지다,get_torn_to_wear_out,破れる,찢어지다 · 깨지다 · 해지다,A
+1877,R5,nhan,냔,얼굴 · 제목,face,面,얼굴,B
+1878,R5,sắm,쌈,장만하다,purchase_buy,購入,구입,B
+1879,R5,sánh,싸인,견주다,compare,比べる,비교하다 · 견주다,A
+1880,R5,đô,도,체력 · 몸집,physical_strength,体力,체력,B
+1881,R5,chích,직,찌르다,stab,刺す,찌르다,B
+1882,R5,dập,얍,짓누르다 · 끄다,turn_off_erase,消す,"끄다, 지우다",B
+1884,R5,nhào,나오,뛰어들다,jump_in_to_leap_in_to_plunge_into,飛び込む,뛰어들다 · 날아들다,A
+1886,R5,phấn,펀,분필 · 가루,chalk,チョーク,분필,A
+1887,R5,vất,벗,던지다 · 힘들다,pitch_to_cast_away,投げる,던지다,B
+1888,R5,quẩy,꾸어이,짊어지다,carry_on_shoulder_to_bear_to_shoulder,担う,메다 · 짊어지다 · (책임을) 떠맡다,A
+1890,R5,góc,곡,모퉁이,corner,隅,구석 · 모퉁이,A
+1893,R5,khói,코이,연기,smoke_fumes,煙,연기,A
+1895,R5,thám,탐,탐색하다,exploration_expedition,探検,탐험,B
+1908,R5,chật,쩟,꽉 끼다,narrow_not_spacious,狭い,좁다,B
+1911,R5,thao,타오,다루다,handle,扱う,다루다,A
+1912,R5,săn,싼,사냥하다,hunting,狩り,사냥,A
+1913,R5,bẻ,배,꺾다,bend_to_crook_to_lean,曲げる,구부리다 · 굽히다 · 왜곡하다,B
+1914,R5,đấm,덤,주먹으로 치다,punch,殴る,때리다,A
+1915,R5,tóm,똠,움켜잡다,grab,掴む,붙잡다,B
+1917,R5,tiếu,띠에우,웃음,laugh,笑い,웃음,A
+1918,R5,dã,야,야생의,wild,野生,야생,A
+1919,R5,tèo,때오,죽다(속어),die,死ぬ,죽다,B
+1920,R5,trùm,쭘,두목 · 뒤집어쓰다,leader_head,～長,~장 (우두머리),B
+1921,R5,váy,바이,치마,skirt,スカート,스커트,A
+1923,R5,vặn,반,비틀다,twist_to_turn,捻る,비틀다 · 틀다 · 궁리하다,A
+1924,R5,quyến,꾸옌,매혹하다,temptation_allurement_lure,誘惑,유혹,B
+1925,R5,lính,린,군인,soldier,兵隊,병사 · 군대,A
+1926,R5,chấn,쩐,충격,shock,ショック,쇼크,A
+1927,R5,hủy,후이,취소하다,cancel,取り消す,취소하다,A
+1928,R5,cúp,껍,끊기다(전기),failure_of_electricity,停電,정전,A
+1929,R5,mồm,몸,입,mouth,口,입,A
+1930,R5,đạc,닥,측량하다,measure_to_weigh_to_survey,計る,재다,A
+1931,R5,cõng,꽁,업다,be_burdened_with_to_carry_on_back_or_sho,背負う,짊어지다 · 업다 · (책임을) 떠맡다,A
+1934,R5,cành,까인,가지,branch_twig,枝,가지,A
+1935,R5,khoẻ,쾌,튼튼하다,vigorous_healthy_sound,健やか,건강하다 · 튼튼하다,A
+1936,R5,đục,둑,탁하다 · 끌,become_muddy_to_get_cloudy,濁る,탁해지다 · 흐려지다,B
+1939,R5,cài,까이,채우다 · 꽂다,button,ボタン,단추,B
+1944,R5,dọa,요아,위협하다,threaten,脅す,위협하다 · 협박하다,A
+1946,R5,đũa,두아,젓가락,chopsticks,箸,젓가락,A
+1947,R5,nhường,니으엉,양보하다,yield,譲る,양보하다,A
+1951,R5,sót,쏫,빠뜨리다,omit_to_eliminate,抜かす,빠뜨리다 · 건너뛰다,A
+1952,R5,đam,담,열정(đam mê),enthusiasm,熱中,열중,B
+1953,R5,dời,여이,옮기다,carry,運ぶ,옮기다,B
+1954,R5,li,리,잔 · 밀리,tumbler_a_glass,コップ,컵,A
+1957,R5,thiêu,티에우,불태우다,burning_combustion,燃焼,연소,B
+1959,R5,truyện,쭈옌,이야기,story,物語,이야기,A
+1960,R5,rễ,레,뿌리,root,根,뿌리,A
+1970,R5,xứ,쓰,고장 · 나라,local,地元,그 고장 · 현지 · 지역,A
+1971,R5,khớp,컵,맞다 · 관절,fit,合う,맞다,A
+1976,R5,thoả,토아,만족하다,satisfaction,満足,만족,A
+1977,R5,chảy,짜이,흐르다,flow,流れる,흐르다,A
+1978,R5,tẩy,떠이,지우다 · 씻어내다,turn_off_erase,消す,"끄다, 지우다",B
+1979,R5,họng,홍,목구멍,throat,喉,목,A
+1980,R5,bì,비,껍질 · 주머니,skin_peel,皮,"껍질, 가죽",B
+1981,R5,keo,깨오,접착제 · 사탕,glue_paste_starch,糊,풀 · 접착제,A
+1982,R5,khích,킥,격려하다,encourage_to_cheer_to_raise,励ます,격려하다 · 북돋우다,A
+1983,R5,banh,바인,공 · 벌리다,ball,鞠,공 · 제기 공,A
+1985,R5,đầm,덤,연못 · 드레스,pond,池,연못,A
+1986,R5,hẹp,헵,좁다,narrow_not_spacious,狭い,좁다,A
+1987,R5,trầm,쩜,가라앉은 · 침향,quieten_down_to_calm_down,静まる,조용해지다 · 가라앉다,B
+1989,R5,rể,레,사위,son_in_law,婿,사위 · 신랑,A
+1990,R5,phẫu,퍼우,수술(phẫu thuật),surgery,手術,수술,A
+1991,R5,vua,부아,왕,great_king,大王,대왕,B
+1993,R5,hòm,홈,궤짝,box,箱,상자,B
+1994,R5,gìn,긴,지키다,protect,守る,지키다,A
+1996,R5,trật,쩟,어긋나다,difference_gap,ずれ,어긋남 · 차이 · 격차,B
+1997,R5,muôn,무온,만 · 수많은,ten_thousand,万,"만(10,000)",B
+1999,R5,liệt,리엣,마비 · 나열하다,become_numb,しびれる,저리다 · 마비되다 · 감동하다,B
+,C,cảm ơn,깜 언,감사합니다,thank_you,ありがとう,고마워,A
+,C,hôm qua,홈 꽈,어제,yesterday,昨日,어제,A
+,C,bao nhiêu,바오 니에우,얼마,how_much,いくら,얼마,A
+,C,du lịch,유 릭,여행,travel,旅行,여행,A
+,C,đồ ăn,도 안,음식,food,食物,음식물,A
+,C,zô,조,건배,cheers,乾杯,건배,A
+,C,một tí,못 띠,조금,little,ちょっと,"조금, 잠깐",A
+,C,bình thường,빈 트엉,평범하다,common_ordinary,平凡,평범,A
+,C,phần trăm,펀 짬,퍼센트,percent,パーセント,퍼센트,A
+,C,chút xíu,쭛 씨우,아주 조금,little,ちょっと,"조금, 잠깐",B
+,C,gậy,거이,막대기,pole_rod_stick,棒,막대기 · 봉,A
+,C,ăn cay,안 까이,매운 것을 먹다,spicy,辛い,맵다,B
+,C,bây giờ,버이 여,지금,now,今,지금,A
+,C,tập thể dục,떱 테 육,운동하다,exercise,運動,운동,A
+,C,tiền lẻ,띠엔 레,잔돈,coins_small_change,小銭,잔돈,A
+,C,tốt bụng,똣 붕,마음씨 좋다,kind,優しい,다정하다,A
+,C,xin lỗi,씬 로이,죄송합니다,i_beg_your_pardon_excuse_me_i_m_sorry,ごめんなさい,미안합니다,A
+,C,lung tung,룽 뚱,엉망으로,mess,めちゃくちゃ,엉망진창,B
+,C,hôm nay,홈 나이,오늘,today,今日,오늘,A
+,C,bảng,방,칠판 · 표,blackboard,黒板,칠판,A
+,C,đẹp trai,뎁 짜이,잘생기다,handsome,ハンサム,핸섬함,A
+,C,lạ lạ,라 라,좀 낯설다,strange,奇妙,기묘함,B
+,C,mái hiên,마이 히엔,처마 · 차양,eaves,軒,처마,A
+,C,lúc nào,룩 나오,언제,when,いつ,언제,A
+,C,tạnh,딴,(비가) 그치다,cease_to_stop,止む,그치다 · 멎다,A
+,C,người nhà,응어이 냐,가족,family,一家,일가,A
+,C,nghe nói,응에 노이,듣자니,rumor,噂,소문,B
+,C,bắc,박,북쪽,north,北,북쪽,A
+,C,thình thịch,틴 틱,쿵쿵,throb_beat,どきどき,두근두근,B
+,C,buồn cười,부온 끄어이,웃기다,funny_humorous_comical,滑稽,우스꽝스러움 · 익살스러움,A
+,C,miền,미엔,지방 · 지역,area_locality_region,地方,지방 · 지역,A
+,C,đương nhiên,드엉 니엔,당연히,obvious_natural,当然,당연함 · 당연하다,A
+,C,cạn ly,깐 리,원샷,cheers,乾杯,건배,B
+,C,lè,래,혀 내밀다,tongue,舌,혀,B
+,C,mất tiêu,멋 띠에우,사라져 버리다,disappear,消える,사라지다,A
+,C,lớn tiếng,런 띠엥,크게 소리내다,shout_to_cry,叫ぶ,외치다,B
+,C,nói lộn,노이 롱,잘못 말하다,make_a_mistake,間違える,틀리다,B
+,C,vô phòng,보 퐁,방에 들어가다,enter,入る,들어가다,B
+,C,như vầy,느 버이,이렇게,like_this_this_way,こう,이렇게 · 이와 같이,A
+,C,chào má,짜오 마,엄마 안녕,mama,ママ,엄마,B
+,C,bầy,버이,무리,crowd_flock_herd,群れ,무리 · 떼,A
+,C,vô lớp,보 럽,교실에 들어가다,classroom,教室,교실,B
+,C,nãy giờ,나이 여,아까부터,little_while_ago,さっき,아까,B
+,C,cạn,깐,마르다 · 비다,become_empty,空く,비다,B
+,C,nâu,너우,갈색,brown,茶色,갈색,A
+,C,tất nhiên,떳 니엔,당연하다,obvious_natural,当然,당연함 · 당연하다,A
+,C,nhỡ,녀,혹시 ~면,by_some_chance_if_by_any_chance,万一,만일 · 만약,A
+,C,ú,우,통통하다,gain_weight,太る,살찌다 · 뚱뚱해지다,B
+,C,thức ăn,특 안,음식,food,食物,음식물,A
+,C,mươi nghìn,므어이 응인,~만 동,ten_thousand,万,"만(10,000)",B
+,C,thế nào,테 나오,어떠한가,how_in_what_way,いかが,어떻게 · 어떠신지,A
+,C,địa chỉ,디아 찌,주소,address_place_of_residence,住所,주소,A
+,C,dự phòng,여 퐁,예비의,extra_excess_surplus,余分,여분 · 나머지,B
+,C,từ từ,뜨 뜨,천천히,slowly,ゆっくり,천천히,A
