@@ -51,6 +51,8 @@ void main() {
       expect(find.text('배우기'), findsWidgets);
       expect(find.text('복습'), findsWidgets);
       expect(find.text('탐색'), findsWidgets);
+      expect(find.byKey(const ValueKey('home-l0')), findsOneWidget);
+      await t.scrollUntilVisible(find.text('주제별 회화'), 200, scrollable: find.byType(Scrollable).first);
       expect(find.text('주제별 회화'), findsOneWidget);
       expect(find.text('언어감각 익히기'), findsOneWidget);
       expect(find.text('플러팅 팩'), findsNothing);

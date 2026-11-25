@@ -1,0 +1,78 @@
+import 'dart:io';
+
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+import 'package:vietnamese_universe/screens/keyboard_practice_screen.dart';
+import 'package:vietnamese_universe/screens/l0_course_screen.dart';
+
+/// 토크버스 커리큘럼 L0 — 하루 20문장 10일, 2일차부터 누적 복습, 달성률.
+void main() {
+  TestWidgetsFlutterBinding.ensureInitialized();
+  final all = L0Data.parse(File(KeyboardData.sentenceAsset('em', true)).readAsStringSync());
+
+  test('200문장 = 10일, 하루 20문장, 누적 복습은 그 전날까지 전부', () {
+    expect(all.length, 200);
+    expect(L0Data.dayCount(all), 10);
+    expect(L0Data.newOf(all, 1).length, 20);
+    expect(L0Data.reviewOf(all, 1), isEmpty);
+    expect(L0Data.reviewOf(all, 2).length, 20);
+    expect(L0Data.reviewOf(all, 10).length, 180);
+    expect(L0Data.newOf(all, 6).first.id, all[100].id);
+  });
+
+  test('달성률과 안내 문구', () {
+    final prev = L0Data.reviewOf(all, 2);
+    expect(L0Data.rate({prev[0].id, prev[1].id}, prev), 10);
+    expect(L0Data.rate({}, prev), 0);
+    expect(L0Data.message(2), contains('10%가 나와도 괜찮아요'));
+    expect(L0Data.message(5), contains('50%'));
+    expect(L0Data.message(7), contains('80%'));
+    expect(L0Data.message(10), contains('2주 만에 200문장'));
+  });
+
+  test('칭찬 — 10% 고지마다, 그리고 얼마 만에 오든', () async {
+    expect(L0Cheer.rate(0, 9), isNull);
+    expect(L0Cheer.rate(0, 10), contains('10% 달성'));
+    expect(L0Cheer.rate(10, 15), isNull); // 같은 고지는 한 번만
+    expect(L0Cheer.rate(10, 24), contains('20% 달성'));
+    expect(L0Cheer.rate(40, 55), contains('50% 달성'));
+    expect(L0Cheer.rate(70, 83), contains('80%'));
+    expect(L0Cheer.gap(null, 1), contains('첫 복습'));
+    expect(L0Cheer.gap(1, 4), contains('4일째 매일'));
+    expect(L0Cheer.gap(3, 1), contains('3일 안에'));
+    expect(L0Cheer.gap(6, 1), contains('일주일 안에'));
+    expect(L0Cheer.gap(30, 1), contains('다시 돌아왔어요'));
+    SharedPreferences.setMockInitialValues({});
+    final d = DateTime(2026, 11, 25);
+    expect(await L0Cheer.record(10, now: d), hasLength(2));
+    expect((await L0Cheer.record(12, now: d.add(const Duration(days: 1)))).single, contains('2일째 매일'));
+    expect(await L0Cheer.streak(), 2);
+    expect((await L0Cheer.record(30, now: d.add(const Duration(days: 4)))).first, contains('30% 달성'));
+    expect(await L0Cheer.streak(), 1);
+  });
+
+  testWidgets('누적 복습 — 플래시카드에서 아는 문장만 체크하고 달성률 보기', (t) async {
+    SharedPreferences.setMockInitialValues({});
+    final items = all.take(2).toList();
+    await t.pumpWidget(MaterialApp(home: L0ReviewScreen(day: 2, items: items)));
+    expect(find.byKey(const ValueKey('l0-q-ko')), findsOneWidget);
+    expect(find.byKey(const ValueKey('l0-q-vi')), findsNothing);
+    await t.tap(find.byKey(const ValueKey('l0-flashcard'))); // 카드를 눌러 뒤집는다
+    await t.pump();
+    expect(find.byKey(const ValueKey('l0-q-vi')), findsOneWidget);
+    await t.tap(find.byKey(const ValueKey('l0-know'))); // 아는 문장만 체크
+    await t.pump();
+    await t.tap(find.byKey(const ValueKey('l0-next')));
+    await t.pumpAndSettle();
+    expect(find.text('달성률 보기'), findsOneWidget); // 마지막 장 — 체크하지 않고 넘어간다
+    await t.tap(find.byKey(const ValueKey('l0-next')));
+    await t.pumpAndSettle();
+    expect(find.text('2문장 중 1문장을 알아요'), findsOneWidget);
+    expect(find.text('50%'), findsOneWidget);
+    expect(find.textContaining('50% 달성'), findsOneWidget);
+    expect(find.textContaining('첫 복습'), findsOneWidget);
+    expect((await L0Progress.known()).length, 1);
+    expect(await L0Progress.reviewed(), {'2'});
+  });
+}

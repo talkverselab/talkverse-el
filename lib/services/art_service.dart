@@ -183,7 +183,8 @@ class ArtService {
   final _byPhrase = <String, String>{};
 
   /// 자주 쓰는 문장 그림 주소. [id] = 문장 번호(`s13`). 없으면 null.
-  String? phraseUrl(String id) {
+  Future<String?> phraseUrl(String id) async {
+    await _ensure();
     final n = int.tryParse(id.replaceFirst('s', ''));
     final key = n == null ? null : _byPhrase['phrase_s${n.toString().padLeft(3, '0')}'];
     if (key == null) return null;

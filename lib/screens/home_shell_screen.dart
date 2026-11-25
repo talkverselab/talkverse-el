@@ -18,6 +18,7 @@ import 'dialect_select_screen.dart';
 import 'dialogue_home_screen.dart';
 import 'flashcard_screen.dart';
 import 'keyboard_practice_screen.dart';
+import 'l0_course_screen.dart';
 import 'north_diff_screen.dart';
 import 'scene_flashcard_screen.dart';
 import 'sense_course_screen.dart';
@@ -254,6 +255,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
           _row(context, '⌨️', AppTheme.green2, '키보드 연습', '성조 넣는 법 · 단어·문장 따라 쓰기', (_) => const KeyboardPracticeScreen(), key: const ValueKey('home-keyboard')),
           // 토크버스 커리큘럼 — 전 언어 공통 메뉴, 회화 메뉴 위(CURRICULUM_SPEC)
           _sec('토크버스 커리큘럼'),
+          _row(context, '🗣️', AppTheme.green, 'L0 자주 쓰는 문장 200', '하루 20문장 · 2일차부터 누적 복습 · 2주에 80%', (_) => const L0CourseScreen(), key: const ValueKey('home-l0')),
           const CurriculumCard(),
           _sec('회화'),
           _row(context, '💬', AppTheme.green, '주제별 회화', '레벨 → 주제 → 편 · 모든 문장 듣기 · 그림 컷', (_) => const DialogueHomeScreen(), key: const ValueKey('home-dialogue')),
