@@ -1,0 +1,94 @@
+import 'dart:io';
+
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+import 'package:vietnamese_universe/core/vi_text.dart';
+import 'package:vietnamese_universe/screens/keyboard_practice_screen.dart';
+
+/// 키보드 연습 — Telex 치는 순서, 합친 꼴·푼 꼴을 같은 글로 보기, 자료, 따라 쓰기 화면.
+void main() {
+  TestWidgetsFlutterBinding.ensureInitialized();
+
+  test('Telex 치는 순서', () {
+    expect(telexOf('việt'), 'vieetj');
+    expect(telexOf('được'), 'dduowcj');
+    expect(telexOf('không'), 'khoong');
+    expect(telexOf('ngã'), 'ngax');
+    expect(telexOf('hỏi'), 'hoir');
+    expect(telexOf('nặng'), 'nawngj');
+    expect(telexOf('ơi'), 'owi');
+    expect(telexOf('Cảm ơn nhiều nha.'), 'camr own nhieeuf nha');
+    expect(telexOf('đi đâu'), 'ddi ddaau');
+  });
+
+  test('견주기 — 대소문자·문장부호·합친 꼴과 부호가 따로 붙은 꼴은 같은 글, 성조가 다르면 다른 글', () {
+    expect(viSame('Cảm ơn.', 'cảm ơn'), isTrue);
+    expect(viSame('viê\u{0323}t', 'việt'), isTrue); // ê + 아래 점
+    expect(viSame('vie\u{0323}\u{0302}t', 'việt'), isTrue); // 부호 순서가 달라도
+    expect(viSame('viet', 'việt'), isFalse);
+    expect(viSame('ma', 'má'), isFalse);
+    expect(viSame('má', 'mà'), isFalse);
+    expect(viSame('  Đi   đâu  đó? ', 'đi đâu đó'), isTrue);
+    expect(viSame('di dau', 'đi đâu'), isFalse);
+  });
+
+  test('자료 — 단어는 절벽 1–115위(거친 말 뺌) 20개씩, 문장은 100 + 100, 치는 순서가 모두 나온다', () {
+    final sets = KeyboardData.parse(File(KeyboardData.wordAsset).readAsStringSync(), File(KeyboardData.sentenceAsset).readAsStringSync());
+    final words = sets.where((s) => s.id.startsWith('w')).toList();
+    final sents = sets.where((s) => !s.id.startsWith('w')).toList();
+    expect(words.expand((s) => s.items).length, inInclusiveRange(105, 115));
+    expect(words.expand((s) => s.items).any((w) => KeyboardData.skip.contains(w.vi)), isFalse);
+    expect(sents.where((s) => s.id.startsWith('l0_')).expand((s) => s.items).length, 100);
+    expect(sents.where((s) => s.id.startsWith('l0plus_')).expand((s) => s.items).length, 100);
+    for (final it in sets.expand((s) => s.items)) {
+      expect(it.ko, isNotEmpty, reason: it.vi);
+      expect(RegExp(r'^[a-z ]+$').hasMatch(telexOf(it.vi)), isTrue, reason: '${it.vi} → ${telexOf(it.vi)}');
+      expect(viSame(it.vi, it.vi.toUpperCase()), isTrue, reason: it.vi);
+    }
+  });
+
+  testWidgets('화면 — 설명 한 장과 두 묶음 목록, 따라 쓰면 초록이 되고 다음으로 넘어간다', (t) async {
+    SharedPreferences.setMockInitialValues({});
+    for (final ch in ['flutter_tts', 'xyz.luan/audioplayers', 'xyz.luan/audioplayers.global']) {
+      t.binding.defaultBinaryMessenger.setMockMethodCallHandler(MethodChannel(ch), (c) async => c.method == 'getVoices' ? [] : 1);
+    }
+    t.view.physicalSize = const Size(390, 844);
+    t.view.devicePixelRatio = 1;
+    addTearDown(t.view.reset);
+    await t.runAsync(() => KeyboardData.load());
+    await t.pumpWidget(const MaterialApp(home: KeyboardPracticeScreen()));
+    for (var i = 0; i < 6; i++) {
+      await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 30)));
+      await t.pump();
+    }
+    expect(find.text('성조 넣는 법 (Telex)'), findsOneWidget);
+    expect(find.text('단어 따라 쓰기'), findsOneWidget);
+    await t.scrollUntilVisible(find.text('문장 따라 쓰기'), 300, scrollable: find.byType(Scrollable).first);
+    expect(find.text('문장 따라 쓰기'), findsOneWidget);
+    expect(t.takeException(), isNull);
+    const set = TypeSet('t', '시험', '', [TypeItem('cảm ơn', '깜 언', '고마워요'), TypeItem('đi', '디', '가다')]);
+    await t.pumpWidget(const MaterialApp(home: TypingScreen(set: set)));
+    await t.pump();
+    expect(find.text('치는 순서  camr own'), findsOneWidget);
+    expect(find.text('건너뛰기'), findsOneWidget);
+    await t.enterText(find.byKey(const ValueKey('kbd-input')), 'cảm');
+    await t.pump();
+    expect((t.widget(find.byKey(const ValueKey('kbd-syl-0'))) as Text).style!.color, const Color(0xFF2FB37F));
+    expect(find.text('건너뛰기'), findsOneWidget);
+    await t.enterText(find.byKey(const ValueKey('kbd-input')), 'Cảm ơn');
+    await t.pump();
+    expect(find.text('다음'), findsOneWidget);
+    await t.tap(find.byKey(const ValueKey('kbd-next')));
+    await t.pump();
+    expect(find.text('치는 순서  ddi'), findsOneWidget);
+    await t.enterText(find.byKey(const ValueKey('kbd-input')), 'đi');
+    await t.pump();
+    await t.tap(find.byKey(const ValueKey('kbd-next')));
+    await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 50)));
+    await t.pump();
+    expect(find.text('2개를 다 쳐 봤어요'), findsOneWidget);
+    t.takeException(); // 맞게 치면 소리를 들려주는데, 테스트 환경에는 오디오 이벤트 채널이 없다(MissingPluginException)
+  });
+}
