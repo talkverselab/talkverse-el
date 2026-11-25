@@ -68,5 +68,7 @@
 	</array>
 	<key>ITSAppUsesNonExemptEncryption</key>
 	<false/>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>성조연습에서 따라 말한 소리의 높낮이를 기기 안에서 분석합니다. 녹음은 저장하거나 전송하지 않습니다.</string>
 </dict>
 </plist>

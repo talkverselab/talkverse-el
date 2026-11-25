@@ -20,6 +20,7 @@ import 'function_word_screen.dart';
 import 'particle_screen.dart';
 import 'scene_flashcard_screen.dart';
 import 'sense_course_screen.dart';
+import 'tone_drill_screen.dart';
 import 'word_quiz_screen.dart';
 import 'word_freq_screen.dart';
 import '../core/embed_env.dart';
@@ -248,6 +249,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
           _row(context, '🧠', AppTheme.sky, '언어감각 익히기', '영상 → 대화 통째로 외우기 · 종결사·기능어 포함', (_) => const SenseCourseScreen(), key: const ValueKey('home-sense')),
           _sec('기초'),
           _row(context, '🔤', AppTheme.blue, '알파벳·발음', '문자와 성조부터', (_) => const AlphabetScreen()),
+          _row(context, '🎙️', AppTheme.purple, '성조연습', '성조 조합 36개 · 낱말 2→3→4개 → 문장 · 따라 말하기', (_) => const ToneDrillHubScreen(), key: const ValueKey('home-tone-drill')),
           // 토크버스 커리큘럼 — 전 언어 공통 메뉴, 회화 메뉴 위(CURRICULUM_SPEC)
           _sec('토크버스 커리큘럼'),
           const CurriculumCard(),

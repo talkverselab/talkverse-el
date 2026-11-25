@@ -1,0 +1,165 @@
+#!/usr/bin/env python3
+"""성조연습 자료 → assets/data/tone_drill.json (중국어앱 tools/build_tone_drill.py 를 베트남어 6성에 맞게, 2026-11-25 사용자 지시·~/talkverse/TONE_DRILL_PORT.md).
+  python3 tools/build_tone_drill_vi.py
+- 성조 번호: 1 ngang(부호 없음) · 2 huyền(`) · 3 sắc(´) · 4 hỏi(?) · 5 ngã(~) · 6 nặng(.) — 음절의 성조 부호에서 바로 읽는다.
+- 메뉴 = 성조 조합 36칸(앞 6 × 뒤 6). 칸마다 2음절 낱말 4·8·12개 = 묶음 1~3개(낱말 4 + 문장 1). 낱말이 4개 못 되는 칸은 뺀다.
+- 낱말: 단어 DB(assets/data/words/vi_conv_words.json)의 2음절 낱말 — 회화에 나오는 것 먼저 — + 보충 목록(tools/tone_drill_extra_vi.json).
+- 문장: 방언별로 R1 회화에서 3~9음절 줄 중 남·여 판 대사가 같고 음성 조각이 하나(`_0_c`)이며 받아쓰기 검사 0.9 이상인 것.
+  그 wav 에서 기준 곡선(talkverse_pitch:contour 50)을 뽑는다. 음성은 새로 만들지 않는다 — 있는 조각(~/tts_work/vi_vbee, ~/tts_work/vin/wav)만 읽는다.
+  북부는 회화가 적어 문장이 없는 묶음이 있다(sentence.north = null → 앱은 낱말까지만)."""
+import collections, glob, json, os, re, subprocess, sys, unicodedata
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PITCH = os.path.join(ROOT, 'packages', 'talkverse_pitch')
+WAV = {'south': os.path.expanduser('~/tts_work/vi_vbee'), 'north': os.path.expanduser('~/tts_work/vin/wav')}
+MARK = (('̀', 2), ('́', 3), ('̉', 4), ('̃', 5), ('̣', 6))
+PER = 12
+# 12세 이용가 — 술자리 낱말·줄은 연습 자료에 넣지 않는다
+SKIP = {'cụng ly', 'cạn ly', 'chạm cốc', 'nhậu ốc'}
+ADULT = re.compile(r'\b(bia|rượu|nhậu|say|cụng|bar|club)\b')
+# 단어표·회화에 없는 음절의 독음(남부)
+EXTRA_READ = {'ngôn': '응온', 'ngữ': '응으', 'điển': '디엔', 'lưỡng': '르엉', 'bỡ': '버', 'ngỡ': '응어', 'đẽ': '대', 'lẽo': '래오'}
+PROPER = {'việt nam': 'Việt Nam', 'hàn quốc': 'Hàn Quốc', 'người mỹ': 'người Mỹ'}
+P = '"\'“”().,!?…:;—-'
+
+
+def tone(syl):
+    d = unicodedata.normalize('NFD', syl)
+    for ch, t in MARK:
+        if ch in d:
+            return t
+    return 1
+
+
+def core(w):
+    return w.strip(P).lower()
+
+
+def readings():
+    """음절 → 한글 독음(남부). 절벽 단어표 + 남부 회화 독음."""
+    D = {}
+    for w in json.load(open(f'{ROOT}/assets/data/freq/freq_vi.json', encoding='utf-8'))['words']:
+        if w.get('reading'):
+            D[w['word']] = w['reading']
+    c = collections.defaultdict(collections.Counter)
+    for f in glob.glob(f'{ROOT}/assets/data/dialogues/south/R1/*/*.json'):
+        for t in json.load(open(f, encoding='utf-8'))['turns']:
+            x, y = t.get('tl', '').split(), t.get('rd', '').split()
+            if x and len(x) == len(y):
+                for u, v in zip(x, y):
+                    if core(u) and v.strip(P):
+                        c[core(u)][v.strip(P)] += 1
+    for k, v in c.items():
+        D[k] = v.most_common(1)[0][0]
+    for k, v in EXTRA_READ.items():
+        D.setdefault(k, v)
+    return D
+
+
+def words():
+    D = readings()
+    lem = collections.Counter()
+    for f in glob.glob(f'{ROOT}/assets/data/dialogues/south/R1/*/*.json'):
+        for t in json.load(open(f, encoding='utf-8'))['turns']:
+            for l in (t.get('lemmas') or []):
+                lem[l[1].lower()] += 1
+    out, seen, miss = [], set(), []
+
+    def add(w, rd, ko, src):
+        w = unicodedata.normalize('NFC', w.lower().strip()); p = w.split()
+        if w in seen or w in SKIP or len(p) != 2 or not ko or not all(re.match(r'^[^\W\d_]+$', x) for x in p):
+            return
+        if not rd or len(rd.split()) != 2:
+            if not all(x in D for x in p):
+                miss.append(w); return
+            rd = ' '.join(D[x] for x in p)
+        seen.add(w)
+        out.append({'vi': PROPER.get(w, w), 'rd': rd, 'ko': ko, 't': [tone(p[0]), tone(p[1])], 'n': lem[w], 'src': src})
+
+    for e in json.load(open(f'{ROOT}/assets/data/words/vi_conv_words.json', encoding='utf-8'))['entries']:
+        add(e['word'], e.get('reading', ''), e.get('ko', ''), 0)
+    for w, ko in json.load(open(f'{ROOT}/tools/tone_drill_extra_vi.json', encoding='utf-8'))['words']:
+        add(w, '', ko, 1)
+    return out, miss
+
+
+def contour(wav):
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', wav, '-f', 's16le', '-ar', '16000', '-ac', '1', '-'], capture_output=True).stdout
+    r = subprocess.run(['dart', 'run', 'talkverse_pitch:contour', '50'], input=raw, capture_output=True, cwd=PITCH)
+    s = r.stdout.decode().strip().splitlines()[-1] if r.stdout.strip() else 'null'
+    try:
+        return json.loads(s)
+    except ValueError:
+        return None
+
+
+def candidates(dialect):
+    """그 방언 R1 회화에서 본보기로 쓸 줄."""
+    W = WAV[dialect]; Q = json.load(open(f'{W}/qa.json', encoding='utf-8')) if os.path.exists(f'{W}/qa.json') else {}
+    out = []
+    for p in sorted(glob.glob(f'{ROOT}/assets/data/dialogues/{dialect}/R1/*/*.json')):
+        e = json.load(open(p, encoding='utf-8')); ep = e['id']
+        for t in e['turns']:
+            tl = t.get('tl', ''); n = len(tl.split())
+            if '{name}' in tl or '…' in tl or '...' in tl or '—' in tl or re.search(r'[0-9"“]', tl) or not 3 <= n <= 9:
+                continue
+            if t.get('tl_f') and t['tl_f'] != tl:
+                continue
+            if ADULT.search(tl.lower()):
+                continue
+            segs = glob.glob(f"{W}/{ep}/{t['num']:02d}_*.wav")
+            if len(segs) != 1 or not segs[0].endswith('_0_c.wav'):
+                continue
+            if Q.get(f'{ep}/{os.path.basename(segs[0])}', {}).get('sim', 0) < 0.9:
+                continue
+            syl = [core(x) for x in tl.split()]
+            out.append({'ep': ep, 'turn': t['num'], 'vi': tl, 'rd': t.get('rd', ''), 'ko': t.get('ko', ''), 'wav': segs[0], 'n': n,
+                        'pairs': {f'{tone(a)}-{tone(b)}' for a, b in zip(syl, syl[1:])}, 'text': ' '.join(syl)})
+    return out
+
+
+def pick(cell, group, cands, used):
+    """묶음 낱말이 든 줄 → 그 성조 조합이 이어 나오는 줄 → 아무 줄(짧은 것부터)."""
+    order = sorted(cands, key=lambda c: c['n'])
+    for test in (lambda c: any(w['vi'].lower() in c['text'] for w in group), lambda c: cell in c['pairs'], lambda c: True):
+        for c in order:
+            if (c['ep'], c['turn']) in used or not test(c):
+                continue
+            r = contour(c['wav'])
+            if r and r.get('dur', 0) >= 0.5 and len(r.get('st', [])) == 50:
+                used.add((c['ep'], c['turn']))
+                return {'ep': c['ep'], 'turn': c['turn'], 'vi': c['vi'], 'rd': c['rd'], 'ko': c['ko'], 'ref': {'dur': r['dur'], 'st': r['st']}}
+            used.add((c['ep'], c['turn']))   # 곡선이 안 나오는 조각은 다시 보지 않는다
+    return None
+
+
+def main():
+    ws, miss = words()
+    cells = collections.defaultdict(list)
+    for w in sorted(ws, key=lambda w: (w['src'], -w['n'])):   # 단어 DB 먼저, 회화에 자주 나오는 것 먼저
+        cells[f"{w['t'][0]}-{w['t'][1]}"].append(w)
+    cands = {d: candidates(d) for d in WAV}
+    used = {d: set() for d in WAV}
+    combos, skipped = [], []
+    for k in [f'{a}-{b}' for a in range(1, 7) for b in range(1, 7)]:
+        g = cells[k][:PER]; g = g[:len(g) // 4 * 4]
+        if not g:
+            skipped.append(f'{k}({len(cells[k])})'); continue
+        rounds = []
+        for j in range(0, len(g), 4):
+            grp = g[j:j + 4]
+            rounds.append({'words': [{x: w[x] for x in ('vi', 'rd', 'ko', 't')} for w in grp],
+                           'sentence': {d: pick(k, grp, cands[d], used[d]) for d in WAV}})
+        combos.append({'cell': k, 'rounds': rounds})
+    out = {'_meta': '성조연습 자료 — tools/build_tone_drill_vi.py 가 만든다(손으로 고치지 말 것)', 'combos': combos}
+    json.dump(out, open(f'{ROOT}/assets/data/tone_drill.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    nr = sum(len(c['rounds']) for c in combos)
+    print('낱말', len(ws), '독음 없어 뺌', miss, '| 조합', len(combos), '묶음', nr, '뺀 칸', skipped)
+    for d in WAV:
+        print(d, '문장 후보', len(cands[d]), '붙인 묶음', sum(1 for c in combos for r in c['rounds'] if r['sentence'][d]))
+    for c in combos:
+        print(c['cell'], ' / '.join(' · '.join(w['vi'] for w in r['words']) + ' | ' + ((r['sentence']['south'] or {}).get('vi', '-')) for r in c['rounds']))
+
+
+if __name__ == '__main__':
+    main()

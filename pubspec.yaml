@@ -25,6 +25,9 @@ dependencies:
   # Audio (회화/발음 재생 — vbee.ai 합성 mp3 우선, 없으면 기기 TTS 폴백)
   audioplayers: ^6.1.0
   flutter_tts: ^4.2.0
+  record: ^6.2.1   # 성조연습 마이크 녹음(16kHz PCM) — 기기 안에서만 분석
+  talkverse_pitch:   # 음높이 추적·곡선 비교 모듈(uk 담당 원본 ~/talkverse/talkverse-pitch 를 복사 — 여기서 고치지 말 것)
+    path: packages/talkverse_pitch
   video_player: ^2.14.1
 
   # Storage (학습 진도/설정 로컬 저장)
@@ -93,6 +96,7 @@ flutter:
     - assets/data/freq/
     - assets/data/script_rev.json
     - assets/data/curriculum_vi.json
+    - assets/data/tone_drill.json
     - assets/data/grammar/
     - assets/data/dialogues/
     - assets/data/dialogues/south/
