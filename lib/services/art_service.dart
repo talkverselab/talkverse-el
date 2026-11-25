@@ -180,9 +180,20 @@ class ArtService {
     } catch (_) {}
   }
 
+  final _byPhrase = <String, String>{};
+
+  /// 자주 쓰는 문장 그림 주소. [id] = 문장 번호(`s13`). 없으면 null.
+  String? phraseUrl(String id) {
+    final n = int.tryParse(id.replaceFirst('s', ''));
+    final key = n == null ? null : _byPhrase['phrase_s${n.toString().padLeft(3, '0')}'];
+    if (key == null) return null;
+    return _base.endsWith('/') ? '$_base$key' : '$_base/$key';
+  }
+
   void _apply(Map<String, dynamic> j) {
     _base = (j['base'] as String?) ?? '';
     _byWord.clear();
+    _byPhrase.clear();
     _rankByWord.clear();
     _glossByWord.clear();
     for (final it in (j['items'] as List? ?? const [])) {
@@ -190,6 +201,12 @@ class ArtService {
       final w = (m['word'] as String?)?.toLowerCase();
       final key = m['key_512'] as String?;
       if (w == null || key == null) continue;
+      // 문장 그림(level PH, concept phrase_sNNN)은 단어 그림과 따로 둔다 — 단어 화면 개수·낱말 찾기에 섞이지 않게
+      if (m['level'] == 'PH') {
+        final c = m['concept'] as String?;
+        if (c != null) _byPhrase[c] = key;
+        continue;
+      }
       _byWord[w] = key;
       _rankByWord[w] = (m['rank'] as num?)?.toInt() ?? 0;
       _glossByWord[w] = (ko: m['ko'] as String? ?? '', reading: m['reading'] as String? ?? '');
