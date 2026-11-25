@@ -3,8 +3,8 @@
  "dialogues": [
   {
    "id": 1,
-   "topic": "클럽",
-   "title": "클럽에서 첫 접근",
+   "topic": "축제",
+   "title": "축제에서 첫 인사",
    "targets": [
     "quá",
     "nha",
@@ -17,51 +17,51 @@
    "lines": [
     {
      "sp": "A",
-     "vi": "Em ơi, em xinh quá đó nha!",
-     "ko": "저기, 너 진짜 너무 예뻐!",
-     "read": "엠 어이, 엠 씬 꽈 도 냐!"
+     "vi": "Chào em nha, em đi lễ hội hông?",
+     "ko": "안녕, 축제 왔어?",
+     "read": "짜오 엠 냐, 엠 디 레 호이 홍?"
     },
     {
      "sp": "B",
-     "vi": "Ủa, anh nói thiệt hông vậy?",
-     "ko": "어? 진짜로 하는 말이야?",
-     "read": "우어, 안 노이 티엣 홍 버이?"
+     "vi": "Ủa anh cũng tới hả, đông quá nha.",
+     "ko": "어 오빠도 왔네요, 사람 진짜 많아요.",
+     "read": "우어 안 꿍 떠이 하, 동 꽈 냐."
     },
     {
      "sp": "A",
-     "vi": "Thiệt mà, em đẹp nhất chỗ này luôn á.",
-     "ko": "진짜야, 여기선 네가 제일 예뻐.",
-     "read": "티엣 마, 엠 뎁 녓 쪼 나이 루온 아."
+     "vi": "Em mặc đẹp quá đó, nhìn thấy liền.",
+     "ko": "너 옷 진짜 예쁜데 바로 보였어.",
+     "read": "엠 막 뎁 꽈 도, 년 터이 리엔."
     },
     {
      "sp": "B",
-     "vi": "Anh khen quá vậy, em mắc cỡ nè.",
-     "ko": "너무 칭찬하네, 나 부끄러워.",
-     "read": "안 캔 꽈 버이, 엠 막 꺼 네."
+     "vi": "Thôi anh đừng nói vậy, mắc ghê á.",
+     "ko": "아 오빠 그러지 마요, 부끄러워요.",
+     "read": "토이 안 등 노이 버이, 막 게 아."
     },
     {
      "sp": "A",
-     "vi": "Mình ngồi nói chuyện một chút được hông?",
-     "ko": "우리 잠깐 얘기해도 돼?",
-     "read": "민 응오이 노이 쭈옌 못 쭛 득 홍?"
+     "vi": "Vậy mình đi chung một vòng được không?",
+     "ko": "그럼 같이 한 바퀴 돌까요?",
+     "read": "버이 민 디 쭝 못 봉 득 콩?"
     },
     {
      "sp": "B",
-     "vi": "Được nha, nhưng em đang chờ một người.",
-     "ko": "돼, 근데 나 누군가 기다리고 있었어.",
-     "read": "득 냐, 니응 엠 당 쩌 못 응어이."
+     "vi": "Được luôn, em thích chỗ này nhất.",
+     "ko": "좋아요, 제가 여기 제일 좋아해요.",
+     "read": "득 루온, 엠 틱 쪼 나이 녓."
     },
     {
      "sp": "A",
-     "vi": "Ủa, người đó là ai vậy?",
-     "ko": "어? 그 사람이 누구야?",
-     "read": "우어, 응어이 도 라 아이 버이?"
+     "vi": "Ủa em biết chỗ đó hả, thiệt không?",
+     "ko": "어 너 그 자리 알아, 진짜야?",
+     "read": "우어 엠 비엣 쪼 도 하, 티엣 콩?"
     },
     {
      "sp": "B",
-     "vi": "Là anh đó! Em đợi anh lâu quá rồi nha.",
-     "ko": "바로 너야! 나 오래 기다렸어.",
-     "read": "라 안 도! 엠 더이 안 러우 꽈 로이 냐."
+     "vi": "Em là người tổ chức đó, anh không biết hả.",
+     "ko": "제가 주최 측이에요, 오빠 몰랐어요?",
+     "read": "엠 라 응어이 또 쯕 도, 안 콩 비엣 하."
     }
    ]
   },
@@ -131,8 +131,8 @@
   },
   {
    "id": 3,
-   "topic": "데이팅앱",
-   "title": "데이팅앱 첫 메시지",
+   "topic": "앱 채팅",
+   "title": "앱에서 첫 메시지",
    "targets": [
     "nha",
     "không",
@@ -323,8 +323,8 @@
   },
   {
    "id": 6,
-   "topic": "클럽",
-   "title": "한잔·춤 권유",
+   "topic": "축제",
+   "title": "음료·춤 권유",
    "targets": [
     "nè",
     "hông",
@@ -337,51 +337,51 @@
    "lines": [
     {
      "sp": "A",
-     "vi": "Em ơi, uống một ly với anh được hông nè?",
-     "ko": "야, 나랑 한 잔 할래?",
-     "read": "엠 어이, 우옹 못 리 버이 안 득 홍 네?"
+     "vi": "Em uống nước ngọt nè, khát hông?",
+     "ko": "음료 마셔, 목마르지 않아?",
+     "read": "엠 우옹 느억 응옷 네, 캇 홍?"
     },
     {
      "sp": "B",
-     "vi": "Anh mời gì vậy, em không uống à?",
-     "ko": "뭘 권하는 거야, 나 안 마시는데?",
-     "read": "안 머이 이 버이, 엠 콩 우옹 아?"
+     "vi": "Anh mua nhiều quá à, em uống một thôi.",
+     "ko": "오빠 많이 샀네요, 저 하나만 마실게요.",
+     "read": "안 무어 니에우 꽈 아, 엠 우옹 못 토이."
     },
     {
      "sp": "A",
-     "vi": "Không, anh thấy em đẹp quá mà.",
-     "ko": "아니, 너 너무 예뻐 보여서.",
-     "read": "콩, 안 터이 엠 뎁 꽈 마."
+     "vi": "Vậy đi nhảy với anh một bài nha.",
+     "ko": "그럼 오빠이랑 한 곡 춤출래.",
+     "read": "버이 디 냐이 버이 안 못 바이 냐."
     },
     {
      "sp": "B",
-     "vi": "Vậy hả, anh muốn gì nha?",
-     "ko": "그래? 뭐 하고 싶어?",
-     "read": "버이 하, 안 무온 이 냐?"
+     "vi": "Em nhảy dở lắm mà, anh đừng cười nha.",
+     "ko": "저 춤 잘 못 춰요, 오빠 웃지 마요.",
+     "read": "엠 냐이 여 람 마, 안 등 끄어이 냐."
     },
     {
      "sp": "A",
-     "vi": "Mình nhảy một bài đi được không?",
-     "ko": "우리 한 곡 춤추러 갈까?",
-     "read": "민 냐이 못 바이 디 득 콩?"
+     "vi": "Không sao đâu, anh cũng dở mà.",
+     "ko": "괜찮아, 오빠도 잘 못 춰.",
+     "read": "콩 싸오 더우, 안 꿍 여 마."
     },
     {
      "sp": "B",
-     "vi": "Được nha, nhưng em nhảy dở lắm thôi.",
-     "ko": "돼, 근데 나 춤 엄청 못 춰.",
-     "read": "득 냐, 니응 엠 냐이 여 람 토이."
+     "vi": "Thật hông, em thấy anh nhảy hay mà.",
+     "ko": "진짜요, 저 오빠은 잘 춰는 것 같은데.",
+     "read": "텃 홍, 엠 터이 안 냐이 하이 마."
     },
     {
      "sp": "A",
-     "vi": "Dở hông? Anh dạy em được mà.",
-     "ko": "못 춰? 내가 가르쳐 줄게.",
-     "read": "여 홍? 안 야이 엠 득 마."
+     "vi": "Ủa em nhìn anh từ lúc nào vậy?",
+     "ko": "어 너 오빠 언제부터 봤어?",
+     "read": "우어 엠 년 안 뜨 룩 나오 버이?"
     },
     {
      "sp": "B",
-     "vi": "Vậy thì anh phải nhảy với em suốt đêm nè!",
-     "ko": "그럼 너 나랑 밤새 춤춰야 해!",
-     "read": "버이 티 안 파이 냐이 버이 엠 쑤옷 뎀 네!"
+     "vi": "Em đứng gần đây lâu rồi đó, anh không thấy hả.",
+     "ko": "저 여기 오래 서 있었어요, 오빠 못 봤어요?",
+     "read": "엠 등 건 더이 러우 로이 도, 안 콩 터이 하."
     }
    ]
   },

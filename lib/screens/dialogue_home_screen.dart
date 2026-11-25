@@ -34,7 +34,7 @@ const kDomainKo = {
 };
 const kDomainEmoji = {
   'travel': '🛵', 'life': '🏠', 'friends': '☕', 'love': '💗', 'work': '💼', 'culture': '🏮', 'study': '📚',
-  '데이팅앱': '📱', '채팅': '💬', '언어교류앱': '🌐', '약속': '📅', '직장': '💼',
+  '앱 채팅': '📱', '채팅': '💬', '언어교류앱': '🌐', '약속': '📅', '직장': '💼',
 };
 const _domainOrder = ['travel', 'life', 'friends', 'love', 'work', 'culture', 'study'];
 

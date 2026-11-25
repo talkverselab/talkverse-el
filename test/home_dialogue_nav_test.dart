@@ -36,7 +36,7 @@ void main() {
   test('2단계 주제 — 챗 대화의 topic', () async {
     final by = await loadDomains(DialogueLevel.all[1]);
     expect(by.values.expand((x) => x).length, 50);
-    expect(by.keys.first, '데이팅앱');
+    expect(by.keys.first, '앱 채팅');
   });
 
   for (final size in [const Size(300, 800), const Size(390, 844), const Size(1024, 768)]) {

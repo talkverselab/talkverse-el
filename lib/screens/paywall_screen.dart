@@ -71,7 +71,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                   const SizedBox(height: 10),
                   // 혜택 = 유료 범위(PAYWALL_SPEC §2, 11-23)
                   _row('토크버스 커리큘럼 2단계 이상'),
-                  _row('회화 2단계 이상(데이팅앱 채팅 50편)'),
+                  _row('회화 2단계 이상(앱·메신저 채팅 50편)'),
                   _row('언어감각 익히기 2급 이상'),
                   if (kCustomScriptLive) _row('나만의 맞춤 회화 만들기'),
                   _row('로그인하면 다른 기기에서도'),
