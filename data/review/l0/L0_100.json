@@ -1,5 +1,5 @@
 {
- "_meta": "L0 — L0·L1 절벽 낱말(1–115위)만으로 된 자주 쓰는 문장 100개(남부, Claude 작성 2026-11-25, 사용자 「그걸로 L0 만들고」). 사용자 리뷰·Gemini 검토 전. id 는 리뷰 아티팩트 번호와 같다.",
+ "_meta": "L0 — L0·L1 절벽 낱말(1–115위)만으로 된 자주 쓰는 짧은 문장 100개(남부, Claude 작성 2026-11-25). 비슷한 문장을 빼고 다시 추림. 사용자 리뷰·Gemini 검토 전.",
  "sentences": [
   {
    "id": "s07",
@@ -308,15 +308,6 @@
    "level": "L0"
   },
   {
-   "id": "s61",
-   "group": "묻기",
-   "vi": "Cái này là gì?",
-   "rd": "까이 나이 라 이?",
-   "ko": "이게 뭐예요?",
-   "syllables": 4,
-   "level": "L0"
-  },
-  {
    "id": "s62",
    "group": "묻기",
    "vi": "Cái nào?",
@@ -452,15 +443,6 @@
    "level": "L0"
   },
   {
-   "id": "s103",
-   "group": "인사",
-   "vi": "Anh ăn gì chưa?",
-   "rd": "안 안 이 쯔어?",
-   "ko": "뭐 좀 드셨어요?",
-   "syllables": 4,
-   "level": "L0"
-  },
-  {
    "id": "s104",
    "group": "인사",
    "vi": "Em mới tới hả?",
@@ -479,24 +461,6 @@
    "level": "L1"
   },
   {
-   "id": "s114",
-   "group": "대답",
-   "vi": "Không có gì đâu.",
-   "rd": "콩 꼬 이 더우.",
-   "ko": "별거 아니에요.",
-   "syllables": 4,
-   "level": "L0"
-  },
-  {
-   "id": "s115",
-   "group": "대답",
-   "vi": "Không sao hết á.",
-   "rd": "콩 싸오 헷 아.",
-   "ko": "아무렇지 않아요.",
-   "syllables": 4,
-   "level": "L1"
-  },
-  {
    "id": "s116",
    "group": "대답",
    "vi": "Để em nghĩ lại.",
@@ -504,15 +468,6 @@
    "ko": "다시 생각해 볼게요.",
    "syllables": 4,
    "level": "L1"
-  },
-  {
-   "id": "s119",
-   "group": "대답",
-   "vi": "Đúng rồi đó anh.",
-   "rd": "둥 로이 도 안.",
-   "ko": "맞아요, 오빠.",
-   "syllables": 4,
-   "level": "L0"
   },
   {
    "id": "s124",
@@ -529,24 +484,6 @@
    "vi": "Em làm được mà.",
    "rd": "엠 람 득 마.",
    "ko": "저 할 수 있어요.",
-   "syllables": 4,
-   "level": "L0"
-  },
-  {
-   "id": "s126",
-   "group": "대답",
-   "vi": "Không phải vậy đâu.",
-   "rd": "콩 파이 버이 더우.",
-   "ko": "그런 게 아니에요.",
-   "syllables": 4,
-   "level": "L0"
-  },
-  {
-   "id": "s128",
-   "group": "대답",
-   "vi": "Em biết rồi mà.",
-   "rd": "엠 비엣 로이 마.",
-   "ko": "알고 있다니까요.",
    "syllables": 4,
    "level": "L0"
   },
@@ -576,33 +513,6 @@
    "ko": "집이 어디예요?",
    "syllables": 4,
    "level": "L0"
-  },
-  {
-   "id": "s134",
-   "group": "묻기",
-   "vi": "Bây giờ mấy giờ rồi?",
-   "rd": "버이 여 머이 여 로이?",
-   "ko": "지금 몇 시예요?",
-   "syllables": 5,
-   "level": "L1"
-  },
-  {
-   "id": "s135",
-   "group": "묻기",
-   "vi": "Anh đang ở đâu vậy?",
-   "rd": "안 당 어 더우 버이?",
-   "ko": "지금 어디예요?",
-   "syllables": 5,
-   "level": "L1"
-  },
-  {
-   "id": "s136",
-   "group": "묻기",
-   "vi": "Anh đang làm gì vậy?",
-   "rd": "안 당 람 이 버이?",
-   "ko": "뭐 하고 있어요?",
-   "syllables": 5,
-   "level": "L1"
   },
   {
    "id": "s138",
@@ -666,15 +576,6 @@
    "ko": "어떻게 알았어요?",
    "syllables": 4,
    "level": "L0"
-  },
-  {
-   "id": "s152",
-   "group": "부탁",
-   "vi": "Cho em xin cái này.",
-   "rd": "쪼 엠 씬 까이 나이.",
-   "ko": "이거 주세요.",
-   "syllables": 5,
-   "level": "L1"
   },
   {
    "id": "s159",
@@ -767,15 +668,6 @@
    "level": "L0"
   },
   {
-   "id": "s198",
-   "group": "고마움·미안함",
-   "vi": "Cảm ơn anh nhiều nha.",
-   "rd": "깜 언 안 니에우 냐.",
-   "ko": "정말 고마워요, 오빠.",
-   "syllables": 5,
-   "level": "L1"
-  },
-  {
    "id": "s207",
    "group": "대답",
    "vi": "Nếu được thì em sẽ đi.",
@@ -830,15 +722,6 @@
    "level": "L1"
   },
   {
-   "id": "s231",
-   "group": "대답",
-   "vi": "Tôi không biết.",
-   "rd": "또이 콩 비엣.",
-   "ko": "저는 모릅니다.",
-   "syllables": 3,
-   "level": "L0"
-  },
-  {
    "id": "s232",
    "group": "대답",
    "vi": "Cái này của em mà.",
@@ -875,15 +758,6 @@
    "level": "L0"
   },
   {
-   "id": "s236",
-   "group": "가고 오기",
-   "vi": "Má ơi, con về rồi nè.",
-   "rd": "마 어이, 꼰 베 로이 네.",
-   "ko": "엄마, 저 왔어요.",
-   "syllables": 6,
-   "level": "L0"
-  },
-  {
    "id": "s237",
    "group": "가고 오기",
    "vi": "Em muốn về nhà.",
@@ -899,6 +773,132 @@
    "rd": "냐 엠 어 더이 네.",
    "ko": "우리 집은 여기예요.",
    "syllables": 5,
+   "level": "L0"
+  },
+  {
+   "id": "s239",
+   "group": "대답",
+   "vi": "Em không muốn đi.",
+   "rd": "엠 콩 무온 디.",
+   "ko": "가기 싫어요.",
+   "syllables": 4,
+   "level": "L0"
+  },
+  {
+   "id": "s240",
+   "group": "대답",
+   "vi": "Còn nhiều lắm.",
+   "rd": "꼰 니에우 람.",
+   "ko": "아직 많아요.",
+   "syllables": 3,
+   "level": "L1"
+  },
+  {
+   "id": "s241",
+   "group": "대답",
+   "vi": "Chỉ có một cái thôi.",
+   "rd": "찌 꼬 못 까이 토이.",
+   "ko": "하나밖에 없어요.",
+   "syllables": 5,
+   "level": "L0"
+  },
+  {
+   "id": "s242",
+   "group": "대답",
+   "vi": "Không có ai hết.",
+   "rd": "콩 꼬 아이 헷.",
+   "ko": "아무도 없어요.",
+   "syllables": 4,
+   "level": "L0"
+  },
+  {
+   "id": "s243",
+   "group": "대답",
+   "vi": "Em thấy rồi.",
+   "rd": "엠 터이 로이.",
+   "ko": "봤어요.",
+   "syllables": 3,
+   "level": "L0"
+  },
+  {
+   "id": "s244",
+   "group": "대답",
+   "vi": "Em cũng vậy.",
+   "rd": "엠 꿍 버이.",
+   "ko": "저도요.",
+   "syllables": 3,
+   "level": "L0"
+  },
+  {
+   "id": "s245",
+   "group": "묻기",
+   "vi": "Ai nói vậy?",
+   "rd": "아이 노이 버이?",
+   "ko": "누가 그래요?",
+   "syllables": 3,
+   "level": "L0"
+  },
+  {
+   "id": "s246",
+   "group": "묻기",
+   "vi": "Có ai ở nhà không?",
+   "rd": "꼬 아이 어 냐 콩?",
+   "ko": "집에 누구 있어요?",
+   "syllables": 5,
+   "level": "L0"
+  },
+  {
+   "id": "s247",
+   "group": "묻기",
+   "vi": "Anh đi với ai?",
+   "rd": "안 디 버이 아이?",
+   "ko": "누구랑 가요?",
+   "syllables": 4,
+   "level": "L0"
+  },
+  {
+   "id": "s248",
+   "group": "묻기",
+   "vi": "Như vậy được chưa?",
+   "rd": "느 버이 득 쯔어?",
+   "ko": "이러면 됐어요?",
+   "syllables": 4,
+   "level": "L0"
+  },
+  {
+   "id": "s249",
+   "group": "부탁",
+   "vi": "Để đó cho em.",
+   "rd": "데 도 쪼 엠.",
+   "ko": "거기 두세요, 제가 할게요.",
+   "syllables": 4,
+   "level": "L0"
+  },
+  {
+   "id": "s250",
+   "group": "부탁",
+   "vi": "Nghe em nói nè.",
+   "rd": "응에 엠 노이 네.",
+   "ko": "제 말 좀 들어 봐요.",
+   "syllables": 4,
+   "level": "L0"
+  },
+  {
+   "id": "s251",
+   "group": "부탁",
+   "vi": "Lên đi anh.",
+   "rd": "렌 디 안.",
+   "ko": "타요, 오빠.",
+   "syllables": 3,
+   "level": "L0"
+  },
+  {
+   "id": "s252",
+   "group": "부탁",
+   "vi": "Hai cái nha.",
+   "rd": "하이 까이 냐.",
+   "ko": "두 개요.",
+   "syllables": 3,
    "level": "L0"
   }
  ]

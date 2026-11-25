@@ -1,5 +1,5 @@
 {
- "_meta": "L0 에 넣지 않은 문장 138개(L2 이상 낱말이 든 것) — 뒤 급 후보.",
+ "_meta": "자주 쓰는 짧은 문장 둘째 묶음 100개 — L2 이상 낱말이 든 것(남부, Claude 작성 2026-11-25). 뒤 급 후보. 사용자 리뷰·Gemini 검토 전.",
  "sentences": [
   {
    "id": "s01",
@@ -398,15 +398,6 @@
    "level": "L4"
   },
   {
-   "id": "s95",
-   "group": "느낌",
-   "vi": "No rồi.",
-   "rd": "노 로이.",
-   "ko": "배불러요.",
-   "syllables": 2,
-   "level": "L4"
-  },
-  {
    "id": "s96",
    "group": "느낌",
    "vi": "Buồn ngủ quá.",
@@ -414,24 +405,6 @@
    "ko": "졸려요.",
    "syllables": 3,
    "level": "L3"
-  },
-  {
-   "id": "s97",
-   "group": "느낌",
-   "vi": "Tiếc quá.",
-   "rd": "띠엑 꽈.",
-   "ko": "아쉽다.",
-   "syllables": 2,
-   "level": "L4"
-  },
-  {
-   "id": "s98",
-   "group": "인사",
-   "vi": "Chào em.",
-   "rd": "짜오 엠.",
-   "ko": "안녕.",
-   "syllables": 2,
-   "level": "L2"
   },
   {
    "id": "s99",
@@ -452,15 +425,6 @@
    "level": "L4"
   },
   {
-   "id": "s101",
-   "group": "인사",
-   "vi": "Dạo này khỏe không?",
-   "rd": "야오 나이 코에 콩?",
-   "ko": "요즘 잘 지내요?",
-   "syllables": 4,
-   "level": "L4"
-  },
-  {
    "id": "s102",
    "group": "인사",
    "vi": "Hôm nay sao rồi?",
@@ -477,24 +441,6 @@
    "ko": "만나서 반가워요.",
    "syllables": 5,
    "level": "L3"
-  },
-  {
-   "id": "s106",
-   "group": "인사",
-   "vi": "Mai gặp lại nha.",
-   "rd": "마이 갑 라이 냐.",
-   "ko": "내일 또 봐요.",
-   "syllables": 4,
-   "level": "L2"
-  },
-  {
-   "id": "s107",
-   "group": "인사",
-   "vi": "Về cẩn thận nha.",
-   "rd": "베 껀 턴 냐.",
-   "ko": "조심히 가요.",
-   "syllables": 4,
-   "level": "L4"
   },
   {
    "id": "s108",
@@ -542,24 +488,6 @@
    "level": "L3"
   },
   {
-   "id": "s117",
-   "group": "대답",
-   "vi": "Em chưa hiểu lắm.",
-   "rd": "엠 쯔어 히에우 람.",
-   "ko": "아직 잘 모르겠어요.",
-   "syllables": 4,
-   "level": "L2"
-  },
-  {
-   "id": "s118",
-   "group": "대답",
-   "vi": "Vậy cũng được ha.",
-   "rd": "버이 꿍 득 하.",
-   "ko": "그것도 괜찮네요.",
-   "syllables": 4,
-   "level": "L3"
-  },
-  {
    "id": "s120",
    "group": "대답",
    "vi": "Em nói thiệt mà.",
@@ -574,15 +502,6 @@
    "vi": "Chắc không được đâu.",
    "rd": "짝 콩 득 더우.",
    "ko": "아마 안 될 거예요.",
-   "syllables": 4,
-   "level": "L2"
-  },
-  {
-   "id": "s122",
-   "group": "대답",
-   "vi": "Em không chắc nữa.",
-   "rd": "엠 콩 짝 느어.",
-   "ko": "확실하지 않아요.",
    "syllables": 4,
    "level": "L2"
   },
@@ -612,15 +531,6 @@
    "ko": "무슨 일 하세요?",
    "syllables": 4,
    "level": "L4"
-  },
-  {
-   "id": "s133",
-   "group": "묻기",
-   "vi": "Cái này bao nhiêu tiền?",
-   "rd": "까이 나이 바오 니에우 띠엔?",
-   "ko": "이거 얼마예요?",
-   "syllables": 5,
-   "level": "L3"
   },
   {
    "id": "s137",
@@ -722,33 +632,6 @@
    "level": "L4"
   },
   {
-   "id": "s156",
-   "group": "부탁",
-   "vi": "Nói lại lần nữa đi.",
-   "rd": "노이 라이 런 느어 디.",
-   "ko": "한 번 더 말해 줘요.",
-   "syllables": 5,
-   "level": "L2"
-  },
-  {
-   "id": "s157",
-   "group": "부탁",
-   "vi": "Chờ em chút xíu nha.",
-   "rd": "쩌 엠 쭛 씨우 냐.",
-   "ko": "잠깐만 기다려요.",
-   "syllables": 5,
-   "level": "L4"
-  },
-  {
-   "id": "s158",
-   "group": "부탁",
-   "vi": "Giúp em chút được không?",
-   "rd": "윱 엠 쭛 득 콩?",
-   "ko": "좀 도와줄래요?",
-   "syllables": 5,
-   "level": "L3"
-  },
-  {
    "id": "s161",
    "group": "부탁",
    "vi": "Mình đi chung nha.",
@@ -758,29 +641,11 @@
    "level": "L4"
   },
   {
-   "id": "s164",
-   "group": "부탁",
-   "vi": "Đừng lo gì hết.",
-   "rd": "등 로 이 헷.",
-   "ko": "아무 걱정 마요.",
-   "syllables": 4,
-   "level": "L2"
-  },
-  {
    "id": "s165",
    "group": "부탁",
    "vi": "Để em trả cho.",
    "rd": "데 엠 짜 쪼.",
    "ko": "제가 낼게요.",
-   "syllables": 4,
-   "level": "L3"
-  },
-  {
-   "id": "s166",
-   "group": "부탁",
-   "vi": "Anh ngồi xuống đi.",
-   "rd": "안 응오이 쑤옹 디.",
-   "ko": "앉으세요.",
    "syllables": 4,
    "level": "L3"
   },
@@ -875,24 +740,6 @@
    "level": "L4"
   },
   {
-   "id": "s181",
-   "group": "가고 오기",
-   "vi": "Mai em đi làm.",
-   "rd": "마이 엠 디 람.",
-   "ko": "내일 출근해요.",
-   "syllables": 4,
-   "level": "L2"
-  },
-  {
-   "id": "s183",
-   "group": "가고 오기",
-   "vi": "Em đang ăn cơm.",
-   "rd": "엠 당 안 껌.",
-   "ko": "밥 먹는 중이에요.",
-   "syllables": 4,
-   "level": "L4"
-  },
-  {
    "id": "s185",
    "group": "가고 오기",
    "vi": "Em ngủ dậy rồi.",
@@ -947,42 +794,6 @@
    "level": "L2"
   },
   {
-   "id": "s191",
-   "group": "느낌",
-   "vi": "Ngon quá trời luôn!",
-   "rd": "응온 꽈 쩌이 루온!",
-   "ko": "엄청 맛있어요!",
-   "syllables": 4,
-   "level": "L3"
-  },
-  {
-   "id": "s192",
-   "group": "느낌",
-   "vi": "Em mệt quá à.",
-   "rd": "엠 멧 꽈 아.",
-   "ko": "너무 피곤해요.",
-   "syllables": 4,
-   "level": "L3"
-  },
-  {
-   "id": "s193",
-   "group": "느낌",
-   "vi": "Em khát nước quá.",
-   "rd": "엠 캇 느억 꽈.",
-   "ko": "목말라요.",
-   "syllables": 4,
-   "level": "L4"
-  },
-  {
-   "id": "s194",
-   "group": "느낌",
-   "vi": "Hôm nay nóng ghê.",
-   "rd": "홈 나이 농 게.",
-   "ko": "오늘 진짜 덥네요.",
-   "syllables": 4,
-   "level": "L4"
-  },
-  {
    "id": "s195",
    "group": "느낌",
    "vi": "Mắc cười quá à.",
@@ -998,69 +809,6 @@
    "rd": "엠 녀 냐 꽈.",
    "ko": "집이 그리워요.",
    "syllables": 4,
-   "level": "L2"
-  },
-  {
-   "id": "s197",
-   "group": "느낌",
-   "vi": "Không ngờ luôn á.",
-   "rd": "콩 응어 루온 아.",
-   "ko": "전혀 예상 못 했어요.",
-   "syllables": 4,
-   "level": "L4"
-  },
-  {
-   "id": "s199",
-   "group": "고마움·미안함",
-   "vi": "Em xin lỗi nha.",
-   "rd": "엠 씬 로이 냐.",
-   "ko": "미안해요.",
-   "syllables": 4,
-   "level": "L2"
-  },
-  {
-   "id": "s200",
-   "group": "고마움·미안함",
-   "vi": "May mà có anh.",
-   "rd": "마이 마 꼬 안.",
-   "ko": "오빠가 있어서 다행이에요.",
-   "syllables": 4,
-   "level": "L4"
-  },
-  {
-   "id": "s201",
-   "group": "인사",
-   "vi": "Ba mẹ em ở Hàn Quốc.",
-   "rd": "바 메 엠 어 한 꾸옥.",
-   "ko": "부모님은 한국에 계세요.",
-   "syllables": 6,
-   "level": "L4"
-  },
-  {
-   "id": "s202",
-   "group": "인사",
-   "vi": "Cả nhà em đều khỏe hết.",
-   "rd": "까 냐 엠 데우 코에 헷.",
-   "ko": "우리 가족은 다 건강해요.",
-   "syllables": 6,
-   "level": "L4"
-  },
-  {
-   "id": "s203",
-   "group": "인사",
-   "vi": "Ông bà em còn khỏe lắm.",
-   "rd": "옹 바 엠 꼰 코에 람.",
-   "ko": "할아버지 할머니는 아직 정정하세요.",
-   "syllables": 6,
-   "level": "L4"
-  },
-  {
-   "id": "s204",
-   "group": "인사",
-   "vi": "Em mới qua đây hai ngày.",
-   "rd": "엠 머이 꽈 더이 하이 응아이.",
-   "ko": "여기 온 지 이틀 됐어요.",
-   "syllables": 6,
    "level": "L2"
   },
   {
@@ -1080,15 +828,6 @@
    "ko": "오늘은 못 가요.",
    "syllables": 6,
    "level": "L2"
-  },
-  {
-   "id": "s208",
-   "group": "대답",
-   "vi": "Tại vì em bận quá à.",
-   "rd": "따이 비 엠 번 꽈 아.",
-   "ko": "너무 바빠서요.",
-   "syllables": 6,
-   "level": "L4"
   },
   {
    "id": "s212",
@@ -1118,24 +857,6 @@
    "level": "L3"
   },
   {
-   "id": "s216",
-   "group": "묻기",
-   "vi": "Những cái này bao nhiêu tiền?",
-   "rd": "능 까이 나이 바오 니에우 띠엔?",
-   "ko": "이것들 얼마예요?",
-   "syllables": 6,
-   "level": "L3"
-  },
-  {
-   "id": "s217",
-   "group": "묻기",
-   "vi": "Mấy giờ anh tới đón em?",
-   "rd": "머이 여 안 떠이 돈 엠?",
-   "ko": "몇 시에 데리러 와요?",
-   "syllables": 6,
-   "level": "L4"
-  },
-  {
    "id": "s218",
    "group": "부탁",
    "vi": "Cho em hai ly cà phê.",
@@ -1143,15 +864,6 @@
    "ko": "커피 두 잔 주세요.",
    "syllables": 6,
    "level": "L4"
-  },
-  {
-   "id": "s219",
-   "group": "부탁",
-   "vi": "Chị ơi, cho em hỏi chút.",
-   "rd": "찌 어이, 쪼 엠 호이 쭛.",
-   "ko": "저기요, 좀 여쭤볼게요.",
-   "syllables": 6,
-   "level": "L2"
   },
   {
    "id": "s220",
@@ -1163,47 +875,11 @@
    "level": "L2"
   },
   {
-   "id": "s221",
-   "group": "부탁",
-   "vi": "Cô ơi, tính tiền giùm con.",
-   "rd": "꼬 어이, 띤 띠엔 윰 꼰.",
-   "ko": "아주머니, 계산해 주세요.",
-   "syllables": 6,
-   "level": "L4"
-  },
-  {
-   "id": "s223",
-   "group": "부탁",
-   "vi": "Em và anh đi chung nha.",
-   "rd": "엠 바 안 디 쭝 냐.",
-   "ko": "저랑 오빠 같이 가요.",
-   "syllables": 6,
-   "level": "L4"
-  },
-  {
-   "id": "s224",
-   "group": "부탁",
-   "vi": "Chúng ta cùng đi thôi nào.",
-   "rd": "쭝 따 꿍 디 토이 나오.",
-   "ko": "우리 같이 갑시다.",
-   "syllables": 6,
-   "level": "L2"
-  },
-  {
    "id": "s225",
    "group": "가고 오기",
    "vi": "Em muốn đi tới chỗ này.",
    "rd": "엠 무온 디 떠이 쪼 나이.",
    "ko": "여기로 가고 싶어요.",
-   "syllables": 6,
-   "level": "L3"
-  },
-  {
-   "id": "s226",
-   "group": "가고 오기",
-   "vi": "Mai em sẽ gọi lại nha.",
-   "rd": "마이 엠 쌔 고이 라이 냐.",
-   "ko": "내일 다시 전화할게요.",
    "syllables": 6,
    "level": "L3"
   },
@@ -1222,24 +898,6 @@
    "vi": "Em bị đau bụng rồi nè.",
    "rd": "엠 비 다우 붕 로이 네.",
    "ko": "배가 아파요.",
-   "syllables": 6,
-   "level": "L4"
-  },
-  {
-   "id": "s229",
-   "group": "느낌",
-   "vi": "Em thấy cái này đẹp hơn.",
-   "rd": "엠 터이 까이 나이 뎁 헌.",
-   "ko": "이게 더 예쁜 것 같아요.",
-   "syllables": 6,
-   "level": "L2"
-  },
-  {
-   "id": "s230",
-   "group": "느낌",
-   "vi": "Ngon nhưng mà hơi cay nha.",
-   "rd": "응온 니응 마 허이 까이 냐.",
-   "ko": "맛있는데 조금 매워요.",
    "syllables": 6,
    "level": "L4"
   }
