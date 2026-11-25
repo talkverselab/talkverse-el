@@ -18,6 +18,7 @@ import 'dialogue_home_screen.dart';
 import 'flashcard_screen.dart';
 import 'function_word_screen.dart';
 import 'keyboard_practice_screen.dart';
+import 'north_diff_screen.dart';
 import 'particle_screen.dart';
 import 'scene_flashcard_screen.dart';
 import 'sense_course_screen.dart';
@@ -293,6 +294,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
           _row(context, '🧩', AppTheme.green2, '기능어', 'được·cho·mà… 작은 단어들', (_) => const FunctionWordScreen()),
           _sec('발음'),
           _row(context, '🔤', AppTheme.blue, '알파벳·발음', '문자와 성조부터', (_) => const AlphabetScreen()),
+          _row(context, '🧭', AppTheme.orange, '북부 발음과의 차이', '자주 쓰는 문장에서 남부·북부가 다르게 들리는 곳', (_) => const NorthDiffScreen(), key: const ValueKey('home-ns-diff')),
         ],
       );
 
