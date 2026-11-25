@@ -6,6 +6,7 @@ import '../core/app_prefs.dart';
 import '../core/speech_service.dart';
 import '../core/theme.dart';
 import '../services/art_service.dart';
+import '../widgets/abstract_glyph.dart';
 import '../services/content_sync.dart';
 import '../core/embed_env.dart';
 
@@ -298,6 +299,7 @@ class _CardGridState extends State<_CardGrid> {
 
   Future<void> _resolve() async {
     final gen = ++_gen;
+    await AbstractGlyphs.instance.ensureLoaded();
     final urls = await Future.wait(widget.words.map((w) => ArtService.instance.urlFor(w.word)));
     if (mounted && gen == _gen) setState(() => _urls = urls);
   }
@@ -306,8 +308,10 @@ class _CardGridState extends State<_CardGrid> {
   Widget build(BuildContext context) {
     final urls = _urls, words = widget.words;
     if (urls == null || urls.length != words.length) return const SizedBox(height: 74);
-    final pic = [for (var i = 0; i < words.length; i++) if (urls[i] != null) i];
-    final plain = [for (var i = 0; i < words.length; i++) if (urls[i] == null) i];
+    // 그림이 없어도 선·화살표 도식이 있는 추상어는 그림 카드로
+    bool big(int i) => urls[i] != null || AbstractGlyphs.instance.has(words[i].word);
+    final pic = [for (var i = 0; i < words.length; i++) if (big(i)) i];
+    final plain = [for (var i = 0; i < words.length; i++) if (!big(i)) i];
     return Column(mainAxisSize: MainAxisSize.min, children: [
       if (pic.isNotEmpty)
         GridView.builder(
@@ -357,10 +361,11 @@ class _Tile extends StatelessWidget {
           child: Text(w.word, style: TextStyle(fontSize: size, fontWeight: FontWeight.w800, color: AppTheme.ink)),
         );
     final gloss = Text(w.ko,
-        maxLines: url == null ? 1 : 2,
+        maxLines: url == null && !AbstractGlyphs.instance.has(w.word) ? 1 : 2,
         overflow: TextOverflow.ellipsis,
         style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: AppTheme.ink2, height: 1.3));
     final u = url;
+    final glyph = u == null ? AbstractGlyphs.instance.of(w.word) : null;
     return Container(
       clipBehavior: Clip.antiAlias,
       decoration: BoxDecoration(
@@ -373,7 +378,7 @@ class _Tile extends StatelessWidget {
         color: Colors.transparent,
         child: InkWell(
           onTap: () => SpeechService.instance.speak(w.word),
-          child: u == null
+          child: u == null && glyph == null
               ? Padding(
                   padding: const EdgeInsets.fromLTRB(10, 8, 10, 8),
                   child: Row(children: [
@@ -391,11 +396,14 @@ class _Tile extends StatelessWidget {
               : Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
                   Expanded(
                     child: Stack(fit: StackFit.expand, children: [
-                      Image(
-                        image: artProvider(u),
-                        fit: BoxFit.cover,
-                        errorBuilder: (_, _, _) => Container(color: AppTheme.card, alignment: Alignment.center, child: word(30)),
-                      ),
+                      if (u == null)
+                        AbstractGlyph(shapes: glyph!)
+                      else
+                        Image(
+                          image: artProvider(u),
+                          fit: BoxFit.cover,
+                          errorBuilder: (_, _, _) => Container(color: AppTheme.card, alignment: Alignment.center, child: word(30)),
+                        ),
                     ]),
                   ),
                   Padding(
