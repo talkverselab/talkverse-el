@@ -37,12 +37,13 @@ def run(c):
     # 로그인 판정(uk 11-23): 계정 단추가 있고 「로그인」 단추가 0개일 때만. 로그아웃이면 재시도 없이 멈춘다(gemini_batch 가 LOGOUT 에서 전부 멈춤)
     if c.ev("[...document.querySelectorAll('a,button')].filter(e=>/^(로그인|Sign in)$/.test((e.innerText||'').trim())).length") or not c.ev("[...document.querySelectorAll('a,button')].some(e=>/Google 계정|Google Account|계정:|Account:/.test(e.getAttribute('aria-label')||'')||/SignOutOptions|myaccount/.test(e.getAttribute('href')||''))"):
         return 'LOGOUT'
-    if 'Lite' in model or ('모드 선택' in model and not any(k in model for k in ('심층 분석', 'Neon'))):  # 검수는 Pro / 새 화면은 「심층 분석」 — 이 탭에서 고른다(한도면 안 골라져 BADMODEL)
+    AUTO = os.environ.get('GEMINI_AUTO') == '1'   # 사용자 2026-11-25 「심층 분석 안해도 충분히 분석해줘」 — 구독이 없어 「심층 분석」이 안 골라질 때 자동 모드 그대로 보낸다(고르려 들면 결제 안내 창이 뜬다)
+    if not AUTO and ('Lite' in model or ('모드 선택' in model and not any(k in model for k in ('심층 분석', 'Neon')))):  # 검수는 Pro / 새 화면은 「심층 분석」 — 이 탭에서 고른다(한도면 안 골라져 BADMODEL)
         c.ev("[...document.querySelectorAll('button')].find(b=>(b.getAttribute('aria-label')||'').includes('모드 선택')||(/Flash|Pro|Argon/.test(b.innerText.trim())&&b.innerText.length<20))?.click()"); time.sleep(2)
         c.ev("[...document.querySelectorAll('[role=menuitem],[role=option],[role=menuitemradio],.mat-mdc-menu-item')].find(e=>(/심층 분석/.test(e.innerText)||(/Pro/.test(e.innerText)&&!/Flash/.test(e.innerText)))&&!/한도/.test(e.innerText))?.click()"); time.sleep(2)
         model = (c.ev(MODEL) or '').strip()
-    if 'Lite' in model or ('모드 선택' in model and not any(k in model for k in ('심층 분석', 'Neon'))): return 'BADMODEL ' + model
-    if 'Lite' in model: return 'BADMODEL ' + model
+    if not AUTO and ('Lite' in model or ('모드 선택' in model and not any(k in model for k in ('심층 분석', 'Neon')))): return 'BADMODEL ' + model
+    if not AUTO and 'Lite' in model: return 'BADMODEL ' + model
     c.ev(BOX + ".focus()")
     c.call('Input.insertText', text=open(src, encoding='utf-8').read().strip()); time.sleep(1)
     for _ in range(5):
@@ -68,7 +69,7 @@ def run(c):
         last = cur
     if not last:
         return 'TIMEOUT %s q %s r %s' % (c.ev('location.pathname'), c.ev("document.querySelectorAll('user-query').length"), c.ev("document.querySelectorAll('model-response').length"))
-    if sum(m in last for m in '①②③④⑤') < 5 and not ('[m]' in last and '[f]' in last):  # 검수 항목(또는 북부 재작성 [m]·[f])이 없는 답은 저장하지 않는다
+    if os.environ.get('GEMINI_RAW') != '1' and sum(m in last for m in '①②③④⑤') < 5 and not ('[m]' in last and '[f]' in last):   # GEMINI_RAW=1: 꼴을 따지지 않고 그대로 저장(문장 다시 쓰기)  # 검수 항목(또는 북부 재작성 [m]·[f])이 없는 답은 저장하지 않는다
         return 'REFUSED ' + last.strip()[:60].replace('\n', ' ')
     open(dst, 'w', encoding='utf-8').write(f'<!-- Gemini 모델: {model} -->\n' + last.strip() + '\n')
     return 'OK ' + dst

@@ -94,8 +94,10 @@ void main() {
     expect(south, d.combos.fold<int>(0, (a, c) => a + c.rounds.length)); // 남부는 묶음마다 문장이 있다
     expect(north, greaterThan(20)); // 북부는 회화가 적어 없는 묶음이 있다
     // 자주 쓰는 짧은 문장 100개 — 길이별 묶음, 겹치지 않고, 성조는 글자의 성조 부호 그대로
+    expect(d.phrasesByAddr.keys.toSet(), {'em', 'anh', 'chi', 'toi'});
+    expect(d.phrasesByAddr['anh']!.expand((p) => p.words).length, 98);
     final ph = <String>{};
-    for (final p in d.phrases) {
+    for (final p in d.phrasesByAddr['em']!) {
       for (final r in p.rounds) {
         expect(r.words.length, inInclusiveRange(2, 5), reason: p.title);
         expect(r.sentence, isNull);
@@ -108,7 +110,7 @@ void main() {
       }
     }
     expect(ph.length, 100);
-    expect(d.phrases.map((p) => p.title).toList(), ['2음절 문장', '3음절 문장', '4음절 문장', '5–6음절 문장']);
+    expect(d.phrasesByAddr['em']!.map((p) => p.title).toList(), ['2음절 문장', '3음절 문장', '4음절 문장', '5–6음절 문장']);
     // 12세 이용가 — 술자리 낱말은 넣지 않는다
     for (final z in ['cụng ly', 'cạn ly', 'chạm cốc', 'nhậu ốc']) {
       expect(seen.contains(z), isFalse, reason: z);

@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import 'package:flutter/material.dart';
 
+import '../core/app_prefs.dart';
 import '../core/embed_env.dart';
 import '../core/platform.dart';
 import '../core/speech_service.dart';
@@ -18,8 +19,9 @@ class NsDiff {
   static const asset = 'assets/data/sentences/vi_ns_diff.json';
   static const whyLabel = {'dgi': 'd·gi', 'r': 'r', 'nga': 'ngã'};
 
-  static (int total, Map<String, int> count, List<NsDiff> items) parse(String raw) {
-    final j = json.decode(raw) as Map<String, dynamic>;
+  static (int total, Map<String, int> count, List<NsDiff> items) parse(String raw, [String addr = 'em']) {
+    final all = (json.decode(raw) as Map<String, dynamic>)['addr'] as Map<String, dynamic>;
+    final j = (all[addr] ?? all['em']) as Map<String, dynamic>;
     return (
       j['total'] as int,
       {for (final e in (j['count'] as Map<String, dynamic>).entries) e.key: e.value as int},
@@ -33,8 +35,11 @@ class NsDiff {
     );
   }
 
-  static Future<(int, Map<String, int>, List<NsDiff>)>? _f;
-  static Future<(int, Map<String, int>, List<NsDiff>)> load() => _f ??= loadAssetString(asset).then(parse);
+  static final Map<String, Future<(int, Map<String, int>, List<NsDiff>)>> _f = {};
+  static Future<(int, Map<String, int>, List<NsDiff>)> load() {
+    final k = AppPrefs.addr;
+    return _f[k] ??= loadAssetString(asset).then((r) => parse(r, k));
+  }
 }
 
 class NorthDiffScreen extends StatefulWidget {

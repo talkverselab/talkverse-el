@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """「북부 발음과의 차이」 자료 → assets/data/sentences/vi_ns_diff.json (사용자 지시 2026-11-25).
   python3 tools/build_ns_diff_vi.py
-자주 쓰는 짧은 문장 200개(assets/data/sentences/vi_l0_sentences.json, 남부 독음)에서 남부·북부 발음이 갈리는 음절만 뽑는다.
+자주 쓰는 짧은 문장(자기 호칭별 assets/data/sentences/addr/vi_l0_<키>.json, 남부 독음)에서 남부·북부 발음이 갈리는 음절만 뽑는다.
 앱의 한글 독음에 드러나는 차이만 센다:
   d·gi  남부 [y](ㅇ + 이중모음) / 북부 [z](ㅈ)
   r     남부 [r](ㄹ) / 북부 [z](ㅈ)
@@ -39,8 +39,8 @@ def kind(syl):
     return out
 
 
-def main():
-    src = json.load(open(f'{ROOT}/assets/data/sentences/vi_l0_sentences.json', encoding='utf-8'))
+def build(path):
+    src = json.load(open(path, encoding='utf-8'))
     items, count = [], {'dgi': 0, 'r': 0, 'nga': 0}
     for st in src['sets']:
         for x in st['sentences']:
@@ -61,14 +61,17 @@ def main():
                 north.append(n + tail)
             if diffs:
                 items.append({'id': x['id'], 'set': st['id'], 'vi': x['vi'], 'ko': x['ko'], 'south': x['rd'], 'north': ' '.join(north), 'diffs': diffs})
-    out = {'_meta': '북부 발음과의 차이 — tools/build_ns_diff_vi.py 가 만든다(손으로 고치지 말 것)', 'total': sum(len(s['sentences']) for s in src['sets']), 'count': count, 'items': items}
+    return {'total': sum(len(s['sentences']) for s in src['sets']), 'count': count, 'items': items}
+
+
+def main():
+    import glob
+    out = {'_meta': '북부 발음과의 차이 — tools/build_ns_diff_vi.py 가 만든다(손으로 고치지 말 것). 자기 호칭별(addr).', 'addr': {}}
+    for f in sorted(glob.glob(f'{ROOT}/assets/data/sentences/addr/vi_l0_*.json')):
+        key = os.path.basename(f)[len('vi_l0_'):-len('.json')]
+        out['addr'][key] = build(f)
+        print(key, '문장', out['addr'][key]['total'], '발음이 갈리는 문장', len(out['addr'][key]['items']), out['addr'][key]['count'])
     json.dump(out, open(f'{ROOT}/assets/data/sentences/vi_ns_diff.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    print('문장', out['total'], '발음이 갈리는 문장', len(items), count)
-    seen = {}
-    for it in items:
-        for d in it['diffs']:
-            seen.setdefault(d['syl'].lower(), (d['south'], d['north'], '+'.join(d['why'])))
-    print(len(seen), '음절:', '  '.join(f'{k} {v[0]}→{v[1]}({v[2]})' for k, v in sorted(seen.items())))
 
 
 if __name__ == '__main__':

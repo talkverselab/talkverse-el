@@ -8,6 +8,7 @@ import '../widgets/account_section.dart';
 import '../widgets/dialect_toggle.dart';
 import '../widgets/home_map.dart';
 import '../widgets/learner_setup_dialog.dart';
+import '../widgets/self_addr.dart';
 import '../widgets/curriculum_card.dart';
 import '../widgets/dream_sky.dart';
 import 'about_screen.dart';
@@ -387,6 +388,10 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
           _sec('설정'),
           if (Embed.onSwitchLanguage != null)
             _listRow('🌐', AppTheme.green, '다른 언어 배우기', 'Talkverse 언어 목록으로', onTap: Embed.onSwitchLanguage!),
+          ValueListenableBuilder<String>(
+            valueListenable: AppPrefs.selfAddr,
+            builder: (context, _, _) => _listRow('🙋', AppTheme.green2, '내 호칭', '${selfAddrLabel()} — 탭해서 변경', onTap: () => showSelfAddrDialog(context)),
+          ),
           _listRow('🌏', AppTheme.blue, '방언 전환', '지금: ${AppPrefs.label} — 탭해서 변경', onTap: _reselectDialect),
           ValueListenableBuilder<bool>(
             valueListenable: AppPrefs.showRead,

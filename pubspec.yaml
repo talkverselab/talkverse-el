@@ -92,6 +92,7 @@ flutter:
     - assets/data/particles/
     - assets/data/functionwords/
     - assets/data/sentences/
+    - assets/data/sentences/addr/
     - assets/data/words/
     - assets/data/freq/
     - assets/data/script_rev.json

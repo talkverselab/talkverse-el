@@ -134,22 +134,23 @@ def pick(cell, group, cands, used):
 
 
 def phrases():
-    """자주 쓰는 짧은 문장 100개(사용자 2026-11-25 「짧은 문장 100개는 성조연습에도 넣어」) — 길이별 묶음, 묶음마다 문장 4개.
-    원본 = data/review/l0/L0_100.json(L0·L1 절벽 낱말만으로 된 문장). 본보기 음성이 없어 낱말처럼 음절별 목표 곡선과 견준다."""
-    src = f'{ROOT}/data/review/l0/L0_100.json'
-    if not os.path.exists(src):
-        return []
-    by = collections.defaultdict(list)
-    for x in json.load(open(src, encoding='utf-8'))['sentences']:
-        syl = [core(w) for w in x['vi'].split()]
-        n = 2 if len(syl) < 2 else 5 if len(syl) > 5 else len(syl)   # 1음절은 2음절 묶음에, 6음절은 5음절 묶음에
-        by[n].append({'vi': x['vi'], 'rd': x['rd'], 'ko': x['ko'], 't': [tone(w) for w in syl]})
-    out = []
-    for n in sorted(by):
-        g = by[n]; rounds = [g[j:j + 4] for j in range(0, len(g), 4)]
-        if len(rounds) > 1 and len(rounds[-1]) < 2:   # 하나만 남으면 앞 묶음에 붙인다
-            last = rounds.pop(); rounds[-1] = rounds[-1] + last
-        out.append({'title': f'{n}음절 문장' if n < 5 else '5–6음절 문장', 'rounds': [{'words': r} for r in rounds]})
+    """자주 쓰는 짧은 문장 첫 100개(사용자 2026-11-25 「짧은 문장 100개는 성조연습에도 넣어」) — 자기 호칭별로(addr/vi_l0_<키>.json), 길이별 묶음, 묶음마다 문장 4개.
+    본보기 음성이 없어 낱말처럼 음절별 목표 곡선과 견준다. 호칭별 자료는 tools/build_l0_addr_vi.py 가 먼저 만든다."""
+    out = {}
+    for f in sorted(glob.glob(f'{ROOT}/assets/data/sentences/addr/vi_l0_*.json')):
+        key = os.path.basename(f)[len('vi_l0_'):-len('.json')]
+        by = collections.defaultdict(list)
+        for x in json.load(open(f, encoding='utf-8'))['sets'][0]['sentences']:
+            syl = [core(w) for w in x['vi'].split()]
+            n = 2 if len(syl) < 2 else 5 if len(syl) > 5 else len(syl)   # 1음절은 2음절 묶음에, 6음절은 5음절 묶음에
+            by[n].append({'vi': x['vi'], 'rd': x['rd'], 'ko': x['ko'], 't': [tone(w) for w in syl]})
+        sets = []
+        for n in sorted(by):
+            g = by[n]; rounds = [g[j:j + 4] for j in range(0, len(g), 4)]
+            if len(rounds) > 1 and len(rounds[-1]) < 2:   # 하나만 남으면 앞 묶음에 붙인다
+                last = rounds.pop(); rounds[-1] = rounds[-1] + last
+            sets.append({'title': f'{n}음절 문장' if n < 5 else '5–6음절 문장', 'rounds': [{'words': r} for r in rounds]})
+        out[key] = sets
     return out
 
 

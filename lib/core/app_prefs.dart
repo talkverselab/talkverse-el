@@ -54,6 +54,7 @@ class AppPrefs {
     learnerName.value = p.getString(_nameKey) ?? '';
     learnerGender.value = p.getString(_genderKey) ?? 'male';
     doneEpisodes.value = {...?p.getStringList(_doneKey)};
+    selfAddr.value = p.getString(_addrKey) ?? '';
   }
 
   static Future<void> setDialect(Dialect d) async {
@@ -84,6 +85,18 @@ class AppPrefs {
     doneEpisodes.value = {...doneEpisodes.value, k};
     final p = await SharedPreferences.getInstance();
     await p.setStringList(_doneKey, doneEpisodes.value.toList());
+  }
+
+  // 자기 호칭(2026-11-25 사용자 지시 「호칭이 중요하므로 자기 호칭을 미리 정하게 해서 다른 DB로」 「em anh chi 그리고 하나 더, 4개만」).
+  // '' = 아직 안 정함(그동안은 em 판). 자주 쓰는 문장 DB 가 호칭별로 따로 있다(assets/data/sentences/addr/vi_l0_<키>.json).
+  static const selfAddrs = ['em', 'anh', 'chi', 'toi'];
+  static const _addrKey = 'self_addr';
+  static final ValueNotifier<String> selfAddr = ValueNotifier<String>('');
+  static String get addr => selfAddrs.contains(selfAddr.value) ? selfAddr.value : 'em';
+  static Future<void> setSelfAddr(String k) async {
+    if (!selfAddrs.contains(k)) return;
+    selfAddr.value = k;
+    await (await SharedPreferences.getInstance()).setString(_addrKey, k);
   }
 
   // 학습자 이름·성별(2026-11-04, 일본어앱 전달 사용자 지시) — 회화 `{name}` 자리에 들어가고, 성별이 여자면 여자판 장면 컷(`<편id>_f`)을 먼저 쓴다.

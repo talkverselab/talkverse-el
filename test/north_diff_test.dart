@@ -12,7 +12,7 @@ void main() {
 
   test('자료: 문장 200개에서 뽑음, 문장·남부 독음이 원본과 같고, d·gi·r 은 북부 독음이 ㅈ 으로 시작', () {
     final src = <String, Map<String, dynamic>>{
-      for (final s in (jsonDecode(File('assets/data/sentences/vi_l0_sentences.json').readAsStringSync())['sets'] as List))
+      for (final s in (jsonDecode(File('assets/data/sentences/addr/vi_l0_em.json').readAsStringSync())['sets'] as List))
         for (final x in (s['sentences'] as List).cast<Map<String, dynamic>>()) x['id'] as String: x,
     };
     expect(total, 200);

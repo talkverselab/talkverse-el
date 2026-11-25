@@ -96,18 +96,24 @@ class DrillPhraseSet {
 }
 
 class ToneDrillData {
-  ToneDrillData(this.combos, [this.phrases = const []]);
+  ToneDrillData(this.combos, [this.phrasesByAddr = const {}]);
   final List<DrillCombo> combos;
-  final List<DrillPhraseSet> phrases;
+
+  /// 자주 쓰는 짧은 문장 — 자기 호칭 판(em·anh·chi·toi)마다 따로.
+  final Map<String, List<DrillPhraseSet>> phrasesByAddr;
+  List<DrillPhraseSet> get phrases => phrasesByAddr[AppPrefs.addr] ?? phrasesByAddr['em'] ?? const [];
 
   static ToneDrillData parse(String raw) {
     final j = jsonDecode(raw) as Map<String, dynamic>;
-    final phrases = [
-      for (final p in (j['phrases'] as List? ?? const []))
-        DrillPhraseSet(p['title'] as String, [
-          for (final r in p['rounds'] as List) DrillRound([for (final w in r['words'] as List) DrillWord.fromJson(w as Map<String, dynamic>)], null, null),
-        ]),
-    ];
+    final phrases = {
+      for (final e in (j['phrases'] as Map<String, dynamic>? ?? const {}).entries)
+        e.key: [
+          for (final p in e.value as List)
+            DrillPhraseSet(p['title'] as String, [
+              for (final r in p['rounds'] as List) DrillRound([for (final w in r['words'] as List) DrillWord.fromJson(w as Map<String, dynamic>)], null, null),
+            ]),
+        ],
+    };
     return ToneDrillData([
       for (final c in j['combos'] as List)
         DrillCombo(c['cell'] as String, [

@@ -1,9 +1,11 @@
+import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:vietnamese_universe/core/app_prefs.dart';
 import 'package:vietnamese_universe/core/vi_text.dart';
 import 'package:vietnamese_universe/screens/keyboard_practice_screen.dart';
 
@@ -35,7 +37,7 @@ void main() {
   });
 
   test('자료 — 단어는 절벽 1–115위(거친 말 뺌) 20개씩, 문장은 100 + 100, 치는 순서가 모두 나온다', () {
-    final sets = KeyboardData.parse(File(KeyboardData.wordAsset).readAsStringSync(), File(KeyboardData.sentenceAsset).readAsStringSync());
+    final sets = KeyboardData.parse(File(KeyboardData.wordAsset).readAsStringSync(), File(KeyboardData.sentenceAsset('em')).readAsStringSync());
     final words = sets.where((s) => s.id.startsWith('w')).toList();
     final sents = sets.where((s) => !s.id.startsWith('w')).toList();
     expect(words.expand((s) => s.items).length, inInclusiveRange(105, 115));
@@ -49,6 +51,34 @@ void main() {
     }
   });
 
+  test('자기 호칭 판 — 4개(em·anh·chi·toi), 같은 id 에 호칭만 바뀌고 손위 판은 반말, 영어(tiếng Anh)는 그대로', () {
+    Map<String, Map<String, dynamic>> rd(String k) => {
+          for (final s in (jsonDecode(File(KeyboardData.sentenceAsset(k)).readAsStringSync())['sets'] as List))
+            for (final x in (s['sentences'] as List).cast<Map<String, dynamic>>()) x['id'] as String: x,
+        };
+    final em = rd('em'), anh = rd('anh'), chi = rd('chi'), toi = rd('toi');
+    expect(em.length, 200);
+    expect(toi.length, 200);
+    expect(anh.length, 198); // Dạ. · Dạ không. 은 손위에게만 쓰는 말
+    expect(chi.keys.toSet(), anh.keys.toSet());
+    expect(anh.containsKey('s13'), isFalse);
+    expect([em['s19']!['vi'], anh['s19']!['vi'], chi['s19']!['vi'], toi['s19']!['vi']], ['Em không biết.', 'Anh không biết.', 'Chị không biết.', 'Tôi không biết.']);
+    expect([em['s131']!['vi'], anh['s131']!['vi'], toi['s131']!['vi']], ['Nhà anh ở đâu?', 'Nhà em ở đâu?', 'Nhà bạn ở đâu?']);
+    expect(anh['s212']!['vi'], 'Em nói tiếng Anh được không?');
+    expect(toi['s212']!['vi'], 'Bạn nói tiếng Anh được không?');
+    expect([em['s19']!['ko'], anh['s19']!['ko'], toi['s19']!['ko']], ['저는 몰라요.', '나는 몰라.', '저는 몰라요.']);
+    expect(anh['s138']!['ko'], '언제 돌아와?');
+    expect(anh['s42']!['ko'], '먼저 갈게.');
+    for (final m in [em, anh, chi, toi]) {
+      for (final x in m.values) {
+        expect((x['rd'] as String).split(' ').length, (x['vi'] as String).split(' ').length, reason: x['vi'] as String);
+      }
+    }
+    for (final x in anh.values.where((x) => x['id'] != 's220')) {
+      expect(RegExp(r'요[.?!]|세요|니다|오빠|저는|제가').hasMatch(x['ko'] as String), isFalse, reason: '${x['id']} ${x['ko']}');
+    }
+  });
+
   testWidgets('화면 — 설명 한 장과 두 묶음 목록, 따라 쓰면 초록이 되고 다음으로 넘어간다', (t) async {
     SharedPreferences.setMockInitialValues({});
     for (final ch in ['flutter_tts', 'xyz.luan/audioplayers', 'xyz.luan/audioplayers.global']) {
@@ -57,6 +87,8 @@ void main() {
     t.view.physicalSize = const Size(390, 844);
     t.view.devicePixelRatio = 1;
     addTearDown(t.view.reset);
+    AppPrefs.selfAddr.value = 'em'; // 호칭을 이미 정한 상태(안 정했으면 고르는 창이 먼저 뜬다)
+    addTearDown(() => AppPrefs.selfAddr.value = '');
     await t.runAsync(() => KeyboardData.load());
     await t.pumpWidget(const MaterialApp(home: KeyboardPracticeScreen()));
     for (var i = 0; i < 6; i++) {

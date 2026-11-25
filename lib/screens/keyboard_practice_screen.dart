@@ -3,12 +3,14 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../core/app_prefs.dart';
 import '../core/embed_env.dart';
 import '../core/pane.dart';
 import '../core/platform.dart';
 import '../core/speech_service.dart';
 import '../core/theme.dart';
 import '../core/vi_text.dart';
+import '../widgets/self_addr.dart';
 
 /// 키보드 연습(사용자 지시 2026-11-25 「성조 넣는 법만 설명하고 바로 단어 따라 쓰기, 문장 따라 쓰기」).
 /// 첫 화면 = 성조·글자 넣는 법(Telex) 한 장 + 「단어 따라 쓰기」「문장 따라 쓰기」 줄. 설명은 여기까지만.
@@ -27,15 +29,16 @@ class TypeSet {
 
 class KeyboardData {
   static const wordAsset = 'assets/data/freq/freq_vi.json';
-  static const sentenceAsset = 'assets/data/sentences/vi_l0_sentences.json';
+  /// 자주 쓰는 문장은 자기 호칭 판(em·anh·chi·toi)마다 따로 있다.
+  static String sentenceAsset([String? addr]) => 'assets/data/sentences/addr/vi_l0_${addr ?? AppPrefs.addr}.json';
 
   /// 12세 이용가 — 거친 말은 따라 쓰기에 넣지 않는다.
   static const skip = {'mày', 'tao', 'thằng', 'chết'};
   static const _wordCap = 115; // 절벽 L0·L1
   static const _chunk = 20;
 
-  static Future<List<TypeSet>>? _f;
-  static Future<List<TypeSet>> load() => _f ??= _load();
+  static final Map<String, Future<List<TypeSet>>> _f = {};
+  static Future<List<TypeSet>> load() => _f[AppPrefs.addr] ??= _load(AppPrefs.addr);
 
   static List<TypeSet> parse(String words, String sentences) {
     final out = <TypeSet>[];
@@ -57,7 +60,7 @@ class KeyboardData {
     return out;
   }
 
-  static Future<List<TypeSet>> _load() async => parse(await loadAssetString(wordAsset), await loadAssetString(sentenceAsset));
+  static Future<List<TypeSet>> _load(String addr) async => parse(await loadAssetString(wordAsset), await loadAssetString(sentenceAsset(addr)));
 }
 
 /// 다 쳐 본 묶음(묶음 id) — 저장 키는 언어 접두.
@@ -84,7 +87,17 @@ class _KeyboardPracticeScreenState extends State<KeyboardPracticeScreen> {
   @override
   void initState() {
     super.initState();
+    AppPrefs.selfAddr.addListener(_load);
     _load();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) ensureSelfAddr(context);
+    });
+  }
+
+  @override
+  void dispose() {
+    AppPrefs.selfAddr.removeListener(_load);
+    super.dispose();
   }
 
   Future<void> _load() async {
@@ -117,6 +130,18 @@ class _KeyboardPracticeScreenState extends State<KeyboardPracticeScreen> {
               _head('단어 따라 쓰기'),
               for (final s in sets.where((s) => s.id.startsWith('w'))) _tile(s),
               _head('문장 따라 쓰기'),
+              Padding(
+                padding: const EdgeInsets.only(bottom: 8),
+                child: InkWell(
+                  key: const ValueKey('kbd-addr'),
+                  onTap: () => showSelfAddrDialog(context),
+                  child: Row(children: [
+                    const Icon(Icons.person_outline, size: 16, color: AppTheme.muted),
+                    const SizedBox(width: 6),
+                    Text('내 호칭: ${selfAddrLabel()} — 바꾸기', style: const TextStyle(fontSize: 12.5, color: AppTheme.accentInk, fontWeight: FontWeight.w700)),
+                  ]),
+                ),
+              ),
               for (final s in sets.where((s) => !s.id.startsWith('w'))) _tile(s),
             ]),
     );

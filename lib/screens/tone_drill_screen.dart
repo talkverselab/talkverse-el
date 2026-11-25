@@ -12,6 +12,7 @@ import '../services/dialogue_audio.dart';
 import '../services/pitch_coach.dart';
 import '../services/tone_recorder.dart';
 import '../widgets/dialect_toggle.dart';
+import '../widgets/self_addr.dart';
 import 'alphabet_screen.dart';
 
 /// 성조연습(2026-11-25 사용자 지시 — 중국어앱 성조연습을 베트남어 6성에 맞게, ~/talkverse/TONE_DRILL_PORT.md).
@@ -52,12 +53,14 @@ class _ToneDrillHubScreenState extends State<ToneDrillHubScreen> {
   void initState() {
     super.initState();
     AppPrefs.dialectNotifier.addListener(_onDialect);
+    AppPrefs.selfAddr.addListener(_reload);
     _reload();
   }
 
   @override
   void dispose() {
     AppPrefs.dialectNotifier.removeListener(_onDialect);
+    AppPrefs.selfAddr.removeListener(_reload);
     super.dispose();
   }
 
@@ -72,7 +75,7 @@ class _ToneDrillHubScreenState extends State<ToneDrillHubScreen> {
         _days[w.vi] = await PitchCoach.instance.days(w.vi);
       }
     }
-    for (final p in d.phrases) {
+    for (final p in d.phrasesByAddr.values.expand((x) => x)) {
       for (final w in p.words) {
         _days[w.vi] = await PitchCoach.instance.days(w.vi);
       }
@@ -128,6 +131,13 @@ class _ToneDrillHubScreenState extends State<ToneDrillHubScreen> {
                 const Padding(
                   padding: EdgeInsets.fromLTRB(2, 14, 2, 4),
                   child: Text('자주 쓰는 짧은 문장', style: TextStyle(color: AppTheme.ink, fontSize: 13.5, fontWeight: FontWeight.w800)),
+                ),
+                InkWell(
+                  onTap: () => showSelfAddrDialog(context),
+                  child: Padding(
+                    padding: const EdgeInsets.fromLTRB(2, 0, 2, 4),
+                    child: Text('내 호칭: ${selfAddrLabel()} — 바꾸기', style: const TextStyle(fontSize: 12.5, color: AppTheme.accentInk, fontWeight: FontWeight.w700)),
+                  ),
                 ),
                 for (final p in d.phrases) _phraseTile(p),
                 const Padding(
