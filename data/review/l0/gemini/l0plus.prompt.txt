@@ -1,0 +1,112 @@
+[vi-l0plus] 한국인 학습자용 베트남어 「자주 쓰는 짧은 문장」 100개 검수 — 남부(호찌민) 구어.
+당신은 호찌민 토박이입니다. 아래 문장은 AI 가 쓴 것입니다. 호찌민 사람이 날마다 실제로 쓰는 말인지 보고, 문법이 틀렸거나 어색하거나 북부 말투인 문장을 **고쳐서 100줄 전부 다시 써 주세요**.
+지킬 것:
+- 줄 수·번호(s01 같은 id)는 그대로. 뜻이 같은 범위에서만 고치고, 손볼 데가 없는 문장은 그대로 둡니다.
+- 남부형(nha·hông·thiệt·vậy·nè·ghê)만, 북부색(nhé·nhỉ·thế·đấy, 문장 끝 ạ) 금지. 교과서체·번역투 금지.
+- 문장은 2~6음절로 짧게. 말하는 사람은 자칭 em, 상대는 anh(또래~손위) 기준입니다.
+- 한국어 뜻도 자연스러운 구어로 맞춰 주세요. 12세 이용가(술·욕설 없이).
+
+답은 아래 형식 **그대로 100줄만**(설명·머리말 없이). 고친 줄은 끝에 ` | *` 를 붙여 주세요:
+s01 | 베트남어 | 한국어
+
+문장:
+s51 | Ừ. | 응.
+s01 | Xin chào. | 안녕하세요.
+s02 | Chào anh. | 안녕하세요, 오빠.
+s03 | Khỏe không? | 잘 지내요?
+s04 | Em khỏe. | 잘 지내요.
+s11 | Xin lỗi. | 미안해요.
+s21 | Chắc vậy. | 아마 그럴 거예요.
+s30 | Thiệt hả? | 진짜요?
+s37 | Chờ chút. | 잠깐만요.
+s47 | Ngon quá! | 맛있다!
+s48 | Đẹp quá! | 예쁘다!
+s49 | Mệt quá. | 피곤해요.
+s55 | Hiểu rồi. | 이해했어요.
+s60 | Kệ đi. | 그냥 둬요.
+s70 | Xong chưa? | 다 됐어요?
+s76 | Ngồi đi. | 앉아요.
+s79 | Nhanh lên! | 빨리요!
+s81 | Đừng lo. | 걱정 마요.
+s89 | Vui quá! | 신난다!
+s90 | Nóng quá! | 덥다!
+s91 | Mắc quá! | 비싸요!
+s93 | Giỏi quá! | 잘한다!
+s06 | Ăn cơm chưa? | 밥 먹었어요?
+s10 | Không có chi. | 천만에요.
+s20 | Em không hiểu. | 이해 못 했어요.
+s29 | Bao nhiêu tiền? | 얼마예요?
+s34 | Tính tiền nha. | 계산해 주세요.
+s35 | Giúp em với. | 도와주세요.
+s39 | Để em coi. | 어디 봐요.
+s44 | Mai gặp nha. | 내일 봐요.
+s58 | Không cần đâu. | 필요 없어요.
+s59 | Chắc chắn rồi. | 물론이죠.
+s74 | Bớt chút đi. | 좀 깎아 주세요.
+s78 | Uống gì không? | 뭐 마실래요?
+s80 | Cẩn thận nha. | 조심해요.
+s85 | Em tới liền. | 금방 갈게요.
+s86 | Đợi em với. | 저 좀 기다려요.
+s87 | Chút nữa gặp. | 이따 봐요.
+s88 | Hẹn gặp lại. | 또 봐요.
+s92 | Dễ thương quá! | 귀엽다!
+s94 | Đói bụng quá. | 배고파요.
+s96 | Buồn ngủ quá. | 졸려요.
+s99 | Chúc ngủ ngon. | 잘 자요.
+s100 | Chúc mừng nha. | 축하해요.
+s05 | Lâu quá không gặp. | 오랜만이에요.
+s42 | Em đi trước nha. | 먼저 갈게요.
+s72 | Cho em hỏi chút. | 좀 여쭤볼게요.
+s102 | Hôm nay sao rồi? | 오늘 어땠어요?
+s108 | Cuối tuần vui nha. | 주말 잘 보내요.
+s110 | Anh tên là gì? | 이름이 뭐예요?
+s111 | Anh bao nhiêu tuổi? | 몇 살이에요?
+s113 | Em quên mất rồi. | 깜빡했어요.
+s120 | Em nói thiệt mà. | 진짜예요.
+s121 | Chắc không được đâu. | 아마 안 될 거예요.
+s123 | Tùy anh thôi à. | 오빠 편한 대로요.
+s127 | Em nhớ rồi nha. | 기억할게요.
+s132 | Anh làm nghề gì? | 무슨 일 하세요?
+s141 | Anh có rảnh không? | 시간 있어요?
+s148 | Còn bao lâu nữa? | 얼마나 더 걸려요?
+s149 | Đi bằng gì vậy? | 뭐 타고 가요?
+s150 | Gần đây có không? | 근처에 있어요?
+s151 | Anh thích cái nào? | 어느 게 좋아요?
+s161 | Mình đi chung nha. | 같이 가요.
+s165 | Để em trả cho. | 제가 낼게요.
+s168 | Coi chừng xe nha. | 차 조심해요.
+s169 | Nhớ gọi cho em. | 저한테 꼭 전화해요.
+s171 | Cho em coi thử. | 한번 보여 주세요.
+s172 | Ít đá thôi nha. | 얼음 조금만요.
+s173 | Mang về giùm em. | 포장해 주세요.
+s174 | Em đang trên đường. | 가는 길이에요.
+s175 | Em sắp tới rồi. | 거의 다 왔어요.
+s176 | Em tới trễ chút. | 조금 늦어요.
+s180 | Hôm nay em bận. | 오늘 바빠요.
+s185 | Em ngủ dậy rồi. | 일어났어요.
+s186 | Em đi ngủ đây. | 자러 가요.
+s187 | Trời mưa rồi kìa. | 비 온다!
+s188 | Kẹt xe quá trời. | 차가 엄청 막혀요.
+s189 | Em thích cái này. | 이게 좋아요.
+s190 | Em không thích lắm. | 별로 안 좋아해요.
+s195 | Mắc cười quá à. | 너무 웃겨요.
+s196 | Em nhớ nhà quá. | 집이 그리워요.
+s105 | Rất vui được gặp anh. | 만나서 반가워요.
+s109 | Em là người Hàn Quốc. | 저는 한국 사람이에요.
+s137 | Hôm nay thứ mấy vậy? | 오늘 무슨 요일이에요?
+s143 | Nhà vệ sinh ở đâu? | 화장실이 어디예요?
+s145 | Em ngồi đây được không? | 여기 앉아도 돼요?
+s153 | Cho em thêm chút nữa. | 조금만 더 주세요.
+s154 | Cho em ly nước nha. | 물 한 잔 주세요.
+s155 | Nói chậm chút được không? | 좀 천천히 말해 줄래요?
+s170 | Nhắn tin cho em nha. | 문자 보내요.
+s205 | Em không biết nói tiếng Việt. | 베트남어를 못 해요.
+s206 | Hôm nay em không đi được. | 오늘은 못 가요.
+s212 | Anh nói tiếng Anh được không? | 영어 할 줄 알아요?
+s213 | Từ đây tới đó bao xa? | 여기서 거기까지 얼마나 멀어요?
+s215 | Em nên đi đường nào vậy? | 어느 길로 가야 해요?
+s218 | Cho em hai ly cà phê. | 커피 두 잔 주세요.
+s220 | Chú ơi, cho con xuống đây. | 아저씨, 여기서 내려 주세요.
+s225 | Em muốn đi tới chỗ này. | 여기로 가고 싶어요.
+s227 | Em ra ngoài một chút nha. | 잠깐 나갔다 올게요.
+s228 | Em bị đau bụng rồi nè. | 배가 아파요.
