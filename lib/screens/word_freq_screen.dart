@@ -364,8 +364,9 @@ class _Tile extends StatelessWidget {
         maxLines: url == null && !AbstractGlyphs.instance.has(w.word) ? 1 : 2,
         overflow: TextOverflow.ellipsis,
         style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: AppTheme.ink2, height: 1.3));
-    final u = url;
-    final glyph = u == null ? AbstractGlyphs.instance.of(w.word) : null;
+    // 추상어는 점토 그림이 연결돼 있어도 선·화살표 도식을 먼저 쓴다(사용자 지시 2026-11-25)
+    final glyph = AbstractGlyphs.instance.of(w.word);
+    final u = glyph == null ? url : null;
     return Container(
       clipBehavior: Clip.antiAlias,
       decoration: BoxDecoration(
