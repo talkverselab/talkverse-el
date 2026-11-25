@@ -133,6 +133,26 @@ def pick(cell, group, cands, used):
     return None
 
 
+def phrases():
+    """자주 쓰는 짧은 문장 100개(사용자 2026-11-25 「짧은 문장 100개는 성조연습에도 넣어」) — 길이별 묶음, 묶음마다 문장 4개.
+    원본 = data/review/l0/L0_100.json(L0·L1 절벽 낱말만으로 된 문장). 본보기 음성이 없어 낱말처럼 음절별 목표 곡선과 견준다."""
+    src = f'{ROOT}/data/review/l0/L0_100.json'
+    if not os.path.exists(src):
+        return []
+    by = collections.defaultdict(list)
+    for x in json.load(open(src, encoding='utf-8'))['sentences']:
+        syl = [core(w) for w in x['vi'].split()]
+        n = 2 if len(syl) < 2 else 5 if len(syl) > 5 else len(syl)   # 1음절은 2음절 묶음에, 6음절은 5음절 묶음에
+        by[n].append({'vi': x['vi'], 'rd': x['rd'], 'ko': x['ko'], 't': [tone(w) for w in syl]})
+    out = []
+    for n in sorted(by):
+        g = by[n]; rounds = [g[j:j + 4] for j in range(0, len(g), 4)]
+        if len(rounds) > 1 and len(rounds[-1]) < 2:   # 하나만 남으면 앞 묶음에 붙인다
+            last = rounds.pop(); rounds[-1] = rounds[-1] + last
+        out.append({'title': f'{n}음절 문장' if n < 5 else '5–6음절 문장', 'rounds': [{'words': r} for r in rounds]})
+    return out
+
+
 def main():
     ws, miss = words()
     cells = collections.defaultdict(list)
@@ -151,7 +171,7 @@ def main():
             rounds.append({'words': [{x: w[x] for x in ('vi', 'rd', 'ko', 't')} for w in grp],
                            'sentence': {d: pick(k, grp, cands[d], used[d]) for d in WAV}})
         combos.append({'cell': k, 'rounds': rounds})
-    out = {'_meta': '성조연습 자료 — tools/build_tone_drill_vi.py 가 만든다(손으로 고치지 말 것)', 'combos': combos}
+    out = {'_meta': '성조연습 자료 — tools/build_tone_drill_vi.py 가 만든다(손으로 고치지 말 것)', 'phrases': phrases(), 'combos': combos}
     json.dump(out, open(f'{ROOT}/assets/data/tone_drill.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     nr = sum(len(c['rounds']) for c in combos)
     print('낱말', len(ws), '독음 없어 뺌', miss, '| 조합', len(combos), '묶음', nr, '뺀 칸', skipped)

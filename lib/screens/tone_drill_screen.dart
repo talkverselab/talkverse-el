@@ -72,6 +72,11 @@ class _ToneDrillHubScreenState extends State<ToneDrillHubScreen> {
         _days[w.vi] = await PitchCoach.instance.days(w.vi);
       }
     }
+    for (final p in d.phrases) {
+      for (final w in p.words) {
+        _days[w.vi] = await PitchCoach.instance.days(w.vi);
+      }
+    }
     if (mounted) setState(() => _d = d);
   }
 
@@ -119,6 +124,17 @@ class _ToneDrillHubScreenState extends State<ToneDrillHubScreen> {
                 trailing: const Icon(Icons.chevron_right),
                 onTap: () => openPane(context, (_) => const AlphabetScreen()),
               ),
+              if (d.phrases.isNotEmpty) ...[
+                const Padding(
+                  padding: EdgeInsets.fromLTRB(2, 14, 2, 4),
+                  child: Text('자주 쓰는 짧은 문장', style: TextStyle(color: AppTheme.ink, fontSize: 13.5, fontWeight: FontWeight.w800)),
+                ),
+                for (final p in d.phrases) _phraseTile(p),
+                const Padding(
+                  padding: EdgeInsets.fromLTRB(2, 18, 2, 0),
+                  child: Text('성조 조합(두 음절 낱말)', style: TextStyle(color: AppTheme.muted, fontSize: 12.5, fontWeight: FontWeight.w700, letterSpacing: 0.5)),
+                ),
+              ],
               for (var t = 1; t <= 6; t++) ...[
                 Padding(
                   padding: const EdgeInsets.fromLTRB(2, 14, 2, 4),
@@ -133,6 +149,27 @@ class _ToneDrillHubScreenState extends State<ToneDrillHubScreen> {
                 for (final c in d.combos.where((c) => c.first == t)) _comboTile(c),
               ],
             ]),
+    );
+  }
+
+  Widget _phraseTile(DrillPhraseSet p) {
+    final ws = p.words;
+    final done = ws.where((w) => (_days[w.vi] ?? 0) >= PitchCoach.daysToFinish).length;
+    final all = done == ws.length;
+    return ListTile(
+      key: ValueKey('tone-phrase-${p.title}'),
+      contentPadding: EdgeInsets.zero,
+      leading: Container(
+        width: 42,
+        height: 42,
+        alignment: Alignment.center,
+        decoration: BoxDecoration(color: AppTheme.green, borderRadius: BorderRadius.circular(10), border: Border.all(color: all ? AppTheme.langVi : AppTheme.line, width: all ? 2 : 1)),
+        child: all ? const Icon(Icons.check, color: AppTheme.langVi) : const Text('💬', style: TextStyle(fontSize: 18)),
+      ),
+      title: Text('${p.title} · ${ws.length}개', style: const TextStyle(fontWeight: FontWeight.w800, color: AppTheme.ink)),
+      subtitle: Text('${ws.take(3).map((w) => w.vi).join(' · ')} …  완료 $done/${ws.length}', maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 12)),
+      trailing: const Icon(Icons.chevron_right),
+      onTap: () => _open(TonePhraseScreen(set: p)),
     );
   }
 
@@ -212,9 +249,57 @@ class _ToneComboScreenState extends State<ToneComboScreen> {
   }
 }
 
+/// 짧은 문장 묶음: 아직 완료 안 된 문장이 있는 첫 묶음부터.
+class TonePhraseScreen extends StatefulWidget {
+  const TonePhraseScreen({super.key, required this.set});
+  final DrillPhraseSet set;
+
+  @override
+  State<TonePhraseScreen> createState() => _TonePhraseScreenState();
+}
+
+class _TonePhraseScreenState extends State<TonePhraseScreen> {
+  int? _i;
+
+  @override
+  void initState() {
+    super.initState();
+    () async {
+      final rs = widget.set.rounds;
+      var i = 0;
+      for (; i < rs.length; i++) {
+        var open = false;
+        for (final w in rs[i].words) {
+          if (await PitchCoach.instance.days(w.vi) < PitchCoach.daysToFinish) open = true;
+        }
+        if (open) break;
+      }
+      if (mounted) setState(() => _i = i < rs.length ? i : 0);
+    }();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final i = _i;
+    if (i == null) return const Scaffold(backgroundColor: AppTheme.washed, body: Center(child: CircularProgressIndicator()));
+    final n = widget.set.rounds.length;
+    return ToneRoundScreen(
+      key: ValueKey(i),
+      title: '${widget.set.title} · 묶음 ${i + 1}/$n',
+      round: widget.set.rounds[i],
+      last: i == n - 1,
+      unit: '문장',
+      onNext: () => setState(() => _i = (i + 1) % n),
+    );
+  }
+}
+
 /// 묶음 하나: 낱말 2개 → 3개 → 4개(낱말마다 이번에 [_perStep]번 말하면 하나 추가) → 문장(그 방언에 있으면).
 class ToneRoundScreen extends StatefulWidget {
-  const ToneRoundScreen({super.key, required this.title, required this.round, required this.onNext, this.last = false});
+  const ToneRoundScreen({super.key, required this.title, required this.round, required this.onNext, this.last = false, this.unit = '낱말'});
+
+  /// 화면에 적는 이름 — 낱말 묶음은 「낱말」, 짧은 문장 묶음은 「문장」.
+  final String unit;
   final String title;
   final DrillRound round;
   final VoidCallback onNext;
@@ -295,7 +380,7 @@ class _ToneRoundScreenState extends State<ToneRoundScreen> {
         _active++;
         _last = _cur;
         _cur = _active - 1; // 새 낱말을 먼저 한 번
-        _note = '새 낱말 추가 — 이제 $_active개';
+        _note = '새 ${widget.unit} 추가 — 이제 $_active개';
       });
       _say();
     } else if (widget.round.sentence != null) {
@@ -305,7 +390,7 @@ class _ToneRoundScreenState extends State<ToneRoundScreen> {
       });
       _playSentence();
     } else {
-      setState(() => _note = '이 묶음의 낱말을 다 말해 봤어요');
+      setState(() => _note = '이 묶음의 ${widget.unit}을 다 말해 봤어요');
     }
   }
 
@@ -399,7 +484,7 @@ class _ToneRoundScreenState extends State<ToneRoundScreen> {
 
   Widget _steps() {
     final hasSentence = widget.round.sentence != null;
-    final labels = ['낱말 2개', '3개', '4개', if (hasSentence) '문장'];
+    final labels = ['${widget.unit} 2개', '3개', '4개', if (hasSentence) '문장'];
     final at = _sentence ? 3 : _active - 2;
     return Row(children: [
       for (var i = 0; i < labels.length; i++) ...[
@@ -495,10 +580,10 @@ class _ToneRoundScreenState extends State<ToneRoundScreen> {
       _buttons(onListen: () => SpeechService.instance.speak(w.vi), onRecord: _recordWord),
       if (_recording) Padding(padding: const EdgeInsets.only(top: 8), child: LinearProgressIndicator(value: (_level * 6).clamp(0.0, 1.0))),
       Row(mainAxisAlignment: MainAxisAlignment.spaceBetween, children: [
-        TextButton(onPressed: _recording ? null : _next, child: const Text('다음 낱말')),
+        TextButton(onPressed: _recording ? null : _next, child: Text('다음 ${widget.unit}')),
         TextButton(
           onPressed: _recording ? null : (_active < _ws.length || hasSentence ? _advance : widget.onNext),
-          child: Text(_active < _ws.length ? '낱말 하나 더' : hasSentence ? '문장으로' : (widget.last ? '처음 묶음으로' : '다음 묶음')),
+          child: Text(_active < _ws.length ? '${widget.unit} 하나 더' : hasSentence ? '문장으로' : (widget.last ? '처음 묶음으로' : '다음 묶음')),
         ),
       ]),
       if (_prev != null && _prevWord != null) ..._prevView(_prevWord!, _prev!),

@@ -87,12 +87,27 @@ class DrillCombo {
   List<DrillWord> get words => [for (final r in rounds) ...r.words];
 }
 
+/// 자주 쓰는 짧은 문장 묶음(길이별) — 문장도 낱말처럼 음절별 목표 곡선과 견준다(본보기 음성 없음).
+class DrillPhraseSet {
+  DrillPhraseSet(this.title, this.rounds);
+  final String title;
+  final List<DrillRound> rounds;
+  List<DrillWord> get words => [for (final r in rounds) ...r.words];
+}
+
 class ToneDrillData {
-  ToneDrillData(this.combos);
+  ToneDrillData(this.combos, [this.phrases = const []]);
   final List<DrillCombo> combos;
+  final List<DrillPhraseSet> phrases;
 
   static ToneDrillData parse(String raw) {
     final j = jsonDecode(raw) as Map<String, dynamic>;
+    final phrases = [
+      for (final p in (j['phrases'] as List? ?? const []))
+        DrillPhraseSet(p['title'] as String, [
+          for (final r in p['rounds'] as List) DrillRound([for (final w in r['words'] as List) DrillWord.fromJson(w as Map<String, dynamic>)], null, null),
+        ]),
+    ];
     return ToneDrillData([
       for (final c in j['combos'] as List)
         DrillCombo(c['cell'] as String, [
@@ -100,7 +115,7 @@ class ToneDrillData {
             DrillRound([for (final w in r['words'] as List) DrillWord.fromJson(w as Map<String, dynamic>)],
                 DrillSentence.fromJson((r['sentence'] as Map)['south'] as Map<String, dynamic>?), DrillSentence.fromJson((r['sentence'] as Map)['north'] as Map<String, dynamic>?)),
         ]),
-    ]);
+    ], phrases);
   }
 }
 
