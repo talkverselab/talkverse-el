@@ -235,7 +235,6 @@ class _Unit extends StatelessWidget {
     final a = words.first, b = words.last;
     final conv = a.region == 'C';
     final color = _regionColors[a.region] ?? AppTheme.ink;
-    final cols = (MediaQuery.sizeOf(context).width / 112).floor().clamp(3, 8);
     return Padding(
       padding: const EdgeInsets.only(bottom: 14),
       child: Column(
@@ -257,77 +256,158 @@ class _Unit extends StatelessWidget {
               ),
             ]),
           ),
-          GridView.builder(
-            shrinkWrap: true,
-            physics: const NeverScrollableScrollPhysics(),
-            gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
-                crossAxisCount: cols, mainAxisSpacing: 6, crossAxisSpacing: 6),
-            itemCount: words.length,
-            itemBuilder: (context, i) => _Tile(w: words[i]),
-          ),
+          _CardGrid(words: words),
         ],
       ),
     );
   }
 }
 
-/// 네모 타일: 순위·독음 / 그림(있으면) / 낱말 / 뜻 한 줄. 탭하면 발음.
+/// 단어 카드 묶음(일본어앱 단어장과 같은 꼴, 사용자 지시 2026-11-25 「그림을 더 크게」) —
+/// 그림 있는 낱말은 큰 그림 카드 격자, 그림 없는 낱말은 그 아래 낮은 카드 격자(큰 빈칸을 남기지 않는다).
+class _CardGrid extends StatefulWidget {
+  final List<_Word> words;
+  const _CardGrid({required this.words});
+
+  static const picGrid = SliverGridDelegateWithMaxCrossAxisExtent(
+      maxCrossAxisExtent: 210, mainAxisSpacing: 10, crossAxisSpacing: 10, childAspectRatio: 0.74);
+  static const plainGrid = SliverGridDelegateWithMaxCrossAxisExtent(
+      maxCrossAxisExtent: 210, mainAxisSpacing: 8, crossAxisSpacing: 10, mainAxisExtent: 80);
+
+  @override
+  State<_CardGrid> createState() => _CardGridState();
+}
+
+class _CardGridState extends State<_CardGrid> {
+  List<String?>? _urls;
+  int _gen = 0;
+
+  @override
+  void initState() {
+    super.initState();
+    _resolve();
+  }
+
+  @override
+  void didUpdateWidget(_CardGrid old) {
+    super.didUpdateWidget(old);
+    final same = old.words.length == widget.words.length &&
+        [for (var i = 0; i < old.words.length; i++) old.words[i].word == widget.words[i].word].every((x) => x);
+    if (!same) _resolve();
+  }
+
+  Future<void> _resolve() async {
+    final gen = ++_gen;
+    final urls = await Future.wait(widget.words.map((w) => ArtService.instance.urlFor(w.word)));
+    if (mounted && gen == _gen) setState(() => _urls = urls);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final urls = _urls, words = widget.words;
+    if (urls == null || urls.length != words.length) return const SizedBox(height: 74);
+    final pic = [for (var i = 0; i < words.length; i++) if (urls[i] != null) i];
+    final plain = [for (var i = 0; i < words.length; i++) if (urls[i] == null) i];
+    return Column(mainAxisSize: MainAxisSize.min, children: [
+      if (pic.isNotEmpty)
+        GridView.builder(
+          shrinkWrap: true,
+          padding: EdgeInsets.zero,
+          physics: const NeverScrollableScrollPhysics(),
+          gridDelegate: _CardGrid.picGrid,
+          itemCount: pic.length,
+          itemBuilder: (context, i) => _Tile(w: words[pic[i]], url: urls[pic[i]]),
+        ),
+      if (pic.isNotEmpty && plain.isNotEmpty) const SizedBox(height: 10),
+      if (plain.isNotEmpty)
+        GridView.builder(
+          shrinkWrap: true,
+          padding: EdgeInsets.zero,
+          physics: const NeverScrollableScrollPhysics(),
+          gridDelegate: _CardGrid.plainGrid,
+          itemCount: plain.length,
+          itemBuilder: (context, i) => _Tile(w: words[plain[i]], url: null),
+        ),
+    ]);
+  }
+}
+
+/// 단어 카드: 그림이 있으면 위에 큰 그림(순위 배지) + 아래 낱말·독음·뜻, 없으면 낮은 카드. 탭하면 발음.
 class _Tile extends StatelessWidget {
   final _Word w;
-  const _Tile({required this.w});
+  final String? url;
+  const _Tile({required this.w, required this.url});
 
   @override
   Widget build(BuildContext context) {
     final color = _regionColors[w.region] ?? AppTheme.ink;
-    return GestureDetector(
-      onTap: () => SpeechService.instance.speak(w.word),
-      child: Container(
-        padding: const EdgeInsets.all(6),
-        decoration: BoxDecoration(
-          color: AppTheme.paper,
-          border: Border.all(color: AppTheme.line),
-          borderRadius: BorderRadius.circular(AppTheme.rMd),
-        ),
-        child: Column(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: [
-            Row(children: [
-              Text(w.region == 'C' ? '회화' : '#${w.rank}',
-                  style: TextStyle(fontSize: 9, color: color, fontWeight: FontWeight.w800)),
-              const Spacer(),
-              Flexible(
-                child: ValueListenableBuilder<bool>(
-                  valueListenable: AppPrefs.showRead,
-                  builder: (context, on, _) => Text(on ? w.reading : '',
-                      maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 9, color: AppTheme.muted)),
-                ),
-              ),
-            ]),
-            Expanded(
-              child: FutureBuilder<String?>(
-                future: ArtService.instance.urlFor(w.word),
-                builder: (context, s) => s.data == null
-                    ? const SizedBox.shrink()
-                    : Padding(
-                        padding: const EdgeInsets.symmetric(vertical: 2),
-                        child: Image(
-                            image: artProvider(s.data!),
-                            fit: BoxFit.contain,
-                            errorBuilder: (_, _, _) => const SizedBox.shrink()),
+    // 순위 번호는 오른쪽 아래에 옅게(사용자 지시 2026-11-25 — 번호보다 낱말·독음이 먼저 보이게)
+    final badge = Text(w.region == 'C' ? '회화' : '#${w.rank}',
+        style: TextStyle(fontSize: 9.5, fontWeight: FontWeight.w700, color: color.withValues(alpha: 0.45)));
+    final reading = ValueListenableBuilder<bool>(
+      valueListenable: AppPrefs.showRead,
+      builder: (context, on, _) => on && w.reading.isNotEmpty
+          ? Text(w.reading,
+              maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: AppTheme.accentInk))
+          : const SizedBox.shrink(),
+    );
+    Widget word(double size) => FittedBox(
+          fit: BoxFit.scaleDown,
+          alignment: Alignment.centerLeft,
+          child: Text(w.word, style: TextStyle(fontSize: size, fontWeight: FontWeight.w800, color: AppTheme.ink)),
+        );
+    final gloss = Text(w.ko,
+        maxLines: url == null ? 1 : 2,
+        overflow: TextOverflow.ellipsis,
+        style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: AppTheme.ink2, height: 1.3));
+    final u = url;
+    return Container(
+      clipBehavior: Clip.antiAlias,
+      decoration: BoxDecoration(
+        color: AppTheme.paper,
+        border: Border.all(color: AppTheme.line),
+        borderRadius: BorderRadius.circular(AppTheme.rLg),
+        boxShadow: AppTheme.shadow,
+      ),
+      child: Material(
+        color: Colors.transparent,
+        child: InkWell(
+          onTap: () => SpeechService.instance.speak(w.word),
+          child: u == null
+              ? Padding(
+                  padding: const EdgeInsets.fromLTRB(10, 8, 10, 8),
+                  child: Row(children: [
+                    Expanded(
+                      child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisAlignment: MainAxisAlignment.center, children: [
+                        word(19),
+                        reading,
+                        gloss,
+                      ]),
+                    ),
+                    const SizedBox(width: 6),
+                    Align(alignment: Alignment.bottomRight, child: badge),
+                  ]),
+                )
+              : Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+                  Expanded(
+                    child: Stack(fit: StackFit.expand, children: [
+                      Image(
+                        image: artProvider(u),
+                        fit: BoxFit.cover,
+                        errorBuilder: (_, _, _) => Container(color: AppTheme.card, alignment: Alignment.center, child: word(30)),
                       ),
-              ),
-            ),
-            FittedBox(
-              fit: BoxFit.scaleDown,
-              child: Text(w.word, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800, color: AppTheme.ink)),
-            ),
-            if (w.ko.isNotEmpty)
-              Text(w.ko,
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  textAlign: TextAlign.center,
-                  style: const TextStyle(fontSize: 10, color: AppTheme.muted)),
-          ],
+                    ]),
+                  ),
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(10, 7, 10, 7),
+                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
+                      word(19),
+                      reading,
+                      const SizedBox(height: 2),
+                      Row(crossAxisAlignment: CrossAxisAlignment.end, children: [Expanded(child: gloss), const SizedBox(width: 4), badge]),
+                    ]),
+                  ),
+                ]),
         ),
       ),
     );

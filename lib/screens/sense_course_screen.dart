@@ -1,3 +1,5 @@
+import 'function_word_screen.dart';
+import 'particle_screen.dart';
 import '../account/entitlement.dart';
 import '../account/locks.dart';
 import '../services/curriculum_config.dart';
@@ -62,6 +64,38 @@ class SenseCourse {
         for (final lv in visibleLevels(d))
           for (final ls in (lv['lessons'] as List).cast<Map<String, dynamic>>()) (lv, ls),
       ];
+}
+
+/// 언어감각 화면 맨 위의 참고 타일(종결사·기능어).
+class _RefTile extends StatelessWidget {
+  final String emoji, title, sub;
+  final VoidCallback onTap;
+  const _RefTile({super.key, required this.emoji, required this.title, required this.sub, required this.onTap});
+
+  @override
+  Widget build(BuildContext context) => Container(
+        decoration: BoxDecoration(color: _C.washi, borderRadius: BorderRadius.circular(12), border: Border.all(color: _C.line), boxShadow: kCardShadow),
+        child: Material(
+          color: Colors.transparent,
+          child: InkWell(
+            borderRadius: BorderRadius.circular(12),
+            onTap: onTap,
+            child: Padding(
+              padding: const EdgeInsets.fromLTRB(12, 10, 10, 10),
+              child: Row(children: [
+                Text(emoji, style: const TextStyle(fontSize: 22)),
+                const SizedBox(width: 10),
+                Expanded(
+                  child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                    Text(title, style: const TextStyle(fontSize: 14.5, fontWeight: FontWeight.w800, color: _C.sumi)),
+                    Text(sub, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 11, color: _C.muted)),
+                  ]),
+                ),
+              ]),
+            ),
+          ),
+        ),
+      );
 }
 
 class SenseCourseScreen extends StatefulWidget {
@@ -129,6 +163,13 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
       const SizedBox(height: 4),
       Text(trf('{0}/{1}회 마침', [real.where((e) => _done.contains(e.$2['id'])).length, real.length]),
           style: const TextStyle(fontSize: 12, color: _C.muted)),
+      // 종결사·기능어는 홈에서 여기로 옮김(사용자 지시 2026-11-25 「기능어 종결사는 언어감각 익히기에 넣고」)
+      const SizedBox(height: 12),
+      Row(children: [
+        Expanded(child: _RefTile(key: const ValueKey('sense-particles'), emoji: '✨', title: tr('종결사'), sub: 'nhé·nha·đó… 말맛', onTap: () => _openFull(context, (_) => const ParticleScreen()))),
+        const SizedBox(width: 10),
+        Expanded(child: _RefTile(key: const ValueKey('sense-function-words'), emoji: '🧩', title: tr('기능어'), sub: 'được·cho·mà… 작은 단어들', onTap: () => _openFull(context, (_) => const FunctionWordScreen()))),
+      ]),
     ];
     var i = 0;
     var li = 0;

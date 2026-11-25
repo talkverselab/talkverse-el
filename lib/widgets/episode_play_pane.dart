@@ -519,7 +519,7 @@ class _SceneCard extends StatelessWidget {
         decoration: BoxDecoration(gradient: LinearGradient(colors: g, begin: Alignment.topLeft, end: Alignment.bottomRight)),
         padding: EdgeInsets.fromLTRB(14, small ? 44 : 18, 14, 10),
         child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
-          Text(emoji, style: TextStyle(fontSize: small ? 34 : 56)),
+          Flexible(child: FittedBox(fit: BoxFit.scaleDown, child: Text(emoji, style: TextStyle(fontSize: small ? 34 : 56)))),
           SizedBox(height: small ? 4 : 10),
           Flexible(child: Text(dialogue.title, textAlign: TextAlign.center, maxLines: small ? 2 : 3, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: small ? 11 : 13, color: AppTheme.ink2, height: 1.4))),
           if (!small) ...[

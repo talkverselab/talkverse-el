@@ -1,0 +1,89 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+import 'package:vietnamese_universe/data/models/dialogue.dart';
+import 'package:vietnamese_universe/data/repositories/dialogue_repository.dart';
+import 'package:vietnamese_universe/screens/dialogue_home_screen.dart';
+import 'package:vietnamese_universe/screens/home_shell_screen.dart';
+
+/// 2026-11-25 「일본어 앱처럼 · 회화 도메인은 레벨에 들어가면 · 플러팅·문장 카드는 회화 사이사이」.
+void main() {
+  TestWidgetsFlutterBinding.ensureInitialized();
+  setUp(() => SharedPreferences.setMockInitialValues({}));
+
+  test('사이사이 끼우기 — 본편 4편마다 하나, 남으면 끝에', () {
+    Dialogue d(int i) => Dialogue(id: i, topic: '', title: 't$i', twist: '', lines: const []);
+    final base = [for (var i = 0; i < 9; i++) DomainItem.episode(d(i), DialogueRepository.fresh)];
+    final extra = [for (var i = 0; i < 3; i++) DomainItem.episode(d(100 + i), DialogueRepository.flirt)];
+    final out = interleave(base, extra);
+    expect(out.length, 12);
+    expect([for (final x in out) x.dialogue!.id], [0, 1, 2, 3, 100, 4, 5, 6, 7, 101, 8, 102]);
+    expect(interleave(base, const []).length, 9);
+  });
+
+  test('1단계 주제 — 편 폴더가 주제, 연애에 플러팅 편·문장 카드가 끼고 따로 메뉴는 없다', () async {
+    final by = await loadDomains(DialogueLevel.all[0]);
+    expect(by.keys.take(4).toList(), ['travel', 'life', 'friends', 'love']);
+    final love = by['love']!;
+    expect(love.where((x) => x.repo == DialogueRepository.flirt).length, 10);
+    expect(love.where((x) => x.cardCat != null).map((x) => x.cardCat).toSet(), {'praise', 'date'});
+    expect(love.take(4).every((x) => x.repo == DialogueRepository.fresh), isTrue); // 앞 4편은 본편
+    expect(by['friends']!.where((x) => x.cardCat != null).length, 2);
+    final total = by.values.expand((x) => x).where((x) => x.repo == DialogueRepository.fresh).length;
+    expect(total, 126);
+  });
+
+  test('2단계 주제 — 챗 대화의 topic', () async {
+    final by = await loadDomains(DialogueLevel.all[1]);
+    expect(by.values.expand((x) => x).length, 50);
+    expect(by.keys.first, '데이팅앱');
+  });
+
+  for (final size in [const Size(300, 800), const Size(390, 844), const Size(1024, 768)]) {
+    testWidgets('홈 ${size.width.toInt()}px — 탭 4개·줄 메뉴, 종결사·기능어 타일은 홈에 없다', (t) async {
+      t.view.physicalSize = size;
+      t.view.devicePixelRatio = 1;
+      addTearDown(t.view.reset);
+      await t.pumpWidget(const MaterialApp(home: HomeShellScreen()));
+      await t.pump(const Duration(milliseconds: 300));
+      expect(t.takeException(), isNull);
+      expect(find.text('배우기'), findsWidgets);
+      expect(find.text('복습'), findsWidgets);
+      expect(find.text('탐색'), findsWidgets);
+      expect(find.text('주제별 회화'), findsOneWidget);
+      expect(find.text('언어감각 익히기'), findsOneWidget);
+      expect(find.text('플러팅 팩'), findsNothing);
+      expect(find.text('챗 대화'), findsNothing);
+    });
+  }
+
+  testWidgets('회화 → 레벨 → 주제 → 편 목록(폰)', (t) async {
+    t.view.physicalSize = const Size(390, 844);
+    t.view.devicePixelRatio = 1;
+    addTearDown(t.view.reset);
+    final errs = <String>[];
+    final old = FlutterError.onError;
+    FlutterError.onError = (d) => errs.add(d.toString(minLevel: DiagnosticLevel.info).split('\n').take(14).join('\n'));
+    addTearDown(() => FlutterError.onError = old);
+    await t.pumpWidget(const MaterialApp(home: DialogueHomeScreen()));
+    await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 800)));
+    await t.pump();
+    await t.pump(const Duration(milliseconds: 300));
+    expect(find.text('1단계 · 기초 회화'), findsOneWidget);
+    expect(find.text('2단계 · 채팅'), findsOneWidget);
+    expect(find.text('연애'), findsNothing); // 주제는 레벨에 들어가야 나온다
+    await t.tap(find.byKey(const ValueKey('dlg-level-R1')));
+    await t.pump();
+    await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 300)));
+    await t.pump(const Duration(milliseconds: 500));
+    expect(find.text('여행'), findsOneWidget);
+    expect(find.text('연애'), findsOneWidget);
+    await t.tap(find.byKey(const ValueKey('dlg-domain-love')));
+    await t.pump();
+    await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 300)));
+    await t.pump(const Duration(milliseconds: 500));
+    expect(find.textContaining('줄'), findsWidgets);
+    FlutterError.onError = old;
+    expect(errs, isEmpty, reason: errs.join('\n---\n'));
+  });
+}

@@ -1,0 +1,367 @@
+import 'package:flutter/material.dart';
+
+import '../account/locks.dart';
+import '../core/app_prefs.dart';
+import '../core/pane.dart';
+import '../core/platform.dart';
+import '../core/theme.dart';
+import '../data/models/dialogue.dart';
+import '../data/repositories/dialogue_repository.dart';
+import '../data/repositories/scene_card_repository.dart';
+import '../widgets/dialect_toggle.dart';
+import '../widgets/today_cut.dart';
+import 'custom_script_screen.dart' show kCustomScriptLive, CustomScriptEntryCard;
+import 'episode_screen.dart';
+import 'scene_flashcard_screen.dart';
+
+/// 회화 — 레벨 → 주제(도메인) → 편(사용자 지시 2026-11-25 「일본어 앱처럼 · 회화 도메인은 레벨에 들어가면 나오게」).
+/// 1단계 = 새 회화(R1, 편 파일 폴더가 주제) + 사이사이에 플러팅 팩 편·문장 카드 묶음, 2단계 = 챗 대화(R2, topic 이 주제).
+/// 옛 메뉴(플러팅 팩·챗 대화·카페 펍 클럽 회화)는 따로 두지 않고 여기 주제 목록 안에 끼운다.
+class DialogueLevel {
+  final String code, title, sub, emoji;
+  final DialogueRepository repo;
+  const DialogueLevel(this.code, this.title, this.sub, this.emoji, this.repo);
+
+  static final all = [
+    DialogueLevel('R1', '1단계 · 기초 회화', '여행·생활 8줄 회화 · 한 줄 3~12음절', '🌱', DialogueRepository.fresh),
+    DialogueLevel('R2', '2단계 · 채팅', '메신저로 친해지기 · 한 줄 최대 2문장', '💬', DialogueRepository.r2),
+  ];
+}
+
+/// 주제 이름·이모지. 새 회화 = 폴더 이름, 챗 = topic 그대로.
+const kDomainKo = {
+  'travel': '여행', 'life': '생활', 'friends': '친구', 'love': '연애', 'work': '일', 'culture': '문화', 'study': '공부',
+};
+const kDomainEmoji = {
+  'travel': '🛵', 'life': '🏠', 'friends': '☕', 'love': '💗', 'work': '💼', 'culture': '🏮', 'study': '📚',
+  '데이팅앱': '📱', '채팅': '💬', '언어교류앱': '🌐', '약속': '📅', '직장': '💼',
+};
+const _domainOrder = ['travel', 'life', 'friends', 'love', 'work', 'culture', 'study'];
+
+/// 주제 목록 한 줄 — 회화 편이거나, 사이에 낀 문장 카드 묶음.
+class DomainItem {
+  final Dialogue? dialogue;
+  final DialogueRepository? repo;
+  final String? cardCat, cardLabel, cardEmoji; // 문장 카드 묶음(카테고리)
+  final int cardCount;
+  const DomainItem.episode(Dialogue d, DialogueRepository r)
+      : dialogue = d,
+        repo = r,
+        cardCat = null,
+        cardLabel = null,
+        cardEmoji = null,
+        cardCount = 0;
+  const DomainItem.cards(String cat, String label, String emoji, int count)
+      : dialogue = null,
+        repo = null,
+        cardCat = cat,
+        cardLabel = label,
+        cardEmoji = emoji,
+        cardCount = count;
+}
+
+/// 문장 카드 카테고리가 끼어드는 주제.
+const _cardDomain = {'cafe': 'friends', 'pub': 'friends', 'club': 'culture', 'praise': 'love', 'date': 'love'};
+
+/// 본편 [base] 사이사이에 [extra] 를 고르게 끼운다(본편 [every] 편마다 하나, 남으면 끝에).
+List<DomainItem> interleave(List<DomainItem> base, List<DomainItem> extra, {int every = 4}) {
+  if (extra.isEmpty) return base;
+  final out = <DomainItem>[];
+  var k = 0;
+  for (var i = 0; i < base.length; i++) {
+    out.add(base[i]);
+    if ((i + 1) % every == 0 && k < extra.length) out.add(extra[k++]);
+  }
+  out.addAll(extra.skip(k));
+  return out;
+}
+
+/// 레벨의 주제 → 줄 목록. 방언을 바꾸면 다시 읽는다.
+Future<Map<String, List<DomainItem>>> loadDomains(DialogueLevel lv) async {
+  final list = await lv.repo.load();
+  final by = <String, List<DomainItem>>{};
+  for (final d in list) {
+    final key = d.domain.isNotEmpty ? d.domain : d.topic;
+    by.putIfAbsent(key, () => []).add(DomainItem.episode(d, lv.repo));
+  }
+  if (lv.code == 'R1') {
+    final extra = <String, List<DomainItem>>{};
+    try {
+      for (final d in await DialogueRepository.flirt.load()) {
+        extra.putIfAbsent('love', () => []).add(DomainItem.episode(d, DialogueRepository.flirt));
+      }
+    } catch (_) {}
+    try {
+      final deck = await SceneCardRepository.instance.load();
+      for (final c in deck.cats) {
+        final n = deck.cards.where((x) => x.cat == c.key).length;
+        final dom = _cardDomain[c.key];
+        if (n == 0 || dom == null) continue;
+        extra.putIfAbsent(dom, () => []).add(DomainItem.cards(c.key, c.label, c.emoji, n));
+      }
+    } catch (_) {}
+    for (final e in extra.entries) {
+      by[e.key] = interleave(by[e.key] ?? const [], e.value);
+    }
+  }
+  final keys = by.keys.toList()
+    ..sort((a, b) {
+      final ia = _domainOrder.indexOf(a), ib = _domainOrder.indexOf(b);
+      if (ia >= 0 || ib >= 0) return (ia < 0 ? 99 : ia).compareTo(ib < 0 ? 99 : ib);
+      return by[b]!.length.compareTo(by[a]!.length);
+    });
+  return {for (final k in keys) k: by[k]!};
+}
+
+String domainLabel(String key) => kDomainKo[key] ?? key;
+
+AppBar _bar(BuildContext context, String title, {String? sub}) => AppBar(
+      backgroundColor: AppTheme.washed,
+      foregroundColor: AppTheme.ink,
+      surfaceTintColor: Colors.transparent,
+      elevation: 0,
+      titleSpacing: 0,
+      title: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
+        Text(title, style: const TextStyle(color: AppTheme.ink, fontSize: 17, fontWeight: FontWeight.w800, letterSpacing: -0.4)),
+        if (sub != null) Text(sub, style: const TextStyle(color: AppTheme.muted, fontSize: 11)),
+      ]),
+      actions: const [Padding(padding: EdgeInsets.only(right: 14), child: Center(child: DialectToggle()))],
+    );
+
+BoxDecoration _card() => BoxDecoration(
+      color: AppTheme.paper,
+      borderRadius: BorderRadius.circular(AppTheme.rLg),
+      border: Border.all(color: AppTheme.line),
+      boxShadow: AppTheme.shadow,
+    );
+
+/// 회화 첫 화면 — 「오늘의 컷」 + 레벨 목록. 주제는 레벨을 눌러 들어가야 나온다.
+class DialogueHomeScreen extends StatelessWidget {
+  const DialogueHomeScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: AppTheme.washed,
+      appBar: _bar(context, '회화'),
+      body: ValueListenableBuilder<Dialect>(
+        valueListenable: AppPrefs.dialectNotifier,
+        builder: (context, _, _) => ListView(
+          padding: EdgeInsets.fromLTRB(16, 8, 16, 24 + bottomInset(context)),
+          children: [
+            const TodayCut(),
+            const SizedBox(height: 12),
+            if (kCustomScriptLive) ...[const CustomScriptEntryCard(), const SizedBox(height: 12)],
+            for (final lv in DialogueLevel.all) _LevelRow(key: ValueKey('${lv.code}:${AppPrefs.regionKey}'), level: lv),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+class _LevelRow extends StatelessWidget {
+  final DialogueLevel level;
+  const _LevelRow({super.key, required this.level});
+
+  @override
+  Widget build(BuildContext context) {
+    return FutureBuilder<Map<String, List<DomainItem>>>(
+      future: loadDomains(level),
+      builder: (context, snap) {
+        final by = snap.data;
+        final n = by == null ? 0 : by.values.fold<int>(0, (a, l) => a + l.where((x) => x.dialogue != null).length);
+        if (by != null && n == 0) return const SizedBox.shrink(); // 편이 없는 레벨은 보이지 않는다
+        final locked = Locks.repo(level.repo);
+        return Padding(
+          padding: const EdgeInsets.only(bottom: 10),
+          child: Container(
+            decoration: _card(),
+            child: Material(
+              color: Colors.transparent,
+              child: InkWell(
+                key: ValueKey('dlg-level-${level.code}'),
+                borderRadius: BorderRadius.circular(AppTheme.rLg),
+                onTap: by == null ? null : () => openPane(context, (_) => DialogueLevelScreen(level: level)),
+                child: Padding(
+                  padding: const EdgeInsets.fromLTRB(14, 14, 10, 14),
+                  child: Row(children: [
+                    Container(
+                      width: 46,
+                      height: 46,
+                      alignment: Alignment.center,
+                      decoration: BoxDecoration(color: AppTheme.green, borderRadius: BorderRadius.circular(12)),
+                      child: Text(level.emoji, style: const TextStyle(fontSize: 24)),
+                    ),
+                    const SizedBox(width: 14),
+                    Expanded(
+                      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                        Text(level.title, style: const TextStyle(color: AppTheme.ink, fontSize: 16, fontWeight: FontWeight.w800, letterSpacing: -0.3)),
+                        const SizedBox(height: 2),
+                        Text(level.sub, style: const TextStyle(color: AppTheme.muted, fontSize: 12)),
+                        const SizedBox(height: 2),
+                        Text(by == null ? ' ' : '주제 ${by.length}개 · $n편', style: const TextStyle(color: AppTheme.langVi, fontSize: 12, fontWeight: FontWeight.w700)),
+                      ]),
+                    ),
+                    Icon(locked ? Icons.lock_rounded : Icons.chevron_right_rounded, color: AppTheme.muted),
+                  ]),
+                ),
+              ),
+            ),
+          ),
+        );
+      },
+    );
+  }
+}
+
+/// 레벨 안 — 주제(도메인) 목록.
+class DialogueLevelScreen extends StatelessWidget {
+  final DialogueLevel level;
+  const DialogueLevelScreen({super.key, required this.level});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: AppTheme.washed,
+      appBar: _bar(context, level.title, sub: level.sub),
+      body: ValueListenableBuilder<Dialect>(
+        valueListenable: AppPrefs.dialectNotifier,
+        builder: (context, _, _) => FutureBuilder<Map<String, List<DomainItem>>>(
+          key: ValueKey(AppPrefs.regionKey),
+          future: loadDomains(level),
+          builder: (context, snap) {
+            final by = snap.data;
+            if (by == null) return const Center(child: CircularProgressIndicator());
+            return ValueListenableBuilder<Set<String>>(
+              valueListenable: AppPrefs.doneEpisodes,
+              builder: (context, done, _) => ListView(
+                padding: EdgeInsets.fromLTRB(16, 8, 16, 24 + bottomInset(context)),
+                children: [
+                  if (!AppPrefs.isSouth && level.repo.northMissing)
+                    const Padding(
+                      padding: EdgeInsets.fromLTRB(4, 0, 4, 8),
+                      child: Text('이 레벨은 남부판만 있어요.', style: TextStyle(color: AppTheme.muted, fontSize: 12)),
+                    ),
+                  for (final e in by.entries)
+                    _DomainRow(
+                      domain: e.key,
+                      items: e.value,
+                      done: e.value.where((x) => x.dialogue != null && done.contains('${x.repo!.key}:${x.dialogue!.ref}')).length,
+                      onTap: () => openPane(context, (_) => DialogueDomainScreen(level: level, domain: e.key)),
+                    ),
+                ],
+              ),
+            );
+          },
+        ),
+      ),
+    );
+  }
+}
+
+class _DomainRow extends StatelessWidget {
+  final String domain;
+  final List<DomainItem> items;
+  final int done;
+  final VoidCallback onTap;
+  const _DomainRow({required this.domain, required this.items, required this.done, required this.onTap});
+
+  @override
+  Widget build(BuildContext context) {
+    final eps = items.where((x) => x.dialogue != null).length;
+    final cards = items.where((x) => x.dialogue == null).fold<int>(0, (a, x) => a + x.cardCount);
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 8),
+      child: Container(
+        decoration: _card(),
+        child: Material(
+          color: Colors.transparent,
+          child: ListTile(
+            key: ValueKey('dlg-domain-$domain'),
+            onTap: onTap,
+            leading: Text(kDomainEmoji[domain] ?? '💬', style: const TextStyle(fontSize: 26)),
+            title: Text(domainLabel(domain), style: const TextStyle(fontSize: 15.5, fontWeight: FontWeight.w800, color: AppTheme.ink)),
+            subtitle: Text('$eps편${cards > 0 ? ' · 문장 카드 $cards' : ''}${done > 0 ? ' · 들은 편 $done' : ''}', style: const TextStyle(fontSize: 12, color: AppTheme.muted)),
+            trailing: const Icon(Icons.chevron_right_rounded, color: AppTheme.muted),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// 주제의 편 목록 — 회화 편 사이사이에 플러팅 편·문장 카드 묶음이 낀다.
+class DialogueDomainScreen extends StatelessWidget {
+  final DialogueLevel level;
+  final String domain;
+  const DialogueDomainScreen({super.key, required this.level, required this.domain});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: AppTheme.washed,
+      appBar: _bar(context, '${kDomainEmoji[domain] ?? ''} ${domainLabel(domain)}'.trim(), sub: level.title),
+      body: ValueListenableBuilder<Dialect>(
+        valueListenable: AppPrefs.dialectNotifier,
+        builder: (context, _, _) => FutureBuilder<Map<String, List<DomainItem>>>(
+          key: ValueKey(AppPrefs.regionKey),
+          future: loadDomains(level),
+          builder: (context, snap) {
+            final by = snap.data;
+            if (by == null) return const Center(child: CircularProgressIndicator());
+            final items = by[domain] ?? const <DomainItem>[];
+            return ValueListenableBuilder<Set<String>>(
+              valueListenable: AppPrefs.doneEpisodes,
+              builder: (context, done, _) => ListView.separated(
+                padding: EdgeInsets.fromLTRB(16, 8, 16, 24 + bottomInset(context)),
+                itemCount: items.length,
+                separatorBuilder: (_, _) => const SizedBox(height: 8),
+                itemBuilder: (context, i) {
+                  final it = items[i];
+                  final d = it.dialogue;
+                  if (d == null) return _cardsRow(context, it);
+                  final repo = it.repo!;
+                  final isDone = done.contains('${repo.key}:${d.ref}');
+                  return Container(
+                    decoration: _card(),
+                    child: Material(
+                      color: Colors.transparent,
+                      child: ListTile(
+                        // 편 화면 = 만화책 읽기형 리더 — 전체 화면
+                        onTap: () => openFull(context, (_) => EpisodeScreen(dialogue: d, repository: repo, emoji: TodayCut.emojiOf(repo))),
+                        leading: Text(TodayCut.emojiOf(repo), style: const TextStyle(fontSize: 22)),
+                        title: Text(d.title, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppTheme.ink)),
+                        subtitle: Text(d.scene.isNotEmpty ? d.scene : d.lines.first.vi,
+                            maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 11.5, color: AppTheme.muted, height: 1.3)),
+                        trailing: Locks.repo(repo)
+                            ? const Icon(Icons.lock_rounded, color: AppTheme.muted)
+                            : isDone
+                                ? const Icon(Icons.check_circle_rounded, color: AppTheme.langVi)
+                                : Text('${d.lines.length}줄', style: const TextStyle(fontSize: 11, color: AppTheme.muted)),
+                      ),
+                    ),
+                  );
+                },
+              ),
+            );
+          },
+        ),
+      ),
+    );
+  }
+
+  Widget _cardsRow(BuildContext context, DomainItem it) => Container(
+        decoration: BoxDecoration(color: AppTheme.card, borderRadius: BorderRadius.circular(AppTheme.rLg), border: Border.all(color: AppTheme.line)),
+        child: Material(
+          color: Colors.transparent,
+          child: ListTile(
+            onTap: () => openFull(context, (_) => SceneFlashcardScreen(initialCat: it.cardCat!)),
+            leading: Text(it.cardEmoji ?? '🗂️', style: const TextStyle(fontSize: 22)),
+            title: Text('${it.cardLabel} 문장 카드', style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppTheme.ink)),
+            subtitle: Text('자주 쓰는 ${it.cardCount}문장 · 한글 보고 말하기', style: const TextStyle(fontSize: 11.5, color: AppTheme.muted)),
+            trailing: const Icon(Icons.style_outlined, color: AppTheme.muted),
+          ),
+        ),
+      );
+}

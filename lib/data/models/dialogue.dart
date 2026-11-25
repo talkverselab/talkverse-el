@@ -96,6 +96,9 @@ class Dialogue {
   final String? sceneF;
   String get scene => AppPrefs.isFemale ? (sceneF ?? sceneM) : sceneM;
 
+  /// 주제 묶음(새 회화: 편 파일 폴더 이름 friends·life·love·travel·work·culture·study). 옛 묶음은 빈 문자열.
+  final String domain;
+
   /// 편 참조 문자열 — 지도·이어서 읽기·장면 컷 매니페스트가 쓰는 값.
   String get ref => key ?? '$id';
 
@@ -109,6 +112,7 @@ class Dialogue {
     required this.twist,
     required this.lines,
     this.targets = const [],
+    this.domain = '',
   }) : sceneM = scene;
 
   static List<Lemma>? _lemmas(dynamic v) =>
@@ -120,10 +124,11 @@ class Dialogue {
   };
 
   /// 새 스키마 편(turns[{num,speaker,tl,rd,ko,…}]). [n] = 목록 안 순번(정수 id 대용).
-  factory Dialogue.fromEpisode(Map<String, dynamic> j, int n) {
+  factory Dialogue.fromEpisode(Map<String, dynamic> j, int n, {String domain = ''}) {
     final turns = (j['turns'] as List<dynamic>? ?? const []).cast<Map<String, dynamic>>();
     final tw = turns.where((t) => t['twist'] == true).firstOrNull;
     return Dialogue(
+      domain: domain,
       key: j['id'] as String,
       scene: j['scene'] as String? ?? '',
       sceneF: j['scene_f'] as String?,

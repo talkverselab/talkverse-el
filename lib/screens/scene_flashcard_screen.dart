@@ -15,7 +15,9 @@ import '../widgets/dream_sky.dart';
 /// 카테고리 칩으로 필터. 앞=한국어 → 탭 플립 → 뒤=베트남어 + [독음] + 발음(남부 여성).
 /// "한글 보고 베트남어 말하기" 산출형.
 class SceneFlashcardScreen extends StatefulWidget {
-  const SceneFlashcardScreen({super.key});
+  /// 처음 고를 카테고리(cafe·pub·club·praise·date) — 회화 주제 목록 사이에 낀 문장 카드에서 열 때.
+  final String initialCat;
+  const SceneFlashcardScreen({super.key, this.initialCat = 'all'});
 
   @override
   State<SceneFlashcardScreen> createState() => _SceneFlashcardScreenState();
@@ -50,7 +52,7 @@ class _SceneFlashcardScreenState extends State<SceneFlashcardScreen>
       setState(() {
         _cats = deck.cats;
         _all = deck.cards;
-        _selectCat('all');
+        _selectCat(deck.cats.any((c) => c.key == widget.initialCat) ? widget.initialCat : 'all');
       });
     });
   }

@@ -100,7 +100,8 @@ class DialogueRepository {
     final out = <Dialogue>[];
     for (var i = 0; i < files.length; i++) {
       final e = json.decode(await _read('$base${files[i]}')) as Map<String, dynamic>;
-      out.add(Dialogue.fromEpisode(e, i + 1));
+      final seg = files[i].split('/');
+      out.add(Dialogue.fromEpisode(e, i + 1, domain: seg.length >= 3 ? seg[seg.length - 2] : ''));
     }
     _cache[d] = out;
     return out;
