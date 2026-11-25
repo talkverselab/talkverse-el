@@ -102,7 +102,7 @@ adb -s R3CY20HDN2K install --user 0 -r <apk>
 - 아래는 베트남어만의 규칙이다.
 
 **기본 변이 = 남부(호치민) 구어.** 남부형 우선(vậy·nha·hông·thiệt·qua), 북부색 종결사(nhé·nhỉ·thế·đấy·cơ)는 쓰지 않는다.
-음성: 회화 생성 음성은 남부 = **vbee**(2026-11-25 사용자 결정 「VieNeu-TTS 남부 프리셋 안되겠다 VBEE로 해」 — 그 전 VieNeu 음성 126편은 한꺼번에 다시 만들 때까지 그대로 둠, 지금은 만들지 않음), 북부 = MOSS(`tools/tts/run_all.py --lang vin`). 옛 문장 음성은 vbee(`sg_male_minhhoang` / `sg_female_thaotrinh`, 키 Doppler `VBEE_TOKEN`·`VBEE_APP_ID`). 북부판 대사는 별도 파일로 둔다.
+음성: 회화 생성 음성은 남부 = **vbee**(`tools/tts/vbee_make.py` → `pack.py --upload`, 묶음 실행 `~/tts_work/vi/vbee_all.sh`. 2026-11-23 df1c4ad 에 126편을 vbee 로 다시 올림 — 그 전 VieNeu 는 안 씀. 남자 목소리 하나·여자 목소리 하나뿐이라 같은 성별 두 화자는 목소리가 같다. 사용자 11-25 「지금 만들지 마, 나중에 한 번에」), 북부 = MOSS(`tools/tts/run_all.py --lang vin`). 옛 문장 음성은 vbee(`sg_male_minhhoang` / `sg_female_thaotrinh`, 키 Doppler `VBEE_TOKEN`·`VBEE_APP_ID`). 북부판 대사는 별도 파일로 둔다.
 
 **한글 독음(`read`)**: 줄마다 필수. 단어 단위로 공백을 맞춰 적고(vi 단어 수 = read 토큰 수), 남부 발음으로 적는다.
 `tool/viet_read_south.py` 가 북부식 초성을 남부식으로 고친다:
