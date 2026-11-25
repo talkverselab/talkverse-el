@@ -1,0 +1,905 @@
+{
+ "_meta": "L0 — L0·L1 절벽 낱말(1–115위)만으로 된 자주 쓰는 문장 100개(남부, Claude 작성 2026-11-25, 사용자 「그걸로 L0 만들고」). 사용자 리뷰·Gemini 검토 전. id 는 리뷰 아티팩트 번호와 같다.",
+ "sentences": [
+  {
+   "id": "s07",
+   "group": "인사",
+   "vi": "Ăn rồi.",
+   "rd": "안 로이.",
+   "ko": "먹었어요.",
+   "syllables": 2,
+   "level": "L0"
+  },
+  {
+   "id": "s08",
+   "group": "고마움·미안함",
+   "vi": "Cảm ơn.",
+   "rd": "깜 언.",
+   "ko": "고마워요.",
+   "syllables": 2,
+   "level": "L1"
+  },
+  {
+   "id": "s09",
+   "group": "고마움·미안함",
+   "vi": "Cảm ơn nhiều nha.",
+   "rd": "깜 언 니에우 냐.",
+   "ko": "정말 고마워요.",
+   "syllables": 4,
+   "level": "L1"
+  },
+  {
+   "id": "s12",
+   "group": "고마움·미안함",
+   "vi": "Không sao đâu.",
+   "rd": "콩 싸오 더우.",
+   "ko": "괜찮아요.",
+   "syllables": 3,
+   "level": "L0"
+  },
+  {
+   "id": "s13",
+   "group": "대답",
+   "vi": "Dạ.",
+   "rd": "야.",
+   "ko": "네.",
+   "syllables": 1,
+   "level": "L0"
+  },
+  {
+   "id": "s14",
+   "group": "대답",
+   "vi": "Dạ không.",
+   "rd": "야 콩.",
+   "ko": "아니요.",
+   "syllables": 2,
+   "level": "L0"
+  },
+  {
+   "id": "s15",
+   "group": "대답",
+   "vi": "Đúng rồi.",
+   "rd": "둥 로이.",
+   "ko": "맞아요.",
+   "syllables": 2,
+   "level": "L0"
+  },
+  {
+   "id": "s16",
+   "group": "대답",
+   "vi": "Được rồi.",
+   "rd": "득 로이.",
+   "ko": "됐어요. · 알겠어요.",
+   "syllables": 2,
+   "level": "L0"
+  },
+  {
+   "id": "s17",
+   "group": "대답",
+   "vi": "Không được.",
+   "rd": "콩 득.",
+   "ko": "안 돼요.",
+   "syllables": 2,
+   "level": "L0"
+  },
+  {
+   "id": "s18",
+   "group": "대답",
+   "vi": "Biết rồi.",
+   "rd": "비엣 로이.",
+   "ko": "알았어요.",
+   "syllables": 2,
+   "level": "L0"
+  },
+  {
+   "id": "s19",
+   "group": "대답",
+   "vi": "Em không biết.",
+   "rd": "엠 콩 비엣.",
+   "ko": "저는 몰라요.",
+   "syllables": 3,
+   "level": "L0"
+  },
+  {
+   "id": "s22",
+   "group": "대답",
+   "vi": "Cũng được.",
+   "rd": "꿍 득.",
+   "ko": "그것도 괜찮아요.",
+   "syllables": 2,
+   "level": "L0"
+  },
+  {
+   "id": "s23",
+   "group": "묻기",
+   "vi": "Cái gì vậy?",
+   "rd": "까이 이 버이?",
+   "ko": "뭐예요?",
+   "syllables": 3,
+   "level": "L0"
+  },
+  {
+   "id": "s24",
+   "group": "묻기",
+   "vi": "Sao vậy?",
+   "rd": "싸오 버이?",
+   "ko": "왜 그래요?",
+   "syllables": 2,
+   "level": "L0"
+  },
+  {
+   "id": "s25",
+   "group": "묻기",
+   "vi": "Ở đâu vậy?",
+   "rd": "어 더우 버이?",
+   "ko": "어디예요?",
+   "syllables": 3,
+   "level": "L0"
+  },
+  {
+   "id": "s26",
+   "group": "묻기",
+   "vi": "Ai vậy?",
+   "rd": "아이 버이?",
+   "ko": "누구예요?",
+   "syllables": 2,
+   "level": "L0"
+  },
+  {
+   "id": "s27",
+   "group": "묻기",
+   "vi": "Khi nào?",
+   "rd": "키 나오?",
+   "ko": "언제요?",
+   "syllables": 2,
+   "level": "L1"
+  },
+  {
+   "id": "s28",
+   "group": "묻기",
+   "vi": "Mấy giờ rồi?",
+   "rd": "머이 여 로이?",
+   "ko": "몇 시예요?",
+   "syllables": 3,
+   "level": "L1"
+  },
+  {
+   "id": "s31",
+   "group": "묻기",
+   "vi": "Vậy hả?",
+   "rd": "버이 하?",
+   "ko": "그래요?",
+   "syllables": 2,
+   "level": "L0"
+  },
+  {
+   "id": "s32",
+   "group": "묻기",
+   "vi": "Có chuyện gì vậy?",
+   "rd": "꼬 쭈옌 이 버이?",
+   "ko": "무슨 일이에요?",
+   "syllables": 4,
+   "level": "L0"
+  },
+  {
+   "id": "s33",
+   "group": "부탁",
+   "vi": "Cho em cái này.",
+   "rd": "쪼 엠 까이 나이.",
+   "ko": "이거 주세요.",
+   "syllables": 4,
+   "level": "L0"
+  },
+  {
+   "id": "s36",
+   "group": "부탁",
+   "vi": "Nói lại đi.",
+   "rd": "노이 라이 디.",
+   "ko": "다시 말해 줘요.",
+   "syllables": 3,
+   "level": "L0"
+  },
+  {
+   "id": "s38",
+   "group": "부탁",
+   "vi": "Từ từ thôi.",
+   "rd": "뜨 뜨 토이.",
+   "ko": "천천히요.",
+   "syllables": 3,
+   "level": "L1"
+  },
+  {
+   "id": "s40",
+   "group": "가고 오기",
+   "vi": "Đi đâu đó?",
+   "rd": "디 더우 도?",
+   "ko": "어디 가요?",
+   "syllables": 3,
+   "level": "L0"
+  },
+  {
+   "id": "s41",
+   "group": "가고 오기",
+   "vi": "Đi thôi.",
+   "rd": "디 토이.",
+   "ko": "가요.",
+   "syllables": 2,
+   "level": "L0"
+  },
+  {
+   "id": "s43",
+   "group": "가고 오기",
+   "vi": "Về nha.",
+   "rd": "베 냐.",
+   "ko": "갈게요.",
+   "syllables": 2,
+   "level": "L0"
+  },
+  {
+   "id": "s45",
+   "group": "느낌",
+   "vi": "Trời ơi!",
+   "rd": "쩌이 어이!",
+   "ko": "세상에!",
+   "syllables": 2,
+   "level": "L0"
+  },
+  {
+   "id": "s46",
+   "group": "느낌",
+   "vi": "Hay quá!",
+   "rd": "하이 꽈!",
+   "ko": "멋지다! · 재밌다!",
+   "syllables": 2,
+   "level": "L1"
+  },
+  {
+   "id": "s50",
+   "group": "느낌",
+   "vi": "Hết rồi.",
+   "rd": "헷 로이.",
+   "ko": "다 떨어졌어요. · 끝났어요.",
+   "syllables": 2,
+   "level": "L0"
+  },
+  {
+   "id": "s52",
+   "group": "대답",
+   "vi": "Không phải.",
+   "rd": "콩 파이.",
+   "ko": "아니에요.",
+   "syllables": 2,
+   "level": "L0"
+  },
+  {
+   "id": "s53",
+   "group": "대답",
+   "vi": "Có chứ.",
+   "rd": "꼬 쯔.",
+   "ko": "그럼요.",
+   "syllables": 2,
+   "level": "L0"
+  },
+  {
+   "id": "s54",
+   "group": "대답",
+   "vi": "Không có.",
+   "rd": "콩 꼬.",
+   "ko": "없어요.",
+   "syllables": 2,
+   "level": "L0"
+  },
+  {
+   "id": "s56",
+   "group": "대답",
+   "vi": "Không biết nữa.",
+   "rd": "콩 비엣 느어.",
+   "ko": "글쎄, 모르겠어요.",
+   "syllables": 3,
+   "level": "L0"
+  },
+  {
+   "id": "s57",
+   "group": "대답",
+   "vi": "Sao cũng được.",
+   "rd": "싸오 꿍 득.",
+   "ko": "아무래도 좋아요.",
+   "syllables": 3,
+   "level": "L0"
+  },
+  {
+   "id": "s61",
+   "group": "묻기",
+   "vi": "Cái này là gì?",
+   "rd": "까이 나이 라 이?",
+   "ko": "이게 뭐예요?",
+   "syllables": 4,
+   "level": "L0"
+  },
+  {
+   "id": "s62",
+   "group": "묻기",
+   "vi": "Cái nào?",
+   "rd": "까이 나오?",
+   "ko": "어느 거요?",
+   "syllables": 2,
+   "level": "L0"
+  },
+  {
+   "id": "s63",
+   "group": "묻기",
+   "vi": "Của ai vậy?",
+   "rd": "꾸어 아이 버이?",
+   "ko": "누구 거예요?",
+   "syllables": 3,
+   "level": "L0"
+  },
+  {
+   "id": "s64",
+   "group": "묻기",
+   "vi": "Làm gì đó?",
+   "rd": "람 이 도?",
+   "ko": "뭐 해요?",
+   "syllables": 3,
+   "level": "L0"
+  },
+  {
+   "id": "s65",
+   "group": "묻기",
+   "vi": "Làm sao đây?",
+   "rd": "람 싸오 더이?",
+   "ko": "어떡하죠?",
+   "syllables": 3,
+   "level": "L0"
+  },
+  {
+   "id": "s66",
+   "group": "묻기",
+   "vi": "Có không?",
+   "rd": "꼬 콩?",
+   "ko": "있어요?",
+   "syllables": 2,
+   "level": "L0"
+  },
+  {
+   "id": "s67",
+   "group": "묻기",
+   "vi": "Được không?",
+   "rd": "득 콩?",
+   "ko": "돼요?",
+   "syllables": 2,
+   "level": "L0"
+  },
+  {
+   "id": "s68",
+   "group": "묻기",
+   "vi": "Đúng không?",
+   "rd": "둥 콩?",
+   "ko": "맞죠?",
+   "syllables": 2,
+   "level": "L0"
+  },
+  {
+   "id": "s69",
+   "group": "묻기",
+   "vi": "Còn không?",
+   "rd": "꼰 콩?",
+   "ko": "남았어요?",
+   "syllables": 2,
+   "level": "L0"
+  },
+  {
+   "id": "s71",
+   "group": "묻기",
+   "vi": "Tới chưa?",
+   "rd": "떠이 쯔어?",
+   "ko": "도착했어요?",
+   "syllables": 2,
+   "level": "L0"
+  },
+  {
+   "id": "s73",
+   "group": "부탁",
+   "vi": "Cho em một cái.",
+   "rd": "쪼 엠 못 까이.",
+   "ko": "하나 주세요.",
+   "syllables": 4,
+   "level": "L0"
+  },
+  {
+   "id": "s75",
+   "group": "부탁",
+   "vi": "Lại đây nè.",
+   "rd": "라이 더이 네.",
+   "ko": "이리 와요.",
+   "syllables": 3,
+   "level": "L0"
+  },
+  {
+   "id": "s77",
+   "group": "부탁",
+   "vi": "Ăn đi.",
+   "rd": "안 디.",
+   "ko": "먹어요.",
+   "syllables": 2,
+   "level": "L0"
+  },
+  {
+   "id": "s82",
+   "group": "부탁",
+   "vi": "Để em làm cho.",
+   "rd": "데 엠 람 쪼.",
+   "ko": "제가 해 줄게요.",
+   "syllables": 4,
+   "level": "L0"
+  },
+  {
+   "id": "s83",
+   "group": "가고 오기",
+   "vi": "Em về rồi nè.",
+   "rd": "엠 베 로이 네.",
+   "ko": "저 왔어요.",
+   "syllables": 4,
+   "level": "L0"
+  },
+  {
+   "id": "s84",
+   "group": "가고 오기",
+   "vi": "Tới rồi.",
+   "rd": "떠이 로이.",
+   "ko": "도착했어요.",
+   "syllables": 2,
+   "level": "L0"
+  },
+  {
+   "id": "s103",
+   "group": "인사",
+   "vi": "Anh ăn gì chưa?",
+   "rd": "안 안 이 쯔어?",
+   "ko": "뭐 좀 드셨어요?",
+   "syllables": 4,
+   "level": "L0"
+  },
+  {
+   "id": "s104",
+   "group": "인사",
+   "vi": "Em mới tới hả?",
+   "rd": "엠 머이 떠이 하?",
+   "ko": "방금 왔어요?",
+   "syllables": 4,
+   "level": "L0"
+  },
+  {
+   "id": "s112",
+   "group": "대답",
+   "vi": "Em cũng nghĩ vậy.",
+   "rd": "엠 꿍 응이 버이.",
+   "ko": "저도 그렇게 생각해요.",
+   "syllables": 4,
+   "level": "L1"
+  },
+  {
+   "id": "s114",
+   "group": "대답",
+   "vi": "Không có gì đâu.",
+   "rd": "콩 꼬 이 더우.",
+   "ko": "별거 아니에요.",
+   "syllables": 4,
+   "level": "L0"
+  },
+  {
+   "id": "s115",
+   "group": "대답",
+   "vi": "Không sao hết á.",
+   "rd": "콩 싸오 헷 아.",
+   "ko": "아무렇지 않아요.",
+   "syllables": 4,
+   "level": "L1"
+  },
+  {
+   "id": "s116",
+   "group": "대답",
+   "vi": "Để em nghĩ lại.",
+   "rd": "데 엠 응이 라이.",
+   "ko": "다시 생각해 볼게요.",
+   "syllables": 4,
+   "level": "L1"
+  },
+  {
+   "id": "s119",
+   "group": "대답",
+   "vi": "Đúng rồi đó anh.",
+   "rd": "둥 로이 도 안.",
+   "ko": "맞아요, 오빠.",
+   "syllables": 4,
+   "level": "L0"
+  },
+  {
+   "id": "s124",
+   "group": "대답",
+   "vi": "Cái nào cũng được.",
+   "rd": "까이 나오 꿍 득.",
+   "ko": "어느 거든 좋아요.",
+   "syllables": 4,
+   "level": "L0"
+  },
+  {
+   "id": "s125",
+   "group": "대답",
+   "vi": "Em làm được mà.",
+   "rd": "엠 람 득 마.",
+   "ko": "저 할 수 있어요.",
+   "syllables": 4,
+   "level": "L0"
+  },
+  {
+   "id": "s126",
+   "group": "대답",
+   "vi": "Không phải vậy đâu.",
+   "rd": "콩 파이 버이 더우.",
+   "ko": "그런 게 아니에요.",
+   "syllables": 4,
+   "level": "L0"
+  },
+  {
+   "id": "s128",
+   "group": "대답",
+   "vi": "Em biết rồi mà.",
+   "rd": "엠 비엣 로이 마.",
+   "ko": "알고 있다니까요.",
+   "syllables": 4,
+   "level": "L0"
+  },
+  {
+   "id": "s129",
+   "group": "대답",
+   "vi": "Ai mà biết được.",
+   "rd": "아이 마 비엣 득.",
+   "ko": "누가 알겠어요.",
+   "syllables": 4,
+   "level": "L0"
+  },
+  {
+   "id": "s130",
+   "group": "대답",
+   "vi": "Vậy thì thôi nha.",
+   "rd": "버이 티 토이 냐.",
+   "ko": "그럼 됐어요.",
+   "syllables": 4,
+   "level": "L0"
+  },
+  {
+   "id": "s131",
+   "group": "묻기",
+   "vi": "Nhà anh ở đâu?",
+   "rd": "냐 안 어 더우?",
+   "ko": "집이 어디예요?",
+   "syllables": 4,
+   "level": "L0"
+  },
+  {
+   "id": "s134",
+   "group": "묻기",
+   "vi": "Bây giờ mấy giờ rồi?",
+   "rd": "버이 여 머이 여 로이?",
+   "ko": "지금 몇 시예요?",
+   "syllables": 5,
+   "level": "L1"
+  },
+  {
+   "id": "s135",
+   "group": "묻기",
+   "vi": "Anh đang ở đâu vậy?",
+   "rd": "안 당 어 더우 버이?",
+   "ko": "지금 어디예요?",
+   "syllables": 5,
+   "level": "L1"
+  },
+  {
+   "id": "s136",
+   "group": "묻기",
+   "vi": "Anh đang làm gì vậy?",
+   "rd": "안 당 람 이 버이?",
+   "ko": "뭐 하고 있어요?",
+   "syllables": 5,
+   "level": "L1"
+  },
+  {
+   "id": "s138",
+   "group": "묻기",
+   "vi": "Khi nào anh về?",
+   "rd": "키 나오 안 베?",
+   "ko": "언제 돌아와요?",
+   "syllables": 4,
+   "level": "L1"
+  },
+  {
+   "id": "s139",
+   "group": "묻기",
+   "vi": "Mấy giờ mình đi?",
+   "rd": "머이 여 민 디?",
+   "ko": "몇 시에 가요?",
+   "syllables": 4,
+   "level": "L1"
+  },
+  {
+   "id": "s140",
+   "group": "묻기",
+   "vi": "Anh muốn ăn gì?",
+   "rd": "안 무온 안 이?",
+   "ko": "뭐 먹고 싶어요?",
+   "syllables": 4,
+   "level": "L0"
+  },
+  {
+   "id": "s142",
+   "group": "묻기",
+   "vi": "Anh có sao không?",
+   "rd": "안 꼬 싸오 콩?",
+   "ko": "괜찮아요?",
+   "syllables": 4,
+   "level": "L0"
+  },
+  {
+   "id": "s144",
+   "group": "묻기",
+   "vi": "Cái này ăn được không?",
+   "rd": "까이 나이 안 득 콩?",
+   "ko": "이거 먹어도 돼요?",
+   "syllables": 5,
+   "level": "L0"
+  },
+  {
+   "id": "s146",
+   "group": "묻기",
+   "vi": "Anh nói gì vậy?",
+   "rd": "안 노이 이 버이?",
+   "ko": "뭐라고 했어요?",
+   "syllables": 4,
+   "level": "L0"
+  },
+  {
+   "id": "s147",
+   "group": "묻기",
+   "vi": "Sao anh biết vậy?",
+   "rd": "싸오 안 비엣 버이?",
+   "ko": "어떻게 알았어요?",
+   "syllables": 4,
+   "level": "L0"
+  },
+  {
+   "id": "s152",
+   "group": "부탁",
+   "vi": "Cho em xin cái này.",
+   "rd": "쪼 엠 씬 까이 나이.",
+   "ko": "이거 주세요.",
+   "syllables": 5,
+   "level": "L1"
+  },
+  {
+   "id": "s159",
+   "group": "부탁",
+   "vi": "Anh chỉ em với.",
+   "rd": "안 찌 엠 버이.",
+   "ko": "좀 알려 주세요.",
+   "syllables": 4,
+   "level": "L0"
+  },
+  {
+   "id": "s160",
+   "group": "부탁",
+   "vi": "Mình đi ăn đi.",
+   "rd": "민 디 안 디.",
+   "ko": "우리 밥 먹으러 가요.",
+   "syllables": 4,
+   "level": "L0"
+  },
+  {
+   "id": "s162",
+   "group": "부탁",
+   "vi": "Ăn nhiều vô nha.",
+   "rd": "안 니에우 보 냐.",
+   "ko": "많이 먹어요.",
+   "syllables": 4,
+   "level": "L1"
+  },
+  {
+   "id": "s163",
+   "group": "부탁",
+   "vi": "Đừng nói vậy mà.",
+   "rd": "등 노이 버이 마.",
+   "ko": "그런 말 하지 마요.",
+   "syllables": 4,
+   "level": "L0"
+  },
+  {
+   "id": "s167",
+   "group": "부탁",
+   "vi": "Vô nhà đi anh.",
+   "rd": "보 냐 디 안.",
+   "ko": "들어오세요.",
+   "syllables": 4,
+   "level": "L1"
+  },
+  {
+   "id": "s177",
+   "group": "가고 오기",
+   "vi": "Em đi làm đây.",
+   "rd": "엠 디 람 더이.",
+   "ko": "일하러 가요.",
+   "syllables": 4,
+   "level": "L0"
+  },
+  {
+   "id": "s178",
+   "group": "가고 오기",
+   "vi": "Em về nhà đây.",
+   "rd": "엠 베 냐 더이.",
+   "ko": "집에 가요.",
+   "syllables": 4,
+   "level": "L0"
+  },
+  {
+   "id": "s179",
+   "group": "가고 오기",
+   "vi": "Mình về thôi anh.",
+   "rd": "민 베 토이 안.",
+   "ko": "이제 가요, 오빠.",
+   "syllables": 4,
+   "level": "L0"
+  },
+  {
+   "id": "s182",
+   "group": "가고 오기",
+   "vi": "Em ở nhà thôi.",
+   "rd": "엠 어 냐 토이.",
+   "ko": "그냥 집에 있어요.",
+   "syllables": 4,
+   "level": "L0"
+  },
+  {
+   "id": "s184",
+   "group": "가고 오기",
+   "vi": "Em chưa ăn gì hết.",
+   "rd": "엠 쯔어 안 이 헷.",
+   "ko": "아직 아무것도 안 먹었어요.",
+   "syllables": 5,
+   "level": "L0"
+  },
+  {
+   "id": "s198",
+   "group": "고마움·미안함",
+   "vi": "Cảm ơn anh nhiều nha.",
+   "rd": "깜 언 안 니에우 냐.",
+   "ko": "정말 고마워요, 오빠.",
+   "syllables": 5,
+   "level": "L1"
+  },
+  {
+   "id": "s207",
+   "group": "대답",
+   "vi": "Nếu được thì em sẽ đi.",
+   "rd": "네우 득 티 엠 쌔 디.",
+   "ko": "되면 갈게요.",
+   "syllables": 6,
+   "level": "L1"
+  },
+  {
+   "id": "s209",
+   "group": "대답",
+   "vi": "Em đã ăn ở đây rồi.",
+   "rd": "엠 다 안 어 더이 로이.",
+   "ko": "여기서 먹어 본 적 있어요.",
+   "syllables": 6,
+   "level": "L0"
+  },
+  {
+   "id": "s210",
+   "group": "대답",
+   "vi": "Nó nói như vậy đó anh.",
+   "rd": "노 노이 느 버이 도 안.",
+   "ko": "걔가 그렇게 말했어요.",
+   "syllables": 6,
+   "level": "L0"
+  },
+  {
+   "id": "s211",
+   "group": "대답",
+   "vi": "Em không nghe thấy gì hết.",
+   "rd": "엠 콩 응에 터이 이 헷.",
+   "ko": "아무것도 안 들려요.",
+   "syllables": 6,
+   "level": "L0"
+  },
+  {
+   "id": "s214",
+   "group": "묻기",
+   "vi": "Trong này có gì vậy anh?",
+   "rd": "쫑 나이 꼬 이 버이 안?",
+   "ko": "이 안에 뭐가 있어요?",
+   "syllables": 6,
+   "level": "L0"
+  },
+  {
+   "id": "s222",
+   "group": "부탁",
+   "vi": "Tụi mình đi ăn gì đi.",
+   "rd": "뚜이 민 디 안 이 디.",
+   "ko": "우리 뭐 먹으러 가요.",
+   "syllables": 6,
+   "level": "L1"
+  },
+  {
+   "id": "s231",
+   "group": "대답",
+   "vi": "Tôi không biết.",
+   "rd": "또이 콩 비엣.",
+   "ko": "저는 모릅니다.",
+   "syllables": 3,
+   "level": "L0"
+  },
+  {
+   "id": "s232",
+   "group": "대답",
+   "vi": "Cái này của em mà.",
+   "rd": "까이 나이 꾸어 엠 마.",
+   "ko": "이건 제 거예요.",
+   "syllables": 5,
+   "level": "L0"
+  },
+  {
+   "id": "s233",
+   "group": "대답",
+   "vi": "Em nói rồi mà.",
+   "rd": "엠 노이 로이 마.",
+   "ko": "말했잖아요.",
+   "syllables": 4,
+   "level": "L0"
+  },
+  {
+   "id": "s234",
+   "group": "묻기",
+   "vi": "Anh nghe thấy không?",
+   "rd": "안 응에 터이 콩?",
+   "ko": "들려요?",
+   "syllables": 4,
+   "level": "L0"
+  },
+  {
+   "id": "s235",
+   "group": "묻기",
+   "vi": "Vậy mình đi đâu giờ?",
+   "rd": "버이 민 디 더우 여?",
+   "ko": "그럼 우리 이제 어디 가요?",
+   "syllables": 5,
+   "level": "L0"
+  },
+  {
+   "id": "s236",
+   "group": "가고 오기",
+   "vi": "Má ơi, con về rồi nè.",
+   "rd": "마 어이, 꼰 베 로이 네.",
+   "ko": "엄마, 저 왔어요.",
+   "syllables": 6,
+   "level": "L0"
+  },
+  {
+   "id": "s237",
+   "group": "가고 오기",
+   "vi": "Em muốn về nhà.",
+   "rd": "엠 무온 베 냐.",
+   "ko": "집에 가고 싶어요.",
+   "syllables": 4,
+   "level": "L0"
+  },
+  {
+   "id": "s238",
+   "group": "가고 오기",
+   "vi": "Nhà em ở đây nè.",
+   "rd": "냐 엠 어 더이 네.",
+   "ko": "우리 집은 여기예요.",
+   "syllables": 5,
+   "level": "L0"
+  }
+ ]
+}
