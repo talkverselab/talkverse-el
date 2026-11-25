@@ -10,6 +10,7 @@ class SceneCardRepository {
   SceneCardRepository._();
 
   static const _assetPath = 'assets/data/sentences/vi_scene_cards.json';
+  static const hidden = {'pub', 'club'};
 
   SceneDeck? _cache;
   Future<SceneDeck>? _inflight;
@@ -29,7 +30,8 @@ class SceneCardRepository {
     final cards = ((map['cards'] as List<dynamic>?) ?? const [])
         .map((e) => SceneCard.fromJson(e as Map<String, dynamic>))
         .toList(growable: false);
-    final deck = SceneDeck(cats: cats, cards: cards);
+    // 12세 이용가: 술자리·클럽 묶음(pub·club)은 문장을 바꿀 때까지 앱에서 감춘다(사용자 2026-11-25 「12세버전으로」 — 자료는 그대로 둠)
+    final deck = SceneDeck(cats: cats.where((c) => !hidden.contains(c.key)).toList(growable: false), cards: cards.where((c) => !hidden.contains(c.cat)).toList(growable: false));
     _cache = deck;
     return deck;
   }

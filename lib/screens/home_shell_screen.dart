@@ -17,10 +17,8 @@ import 'custom_script_screen.dart' show kCustomScriptLive, CustomScriptEntryCard
 import 'dialect_select_screen.dart';
 import 'dialogue_home_screen.dart';
 import 'flashcard_screen.dart';
-import 'function_word_screen.dart';
 import 'keyboard_practice_screen.dart';
 import 'north_diff_screen.dart';
-import 'particle_screen.dart';
 import 'scene_flashcard_screen.dart';
 import 'sense_course_screen.dart';
 import 'tone_drill_screen.dart';
@@ -277,7 +275,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
           _hero(),
           _sec('복습'),
           _row(context, '📝', AppTheme.purple, '단어 퀴즈', '3단계 · 뜻·성조 4지선다 10문제', (_) => const WordQuizHome()),
-          _row(context, '🗂️', AppTheme.pink, '문장 카드', '자주 쓰는 200문장 · 한글 보고 말하기', (_) => const SceneFlashcardScreen(), full: true),
+          _row(context, '🗂️', AppTheme.pink, '문장 카드', '카페·칭찬·약속 문장 · 한글 보고 말하기', (_) => const SceneFlashcardScreen(), full: true),
         ],
       );
 
@@ -290,9 +288,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
           _row(context, '🗺️', AppTheme.green2, '동네 지도', '장소를 누르면 그곳의 회화가 펼쳐져요', (_) => const _MapScreen()),
           _sec('단어'),
           _row(context, '⛰️', AppTheme.orange, '절벽 단어 R1~R5', '회화 빈도 2,000위 · 20어 단원 · 그림 카드', (_) => const WordFreqScreen()),
-          _sec('문법'),
-          _row(context, '✨', AppTheme.purple, '종결사', 'nhé·nha·đó… 말맛', (_) => const ParticleScreen()),
-          _row(context, '🧩', AppTheme.green2, '기능어', 'được·cho·mà… 작은 단어들', (_) => const FunctionWordScreen()),
+          // 종결사·기능어는 「언어감각 익히기」 안에만 둔다(사용자 지시 2026-11-25 「종결사 기능어도 언어감각으로 넣어야 해」)
           _sec('발음'),
           _row(context, '🔤', AppTheme.blue, '알파벳·발음', '문자와 성조부터', (_) => const AlphabetScreen()),
           _row(context, '🧭', AppTheme.orange, AppPrefs.isSouth ? '북부 발음과의 차이' : '남부 발음과의 차이', '자주 쓰는 문장에서 남부·북부가 다르게 들리는 곳', (_) => const NorthDiffScreen(), key: const ValueKey('home-ns-diff')),
@@ -349,7 +345,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
                         fontWeight: FontWeight.w800,
                         letterSpacing: -0.7)),
                 const SizedBox(height: 4),
-                Text('299문장 · 기초부터 플러팅까지',
+                Text('자주 쓰는 한마디 299문장',
                     style: TextStyle(
                         color: AppTheme.ink.withValues(alpha: 0.78),
                         fontSize: 12.5,

@@ -28,7 +28,8 @@ void main() {
     expect(love.where((x) => x.repo == DialogueRepository.flirt).length, 10);
     expect(love.where((x) => x.cardCat != null).map((x) => x.cardCat).toSet(), {'praise', 'date'});
     expect(love.take(4).every((x) => x.repo == DialogueRepository.fresh), isTrue); // 앞 4편은 본편
-    expect(by['friends']!.where((x) => x.cardCat != null).length, 2);
+    expect(by['friends']!.where((x) => x.cardCat != null).map((x) => x.cardCat).toList(), ['cafe']); // 술자리·클럽 묶음은 감춤
+    expect(by.values.expand((x) => x).any((x) => x.cardCat == 'pub' || x.cardCat == 'club'), isFalse);
     final total = by.values.expand((x) => x).where((x) => x.repo == DialogueRepository.fresh).length;
     expect(total, 126);
   });
@@ -54,6 +55,8 @@ void main() {
       expect(find.text('언어감각 익히기'), findsOneWidget);
       expect(find.text('플러팅 팩'), findsNothing);
       expect(find.text('챗 대화'), findsNothing);
+      expect(find.text('종결사'), findsNothing); // 언어감각 익히기 안에만
+      expect(find.text('기능어'), findsNothing);
     });
   }
 
@@ -76,7 +79,8 @@ void main() {
     await t.pump();
     await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 300)));
     await t.pump(const Duration(milliseconds: 500));
-    expect(find.text('여행'), findsOneWidget);
+    expect(find.byKey(const ValueKey('dlg-map-R1')), findsOneWidget); // 레벨에 들어오면 도메인 지도가 먼저
+    await t.scrollUntilVisible(find.byKey(const ValueKey('dlg-domain-love')), 300, scrollable: find.byType(Scrollable).first);
     expect(find.text('연애'), findsOneWidget);
     await t.tap(find.byKey(const ValueKey('dlg-domain-love')));
     await t.pump();

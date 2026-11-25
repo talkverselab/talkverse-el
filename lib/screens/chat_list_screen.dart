@@ -18,7 +18,7 @@ class ChatListScreen extends StatefulWidget {
   const ChatListScreen({
     super.key,
     this.repository,
-    this.title = '챗 대화',
+    this.title = '언어교류앱 채팅',
     this.isBasics = false,
   });
 

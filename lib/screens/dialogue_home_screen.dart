@@ -9,6 +9,7 @@ import '../data/models/dialogue.dart';
 import '../data/repositories/dialogue_repository.dart';
 import '../data/repositories/scene_card_repository.dart';
 import '../widgets/dialect_toggle.dart';
+import '../widgets/home_map.dart';
 import '../widgets/today_cut.dart';
 import 'custom_script_screen.dart' show kCustomScriptLive, CustomScriptEntryCard;
 import 'episode_screen.dart';
@@ -21,6 +22,9 @@ class DialogueLevel {
   final String code, title, sub, emoji;
   final DialogueRepository repo;
   const DialogueLevel(this.code, this.title, this.sub, this.emoji, this.repo);
+
+  /// 이 레벨의 지도에 보일 회화 묶음(지도 자료 map_places.json 의 저장소 키).
+  Set<String> get mapRepos => code == 'R1' ? const {'new', 'flirt', 'r1'} : {repo.key};
 
   static final all = [
     DialogueLevel('R1', '1단계 · 기초 회화', '여행·생활 8줄 회화 · 한 줄 3~12음절', '🌱', DialogueRepository.fresh),
@@ -243,6 +247,12 @@ class DialogueLevelScreen extends StatelessWidget {
                       padding: EdgeInsets.fromLTRB(4, 0, 4, 8),
                       child: Text('이 레벨은 남부판만 있어요.', style: TextStyle(color: AppTheme.muted, fontSize: 12)),
                     ),
+                  // 레벨에 들어오면 먼저 동네 지도 — 장소 핀 = 주제(사용자 지시 2026-11-25 「레벨에 들어가면 도메인 지도가 나와야 해」)
+                  HomeMap(key: ValueKey('dlg-map-${level.code}'), repoKeys: level.mapRepos),
+                  const Padding(
+                    padding: EdgeInsets.fromLTRB(4, 18, 4, 8),
+                    child: Text('주제 목록으로 보기', style: TextStyle(color: AppTheme.muted, fontSize: 12.5, fontWeight: FontWeight.w700, letterSpacing: 0.5)),
+                  ),
                   for (final e in by.entries)
                     _DomainRow(
                       domain: e.key,

@@ -12,7 +12,7 @@ class DialogueRepository {
   static final DialogueRepository r2 = DialogueRepository._(
     'assets/data/dialogues/vi_r2_dialogues.json',
     'r2',
-    '챗 대화',
+    '언어교류앱 채팅',
   );
 
   /// R1 기초회화(상황 중심 8줄, 기능어·종결사 학습).
@@ -26,7 +26,7 @@ class DialogueRepository {
   static final DialogueRepository flirt = DialogueRepository._(
     'assets/data/dialogues/vi_flirt_dialogues.json',
     'flirt',
-    '플러팅 팩',
+    '연애 회화',
   );
 
   /// 새 회화(공통 원칙, 2026-11-03~) — `assets/data/dialogues/south/index.json` 이 편 파일 목록. 남부판만 있음.

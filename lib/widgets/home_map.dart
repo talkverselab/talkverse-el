@@ -44,7 +44,9 @@ class MapPlace {
 const double _mapAspect = 1168 / 784;
 
 class HomeMap extends StatefulWidget {
-  const HomeMap({super.key});
+  /// 보여 줄 회화 묶음(저장소 키: new·flirt·r1·r2). null 이면 전부. 회화 레벨 화면이 그 레벨 편만 보이게 쓴다 — 편이 없는 장소는 핀을 숨긴다.
+  final Set<String>? repoKeys;
+  const HomeMap({super.key, this.repoKeys});
   @override
   State<HomeMap> createState() => _HomeMapState();
 }
@@ -58,7 +60,14 @@ class _HomeMapState extends State<HomeMap> {
     return FutureBuilder<List<MapPlace>>(
       future: MapPlace.load(),
       builder: (context, snap) {
-        final places = snap.data ?? const <MapPlace>[];
+        final keys = widget.repoKeys;
+        final places = [
+          for (final p in snap.data ?? const <MapPlace>[])
+            if (keys == null)
+              p
+            else if (p.episodes.any((e) => keys.contains(e.split(':').first)))
+              MapPlace(id: p.id, name: p.name, topic: p.topic, emoji: p.emoji, x: p.x, y: p.y, episodes: [for (final e in p.episodes) if (keys.contains(e.split(':').first)) e]),
+        ];
         final sel = places.where((p) => p.id == _selected).firstOrNull ?? (wide && places.isNotEmpty ? places.first : null);
         final map = _MapCanvas(
           places: places,

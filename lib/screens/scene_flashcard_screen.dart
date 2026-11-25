@@ -146,7 +146,7 @@ class _SceneFlashcardScreenState extends State<SceneFlashcardScreen>
             icon: const Icon(Icons.close_rounded, color: AppTheme.ink),
           ),
           const Spacer(),
-          const Text('카페·펍·클럽 회화',
+          const Text('문장 카드',
               style: TextStyle(
                   color: AppTheme.ink,
                   fontSize: 18,

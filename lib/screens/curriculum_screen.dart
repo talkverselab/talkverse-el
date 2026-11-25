@@ -28,7 +28,7 @@ class CurLevel {
   bool get locked => Locks.stage(free);
 }
 
-const _legacyLevels = [CurLevel('1', '기초 회화'), CurLevel('2', '챗 대화', free: false)];
+const _legacyLevels = [CurLevel('1', '기초 회화'), CurLevel('2', '언어교류앱 채팅', free: false)];
 
 List<CurLevel> get curLevels {
   final st = CurriculumConfig.instance.stages;
