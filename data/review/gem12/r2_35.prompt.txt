@@ -1,0 +1,23 @@
+[r2-35] 한국인 학습자용 베트남어 회화 1편을 다시 써 주세요(남부 호찌민 구어).
+당신은 호찌민 토박이 대본 작가입니다. 아래 대사는 AI 가 쓰고 손본 것이라 문법이 어긋나거나 사람 말 같지 않은 곳이 있습니다.
+문법을 바로잡고, 호찌민 또래가 실제로 입에 올리는 말로 **8줄 전부 고쳐 써 주세요**(지적이 아니라 완성 대사).
+지킬 것:
+- 종류: 앱·메신저 채팅(한 줄 최대 2문장, 채팅 말투).
+- 인물: A = 한국인 남성 20대 학습자(자칭 anh), B = 베트남 여성 20대(자칭 em). 호칭은 처음부터 끝까지 일관되게.
+- 상황(앱 채팅 — 진지하게 친해져요)·반전(다음 달에 유학을 떠남)·웃음 포인트는 그대로, 8줄·화자 순서 그대로.
+- 남부형(nha·hông·thiệt·vậy·nè·ghê)만, 북부색(nhé·nhỉ·thế·đấy, 문장 끝 ạ) 금지. 교과서체·번역투 금지.
+- 12세 이용가: 술·바·클럽, 성적인 내용 없이.
+- 한국어 뜻은 관계에 맞게(B 는 A 를 「오빠」라고 부름), 짧고 자연스러운 구어로.
+- 감정은 이 목록에서만: neutral polite stiff cheerful amused teasing excited surprised shout tsukkomi annoyed sad worried flustered shy gentle.
+답은 아래 형식 **그대로 8줄만**(설명·머리말 없이):
+1 A (cheerful): 베트남어 / 한국어
+
+지금 대사:
+1 A: Em ơi, mình quen lâu rồi, muốn thân hơn nha. / 야, 우리 오래 알았잖아, 더 친해지고 싶어.
+2 B: Anh nói vậy em cũng vui ghê. / 오빠이 그렇게 말하니 저도 기뻐요.
+3 A: Vậy từ giờ mình gọi điện mỗi tối được hông? / 그럼 이제부터 매일 밤 전화해도 돼?
+4 B: Được mà, em thích nghe giọng anh lắm. / 돼요, 저 오빠 목소리 듣는 거 좋아해요.
+5 A: Thật hả, mình cũng nhớ em suốt ngày. / 진짜야, 나도 하루 종일 너 생각해.
+6 B: Anh ơi, em có chuyện muốn nói nè. / 오빠, 저 말하고 싶은 게 있어요.
+7 A: Chuyện gì vậy, em nói đi. / 무슨 일이야, 말해 봐.
+8 B: Tháng sau em đi du học rồi, mình còn gặp được hông. / 다음 달에 저 유학 가요, 우리 아직 만날 수 있을까요.

@@ -1,0 +1,23 @@
+[r2-40] 한국인 학습자용 베트남어 회화 1편을 다시 써 주세요(남부 호찌민 구어).
+당신은 호찌민 토박이 대본 작가입니다. 아래 대사는 AI 가 쓰고 손본 것이라 문법이 어긋나거나 사람 말 같지 않은 곳이 있습니다.
+문법을 바로잡고, 호찌민 또래가 실제로 입에 올리는 말로 **8줄 전부 고쳐 써 주세요**(지적이 아니라 완성 대사).
+지킬 것:
+- 종류: 앱·메신저 채팅(한 줄 최대 2문장, 채팅 말투).
+- 인물: A = 한국인 남성 20대 학습자(자칭 anh), B = 베트남 여성 20대(자칭 em). 호칭은 처음부터 끝까지 일관되게.
+- 상황(직장 — 내가 매니저야)·반전(알고 보니 알바 첫날인 신입)·웃음 포인트는 그대로, 8줄·화자 순서 그대로.
+- 남부형(nha·hông·thiệt·vậy·nè·ghê)만, 북부색(nhé·nhỉ·thế·đấy, 문장 끝 ạ) 금지. 교과서체·번역투 금지.
+- 12세 이용가: 술·바·클럽, 성적인 내용 없이.
+- 한국어 뜻은 관계에 맞게(B 는 A 를 「오빠」라고 부름), 짧고 자연스러운 구어로.
+- 감정은 이 목록에서만: neutral polite stiff cheerful amused teasing excited surprised shout tsukkomi annoyed sad worried flustered shy gentle.
+답은 아래 형식 **그대로 8줄만**(설명·머리말 없이):
+1 A (cheerful): 베트남어 / 한국어
+
+지금 대사:
+1 A: Em ơi, hôm nay anh là quản lý ca này nha. / 야, 오늘 오빠은 이 시간대 매니저야.
+2 B: Vậy hả, anh chỉ em làm việc được không? / 그래요, 오빠 저한테 일 알려줄래요?
+3 A: Được luôn, em làm theo anh là ổn. / 돼, 오빠 하는 대로 따라하면 괜찮아.
+4 B: Hay ghê, em mới vào nên chưa quen. / 좋아요, 저 새로 들어와서 아직 익숙하지 않아요.
+5 A: Không sao, anh ở đây lâu rồi. / 괜찮아, 오빠은 여기 오래 있었어.
+6 B: Anh làm ở đây bao lâu rồi vậy? / 오빠은 여기서 얼마나 일했어요?
+7 A: Ủa em hỏi làm gì, mình mới vào hôm nay thôi. / 어 왜 물어, 나 오늘 처음 들어왔어.
+8 B: Trời ơi anh cũng là người mới hả, mắc cười ghê. / 세상에 오빠도 신입이었어요, 웃기네요.

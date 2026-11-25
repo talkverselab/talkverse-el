@@ -1,0 +1,23 @@
+[r2-1] 한국인 학습자용 베트남어 회화 1편을 다시 써 주세요(남부 호찌민 구어).
+당신은 호찌민 토박이 대본 작가입니다. 아래 대사는 AI 가 쓰고 손본 것이라 문법이 어긋나거나 사람 말 같지 않은 곳이 있습니다.
+문법을 바로잡고, 호찌민 또래가 실제로 입에 올리는 말로 **8줄 전부 고쳐 써 주세요**(지적이 아니라 완성 대사).
+지킬 것:
+- 종류: 앱·메신저 채팅(한 줄 최대 2문장, 채팅 말투).
+- 인물: A = 한국인 남성 20대 학습자(자칭 anh), B = 베트남 여성 20대(자칭 em). 호칭은 처음부터 끝까지 일관되게.
+- 상황(앱 채팅 — 프로필 보고 첫 메시지)·반전(알고 보니 같은 학원 옆자리 사람)·웃음 포인트는 그대로, 8줄·화자 순서 그대로.
+- 남부형(nha·hông·thiệt·vậy·nè·ghê)만, 북부색(nhé·nhỉ·thế·đấy, 문장 끝 ạ) 금지. 교과서체·번역투 금지.
+- 12세 이용가: 술·바·클럽, 성적인 내용 없이.
+- 한국어 뜻은 관계에 맞게(B 는 A 를 「오빠」라고 부름), 짧고 자연스러운 구어로.
+- 감정은 이 목록에서만: neutral polite stiff cheerful amused teasing excited surprised shout tsukkomi annoyed sad worried flustered shy gentle.
+답은 아래 형식 **그대로 8줄만**(설명·머리말 없이):
+1 A (cheerful): 베트남어 / 한국어
+
+지금 대사:
+1 A: Chào em nha, profile em dễ thương quá. / 안녕, 프로필 진짜 귀엽다.
+2 B: Cảm ơn anh, anh cũng hay ghê. / 고마워요, 오빠도 괜찮네요.
+3 A: Em học tiếng Hàn hả, mình cũng đang học tiếng Việt. / 너 한국어 배우는구나, 나도 베트남어 배우는 중이야.
+4 B: Ủa thiệt hả, em cũng học tiếng Hàn ở học viện nè. / 어 진짜요, 저도 학원에서 한국어 배우고 있어요.
+5 A: Học viện nào vậy, mình thấy em quen quen. / 어느 학원이야, 왠지 낯이 익은데.
+6 B: Em ngồi gần cửa sổ, anh có thấy hông? / 저 창문 쪽 앉아 있는데, 오빠 봤어요?
+7 A: Ủa em là người ngồi cạnh mình hả, thiệt luôn. / 어 너 내 옆자리 사람이야, 진짜?
+8 B: Trời ơi mình chat trên app mà không nhận ra, mắc ghê nha. / 세상에 앱에서 채팅하면서 못 알아보다니, 부끄러워요.
