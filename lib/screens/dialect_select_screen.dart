@@ -36,7 +36,8 @@ class DialectSelectScreen extends StatelessWidget {
     } else {
       // 온보딩 경로: 로그인으로 되돌아가기
       Navigator.of(context).pushReplacement(
-          MaterialPageRoute<void>(builder: (_) => const LoginScreen()));
+        MaterialPageRoute<void>(builder: (_) => const LoginScreen()),
+      );
     }
   }
 
@@ -54,19 +55,26 @@ class DialectSelectScreen extends StatelessWidget {
                     alignment: Alignment.centerLeft,
                     child: IconButton(
                       onPressed: () => _back(context),
-                      icon: const Icon(Icons.arrow_back_rounded,
-                          color: AppTheme.ink),
+                      icon: const Icon(
+                        Icons.arrow_back_rounded,
+                        color: AppTheme.ink,
+                      ),
                     ),
                   ),
-                  const Text('어느 지역 말투로 배울까요?',
-                      style: TextStyle(
-                          color: AppTheme.ink,
-                          fontSize: 22,
-                          fontWeight: FontWeight.w900)),
+                  const Text(
+                    '어느 지역 말투로 배울까요?',
+                    style: TextStyle(
+                      color: AppTheme.ink,
+                      fontSize: 22,
+                      fontWeight: FontWeight.w900,
+                    ),
+                  ),
                   const SizedBox(height: 6),
-                  const Text('메뉴는 같고, 회화·어감만 선택한 지역 기준으로 나와요. (나중에 변경 가능)',
-                      textAlign: TextAlign.center,
-                      style: TextStyle(color: Colors.black54, fontSize: 13)),
+                  const Text(
+                    '메뉴는 같고, 회화·어감만 선택한 지역 기준으로 나와요. (나중에 변경 가능)',
+                    textAlign: TextAlign.center,
+                    style: TextStyle(color: Colors.black54, fontSize: 13),
+                  ),
                   const SizedBox(height: 16),
                   Expanded(
                     child: _RegionCard(
@@ -120,19 +128,32 @@ class _RegionCard extends StatelessWidget {
         clipBehavior: Clip.antiAlias,
         decoration: BoxDecoration(
           borderRadius: BorderRadius.circular(22),
-          border: Border.all(color: Colors.white.withValues(alpha: 0.8), width: 2),
+          border: Border.all(
+            color: Colors.white.withValues(alpha: 0.8),
+            width: 2,
+          ),
           boxShadow: [
             BoxShadow(
-                color: accent.withValues(alpha: 0.22),
-                blurRadius: 18,
-                offset: const Offset(0, 6)),
+              color: accent.withValues(alpha: 0.22),
+              blurRadius: 18,
+              offset: const Offset(0, 6),
+            ),
           ],
         ),
         child: Stack(
           fit: StackFit.expand,
           children: [
             // 하늘 + 스카이라인
-            CustomPaint(painter: _SkylinePainter(isSouth: isSouth)),
+            // 그림(없으면 옛 스카이라인)
+            Image.asset(
+              isSouth
+                  ? 'assets/images/dialect_hcmc.jpg'
+                  : 'assets/images/dialect_hanoi.jpg',
+              fit: BoxFit.cover,
+              alignment: const Alignment(0.3, 1),
+              errorBuilder: (_, _, _) =>
+                  CustomPaint(painter: _SkylinePainter(isSouth: isSouth)),
+            ),
             // 텍스트 오버레이
             Padding(
               padding: const EdgeInsets.all(18),
@@ -140,63 +161,87 @@ class _RegionCard extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Container(
-                    padding:
-                        const EdgeInsets.symmetric(horizontal: 12, vertical: 5),
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 12,
+                      vertical: 5,
+                    ),
                     decoration: BoxDecoration(
                       color: accent,
                       borderRadius: BorderRadius.circular(20),
                     ),
-                    child: Text(region,
-                        style: const TextStyle(
-                            color: Colors.white,
-                            fontSize: 14,
-                            fontWeight: FontWeight.w900)),
+                    child: Text(
+                      region,
+                      style: const TextStyle(
+                        color: Colors.white,
+                        fontSize: 14,
+                        fontWeight: FontWeight.w900,
+                      ),
+                    ),
                   ),
                   const SizedBox(height: 8),
-                  Text(city,
-                      style: TextStyle(
-                          color: AppTheme.ink,
-                          fontSize: 30,
-                          fontWeight: FontWeight.w900,
-                          shadows: [
-                            Shadow(
-                                color: Colors.white.withValues(alpha: 0.7),
-                                blurRadius: 8)
-                          ])),
+                  Text(
+                    city,
+                    style: TextStyle(
+                      color: AppTheme.ink,
+                      fontSize: 30,
+                      fontWeight: FontWeight.w900,
+                      shadows: [
+                        Shadow(
+                          color: Colors.white.withValues(alpha: 0.7),
+                          blurRadius: 8,
+                        ),
+                      ],
+                    ),
+                  ),
                   const Spacer(),
                   Row(
                     children: [
                       Container(
                         padding: const EdgeInsets.symmetric(
-                            horizontal: 12, vertical: 6),
+                          horizontal: 12,
+                          vertical: 6,
+                        ),
                         decoration: BoxDecoration(
                           color: Colors.white.withValues(alpha: 0.75),
                           borderRadius: BorderRadius.circular(14),
                         ),
-                        child: Text(sample,
-                            style: const TextStyle(
-                                color: AppTheme.ink,
-                                fontSize: 15,
-                                fontWeight: FontWeight.w800)),
+                        child: Text(
+                          sample,
+                          style: const TextStyle(
+                            color: AppTheme.ink,
+                            fontSize: 15,
+                            fontWeight: FontWeight.w800,
+                          ),
+                        ),
                       ),
                       const Spacer(),
                       Container(
                         padding: const EdgeInsets.symmetric(
-                            horizontal: 14, vertical: 8),
+                          horizontal: 14,
+                          vertical: 8,
+                        ),
                         decoration: BoxDecoration(
                           color: accent,
                           borderRadius: BorderRadius.circular(14),
                         ),
-                        child: const Row(children: [
-                          Text('선택',
+                        child: const Row(
+                          children: [
+                            Text(
+                              '선택',
                               style: TextStyle(
-                                  color: Colors.white,
-                                  fontSize: 14,
-                                  fontWeight: FontWeight.w900)),
-                          SizedBox(width: 4),
-                          Icon(Icons.arrow_forward_rounded,
-                              color: Colors.white, size: 18),
-                        ]),
+                                color: Colors.white,
+                                fontSize: 14,
+                                fontWeight: FontWeight.w900,
+                              ),
+                            ),
+                            SizedBox(width: 4),
+                            Icon(
+                              Icons.arrow_forward_rounded,
+                              color: Colors.white,
+                              size: 18,
+                            ),
+                          ],
+                        ),
                       ),
                     ],
                   ),
@@ -243,33 +288,44 @@ class _SkylinePainter extends CustomPainter {
         ..close();
       c.drawPath(tower, fill(const Color(0xFF1FA6A0)));
       c.drawOval(
-          Rect.fromCenter(
-              center: Offset(tx + 14, h * 0.40), width: 34, height: 12),
-          fill(const Color(0xFF7FD6D0)));
+        Rect.fromCenter(
+          center: Offset(tx + 14, h * 0.40),
+          width: 34,
+          height: 12,
+        ),
+        fill(const Color(0xFF7FD6D0)),
+      );
       // 콜로니얼(노란 건물 + 빨간 지붕 + 국기)
       final bx = w * 0.52;
       c.drawRect(
-          Rect.fromLTWH(bx - 40, h * 0.58, 80, groundY - h * 0.58),
-          fill(const Color(0xFFF6D365)));
+        Rect.fromLTWH(bx - 40, h * 0.58, 80, groundY - h * 0.58),
+        fill(const Color(0xFFF6D365)),
+      );
       final roof = Path()
         ..moveTo(bx - 46, h * 0.58)
         ..lineTo(bx, h * 0.50)
         ..lineTo(bx + 46, h * 0.58)
         ..close();
       c.drawPath(roof, fill(const Color(0xFFE05B49)));
-      c.drawRect(Rect.fromLTWH(bx - 1.5, h * 0.43, 3, h * 0.07),
-          fill(const Color(0xFF8A5A2B)));
+      c.drawRect(
+        Rect.fromLTWH(bx - 1.5, h * 0.43, 3, h * 0.07),
+        fill(const Color(0xFF8A5A2B)),
+      );
       _flag(c, Rect.fromLTWH(bx + 1.5, h * 0.43, 14, 9));
       // 유리 타워(파랑)
       c.drawRRect(
-          RRect.fromRectAndRadius(
-              Rect.fromLTWH(w * 0.68, h * 0.44, 30, groundY - h * 0.44),
-              const Radius.circular(4)),
-          fill(const Color(0xFF7FB4E6)));
+        RRect.fromRectAndRadius(
+          Rect.fromLTWH(w * 0.68, h * 0.44, 30, groundY - h * 0.44),
+          const Radius.circular(4),
+        ),
+        fill(const Color(0xFF7FB4E6)),
+      );
       // 노트르담(빨강 쌍탑)
       for (final dx in [w * 0.83, w * 0.88]) {
-        c.drawRect(Rect.fromLTWH(dx - 7, h * 0.55, 14, groundY - h * 0.55),
-            fill(const Color(0xFFC0392B)));
+        c.drawRect(
+          Rect.fromLTWH(dx - 7, h * 0.55, 14, groundY - h * 0.55),
+          fill(const Color(0xFFC0392B)),
+        );
         final sp = Path()
           ..moveTo(dx - 7, h * 0.55)
           ..lineTo(dx, h * 0.47)
@@ -287,16 +343,20 @@ class _SkylinePainter extends CustomPainter {
         ..lineTo(fx + 14, groundY)
         ..close();
       c.drawPath(flagTower, fill(const Color(0xFFC98A3C)));
-      c.drawRect(Rect.fromLTWH(fx - 1.5, h * 0.22, 3, h * 0.09),
-          fill(const Color(0xFF8A5A2B)));
+      c.drawRect(
+        Rect.fromLTWH(fx - 1.5, h * 0.22, 3, h * 0.09),
+        fill(const Color(0xFF8A5A2B)),
+      );
       _flag(c, Rect.fromLTWH(fx + 1.5, h * 0.22, 14, 9));
       // 탑 루아(거북탑) — 3단 누각
       final tx = w * 0.55;
       double ty = h * 0.50;
       double tw = 88;
       for (int i = 0; i < 3; i++) {
-        c.drawRect(Rect.fromLTWH(tx - tw / 2, ty, tw, h * 0.10),
-            fill(const Color(0xFFB8763A)));
+        c.drawRect(
+          Rect.fromLTWH(tx - tw / 2, ty, tw, h * 0.10),
+          fill(const Color(0xFFB8763A)),
+        );
         // 처마 지붕
         final eave = Path()
           ..moveTo(tx - tw / 2 - 8, ty)
@@ -309,10 +369,14 @@ class _SkylinePainter extends CustomPainter {
       }
       // 빨간 정자(One Pillar 느낌)
       final px = w * 0.82;
-      c.drawRect(Rect.fromLTWH(px - 5, h * 0.60, 10, groundY - h * 0.60),
-          fill(const Color(0xFF8A5A2B)));
-      c.drawRect(Rect.fromLTWH(px - 26, h * 0.52, 52, h * 0.09),
-          fill(const Color(0xFFD7263D)));
+      c.drawRect(
+        Rect.fromLTWH(px - 5, h * 0.60, 10, groundY - h * 0.60),
+        fill(const Color(0xFF8A5A2B)),
+      );
+      c.drawRect(
+        Rect.fromLTWH(px - 26, h * 0.52, 52, h * 0.09),
+        fill(const Color(0xFFD7263D)),
+      );
       final pr = Path()
         ..moveTo(px - 32, h * 0.52)
         ..lineTo(px, h * 0.45)
@@ -322,12 +386,16 @@ class _SkylinePainter extends CustomPainter {
     }
 
     // 땅 + 나무 (공통)
-    c.drawRect(Rect.fromLTWH(0, groundY, w, h - groundY),
-        fill(const Color(0xFFCBE3A8)));
+    c.drawRect(
+      Rect.fromLTWH(0, groundY, w, h - groundY),
+      fill(const Color(0xFFCBE3A8)),
+    );
     for (final tx in [w * 0.08, w * 0.44, w * 0.74, w * 0.95]) {
       c.drawCircle(Offset(tx, groundY - 10), 12, fill(const Color(0xFF8BC34A)));
-      c.drawRect(Rect.fromLTWH(tx - 2, groundY - 10, 4, 12),
-          fill(const Color(0xFF7A5230)));
+      c.drawRect(
+        Rect.fromLTWH(tx - 2, groundY - 10, 4, 12),
+        fill(const Color(0xFF7A5230)),
+      );
     }
   }
 
