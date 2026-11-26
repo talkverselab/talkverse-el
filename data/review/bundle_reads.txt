@@ -3,3 +3,4 @@ giảm=얌 bù=부 bè=배 hobby=허비
 cafe=까페 profile=프로파일 thật=텃 check=첵 quyết=꾸이엣 tiễn=띠엔 vội=보이
 ok=오케이 thông=통
 chức=쯕 hội=호이 lễ=레 tổ=또 khát=캇
+ lon=론 sung=숭 tệ=떼
