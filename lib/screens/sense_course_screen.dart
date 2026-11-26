@@ -4,6 +4,7 @@ import '../services/curriculum_config.dart';
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
+import 'package:http/http.dart' as http;
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:video_player/video_player.dart';
 
@@ -558,7 +559,10 @@ class _Memorize extends StatelessWidget {
         if (video.isNotEmpty) ...[
           LessonVideo(url: video),
           const SizedBox(height: 12),
-        ], // 영상 없으면 칸째 숨김(심사 2.1)
+        ] else
+          // 원고에 주소가 없으면 서버의 정해진 자리(sense_L<급>.mp4)를 본다.
+          // 거기 올리기만 하면 새 빌드 없이 보이고, 없으면 칸째 숨긴다(심사 2.1).
+          _ServerLessonVideo(lessonId: (lesson['id'] as String?) ?? ''),
         Container(
           padding: const EdgeInsets.all(12),
           decoration: BoxDecoration(
@@ -681,6 +685,50 @@ class _Memorize extends StatelessWidget {
 }
 
 /// 회차 영상 — 주소가 비었으면 「영상 준비 중」 칸, 있으면 서버에서 바로 틀기(앱에 넣지 않는다). 탭 = 재생/멈춤.
+/// 서버의 정해진 자리에 영상이 있으면 보여 준다 — 없으면 아무것도 안 그린다.
+class _ServerLessonVideo extends StatefulWidget {
+  final String lessonId; // 'L3-talk'
+  const _ServerLessonVideo({required this.lessonId});
+
+  static String? urlFor(String lessonId) {
+    final m = RegExp(r'^L(\d+)-talk$').firstMatch(lessonId);
+    if (m == null) return null;
+    return 'https://auth.talkverse.uk/art/video/vi/sense_L${m.group(1)}.mp4';
+  }
+
+  @override
+  State<_ServerLessonVideo> createState() => _ServerLessonVideoState();
+}
+
+class _ServerLessonVideoState extends State<_ServerLessonVideo> {
+  bool _has = false;
+
+  @override
+  void initState() {
+    super.initState();
+    final url = _ServerLessonVideo.urlFor(widget.lessonId);
+    if (url == null) return;
+    () async {
+      try {
+        final r = await http
+            .head(Uri.parse(url))
+            .timeout(const Duration(seconds: 6));
+        if (r.statusCode == 200 && mounted) setState(() => _has = true);
+      } catch (_) {}
+    }();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final url = _ServerLessonVideo.urlFor(widget.lessonId);
+    if (!_has || url == null) return const SizedBox.shrink();
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 12),
+      child: LessonVideo(url: url),
+    );
+  }
+}
+
 class LessonVideo extends StatefulWidget {
   final String url;
   const LessonVideo({super.key, required this.url});
