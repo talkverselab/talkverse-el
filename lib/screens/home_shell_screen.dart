@@ -13,7 +13,8 @@ import '../widgets/curriculum_card.dart';
 import '../widgets/dream_sky.dart';
 import 'about_screen.dart';
 import 'alphabet_screen.dart';
-import 'custom_script_screen.dart' show kCustomScriptLive, CustomScriptEntryCard;
+import 'custom_script_screen.dart'
+    show kCustomScriptLive, CustomScriptEntryCard;
 import 'dialect_select_screen.dart';
 import 'dialogue_home_screen.dart';
 import 'flashcard_screen.dart';
@@ -66,8 +67,11 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
   }
 
   Future<void> _reselectDialect() async {
-    await Navigator.of(context, rootNavigator: true).push(MaterialPageRoute<void>(
-        builder: (_) => const DialectSelectScreen(reselect: true)));
+    await Navigator.of(context, rootNavigator: true).push(
+      MaterialPageRoute<void>(
+        builder: (_) => const DialectSelectScreen(reselect: true),
+      ),
+    );
     if (mounted) setState(() {});
   }
 
@@ -78,26 +82,52 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
       surfaceTintColor: Colors.transparent,
       elevation: 0,
       centerTitle: false,
-      title: Row(mainAxisSize: MainAxisSize.min, children: [
-        // 언어 배지 — talkverse.uk 베트남어 카드색
-        Container(width: 9, height: 9, decoration: const BoxDecoration(color: AppTheme.langVi, shape: BoxShape.circle)),
-        const SizedBox(width: 7),
-        const Flexible(
-          child: FittedBox(
-            fit: BoxFit.scaleDown,
-            alignment: Alignment.centerLeft,
-            child: Text('베트남어 유니버스', style: TextStyle(color: AppTheme.ink, fontSize: 20, fontWeight: FontWeight.w800, letterSpacing: -0.6)),
+      title: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          // 언어 배지 — talkverse.uk 베트남어 카드색
+          Container(
+            width: 9,
+            height: 9,
+            decoration: const BoxDecoration(
+              color: AppTheme.langVi,
+              shape: BoxShape.circle,
+            ),
           ),
+          const SizedBox(width: 7),
+          const Flexible(
+            child: FittedBox(
+              fit: BoxFit.scaleDown,
+              alignment: Alignment.centerLeft,
+              child: Text(
+                '베트남어 유니버스',
+                style: TextStyle(
+                  color: AppTheme.ink,
+                  fontSize: 20,
+                  fontWeight: FontWeight.w800,
+                  letterSpacing: -0.6,
+                ),
+              ),
+            ),
+          ),
+        ],
+      ),
+      actions: const [
+        Padding(
+          padding: EdgeInsets.only(right: 14),
+          child: Center(child: DialectToggle()),
         ),
-      ]),
-      actions: const [Padding(padding: EdgeInsets.only(right: 14), child: Center(child: DialectToggle()))],
+      ],
     );
-    final stack = IndexedStack(index: _tab, children: [
-      Builder(builder: _learn),
-      Builder(builder: _review),
-      Builder(builder: _explore),
-      Builder(builder: _me),
-    ]);
+    final stack = IndexedStack(
+      index: _tab,
+      children: [
+        Builder(builder: _learn),
+        Builder(builder: _review),
+        Builder(builder: _explore),
+        Builder(builder: _me),
+      ],
+    );
     // 폰(한 화면): 하단 탭 + 내용 전체 화면
     if (!isWide(context)) {
       return Scaffold(
@@ -110,7 +140,12 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
           selectedIndex: _tab,
           onDestinationSelected: (i) => setState(() => _tab = i),
           destinations: [
-            for (final t in _tabs) NavigationDestination(icon: Icon(t.$1), selectedIcon: Icon(t.$2), label: t.$3),
+            for (final t in _tabs)
+              NavigationDestination(
+                icon: Icon(t.$1),
+                selectedIcon: Icon(t.$2),
+                label: t.$3,
+              ),
           ],
         ),
       );
@@ -125,55 +160,102 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
         child: Scaffold(
           backgroundColor: AppTheme.washed,
           appBar: appBar,
-          body: Row(children: [
-            NavigationRail(
-              selectedIndex: _tab,
-              onDestinationSelected: (i) => setState(() => _tab = i),
-              labelType: w >= 900 ? NavigationRailLabelType.all : NavigationRailLabelType.selected,
-              backgroundColor: AppTheme.card,
-              indicatorColor: AppTheme.green,
-              selectedIconTheme: const IconThemeData(color: AppTheme.ink),
-              unselectedIconTheme: const IconThemeData(color: AppTheme.muted),
-              selectedLabelTextStyle: const TextStyle(color: AppTheme.ink, fontSize: 11, fontWeight: FontWeight.w700),
-              unselectedLabelTextStyle: const TextStyle(color: AppTheme.muted, fontSize: 11, fontWeight: FontWeight.w600),
-              destinations: [
-                for (final t in _tabs) NavigationRailDestination(icon: Icon(t.$1), selectedIcon: Icon(t.$2), label: Text(t.$3)),
-              ],
-              trailing: Expanded(
-                child: Align(
-                  alignment: Alignment.bottomCenter,
-                  child: Padding(
-                    padding: const EdgeInsets.only(bottom: 16),
-                    child: Builder(
-                      builder: (context) => InkWell(
-                        borderRadius: BorderRadius.circular(8),
-                        onTap: () => openPane(context, (_) => const AboutScreen()),
-                        child: const Padding(
-                          padding: EdgeInsets.symmetric(horizontal: 8, vertical: 6),
-                          child: Column(mainAxisSize: MainAxisSize.min, children: [
-                            Icon(Icons.info_outline, color: AppTheme.muted, size: 22),
-                            SizedBox(height: 4),
-                            Text('앱 소개', style: TextStyle(color: AppTheme.muted, fontSize: 11, fontWeight: FontWeight.w600)),
-                          ]),
+          body: Row(
+            children: [
+              NavigationRail(
+                selectedIndex: _tab,
+                onDestinationSelected: (i) => setState(() => _tab = i),
+                labelType: w >= 900
+                    ? NavigationRailLabelType.all
+                    : NavigationRailLabelType.selected,
+                backgroundColor: AppTheme.card,
+                indicatorColor: AppTheme.green,
+                selectedIconTheme: const IconThemeData(color: AppTheme.ink),
+                unselectedIconTheme: const IconThemeData(color: AppTheme.muted),
+                selectedLabelTextStyle: const TextStyle(
+                  color: AppTheme.ink,
+                  fontSize: 11,
+                  fontWeight: FontWeight.w700,
+                ),
+                unselectedLabelTextStyle: const TextStyle(
+                  color: AppTheme.muted,
+                  fontSize: 11,
+                  fontWeight: FontWeight.w600,
+                ),
+                destinations: [
+                  for (final t in _tabs)
+                    NavigationRailDestination(
+                      icon: Icon(t.$1),
+                      selectedIcon: Icon(t.$2),
+                      label: Text(t.$3),
+                    ),
+                ],
+                trailing: Expanded(
+                  child: Align(
+                    alignment: Alignment.bottomCenter,
+                    child: Padding(
+                      padding: const EdgeInsets.only(bottom: 16),
+                      child: Builder(
+                        builder: (context) => InkWell(
+                          borderRadius: BorderRadius.circular(8),
+                          onTap: () =>
+                              openPane(context, (_) => const AboutScreen()),
+                          child: const Padding(
+                            padding: EdgeInsets.symmetric(
+                              horizontal: 8,
+                              vertical: 6,
+                            ),
+                            child: Column(
+                              mainAxisSize: MainAxisSize.min,
+                              children: [
+                                Icon(
+                                  Icons.info_outline,
+                                  color: AppTheme.muted,
+                                  size: 22,
+                                ),
+                                SizedBox(height: 4),
+                                Text(
+                                  '앱 소개',
+                                  style: TextStyle(
+                                    color: AppTheme.muted,
+                                    fontSize: 11,
+                                    fontWeight: FontWeight.w600,
+                                  ),
+                                ),
+                              ],
+                            ),
+                          ),
                         ),
                       ),
                     ),
                   ),
                 ),
               ),
-            ),
-            const VerticalDivider(width: 1, thickness: 1, color: AppTheme.line),
-            SizedBox(width: left, child: stack),
-            const VerticalDivider(width: 1, thickness: 1, color: AppTheme.line),
-            Expanded(
-              child: ClipRect(
-                child: Navigator(
-                  key: _pane,
-                  onGenerateInitialRoutes: (_, _) => [MaterialPageRoute<void>(builder: (_) => const _PanePlaceholder())],
+              const VerticalDivider(
+                width: 1,
+                thickness: 1,
+                color: AppTheme.line,
+              ),
+              SizedBox(width: left, child: stack),
+              const VerticalDivider(
+                width: 1,
+                thickness: 1,
+                color: AppTheme.line,
+              ),
+              Expanded(
+                child: ClipRect(
+                  child: Navigator(
+                    key: _pane,
+                    onGenerateInitialRoutes: (_, _) => [
+                      MaterialPageRoute<void>(
+                        builder: (_) => const _PanePlaceholder(),
+                      ),
+                    ],
+                  ),
                 ),
               ),
-            ),
-          ]),
+            ],
+          ),
         ),
       ),
     );
@@ -182,120 +264,291 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
   // ───────────────────────── 공통 조각 ─────────────────────────
 
   Widget _sec(String title) => Padding(
-        padding: const EdgeInsets.fromLTRB(2, 16, 2, 8),
-        child: Text(title, style: const TextStyle(color: AppTheme.muted, fontSize: 12.5, fontWeight: FontWeight.w700, letterSpacing: 0.5)),
-      );
+    padding: const EdgeInsets.fromLTRB(2, 16, 2, 8),
+    child: Text(
+      title,
+      style: const TextStyle(
+        color: AppTheme.muted,
+        fontSize: 12.5,
+        fontWeight: FontWeight.w700,
+        letterSpacing: 0.5,
+      ),
+    ),
+  );
 
   /// 탭 안의 한 줄(카드) — 그림 칸 + 제목·부제 + 꺾쇠. 누르면 오른쪽 칸(넓은 화면) 또는 push.
-  Widget _row(BuildContext context, String emoji, Color bg, String title, String sub, WidgetBuilder screen, {bool full = false, Key? key}) => Padding(
-        padding: const EdgeInsets.only(bottom: 8),
-        child: Container(
-          decoration: BoxDecoration(
-            color: AppTheme.paper,
-            borderRadius: BorderRadius.circular(12),
-            border: Border.all(color: AppTheme.line),
-            boxShadow: AppTheme.shadow,
-          ),
-          child: Material(
-            color: Colors.transparent,
-            child: InkWell(
-              key: key,
-              borderRadius: BorderRadius.circular(12),
-              onTap: () => full ? openFull(context, screen) : openPane(context, screen),
-              child: Padding(
-                padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
-                child: Row(children: [
-                  Container(
-                    width: 40,
-                    height: 40,
-                    alignment: Alignment.center,
-                    decoration: BoxDecoration(color: bg, borderRadius: BorderRadius.circular(11)),
-                    child: Text(emoji, style: const TextStyle(fontSize: 20)),
+  Widget _row(
+    BuildContext context,
+    String emoji,
+    Color bg,
+    String title,
+    String sub,
+    WidgetBuilder screen, {
+    bool full = false,
+    Key? key,
+  }) => Padding(
+    padding: const EdgeInsets.only(bottom: 8),
+    child: Container(
+      decoration: BoxDecoration(
+        color: AppTheme.paper,
+        borderRadius: BorderRadius.circular(12),
+        border: Border.all(color: AppTheme.line),
+        boxShadow: AppTheme.shadow,
+      ),
+      child: Material(
+        color: Colors.transparent,
+        child: InkWell(
+          key: key,
+          borderRadius: BorderRadius.circular(12),
+          onTap: () =>
+              full ? openFull(context, screen) : openPane(context, screen),
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
+            child: Row(
+              children: [
+                Container(
+                  width: 40,
+                  height: 40,
+                  alignment: Alignment.center,
+                  decoration: BoxDecoration(
+                    color: bg,
+                    borderRadius: BorderRadius.circular(11),
                   ),
-                  const SizedBox(width: 12),
-                  Expanded(
-                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                      Text(title, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(color: AppTheme.ink, fontSize: 14.5, fontWeight: FontWeight.w700)),
+                  child: Text(emoji, style: const TextStyle(fontSize: 20)),
+                ),
+                const SizedBox(width: 12),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        title,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(
+                          color: AppTheme.ink,
+                          fontSize: 14.5,
+                          fontWeight: FontWeight.w700,
+                        ),
+                      ),
                       const SizedBox(height: 2),
-                      Text(sub, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(color: AppTheme.muted, fontSize: 11.5)),
-                    ]),
+                      Text(
+                        sub,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(
+                          color: AppTheme.muted,
+                          fontSize: 11.5,
+                        ),
+                      ),
+                    ],
                   ),
-                  const Icon(Icons.chevron_right, color: AppTheme.muted, size: 20),
-                ]),
-              ),
+                ),
+                const Icon(
+                  Icons.chevron_right,
+                  color: AppTheme.muted,
+                  size: 20,
+                ),
+              ],
             ),
           ),
         ),
-      );
+      ),
+    ),
+  );
 
-  EdgeInsets _pad(BuildContext context) => EdgeInsets.fromLTRB(16, 8, 16, 24 + MediaQuery.paddingOf(context).bottom);
+  EdgeInsets _pad(BuildContext context) =>
+      EdgeInsets.fromLTRB(16, 8, 16, 24 + MediaQuery.paddingOf(context).bottom);
 
   // ───────────────────────── 배우기 ─────────────────────────
 
   Widget _learn(BuildContext context) {
-    return Stack(children: [
-      // 사이트 첫 화면처럼 위쪽만 파스텔 메시, 아래는 흰 바탕
-      const Positioned(top: 0, left: 0, right: 0, height: 260, child: DreamSky(child: SizedBox.expand())),
-      ListView(
-        padding: _pad(context),
-        children: [
-          const Padding(
-            padding: EdgeInsets.fromLTRB(2, 6, 2, 0),
-            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text('Xin chào!', style: TextStyle(color: AppTheme.ink, fontSize: 24, fontWeight: FontWeight.w800, letterSpacing: -0.5)),
-              SizedBox(height: 2),
-              Text('현지 또래가 진짜 쓰는 말로, 오늘의 5분', style: TextStyle(color: AppTheme.ink2, fontSize: 13, fontWeight: FontWeight.w500)),
-            ]),
-          ),
-          _sec('정규과정'),
-          _row(context, '🧠', AppTheme.sky, '언어감각 익히기', '영상 → 대화 통째로 외우기 · 종결사·기능어 포함', (_) => const SenseCourseScreen(), key: const ValueKey('home-sense')),
-          _sec('기초'),
-          _row(context, '🔤', AppTheme.blue, '알파벳·발음', '문자와 성조부터', (_) => const AlphabetScreen()),
-          _row(context, '🎙️', AppTheme.purple, '성조연습', '성조 조합 36개 · 낱말 2→3→4개 → 문장 · 따라 말하기', (_) => const ToneDrillHubScreen(), key: const ValueKey('home-tone-drill')),
-          _row(context, '⌨️', AppTheme.green2, '키보드 연습', '성조 넣는 법 · 단어·문장 따라 쓰기', (_) => const KeyboardPracticeScreen(), key: const ValueKey('home-keyboard')),
-          // 토크버스 커리큘럼 — 전 언어 공통 메뉴, 회화 메뉴 위(CURRICULUM_SPEC)
-          _sec('토크버스 커리큘럼'),
-          _row(context, '🗣️', AppTheme.green, 'L0 자주 쓰는 문장 200', '하루 20문장 · 2일차부터 누적 복습 · 2주에 80%', (_) => const L0CourseScreen(), key: const ValueKey('home-l0')),
-          const CurriculumCard(),
-          _sec('회화'),
-          _row(context, '💬', AppTheme.green, '주제별 회화', '레벨 → 주제 → 편 · 모든 문장 듣기 · 그림 컷', (_) => const DialogueHomeScreen(), key: const ValueKey('home-dialogue')),
-          // AI 회화 작성(맞춤 회화) — 작성기가 켜지고 사용자가 정할 때까지 숨김(CURRICULUM_SPEC §11)
-          if (kCustomScriptLive) const CustomScriptEntryCard(),
-          _sec('단어'),
-          _row(context, '⛰️', AppTheme.orange, '절벽 단어 R1~R5', '회화 빈도 2,000위 · 20어 단원 · 그림 카드', (_) => const WordFreqScreen()),
-        ],
-      ),
-    ]);
+    return Stack(
+      children: [
+        // 사이트 첫 화면처럼 위쪽만 파스텔 메시, 아래는 흰 바탕
+        const Positioned(
+          top: 0,
+          left: 0,
+          right: 0,
+          height: 260,
+          child: DreamSky(child: SizedBox.expand()),
+        ),
+        ListView(
+          padding: _pad(context),
+          children: [
+            const Padding(
+              padding: EdgeInsets.fromLTRB(2, 6, 2, 0),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    'Xin chào!',
+                    style: TextStyle(
+                      color: AppTheme.ink,
+                      fontSize: 24,
+                      fontWeight: FontWeight.w800,
+                      letterSpacing: -0.5,
+                    ),
+                  ),
+                  SizedBox(height: 2),
+                  Text(
+                    '현지 또래가 진짜 쓰는 말로, 오늘의 5분',
+                    style: TextStyle(
+                      color: AppTheme.ink2,
+                      fontSize: 13,
+                      fontWeight: FontWeight.w500,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+            _sec('정규과정'),
+            _row(
+              context,
+              '🧠',
+              AppTheme.sky,
+              '언어감각 익히기',
+              '영상 → 대화 통째로 외우기',
+              (_) => const SenseCourseScreen(),
+              key: const ValueKey('home-sense'),
+            ),
+            _sec('기초'),
+            _row(
+              context,
+              '🔤',
+              AppTheme.blue,
+              '알파벳·발음',
+              '문자와 성조부터',
+              (_) => const AlphabetScreen(),
+            ),
+            _row(
+              context,
+              '🎙️',
+              AppTheme.purple,
+              '성조연습',
+              '성조 조합 36개 · 낱말 2→3→4개 → 문장 · 따라 말하기',
+              (_) => const ToneDrillHubScreen(),
+              key: const ValueKey('home-tone-drill'),
+            ),
+            _row(
+              context,
+              '⌨️',
+              AppTheme.green2,
+              '키보드 연습',
+              '성조 넣는 법 · 단어·문장 따라 쓰기',
+              (_) => const KeyboardPracticeScreen(),
+              key: const ValueKey('home-keyboard'),
+            ),
+            // 토크버스 커리큘럼 — 전 언어 공통 메뉴, 회화 메뉴 위(CURRICULUM_SPEC)
+            _sec('토크버스 커리큘럼'),
+            _row(
+              context,
+              '🗣️',
+              AppTheme.green,
+              'L0 자주 쓰는 문장 200',
+              '하루 20문장 · 2일차부터 누적 복습 · 2주에 80%',
+              (_) => const L0CourseScreen(),
+              key: const ValueKey('home-l0'),
+            ),
+            const CurriculumCard(),
+            _sec('회화'),
+            _row(
+              context,
+              '💬',
+              AppTheme.green,
+              '주제별 회화',
+              '레벨 → 주제 → 편 · 모든 문장 듣기 · 그림 컷',
+              (_) => const DialogueHomeScreen(),
+              key: const ValueKey('home-dialogue'),
+            ),
+            // AI 회화 작성(맞춤 회화) — 작성기가 켜지고 사용자가 정할 때까지 숨김(CURRICULUM_SPEC §11)
+            if (kCustomScriptLive) const CustomScriptEntryCard(),
+            _sec('단어'),
+            _row(
+              context,
+              '⛰️',
+              AppTheme.orange,
+              '절벽 단어 R1~R5',
+              '회화 빈도 2,000위 · 20어 단원 · 그림 카드',
+              (_) => const WordFreqScreen(),
+            ),
+          ],
+        ),
+      ],
+    );
   }
 
   // ───────────────────────── 복습 ─────────────────────────
 
   Widget _review(BuildContext context) => ListView(
-        padding: _pad(context),
-        children: [
-          _sec('오늘의 한마디'),
-          _hero(),
-          _sec('복습'),
-          _row(context, '📝', AppTheme.purple, '단어 퀴즈', '3단계 · 뜻·성조 4지선다 10문제', (_) => const WordQuizHome()),
-          _row(context, '🗂️', AppTheme.pink, '문장 카드', '카페·칭찬·약속 문장 · 한글 보고 말하기', (_) => const SceneFlashcardScreen(), full: true),
-        ],
-      );
+    padding: _pad(context),
+    children: [
+      _sec('오늘의 한마디'),
+      _hero(),
+      _sec('복습'),
+      _row(
+        context,
+        '📝',
+        AppTheme.purple,
+        '단어 퀴즈',
+        '3단계 · 뜻·성조 4지선다 10문제',
+        (_) => const WordQuizHome(),
+      ),
+      _row(
+        context,
+        '🗂️',
+        AppTheme.pink,
+        '문장 카드',
+        '카페·칭찬·약속 문장 · 한글 보고 말하기',
+        (_) => const SceneFlashcardScreen(),
+        full: true,
+      ),
+    ],
+  );
 
   // ───────────────────────── 탐색 ─────────────────────────
 
   Widget _explore(BuildContext context) => ListView(
-        padding: _pad(context),
-        children: [
-          _sec('우리 동네'),
-          _row(context, '🗺️', AppTheme.green2, '동네 지도', '장소를 누르면 그곳의 회화가 펼쳐져요', (_) => const _MapScreen()),
-          _sec('단어'),
-          _row(context, '⛰️', AppTheme.orange, '절벽 단어 R1~R5', '회화 빈도 2,000위 · 20어 단원 · 그림 카드', (_) => const WordFreqScreen()),
-          // 종결사·기능어는 「언어감각 익히기」 안에만 둔다(사용자 지시 2026-11-25 「종결사 기능어도 언어감각으로 넣어야 해」)
-          _sec('발음'),
-          _row(context, '🔤', AppTheme.blue, '알파벳·발음', '문자와 성조부터', (_) => const AlphabetScreen()),
-          _row(context, '🧭', AppTheme.orange, AppPrefs.isSouth ? '북부 발음과의 차이' : '남부 발음과의 차이', '자주 쓰는 문장에서 남부·북부가 다르게 들리는 곳', (_) => const NorthDiffScreen(), key: const ValueKey('home-ns-diff')),
-        ],
-      );
+    padding: _pad(context),
+    children: [
+      _sec('우리 동네'),
+      _row(
+        context,
+        '🗺️',
+        AppTheme.green2,
+        '동네 지도',
+        '장소를 누르면 그곳의 회화가 펼쳐져요',
+        (_) => const _MapScreen(),
+      ),
+      _sec('단어'),
+      _row(
+        context,
+        '⛰️',
+        AppTheme.orange,
+        '절벽 단어 R1~R5',
+        '회화 빈도 2,000위 · 20어 단원 · 그림 카드',
+        (_) => const WordFreqScreen(),
+      ),
+      _sec('발음'),
+      _row(
+        context,
+        '🔤',
+        AppTheme.blue,
+        '알파벳·발음',
+        '문자와 성조부터',
+        (_) => const AlphabetScreen(),
+      ),
+      _row(
+        context,
+        '🧭',
+        AppTheme.orange,
+        AppPrefs.isSouth ? '북부 발음과의 차이' : '남부 발음과의 차이',
+        '자주 쓰는 문장에서 남부·북부가 다르게 들리는 곳',
+        (_) => const NorthDiffScreen(),
+        key: const ValueKey('home-ns-diff'),
+      ),
+    ],
+  );
 
   /// 히어로 카드 — 오늘의 학습(플래시카드) 진입.
   Widget _hero() {
@@ -334,37 +587,51 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
             Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text('VOCAB · FLASHCARD',
-                    style: AppTheme.monoLabel(
-                        size: 10.5,
-                        color: AppTheme.ink.withValues(alpha: 0.7),
-                        spacing: 0.6)),
+                Text(
+                  'VOCAB · FLASHCARD',
+                  style: AppTheme.monoLabel(
+                    size: 10.5,
+                    color: AppTheme.ink.withValues(alpha: 0.7),
+                    spacing: 0.6,
+                  ),
+                ),
                 const SizedBox(height: 8),
-                const Text('오늘의 한마디',
-                    style: TextStyle(
-                        color: AppTheme.ink,
-                        fontSize: 24,
-                        fontWeight: FontWeight.w800,
-                        letterSpacing: -0.7)),
+                const Text(
+                  '오늘의 한마디',
+                  style: TextStyle(
+                    color: AppTheme.ink,
+                    fontSize: 24,
+                    fontWeight: FontWeight.w800,
+                    letterSpacing: -0.7,
+                  ),
+                ),
                 const SizedBox(height: 4),
-                Text('자주 쓰는 한마디 299문장',
-                    style: TextStyle(
-                        color: AppTheme.ink.withValues(alpha: 0.78),
-                        fontSize: 12.5,
-                        fontWeight: FontWeight.w600)),
+                Text(
+                  '자주 쓰는 한마디 299문장',
+                  style: TextStyle(
+                    color: AppTheme.ink.withValues(alpha: 0.78),
+                    fontSize: 12.5,
+                    fontWeight: FontWeight.w600,
+                  ),
+                ),
                 const SizedBox(height: 16),
                 Container(
-                  padding:
-                      const EdgeInsets.symmetric(horizontal: 17, vertical: 11),
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 17,
+                    vertical: 11,
+                  ),
                   decoration: BoxDecoration(
                     color: AppTheme.ink,
                     borderRadius: BorderRadius.circular(999),
                   ),
-                  child: const Text('▶ 이어서 학습',
-                      style: TextStyle(
-                          color: AppTheme.washed,
-                          fontSize: 13.5,
-                          fontWeight: FontWeight.w700)),
+                  child: const Text(
+                    '▶ 이어서 학습',
+                    style: TextStyle(
+                      color: AppTheme.washed,
+                      fontSize: 13.5,
+                      fontWeight: FontWeight.w700,
+                    ),
+                  ),
                 ),
               ],
             ),
@@ -377,31 +644,66 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
   // ───────────────────────── 설정 및 프로필 ─────────────────────────
 
   Widget _me(BuildContext context) => ListView(
-        padding: _pad(context),
-        children: [
-          // 계정(Talkverse ID, 선택) · 평생 이용권 · 구매 복원
-          const AccountSection(),
-          const SizedBox(height: 4),
-          const LearnerTile(), // 회화 속 이름·성별(2026-11-04)
-          _sec('설정'),
-          if (Embed.onSwitchLanguage != null)
-            _listRow('🌐', AppTheme.green, '다른 언어 배우기', 'Talkverse 언어 목록으로', onTap: Embed.onSwitchLanguage!),
-          ValueListenableBuilder<String>(
-            valueListenable: AppPrefs.selfAddr,
-            builder: (context, _, _) => _listRow('🙋', AppTheme.green2, '내 호칭', '${selfAddrLabel()} — 탭해서 변경', onTap: () => showSelfAddrDialog(context)),
-          ),
-          _listRow('🌏', AppTheme.blue, '방언 전환', '지금: ${AppPrefs.label} — 탭해서 변경', onTap: _reselectDialect),
-          ValueListenableBuilder<bool>(
-            valueListenable: AppPrefs.showRead,
-            builder: (context, on, _) => _listRow('🔤', AppTheme.purple, '한글 독음', on ? '표시 중 — 탭해서 끄기' : '꺼짐 — 탭해서 켜기', onTap: AppPrefs.toggleShowRead),
-          ),
-          _sec('정보'),
-          _listRow('ℹ️', AppTheme.green, '앱 소개', '절벽구간 — 단어를 나누는 기준', onTap: () => openPane(context, (_) => const AboutScreen())),
-        ],
-      );
+    padding: _pad(context),
+    children: [
+      // 계정(Talkverse ID, 선택) · 평생 이용권 · 구매 복원
+      const AccountSection(),
+      const SizedBox(height: 4),
+      const LearnerTile(), // 회화 속 이름·성별(2026-11-04)
+      _sec('설정'),
+      if (Embed.onSwitchLanguage != null)
+        _listRow(
+          '🌐',
+          AppTheme.green,
+          '다른 언어 배우기',
+          'Talkverse 언어 목록으로',
+          onTap: Embed.onSwitchLanguage!,
+        ),
+      ValueListenableBuilder<String>(
+        valueListenable: AppPrefs.selfAddr,
+        builder: (context, _, _) => _listRow(
+          '🙋',
+          AppTheme.green2,
+          '내 호칭',
+          '${selfAddrLabel()} — 탭해서 변경',
+          onTap: () => showSelfAddrDialog(context),
+        ),
+      ),
+      _listRow(
+        '🌏',
+        AppTheme.blue,
+        '방언 전환',
+        '지금: ${AppPrefs.label} — 탭해서 변경',
+        onTap: _reselectDialect,
+      ),
+      ValueListenableBuilder<bool>(
+        valueListenable: AppPrefs.showRead,
+        builder: (context, on, _) => _listRow(
+          '🔤',
+          AppTheme.purple,
+          '한글 독음',
+          on ? '표시 중 — 탭해서 끄기' : '꺼짐 — 탭해서 켜기',
+          onTap: AppPrefs.toggleShowRead,
+        ),
+      ),
+      _sec('정보'),
+      _listRow(
+        'ℹ️',
+        AppTheme.green,
+        '앱 소개',
+        '절벽구간 — 단어를 나누는 기준',
+        onTap: () => openPane(context, (_) => const AboutScreen()),
+      ),
+    ],
+  );
 
-  Widget _listRow(String emoji, Color iconBg, String title, String sub,
-      {VoidCallback? onTap}) {
+  Widget _listRow(
+    String emoji,
+    Color iconBg,
+    String title,
+    String sub, {
+    VoidCallback? onTap,
+  }) {
     return Padding(
       padding: const EdgeInsets.only(bottom: 10),
       child: GestureDetector(
@@ -421,7 +723,9 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
                 height: 40,
                 alignment: Alignment.center,
                 decoration: BoxDecoration(
-                    color: iconBg, borderRadius: BorderRadius.circular(11)),
+                  color: iconBg,
+                  borderRadius: BorderRadius.circular(11),
+                ),
                 child: Text(emoji, style: const TextStyle(fontSize: 19)),
               ),
               const SizedBox(width: 13),
@@ -429,17 +733,23 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(title,
-                        style: const TextStyle(
-                            color: AppTheme.ink,
-                            fontSize: 15,
-                            fontWeight: FontWeight.w700)),
+                    Text(
+                      title,
+                      style: const TextStyle(
+                        color: AppTheme.ink,
+                        fontSize: 15,
+                        fontWeight: FontWeight.w700,
+                      ),
+                    ),
                     const SizedBox(height: 2),
-                    Text(sub,
-                        style: const TextStyle(
-                            color: AppTheme.muted,
-                            fontSize: 12,
-                            fontWeight: FontWeight.w500)),
+                    Text(
+                      sub,
+                      style: const TextStyle(
+                        color: AppTheme.muted,
+                        fontSize: 12,
+                        fontWeight: FontWeight.w500,
+                      ),
+                    ),
                   ],
                 ),
               ),
@@ -449,7 +759,6 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
       ),
     );
   }
-
 }
 
 /// 오른쪽 칸이 비어 있을 때.
@@ -458,12 +767,15 @@ class _PanePlaceholder extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => const Scaffold(
-        backgroundColor: AppTheme.washed,
-        body: Center(
-          child: Text('왼쪽에서 고르면 여기에 열립니다 · 회화 편·카드는 전체 화면',
-              textAlign: TextAlign.center, style: TextStyle(color: AppTheme.muted, fontWeight: FontWeight.w600)),
-        ),
-      );
+    backgroundColor: AppTheme.washed,
+    body: Center(
+      child: Text(
+        '왼쪽에서 고르면 여기에 열립니다 · 회화 편·카드는 전체 화면',
+        textAlign: TextAlign.center,
+        style: TextStyle(color: AppTheme.muted, fontWeight: FontWeight.w600),
+      ),
+    ),
+  );
 }
 
 /// 탐색 → 동네 지도(장소 핀 = 주제, Grok UX 시안 03). 홈에서 여기로 옮김.
@@ -472,14 +784,24 @@ class _MapScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Scaffold(
-        backgroundColor: AppTheme.washed,
-        appBar: AppBar(
-          backgroundColor: AppTheme.washed,
-          foregroundColor: AppTheme.ink,
-          surfaceTintColor: Colors.transparent,
-          elevation: 0,
-          title: const Text('동네 지도', style: TextStyle(color: AppTheme.ink, fontSize: 17, fontWeight: FontWeight.w800)),
+    backgroundColor: AppTheme.washed,
+    appBar: AppBar(
+      backgroundColor: AppTheme.washed,
+      foregroundColor: AppTheme.ink,
+      surfaceTintColor: Colors.transparent,
+      elevation: 0,
+      title: const Text(
+        '동네 지도',
+        style: TextStyle(
+          color: AppTheme.ink,
+          fontSize: 17,
+          fontWeight: FontWeight.w800,
         ),
-        body: ListView(padding: const EdgeInsets.fromLTRB(16, 8, 16, 24), children: const [HomeMap()]),
-      );
+      ),
+    ),
+    body: ListView(
+      padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
+      children: const [HomeMap()],
+    ),
+  );
 }

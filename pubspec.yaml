@@ -89,8 +89,6 @@ flutter:
     - assets/audio/alpha/south/
     - assets/audio/alpha/north/
     - assets/images/ipa/
-    - assets/data/particles/
-    - assets/data/functionwords/
     - assets/data/sentences/
     - assets/data/sentences/addr/
     - assets/data/words/
