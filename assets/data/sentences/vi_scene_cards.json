@@ -162,9 +162,9 @@
   },
   {
    "cat": "cafe",
-   "vi": "Lần sau anh dẫn em quán khác.",
+   "vi": "Lần sau anh dẫn em đi quán khác.",
    "ko": "다음엔 다른 데 데려갈게.",
-   "read": "런 사우 안 연 엠 꽌 칵.",
+   "read": "런 사우 안 연 엠 디 꽌 칵.",
    "focus": "lần sau"
   },
   {
@@ -1044,9 +1044,9 @@
   },
   {
    "cat": "praise",
-   "vi": "Em làm anh tim đập nhanh.",
+   "vi": "Em làm tim anh đập nhanh.",
    "ko": "심장 빨리 뛰게 해.",
-   "read": "엠 람 안 띰 답 냐인.",
+   "read": "엠 람 띰 안 답 냐인.",
    "focus": "사역 làm"
   },
   {
