@@ -15,17 +15,17 @@ void main() {
     addTearDown(t.view.reset);
     Purchase.plans = const [
       Plan('lang_vi_1m', 1, 3900, 5500), Plan('lang_vi_3m', 3, 9000, 12900), Plan('lang_vi_1y', 12, 19900, 28500),
-      Plan('lang_vi_life', 0, 49000, 69900), Plan('all_1y', 12, 79000, 112900, bundle: true), Plan('all_life', 0, 329000, 469000, bundle: true),
+      Plan('lang_vi_life', 0, 65000, 92900), Plan('all_1y', 12, 79000, 112900, bundle: true), Plan('all_life', 0, 329000, 469000, bundle: true),
     ];
     // 스토어에서 받은 값만 보인다(코드의 원화·정가 줄은 쓰지 않음)
     ProductDetails pd(String id, String price) => ProductDetails(id: id, title: id, description: '', price: price, rawPrice: 0, currencyCode: 'KRW');
     Purchase.products.value = {
-      for (final e in {'lang_vi_1m': '₩3,900', 'lang_vi_3m': '₩9,000', 'lang_vi_1y': '₩19,900', 'lang_vi_life': '₩49,000', 'all_1y': '₩79,000', 'all_life': '₩329,000'}.entries) e.key: pd(e.key, e.value),
+      for (final e in {'lang_vi_1m': '₩3,900', 'lang_vi_3m': '₩9,000', 'lang_vi_1y': '₩19,900', 'lang_vi_life': '₩65,000', 'all_1y': '₩79,000', 'all_life': '₩329,000'}.entries) e.key: pd(e.key, e.value),
     };
     await t.pumpWidget(const MaterialApp(home: Scaffold(body: PaywallScreen())));
     await t.pump();
     expect(find.text('₩5,500'), findsNothing);
-    for (final s in ['₩3,900', '₩9,000', '₩19,900', '₩49,000', '₩79,000', '₩329,000', '이전 구매 복원', '이용약관', '개인정보처리방침', '평생 이용권(서비스 운영 기간 동안)', '이용권을 골라 주세요', '토크버스 커리큘럼 2단계 이상']) {
+    for (final s in ['₩3,900', '₩9,000', '₩19,900', '₩65,000', '₩79,000', '₩329,000', '이전 구매 복원', '이용약관', '개인정보처리방침', '평생 이용권(서비스 운영 기간 동안)', '이용권을 골라 주세요', '토크버스 커리큘럼 2단계 이상']) {
       expect(find.text(s), findsWidgets, reason: s);
     }
     await t.tap(find.text('1개월'));
