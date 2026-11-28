@@ -1,3 +1,4 @@
+import '../services/usage.dart';
 import 'dart:math';
 
 import 'package:flutter/material.dart';
@@ -414,7 +415,12 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
           return Padding(
             padding: const EdgeInsets.only(bottom: 8),
             child: _card(
-              onTap: d == null ? null : () => _open(_PracticeScreen(repo: _r(d), dialogue: d, pool: _poolExcept(d))),
+              onTap: d == null
+                  ? null
+                  : () {
+                      Usage.dialogue(_r(d), d);
+                      _open(_PracticeScreen(repo: _r(d), dialogue: d, pool: _poolExcept(d)));
+                    },
               child: Row(children: [
                 Icon(done ? Icons.check_circle : Icons.radio_button_unchecked, color: done ? AppTheme.langVi : AppTheme.muted),
                 const SizedBox(width: 12),

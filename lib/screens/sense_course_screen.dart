@@ -1,3 +1,4 @@
+import '../services/usage.dart';
 import '../account/entitlement.dart';
 import '../account/locks.dart';
 import '../services/curriculum_config.dart';
@@ -316,7 +317,10 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
   void initState() {
     super.initState();
     SenseCourse.load().then((d) {
-      if (mounted) setState(() => _all = SenseCourse.flat(d));
+      if (!mounted) return;
+      final all = SenseCourse.flat(d);
+      setState(() => _all = all);
+      if (widget.index < all.length) Usage.sense('${all[widget.index].$2['id']}');
     });
   }
 

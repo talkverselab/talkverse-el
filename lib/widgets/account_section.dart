@@ -1,3 +1,4 @@
+import 'usage_rate_tile.dart';
 import 'package:flutter/material.dart';
 
 import '../account/account.dart';
@@ -36,6 +37,7 @@ class AccountSection extends StatelessWidget {
                       : Text(u['email'] as String,
                           style: const TextStyle(fontSize: 12)),
                 ),
+                const UsageRateTile(),
                 const Divider(height: 1),
                 ListTile(
                   leading: const Icon(Icons.logout, color: AppTheme.muted),

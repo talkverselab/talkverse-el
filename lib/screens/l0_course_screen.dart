@@ -1,3 +1,4 @@
+import '../services/usage.dart';
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
@@ -417,6 +418,7 @@ class _L0DayScreenState extends State<L0DayScreen> {
     super.initState();
     _load();
     L0Progress.markDay(widget.day);
+    Usage.l0Day(widget.day);
   }
 
   Future<void> _load() async {

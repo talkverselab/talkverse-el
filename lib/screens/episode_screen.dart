@@ -1,3 +1,4 @@
+import '../services/usage.dart';
 import 'package:flutter/material.dart';
 
 import '../account/entitlement.dart';
@@ -28,6 +29,12 @@ class _EpisodeScreenState extends State<EpisodeScreen> {
     super.initState();
     // 홈 「이어서 읽기」가 듣고 있으므로 빌드가 끝난 뒤에 알린다
     WidgetsBinding.instance.addPostFrameCallback((_) => AppPrefs.setLastEpisode(widget.repository.key, widget.dialogue.ref));
+    _logView();
+  }
+
+  /// 열람 기록 — 잠겨서 안내만 본 편은 세지 않는다.
+  void _logView() {
+    if (!Locks.repo(widget.repository)) Usage.dialogue(widget.repository, widget.dialogue);
   }
 
   @override
@@ -71,7 +78,7 @@ class _EpisodeScreenState extends State<EpisodeScreen> {
                     FilledButton(
                       onPressed: () async {
                         await Entitlement.showPaywall(context);
-                        if (mounted) setState(() {});
+                        if (mounted) setState(_logView);
                       },
                       child: const Text('이용권 보기'),
                     ),
