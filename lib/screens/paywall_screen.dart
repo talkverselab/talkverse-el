@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../services/usage.dart';
 import '../account/account.dart';
 import '../account/purchase.dart';
 import 'custom_script_screen.dart' show kCustomScriptLive;
@@ -144,7 +145,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                         : const Text('로그인됨 — 구매는 Talkverse 계정에 기록되어 다른 기기에서도 열립니다.', textAlign: TextAlign.center, style: TextStyle(fontSize: 12.5, color: AppTheme.muted)),
                   ),
                   Text(
-                    '결제는 ${isIOS ? 'App Store' : 'Google Play'} 에서 처리됩니다. 표시 가격은 스토어 가격을 따르며 세금이 포함될 수 있습니다. 숨은 요금은 없습니다.',
+                    '결제는 ${isIOS ? 'App Store' : 'Google Play'} 에서 처리됩니다. 표시 가격은 스토어 가격을 따르며 세금이 포함될 수 있습니다. 숨은 요금은 없습니다. ${Usage.storeRefundLine}',
                     textAlign: TextAlign.center,
                     style: const TextStyle(fontSize: 11, color: AppTheme.muted, height: 1.4),
                   ),
