@@ -64,7 +64,9 @@ def run(c):
             blank = 0; c.call('Page.reload'); time.sleep(6); continue
         if cur and cur == last and not busy:
             stable += 1
-            if stable >= 2: break
+            # 항목(①~⑤)이 다 나오기 전에 글이 잠깐 멈추는 일이 잦다 — 덜 찬 답은 30초 더 지켜본다(2026-11-28)
+            full = os.environ.get('GEMINI_RAW') == '1' or sum(m in cur for m in '①②③④⑤') >= 5 or ('[m]' in cur and '[f]' in cur)
+            if stable >= (2 if full else 8): break
         else: stable = 0
         last = cur
     if not last:
