@@ -58,8 +58,8 @@ class Usage {
       }
       if (total <= 0) return null;
       final rule = j['rule'];
-      final cut = rule is Map ? (rule['no_refund_pct'] ?? rule['cut'] ?? rule['max']) : null;
-      return (viewed: viewed, total: total, cut: cut is num ? (cut <= 1 ? (cut * 100).round() : cut.toInt()) : refundCutPct);
+      final cut = rule is Map ? rule['none_from'] : null; // 비율(0~1) — "rule":{"full_days":7,"full_below":0.1,"none_from":0.3}
+      return (viewed: viewed, total: total, cut: cut is num && cut > 0 && cut <= 1 ? (cut * 100).round() : refundCutPct);
     } catch (_) {
       return null;
     }
