@@ -71,7 +71,8 @@ def run(c):
         last = cur
     if not last:
         return 'TIMEOUT %s q %s r %s' % (c.ev('location.pathname'), c.ev("document.querySelectorAll('user-query').length"), c.ev("document.querySelectorAll('model-response').length"))
-    if os.environ.get('GEMINI_RAW') != '1' and sum(m in last for m in '①②③④⑤') < 5 and not ('[m]' in last and '[f]' in last):   # GEMINI_RAW=1: 꼴을 따지지 않고 그대로 저장(문장 다시 쓰기)  # 검수 항목(또는 북부 재작성 [m]·[f])이 없는 답은 저장하지 않는다
+    # 40초 동안 더 늘지 않은 긴 답은 항목 번호를 다르게 달았을 뿐 다 쓴 답이다 — 그대로 받는다(2026-11-29)
+    if os.environ.get('GEMINI_RAW') != '1' and sum(m in last for m in '①②③④⑤') < 5 and not ('[m]' in last and '[f]' in last) and not (stable >= 8 and len(last) > 400 and '①' in last):   # GEMINI_RAW=1: 꼴을 따지지 않고 그대로 저장(문장 다시 쓰기)  # 검수 항목(또는 북부 재작성 [m]·[f])이 없는 답은 저장하지 않는다
         return 'REFUSED ' + last.strip()[:60].replace('\n', ' ')
     open(dst, 'w', encoding='utf-8').write(f'<!-- Gemini 모델: {model} -->\n' + last.strip() + '\n')
     return 'OK ' + dst
