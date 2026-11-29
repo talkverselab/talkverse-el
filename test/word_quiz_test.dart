@@ -14,7 +14,7 @@ void main() {
     expect(m.every((s) => s.length == 'cà phê'.length), isTrue);
   });
 
-  test('언어감각 원고 — 내용 있는 10급(틀 15급), 급마다 외울 대화 10줄, 표시 번호가 양쪽 같음', () {
+  test('언어감각 원고 — 내용 있는 10급(틀 15급), 급마다 외울 대화 10줄(L1 은 두 문장), 표시 번호가 양쪽 같음', () {
     final d = json.decode(File('assets/data/grammar/sense_course.json').readAsStringSync()) as Map<String, dynamic>;
     final levels = [for (final lv in (d['levels'] as List).cast<Map<String, dynamic>>()) if ((lv['lessons'] as List? ?? const []).isNotEmpty) lv];
     expect(levels.length, 10);
@@ -22,7 +22,7 @@ void main() {
     for (final lv in levels) {
       final mem = (lv['lessons'] as List).cast<Map<String, dynamic>>().firstWhere((l) => l['kind'] == 'memorize');
       final ss = (mem['sentences'] as List).cast<Map<String, dynamic>>();
-      expect(ss.length, 10, reason: lv['id'] as String);
+      expect(ss.length, lv['id'] == 'L1' ? 2 : 10, reason: lv['id'] as String); // L1 = 긴 두 문장(사용자 11-29)
       for (final s in ss) {
         final a = mark.allMatches(s['tl'] as String).map((m) => m.group(1)).toSet();
         final b = mark.allMatches(s['ko'] as String).map((m) => m.group(1)).toSet();
