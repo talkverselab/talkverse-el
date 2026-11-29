@@ -520,7 +520,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
   Widget _badge(String code) => Container(
         padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
         decoration: BoxDecoration(color: AppTheme.ink, borderRadius: BorderRadius.circular(6)),
-        child: Text(code, style: const TextStyle(color: Colors.white, fontSize: 12, fontWeight: FontWeight.w800)),
+        child: Text(RegExp(r'^\d+$').hasMatch(code) ? 'L$code' : code, style: const TextStyle(color: Colors.white, fontSize: 12, fontWeight: FontWeight.w800)),
       );
 
   Widget _chip(String t, Color bg) => Container(

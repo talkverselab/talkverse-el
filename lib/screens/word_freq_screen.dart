@@ -86,10 +86,10 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
     var prev = 0;
     final m = <String, String>{'ALL': '전체'};
     for (var i = 0; i < kCliffs.length; i++) {
-      m['R${i + 1}'] = 'R${i + 1} · ${prev + 1}-${kCliffs[i]}';
+      m['R${i + 1}'] = 'L${i + 1} · ${prev + 1}-${kCliffs[i]}';
       prev = kCliffs[i];
     }
-    m['R5'] = 'R5 · ${prev + 1}-$kWordCap';
+    m['R5'] = 'L5 · ${prev + 1}-$kWordCap';
     if (_withConv) m['C'] = '회화';
     return m;
   }
@@ -252,7 +252,7 @@ class _Unit extends StatelessWidget {
               Container(
                 padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
                 decoration: BoxDecoration(color: color, borderRadius: BorderRadius.circular(AppTheme.rSm)),
-                child: Text(conv ? '회화' : a.region,
+                child: Text(conv ? '회화' : a.region.replaceFirst('R', 'L'),
                     style: const TextStyle(color: Colors.white, fontSize: 10, fontWeight: FontWeight.w800)),
               ),
             ]),
