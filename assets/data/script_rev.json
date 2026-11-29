@@ -162,9 +162,9 @@
 "dialogues/vi_r1_dialogues.json": "9130b0bea284",
 "dialogues/vi_r2_dialogues.json": "4d588ffa3bf2",
 "functionwords/vi_functionwords.json": "4155d726af57",
-"grammar/sense_course.json": "ce092dafe5c9",
+"grammar/sense_course.json": "e0425695346e",
 "map_places.json": "f26e62fc87ca",
 "particles/vi_particles.json": "7c4405f08fd9"
 },
-"rev": 26
+"rev": 27
 }
