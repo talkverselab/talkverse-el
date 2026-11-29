@@ -512,7 +512,7 @@ const _kMarkColors = [
   Color(0xFF7CB342),
 ];
 
-/// 화면 이름: 언어감각 급은 S1~S10(스토리) — 커리큘럼 L 단계와 헷갈리지 않게(사용자 11-29). 내부 id·영상 주소는 `L<n>` 그대로.
+/// 화면 이름: 언어감각 급은 S1~S10(세션) — 커리큘럼 L 단계와 헷갈리지 않게(사용자 11-29). 내부 id·영상 주소는 `L<n>` 그대로.
 String senseLabel(String id) => id.replaceFirst(RegExp(r'^L'), 'S');
 
 final _kMark = RegExp(r'\{([^|}]+)\|(\d+)\}');
