@@ -993,93 +993,93 @@
   },
   {
    "page": "sense/L2-talk",
-   "tier": "pro",
+   "tier": "free",
    "title": "L2 호칭 익히기 (나·너는 관계로)"
   },
   {
    "page": "sense/L2-ref",
-   "tier": "pro",
+   "tier": "free",
    "title": "L2 호칭 익히기 한눈에"
   },
   {
    "page": "sense/L3-talk",
-   "tier": "pro",
+   "tier": "free",
    "title": "L3 종결사 익히기 (말끝에 기분을)"
   },
   {
    "page": "sense/L3-ref",
-   "tier": "pro",
+   "tier": "free",
    "title": "L3 종결사 익히기 한눈에"
   },
   {
    "page": "sense/L4-talk",
-   "tier": "pro",
+   "tier": "free",
    "title": "L4 부정어와 의문사 (không · chưa · đâu · gì · ai · mấy)"
   },
   {
    "page": "sense/L4-ref",
-   "tier": "pro",
+   "tier": "free",
    "title": "L4 아니라고, 묻기 한눈에"
   },
   {
    "page": "sense/L5-talk",
-   "tier": "pro",
-   "title": "L5 때 말하기 (đang·đã·sẽ·rồi·chưa)"
+   "tier": "free",
+   "title": "L5 부탁하고 권하기 (cho · giùm · đi · được hông)"
   },
   {
    "page": "sense/L5-ref",
-   "tier": "pro",
-   "title": "L5 때 말하기 한눈에"
+   "tier": "free",
+   "title": "L5 부탁하고 권하기 한눈에"
   },
   {
    "page": "sense/L6-talk",
    "tier": "pro",
-   "title": "L6 세는 말 익히기 (ly·ổ·tờ·con)"
+   "title": "L6 당하고 받기 (bị · được · xong)"
   },
   {
    "page": "sense/L6-ref",
    "tier": "pro",
-   "title": "L6 세는 말 익히기 한눈에"
+   "title": "L6 당하고 받기 한눈에"
   },
   {
    "page": "sense/L7-talk",
    "tier": "pro",
-   "title": "L7 부탁하고 권하기 (cho · giùm · đi · được hông)"
+   "title": "L7 때 말하기 (đang·đã·sẽ·rồi·chưa)"
   },
   {
    "page": "sense/L7-ref",
    "tier": "pro",
-   "title": "L7 부탁하고 권하기 한눈에"
+   "title": "L7 때 말하기 한눈에"
   },
   {
    "page": "sense/L8-talk",
    "tier": "pro",
-   "title": "L8 이유와 조건 (vì … nên · nếu … thì · mà)"
+   "title": "L8 세는 말 익히기 (ly·ổ·tờ·con)"
   },
   {
    "page": "sense/L8-ref",
    "tier": "pro",
-   "title": "L8 이유와 조건 한눈에"
+   "title": "L8 세는 말 익히기 한눈에"
   },
   {
    "page": "sense/L9-talk",
    "tier": "pro",
-   "title": "L9 비교와 정도 (quá · hơn · nhất · hơi)"
+   "title": "L9 이유와 조건 (vì … nên · nếu … thì · mà)"
   },
   {
    "page": "sense/L9-ref",
    "tier": "pro",
-   "title": "L9 비교와 정도 한눈에"
+   "title": "L9 이유와 조건 한눈에"
   },
   {
    "page": "sense/L10-talk",
    "tier": "pro",
-   "title": "L10 당하고 받기 (bị · được · xong)"
+   "title": "L10 비교와 정도 (quá · hơn · nhất · hơi)"
   },
   {
    "page": "sense/L10-ref",
    "tier": "pro",
-   "title": "L10 당하고 받기 한눈에"
+   "title": "L10 비교와 정도 한눈에"
   },
   {
    "page": "l0/day1",

@@ -178,7 +178,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
             children: [
               Expanded(
                 child: Text(
-                  '${lv['id']}  ${lv['title']}',
+                  '${senseLabel(lv['id'] as String)}  ${lv['title']}',
                   style: const TextStyle(
                     fontSize: 14,
                     fontWeight: FontWeight.w800,
@@ -374,7 +374,7 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
       backgroundColor: _C.washi,
       appBar: AppBar(
         title: Text(
-          '${lv['id']} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title']}',
+          '${senseLabel(lv['id'] as String)} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title']}',
           overflow: TextOverflow.ellipsis,
         ),
       ),
@@ -511,6 +511,9 @@ const _kMarkColors = [
   Color(0xFF3949AB),
   Color(0xFF7CB342),
 ];
+
+/// 화면 이름: 언어감각 급은 S1~S10(스토리) — 커리큘럼 L 단계와 헷갈리지 않게(사용자 11-29). 내부 id·영상 주소는 `L<n>` 그대로.
+String senseLabel(String id) => id.replaceFirst(RegExp(r'^L'), 'S');
 
 final _kMark = RegExp(r'\{([^|}]+)\|(\d+)\}');
 
