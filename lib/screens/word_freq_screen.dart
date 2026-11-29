@@ -35,6 +35,9 @@ const _regionColors = {
   'C': AppTheme.accent,
 };
 
+/// 화면 이름: 절벽 구간 R1~R5 → L0~L4(사용자 11-29 「R1은 R0로 R2는 R1으로」 + Level 약자 통일). 내부 키는 R1~R5 그대로.
+String cliffLabel(String region) => region.startsWith('R') ? 'L${int.parse(region.substring(1)) - 1}' : region;
+
 String regionOf(int rank) {
   for (var i = 0; i < kCliffs.length; i++) {
     if (rank <= kCliffs[i]) return 'R${i + 1}';
@@ -86,10 +89,10 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
     var prev = 0;
     final m = <String, String>{'ALL': '전체'};
     for (var i = 0; i < kCliffs.length; i++) {
-      m['R${i + 1}'] = 'L${i + 1} · ${prev + 1}-${kCliffs[i]}';
+      m['R${i + 1}'] = 'L$i · ${prev + 1}-${kCliffs[i]}';
       prev = kCliffs[i];
     }
-    m['R5'] = 'L5 · ${prev + 1}-$kWordCap';
+    m['R5'] = 'L${kCliffs.length} · ${prev + 1}-$kWordCap';
     if (_withConv) m['C'] = '회화';
     return m;
   }
@@ -252,7 +255,7 @@ class _Unit extends StatelessWidget {
               Container(
                 padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
                 decoration: BoxDecoration(color: color, borderRadius: BorderRadius.circular(AppTheme.rSm)),
-                child: Text(conv ? '회화' : a.region.replaceFirst('R', 'L'),
+                child: Text(conv ? '회화' : cliffLabel(a.region),
                     style: const TextStyle(color: Colors.white, fontSize: 10, fontWeight: FontWeight.w800)),
               ),
             ]),
