@@ -166,8 +166,8 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Dạ anh đứng nhà số mấy? Nhà em số mười bảy.",
-   "rd": "야 안 등 냐 쏘 머이? 냐 엠 쏘 므어이 바이.",
+   "tl": "Dạ anh đứng trước nhà số mấy? Nhà em số mười bảy.",
+   "rd": "야 안 등 쯔억 냐 쏘 머이? 냐 엠 쏘 므어이 바이.",
    "ko": "몇 번지에 계세요? 저희는 17번지예요.",
    "note": "",
    "tags": [],
@@ -200,8 +200,8 @@
     ]
    ],
    "emotion": "polite",
-   "tl_f": "Dạ chị đứng nhà số mấy? Nhà em số mười bảy.",
-   "rd_f": "야 찌 등 냐 쏘 머이? 냐 엠 쏘 므어이 바이."
+   "tl_f": "Dạ chị đứng trước nhà số mấy? Nhà em số mười bảy.",
+   "rd_f": "야 찌 등 쯔억 냐 쏘 머이? 냐 엠 쏘 므어이 바이."
   },
   {
    "num": 7,

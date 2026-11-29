@@ -5,7 +5,7 @@
    "total": 198,
    "count": {
     "dgi": 21,
-    "r": 22,
+    "r": 23,
     "nga": 15
    },
    "items": [
@@ -479,7 +479,7 @@
      "id": "s209",
      "set": "l0",
      "vi": "Anh ăn ở đây rồi.",
-     "ko": "여기 이미 먹어 봤어.",
+     "ko": "여기서 이미 먹었어.",
      "south": "안 안 어 더이 로이.",
      "north": "안 안 어 더이 조이.",
      "diffs": [
@@ -945,6 +945,24 @@
      ]
     },
     {
+     "id": "s105",
+     "set": "l0plus",
+     "vi": "Rất vui được gặp em.",
+     "ko": "만나서 반가워.",
+     "south": "럿 부이 득 갑 엠.",
+     "north": "젓 부이 득 갑 엠.",
+     "diffs": [
+      {
+       "syl": "Rất",
+       "south": "럿",
+       "north": "젓",
+       "why": [
+        "r"
+       ]
+      }
+     ]
+    },
+    {
      "id": "s153",
      "set": "l0plus",
      "vi": "Cho anh thêm chút nữa.",
@@ -1022,7 +1040,7 @@
    "total": 198,
    "count": {
     "dgi": 21,
-    "r": 22,
+    "r": 23,
     "nga": 15
    },
    "items": [
@@ -1496,7 +1514,7 @@
      "id": "s209",
      "set": "l0",
      "vi": "Chị ăn ở đây rồi.",
-     "ko": "여기 이미 먹어 봤어.",
+     "ko": "여기서 이미 먹었어.",
      "south": "찌 안 어 더이 로이.",
      "north": "찌 안 어 더이 조이.",
      "diffs": [
@@ -1962,6 +1980,24 @@
      ]
     },
     {
+     "id": "s105",
+     "set": "l0plus",
+     "vi": "Rất vui được gặp em.",
+     "ko": "만나서 반가워.",
+     "south": "럿 부이 득 갑 엠.",
+     "north": "젓 부이 득 갑 엠.",
+     "diffs": [
+      {
+       "syl": "Rất",
+       "south": "럿",
+       "north": "젓",
+       "why": [
+        "r"
+       ]
+      }
+     ]
+    },
+    {
      "id": "s153",
      "set": "l0plus",
      "vi": "Cho chị thêm chút nữa.",
@@ -2039,7 +2075,7 @@
    "total": 200,
    "count": {
     "dgi": 23,
-    "r": 22,
+    "r": 23,
     "nga": 15
    },
    "items": [
@@ -3015,6 +3051,24 @@
      ]
     },
     {
+     "id": "s105",
+     "set": "l0plus",
+     "vi": "Rất vui được gặp anh.",
+     "ko": "만나서 반가워요.",
+     "south": "럿 부이 득 갑 안.",
+     "north": "젓 부이 득 갑 안.",
+     "diffs": [
+      {
+       "syl": "Rất",
+       "south": "럿",
+       "north": "젓",
+       "why": [
+        "r"
+       ]
+      }
+     ]
+    },
+    {
      "id": "s153",
      "set": "l0plus",
      "vi": "Cho em thêm chút nữa.",
@@ -3092,7 +3146,7 @@
    "total": 200,
    "count": {
     "dgi": 23,
-    "r": 22,
+    "r": 23,
     "nga": 15
    },
    "items": [
@@ -4061,6 +4115,24 @@
        "syl": "rồi",
        "south": "로이",
        "north": "조이",
+       "why": [
+        "r"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s105",
+     "set": "l0plus",
+     "vi": "Rất vui được gặp bạn.",
+     "ko": "만나서 반가워요.",
+     "south": "럿 부이 득 갑 반.",
+     "north": "젓 부이 득 갑 반.",
+     "diffs": [
+      {
+       "syl": "Rất",
+       "south": "럿",
+       "north": "젓",
        "why": [
         "r"
        ]

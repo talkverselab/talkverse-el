@@ -5,7 +5,7 @@ twist 7
 3 A flustered | Em ơi, anh bấm hông được. Chó sủa quá trời luôn. | 저기요, 눌러도 안 돼요. 개가 엄청 짖어요.
 4 B surprised | Ủa nhà em đâu có nuôi chó. | 어, 저희 집엔 개가 없는데요.
 5 A surprised | Có chú nào đi ra nhìn anh kìa. | 웬 아저씨가 나와서 저를 봐요.
-6 B polite | Dạ anh đứng nhà số mấy? Nhà em số mười bảy. | 몇 번지에 계세요? 저희는 17번지예요.
+6 B polite | Dạ anh đứng trước nhà số mấy? Nhà em số mười bảy. | 몇 번지에 계세요? 저희는 17번지예요.
 7 A flustered | Số mười một. Trời ơi anh bấm lộn nhà rồi! | 11번지요. 세상에, 다른 집을 눌렀어요!
 8 B amused | Dạ nhà đó nhà ba em, ba đang gọi em nè! | 네, 거기 우리 아빠 집이에요, 아빠한테 전화 오네요!
 [f]
@@ -14,6 +14,6 @@ twist 7
 3 A flustered | Em ơi, chị bấm hông được. Chó sủa quá trời luôn. | 저기요, 눌러도 안 돼요. 개가 엄청 짖어요.
 4 B surprised | Ủa nhà em đâu có nuôi chó. | 어, 저희 집엔 개가 없는데요.
 5 A surprised | Có chú nào đi ra nhìn chị kìa. | 웬 아저씨가 나와서 저를 봐요.
-6 B polite | Dạ chị đứng nhà số mấy? Nhà em số mười bảy. | 몇 번지에 계세요? 저희는 17번지예요.
+6 B polite | Dạ chị đứng trước nhà số mấy? Nhà em số mười bảy. | 몇 번지에 계세요? 저희는 17번지예요.
 7 A flustered | Số mười một. Trời ơi chị bấm lộn nhà rồi! | 11번지요. 세상에, 다른 집을 눌렀어요!
 8 B amused | Dạ nhà đó nhà ba em, ba đang gọi em nè! | 네, 거기 우리 아빠 집이에요, 아빠한테 전화 오네요!
