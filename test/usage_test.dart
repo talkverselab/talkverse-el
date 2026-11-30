@@ -16,7 +16,7 @@ void main() {
     expect(pages.any((p) => p['page'] == 'r1_cafe_s1' && p['tier'] == 'free'), isTrue);
     expect(pages.any((p) => p['page'] == 'r2_1' && p['tier'] == 'pro'), isTrue);
     expect(pages.any((p) => p['page'] == 'sense/L1-talk' && p['tier'] == 'free'), isTrue);
-    expect(pages.any((p) => p['page'] == 'sense/L2-talk' && p['tier'] == 'pro'), isTrue);
+    expect(pages.any((p) => p['page'] == 'sense/L6-talk' && p['tier'] == 'pro'), isTrue);
     expect(pages.any((p) => p['page'] == 'l0/day1'), isTrue);
   });
 
