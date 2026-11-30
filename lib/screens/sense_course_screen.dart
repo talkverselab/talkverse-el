@@ -1,3 +1,4 @@
+import '../core/app_prefs.dart';
 import '../services/usage.dart';
 import '../account/entitlement.dart';
 import '../account/locks.dart';
@@ -708,27 +709,32 @@ class _ServerLessonVideo extends StatefulWidget {
 }
 
 class _ServerLessonVideoState extends State<_ServerLessonVideo> {
-  bool _has = false;
+  String? _url;
 
   @override
   void initState() {
     super.initState();
-    final url = _ServerLessonVideo.urlFor(widget.lessonId);
-    if (url == null) return;
+    final base = _ServerLessonVideo.urlFor(widget.lessonId);
+    if (base == null) return;
+    // 북부를 고른 사람에게는 북부판(sense_L<n>_north.mp4)을 먼저 — 없으면 공통판(2026-11-30 사용자: 방언별 영상 제작).
+    final tries = [if (AppPrefs.dialect == Dialect.north) base.replaceFirst('.mp4', '_north.mp4'), base];
     () async {
-      try {
-        final r = await http
-            .head(Uri.parse(url))
-            .timeout(const Duration(seconds: 6));
-        if (r.statusCode == 200 && mounted) setState(() => _has = true);
-      } catch (_) {}
+      for (final u in tries) {
+        try {
+          final r = await http.head(Uri.parse(u)).timeout(const Duration(seconds: 6));
+          if (r.statusCode == 200) {
+            if (mounted) setState(() => _url = u);
+            return;
+          }
+        } catch (_) {}
+      }
     }();
   }
 
   @override
   Widget build(BuildContext context) {
-    final url = _ServerLessonVideo.urlFor(widget.lessonId);
-    if (!_has || url == null) return const SizedBox.shrink();
+    final url = _url;
+    if (url == null) return const SizedBox.shrink();
     return Padding(
       padding: const EdgeInsets.only(bottom: 12),
       child: LessonVideo(url: url),
