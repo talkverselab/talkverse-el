@@ -45,7 +45,16 @@ for lv in json.load(open(f'{R}/assets/data/grammar/sense_course.json', encoding=
             for s in pt.get('sentences', []):
                 ls.append(f"(예문) {plain(s['tl'])} / {plain(s['ko'])}")
     if ls:
-        job(f"sense_{lv['id']}", f"문법 감각 과정 「{lv['title']}」 — 앞쪽은 두 사람의 짧은 대화, (예문) 은 따로 떨어진 문장",
+        # 급 순서·내용이 바뀌면(11-29 S1~S10 재배치) 번호 대신 내용 지문으로 묶는다 — 같은 줄의 옛 답이 있으면 그대로 쓴다
+        import hashlib, glob as _g
+        body = '\n'.join(f'{i + 1} {l}' for i, l in enumerate(ls))
+        code = 'sense_' + hashlib.sha1(body.encode()).hexdigest()[:8]
+        if not os.path.exists(f'{D}/{code}.gemini.md'):
+            for op in _g.glob(f'{D}/sense_L*.prompt.txt'):
+                if body in open(op, encoding='utf-8').read() and os.path.exists(op.replace('.prompt.txt', '.gemini.md')):
+                    open(f'{D}/{code}.gemini.md', 'w', encoding='utf-8').write(open(op.replace('.prompt.txt', '.gemini.md'), encoding='utf-8').read())
+                    break
+        job(code, f"문법 감각 과정 「{lv['title']}」 — 앞쪽은 두 사람의 짧은 대화, (예문) 은 따로 떨어진 문장",
             ls, extra='한국어 뜻은 일부러 베트남어 어순을 따라 적은 직역입니다 — ④ 는 뜻이 틀린 경우만 지적해 주세요.')
 
 # ② 예전 R1 문장
