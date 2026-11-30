@@ -1,0 +1,297 @@
+﻿kind,id,vi,ko,en,pos,reading,where,rank,abstract_glyph,scene_hint
+word,là,là,~이다,,v,라,낱말(빈도),3,도형 있음,
+word,mà,mà,~인데 · 그런데,,conj,마,낱말(빈도),9,,
+word,của,của,~의,,prep,꾸어,낱말(빈도),20,도형 있음,
+word,phải,phải,~해야 한다 · 옳다,,v,파이,낱말(빈도) · 회화(북) · 회화(남),25,도형 있음,r1_rooftop_s1: Lần sau phải nói trước nhé. Không thì mình chết mất! / 다음엔 미리 말해 줘. 안 그러면 나 죽어!
+word,thì,thì,~라면 · 그러면,,part,티,낱말(빈도),27,도형 있음,
+word,ơi,ơi,~야(부름),,,어이,낱말(빈도),30,,
+word,cũng,cũng,~도 · 역시,,adv,꿍,낱말(빈도),33,도형 있음,
+word,thôi,thôi,그만 · ~뿐,,part,토이,낱말(빈도),34,도형 있음,
+word,hả,hả,~야?(의문),,,하,낱말(빈도),42,,
+word,còn,còn,아직·남다,,,꼰,낱말(빈도) · 회화(남),57,,"r1_cafe_s3: Anh ơi, bàn này còn trống hông anh? / 저기요, 이 테이블 비었어요?"
+word,nè,nè,~야(남부 어기),,,네,낱말(빈도),63,,
+word,nha,nha,~해(부드러운 어기),,,냐,낱말(빈도),64,,
+word,thằng,thằng,녀석 · 놈,,cl,탕,낱말(빈도) · 회화(남),94,,"r1_lottery_s1: Bà con ơi, thằng nhỏ Hàn Quốc này trúng rồi! / 동네 사람들! 이 한국 총각이 당첨됐대요!"
+word,nên,nên,~해야 한다 · 그래서,,v,넨,낱말(빈도) · 회화(북) · 회화(남),101,도형 있음,"r1_rooftop_s2: Ha ha, cậu mặc cả giỏi nên cô cho thêm luôn! / 하하, 흥정 잘하니까 아주머니가 더 주는 거예요!"
+word,tụi,tụi,~들(tụi mình 우리),,,뚜이,낱말(빈도),110,,
+word,ủa,ủa,어?(남부 놀람),,,우어,낱말(빈도),150,,
+word,sự,sự,~것 · 일,,part,스,낱말(빈도),154,,
+word,bên,bên,쪽·옆,,,벤,낱말(빈도) · 회화(북) · 회화(남),167,,"r1_rooftop_s3: Ơ, người phòng bên chạy sang! Tưởng cậu là ca sĩ Hàn! / 어, 옆방 사람들이 달려와! 네가 한국 가수인 줄 아나 봐!"
+word,ê,ê,야!(부름),,,에,낱말(빈도),206,,
+word,vẫn,vẫn,여전히,,,번,낱말(빈도) · 회화(북) · 회화(남),213,,"r1_rooftop_s1: Ha ha, thế mà cậu vẫn uống được nhỉ. / 하하, 그런데도 마시네."
+word,bằng,bằng,~으로 · 같다,,prep,방,낱말(빈도) · 회화(남),269,,"r1_barber_s1: Dạ em lỡ tay chút xíu, để em chỉnh cho bằng nè. / 네, 실수로 좀 많이 잘랐어요, 맞춰 드릴게요."
+word,hãy,hãy,~하라,,part,하이,낱말(빈도),277,,
+word,nhé,nhé,~해요(북부 어기),,,녜,낱말(빈도),317,,
+word,việt,việt,베트남,,n,비엣,낱말(빈도) · 회화(남),369,,r1_midautumn_s1: Anh hông biết hát tiếng Việt đâu. / 형은 베트남 노래 못 하는데.
+word,đại,đại,아무렇게나 · 크다,,adv,다이,낱말(빈도) · 회화(남),395,,"r1_rain_s2: Em hoảng quá, nói đại là bạn gái anh. / 당황해서 그냥 여자친구라고 해 버렸어요."
+word,lan,lan,퍼지다 · 난초,,v,란,낱말(빈도),403,도형 있음,
+word,thưa,thưa,말씀드리다 · 드물다,,v,트어,낱말(빈도),414,,
+word,bả,bả,그 여자분 · 미끼,,pron,바,낱말(빈도) · 회화(남),422,,"r1_home_s4: Bà cho má con coi đồ ăn nè, bả khoái ghê! / 엄마한테 음식 보여 주는 중인데, 엄마가 완전 좋아해!"
+word,ổng,ổng,그분,,pron,옹,낱말(빈도) · 회화(남),451,,"r1_karaoke_s1: Hông, ổng khen hay, kéo thêm hai chú vô hát chung! / 아니, 잘한다고 아저씨 둘 더 데려왔어, 같이 부르재!"
+word,bản,bản,판 · 본,,n,반,낱말(빈도),466,,
+word,chẳng,chẳng,~않다,,adv,짱,낱말(빈도),479,,
+word,lỡ,lỡ,그만 ~해 버리다,,adv,러,낱말(빈도) · 회화(남),499,,r1_cafe_s4: Tại… lỡ có ai cần thì em cho mượn. / 그게… 필요한 사람 있으면 빌려주려고요.
+word,căn,căn,채 · 뿌리,,cl,깐,낱말(빈도),502,,
+word,nhỉ,nhỉ,그렇지?,,part,니,낱말(빈도),509,,
+word,rằng,rằng,~라고,,conj,랑,낱말(빈도),543,,
+word,kinh,kinh,경 · 놀라다,,n,낀,낱말(빈도),545,,
+word,tinh,tinh,정밀하다 · 별,,adj,띤,낱말(빈도),561,,
+word,tác,tác,짓다 · 작용,,v,딱,낱말(빈도),564,,
+word,siêu,siêu,초~ · 뛰어나다,,adj,시에우,낱말(빈도),605,,
+word,vỹ,vỹ,(이름),,n,비,낱말(빈도),607,,
+word,y,y,그 사람 · 의학,,pron,이,낱말(빈도),616,,
+word,đạo,đạo,도 · 종교,,n,다오,낱말(빈도),651,,
+word,dương,dương,해 · 양,,n,영,낱말(빈도),707,,
+word,chí,chí,뜻 · 매우,,n,찌,낱말(빈도),718,,
+word,tuấn,tuấn,(이름),,n,뚜언,낱말(빈도) · 회화(남),728,,r1_wedding_s1: Minh nào? Chú rể tên Tuấn mà con. / 민이 누구야? 신랑은 뚜언인데.
+word,liệu,liệu,~할지 · 헤아리다,,v,리에우,낱말(빈도),738,,
+word,tú,tú,(이름),,n,뚜,낱말(빈도),741,,
+word,hào,hào,호걸 · 푼돈,,n,하오,낱말(빈도),772,,
+word,bậy,bậy,엉뚱한 · 되는대로,,adj,버이,낱말(빈도),797,,
+word,vời,vời,아득한,,adj,버이,낱말(빈도),803,,
+word,phía,phía,쪽 · 방향,,n,피어,낱말(빈도) · 회화(북),812,,"r1_school_s2: Vào ngồi phía sau đi, đừng có nói nhiều. / 뒤에 앉아, 말 많이 하지 마."
+word,sài,sài,(사이공),,n,싸이,낱말(빈도),822,,
+word,thúy,thúy,(이름) · 비취,,n,투이,낱말(빈도),827,,
+word,ư,ư,~인가(의문),,part,으,낱말(빈도),842,,
+word,nỗi,nỗi,심정 · 괴로움,,n,노이,낱말(빈도),843,,
+word,phận,phận,몫 · 신세,,n,펀,낱말(빈도),847,,
+word,đằng,đằng,쪽 · 편,,n,당,낱말(빈도) · 회화(남),864,,"r1_office_s1: Lầu mười hai nha, anh đi thang máy đằng đó. / 12층이에요, 저기 엘리베이터 타면 돼요."
+word,khải,khải,열다 · (이름),,v,카이,낱말(빈도),893,,
+word,đốc,đốc,감독 · 재촉하다,,n,독,낱말(빈도),895,,
+word,bức,bức,(그림·편지 단위) · 압박,,cl,븍,낱말(빈도),927,,
+word,quách,quách,아예 ~해 버리다,,adv,꽈익,낱말(빈도),935,,
+word,hưng,hưng,흥하다 · (이름),,v,흥,낱말(빈도),957,,
+word,nguyễn,nguyễn,응우옌(성),,n,응우옌,낱말(빈도),983,,
+word,lộ,lộ,드러나다 · 길,,v,로,낱말(빈도),986,,
+word,ám,ám,씌다 · 어두운,,v,암,낱말(빈도),1001,,
+word,manh,manh,조각 · 낌새,,n,만,낱말(빈도),1007,,
+word,diệu,diệu,묘한,,adj,이에우,낱말(빈도),1027,,
+word,loan,loan,(이름) · 알리다,,n,로안,낱말(빈도),1029,,
+word,lai,lai,섞인 · 오다,,adj,라이,낱말(빈도),1036,,
+word,my,my,아름다운 · (이름),,adj,미,낱말(빈도),1056,,
+word,ban,ban,부서 · 주다,,n,반,낱말(빈도),1058,,
+word,vy,vy,(이름),,n,비,낱말(빈도),1108,,
+word,tán,tán,흩다 · 꼬시다,,v,딴,낱말(빈도),1109,,
+word,dàng,dàng,(쉬운: dễ dàng의 조각),,adj,양,낱말(빈도),1120,,
+word,niệm,niệm,염원하다 · 생각,,v,니엠,낱말(빈도),1129,,
+word,mươi,mươi,~십,,num,므어이,낱말(빈도) · 회화(북),1133,,"r1_market_s1: Cháu chỉ có hai mươi nghìn. Cháu quên ví rồi cô ơi. / 저 2만 동밖에 없어요. 지갑을 두고 왔어요, 아주머니."
+word,na,na,(이름),,n,나,낱말(빈도),1151,,
+word,ui,ui,아이고(감탄),,int,우이,낱말(빈도),1154,,
+word,huy,huy,(이름),,n,후이,낱말(빈도),1174,,
+word,ơ,ơ,어(놀람),,int,어,낱말(빈도),1179,,
+word,diễm,diễm,(이름),,n,이엠,낱말(빈도),1193,,
+word,nọ,nọ,그 · 저(어느),,pron,노,낱말(빈도),1210,,
+word,luân,luân,윤 · 차례,,n,루언,낱말(빈도),1222,,
+word,bạ,bạ,아무거나,,adv,바,낱말(빈도),1232,,
+word,ngôi,ngôi,자리 · 채(집),,cl,응오이,낱말(빈도),1234,,
+word,hứ,hứ,흥,,int,흐,낱말(빈도),1269,,
+word,lận,lận,(강조) ~나,,part,런,낱말(빈도) · 회화(남),1270,,"r1_cafe_s4: Ủa, sao em đem hai cây dù lận vậy? / 어, 왜 우산을 무려 두 개나 들고 있어요?"
+word,nghen,nghen,~요 · ~지(어미),,part,응엔,낱말(빈도),1277,,
+word,i,i,싫은 소리,,int,이,낱말(빈도),1317,,
+word,ây,ây,이봐,,int,어이,낱말(빈도),1321,,
+word,quỳnh,quỳnh,(이름),,n,꾸인,낱말(빈도),1376,,
+word,bích,bích,벽옥 · 푸른,,n,빅,낱말(빈도),1382,,
+word,cơn,cơn,한바탕(cơn mưa),,cl,껀,낱말(빈도),1390,,
+word,dĩ,dĩ,~로써(dĩ nhiên 물론),,adv,이,낱말(빈도),1398,,
+word,phó,phó,부 · 맡기다,,n,포,낱말(빈도),1405,,
+word,tào,tào,(이름),,n,따오,낱말(빈도),1431,,
+word,bề,bề,면 · 쪽,,n,베,낱말(빈도),1442,,
+word,liêm,liêm,청렴,,n,리엠,낱말(빈도),1450,,
+word,bá,bá,패자 · 큰아버지,,n,바,낱말(빈도),1453,,
+word,mạn,mạn,가장자리 · 쪽,,n,만,낱말(빈도),1469,,
+word,thống,thống,통합 · 아픈,,n,통,낱말(빈도),1477,,
+word,đợt,đợt,차례 · 회,,cl,덧,낱말(빈도),1492,,
+word,trinh,trinh,순결,,n,찐,낱말(빈도),1503,,
+word,xà,xà,들보 · 뱀,,n,싸,낱말(빈도),1522,,
+word,hủ,hủ,낡은,,adj,후,낱말(빈도),1555,,
+word,mụ,mụ,아낙,,n,무,낱말(빈도),1557,,
+word,uyên,uyên,(이름),,n,우옌,낱말(빈도),1563,,
+word,bấy,bấy,그만큼,,adv,버이,낱말(빈도),1570,,
+word,trấn,trấn,진압 · 읍,,n,쩐,낱말(빈도),1571,,
+word,túc,túc,발 · 충분한,,n,뚝,낱말(빈도),1573,,
+word,nấy,nấy,그(바로 그),,pron,너이,낱말(빈도),1577,,
+word,thắc,thắc,궁금해하다,,v,탁,낱말(빈도),1580,,
+word,hi,hi,히히(웃음),,int,히,낱말(빈도),1586,,
+word,huyền,huyền,검은 · 신비로운,,adj,후옌,낱말(빈도),1612,,
+word,hỡi,hỡi,~여(호칭),,int,허이,낱말(빈도),1643,,
+word,biện,biện,변론하다 · 마련하다,,v,비엔,낱말(빈도),1667,,
+word,đùng,đùng,쾅(소리),,adv,둥,낱말(빈도),1677,,
+word,pằng,pằng,탕(총소리),,int,팡,낱말(빈도),1686,,
+word,u,u,혹 · 어머니,,n,우,낱말(빈도),1703,,
+word,kiều,kiều,교포 · 아리따운,,n,끼에우,낱말(빈도),1731,,
+word,lơ,lơ,무심한 · 멍한,,adj,러,낱말(빈도),1735,,
+word,phan,phan,(이름),,n,판,낱말(빈도),1736,,
+word,í,í,어(소리),,int,이,낱말(빈도),1739,,
+word,tiếm,tiếm,찬탈하다,,v,띠엠,낱말(빈도),1740,,
+word,sến,sến,촌스럽다,,adj,쎈,낱말(빈도),1755,,
+word,kông,kông,(이름),,n,꽁,낱말(빈도),1762,,
+word,hử,hử,응?(되묻기),,int,흐,낱말(빈도),1767,,
+word,chiêu,chiêu,수(수법) · 오후,,n,찌에우,낱말(빈도),1773,,
+word,đặng,đặng,~하도록,,conj,당,낱말(빈도),1791,,
+word,ầm,ầm,쾅쾅,,adv,엄,낱말(빈도),1799,,
+word,nhá,nhá,~해라(어기),,part,냐,낱말(빈도),1817,,
+word,khương,khương,(이름),,n,크엉,낱말(빈도),1838,,
+word,ti,ti,젖꼭지 · 작은,,n,띠,낱말(빈도),1844,,
+word,chăng,chăng,~일까,,part,짱,낱말(빈도),1861,,
+word,sô,sô,상복 · 양동이,,n,쏘,낱말(빈도),1892,,
+word,uẩn,uẩn,숨은 사정,,n,우언,낱말(빈도),1898,,
+word,dưng,dưng,괜히(tự dưng),,adv,응,낱말(빈도),1904,,
+word,ối,ối,아이쿠,,int,오이,낱말(빈도),1907,,
+word,vi,vi,작은 · 위반,,adj,비,낱말(빈도),1916,,
+word,tò,tò,호기심(tò mò),,adj,또,낱말(빈도),1956,,
+word,hửm,hửm,응?,,int,험,낱말(빈도),1965,,
+word,lụy,lụy,얽매이다,,v,루이,낱말(빈도),1967,,
+word,hê,hê,헤(웃음),,int,헤,낱말(빈도),1969,,
+word,an toàn,an toàn,안전하다,,adj,안 또안,회화(남),,,"r1_moto_s9: Dạ, bà nói đội vô cho an toàn. / 네, 안전하게 쓰라고 하셨어요."
+word,ba lô,ba lô,배낭,,,바 로,회화(남),,,r1_durian_s1: Lỡ rồi. Ba lô tui có hai trái luôn. / 이미 늦었어. 내 배낭에 벌써 두 통 있어.
+word,ba mươi,ba mươi,서른,,num,바 므어이,회화(남),,,r1_photo_s1: Ba mươi tấm mà tui biến đâu hết vậy bà? / 서른 장인데 나는 어디로 사라졌어?
+word,bao giờ,bao giờ,언제,,,바오 저,회화(북),,,r1_moto_s5: Cháu lái xe máy bao giờ chưa? / 오토바이 타 본 적 있어?
+word,biểu diễn,biểu diễn,공연하다,,,비에우 젠,회화(북),,,"r1_rooftop_s4: Đi dạo phố đi, tối nay có biểu diễn hay lắm! / 거리 좀 걷자, 오늘 밤 공연이 재밌대!"
+word,bình tây,bình tây,빈떠이 시장(호찌민),,place,빈 떠이,회화(남),,,그 장소 풍경
+word,bình tĩnh,bình tĩnh,침착하다,,,빈 띤,회화(남),,,"r1_office_s7: Bà vẫy tay chào cả công ty, em đừng lo nha. / 온 회사에 손 흔드시네. 걱정 마."
+word,bún bò,bún bò,분보(소고기 국수),,,분 보,회화(남),,,"r1_food_s1: Dạ chú ơi, cho con một tô bún bò nha chú. / 아저씨, 분보 한 그릇 주세요."
+word,bạn bè,bạn bè,친구들,,,반 배,회화(북),,,r1_park_s3: Nghịch quá! Em không ngờ nó gọi bạn bè. / 정말 장난이 심하네요! 친구들을 부를 줄 몰랐어요.
+word,bản thân,bản thân,자기 자신,,,반 턴,회화(남),,,r1_interview_s1: Mời em ngồi. Em giới thiệu bản thân đi. / 앉으세요. 자기소개 해 보세요.
+word,bảo hiểm,bảo hiểm,보험 · 안전,,n,바오 히엠,회화(남),,,"r1_moto_s9: Dừng lại coi con! Nón bảo hiểm đâu vậy? / 총각, 멈춰 봐! 헬멧 어디 있어?"
+word,bất ngờ,bất ngờ,뜻밖이다,,adj,벗 응어,회화(남),,,r1_birthday_s1: Chúc mừng sinh nhật ông nha! Bất ngờ hông? / 생일 축하해! 놀랐지?
+word,bến thành,bến thành,벤탄 시장(호찌민),,place,벤 탄,회화(남),,,그 장소 풍경
+word,bến tre,bến tre,벤째(메콩 삼각주),,place,벤 쩨,회화(남),,,그 장소 풍경
+word,bữa nay,bữa nay,오늘,,n,브어 나이,회화(남),,,r1_alley_s1: Bữa nay con hông đi làm hả? / 오늘은 출근 안 하니?
+word,check-in,check-in,체크인,,,첵인,회화(북),,,r1_home_s3: Anh check-in một mình à? Phòng đã sẵn sàng rồi ạ. / 혼자 체크인하시나요? 방 준비됐어요.
+word,chia tay,chia tay,헤어지다,,v,찌어 따이,회화(남),,,"r1_office_s4: Dạ sếp buồn, mua bánh chia tay em luôn. / 사장님이 서운해하시면서 송별 케이크를 사 주셨어요."
+word,chu đáo,chu đáo,세심하다,,adj,쭈 다오,회화(남),,,"r1_tet_s1: Trời, con chu đáo quá! Bé cảm ơn chú đi. / 어머, 세심해라! 아가, 삼촌한테 고맙다고 해."
+word,chuẩn bị,chuẩn bị,준비하다,,,쭈언 비,회화(북),,,"r1_cafe_s4: Ôi, anh không ngờ em chuẩn bị thế. Cảm ơn em. / 아, 네가 이렇게 준비할 줄 몰랐어. 고마워."
+word,chú ý,chú ý,주의하다,,,쭈 이,회화(북),,,r1_cafe_s1: Cảm ơn em. Lần sau anh sẽ chú ý hơn nhé. / 고마워요. 다음엔 더 조심할게요.
+word,chúc mừng,chúc mừng,축하하다,,v,쭉 믕,회화(남),,,r1_birthday_s1: Chúc mừng sinh nhật ông nha! Bất ngờ hông? / 생일 축하해! 놀랐지?
+word,chớ,chớ,~요 · 그럼,,part,쩌,회화(남),,,r1_park_s1: Tại em đẹp hơn cái hồ mà. Hì hì! / 제가 호수보다 예쁘니까요. 헤헤!
+word,chủ nợ,chủ nợ,채권자,,n,쭈 너,회화(남),,,"r1_sim_s1: Dạ số này nè anh, mà chủ nợ gọi kiếm hoài. / 이거요, 근데 빚쟁이가 찾는 전화가 계속 와요."
+word,chữ ký,chữ ký,서명,,n,쯔 끼,회화(남),,,r1_home_s7: Hông tin! Để bà kêu cả xóm qua xin chữ ký nè. / 못 믿어! 동네 사람들 불러서 사인 받게 할게.
+word,coi chừng,coi chừng,조심하다,,v,꼬이 쯩,회화(남),,,r1_boat_s1: Coi chừng! Nón con bay kìa! / 조심해! 모자 날아간다!
+word,con nhỏ,con nhỏ,여자애(남부),,,꼰 뇨,회화(남),,,"r1_lottery_s1: Bà con ơi, thằng nhỏ Hàn Quốc này trúng rồi! / 동네 사람들! 이 한국 총각이 당첨됐대요!"
+word,con nít,con nít,어린아이,,,꼰 닛,회화(남),,,"r1_laundry_s1: Dạ đâu phải chút đâu cô, con nít mặc vừa luôn á! / 조금이 아닌데요, 애가 입어도 맞겠어요!"
+word,cào,cào,긁다,,,까오,회화(남),,,"r1_lottery_s1: Mua vé cào giùm cô đi con, hên lắm nè! / 즉석 복권 하나 사 줘, 대박 날 거야!"
+word,cát,cát,모래,,,깟,회화(남),,,"r1_beach_s2: Á đau! Đừng đụng em ơi, cát dính rát ghê! / 악, 아파요! 만지지 마요, 모래 붙어서 따가워요!"
+word,cãi lộn,cãi lộn,말다툼하다,,v,까이 롱,회화(남),,,r1_interview_s1: Dạ được. Hôm qua em còn cãi lộn được luôn. / 네. 어제는 말싸움까지 했어요.
+word,có thể,có thể,할 수 있다,,,꼬 테,회화(북),,,r1_cafe_s4: Em nghĩ hôm nay có thể gặp anh. / 오늘 만날 수도 있겠다 싶어서요.
+word,cảm động,cảm động,감동하다,,adj,깜 동,회화(남),,,"r1_birthday_s1: Trời ơi, mấy bà nhớ thiệt hả? Tui cảm động quá. / 세상에, 너희 기억했어? 너무 감동이야."
+word,cẩn thận,cẩn thận,조심하다,,,껀 턴,회화(북),,,r1_cafe_s3: Cảm ơn em. Lần sau anh cẩn thận hơn nhé. / 고마워. 다음엔 더 조심할게요.
+word,cứu mạng,cứu mạng,목숨을 구하다,,,끄우 망,회화(남),,,"r1_beach_s1: Em cứu mạng anh rồi, giờ em phải chịu trách nhiệm nha! / 목숨 구해 줬으니, 이제 책임져요!"
+word,diễn viên,diễn viên,배우,,n,옌 비엔,회화(남),,,"r1_home_s7: Con ơi, con giống diễn viên Hàn ghê nha. / 얘야, 너 한국 배우 닮았다."
+word,dày,dày,두껍다,,adj,야이,회화(남),,,"r1_beach_s2: Thôi khỏi đi, da anh dày như da trâu mà. / 됐어요, 내 피부는 소가죽처럼 두꺼워요."
+word,dấu sắc,dấu sắc,사크 성조 부호,,n,여우 싹,회화(남),,,r1_chat_s9: Trời ơi dấu sắc! Anh nhớ em đó! / 아 올림 성조! 보고 싶다고요!
+word,dầm,dầm,노(젓는 것),,,염,회화(남),,,"r1_clinic_s1: Dạ có, hôm qua em dầm múa lâu lắm. / 네, 어제 '춤'을 오래 맞았어요."
+word,ghi lộn,ghi lộn,잘못 적다,,v,기 롱,회화(남),,,"r1_chat_s3: Dạ xin lỗi chú, con ghi lộn địa chỉ rồi. / 죄송해요 아저씨, 주소를 잘못 적었어요."
+word,gia hạn,gia hạn,연장하다,,v,야 한,회화(남),,,"r1_visa_s1: Dạ chị ơi, em muốn gia hạn visa ạ. / 저기요, 비자 연장하고 싶어요."
+word,giới thiệu,giới thiệu,소개하다,,v,여이 티에우,회화(남),,,r1_interview_s1: Mời em ngồi. Em giới thiệu bản thân đi. / 앉으세요. 자기소개 해 보세요.
+word,gáy,gáy,(닭이) 울다,,,가이,회화(남),,,r1_office_s7: Nghe rồi. Mà sao có tiếng gà vậy? / 들려. 근데 웬 닭 소리야?
+word,gửi lộn,gửi lộn,잘못 보내다,,v,그이 롱,회화(남),,,r1_chat_s2: Ủa {name}! Ông gửi lộn vô nhóm lớp rồi nè! / 어 {name}! 그거 반 단톡방에 보냈어!
+word,hoảng,hoảng,당황하다,,adj,호앙,회화(남),,,"r1_rain_s2: Em hoảng quá, nói đại là bạn gái anh. / 당황해서 그냥 여자친구라고 해 버렸어요."
+word,hà tây,hà tây,하떠이(하노이 서쪽),,place,하 떠이,회화(북),,,그 장소 풍경
+word,há hốc,há hốc,입을 떡 벌리다,,,하 혹,회화(남),,,r1_chat_s12: Hình con ngủ há hốc miệng đó con. / 입 떡 벌리고 자는 사진이야.
+word,hèn chi,hèn chi,어쩐지,,adv,핸 찌,회화(남),,,r1_gym_s1: Hèn chi! Anh tưởng anh yếu thiệt. / 어쩐지! 내가 진짜 약한 줄 알았어요.
+word,hì hì,hì hì,히히(웃음),,,히 히,회화(남),,,r1_park_s1: Tại em đẹp hơn cái hồ mà. Hì hì! / 제가 호수보다 예쁘니까요. 헤헤!
+word,hình như,hình như,~인 것 같다,,,힌 느,회화(남),,,"r1_airport_s1: Dạ cô ơi, hình như cái vali đen này của con. / 아주머니, 이 검은 캐리어 제 것 같은데요."
+word,hết hồn,hết hồn,깜짝 놀라다,,,헷 혼,회화(남),,,"r1_balut_s1: Ủa cô! Sao trong hột có con vịt con vậy? Hết hồn! / 어, 아주머니! 알 속에 왜 새끼 오리가 있어요? 깜짝이야!"
+word,hồ tây,hồ tây,서호(하노이),,place,호 떠이,회화(북),,,그 장소 풍경
+word,hồi hộp,hồi hộp,두근거리다,,adj,호이 홉,회화(남),,,r1_chat_s4: Vậy em sửa tiếng Việt cho anh nha. Em hồi hộp quá. / 그럼 내가 고쳐 줄게. 너무 떨려.
+word,khó chịu,khó chịu,불편하다 · 짜증나다,,,코 찌우,회화(북),,,r1_market_s3: Em ăn quá nhiều. Bây giờ khó chịu lắm. / 너무 많이 먹었어요. 지금 힘들어요.
+word,kinh nghiệm,kinh nghiệm,경험,,n,낀 응이엠,회화(남),,,r1_office_s5: Em có kinh nghiệm gì chưa? / 경력 있어요?
+word,kết nối,kết nối,연결하다,,,껫 노이,회화(북),,,r1_home_s2: Vâng ạ. Cháu kết nối được rồi. / 네. 연결됐어요.
+word,làm sao,làm sao,어떻게,,,람 싸오,회화(북),,,"r1_market_s3: Em đau bún lắm chị ơi. Làm sao bây giờ? / 국수가 너무 아파요, 누나. 이제 어떡하죠?"
+word,làm đẹp,làm đẹp,꾸미다,,,람 뎁,회화(북),,,r1_park_s2: Thấy chưa? Cháu làm đẹp nên các bà học theo. / 봤지? 네가 잘해서 할머니들이 배우는 거야.
+word,lái xe máy,lái xe máy,오토바이를 몰다,,,라이 쎄 마이,회화(북),,,r1_moto_s5: Cháu lái xe máy bao giờ chưa? / 오토바이 타 본 적 있어?
+word,ló,ló,내밀다,,,러,회화(남),,,"r1_photo_s1: Đây nè, chỉ có tai ông ló ra góc thôi. / 여기, 네 귀만 구석에 나와 있어."
+word,lề,lề,길가,,n,레,회화(남),,,r1_moto_s7: Chị ơi! Sao chị leo lề vậy chị? / 누나! 왜 인도로 올라가요?
+word,lọc,lọc,거르다 · 정수하다,,v,록,회화(남),,,r1_office_s6: Dạ… em uống nước lọc nãy giờ mà chị. / 네… 아까부터 물 마셨거든요.
+word,lố,lố,지나치다,,v,로,회화(남),,,"r1_airport_s2: Ủa vali anh lố năm ký rồi nè anh. / 어, 캐리어가 5킬로 초과예요."
+word,mai mốt,mai mốt,나중에(남부),,,마이 못,회화(남),,,r1_home_s8: Dạ… mai mốt con về thăm bà nha. / 네… 다시 뵈러 올게요.
+word,miễn phí,miễn phí,무료,,adj,미엔 피,회화(남),,,r1_food_s1: Ăn hết tô này chú cho miễn phí luôn nè! / 이거 다 먹으면 공짜야!
+word,mít,mít,잭프루트,,,밋,회화(남),,,"r1_birthday_s1: Người ta nghe lộn, ghi tên ông là Mít. / 가게 사람이 잘못 알아듣고 네 이름을 '밋(잭프루트)'이라고 썼어."
+word,mười lăm,mười lăm,열다섯,,,므어이 람,회화(북),,,"r1_market_s1: Mười lăm nghìn một cân nhé. Xoài ngọt lắm đấy! / 15,000동 1킬로예요. 망고 엄청 달아요!"
+word,mười ngàn,mười ngàn,만 동,,num,므어이 응안,회화(남),,,r1_lottery_s1: Mười ngàn thôi con. Nhìn con có lộc lắm! / 만 동이야. 재물운이 있어 보여!
+word,mắc cỡ,mắc cỡ,부끄럽다,,adj,막 꺼,회화(남),,,r1_chat_s1: Xóa đi em ơi! Mắc cỡ quá trời luôn! / 지워 줘요! 너무 창피해요!
+word,mắm nêm,mắm nêm,맘넴(젓갈 소스),,,맘 넴,회화(남),,,"r1_chat_s5: Trời ơi, mắm! Hũ mắm nêm của bà đó con! / 아이고, 젓갈! 할머니 젓갈 한 통 말이야!"
+word,mặn,mặn,짜다,,adj,만,회화(남),,,r1_chat_s8: Tui nói canh cô chủ nhà nấu mặn quá. / 집주인 아주머니가 끓인 국이 너무 짜다고 했거든.
+word,mến,mến,좋아하다 · 정들다,,,멘,회화(남),,,r1_rooftop_s2: Tại cô mến con. Mai dẫn bạn tới mua nha! / 아주머니가 너를 좋아해서. 내일 친구들 데리고 와!
+word,một chút,một chút,조금,,adv,못 쭛,회화(북),,,r1_home_s1: Vâng ạ. Cảm ơn bà. Cháu ăn một chút thôi. / 네. 감사합니다. 조금만 먹을게요.
+word,một hơi,một hơi,단숨에,,,못 허이,회화(북),,,r1_rooftop_s1: Zô một cái nào! Uống hết đi! / 짠 하자! 다 마셔!
+word,một số,một số,몇몇 · 숫자 하나,,n,못 쏘,회화(남),,,"r1_chat_s15: Một triệu nè, dư thêm một số không kìa. / 백만이야, 0이 하나 더 있어."
+word,nghỉ ngơi,nghỉ ngơi,쉬다,,,응이 응어이,회화(남),,,r1_clinic_s1: Vậy em uống thuốc này rồi nghỉ ngơi nhiều nha. / 그럼 이 약 먹고 푹 쉬어요.
+word,nghỉ phép,nghỉ phép,휴가 내다,,v,응이 팹,회화(남),,,r1_office_s4: Đi nói lại lẹ đi! Nghỉ phép nha em! / 얼른 다시 말해! 휴가라고!
+word,nghỉ việc,nghỉ việc,퇴사하다,,v,응이 비엑,회화(남),,,"r1_office_s4: Dạ chị ơi, mai em xin nghỉ việc nha. / 내일 퇴사할게요."
+word,nghịch,nghịch,장난치다,,,응익,회화(북),,,r1_park_s3: Nghịch quá! Em không ngờ nó gọi bạn bè. / 정말 장난이 심하네요! 친구들을 부를 줄 몰랐어요.
+word,ngày mai,ngày mai,내일,,n,응아이 마이,회화(남),,,r1_food_s2: Ừm ngày mai được hông em? / 음 내일 어때요?
+word,ngôn ngữ,ngôn ngữ,언어,,,응온 응으,회화(북),,,r1_school_s1: Cậu người Hàn đúng không? Tớ muốn trao đổi ngôn ngữ. / 너 한국 사람 맞지? 나 언어 교환하고 싶어.
+word,người thương,người thương,사랑하는 사람,,n,응어이 트엉,회화(남),,,r1_pagoda_s1: Là sắp gặp người thương đó. / 곧 좋아하는 사람을 만난다는 거야.
+word,nhóc,nhóc,꼬마,,,뇩,회화(남),,,"r1_home_s5: Trời… chén con đầy nhóc rồi! Nhiều quá bà ơi! / 아이고… 제 밥그릇 꽉 찼어요! 너무 많아요, 할머니!"
+word,nhúc nhích,nhúc nhích,꿈쩍하다,,v,눅 닉,회화(남),,,"r1_gym_s1: Ủa sao nó hông nhúc nhích gì hết vậy? / 어, 왜 꿈쩍도 안 하죠?"
+word,nhập cảnh,nhập cảnh,입국,,,녑 깐,회화(남),,,r1_moto_s3: Chưa qua nhập cảnh mà đã mê Việt Nam rồi hả? / 아직 입국 심사도 안 끝났는데 벌써 베트남에 반했어요?
+word,nhỏ nhỏ,nhỏ nhỏ,조용히,,adv,뇨 뇨,회화(남),,,r1_library_s1: Suỵt! Anh nói nhỏ nhỏ thôi nha. / 쉿! 좀 작게 말해 주세요.
+word,nhỏ xíu,nhỏ xíu,아주 작다,,adj,뇨 씨우,회화(남),,,"r1_laundry_s1: Ủa sao áo này nhỏ xíu vậy cô? / 어, 이 옷 왜 이렇게 작아요?"
+word,nói chuyện,nói chuyện,이야기하다,,v,노이 쭈옌,회화(북) · 회화(남),,,r1_home_s4: Bà với mẹ nói chuyện vui quá. / 할머니랑 엄마 이야기 정말 재미있네요.
+word,năm tuổi,năm tuổi,다섯 살,,n,남 뚜오이,회화(남),,,r1_gym_s1: Dạ anh yếu thiệt. Cái kế bên là của bé năm tuổi. / 약하신 거 맞아요. 옆에 건 다섯 살 아이 거예요.
+word,nước ngọt,nước ngọt,탄산음료,,,느억 응옷,회화(남),,,r1_store_s1: Dạ nước hết trơn rồi anh ơi. Lấy nước ngọt nha? / 물은 다 나갔어요. 탄산음료로 하실래요?
+word,nấu ăn,nấu ăn,요리하다,,,너우 안,회화(북),,,r1_home_s4: Chào mẹ cháu! Bà nấu ăn ngon lắm nhé. / 애 엄마 안녕! 할머니가 요리 정말 잘해요.
+word,nền,nền,배경,,n,넨,회화(남),,,r1_chat_s1: Hổng xóa đâu. Em lưu làm hình nền rồi nè. / 안 지울래요. 배경화면으로 저장했어요.
+word,nộp,nộp,제출하다,,v,놉,회화(남),,,r1_school_s4: Bài tập nộp qua điện thoại mà em! / 숙제는 폰으로 내는 건데요!
+word,nửa giá,nửa giá,반값,,n,느어 야,회화(남),,,"r1_market_s7: Thôi khỏi! Cô tính nửa giá, mai qua ăn cơm nha! / 됐어! 반값만 받을게, 내일 밥 먹으러 와!"
+word,phim bộ,phim bộ,연속극,,,핌 보,회화(남),,,r1_office_s8: Anh nói sếp nói dài như phim bộ đó. / 사장님 말이 드라마처럼 길다고 했어요.
+word,phiên,phiên,차례,,n,피엔,회화(남),,,r1_karaoke_s1: Ông hát đi! Tới phiên ông rồi đó nha! / 노래해! 네 차례야!
+word,phát tài,phát tài,부자 되다,,,팟 따이,회화(남),,,r1_lixi_s1: Dạ cảm ơn anh! Chúc anh năm mới phát tài! / 고마워요! 새해 부자 되세요!
+word,phần mềm,phần mềm,소프트웨어,,n,펀 멤,회화(남),,,"r1_office_s5: Ủa, công ty chị làm phần mềm mà em. / 어, 우리는 소프트웨어 회사인데요."
+word,quan trọng,quan trọng,중요하다,,adj,꽌 쫑,회화(남),,,r1_tet_s2: Hông! Xông đất quan trọng lắm đó nha. / 아니! 첫 손님은 아주 중요해.
+word,quẻ,quẻ,점괘,,n,꿰,회화(남),,,"r1_pagoda_s1: Dạ bà ơi, quẻ này nghĩa là sao vậy bà? / 할머니, 이 점괘 무슨 뜻이에요?"
+word,rát,rát,따갑다,,adj,랏,회화(남),,,"r1_beach_s2: Á đau! Đừng đụng em ơi, cát dính rát ghê! / 악, 아파요! 만지지 마요, 모래 붙어서 따가워요!"
+word,sinh đôi,sinh đôi,쌍둥이,,,씬 도이,회화(남),,,"r1_lixi_s1: Dạ hông, em là đứa sinh đôi với nó đó. / 아니요, 저는 걔 쌍둥이예요."
+word,size m,size m,M 사이즈,,n,싸이 엠,회화(남),,,r1_market_s6: Dạ bên Hàn em mặc size M thôi à chị. / 한국에선 M밖에 안 입어요.
+word,suỵt,suỵt,쉿,,,쑤잇,회화(남),,,r1_library_s1: Suỵt! Anh nói nhỏ nhỏ thôi nha. / 쉿! 좀 작게 말해 주세요.
+word,sài gòn,sài gòn,사이공(호찌민),,place,싸이 곤,회화(남),,,그 장소 풍경
+word,sách học,sách học,교재,,,싹 혹,회화(남),,,"r1_bookstore_s1: Dạ cho hỏi, ở đây có sách học tiếng Việt hông? / 베트남어 공부 책 있어요?"
+word,sáng mai,sáng mai,내일 아침,,n,쌍 마이,회화(남),,,"r1_chat_s16: Ừ sáng mai anh bay nè. Anh cũng buồn lắm. / 응, 내일 아침 비행기야. 나도 너무 슬퍼."
+word,sáu ngàn,sáu ngàn,육천 동,,num,싸우 응안,회화(남),,,r1_bus_s1: Sáu ngàn nha em. Em xuống trạm nào vậy? / 6천 동이야. 어느 정류장에서 내려?
+word,sân khấu,sân khấu,무대,,,썬 커우,회화(북),,,"r1_rooftop_s4: Kìa, anh kia gọi cậu lên sân khấu kìa! / 저기, 저 형이 너를 무대로 부르잖아!"
+word,sẵn sàng,sẵn sàng,준비되다,,,산 상,회화(북),,,r1_home_s3: Anh check-in một mình à? Phòng đã sẵn sàng rồi ạ. / 혼자 체크인하시나요? 방 준비됐어요.
+word,thu hồi,thu hồi,회수하다,,v,투 호이,회화(남),,,r1_chat_s2: Trời đất ơi! Thu hồi sao đây ông? / 세상에! 어떻게 회수해?
+word,thư ký,thư ký,비서,,,트 끼,회화(남),,,r1_office_s3: Sếp cười rồi. Sếp nói mai em làm thư ký. / 사장님이 웃으셨어. 내일부터 비서래.
+word,thả lỏng,thả lỏng,힘을 빼다,,v,타 롱,회화(남),,,r1_spa_s1: Dạ em làm mạnh nha. Anh thả lỏng đi. / 세게 할게요. 힘 빼세요.
+word,thế sao,thế sao,그래서 뭐,,expr,테 싸오,낱말(회화),,,
+word,tiêu hóa,tiêu hóa,소화,,,띠에우 화,회화(북),,,"r1_market_s3: Ha ha, đừng lo. Chị lấy thuốc tiêu hóa cho em nhé. / 하하, 걱정 마세요. 소화제 가져다 줄게요."
+word,trao đổi,trao đổi,교환하다,,,짜오 도이,회화(북),,,r1_school_s1: Cậu người Hàn đúng không? Tớ muốn trao đổi ngôn ngữ. / 너 한국 사람 맞지? 나 언어 교환하고 싶어.
+word,trách nhiệm,trách nhiệm,책임,,,짝 니엠,회화(남),,,"r1_beach_s1: Em cứu mạng anh rồi, giờ em phải chịu trách nhiệm nha! / 목숨 구해 줬으니, 이제 책임져요!"
+word,trú,trú,(비를) 피하다,,,쭈,회화(북) · 회화(남),,,r1_cafe_s4: Mưa to thế này. Em có chỗ trú không? / 비가 이렇게 많이 오네. 피할 곳 있어?
+word,trước đây,trước đây,예전에,,,쯔억 더이,회화(남),,,r1_school_s1: Thiệt hả? Vậy… học câu nào trước đây? / 진짜요? 그럼… 어떤 말부터 배울까요?
+word,trả lời,trả lời,대답하다,,v,짜 러이,회화(북) · 회화(남),,,r1_school_s2: Thầy hỏi gì thì trả lời ngắn thôi nhé. / 선생님이 뭐 물으면 짧게만 대답해.
+word,tuần trăng mật,tuần trăng mật,신혼여행,,,뚜언 짱 멋,회화(북),,,r1_home_s3: Ôi thôi chết! Em nhầm phòng tuần trăng mật rồi ạ! / 어머 큰일났어요! 신혼여행 방으로 잘못 배정했어요!
+word,tít,tít,까마득히,,,띳,회화(남),,,"r1_parking_s1: Ủa, sao nguyên bãi kêu tít tít vậy? / 어, 왜 주차장 전체가 삑삑거려?"
+word,tóc rối,tóc rối,헝클어진 머리,,,똑 로이,회화(남),,,r1_chat_s7: Trời ơi anh chưa rửa mặt. Tóc rối ghê luôn! / 세상에 세수도 안 했고 머리도 산발인데!
+word,tông,tông,들이받다,,,똥,회화(남),,,"r1_moto_s5: Dạ… con tông vô tiệm rồi, bánh mì bay tứ tung luôn! / 네… 가게에 박아 버렸어요, 반미가 사방으로 날아갔어요!"
+word,tỏ tình,tỏ tình,고백하다,,v,또 띤,회화(남),,,r1_market_s7: Dạ chưa phải bạn gái. Con định tỏ tình thôi cô. / 아직 여자친구는 아니에요. 고백하려고요.
+word,tối thui,tối thui,캄캄하다,,adj,또이 투이,회화(남),,,r1_home_s6: Trời ơi! Cả nhà tối thui rồi bà ơi! / 헐! 온 집이 깜깜해졌어요 할머니!
+word,tự nhiên,tự nhiên,자연스럽다 · 갑자기,,,뜨 니엔,회화(북) · 회화(남),,,r1_school_s3: Được chứ. Cậu nói tự nhiên lắm. / 물론이지. 자연스럽게 잘하네.
+word,vui vẻ,vui vẻ,즐겁다,,,부이 배,회화(남),,,"r1_lixi_s1: Dạ, em chúc anh năm mới vui vẻ! / 새해 복 많이 받으세요!"
+word,vòng vòng,vòng vòng,빙빙 돌다,,,봉 봉,회화(남),,,"r1_midautumn_s1: Dạ, đi vòng vòng xóm, vừa đi vừa hát! / 동네 한 바퀴요, 노래하면서요!"
+word,vô tình,vô tình,무심코,,,보 띤,회화(북),,,"r1_park_s1: Xin lỗi, em vô tình chụp selfie. Anh cũng đẹp trai lắm. / 미안, 실수로 셀카 찍었어요. 오빠도 잘생겼어요."
+word,vầng trăng,vầng trăng,둥근 달,,n,벙 짱,회화(남),,,r1_chat_s17: Vậy tụi mình coi chung một vầng trăng. / 그럼 우리 같은 달을 보는 거네요.
+word,vịn,vịn,붙잡다,,,빈,회화(남),,,"r1_moto_s7: Trời ơi! Vịn chặt nha, chị chạy lẹ đây! / 세상에! 꽉 잡아, 누나가 빨리 달릴게!"
+word,vọp,vọp,쥐(근육 경련),,,벅,회화(남),,,"r1_beach_s1: Khoan! Chân anh bị vọp bẻ, tại mê nhìn em đó! / 잠깐! 다리에 쥐 났어, 너 보느라!"
+word,vừa phải,vừa phải,적당하다,,,브어 파이,회화(북),,,"r1_cafe_s1: Ngọt vừa phải hay ngọt nhiều ạ? / 단맛 보통으로 할까요, 많이 달게 할까요?"
+word,xinh đẹp,xinh đẹp,예쁘다,,adj,씬 뎁,회화(남),,,"r1_office_s2: ""Anh đẹp trai bàn số năm."" / '5번 테이블 잘생긴 오빠'래."
+word,xông,xông,(새해 첫 방문),,v,쏭,회화(남),,,r1_tet_s2: Con là người xông đất nhà chú năm nay đó! / 네가 올해 우리 집 첫 손님이야!
+word,xấu hổ,xấu hổ,부끄럽다,,,써우 호,회화(북),,,"r1_cafe_s3: Ôi, {name} không biết ớt cay thế. Xấu hổ quá. / 어머, {name}은 고추가 그렇게 매운 줄 몰랐어요. 너무 부끄러워요."
+word,y chang,y chang,똑같다,,adv,이 짱,회화(남),,,r1_airport_s1: Dạ màu đen với dây đỏ giống y chang nhau cô. / 검은색에 빨간 끈까지 완전 똑같아요.
+word,yên tâm,yên tâm,안심하다,,v,옌 땀,회화(남),,,"r1_barber_s1: Dạ để em lo hết cho, anh cứ yên tâm nha. / 네 제가 알아서 할게요. 걱정 마세요."
+word,êm,êm,부드럽다,,adj,엠,회화(남),,,"r1_grab_s1: Được chứ, em chạy êm ghê luôn á. / 그럼요, 진짜 부드럽게 잘 달리던데요."
+word,úi,úi,어이쿠,,,우이,회화(북),,,"r1_park_s3: Úi, sao nhiều chó thế này? Nó dẫn cả đàn đến à? / 우와, 왜 개가 이렇게 많아? 온 동네 개를 데려온 거야?"
+word,ăn ở,ăn ở,지내다,,,안 어,회화(북),,,"r1_market_s4: Được, cô gói cho cháu nhé. Ăn ở khách sạn được không? / 알겠어요, 싸 줄게요. 호텔에서 먹을 수 있어요?"
+word,đau họng,đau họng,목이 아프다,,,다우 홍,회화(남),,,r1_clinic_s1: Dạ em đau đầu với đau họng. / 머리랑 목이 아파요.
+word,đau đầu,đau đầu,머리가 아프다,,v,다우 더우,회화(남),,,r1_clinic_s1: Dạ em đau đầu với đau họng. / 머리랑 목이 아파요.
+word,đà lạt,đà lạt,달랏,,place,다 랏,회화(남),,,그 장소 풍경
+word,đèn cầy,đèn cầy,양초(남부),,,댄 꺼이,회화(남),,,"r1_birthday_s1: Thổi đèn cầy đi ông, tụi tui đặt bánh đó. / 촛불 불어, 우리가 케이크 주문했어."
+word,đèo,đèo,(뒤에) 태우다,,,대오,회화(북),,,"r1_moto_s5: Thôi được rồi, lần sau đèo chú đi cùng cho chắc nhé. / 됐다, 다음엔 아저씨를 뒤에 태우고 가라."
+word,đăng hình,đăng hình,사진을 올리다,,v,당 힌,회화(남),,,"r1_chat_s12: Con ơi, bà mới đăng hình con lên mạng rồi nè. / 얘야, 네 사진 방금 인터넷에 올렸어."
+word,đầu tiên,đầu tiên,처음 · 첫,,adj,더우 띠엔,회화(북) · 회화(남),,,r1_school_s1: Tớ mới học. Cậu dạy tớ câu đầu tiên nhé. / 나 이제 배워. 첫 문장 가르쳐 줘.
+word,đặc biệt,đặc biệt,특별하다,,,닥 비엣,회화(북),,,r1_home_s3: Em xếp cho anh phòng đặc biệt nhé. / 특별 방으로 배정해 드릴게요.
+word,đỏ mặt,đỏ mặt,얼굴이 빨개지다,,,도 맛,회화(북),,,r1_school_s1: Thật á? Tớ chỉ muốn học thôi. Cậu đỏ mặt rồi kìa. / 정말? 나 그냥 공부만 하고 싶었는데. 너 얼굴 빨개졌네.
+word,đỏ rực,đỏ rực,새빨갛다,,,도 륵,회화(남),,,r1_beach_s2: Ủa trời ơi! Lưng anh đỏ như tôm luộc luôn á! / 어머 세상에! 등이 삶은 새우처럼 새빨개요!
+word,đổi ý,đổi ý,마음을 바꾸다,,,도이 이,회화(북),,,r1_moto_s3: Anh đổi ý nhanh thế? / 마음이 그렇게 빨리 바뀌셨나요?
+word,động tác,động tác,동작,,,동 딱,회화(북),,,"r1_rooftop_s4: Lên đi, làm động tác thể dục buổi sáng đi nhé! / 올라가, 아침 체조 동작 해 봐!"
