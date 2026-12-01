@@ -343,5 +343,6 @@
  },
  "scene_f": "꽃집. 학습자가 점원에게 어떤 꽃을 좋아하는지 묻고 포장한 꽃을 그에게 건네는데, 아직 돈을 안 냈다",
  "b_gender_f": "male",
- "f_written": true
+ "f_written": true,
+ "cliff": "L2"
 }

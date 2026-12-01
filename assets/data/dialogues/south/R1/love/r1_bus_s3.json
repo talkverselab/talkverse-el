@@ -316,5 +316,6 @@
  },
  "scene_f": "시내버스. 졸던 학습자가 옆자리 그의 어깨에 기대 잠들었다가 종점에서 깬다. 그는 자기 정류장을 일부러 지나쳤다",
  "b_gender_f": "male",
- "f_written": true
+ "f_written": true,
+ "cliff": "L2"
 }

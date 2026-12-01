@@ -336,5 +336,6 @@
  },
  "scene_f": "카페 과외. 베트남어 선생님인 그가 밥 먹었냐는 말은 좋아하는 사람에게 묻는 말이라고 가르치고, 학습자가 그대로 묻자 진짜로 대답한다",
  "b_gender_f": "male",
- "f_written": true
+ "f_written": true,
+ "cliff": "L1"
 }

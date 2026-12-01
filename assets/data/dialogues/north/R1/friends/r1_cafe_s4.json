@@ -288,5 +288,6 @@
  },
  "scene_f": "갑작스러운 소나기. 카페 처마 밑에서 그가 먼저 자리를 내주고, 우산을 두 개 갖고 있던 이유를 말한다",
  "b_gender_f": "male",
- "f_written": true
+ "f_written": true,
+ "cliff": "L2"
 }

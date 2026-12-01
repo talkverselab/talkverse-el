@@ -327,5 +327,6 @@
  },
  "scene_f": "카페. 학습자가 앉은 자리가 단골 그의 자리다. 그가 먼저 말을 걸고 합석을 청한다",
  "b_gender_f": "male",
- "f_written": true
+ "f_written": true,
+ "cliff": "L2"
 }

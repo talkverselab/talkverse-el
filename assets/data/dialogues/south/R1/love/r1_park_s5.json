@@ -265,5 +265,6 @@
  },
  "scene_f": "공원. 달리기가 빠른 그가 잡으면 커피를 사겠다고 하자 학습자가 갑자기 빨라진다",
  "b_gender_f": "male",
- "f_written": true
+ "f_written": true,
+ "cliff": "L2"
 }

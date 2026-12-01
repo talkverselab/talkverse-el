@@ -316,5 +316,6 @@
  },
  "scene_f": "공원. 그의 강아지가 학습자에게 달려오고, 같이 셀카를 찍으려는데 강아지가 동네 개들을 다 데려온다",
  "b_gender_f": "male",
- "f_written": true
+ "f_written": true,
+ "cliff": "L2"
 }

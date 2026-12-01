@@ -296,5 +296,6 @@
  },
  "scene_f": "공원. 그가 강아지 산책을 핑계로 매일 같은 시간에 나온다는 걸 학습자가 알게 된다",
  "b_gender_f": "male",
- "f_written": true
+ "f_written": true,
+ "cliff": "L2"
 }

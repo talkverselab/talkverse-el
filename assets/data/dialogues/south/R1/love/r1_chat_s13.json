@@ -339,5 +339,6 @@
  },
  "scene_f": "채팅. 영화관 앞에서 서로 못 찾는데 알고 보니 서로 다른 구의 영화관에 서 있다",
  "b_gender_f": "male",
- "f_written": true
+ "f_written": true,
+ "cliff": "L4"
 }

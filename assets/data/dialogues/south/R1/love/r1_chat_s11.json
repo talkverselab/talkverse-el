@@ -279,5 +279,6 @@
  },
  "scene_f": "채팅. 그의 음성 메시지를 학습자가 두 단어만 알아듣는데, 토요일에 엄마를 만나자는 말이었다",
  "b_gender_f": "male",
- "f_written": true
+ "f_written": true,
+ "cliff": "L1"
 }

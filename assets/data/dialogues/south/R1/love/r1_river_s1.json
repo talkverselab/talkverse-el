@@ -312,5 +312,6 @@
  },
  "scene_f": "강변, 귀국 전날 밤. 그가 마지막 단어로 ở lại를 가르치고 문장을 만들어 보라고 한다",
  "b_gender_f": "male",
- "f_written": true
+ "f_written": true,
+ "cliff": "L1"
 }
