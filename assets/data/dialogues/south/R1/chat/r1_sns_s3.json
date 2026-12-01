@@ -196,7 +196,9 @@
      "쪼"
     ]
    ],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "tl_f": "Ủa chị ngồi chỗ đó luôn?",
+   "rd_f": "우어 찌 응오이 쪼 도 루온?"
   },
   {
    "num": 7,
@@ -237,6 +239,6 @@
    "emoji": "😌"
   }
  ],
- "f_written": false,
+ "f_written": true,
  "cliff": "L1"
 }

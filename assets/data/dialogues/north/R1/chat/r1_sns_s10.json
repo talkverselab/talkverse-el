@@ -120,7 +120,9 @@
      "니에우"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Cảm ơn chị nhiều.",
+   "rd_f": "깜 언 찌 니에우."
   },
   {
    "num": 5,
@@ -208,6 +210,6 @@
    "emoji": "😲"
   }
  ],
- "f_written": false,
+ "f_written": true,
  "cliff": "L1"
 }

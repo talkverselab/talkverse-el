@@ -55,6 +55,9 @@
     ]
    ],
    "emotion": "gentle",
+   "tl_f": "Sinh nhật anh sắp tới. Thích gì nè?",
+   "rd_f": "씬 녓 안 쌉 떠이. 틱 이 네?",
+   "ko_f": "오빠 생일 곧이야. 뭐 갖고 싶어?",
    "emoji": "🥰"
   },
   {
@@ -83,7 +86,9 @@
      "깜 언"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Không cần đâu. Cảm ơn em.",
+   "rd_f": "콩 껀 더우. 깜 언 엠."
   },
   {
    "num": 3,
@@ -101,7 +106,9 @@
      "노이"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Nói đi. Em mua cho.",
+   "rd_f": "노이 디. 엠 무어 쪼."
   },
   {
    "num": 4,
@@ -198,7 +205,10 @@
      "냐"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Em mua rồi. Giao tới nhà anh.",
+   "rd_f": "엠 무어 로이. 야오 떠이 냐 안.",
+   "ko_f": "내가 이미 샀어. 오빠 집으로 보낼게."
   },
   {
    "num": 8,
@@ -222,9 +232,16 @@
     ]
    ],
    "emotion": "surprised",
+   "tl_f": "Ủa thiệt hả? Cảm ơn em ghê.",
+   "rd_f": "우어 티엣 하? 깜 언 엠 게.",
    "emoji": "😮"
   }
  ],
- "f_written": false,
- "cliff": "L1"
+ "f_written": true,
+ "cliff": "L1",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "문자하는 친구(남자)"
+ },
+ "b_gender_f": "male"
 }

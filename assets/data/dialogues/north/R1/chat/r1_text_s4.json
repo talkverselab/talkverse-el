@@ -39,7 +39,9 @@
      "지"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Anh xem phim gì hay không?",
+   "rd_f": "안 쌤 핌 지 하이 콩?"
   },
   {
    "num": 2,
@@ -80,7 +82,9 @@
      "께"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Phim gì thế? Kể em nghe.",
+   "rd_f": "핌 지 테? 께 엠 응에."
   },
   {
    "num": 4,
@@ -98,7 +102,10 @@
      "띤 깜"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Phim tình cảm đấy em.",
+   "rd_f": "핌 띤 깜 더이 엠.",
+   "ko_f": "연애 드라마야."
   },
   {
    "num": 5,
@@ -117,6 +124,9 @@
     ]
    ],
    "emotion": "surprised",
+   "tl_f": "Ơ anh thích phim thế à?",
+   "rd_f": "어 안 틱 핌 테 아?",
+   "ko_f": "어, 오빠 그런 드라마 좋아해?",
    "emoji": "😮"
   },
   {
@@ -140,7 +150,9 @@
      "꿍"
     ]
    ],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "tl_f": "Thích nhé. Em xem cùng anh đi.",
+   "rd_f": "틱 녜. 엠 쌤 꿍 안 디."
   },
   {
    "num": 7,
@@ -176,9 +188,17 @@
      "테 또이"
     ]
    ],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "tl_f": "Thế tối nay xem nhé em.",
+   "rd_f": "테 또이 나이 쌤 녜 엠.",
+   "ko_f": "그럼 오늘 밤에 보자."
   }
  ],
- "f_written": false,
- "cliff": "L1"
+ "f_written": true,
+ "cliff": "L1",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "문자하는 친구(남자)"
+ },
+ "b_gender_f": "male"
 }

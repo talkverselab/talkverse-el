@@ -54,7 +54,9 @@
      "안"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Anh ăn gì thế? Gửi ảnh đi.",
+   "rd_f": "안 안 지 테? 그이 안 디."
   },
   {
    "num": 2,
@@ -129,7 +131,10 @@
      "트"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Cay vừa thôi em. Thử đi.",
+   "rd_f": "까이 브어 토이 엠. 트 디.",
+   "ko_f": "적당히 매워. 먹어봐."
   },
   {
    "num": 5,
@@ -148,6 +153,8 @@
     ]
    ],
    "emotion": "gentle",
+   "tl_f": "Em sợ cay lắm đấy.",
+   "rd_f": "엠 써 까이 람 더이.",
    "emoji": "😌"
   },
   {
@@ -205,7 +212,10 @@
      "텃"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Anh dám ăn nhiều thật.",
+   "rd_f": "안 잠 안 니에우 텃.",
+   "ko_f": "오빠 진짜 많이 먹는다."
   },
   {
    "num": 8,
@@ -238,9 +248,16 @@
      "찌"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Lần sau em thử cùng anh đi. Anh chỉ cho xem.",
+   "rd_f": "런 싸우 엠 트 꿍 안 디. 안 찌 쪼 쌤."
   }
  ],
- "f_written": false,
- "cliff": "L1"
+ "f_written": true,
+ "cliff": "L1",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "문자하는 친구(남자)"
+ },
+ "b_gender_f": "male"
 }

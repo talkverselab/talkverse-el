@@ -64,6 +64,8 @@
     ]
    ],
    "emotion": "gentle",
+   "tl_f": "Có phim ma mới. Em thích hông?",
+   "rd_f": "꼬 핌 마 머이. 엠 틱 홍?",
    "emoji": "🥰"
   },
   {
@@ -129,7 +131,9 @@
      "써"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Em xem rồi. Sợ quá.",
+   "rd_f": "엠 쌤 로이. 써 꽈."
   },
   {
    "num": 6,
@@ -153,6 +157,8 @@
     ]
    ],
    "emotion": "surprised",
+   "tl_f": "Ủa, em sợ thiệt hả?",
+   "rd_f": "우어, 엠 써 티엣 하?",
    "emoji": "😮"
   },
   {
@@ -207,6 +213,11 @@
    "emotion": "gentle"
   }
  ],
- "f_written": false,
- "cliff": "L1"
+ "f_written": true,
+ "cliff": "L1",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "문자하는 친구(남자)"
+ },
+ "b_gender_f": "male"
 }

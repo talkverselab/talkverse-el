@@ -44,7 +44,9 @@
      "닷"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Anh mua gì thế? Đắt không?",
+   "rd_f": "안 무어 지 테? 닷 콩?"
   },
   {
    "num": 2,
@@ -90,7 +92,9 @@
      "바오 니에우"
     ]
    ],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "tl_f": "Ơ bao nhiêu thế anh?",
+   "rd_f": "어 바오 니에우 테 안?"
   },
   {
    "num": 4,
@@ -113,7 +117,10 @@
      "응인"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Năm trăm nghìn đó em.",
+   "rd_f": "남 짬 응인 도 엠.",
+   "ko_f": "오십만 동이야."
   },
   {
    "num": 5,
@@ -165,7 +172,10 @@
      "둥"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Em nói đúng. Không mua nữa.",
+   "rd_f": "엠 노이 둥. 콩 무어 느어.",
+   "ko_f": "네 말이 맞아. 안 살래."
   },
   {
    "num": 7,
@@ -189,6 +199,9 @@
     ]
    ],
    "emotion": "gentle",
+   "tl_f": "Anh thích thật thì em mua cho nhé?",
+   "rd_f": "안 틱 텃 티 엠 무어 쪼 녜?",
+   "ko_f": "진짜 사고 싶으면 내가 사 줄까?",
    "emoji": "🥰"
   },
   {
@@ -212,9 +225,16 @@
      "더우"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Thôi em, anh cũng không thích lắm đâu.",
+   "rd_f": "토이 엠, 안 꿍 콩 틱 람 더우."
   }
  ],
- "f_written": false,
- "cliff": "L1"
+ "f_written": true,
+ "cliff": "L1",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "문자하는 친구(남자)"
+ },
+ "b_gender_f": "male"
 }

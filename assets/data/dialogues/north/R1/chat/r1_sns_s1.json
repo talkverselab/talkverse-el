@@ -68,7 +68,10 @@
      "쯔어"
     ]
    ],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "tl_f": "Ơ chị ăn chưa?",
+   "rd_f": "어 찌 안 쯔어?",
+   "ko_f": "어, 누나 먹어 봤어?"
   },
   {
    "num": 3,
@@ -237,6 +240,6 @@
    "emotion": "cheerful"
   }
  ],
- "f_written": false,
+ "f_written": true,
  "cliff": "L1"
 }

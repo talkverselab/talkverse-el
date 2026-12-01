@@ -44,7 +44,9 @@
      "쩌"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Chủ nhật đi chợ không anh?",
+   "rd_f": "쭈 녓 디 쩌 콩 안?"
   },
   {
    "num": 2,
@@ -150,7 +152,9 @@
      "너우 안"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Em nấu ăn cho anh không?",
+   "rd_f": "엠 너우 안 쪼 안 콩?"
   },
   {
    "num": 7,
@@ -179,6 +183,8 @@
     ]
    ],
    "emotion": "gentle",
+   "tl_f": "Em nấu được món Hàn đấy.",
+   "rd_f": "엠 너우 득 먼 한 더이.",
    "emoji": "🥰"
   },
   {
@@ -203,9 +209,16 @@
     ]
    ],
    "emotion": "surprised",
+   "tl_f": "Ôi mong quá, anh bắt taxi ngay nhé.",
+   "rd_f": "오이 몽 꽈, 안 밧 딱시 응아이 녜.",
    "emoji": "😲"
   }
  ],
- "f_written": false,
- "cliff": "L1"
+ "f_written": true,
+ "cliff": "L1",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "문자하는 친구(남자)"
+ },
+ "b_gender_f": "male"
 }

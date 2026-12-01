@@ -110,7 +110,9 @@
      "틱"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "\"Tôi yêu anh\" là thích anh lắm.",
+   "rd_f": "\"또이 이에우 안\" 라 틱 안 람."
   },
   {
    "num": 4,
@@ -171,7 +173,9 @@
      "노이"
     ]
    ],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "tl_f": "Thật à? Em nói sai rồi.",
+   "rd_f": "텃 아? 엠 노이 싸이 조이."
   },
   {
    "num": 6,
@@ -213,7 +217,9 @@
      "둥"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Vậy \"tôi thích anh\" đúng không?",
+   "rd_f": "버이 \"또이 틱 안\" 둥 콩?"
   },
   {
    "num": 8,
@@ -242,9 +248,16 @@
     ]
    ],
    "emotion": "gentle",
+   "tl_f": "Đúng rồi. Nói vậy được đấy. Mà em thích ai thế?",
+   "rd_f": "둥 조이. 노이 버이 득 더이. 마 엠 틱 아이 테?",
    "emoji": "🥰"
   }
  ],
- "f_written": false,
- "cliff": "L1"
+ "f_written": true,
+ "cliff": "L1",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "문자하는 친구(남자)"
+ },
+ "b_gender_f": "male"
 }

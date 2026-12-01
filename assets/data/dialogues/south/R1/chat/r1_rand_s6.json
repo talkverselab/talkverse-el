@@ -50,6 +50,8 @@
     ]
    ],
    "emotion": "gentle",
+   "tl_f": "Hôm nay em làm gì vậy?",
+   "rd_f": "홈 나이 엠 람 이 버이?",
    "emoji": "🥰"
   },
   {
@@ -73,7 +75,10 @@
      "퍼"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Anh ăn phở thôi à. Em thì sao?",
+   "rd_f": "안 안 퍼 토이 아. 엠 티 싸오?",
+   "ko_f": "저는 쌀국수 먹어요. 그쪽은요?"
   },
   {
    "num": 3,
@@ -96,7 +101,9 @@
      "퍼"
     ]
    ],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "tl_f": "Ủa, em cũng ăn phở luôn!",
+   "rd_f": "우어, 엠 꿍 안 퍼 루온!"
   },
   {
    "num": 4,
@@ -138,7 +145,9 @@
      "안 까이"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Ừ, anh ăn cay được không?",
+   "rd_f": "으, 안 안 까이 득 콩?"
   },
   {
    "num": 6,
@@ -161,7 +170,10 @@
      "브어"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Anh ăn vừa thôi. Em thì sao?",
+   "rd_f": "안 안 브어 토이. 엠 티 싸오?",
+   "ko_f": "저는 적당히만 먹어요. 그쪽은요?"
   },
   {
    "num": 7,
@@ -184,7 +196,9 @@
      "니에우"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Em ăn cay nhiều lắm.",
+   "rd_f": "엠 안 까이 니에우 람."
   },
   {
    "num": 8,
@@ -208,9 +222,16 @@
     ]
    ],
    "emotion": "cheerful",
+   "tl_f": "Vậy lần sau anh nấu cho em nha!",
+   "rd_f": "버이 런 싸우 안 너우 쪼 엠 냐!",
    "emoji": "😊"
   }
  ],
- "f_written": false,
- "cliff": "L1"
+ "f_written": true,
+ "cliff": "L1",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "랜덤 챗방에서 처음 만난 사람(남자)"
+ },
+ "b_gender_f": "male"
 }

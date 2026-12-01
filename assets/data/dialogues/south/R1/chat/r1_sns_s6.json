@@ -153,6 +153,8 @@
     ]
    ],
    "emotion": "gentle",
+   "tl_f": "Chị uống thử hông?",
+   "rd_f": "찌 우옹 트 홍?",
    "emoji": "🥰"
   },
   {
@@ -196,9 +198,11 @@
     ]
    ],
    "emotion": "gentle",
+   "tl_f": "Được, tui đợi chị đó.",
+   "rd_f": "득, 뚜이 더이 찌 도.",
    "emoji": "🥰"
   }
  ],
- "f_written": false,
+ "f_written": true,
  "cliff": "L1"
 }

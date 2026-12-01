@@ -45,6 +45,8 @@
     ]
    ],
    "emotion": "gentle",
+   "tl_f": "Em bao nhiêu tuổi vậy?",
+   "rd_f": "엠 바오 니에우 뚜오이 버이?",
    "emoji": "😌"
   },
   {
@@ -63,7 +65,10 @@
      "므어이 람"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Anh hai mươi lăm rồi nè. Em thì sao?",
+   "rd_f": "안 하이 므어이 람 로이 네. 엠 티 싸오?",
+   "ko_f": "저 스물다섯이에요. 그쪽은요?"
   },
   {
    "num": 3,
@@ -81,7 +86,9 @@
      "므어이"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Em hai mươi bảy thôi.",
+   "rd_f": "엠 하이 므어이 바이 토이."
   },
   {
    "num": 4,
@@ -129,6 +136,8 @@
     ]
    ],
    "emotion": "cheerful",
+   "tl_f": "Ừ, anh còn trẻ ghê nha.",
+   "rd_f": "으, 안 꼰 째 게 냐.",
    "emoji": "😊"
   },
   {
@@ -152,7 +161,9 @@
      "응아이"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Em nói vậy anh ngại quá.",
+   "rd_f": "엠 노이 버이 안 응아이 꽈."
   },
   {
    "num": 7,
@@ -180,7 +191,9 @@
      "예 트엉"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Em nói thiệt mà, dễ thương lắm.",
+   "rd_f": "엠 노이 티엣 마, 예 트엉 람."
   },
   {
    "num": 8,
@@ -211,6 +224,11 @@
    "emotion": "cheerful"
   }
  ],
- "f_written": false,
- "cliff": "L1"
+ "f_written": true,
+ "cliff": "L1",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "랜덤 챗방에서 처음 만난 사람(남자)"
+ },
+ "b_gender_f": "male"
 }

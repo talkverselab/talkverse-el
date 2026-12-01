@@ -59,6 +59,8 @@
     ]
    ],
    "emotion": "gentle",
+   "tl_f": "Chị có mang dù hông?",
+   "rd_f": "찌 꼬 망 유 홍?",
    "emoji": "🥰"
   },
   {
@@ -100,7 +102,9 @@
      "응오아이"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Vậy sao chị ra ngoài?",
+   "rd_f": "버이 싸오 찌 라 응오아이?"
   },
   {
    "num": 5,
@@ -147,6 +151,8 @@
     ]
    ],
    "emotion": "cheerful",
+   "tl_f": "Giờ chị ướt hết rồi nha.",
+   "rd_f": "여 찌 으엇 헷 로이 냐.",
    "emoji": "😄"
   },
   {
@@ -187,6 +193,6 @@
    "emoji": "😄"
   }
  ],
- "f_written": false,
+ "f_written": true,
  "cliff": "L1"
 }

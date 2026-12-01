@@ -88,6 +88,9 @@
     ]
    ],
    "emotion": "gentle",
+   "tl_f": "Chưa biết nữa. Em thích gì thế?",
+   "rd_f": "쯔어 비엣 느어. 엠 틱 지 테?",
+   "ko_f": "아직 모르겠어. 너는 뭐 좋아해?",
    "emoji": "😌"
   },
   {
@@ -154,6 +157,8 @@
     ]
    ],
    "emotion": "gentle",
+   "tl_f": "Không cay đâu. Em ăn được mà.",
+   "rd_f": "콩 까이 더우. 엠 안 득 마.",
    "emoji": "😌"
   },
   {
@@ -232,6 +237,11 @@
    "emotion": "gentle"
   }
  ],
- "f_written": false,
- "cliff": "L1"
+ "f_written": true,
+ "cliff": "L1",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "문자하는 친구(남자)"
+ },
+ "b_gender_f": "male"
 }

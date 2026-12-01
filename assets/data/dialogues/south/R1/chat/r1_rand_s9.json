@@ -50,6 +50,8 @@
     ]
    ],
    "emotion": "gentle",
+   "tl_f": "Anh coi gì trên điện thoại vậy?",
+   "rd_f": "안 꼬이 이 쩬 디엔 토아이 버이?",
    "emoji": "🥰"
   },
   {
@@ -69,6 +71,8 @@
     ]
    ],
    "emotion": "gentle",
+   "tl_f": "Anh coi phim Hàn thôi à.",
+   "rd_f": "안 꼬이 핌 한 토이 아.",
    "emoji": "😌"
   },
   {
@@ -82,6 +86,8 @@
    "twist": false,
    "lemmas": [],
    "emotion": "surprised",
+   "tl_f": "Ủa, em cũng đang coi phim đó!",
+   "rd_f": "우어, 엠 꿍 당 꼬이 핌 도!",
    "emoji": "😮"
   },
   {
@@ -134,7 +140,9 @@
      "나오"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Ừ, anh thích nhân vật nào?",
+   "rd_f": "으, 안 틱 년 벗 나오?"
   },
   {
    "num": 6,
@@ -157,7 +165,9 @@
      "찐"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Anh thích nam chính lắm.",
+   "rd_f": "안 틱 남 찐 람."
   },
   {
    "num": 7,
@@ -181,6 +191,8 @@
     ]
    ],
    "emotion": "cheerful",
+   "tl_f": "Em cũng thích luôn, dễ thương ghê.",
+   "rd_f": "엠 꿍 틱 루온, 예 트엉 게.",
    "emoji": "😄"
   },
   {
@@ -208,6 +220,11 @@
    "emoji": "🥰"
   }
  ],
- "f_written": false,
- "cliff": "L1"
+ "f_written": true,
+ "cliff": "L1",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "랜덤 챗방에서 처음 만난 사람(남자)"
+ },
+ "b_gender_f": "male"
 }

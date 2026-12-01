@@ -169,7 +169,9 @@
      "나오"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Mình ở Seoul. Bạn hay đi quán nào?",
+   "rd_f": "민 어 서울. 반 하이 디 꽌 나오?"
   },
   {
    "num": 6,
@@ -267,6 +269,6 @@
    "emotion": "surprised"
   }
  ],
- "f_written": false,
+ "f_written": true,
  "cliff": "L1"
 }

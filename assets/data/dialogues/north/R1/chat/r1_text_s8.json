@@ -62,7 +62,9 @@
      "틱"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Có phim ma mới. Em thích không?",
+   "rd_f": "꼬 핌 마 머이. 엠 틱 콩?"
   },
   {
    "num": 3,
@@ -127,7 +129,9 @@
      "써"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Em xem rồi. Sợ quá.",
+   "rd_f": "엠 쌤 조이. 써 꽈."
   },
   {
    "num": 6,
@@ -151,6 +155,8 @@
     ]
    ],
    "emotion": "surprised",
+   "tl_f": "Ơ, em sợ thật à?",
+   "rd_f": "어, 엠 써 텃 아?",
    "emoji": "😮"
   },
   {
@@ -200,6 +206,11 @@
    "emotion": "gentle"
   }
  ],
- "f_written": false,
- "cliff": "L1"
+ "f_written": true,
+ "cliff": "L1",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "문자하는 친구(남자)"
+ },
+ "b_gender_f": "male"
 }

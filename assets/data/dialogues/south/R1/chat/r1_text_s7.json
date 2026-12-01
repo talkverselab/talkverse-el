@@ -118,6 +118,8 @@
     ]
    ],
    "emotion": "gentle",
+   "tl_f": "Quán cà phê gần nhà em. Mấy giờ vậy?",
+   "rd_f": "꽌 까 페 건 냐 엠. 머이 여 버이?",
    "emoji": "🥰"
   },
   {
@@ -171,6 +173,8 @@
     ]
    ],
    "emotion": "gentle",
+   "tl_f": "Ổn. Em chờ anh ở đó.",
+   "rd_f": "온. 엠 쩌 안 어 도.",
    "emoji": "😌"
   },
   {
@@ -222,7 +226,9 @@
      "냐"
     ]
    ],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "tl_f": "Thiệt hả? Vậy ra trước nhà em đi.",
+   "rd_f": "티엣 하? 버이 라 쯔억 냐 엠 디."
   },
   {
    "num": 8,
@@ -238,6 +244,11 @@
    "emoji": "😄"
   }
  ],
- "f_written": false,
- "cliff": "L1"
+ "f_written": true,
+ "cliff": "L1",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "문자하는 친구(남자)"
+ },
+ "b_gender_f": "male"
 }

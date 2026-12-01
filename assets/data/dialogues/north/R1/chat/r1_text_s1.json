@@ -82,7 +82,10 @@
      "꾸"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Rảnh đây em. Quán cũ được không?",
+   "rd_f": "잔 더이 엠. 꽌 꾸 득 콩?",
+   "ko_f": "한가해. 예전 그 카페 괜찮아?"
   },
   {
    "num": 3,
@@ -134,7 +137,10 @@
      "머이"
     ]
    ],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "tl_f": "Thật đấy. Đi quán mới đi em.",
+   "rd_f": "텃 더이. 디 꽌 머이 디 엠.",
+   "ko_f": "진짜야. 새 카페로 가자."
   },
   {
    "num": 5,
@@ -157,7 +163,10 @@
      "줍"
     ]
    ],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "tl_f": "Ok nhé. Anh chọn giúp em.",
+   "rd_f": "오케이 녜. 안 쫀 줍 엠.",
+   "ko_f": "좋아. 오빠가 골라줘."
   },
   {
    "num": 6,
@@ -185,7 +194,10 @@
      "쫀"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Em dễ thương quá, để anh chọn.",
+   "rd_f": "엠 제 트엉 꽈, 데 안 쫀.",
+   "ko_f": "너 진짜 귀엽다, 내가 고를게."
   },
   {
    "num": 7,
@@ -198,6 +210,9 @@
    "twist": true,
    "lemmas": [],
    "emotion": "gentle",
+   "tl_f": "Anh khen em thế em vui lắm đấy.",
+   "rd_f": "안 캔 엠 테 엠 부이 람 더이.",
+   "ko_f": "오빠가 그렇게 칭찬하니까 기분 좋다.",
    "emoji": "😌"
   },
   {
@@ -227,9 +242,16 @@
     ]
    ],
    "emotion": "cheerful",
+   "tl_f": "Đi thôi, anh chỉ em món ngon nhất quán nhé.",
+   "rd_f": "디 토이, 안 찌 엠 먼 응온 녓 꽌 녜.",
    "emoji": "😊"
   }
  ],
- "f_written": false,
- "cliff": "L1"
+ "f_written": true,
+ "cliff": "L1",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "문자하는 친구(남자)"
+ },
+ "b_gender_f": "male"
 }

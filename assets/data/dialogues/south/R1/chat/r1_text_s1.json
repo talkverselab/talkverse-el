@@ -78,6 +78,9 @@
     ]
    ],
    "emotion": "gentle",
+   "tl_f": "Rảnh nè em. Quán cũ được hông?",
+   "rd_f": "란 네 엠. 꽌 꾸 득 홍?",
+   "ko_f": "한가해. 예전 그 카페 괜찮아?",
    "emoji": "😌"
   },
   {
@@ -130,7 +133,10 @@
      "머이"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Thiệt đó. Đi quán mới đi em.",
+   "rd_f": "티엣 도. 디 꽌 머이 디 엠.",
+   "ko_f": "진짜야. 새 카페로 가자."
   },
   {
    "num": 5,
@@ -153,7 +159,10 @@
      "윱"
     ]
    ],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "tl_f": "Ok nha. Anh chọn giúp em.",
+   "rd_f": "오케이 냐. 안 쫀 윱 엠.",
+   "ko_f": "좋아. 오빠가 골라줘."
   },
   {
    "num": 6,
@@ -181,7 +190,10 @@
      "쫀"
     ]
    ],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "tl_f": "Em dễ thương ghê, để anh chọn.",
+   "rd_f": "엠 예 트엉 게, 데 안 쫀.",
+   "ko_f": "너 진짜 귀엽다, 내가 고를게."
   },
   {
    "num": 7,
@@ -194,6 +206,9 @@
    "twist": true,
    "lemmas": [],
    "emotion": "cheerful",
+   "tl_f": "Anh khen vậy em vui lắm nè.",
+   "rd_f": "안 캔 버이 엠 부이 람 네.",
+   "ko_f": "오빠가 그렇게 칭찬하니까 기분 좋다.",
    "emoji": "😊"
   },
   {
@@ -223,9 +238,16 @@
     ]
    ],
    "emotion": "cheerful",
+   "tl_f": "Đi thôi, anh chỉ em món ngon nhất quán nha.",
+   "rd_f": "디 토이, 안 찌 엠 먼 응온 녓 꽌 냐.",
    "emoji": "😊"
   }
  ],
- "f_written": false,
- "cliff": "L1"
+ "f_written": true,
+ "cliff": "L1",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "문자하는 친구(남자)"
+ },
+ "b_gender_f": "male"
 }

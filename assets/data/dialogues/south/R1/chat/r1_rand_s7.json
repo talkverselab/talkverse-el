@@ -50,6 +50,8 @@
     ]
    ],
    "emotion": "cheerful",
+   "tl_f": "Em đang học tiếng Việt nè.",
+   "rd_f": "엠 당 혹 띠엥 비엣 네.",
    "emoji": "😄"
   },
   {
@@ -73,7 +75,9 @@
      "바오 러우"
     ]
    ],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "tl_f": "Ủa, em học được bao lâu rồi?",
+   "rd_f": "우어, 엠 혹 득 바오 러우 로이?"
   },
   {
    "num": 3,
@@ -96,7 +100,9 @@
      "탕"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Em học được ba tháng thôi.",
+   "rd_f": "엠 혹 득 바 탕 토이."
   },
   {
    "num": 4,
@@ -143,7 +149,9 @@
      "템"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Anh dạy em thêm được không?",
+   "rd_f": "안 야이 엠 템 득 콩?"
   },
   {
    "num": 6,
@@ -171,7 +179,9 @@
      "이"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Được chứ, em muốn học gì?",
+   "rd_f": "득 쯔, 엠 무온 혹 이?"
   },
   {
    "num": 7,
@@ -199,7 +209,9 @@
      "뜨 니엔"
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "tl_f": "Em muốn nói chuyện tự nhiên thôi.",
+   "rd_f": "엠 무온 노이 쭈옌 뜨 니엔 토이."
   },
   {
    "num": 8,
@@ -225,6 +237,11 @@
    "emotion": "cheerful"
   }
  ],
- "f_written": false,
- "cliff": "L1"
+ "f_written": true,
+ "cliff": "L1",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "랜덤 챗방에서 처음 만난 사람(남자)"
+ },
+ "b_gender_f": "male"
 }
