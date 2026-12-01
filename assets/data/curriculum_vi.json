@@ -1,6 +1,6 @@
 {
  "lang": "vi",
- "rev": 4,
+ "rev": 5,
  "stages": [
   {
    "n": 1,
@@ -25,7 +25,6 @@
     "r1_rooftop_s2",
     "r1_park_s2",
     "r1_cafe_s3",
-    "r1_home_s4",
     "r1_moto_s4",
     "r1_rooftop_s3",
     "r1_park_s3",

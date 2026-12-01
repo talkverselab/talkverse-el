@@ -1,5 +1,5 @@
 {
- "build": 182,
+ "build": 192,
  "pages": [
   {
    "page": "r1_cafe_s1",
@@ -90,11 +90,6 @@
    "page": "r1_cafe_s3",
    "tier": "free",
    "title": "어제 우는 거 봤어요"
-  },
-  {
-   "page": "r1_home_s4",
-   "tier": "free",
-   "title": "엄마, 저 잊으셨어요?"
   },
   {
    "page": "r1_moto_s4",
@@ -1130,6 +1125,16 @@
    "page": "l0/day10",
    "tier": "free",
    "title": "자주 쓰는 문장 10일차"
+  },
+  {
+   "page": "l0/day11",
+   "tier": "free",
+   "title": "자주 쓰는 문장 11일차"
+  },
+  {
+   "page": "l0/day12",
+   "tier": "free",
+   "title": "자주 쓰는 문장 12일차"
   }
  ]
 }

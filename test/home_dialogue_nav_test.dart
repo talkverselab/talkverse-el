@@ -31,7 +31,7 @@ void main() {
     expect(by['friends']!.where((x) => x.cardCat != null).map((x) => x.cardCat).toList(), ['cafe']); // 술자리·클럽 묶음은 감춤
     expect(by.values.expand((x) => x).any((x) => x.cardCat == 'pub' || x.cardCat == 'club'), isFalse);
     final total = by.values.expand((x) => x).where((x) => x.repo == DialogueRepository.fresh).length;
-    expect(total, 126);
+    expect(total, 125);
   });
 
   test('2단계 주제 — 챗 대화의 topic', () async {

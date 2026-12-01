@@ -289,43 +289,28 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Dạ mai trả áo nha. Phòng em ở lầu năm.",
-   "rd": "야 마이 짜 아오 냐. 퐁 엠 어 러우 남.",
-   "ko": "내일 옷 돌려줘요. 저 5층이에요.",
+   "tl": "Dạ vậy anh cho em số nha. Mai em gọi anh.",
+   "rd": "야 버이 안 쪼 엠 쏘 냐. 마이 엠 고이 안.",
+   "ko": "그럼 번호를 주시겠어요? 제가 내일 연락할게요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "trả",
-     "trả",
-     "짜"
+     "số",
+     "số",
+     "쏘"
     ],
     [
-     "áo",
-     "áo",
-     "아오"
-    ],
-    [
-     "Phòng",
-     "phòng",
-     "퐁"
-    ],
-    [
-     "ở",
-     "ở",
-     "어"
-    ],
-    [
-     "lầu",
-     "lầu",
-     "러우"
+     "gọi",
+     "gọi",
+     "고이"
     ]
    ],
    "emotion": "shy",
-   "tl_f": "Mai trả áo nha. Phòng anh ở lầu năm.",
-   "rd_f": "마이 짜 아오 냐. 퐁 안 어 러우 남.",
-   "ko_f": "옷은 내일 돌려줘요. 내 방은 5층이에요."
+   "tl_f": "Vậy em cho anh số nha. Mai anh gọi em.",
+   "rd_f": "버이 엠 쪼 안 쏘 냐. 마이 안 고이 엠.",
+   "ko_f": "그럼 번호 줄래요? 내가 내일 연락할게요."
   }
  ],
  "b_gender": "female",

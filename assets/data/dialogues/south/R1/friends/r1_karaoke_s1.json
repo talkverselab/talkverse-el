@@ -75,6 +75,11 @@
      "여"
     ],
     [
+     "hát",
+     "hát",
+     "핫"
+    ],
+    [
      "trước",
      "trước",
      "쯔억"
@@ -234,14 +239,9 @@
      "템"
     ],
     [
-     "vô",
-     "vô",
-     "보"
-    ],
-    [
-     "hát",
-     "hát",
-     "핫"
+     "vô hát",
+     "vô hát",
+     "보 핫"
     ]
    ],
    "emotion": "teasing"
@@ -249,16 +249,22 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Vậy mai tui đi thi luôn nha ông!",
-   "rd": "버이 마이 뚜이 디 티 루온 냐 옹!",
-   "ko": "그럼 내일 대회 나갈게!",
+   "tl": "Vậy tui đi thi thử luôn ha ông?",
+   "rd": "버이 뚜이 디 티 트 루온 하 옹?",
+   "ko": "그럼 나 대회나 나가 볼까?",
    "note": "",
    "tags": [],
    "twist": false,
-   "lemmas": [],
+   "lemmas": [
+    [
+     "thử",
+     "thử",
+     "트"
+    ]
+   ],
    "emotion": "excited",
-   "tl_f": "Vậy mai tui đi thi luôn nha bà!",
-   "rd_f": "버이 마이 뚜이 디 티 루온 냐 바!"
+   "tl_f": "Vậy tui đi thi thử luôn ha bà?",
+   "rd_f": "버이 뚜이 디 티 트 루온 하 바?"
   }
  ],
  "speakers_f": {

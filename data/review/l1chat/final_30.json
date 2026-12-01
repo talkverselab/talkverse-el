@@ -38,7 +38,7 @@
    {
     "sp": "B",
     "vi": "Anh thích đồ Hàn hơn hả?",
-    "ko": "오빠가 한국 음식 더 좋아해?",
+    "ko": "오빠는 한국 음식을 더 좋아해?",
     "vi_n": "Anh thích đồ Hàn hơn hả?"
    },
    {
@@ -61,7 +61,8 @@
    "hàn",
    "phở",
    "seoul"
-  ]
+  ],
+  "reviewed": "2026-12-01"
  },
  {
   "id": "l1_rand_02",
@@ -107,15 +108,15 @@
    },
    {
     "sp": "A",
-    "vi": "Xong luôn, anh muốn gặp bé quá.",
-    "ko": "끝났네, 나 강아지 보고 싶어.",
-    "vi_n": "Xong luôn, anh muốn gặp bé quá."
+    "vi": "Xong luôn, anh muốn tới gặp bé quá.",
+    "ko": "끝났네, 나 그 강아지 직접 보고 싶어.",
+    "vi_n": "Xong luôn, anh muốn tới gặp bé quá."
    },
    {
     "sp": "B",
-    "vi": "Bộ anh thích chó hả? Để em gửi hình nha.",
-    "ko": "오빠가 강아지 좋아해? 사진 보낼게.",
-    "vi_n": "Anh thích chó hả? Để em gửi hình nhé."
+    "vi": "Anh cũng thích chó hả? Gặp ở công viên nha?",
+    "ko": "오빠도 강아지 좋아해? 공원에서 볼까?",
+    "vi_n": "Anh cũng thích chó à? Gặp ở công viên nhé?"
    }
   ],
   "l1": 95,
@@ -123,7 +124,8 @@
   "words": 57,
   "out": [
    "cún"
-  ]
+  ],
+  "reviewed": "2026-12-01"
  },
  {
   "id": "l1_rand_03",
@@ -169,9 +171,9 @@
    },
    {
     "sp": "A",
-    "vi": "Được chứ, xong việc anh dạy.",
-    "ko": "되지, 일 끝나면 가르쳐 줄게.",
-    "vi_n": "Được chứ, xong việc anh dạy."
+    "vi": "Được chứ, xong việc anh tự dạy em.",
+    "ko": "되지, 일 끝나면 직접 가르쳐 줄게.",
+    "vi_n": "Được chứ, xong việc anh tự dạy em."
    },
    {
     "sp": "B",
@@ -187,7 +189,8 @@
    "hàn",
    "hứng",
    "nản"
-  ]
+  ],
+  "reviewed": "2026-12-01"
  },
  {
   "id": "l1_rand_04",
@@ -215,9 +218,9 @@
    },
    {
     "sp": "B",
-    "vi": "Ba mẹ em cũng nói vậy, lo quá.",
-    "ko": "우리 부모님도 그렇게 말해, 걱정돼.",
-    "vi_n": "Ba mẹ em cũng nói thế, lo quá."
+    "vi": "Dạo này ai cũng nói mệt hết á.",
+    "ko": "요새는 다들 힘들다고 하더라.",
+    "vi_n": "Dạo này ai cũng bảo mệt cả."
    },
    {
     "sp": "A",
@@ -227,14 +230,14 @@
    },
    {
     "sp": "B",
-    "vi": "Mấy bạn ở đây ai cũng hiểu em.",
-    "ko": "여기 있는 다들 나를 이해해.",
-    "vi_n": "Mấy bạn ở đây ai cũng hiểu em."
+    "vi": "Mấy bạn ở đây có hiểu em hông ta?",
+    "ko": "여기 있는 사람들이 나를 이해해 줄까?",
+    "vi_n": "Mọi người ở đây có hiểu em không nhỉ?"
    },
    {
     "sp": "A",
     "vi": "Anh hiểu, đừng bỏ cuộc nha.",
-    "ko": "나 이해해, 포기하지 마.",
+    "ko": "내가 이해해, 포기하지 마.",
     "vi_n": "Anh hiểu, đừng bỏ cuộc nhé."
    },
    {
@@ -247,7 +250,8 @@
   "l1": 98,
   "l2": 100,
   "words": 51,
-  "out": []
+  "out": [],
+  "reviewed": "2026-12-01"
  },
  {
   "id": "l1_rand_05",
@@ -309,7 +313,8 @@
   "words": 51,
   "out": [
    "min"
-  ]
+  ],
+  "reviewed": "2026-12-01"
  },
  {
   "id": "l1_rand_06",
@@ -372,7 +377,8 @@
   "out": [
    "cay",
    "phở"
-  ]
+  ],
+  "reviewed": "2026-12-01"
  },
  {
   "id": "l1_rand_07",
@@ -434,7 +440,8 @@
   "words": 52,
   "out": [
    "chat"
-  ]
+  ],
+  "reviewed": "2026-12-01"
  },
  {
   "id": "l1_rand_08",
@@ -500,7 +507,8 @@
    "hàn",
    "nắng",
    "thèm"
-  ]
+  ],
+  "reviewed": "2026-12-01"
  },
  {
   "id": "l1_rand_09",
@@ -552,9 +560,9 @@
    },
    {
     "sp": "B",
-    "vi": "Vậy mình cùng coi tiếp nha!",
-    "ko": "그럼 같이 계속 봐요!",
-    "vi_n": "Thế mình cùng xem tiếp nhé!"
+    "vi": "Vậy mình hẹn giờ coi chung nha?",
+    "ko": "그럼 시간 맞춰서 우리 같이 볼까요?",
+    "vi_n": "Thế mình hẹn giờ xem cùng nhé?"
    }
   ],
   "l1": 92,
@@ -562,7 +570,8 @@
   "words": 49,
   "out": [
    "hàn"
-  ]
+  ],
+  "reviewed": "2026-12-01"
  },
  {
   "id": "l1_rand_10",
@@ -627,7 +636,8 @@
    "lăm",
    "mươi",
    "ngại"
-  ]
+  ],
+  "reviewed": "2026-12-01"
  },
  {
   "id": "l1_sns_01",
@@ -673,9 +683,9 @@
    },
    {
     "sp": "A",
-    "vi": "Nhìn đẹp ghê, chỉ cách làm đi.",
-    "ko": "진짜 예뻐, 만드는 법 알려줘.",
-    "vi_n": "Nhìn đẹp thế, chỉ cách làm đi."
+    "vi": "Nhìn ngon ghê, muốn ăn thử quá.",
+    "ko": "진짜 맛있어 보여, 먹어보고 싶어.",
+    "vi_n": "Nhìn ngon thế, muốn ăn thử quá."
    },
    {
     "sp": "B",
@@ -689,7 +699,8 @@
   "words": 44,
   "out": [
    "ok"
-  ]
+  ],
+  "reviewed": "2026-12-01"
  },
  {
   "id": "l1_sns_02",
@@ -753,7 +764,8 @@
    "haha",
    "mèo",
    "ngoan"
-  ]
+  ],
+  "reviewed": "2026-12-01"
  },
  {
   "id": "l1_sns_03",
@@ -805,9 +817,9 @@
    },
    {
     "sp": "B",
-    "vi": "Lần sau đi chung nha.",
-    "ko": "다음에 같이 가자.",
-    "vi_n": "Lần sau đi chung nhé."
+    "vi": "Lần sau đi chung hông?",
+    "ko": "다음에 같이 갈까?",
+    "vi_n": "Lần sau đi cùng không?"
    }
   ],
   "l1": 81,
@@ -817,7 +829,8 @@
    "góc",
    "sổ",
    "view"
-  ]
+  ],
+  "reviewed": "2026-12-01"
  },
  {
   "id": "l1_sns_04",
@@ -881,7 +894,8 @@
    "giọng",
    "loa",
    "ok"
-  ]
+  ],
+  "reviewed": "2026-12-01"
  },
  {
   "id": "l1_sns_05",
@@ -941,7 +955,8 @@
   "l1": 88,
   "l2": 100,
   "words": 43,
-  "out": []
+  "out": [],
+  "reviewed": "2026-12-01"
  },
  {
   "id": "l1_sns_06",
@@ -1003,7 +1018,8 @@
   "words": 40,
   "out": [
    "pha"
-  ]
+  ],
+  "reviewed": "2026-12-01"
  },
  {
   "id": "l1_sns_07",
@@ -1065,7 +1081,8 @@
   "words": 40,
   "out": [
    "ướt"
-  ]
+  ],
+  "reviewed": "2026-12-01"
  },
  {
   "id": "l1_sns_08",
@@ -1129,7 +1146,8 @@
    "lung",
    "mèo",
    "tung"
-  ]
+  ],
+  "reviewed": "2026-12-01"
  },
  {
   "id": "l1_sns_09",
@@ -1189,7 +1207,8 @@
   "l1": 84,
   "l2": 100,
   "words": 38,
-  "out": []
+  "out": [],
+  "reviewed": "2026-12-01"
  },
  {
   "id": "l1_sns_10",
@@ -1241,9 +1260,9 @@
    },
    {
     "sp": "B",
-    "vi": "Thôi, tui hiểu rồi.",
-    "ko": "괜찮아, 알겠어.",
-    "vi_n": "Thôi, tôi hiểu rồi."
+    "vi": "Ủa, vậy gửi cho ai vậy?",
+    "ko": "누구한테 보낸 거야?",
+    "vi_n": "Ơ, thế gửi cho ai thế?"
    }
   ],
   "l1": 95,
@@ -1251,7 +1270,8 @@
   "words": 37,
   "out": [
    "nhầm"
-  ]
+  ],
+  "reviewed": "2026-12-01"
  },
  {
   "id": "l1_text_01",
@@ -1303,9 +1323,9 @@
    },
    {
     "sp": "B",
-    "vi": "Đi thôi, đừng nói nhiều nha.",
-    "ko": "어서 가자, 말 많이 하지 마.",
-    "vi_n": "Đi thôi, đừng nói nhiều nhé."
+    "vi": "Đi thôi, em chỉ anh món ngon nhất quán nha.",
+    "ko": "어서 가자, 내가 시그니처 메뉴 알려 줄게.",
+    "vi_n": "Đi thôi, em chỉ anh món ngon nhất quán nhé."
    }
   ],
   "l1": 80,
@@ -1314,7 +1334,8 @@
   "out": [
    "khen",
    "ok"
-  ]
+  ],
+  "reviewed": "2026-12-01"
  },
  {
   "id": "l1_text_02",
@@ -1366,9 +1387,9 @@
    },
    {
     "sp": "B",
-    "vi": "Lần sau anh thử với em đi.",
-    "ko": "다음에 나랑 같이 먹어봐.",
-    "vi_n": "Lần sau anh thử với em đi."
+    "vi": "Lần sau anh thử với em đi. Em chỉ cho coi.",
+    "ko": "다음에 나랑 같이 먹어봐. 제대로 보여 줄게.",
+    "vi_n": "Lần sau anh thử với em đi. Em chỉ cho xem."
    }
   ],
   "l1": 87,
@@ -1377,13 +1398,14 @@
   "out": [
    "bò",
    "cay"
-  ]
+  ],
+  "reviewed": "2026-12-01"
  },
  {
   "id": "l1_text_03",
   "fmt": "text",
   "title": "주말 나들이",
-  "twist": "밖에 나가려다 갑자기 비가 와서 집에 있기로 함",
+  "twist": "비가 와서 집에 있기로 했는데, 한식을 해 준다는 말에 바로 택시를 잡는다",
   "lines": [
    {
     "sp": "A",
@@ -1429,9 +1451,9 @@
    },
    {
     "sp": "B",
-    "vi": "Vậy hẹn lần sau nha anh.",
-    "ko": "그럼 다음에 보자, 오빠.",
-    "vi_n": "Vậy hẹn lần sau nhé anh."
+    "vi": "Ôi mong quá, em bắt taxi liền nha.",
+    "ko": "오, 너무 기대된다. 바로 택시 잡을게.",
+    "vi_n": "Ôi mong quá, em bắt taxi ngay nhé."
    }
   ],
   "l1": 89,
@@ -1439,7 +1461,8 @@
   "words": 45,
   "out": [
    "hàn"
-  ]
+  ],
+  "reviewed": "2026-12-01"
  },
  {
   "id": "l1_text_04",
@@ -1502,13 +1525,14 @@
   "out": [
    "hàn",
    "ok"
-  ]
+  ],
+  "reviewed": "2026-12-01"
  },
  {
   "id": "l1_text_05",
   "fmt": "text",
   "title": "쇼핑 이야기",
-  "twist": "사고 싶은 게 비싸서 포기, 대신 같이 먹자고 제안",
+  "twist": "사고 싶은 게 비싸서 포기 — 사 주겠다고 하자 사실 그렇게 마음에 들진 않았다고 한다",
   "lines": [
    {
     "sp": "A",
@@ -1548,15 +1572,15 @@
    },
    {
     "sp": "A",
-    "vi": "Vậy đi ăn kem đi.",
-    "ko": "그럼 아이스크림 먹으러 가자.",
-    "vi_n": "Vậy đi ăn kem đi."
+    "vi": "Em thích thiệt thì anh mua cho nha?",
+    "ko": "진짜 사고 싶으면 오빠가 사 줄까?",
+    "vi_n": "Em thích thật thì anh mua cho nhé?"
    },
    {
     "sp": "B",
-    "vi": "Ok nha, anh mời em đi.",
-    "ko": "좋아, 내가 살게.",
-    "vi_n": "Ok nhé, anh mời em đi."
+    "vi": "Thôi anh, em cũng hông thích lắm đâu.",
+    "ko": "아니야, 진짜 마음에 들지는 않아.",
+    "vi_n": "Thôi anh, em cũng không thích lắm đâu."
    }
   ],
   "l1": 81,
@@ -1566,7 +1590,8 @@
    "kem",
    "ok",
    "đắt"
-  ]
+  ],
+  "reviewed": "2026-12-01"
  },
  {
   "id": "l1_text_06",
@@ -1631,7 +1656,8 @@
    "phở",
    "trưa",
    "ớt"
-  ]
+  ],
+  "reviewed": "2026-12-01"
  },
  {
   "id": "l1_text_07",
@@ -1691,7 +1717,8 @@
   "l1": 83,
   "l2": 100,
   "words": 48,
-  "out": []
+  "out": [],
+  "reviewed": "2026-12-01"
  },
  {
   "id": "l1_text_08",
@@ -1753,7 +1780,8 @@
   "words": 44,
   "out": [
    "tắt"
-  ]
+  ],
+  "reviewed": "2026-12-01"
  },
  {
   "id": "l1_text_09",
@@ -1805,15 +1833,16 @@
    },
    {
     "sp": "B",
-    "vi": "Đúng rồi. Nói vậy được nè.",
-    "ko": "맞아. 그렇게 말하면 돼.",
-    "vi_n": "Đúng rồi. Nói vậy được đấy."
+    "vi": "Đúng rồi. Nói vậy được nè. Mà anh thích ai vậy?",
+    "ko": "맞아. 그렇게 말하면 돼. 근데 누굴 좋아해?",
+    "vi_n": "Đúng rồi. Nói vậy được đấy. Mà anh thích ai thế?"
    }
   ],
   "l1": 98,
   "l2": 100,
   "words": 50,
-  "out": []
+  "out": [],
+  "reviewed": "2026-12-01"
  },
  {
   "id": "l1_text_10",
@@ -1875,6 +1904,7 @@
   "words": 48,
   "out": [
    "túi"
-  ]
+  ],
+  "reviewed": "2026-12-01"
  }
 ]
