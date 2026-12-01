@@ -1,0 +1,1412 @@
+[
+ {
+  "fmt": "rand",
+  "title": "배고픈 밤 음식 얘기",
+  "twist": "한국 남자가 베트남 음식을 극찬하자 상대가 한국 음식을 더 좋아한다고 한다",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Ê cậu thích món gì thế?",
+    "ko": "야 너 뭘 좋아해 먹어?"
+   },
+   {
+    "sp": "B",
+    "vi": "Mọi món đều ngon, nhưng thích phở nhất.",
+    "ko": "다 맛있어, 근데 퍼가 제일 좋아."
+   },
+   {
+    "sp": "A",
+    "vi": "Ờ, phở ngon thiệt nha.",
+    "ko": "응, 퍼 진짜 맛있어."
+   },
+   {
+    "sp": "B",
+    "vi": "Cậu sống ở đâu đấy?",
+    "ko": "너 어디 살아?"
+   },
+   {
+    "sp": "A",
+    "vi": "Anh sống ở Seoul. Cậu vào quán nào hay?",
+    "ko": "나 서울에 살아. 너 어느 가게 자주 가?"
+   },
+   {
+    "sp": "B",
+    "vi": "Anh thích đồ Hàn hơn hả?",
+    "ko": "형이 한국 음식 더 좋아해?"
+   },
+   {
+    "sp": "A",
+    "vi": "Hông, đồ Việt ngon hơn nhiều.",
+    "ko": "아니, 베트남 음식이 훨씬 맛있어."
+   },
+   {
+    "sp": "B",
+    "vi": "Ôi, anh nói vậy làm em vui quá.",
+    "ko": "오, 형이 그렇게 말하니 나 너무 기뻐."
+   }
+  ]
+ },
+ {
+  "fmt": "rand",
+  "title": "강아지 얘기하다 웃음",
+  "twist": "\"bé\"가 여동생인 줄 알았는데 사실 강아지였다",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Cậu có anh chị gì hông?",
+    "ko": "너 형제 있어?"
+   },
+   {
+    "sp": "B",
+    "vi": "Có dì và bé thôi.",
+    "ko": "이모랑 아기만 있어."
+   },
+   {
+    "sp": "A",
+    "vi": "Bé là em gái hả?",
+    "ko": "아기가 여동생이야?"
+   },
+   {
+    "sp": "B",
+    "vi": "Hông, bé là con chó nhà.",
+    "ko": "아니, 집 강아지야."
+   },
+   {
+    "sp": "A",
+    "vi": "Ủa, vậy hả? Bé dễ thương thế.",
+    "ko": "어, 그래? 강아지 귀엽겠네."
+   },
+   {
+    "sp": "B",
+    "vi": "Bé thích anh lắm, thấy ảnh anh là chạy vào.",
+    "ko": "강아지가 형 엄청 좋아해, 형 사진 보면 달려와."
+   },
+   {
+    "sp": "A",
+    "vi": "Xong rồi, anh muốn gặp bé quá.",
+    "ko": "끝났네, 나 강아지 보고 싶어."
+   },
+   {
+    "sp": "B",
+    "vi": "Bộ anh thích chó hả? Để em gửi ảnh nha.",
+    "ko": "형이 강아지 좋아해? 사진 보낼게."
+   }
+  ]
+ },
+ {
+  "fmt": "rand",
+  "title": "공부 포기하려다 만남",
+  "twist": "상대가 드라마 보다가 베트남어 공부 포기하려다 이 채팅으로 다시 시작",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Cậu đang làm gì thế?",
+    "ko": "너 지금 뭐 해?"
+   },
+   {
+    "sp": "B",
+    "vi": "Đang xem phim, rồi bỏ học tiếng Hàn.",
+    "ko": "드라마 보다가 한국어 공부 포기했어."
+   },
+   {
+    "sp": "A",
+    "vi": "Ôi, sao bỏ vậy?",
+    "ko": "오, 왜 포기했어?"
+   },
+   {
+    "sp": "B",
+    "vi": "Mọi người nói khó quá, em nản.",
+    "ko": "다들 어렵다고 해서 나 포기했어."
+   },
+   {
+    "sp": "A",
+    "vi": "Hông được, vào học tiếp đi.",
+    "ko": "안 돼, 계속 해."
+   },
+   {
+    "sp": "B",
+    "vi": "Anh sống ở Hàn, dạy em được hông?",
+    "ko": "형 한국에 사니까, 나 가르쳐 줄 수 있어?"
+   },
+   {
+    "sp": "A",
+    "vi": "Được chứ, xong việc anh dạy.",
+    "ko": "되지, 일 끝나면 가르쳐 줄게."
+   },
+   {
+    "sp": "B",
+    "vi": "Ê, vậy em hứng thú lại rồi.",
+    "ko": "야, 그럼 나 다시 흥미 생겼어."
+   }
+  ]
+ },
+ {
+  "fmt": "rand",
+  "title": "같은 고민 발견",
+  "twist": "서로 같은 고민을 하고 있다는 걸 알고 바로 친해진다",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Hôm nay anh mệt quá.",
+    "ko": "오늘 나 너무 피곤해."
+   },
+   {
+    "sp": "B",
+    "vi": "Cậu cũng vậy hả? Em cũng mệt.",
+    "ko": "너도 그래? 나도 피곤해."
+   },
+   {
+    "sp": "A",
+    "vi": "Công việc nhiều, muốn bỏ hết.",
+    "ko": "일 많아서 다 버리고 싶어."
+   },
+   {
+    "sp": "B",
+    "vi": "Cha mẹ em cũng nói vậy, lo quá.",
+    "ko": "우리 부모도 그렇게 말해, 걱정돼."
+   },
+   {
+    "sp": "A",
+    "vi": "Ờ, sống bình thường cũng khó.",
+    "ko": "응, 평범하게 사는 것도 어려워."
+   },
+   {
+    "sp": "B",
+    "vi": "Các cậu ở đây đều hiểu em.",
+    "ko": "여기 있는 다들 나를 이해해."
+   },
+   {
+    "sp": "A",
+    "vi": "Anh hiểu, đừng bỏ cuộc nha.",
+    "ko": "나 이해해, 포기하지 마."
+   },
+   {
+    "sp": "B",
+    "vi": "Ôi, cảm ơn anh nhiều.",
+    "ko": "오, 형 고마워."
+   }
+  ]
+ },
+ {
+  "fmt": "rand",
+  "title": "심쿵 인사",
+  "twist": "평범한 인사로 시작했는데 상대가 먼저 만나자고 한다",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Chào cậu, cậu tên gì thế?",
+    "ko": "안녕, 너 이름이 뭐야?"
+   },
+   {
+    "sp": "B",
+    "vi": "Em tên Lan. Anh tên gì?",
+    "ko": "나 란이야. 형 이름은?"
+   },
+   {
+    "sp": "A",
+    "vi": "Anh tên Min. Cậu sống ở đâu?",
+    "ko": "나 민이야. 너 어디 살아?"
+   },
+   {
+    "sp": "B",
+    "vi": "Em ở Sài Gòn. Anh vào Việt bao giờ?",
+    "ko": "나 사이공에 살아. 형 베트남 언제 와?"
+   },
+   {
+    "sp": "A",
+    "vi": "Chưa biết, nhưng muốn gặp cậu.",
+    "ko": "아직 몰라, 근데 너 만나고 싶어."
+   },
+   {
+    "sp": "B",
+    "vi": "Thiệt hả? Em cũng muốn gặp anh.",
+    "ko": "진짜? 나도 형 만나고 싶어."
+   },
+   {
+    "sp": "A",
+    "vi": "Vậy để anh sắp xếp.",
+    "ko": "그럼 내가 일정 잡을게."
+   },
+   {
+    "sp": "B",
+    "vi": "Ê, anh dễ thương quá đấy.",
+    "ko": "야, 형 너무 귀여워."
+   }
+  ]
+ },
+ {
+  "fmt": "rand",
+  "title": "오늘 저녁 뭐 먹어요?",
+  "twist": "둘 다 집에서 쌀국수를 먹고 있어서 동시에 웃는다",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Hôm nay anh làm gì vậy?",
+    "ko": "오늘 뭐 하고 있어요?"
+   },
+   {
+    "sp": "B",
+    "vi": "Em ăn phở thôi nha. Anh thì sao?",
+    "ko": "저는 쌀국수 먹어요. 형은요?"
+   },
+   {
+    "sp": "A",
+    "vi": "Ủa, anh cũng ăn phở luôn!",
+    "ko": "어, 저도 쌀국수 먹어요!"
+   },
+   {
+    "sp": "B",
+    "vi": "Thiệt hả? Ngon ghê nè.",
+    "ko": "정말요? 맛있겠다."
+   },
+   {
+    "sp": "A",
+    "vi": "Ừ, em thích ăn cay hông?",
+    "ko": "응, 매운 거 좋아해요?"
+   },
+   {
+    "sp": "B",
+    "vi": "Em thích vừa thôi. Anh thì?",
+    "ko": "저는 중간만 좋아해요. 형은?"
+   },
+   {
+    "sp": "A",
+    "vi": "Anh thích cay nhiều lắm.",
+    "ko": "저는 많이 매운 거 좋아해요."
+   },
+   {
+    "sp": "B",
+    "vi": "Vậy lần sau em nấu cho anh nha!",
+    "ko": "그럼 다음에 제가 해 줄게요!"
+   }
+  ]
+ },
+ {
+  "fmt": "rand",
+  "title": "베트남어 공부 중이에요",
+  "twist": "한국 남자가 자연스럽게 베트남어로 대답해서 베트남 사람이 놀란다",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Anh đang học tiếng Việt nè.",
+    "ko": "베트남어 공부하고 있어요."
+   },
+   {
+    "sp": "B",
+    "vi": "Ủa, anh học được bao lâu rồi?",
+    "ko": "어, 얼마나 공부했어요?"
+   },
+   {
+    "sp": "A",
+    "vi": "Anh học được ba tháng thôi.",
+    "ko": "세 달 정도 됐어요."
+   },
+   {
+    "sp": "B",
+    "vi": "Giỏi ghê vậy! Nói được rồi nè.",
+    "ko": "잘한다! 벌써 말해요."
+   },
+   {
+    "sp": "A",
+    "vi": "Em dạy anh thêm được hông?",
+    "ko": "더 가르쳐 줄 수 있어요?"
+   },
+   {
+    "sp": "B",
+    "vi": "Được chứ, anh muốn học gì?",
+    "ko": "물론이죠, 뭐 배우고 싶어요?"
+   },
+   {
+    "sp": "A",
+    "vi": "Anh muốn nói chuyện tự nhiên thôi.",
+    "ko": "자연스럽게 대화하고 싶어요."
+   },
+   {
+    "sp": "B",
+    "vi": "Vậy mình chat tiếp nha, dễ lắm!",
+    "ko": "그럼 계속 채팅하자, 쉬워요!"
+   }
+  ]
+ },
+ {
+  "fmt": "rand",
+  "title": "오늘 날씨 어때요?",
+  "twist": "베트남 사람이 더워서 에어컨을 켜자 한국 남자가 부러워한다",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Bên em hôm nay nóng hông?",
+    "ko": "거기 오늘 더워요?"
+   },
+   {
+    "sp": "B",
+    "vi": "Nóng ghê luôn, em bật máy lạnh rồi.",
+    "ko": "엄청 더워요, 에어컨 켰어요."
+   },
+   {
+    "sp": "A",
+    "vi": "Ở Hàn Quốc lạnh lắm nè.",
+    "ko": "한국은 엄청 추워요."
+   },
+   {
+    "sp": "B",
+    "vi": "Ủa, anh mặc áo dày hả?",
+    "ko": "어, 두꺼운 옷 입었어요?"
+   },
+   {
+    "sp": "A",
+    "vi": "Ừ, anh thèm nắng Việt Nam ghê.",
+    "ko": "응, 베트남 햇살이 그리워요."
+   },
+   {
+    "sp": "B",
+    "vi": "Vậy anh qua đây chơi đi!",
+    "ko": "그럼 여기 놀러 와요!"
+   },
+   {
+    "sp": "A",
+    "vi": "Em mời thiệt hả?",
+    "ko": "진짜 초대해 주는 거예요?"
+   },
+   {
+    "sp": "B",
+    "vi": "Thiệt nha, anh tới em dẫn đi ăn!",
+    "ko": "진짜요, 오면 밥 사 줄게요!"
+   }
+  ]
+ },
+ {
+  "fmt": "rand",
+  "title": "요즘 뭐 봐요?",
+  "twist": "둘 다 같은 한국 드라마를 보고 있어서 취향이 똑같다는 걸 알게 된다",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Em xem gì trên điện thoại vậy?",
+    "ko": "폰으로 뭐 보고 있어요?"
+   },
+   {
+    "sp": "B",
+    "vi": "Em xem phim Hàn thôi nè.",
+    "ko": "한국 드라마 보고 있어요."
+   },
+   {
+    "sp": "A",
+    "vi": "Ủa, anh cũng đang xem phim đó!",
+    "ko": "어, 저도 그 드라마 보고 있어요!"
+   },
+   {
+    "sp": "B",
+    "vi": "Thiệt hả? Hay ghê nha.",
+    "ko": "정말요? 재밌죠."
+   },
+   {
+    "sp": "A",
+    "vi": "Ừ, em thích nhân vật nào?",
+    "ko": "응, 누구 캐릭터 좋아해요?"
+   },
+   {
+    "sp": "B",
+    "vi": "Em thích nam chính lắm.",
+    "ko": "남자 주인공 엄청 좋아해요."
+   },
+   {
+    "sp": "A",
+    "vi": "Anh cũng thích luôn, dễ thương ghê.",
+    "ko": "저도 좋아해요, 귀여워요."
+   },
+   {
+    "sp": "B",
+    "vi": "Vậy mình cùng xem tiếp nha!",
+    "ko": "그럼 같이 계속 봐요!"
+   }
+  ]
+ },
+ {
+  "fmt": "rand",
+  "title": "몇 살이에요?",
+  "twist": "나이가 비슷해서 베트남 사람이 갑자기 부끄러워한다",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Anh bao nhiêu tuổi vậy?",
+    "ko": "몇 살이에요?"
+   },
+   {
+    "sp": "B",
+    "vi": "Em hai mươi lăm rồi nè. Anh thì?",
+    "ko": "저 스물다섯이에요. 형은?"
+   },
+   {
+    "sp": "A",
+    "vi": "Anh hai mươi bảy thôi.",
+    "ko": "저 스물일곱이에요."
+   },
+   {
+    "sp": "B",
+    "vi": "Ủa, gần bằng nhau luôn hả?",
+    "ko": "어, 거의 비슷하네요?"
+   },
+   {
+    "sp": "A",
+    "vi": "Ừ, em còn trẻ ghê nha.",
+    "ko": "응, 아직 젊네요."
+   },
+   {
+    "sp": "B",
+    "vi": "Anh nói vậy em ngại quá.",
+    "ko": "그렇게 말하니까 부끄러워요."
+   },
+   {
+    "sp": "A",
+    "vi": "Anh nói thiệt mà, dễ thương lắm.",
+    "ko": "진짜예요, 귀여워요."
+   },
+   {
+    "sp": "B",
+    "vi": "Thôi đừng nói nữa, chat tiếp đi!",
+    "ko": "그만 말하고 계속 채팅해요!"
+   }
+  ]
+ },
+ {
+  "fmt": "sns",
+  "title": "댓글로 시작된 반미 이야기",
+  "twist": "사진 속 반미가 본인이 만든 거였다",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "반미 nhìn ngon quá vậy nha.",
+    "ko": "반미 진짜 맛있어 보이네."
+   },
+   {
+    "sp": "B",
+    "vi": "Ủa anh ăn chưa?",
+    "ko": "어, 오빠 먹어 봤어?"
+   },
+   {
+    "sp": "A",
+    "vi": "Chưa, muốn thử lắm.",
+    "ko": "아직, 꼭 먹어보고 싶어."
+   },
+   {
+    "sp": "B",
+    "vi": "Thiệt hả? Tui làm đó.",
+    "ko": "진짜? 내가 만든 거야."
+   },
+   {
+    "sp": "A",
+    "vi": "Ủa anh tự làm?",
+    "ko": "어, 직접 만든 거야?"
+   },
+   {
+    "sp": "B",
+    "vi": "Ừ, hôm nay rảnh nên làm nè.",
+    "ko": "응, 오늘 한가해서 만들었어."
+   },
+   {
+    "sp": "A",
+    "vi": "Nhìn đẹp ghê, chia cách làm đi.",
+    "ko": "진짜 예뻐, 만드는 법 알려줘."
+   },
+   {
+    "sp": "B",
+    "vi": "Ok nha, nhắn tin tui nè.",
+    "ko": "알겠어, 디엠 보내."
+   }
+  ]
+ },
+ {
+  "fmt": "sns",
+  "title": "고양이 사진에 단 댓글",
+  "twist": "고양이가 사실은 강아지였다",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Mèo dễ thương quá vậy.",
+    "ko": "고양이 너무 귀엽다."
+   },
+   {
+    "sp": "B",
+    "vi": "Haha không phải mèo đâu.",
+    "ko": "하하 고양이 아니야."
+   },
+   {
+    "sp": "A",
+    "vi": "Ủa vậy là gì?",
+    "ko": "어 그럼 뭐야?"
+   },
+   {
+    "sp": "B",
+    "vi": "Là chó đó, tên Bé.",
+    "ko": "강아지야, 이름 베."
+   },
+   {
+    "sp": "A",
+    "vi": "Chó mà nhìn giống mèo ghê.",
+    "ko": "강아지인데 고양이 같아."
+   },
+   {
+    "sp": "B",
+    "vi": "Nhiều người nói vậy nè.",
+    "ko": "많은 사람들이 그렇게 말해."
+   },
+   {
+    "sp": "A",
+    "vi": "Bé ngoan không?",
+    "ko": "베는 착해?"
+   },
+   {
+    "sp": "B",
+    "vi": "Ngoan lắm, thích ngủ hơn chơi.",
+    "ko": "엄청 착해, 노는 것보다 자는 걸 좋아해."
+   }
+  ]
+ },
+ {
+  "fmt": "sns",
+  "title": "여행 사진 디엠",
+  "twist": "같은 카페를 다녀왔다",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Ảnh đẹp quá, ở đâu vậy?",
+    "ko": "사진 진짜 예쁘다, 어디야?"
+   },
+   {
+    "sp": "B",
+    "vi": "Quán cà phê gần nhà tui.",
+    "ko": "우리 집 근처 카페야."
+   },
+   {
+    "sp": "A",
+    "vi": "Tui cũng từng đến đó.",
+    "ko": "나도 거기 가봤어."
+   },
+   {
+    "sp": "B",
+    "vi": "Thiệt hả? Hồi nào?",
+    "ko": "진짜? 언제?"
+   },
+   {
+    "sp": "A",
+    "vi": "Tháng trước, ngồi góc cửa sổ.",
+    "ko": "지난달, 창가에 앉았어."
+   },
+   {
+    "sp": "B",
+    "vi": "Ủa anh ngồi chỗ đó luôn?",
+    "ko": "어 오빠도 거기 앉았어?"
+   },
+   {
+    "sp": "A",
+    "vi": "Ừ, view đẹp ghê.",
+    "ko": "응, 뷰가 진짜 좋았어."
+   },
+   {
+    "sp": "B",
+    "vi": "Lần sau đi chung nha.",
+    "ko": "다음에 같이 가자."
+   }
+  ]
+ },
+ {
+  "fmt": "sns",
+  "title": "노래 추천 디엠",
+  "twist": "서로 같은 곡을 좋아했다",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Bài này hay quá, nghe chưa?",
+    "ko": "이 노래 진짜 좋다, 들어봤어?"
+   },
+   {
+    "sp": "B",
+    "vi": "Ủa tui cũng thích bài đó.",
+    "ko": "어 나도 그 노래 좋아해."
+   },
+   {
+    "sp": "A",
+    "vi": "Thiệt hả? Nghe nhiều không?",
+    "ko": "진짜? 자주 들어?"
+   },
+   {
+    "sp": "B",
+    "vi": "Mỗi tối nghe một lần nè.",
+    "ko": "매일 밤 한 번씩 들어."
+   },
+   {
+    "sp": "A",
+    "vi": "Tui cũng vậy, dễ ngủ.",
+    "ko": "나도 그래, 잠이 잘 와."
+   },
+   {
+    "sp": "B",
+    "vi": "Vậy hả? Giọng ca sĩ dễ thương.",
+    "ko": "그래? 가수 목소리 귀엽다."
+   },
+   {
+    "sp": "A",
+    "vi": "Ừ, muốn nghe chung.",
+    "ko": "응, 같이 듣고 싶어."
+   },
+   {
+    "sp": "B",
+    "vi": "Ok, tui mở loa nha.",
+    "ko": "알겠어, 스피커 켤게."
+   }
+  ]
+ },
+ {
+  "fmt": "sns",
+  "title": "커피 사진 댓글",
+  "twist": "카페 추천하다 오늘 만남 제안",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Cà phê này ngon không anh?",
+    "ko": "이 커피 맛있어?"
+   },
+   {
+    "sp": "B",
+    "vi": "Ngon lắm, quán gần đây.",
+    "ko": "엄청 맛있어, 여기 근처 가게야."
+   },
+   {
+    "sp": "A",
+    "vi": "Cho địa chỉ với.",
+    "ko": "주소 좀 알려줘."
+   },
+   {
+    "sp": "B",
+    "vi": "Tui đang ở đó luôn nè.",
+    "ko": "지금 내가 거기 있어."
+   },
+   {
+    "sp": "A",
+    "vi": "Ủa vậy hả? Mấy giờ đóng?",
+    "ko": "어 그래? 몇 시까지 해?"
+   },
+   {
+    "sp": "B",
+    "vi": "Còn một tiếng nữa.",
+    "ko": "아직 한 시간 남았어."
+   },
+   {
+    "sp": "A",
+    "vi": "Tui chạy qua được không?",
+    "ko": "내가 달려가도 될까?"
+   },
+   {
+    "sp": "B",
+    "vi": "Được nha, tui giữ chỗ cho anh.",
+    "ko": "괜찮아, 자리 맡아둘게."
+   }
+  ]
+ },
+ {
+  "fmt": "sns",
+  "title": "카페 사진 댓글",
+  "twist": "사진 속 잔이 사실은 내 거였다",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Ủa, cà phê này đẹp ghê",
+    "ko": "어, 이 커피 진짜 예쁘네"
+   },
+   {
+    "sp": "B",
+    "vi": "Tui chụp hồi sáng nha",
+    "ko": "내가 오늘 아침에 찍은 거야"
+   },
+   {
+    "sp": "A",
+    "vi": "Thiệt hả? Vậy là của anh?",
+    "ko": "진짜? 그럼 오빠 거야?"
+   },
+   {
+    "sp": "B",
+    "vi": "Ừ, tui mới pha xong",
+    "ko": "응, 방금 타 놓은 거야"
+   },
+   {
+    "sp": "A",
+    "vi": "Nhìn ngon quá vậy",
+    "ko": "보기만 해도 맛있겠다"
+   },
+   {
+    "sp": "B",
+    "vi": "Anh uống thử hông?",
+    "ko": "오빠 한번 마셔볼래?"
+   },
+   {
+    "sp": "A",
+    "vi": "Hôm nào tui qua nha",
+    "ko": "언제 내가 갈게"
+   },
+   {
+    "sp": "B",
+    "vi": "Được, tui đợi anh đó",
+    "ko": "좋아, 기다릴게"
+   }
+  ]
+ },
+ {
+  "fmt": "sns",
+  "title": "비 오는 날 디엠",
+  "twist": "우산 없이 나간 게 나였다",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Trời mưa to quá nè",
+    "ko": "비 엄청 많이 오네"
+   },
+   {
+    "sp": "B",
+    "vi": "Anh có mang ô hông?",
+    "ko": "오빠 우산 가져갔어?"
+   },
+   {
+    "sp": "A",
+    "vi": "Hông có, tui quên mất",
+    "ko": "없어, 깜빡했어"
+   },
+   {
+    "sp": "B",
+    "vi": "Vậy sao anh ra ngoài?",
+    "ko": "그런데 왜 밖에 나갔어?"
+   },
+   {
+    "sp": "A",
+    "vi": "Tui tưởng hết mưa rồi",
+    "ko": "비 그친 줄 알았어"
+   },
+   {
+    "sp": "B",
+    "vi": "Giờ anh ướt hết rồi nha",
+    "ko": "지금 오빠 다 젖었겠네"
+   },
+   {
+    "sp": "A",
+    "vi": "Ừ, lạnh ghê luôn",
+    "ko": "응, 진짜 춥다"
+   },
+   {
+    "sp": "B",
+    "vi": "Về nhà nhanh đi nha",
+    "ko": "빨리 집에 가"
+   }
+  ]
+ },
+ {
+  "fmt": "sns",
+  "title": "고양이 영상 댓글",
+  "twist": "그 고양이가 사실 내 집 고양이였다",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Con mèo này dễ thương quá",
+    "ko": "이 고양이 너무 귀여워"
+   },
+   {
+    "sp": "B",
+    "vi": "Tui thấy nó chạy lung tung",
+    "ko": "내가 보니까 이리저리 뛰어다니네"
+   },
+   {
+    "sp": "A",
+    "vi": "Anh nuôi mèo hông?",
+    "ko": "오빠 고양이 키워?"
+   },
+   {
+    "sp": "B",
+    "vi": "Có một con ở nhà nè",
+    "ko": "집에 한 마리 있어"
+   },
+   {
+    "sp": "A",
+    "vi": "Ủa, vậy là mèo của anh?",
+    "ko": "어, 그럼 오빠 고양이야?"
+   },
+   {
+    "sp": "B",
+    "vi": "Ừ, nó hay làm vậy lắm",
+    "ko": "응, 맨날 저러고 놀아"
+   },
+   {
+    "sp": "A",
+    "vi": "Muốn gặp nó quá",
+    "ko": "보고 싶다"
+   },
+   {
+    "sp": "B",
+    "vi": "Lúc nào anh qua xem nha",
+    "ko": "언제 와서 봐"
+   }
+  ]
+ },
+ {
+  "fmt": "sns",
+  "title": "식당 추천 댓글",
+  "twist": "추천한 곳이 사실 내가 일하는 식당이었다",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Anh biết quán cơm ngon hông?",
+    "ko": "오빠 맛있는 밥집 알아?"
+   },
+   {
+    "sp": "B",
+    "vi": "Có một quán gần đây nè",
+    "ko": "여기 근처에 하나 있어"
+   },
+   {
+    "sp": "A",
+    "vi": "Tên gì vậy?",
+    "ko": "이름이 뭐야?"
+   },
+   {
+    "sp": "B",
+    "vi": "Quán nhỏ, cơm rất ngon",
+    "ko": "작은 집인데 밥이 진짜 맛있어"
+   },
+   {
+    "sp": "A",
+    "vi": "Giá mắc hông?",
+    "ko": "비싸?"
+   },
+   {
+    "sp": "B",
+    "vi": "Hông mắc đâu, vừa phải",
+    "ko": "안 비싸, 적당해"
+   },
+   {
+    "sp": "A",
+    "vi": "Vậy tui ghé thử nha",
+    "ko": "그럼 한번 가볼게"
+   },
+   {
+    "sp": "B",
+    "vi": "Tui làm ở đó đó",
+    "ko": "내가 거기서 일해"
+   }
+  ]
+ },
+ {
+  "fmt": "sns",
+  "title": "언어 공부 디엠",
+  "twist": "내가 실수로 보낸 말이 고백처럼 들렸다",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Anh học tiếng Việt giỏi quá",
+    "ko": "오빠 베트남어 진짜 잘해"
+   },
+   {
+    "sp": "B",
+    "vi": "Tui mới học thôi mà",
+    "ko": "나 이제 막 배우기 시작했는데"
+   },
+   {
+    "sp": "A",
+    "vi": "Nói hay ghê nha",
+    "ko": "말하는 거 멋있다"
+   },
+   {
+    "sp": "B",
+    "vi": "Cảm ơn anh nhiều",
+    "ko": "고마워"
+   },
+   {
+    "sp": "A",
+    "vi": "Anh thích tui hông?",
+    "ko": "오빠 나 좋아해?"
+   },
+   {
+    "sp": "B",
+    "vi": "Ủa, sao tự nhiên vậy?",
+    "ko": "어, 갑자기 왜 그래?"
+   },
+   {
+    "sp": "A",
+    "vi": "Tui gửi nhầm tin nha",
+    "ko": "메시지 잘못 보냈어"
+   },
+   {
+    "sp": "B",
+    "vi": "Thôi, tui hiểu rồi",
+    "ko": "괜찮아, 알겠어"
+   }
+  ]
+ },
+ {
+  "fmt": "text",
+  "title": "카페 약속",
+  "twist": "가려던 카페가 닫혀서 다른 곳으로 바꿈, 칭찬에 부끄러워함",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Hôm nay rảnh hông? Đi cà phê đi.",
+    "ko": ""
+   },
+   {
+    "sp": "B",
+    "vi": "Rảnh nè anh. Quán cũ được hông?",
+    "ko": ""
+   },
+   {
+    "sp": "A",
+    "vi": "Ủa quán đó đóng rồi hả?",
+    "ko": ""
+   },
+   {
+    "sp": "B",
+    "vi": "Thiệt đó. Đi quán mới đi anh.",
+    "ko": ""
+   },
+   {
+    "sp": "A",
+    "vi": "Ok nha. Em chọn giúp anh.",
+    "ko": ""
+   },
+   {
+    "sp": "B",
+    "vi": "Anh dễ thương ghê, để em chọn.",
+    "ko": ""
+   },
+   {
+    "sp": "A",
+    "vi": "Em khen vậy anh vui lắm nè.",
+    "ko": ""
+   },
+   {
+    "sp": "B",
+    "vi": "Đi thôi, đừng nói nhiều nha.",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "fmt": "text",
+  "title": "음식 사진",
+  "twist": "보낸 사진이 매운 음식이라 한국 남자가 당황",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Em ăn gì vậy? Gửi hình đi.",
+    "ko": ""
+   },
+   {
+    "sp": "B",
+    "vi": "Ăn bún bò nè. Nhìn xem.",
+    "ko": ""
+   },
+   {
+    "sp": "A",
+    "vi": "Ủa cay ghê vậy hả?",
+    "ko": ""
+   },
+   {
+    "sp": "B",
+    "vi": "Cay vừa thôi anh. Thử đi.",
+    "ko": ""
+   },
+   {
+    "sp": "A",
+    "vi": "Anh sợ cay lắm đó.",
+    "ko": ""
+   },
+   {
+    "sp": "B",
+    "vi": "Không sao, ăn từ từ nha.",
+    "ko": ""
+   },
+   {
+    "sp": "A",
+    "vi": "Em dám ăn nhiều thiệt.",
+    "ko": ""
+   },
+   {
+    "sp": "B",
+    "vi": "Lần sau anh thử với em đi.",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "fmt": "text",
+  "title": "주말 나들이",
+  "twist": "밖에 나가려다 갑자기 비가 와서 집에 있기로 함",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Chủ nhật đi chợ hông em?",
+    "ko": ""
+   },
+   {
+    "sp": "B",
+    "vi": "Đi nha. Mua đồ ăn.",
+    "ko": ""
+   },
+   {
+    "sp": "A",
+    "vi": "Ủa trời mưa rồi kìa.",
+    "ko": ""
+   },
+   {
+    "sp": "B",
+    "vi": "Thiệt hả? Vậy ở nhà đi.",
+    "ko": ""
+   },
+   {
+    "sp": "A",
+    "vi": "Ở nhà cũng vui nè.",
+    "ko": ""
+   },
+   {
+    "sp": "B",
+    "vi": "Anh nấu ăn cho em hông?",
+    "ko": ""
+   },
+   {
+    "sp": "A",
+    "vi": "Anh nấu được món Hàn đó.",
+    "ko": ""
+   },
+   {
+    "sp": "B",
+    "vi": "Vậy hẹn lần sau nha anh.",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "fmt": "text",
+  "title": "드라마 추천",
+  "twist": "추천한 드라마가 로맨스라 분위기가 설렘",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Em xem phim gì hay không?",
+    "ko": ""
+   },
+   {
+    "sp": "B",
+    "vi": "Xem phim Hàn nè. Hay lắm.",
+    "ko": ""
+   },
+   {
+    "sp": "A",
+    "vi": "Phim gì vậy? Kể anh nghe.",
+    "ko": ""
+   },
+   {
+    "sp": "B",
+    "vi": "Phim tình cảm đó anh.",
+    "ko": ""
+   },
+   {
+    "sp": "A",
+    "vi": "Ủa em thích phim vậy hả?",
+    "ko": ""
+   },
+   {
+    "sp": "B",
+    "vi": "Thích nha. Anh xem với em đi.",
+    "ko": ""
+   },
+   {
+    "sp": "A",
+    "vi": "Ok, xem chung cũng được.",
+    "ko": ""
+   },
+   {
+    "sp": "B",
+    "vi": "Vậy tối nay xem nha anh.",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "fmt": "text",
+  "title": "쇼핑 이야기",
+  "twist": "사고 싶은 게 비싸서 포기, 대신 같이 먹자고 제안",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Em mua gì vậy? Đắt hông?",
+    "ko": ""
+   },
+   {
+    "sp": "B",
+    "vi": "Mua áo nè. Mắc ghê.",
+    "ko": ""
+   },
+   {
+    "sp": "A",
+    "vi": "Ủa bao nhiêu vậy em?",
+    "ko": ""
+   },
+   {
+    "sp": "B",
+    "vi": "Năm trăm ngàn đó anh.",
+    "ko": ""
+   },
+   {
+    "sp": "A",
+    "vi": "Mắc thiệt. Đừng mua đi.",
+    "ko": ""
+   },
+   {
+    "sp": "B",
+    "vi": "Anh nói đúng. Không mua nữa.",
+    "ko": ""
+   },
+   {
+    "sp": "A",
+    "vi": "Vậy đi ăn kem đi.",
+    "ko": ""
+   },
+   {
+    "sp": "B",
+    "vi": "Ok nha, anh mời em đi.",
+    "ko": ""
+   }
+  ]
+ },
+ {
+  "fmt": "text",
+  "title": "점심 뭐 먹지",
+  "twist": "한국 남자가 추천한 메뉴가 너무 매워서 친구가 물을 계속 마시게 됨",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Ủa, trưa nay ăn gì nè?",
+    "ko": "어, 오늘 점심 뭐 먹을까?"
+   },
+   {
+    "sp": "B",
+    "vi": "Tui chưa biết nữa. Anh thích gì vậy?",
+    "ko": "나도 아직 몰라. 너는 뭐가 좋아?"
+   },
+   {
+    "sp": "A",
+    "vi": "Ăn phở cay đi. Ngon lắm nha.",
+    "ko": "매운 쌀국수 먹자. 엄청 맛있어."
+   },
+   {
+    "sp": "B",
+    "vi": "Cay hả? Tui sợ cay ghê.",
+    "ko": "맵다고? 나 매운 거 무서워."
+   },
+   {
+    "sp": "A",
+    "vi": "Không cay đâu. Anh ăn được mà.",
+    "ko": "안 매워. 나는 먹을 수 있어."
+   },
+   {
+    "sp": "B",
+    "vi": "Thiệt không? Tui thử xem.",
+    "ko": "진짜야? 한번 먹어볼게."
+   },
+   {
+    "sp": "A",
+    "vi": "Ừ, nước ớt nhiều lắm nè.",
+    "ko": "응, 칠리소스 많이 들어 있어."
+   },
+   {
+    "sp": "B",
+    "vi": "Trời ơi, cay quá! Uống nước liên tục luôn.",
+    "ko": "세상에, 너무 매워! 물을 계속 마셔."
+   }
+  ]
+ },
+ {
+  "fmt": "text",
+  "title": "주말 약속",
+  "twist": "만나기로 한 카페가 문 닫아서 갑자기 집 앞에서 만남",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Cuối tuần này gặp không?",
+    "ko": "이번 주말에 만날래?"
+   },
+   {
+    "sp": "B",
+    "vi": "Được chứ. Gặp ở đâu nha?",
+    "ko": "좋지. 어디서 만날까?"
+   },
+   {
+    "sp": "A",
+    "vi": "Cafe gần nhà anh. Mấy giờ vậy?",
+    "ko": "내 집 근처 카페. 몇 시에?"
+   },
+   {
+    "sp": "B",
+    "vi": "Ba giờ chiều được không?",
+    "ko": "오후 세 시 괜찮아?"
+   },
+   {
+    "sp": "A",
+    "vi": "Ổn. Anh chờ em ở đó.",
+    "ko": "좋아. 거기서 기다릴게."
+   },
+   {
+    "sp": "B",
+    "vi": "Ủa, cafe đóng cửa rồi.",
+    "ko": "어, 카페 문 닫았네."
+   },
+   {
+    "sp": "A",
+    "vi": "Thiệt hả? Vậy ra trước nhà anh đi.",
+    "ko": "진짜? 그럼 내 집 앞으로 나와."
+   },
+   {
+    "sp": "B",
+    "vi": "Được. Em đang đi nè.",
+    "ko": "알았어. 지금 가고 있어."
+   }
+  ]
+ },
+ {
+  "fmt": "text",
+  "title": "영화 추천",
+  "twist": "추천한 영화가 무서워서 친구가 중간에 꺼버림",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Xem phim gì hay không?",
+    "ko": "영화 뭐 재밌는 거 없어?"
+   },
+   {
+    "sp": "B",
+    "vi": "Có phim ma mới. Anh thích không?",
+    "ko": "새 공포영화 있어. 너는 좋아해?"
+   },
+   {
+    "sp": "A",
+    "vi": "Được. Gửi tên đi nha.",
+    "ko": "좋아. 제목 보내줘."
+   },
+   {
+    "sp": "B",
+    "vi": "Tên là \"Nhà Ma\". Xem đi.",
+    "ko": "제목은 \"유령의 집\"이야. 봐봐."
+   },
+   {
+    "sp": "A",
+    "vi": "Anh xem rồi. Sợ quá.",
+    "ko": "나 봤어. 너무 무서워."
+   },
+   {
+    "sp": "B",
+    "vi": "Ủa, anh sợ thật hả?",
+    "ko": "어, 진짜 무서워했어?"
+   },
+   {
+    "sp": "A",
+    "vi": "Ừ. Tắt giữa chừng luôn.",
+    "ko": "응. 중간에 꺼버렸어."
+   },
+   {
+    "sp": "B",
+    "vi": "Ghê vậy. Em cũng sợ mà cười.",
+    "ko": "심하네. 나도 무서운데 웃겨."
+   }
+  ]
+ },
+ {
+  "fmt": "text",
+  "title": "언어 연습",
+  "twist": "한국 남자가 틀린 단어를 써서 친구가 웃으며 고쳐줌",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Hôm nay học từ mới nè.",
+    "ko": "오늘 새 단어 배웠어."
+   },
+   {
+    "sp": "B",
+    "vi": "Từ gì vậy? Nói thử đi.",
+    "ko": "무슨 단어? 한번 말해봐."
+   },
+   {
+    "sp": "A",
+    "vi": "\"Tôi yêu em\" là thích em lắm.",
+    "ko": "\"나는 너를 사랑해\"는 엄청 좋아한다는 뜻이야."
+   },
+   {
+    "sp": "B",
+    "vi": "Ủa, không phải đâu. Yêu là yêu thiệt.",
+    "ko": "어, 아니야. 유는 진짜 사랑이야."
+   },
+   {
+    "sp": "A",
+    "vi": "Thiệt hả? Anh nói sai rồi.",
+    "ko": "진짜? 내가 잘못 말했네."
+   },
+   {
+    "sp": "B",
+    "vi": "Ừ, sửa lại đi nha.",
+    "ko": "응, 다시 고쳐봐."
+   },
+   {
+    "sp": "A",
+    "vi": "Vậy \"tôi thích em\" đúng không?",
+    "ko": "그럼 \"나는 너를 좋아해\"가 맞아?"
+   },
+   {
+    "sp": "B",
+    "vi": "Đúng rồi. Nói vậy được nè.",
+    "ko": "맞아. 그렇게 말하면 돼."
+   }
+  ]
+ },
+ {
+  "fmt": "text",
+  "title": "선물 고민",
+  "twist": "친구가 원하는 게 비싼 거였는데 한국 남자가 이미 샀음",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Sinh nhật em sắp tới. Thích gì nè?",
+    "ko": "네 생일 곧이네. 뭐 좋아해?"
+   },
+   {
+    "sp": "B",
+    "vi": "Không cần đâu. Cảm ơn anh.",
+    "ko": "필요 없어. 고마워."
+   },
+   {
+    "sp": "A",
+    "vi": "Nói đi. Anh mua cho.",
+    "ko": "말해봐. 내가 사줄게."
+   },
+   {
+    "sp": "B",
+    "vi": "Một cái túi nhỏ thôi.",
+    "ko": "작은 가방 하나면 돼."
+   },
+   {
+    "sp": "A",
+    "vi": "Túi nào? Gửi hình đi.",
+    "ko": "어떤 가방? 사진 보내줘."
+   },
+   {
+    "sp": "B",
+    "vi": "Cái này nè. Hơi mắc.",
+    "ko": "이거야. 좀 비싸."
+   },
+   {
+    "sp": "A",
+    "vi": "Anh mua rồi. Giao tới nhà em.",
+    "ko": "내가 이미 샀어. 네 집으로 보낼게."
+   },
+   {
+    "sp": "B",
+    "vi": "Ủa thiệt hả? Cảm ơn anh ghê.",
+    "ko": "어 진짜야? 정말 고마워."
+   }
+  ]
+ }
+]
