@@ -23,7 +23,7 @@ class AboutScreen extends StatelessWidget {
         children: const [
           _Lead('베트남 남부 드라마 대사에서 자주 나오는 말은 아주 적습니다. 처음 89개 음절이 대사의 55%를 차지하고, '
               '362개면 80%입니다. 그 뒤로는 아무리 더 외워도 들리는 비율이 조금씩만 오릅니다. '
-              '이 급한 경사를 「절벽」이라 부르고, 절벽이 끝나는 자리마다 구간(L0~L4)을 나눕니다.'),
+              '이 급한 경사를 「절벽」이라 부르고, 절벽이 끝나는 자리마다 구간(L0A·L0B·L1~L3)을 나눕니다.'),
           SizedBox(height: 18),
           _H('1. 단어 기준'),
           _CliffTable(),
@@ -32,11 +32,11 @@ class AboutScreen extends StatelessWidget {
           _P('말뭉치: 베트남 남부 드라마 대사 115편, 52만 토큰.'),
           _P('단위: 베트남어는 띄어 쓴 음절 하나를 1개로 셉니다. cà phê 는 cà 와 phê 두 개입니다.'),
           _P('빈도: 각 음절의 등장 횟수 ÷ 전체 등장 횟수. 가중치는 없습니다.'),
-          _P('구간: 빈도순으로 누적해 55%·60%·70%·80%에 닿는 순위가 L0·L1·L2·L3 의 끝이고, 80% 밖은 L4 입니다. '
+          _P('구간: 빈도순으로 누적해 55%·60%·70%·80%에 닿는 순위가 L0A·L0B·L1·L2 의 끝이고, 80% 밖은 L3 입니다. '
               '이 네 비율은 Talkverse 19개 언어 공통 기준입니다.'),
           SizedBox(height: 18),
           _H('3. 앱에서 쓰는 곳'),
-          _P('절벽 단어: L0→L4 순서로 20어씩 한 단원입니다. 「회화 단어 포함」을 누르면 이 앱의 회화에 나오는 말이 '
+          _P('절벽 단어: L0A→L3 순서로 20어씩 한 단원입니다. 「회화 단어 포함」을 누르면 이 앱의 회화에 나오는 말이 '
               '「회화」 구간으로 뒤에 붙습니다. 외래어와 비속어는 목록에서 뺐습니다.'),
         ],
       ),
@@ -95,8 +95,8 @@ class _CliffTable extends StatelessWidget {
         padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
         child: Row(children: [
           SizedBox(
-              width: 34,
-              child: Text('L$i', style: const TextStyle(color: AppTheme.ink, fontSize: 12, fontWeight: FontWeight.w800))),
+              width: 40,
+              child: Text(kCliffNames[i], style: const TextStyle(color: AppTheme.ink, fontSize: 12, fontWeight: FontWeight.w800))),
           Expanded(
               child: Text('${prev + 1}-${ends[i]}',
                   style: const TextStyle(color: AppTheme.ink, fontSize: 13, fontWeight: FontWeight.w700))),
@@ -119,7 +119,7 @@ class _CliffTable extends StatelessWidget {
         ...rows,
         const Padding(
           padding: EdgeInsets.fromLTRB(12, 2, 12, 12),
-          child: Text('L4 는 2,000위에서 끊습니다.', style: TextStyle(color: AppTheme.muted, fontSize: 11, height: 1.5)),
+          child: Text('L3 은 2,000위에서 끊습니다.', style: TextStyle(color: AppTheme.muted, fontSize: 11, height: 1.5)),
         ),
       ]),
     );

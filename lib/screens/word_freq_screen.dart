@@ -35,8 +35,9 @@ const _regionColors = {
   'C': AppTheme.accent,
 };
 
-/// 화면 이름: 절벽 구간 R1~R5 → L0~L4(사용자 11-29 「R1은 R0로 R2는 R1으로」 + Level 약자 통일). 내부 키는 R1~R5 그대로.
-String cliffLabel(String region) => region.startsWith('R') ? 'L${int.parse(region.substring(1)) - 1}' : region;
+/// 화면 이름: 절벽 구간 R1~R5 → L0A·L0B·L1·L2·L3(사용자 12-01 — 「L0 문장 과정」이 앞 두 구간을 덮으므로 둘을 L0A·L0B 로 묶고 그다음부터 L1). 내부 키는 R1~R5 그대로.
+const kCliffNames = ['L0A', 'L0B', 'L1', 'L2', 'L3'];
+String cliffLabel(String region) => region.startsWith('R') ? kCliffNames[int.parse(region.substring(1)) - 1] : region;
 
 String regionOf(int rank) {
   for (var i = 0; i < kCliffs.length; i++) {
@@ -89,10 +90,10 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
     var prev = 0;
     final m = <String, String>{'ALL': '전체'};
     for (var i = 0; i < kCliffs.length; i++) {
-      m['R${i + 1}'] = 'L$i · ${prev + 1}-${kCliffs[i]}';
+      m['R${i + 1}'] = '${kCliffNames[i]} · ${prev + 1}-${kCliffs[i]}';
       prev = kCliffs[i];
     }
-    m['R5'] = 'L${kCliffs.length} · ${prev + 1}-$kWordCap';
+    m['R5'] = '${kCliffNames[kCliffs.length]} · ${prev + 1}-$kWordCap';
     if (_withConv) m['C'] = '회화';
     return m;
   }
