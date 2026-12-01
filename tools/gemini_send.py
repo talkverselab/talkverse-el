@@ -66,7 +66,7 @@ def run(c):
             stable += 1
             # 항목(①~⑤)이 다 나오기 전에 글이 잠깐 멈추는 일이 잦다 — 덜 찬 답은 30초 더 지켜본다(2026-11-28)
             full = os.environ.get('GEMINI_RAW') == '1' or sum(m in cur for m in '①②③④⑤') >= 5 or ('[m]' in cur and '[f]' in cur)
-            if stable >= (2 if full else 8): break
+            if stable >= (int(os.environ.get('GEMINI_STABLE', '2')) if full else 8): break   # GEMINI_STABLE: 긴 답이 중간에 잠깐 멈출 때 잘리지 않게 늘린다
         else: stable = 0
         last = cur
     if not last:

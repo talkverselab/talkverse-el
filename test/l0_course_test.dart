@@ -11,9 +11,10 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   final all = L0Data.parse(File(KeyboardData.sentenceAsset('em', true)).readAsStringSync());
 
-  test('200문장 = 10일, 하루 20문장, 누적 복습은 그 전날까지 전부', () {
-    expect(all.length, 200);
-    expect(L0Data.dayCount(all), 10);
+  test('200문장 = 10일 + 보충 35문장 = 12일, 하루 20문장, 누적 복습은 그 전날까지 전부', () {
+    expect(all.length, 235);
+    expect(L0Data.dayCount(all), 12);
+    expect(L0Data.newOf(all, 12).length, 15);
     expect(L0Data.newOf(all, 1).length, 20);
     expect(L0Data.reviewOf(all, 1), isEmpty);
     expect(L0Data.reviewOf(all, 2).length, 20);

@@ -16,6 +16,7 @@ import 'sense_course_screen.dart' show LessonVideo;
 import 'keyboard_practice_screen.dart' show KeyboardData;
 
 /// 토크버스 커리큘럼 L0 — 자주 쓰는 문장 200개, 하루 20문장 × 10일(첫 100 = L0 5일, 둘째 100 = 둘째 주).
+/// 11·12일째 = 보충 35문장(2026-12-01, L0 낱말 120개 중 앞 200문장에 없던 것을 채움).
 /// 사용자 확정 2026-11-25(시안 「맞어 좋아」): 2일차부터 **맨 위에 누적 복습(필수)**, 달성률은 낮아도 그대로 보여 준다.
 /// 누적 복습 = 플래시카드. 한국어 뜻을 보고 말해 본 뒤 카드를 뒤집고, **아는 문장만 체크**한다. 「달성률 보기」로 언제든 끝낸다.
 /// 달성률 = 복습한 문장 묶음 가운데 체크한(아는) 문장의 비율.
@@ -306,11 +307,11 @@ class _L0CourseScreenState extends State<L0CourseScreen> {
                   ),
                 ),
                 for (var d = 1; d <= L0Data.dayCount(all); d++) ...[
-                  if (d == 1 || d == 6)
+                  if (d == 1 || d == 6 || d == 11)
                     Padding(
                       padding: const EdgeInsets.fromLTRB(4, 18, 4, 8),
                       child: Text(
-                        d == 1 ? '1주 · L0 100문장' : '2주 · 둘째 100문장',
+                        d == 1 ? '1주 · L0 100문장' : d == 6 ? '2주 · 둘째 100문장' : '보충 · L0 낱말 채우기',
                         style: const TextStyle(
                           color: AppTheme.muted,
                           fontSize: 12.5,

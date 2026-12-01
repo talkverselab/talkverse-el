@@ -57,9 +57,9 @@ void main() {
             for (final x in (s['sentences'] as List).cast<Map<String, dynamic>>()) x['id'] as String: x,
         };
     final em = rd('em'), anh = rd('anh'), chi = rd('chi'), toi = rd('toi');
-    expect(em.length, 200);
-    expect(toi.length, 200);
-    expect(anh.length, 198); // Dạ. · Dạ không. 은 손위에게만 쓰는 말
+    expect(em.length, 235);
+    expect(toi.length, 235);
+    expect(anh.length, 233); // Dạ. · Dạ không. 은 손위에게만 쓰는 말
     expect(chi.keys.toSet(), anh.keys.toSet());
     expect(anh.containsKey('s13'), isFalse);
     expect([em['s19']!['vi'], anh['s19']!['vi'], chi['s19']!['vi'], toi['s19']!['vi']], ['Em không biết.', 'Anh không biết.', 'Chị không biết.', 'Tôi không biết.']);
@@ -90,7 +90,8 @@ void main() {
       expect(RegExp(r'\b(nha|vậy|hông|vô|coi|mắc|giùm|ly|thiệt|tụi|dạ)\b', caseSensitive: false).hasMatch(x['vi'] as String), isFalse, reason: '${x['id']} ${x['vi']}');
       expect((x['rd'] as String).contains('?') && !(x['vi'] as String).contains('?'), isFalse, reason: x['vi'] as String);
     }
-    for (final x in anh.values.where((x) => x['id'] != 's220')) {
+    const elder = {'s220', 's302', 's305', 's307', 's308', 's309', 's313'}; // 어른에게 하는 고정 문장은 존댓말 그대로
+    for (final x in anh.values.where((x) => !elder.contains(x['id']))) {
       expect(RegExp(r'요[.?!]|세요|니다|오빠|저는|제가').hasMatch(x['ko'] as String), isFalse, reason: '${x['id']} ${x['ko']}');
     }
   });

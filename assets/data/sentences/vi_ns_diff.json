@@ -2,11 +2,11 @@
  "_meta": "북부 발음과의 차이 — tools/build_ns_diff_vi.py 가 만든다(손으로 고치지 말 것). 자기 호칭별(addr).",
  "addr": {
   "anh": {
-   "total": 198,
+   "total": 233,
    "count": {
-    "dgi": 21,
-    "r": 23,
-    "nga": 15
+    "dgi": 22,
+    "r": 32,
+    "nga": 18
    },
    "items": [
     {
@@ -1033,15 +1033,239 @@
        ]
       }
      ]
+    },
+    {
+     "id": "s301",
+     "set": "l0fill",
+     "vi": "Tôi biết rồi.",
+     "ko": "나 알아.",
+     "south": "또이 비엣 로이.",
+     "north": "또이 비엣 조이.",
+     "diffs": [
+      {
+       "syl": "rồi",
+       "south": "로이",
+       "north": "조이",
+       "why": [
+        "r"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s306",
+     "set": "l0fill",
+     "vi": "Anh sẽ đi.",
+     "ko": "나 갈게.",
+     "south": "안 쌔 디.",
+     "north": "안 쌔 디.",
+     "diffs": [
+      {
+       "syl": "sẽ",
+       "south": "쌔",
+       "north": "쌔",
+       "why": [
+        "nga"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s309",
+     "set": "l0fill",
+     "vi": "Ba ơi, con về rồi.",
+     "ko": "아빠, 저 왔어요.",
+     "south": "바 어이, 꼰 베 로이.",
+     "north": "바 어이, 꼰 베 조이.",
+     "diffs": [
+      {
+       "syl": "rồi",
+       "south": "로이",
+       "north": "조이",
+       "why": [
+        "r"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s310",
+     "set": "l0fill",
+     "vi": "Anh đã ăn rồi.",
+     "ko": "나 벌써 먹었어.",
+     "south": "안 다 안 로이.",
+     "north": "안 다 안 조이.",
+     "diffs": [
+      {
+       "syl": "đã",
+       "south": "다",
+       "north": "다",
+       "why": [
+        "nga"
+       ]
+      },
+      {
+       "syl": "rồi",
+       "south": "로이",
+       "north": "조이",
+       "why": [
+        "r"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s311",
+     "set": "l0fill",
+     "vi": "Tao thấy rồi.",
+     "ko": "나 봤어.",
+     "south": "따오 터이 로이.",
+     "north": "따오 터이 조이.",
+     "diffs": [
+      {
+       "syl": "rồi",
+       "south": "로이",
+       "north": "조이",
+       "why": [
+        "r"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s317",
+     "set": "l0fill",
+     "vi": "Bây giờ sao?",
+     "ko": "지금은?",
+     "south": "버이 여 싸오?",
+     "north": "버이 저 싸오?",
+     "diffs": [
+      {
+       "syl": "giờ",
+       "south": "여",
+       "north": "저",
+       "why": [
+        "dgi"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s319",
+     "set": "l0fill",
+     "vi": "Anh bị cảm rồi.",
+     "ko": "나 감기 걸렸어.",
+     "south": "안 비 깜 로이.",
+     "north": "안 비 깜 조이.",
+     "diffs": [
+      {
+       "syl": "rồi",
+       "south": "로이",
+       "north": "조이",
+       "why": [
+        "r"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s320",
+     "set": "l0fill",
+     "vi": "Thằng nhỏ đâu rồi?",
+     "ko": "꼬마 어디 갔어?",
+     "south": "탕 뇨 더우 로이?",
+     "north": "탕 뇨 더우 조이?",
+     "diffs": [
+      {
+       "syl": "rồi",
+       "south": "로이",
+       "north": "조이",
+       "why": [
+        "r"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s321",
+     "set": "l0fill",
+     "vi": "Những cái này hả?",
+     "ko": "이것들이?",
+     "south": "능 까이 나이 하?",
+     "north": "능 까이 나이 하?",
+     "diffs": [
+      {
+       "syl": "Những",
+       "south": "능",
+       "north": "능",
+       "why": [
+        "nga"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s323",
+     "set": "l0fill",
+     "vi": "Chết rồi!",
+     "ko": "아, 큰일 났다!",
+     "south": "쩻 로이!",
+     "north": "쩻 조이!",
+     "diffs": [
+      {
+       "syl": "rồi",
+       "south": "로이",
+       "north": "조이",
+       "why": [
+        "r"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s324",
+     "set": "l0fill",
+     "vi": "Anh đến rồi.",
+     "ko": "나 도착했어.",
+     "south": "안 덴 로이.",
+     "north": "안 덴 조이.",
+     "diffs": [
+      {
+       "syl": "rồi",
+       "south": "로이",
+       "north": "조이",
+       "why": [
+        "r"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s328",
+     "set": "l0fill",
+     "vi": "Mọi người tới rồi.",
+     "ko": "다들 왔어.",
+     "south": "모이 응어이 떠이 로이.",
+     "north": "모이 응어이 떠이 조이.",
+     "diffs": [
+      {
+       "syl": "rồi",
+       "south": "로이",
+       "north": "조이",
+       "why": [
+        "r"
+       ]
+      }
+     ]
     }
    ]
   },
   "chi": {
-   "total": 198,
+   "total": 233,
    "count": {
-    "dgi": 21,
-    "r": 23,
-    "nga": 15
+    "dgi": 22,
+    "r": 32,
+    "nga": 18
    },
    "items": [
     {
@@ -2068,15 +2292,239 @@
        ]
       }
      ]
+    },
+    {
+     "id": "s301",
+     "set": "l0fill",
+     "vi": "Tôi biết rồi.",
+     "ko": "나 알아.",
+     "south": "또이 비엣 로이.",
+     "north": "또이 비엣 조이.",
+     "diffs": [
+      {
+       "syl": "rồi",
+       "south": "로이",
+       "north": "조이",
+       "why": [
+        "r"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s306",
+     "set": "l0fill",
+     "vi": "Chị sẽ đi.",
+     "ko": "나 갈게.",
+     "south": "찌 쌔 디.",
+     "north": "찌 쌔 디.",
+     "diffs": [
+      {
+       "syl": "sẽ",
+       "south": "쌔",
+       "north": "쌔",
+       "why": [
+        "nga"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s309",
+     "set": "l0fill",
+     "vi": "Ba ơi, con về rồi.",
+     "ko": "아빠, 저 왔어요.",
+     "south": "바 어이, 꼰 베 로이.",
+     "north": "바 어이, 꼰 베 조이.",
+     "diffs": [
+      {
+       "syl": "rồi",
+       "south": "로이",
+       "north": "조이",
+       "why": [
+        "r"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s310",
+     "set": "l0fill",
+     "vi": "Chị đã ăn rồi.",
+     "ko": "나 벌써 먹었어.",
+     "south": "찌 다 안 로이.",
+     "north": "찌 다 안 조이.",
+     "diffs": [
+      {
+       "syl": "đã",
+       "south": "다",
+       "north": "다",
+       "why": [
+        "nga"
+       ]
+      },
+      {
+       "syl": "rồi",
+       "south": "로이",
+       "north": "조이",
+       "why": [
+        "r"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s311",
+     "set": "l0fill",
+     "vi": "Tao thấy rồi.",
+     "ko": "나 봤어.",
+     "south": "따오 터이 로이.",
+     "north": "따오 터이 조이.",
+     "diffs": [
+      {
+       "syl": "rồi",
+       "south": "로이",
+       "north": "조이",
+       "why": [
+        "r"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s317",
+     "set": "l0fill",
+     "vi": "Bây giờ sao?",
+     "ko": "지금은?",
+     "south": "버이 여 싸오?",
+     "north": "버이 저 싸오?",
+     "diffs": [
+      {
+       "syl": "giờ",
+       "south": "여",
+       "north": "저",
+       "why": [
+        "dgi"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s319",
+     "set": "l0fill",
+     "vi": "Chị bị cảm rồi.",
+     "ko": "나 감기 걸렸어.",
+     "south": "찌 비 깜 로이.",
+     "north": "찌 비 깜 조이.",
+     "diffs": [
+      {
+       "syl": "rồi",
+       "south": "로이",
+       "north": "조이",
+       "why": [
+        "r"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s320",
+     "set": "l0fill",
+     "vi": "Thằng nhỏ đâu rồi?",
+     "ko": "꼬마 어디 갔어?",
+     "south": "탕 뇨 더우 로이?",
+     "north": "탕 뇨 더우 조이?",
+     "diffs": [
+      {
+       "syl": "rồi",
+       "south": "로이",
+       "north": "조이",
+       "why": [
+        "r"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s321",
+     "set": "l0fill",
+     "vi": "Những cái này hả?",
+     "ko": "이것들이?",
+     "south": "능 까이 나이 하?",
+     "north": "능 까이 나이 하?",
+     "diffs": [
+      {
+       "syl": "Những",
+       "south": "능",
+       "north": "능",
+       "why": [
+        "nga"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s323",
+     "set": "l0fill",
+     "vi": "Chết rồi!",
+     "ko": "아, 큰일 났다!",
+     "south": "쩻 로이!",
+     "north": "쩻 조이!",
+     "diffs": [
+      {
+       "syl": "rồi",
+       "south": "로이",
+       "north": "조이",
+       "why": [
+        "r"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s324",
+     "set": "l0fill",
+     "vi": "Chị đến rồi.",
+     "ko": "나 도착했어.",
+     "south": "찌 덴 로이.",
+     "north": "찌 덴 조이.",
+     "diffs": [
+      {
+       "syl": "rồi",
+       "south": "로이",
+       "north": "조이",
+       "why": [
+        "r"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s328",
+     "set": "l0fill",
+     "vi": "Mọi người tới rồi.",
+     "ko": "다들 왔어.",
+     "south": "모이 응어이 떠이 로이.",
+     "north": "모이 응어이 떠이 조이.",
+     "diffs": [
+      {
+       "syl": "rồi",
+       "south": "로이",
+       "north": "조이",
+       "why": [
+        "r"
+       ]
+      }
+     ]
     }
    ]
   },
   "em": {
-   "total": 200,
+   "total": 235,
    "count": {
-    "dgi": 23,
-    "r": 23,
-    "nga": 15
+    "dgi": 24,
+    "r": 32,
+    "nga": 18
    },
    "items": [
     {
@@ -3139,15 +3587,239 @@
        ]
       }
      ]
+    },
+    {
+     "id": "s301",
+     "set": "l0fill",
+     "vi": "Tôi biết rồi.",
+     "ko": "저 알아요.",
+     "south": "또이 비엣 로이.",
+     "north": "또이 비엣 조이.",
+     "diffs": [
+      {
+       "syl": "rồi",
+       "south": "로이",
+       "north": "조이",
+       "why": [
+        "r"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s306",
+     "set": "l0fill",
+     "vi": "Em sẽ đi.",
+     "ko": "저 갈게요.",
+     "south": "엠 쌔 디.",
+     "north": "엠 쌔 디.",
+     "diffs": [
+      {
+       "syl": "sẽ",
+       "south": "쌔",
+       "north": "쌔",
+       "why": [
+        "nga"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s309",
+     "set": "l0fill",
+     "vi": "Ba ơi, con về rồi.",
+     "ko": "아빠, 저 왔어요.",
+     "south": "바 어이, 꼰 베 로이.",
+     "north": "바 어이, 꼰 베 조이.",
+     "diffs": [
+      {
+       "syl": "rồi",
+       "south": "로이",
+       "north": "조이",
+       "why": [
+        "r"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s310",
+     "set": "l0fill",
+     "vi": "Em đã ăn rồi.",
+     "ko": "저 벌써 먹었어요.",
+     "south": "엠 다 안 로이.",
+     "north": "엠 다 안 조이.",
+     "diffs": [
+      {
+       "syl": "đã",
+       "south": "다",
+       "north": "다",
+       "why": [
+        "nga"
+       ]
+      },
+      {
+       "syl": "rồi",
+       "south": "로이",
+       "north": "조이",
+       "why": [
+        "r"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s311",
+     "set": "l0fill",
+     "vi": "Tao thấy rồi.",
+     "ko": "나 봤어.",
+     "south": "따오 터이 로이.",
+     "north": "따오 터이 조이.",
+     "diffs": [
+      {
+       "syl": "rồi",
+       "south": "로이",
+       "north": "조이",
+       "why": [
+        "r"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s317",
+     "set": "l0fill",
+     "vi": "Bây giờ sao?",
+     "ko": "지금은요?",
+     "south": "버이 여 싸오?",
+     "north": "버이 저 싸오?",
+     "diffs": [
+      {
+       "syl": "giờ",
+       "south": "여",
+       "north": "저",
+       "why": [
+        "dgi"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s319",
+     "set": "l0fill",
+     "vi": "Em bị cảm rồi.",
+     "ko": "저 감기 걸렸어요.",
+     "south": "엠 비 깜 로이.",
+     "north": "엠 비 깜 조이.",
+     "diffs": [
+      {
+       "syl": "rồi",
+       "south": "로이",
+       "north": "조이",
+       "why": [
+        "r"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s320",
+     "set": "l0fill",
+     "vi": "Thằng nhỏ đâu rồi?",
+     "ko": "꼬마 어디 갔어요?",
+     "south": "탕 뇨 더우 로이?",
+     "north": "탕 뇨 더우 조이?",
+     "diffs": [
+      {
+       "syl": "rồi",
+       "south": "로이",
+       "north": "조이",
+       "why": [
+        "r"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s321",
+     "set": "l0fill",
+     "vi": "Những cái này hả?",
+     "ko": "이것들이요?",
+     "south": "능 까이 나이 하?",
+     "north": "능 까이 나이 하?",
+     "diffs": [
+      {
+       "syl": "Những",
+       "south": "능",
+       "north": "능",
+       "why": [
+        "nga"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s323",
+     "set": "l0fill",
+     "vi": "Chết rồi!",
+     "ko": "아, 큰일 났다!",
+     "south": "쩻 로이!",
+     "north": "쩻 조이!",
+     "diffs": [
+      {
+       "syl": "rồi",
+       "south": "로이",
+       "north": "조이",
+       "why": [
+        "r"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s324",
+     "set": "l0fill",
+     "vi": "Em đến rồi.",
+     "ko": "저 도착했어요.",
+     "south": "엠 덴 로이.",
+     "north": "엠 덴 조이.",
+     "diffs": [
+      {
+       "syl": "rồi",
+       "south": "로이",
+       "north": "조이",
+       "why": [
+        "r"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s328",
+     "set": "l0fill",
+     "vi": "Mọi người tới rồi.",
+     "ko": "다들 왔어요.",
+     "south": "모이 응어이 떠이 로이.",
+     "north": "모이 응어이 떠이 조이.",
+     "diffs": [
+      {
+       "syl": "rồi",
+       "south": "로이",
+       "north": "조이",
+       "why": [
+        "r"
+       ]
+      }
+     ]
     }
    ]
   },
   "toi": {
-   "total": 200,
+   "total": 235,
    "count": {
-    "dgi": 23,
-    "r": 23,
-    "nga": 15
+    "dgi": 24,
+    "r": 32,
+    "nga": 18
    },
    "items": [
     {
@@ -4200,6 +4872,230 @@
      "ko": "저 배 아파요.",
      "south": "또이 다우 붕 로이 네.",
      "north": "또이 다우 붕 조이 네.",
+     "diffs": [
+      {
+       "syl": "rồi",
+       "south": "로이",
+       "north": "조이",
+       "why": [
+        "r"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s301",
+     "set": "l0fill",
+     "vi": "Tôi biết rồi.",
+     "ko": "저 알아요.",
+     "south": "또이 비엣 로이.",
+     "north": "또이 비엣 조이.",
+     "diffs": [
+      {
+       "syl": "rồi",
+       "south": "로이",
+       "north": "조이",
+       "why": [
+        "r"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s306",
+     "set": "l0fill",
+     "vi": "Tôi sẽ đi.",
+     "ko": "저 갈게요.",
+     "south": "또이 쌔 디.",
+     "north": "또이 쌔 디.",
+     "diffs": [
+      {
+       "syl": "sẽ",
+       "south": "쌔",
+       "north": "쌔",
+       "why": [
+        "nga"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s309",
+     "set": "l0fill",
+     "vi": "Ba ơi, con về rồi.",
+     "ko": "아빠, 저 왔어요.",
+     "south": "바 어이, 꼰 베 로이.",
+     "north": "바 어이, 꼰 베 조이.",
+     "diffs": [
+      {
+       "syl": "rồi",
+       "south": "로이",
+       "north": "조이",
+       "why": [
+        "r"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s310",
+     "set": "l0fill",
+     "vi": "Tôi đã ăn rồi.",
+     "ko": "저 벌써 먹었어요.",
+     "south": "또이 다 안 로이.",
+     "north": "또이 다 안 조이.",
+     "diffs": [
+      {
+       "syl": "đã",
+       "south": "다",
+       "north": "다",
+       "why": [
+        "nga"
+       ]
+      },
+      {
+       "syl": "rồi",
+       "south": "로이",
+       "north": "조이",
+       "why": [
+        "r"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s311",
+     "set": "l0fill",
+     "vi": "Tao thấy rồi.",
+     "ko": "나 봤어.",
+     "south": "따오 터이 로이.",
+     "north": "따오 터이 조이.",
+     "diffs": [
+      {
+       "syl": "rồi",
+       "south": "로이",
+       "north": "조이",
+       "why": [
+        "r"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s317",
+     "set": "l0fill",
+     "vi": "Bây giờ sao?",
+     "ko": "지금은요?",
+     "south": "버이 여 싸오?",
+     "north": "버이 저 싸오?",
+     "diffs": [
+      {
+       "syl": "giờ",
+       "south": "여",
+       "north": "저",
+       "why": [
+        "dgi"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s319",
+     "set": "l0fill",
+     "vi": "Tôi bị cảm rồi.",
+     "ko": "저 감기 걸렸어요.",
+     "south": "또이 비 깜 로이.",
+     "north": "또이 비 깜 조이.",
+     "diffs": [
+      {
+       "syl": "rồi",
+       "south": "로이",
+       "north": "조이",
+       "why": [
+        "r"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s320",
+     "set": "l0fill",
+     "vi": "Thằng nhỏ đâu rồi?",
+     "ko": "꼬마 어디 갔어요?",
+     "south": "탕 뇨 더우 로이?",
+     "north": "탕 뇨 더우 조이?",
+     "diffs": [
+      {
+       "syl": "rồi",
+       "south": "로이",
+       "north": "조이",
+       "why": [
+        "r"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s321",
+     "set": "l0fill",
+     "vi": "Những cái này hả?",
+     "ko": "이것들이요?",
+     "south": "능 까이 나이 하?",
+     "north": "능 까이 나이 하?",
+     "diffs": [
+      {
+       "syl": "Những",
+       "south": "능",
+       "north": "능",
+       "why": [
+        "nga"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s323",
+     "set": "l0fill",
+     "vi": "Chết rồi!",
+     "ko": "아, 큰일 났다!",
+     "south": "쩻 로이!",
+     "north": "쩻 조이!",
+     "diffs": [
+      {
+       "syl": "rồi",
+       "south": "로이",
+       "north": "조이",
+       "why": [
+        "r"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s324",
+     "set": "l0fill",
+     "vi": "Tôi đến rồi.",
+     "ko": "저 도착했어요.",
+     "south": "또이 덴 로이.",
+     "north": "또이 덴 조이.",
+     "diffs": [
+      {
+       "syl": "rồi",
+       "south": "로이",
+       "north": "조이",
+       "why": [
+        "r"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s328",
+     "set": "l0fill",
+     "vi": "Mọi người tới rồi.",
+     "ko": "다들 왔어요.",
+     "south": "모이 응어이 떠이 로이.",
+     "north": "모이 응어이 떠이 조이.",
      "diffs": [
       {
        "syl": "rồi",

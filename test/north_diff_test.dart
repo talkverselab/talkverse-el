@@ -15,8 +15,8 @@ void main() {
       for (final s in (jsonDecode(File('assets/data/sentences/addr/vi_l0_em.json').readAsStringSync())['sets'] as List))
         for (final x in (s['sentences'] as List).cast<Map<String, dynamic>>()) x['id'] as String: x,
     };
-    expect(total, 200);
-    expect(src.length, 200);
+    expect(total, 235);
+    expect(src.length, 235);
     expect(items.length, inInclusiveRange(40, 90));
     expect(count['dgi']! + count['r']! + count['nga']!, greaterThan(40));
     for (final x in items) {

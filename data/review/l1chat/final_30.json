@@ -8,42 +8,50 @@
    {
     "sp": "A",
     "vi": "Ê bạn thích món gì vậy?",
-    "ko": "야 너 뭘 좋아해?"
+    "ko": "야 너 뭘 좋아해?",
+    "vi_n": "Ê bạn thích món gì thế?"
    },
    {
     "sp": "B",
     "vi": "Món nào cũng ngon, mà thích phở nhất.",
-    "ko": "다 맛있어, 근데 퍼가 제일 좋아."
+    "ko": "다 맛있어, 근데 퍼가 제일 좋아.",
+    "vi_n": "Món nào cũng ngon, mà thích phở nhất."
    },
    {
     "sp": "A",
     "vi": "Ừ, phở ngon thiệt á.",
-    "ko": "응, 퍼 진짜 맛있어."
+    "ko": "응, 퍼 진짜 맛있어.",
+    "vi_n": "Ừ, phở ngon thật đấy."
    },
    {
     "sp": "B",
     "vi": "Bạn ở đâu vậy?",
-    "ko": "너 어디 살아?"
+    "ko": "너 어디 살아?",
+    "vi_n": "Bạn ở đâu thế?"
    },
    {
     "sp": "A",
     "vi": "Anh ở Seoul. Bạn hay đi quán nào?",
-    "ko": "나 서울에 살아. 너 어느 가게 자주 가?"
+    "ko": "나 서울에 살아. 너 어느 가게 자주 가?",
+    "vi_n": "Anh ở Seoul. Bạn hay đi quán nào?"
    },
    {
     "sp": "B",
     "vi": "Anh thích đồ Hàn hơn hả?",
-    "ko": "오빠가 한국 음식 더 좋아해?"
+    "ko": "오빠가 한국 음식 더 좋아해?",
+    "vi_n": "Anh thích đồ Hàn hơn hả?"
    },
    {
     "sp": "A",
     "vi": "Không, đồ Việt ngon hơn nhiều.",
-    "ko": "아니, 베트남 음식이 훨씬 맛있어."
+    "ko": "아니, 베트남 음식이 훨씬 맛있어.",
+    "vi_n": "Không, đồ Việt ngon hơn nhiều."
    },
    {
     "sp": "B",
     "vi": "Ôi, anh nói vậy làm em vui ghê.",
-    "ko": "오, 오빠가 그렇게 말하니 나 너무 기뻐."
+    "ko": "오, 오빠가 그렇게 말하니 나 너무 기뻐.",
+    "vi_n": "Ôi, anh nói thế làm em vui lắm."
    }
   ],
   "l1": 90,
@@ -64,42 +72,50 @@
    {
     "sp": "A",
     "vi": "Bạn có anh chị em gì không?",
-    "ko": "너 형제자매 있어?"
+    "ko": "너 형제자매 있어?",
+    "vi_n": "Bạn có anh chị em gì không?"
    },
    {
     "sp": "B",
     "vi": "Có dì với bé thôi.",
-    "ko": "이모랑 아기만 있어."
+    "ko": "이모랑 아기만 있어.",
+    "vi_n": "Có dì với bé thôi."
    },
    {
     "sp": "A",
     "vi": "Bé là em gái hả?",
-    "ko": "아기가 여동생이야?"
+    "ko": "아기가 여동생이야?",
+    "vi_n": "Bé là em gái hả?"
    },
    {
     "sp": "B",
     "vi": "Không, bé là cún nhà em.",
-    "ko": "아니, 우리 집 강아지야."
+    "ko": "아니, 우리 집 강아지야.",
+    "vi_n": "Không, bé là cún nhà em."
    },
    {
     "sp": "A",
     "vi": "Ủa, vậy hả? Bé dễ thương vậy.",
-    "ko": "어, 그래? 강아지 귀엽겠네."
+    "ko": "어, 그래? 강아지 귀엽겠네.",
+    "vi_n": "Ơ, thế hả? Bé dễ thương thế."
    },
    {
     "sp": "B",
     "vi": "Bé thích anh lắm, thấy ảnh anh là chạy tới.",
-    "ko": "강아지가 오빠 엄청 좋아해, 오빠 사진 보면 달려와."
+    "ko": "강아지가 오빠 엄청 좋아해, 오빠 사진 보면 달려와.",
+    "vi_n": "Bé thích anh lắm, thấy ảnh anh là chạy tới."
    },
    {
     "sp": "A",
     "vi": "Xong luôn, anh muốn gặp bé quá.",
-    "ko": "끝났네, 나 강아지 보고 싶어."
+    "ko": "끝났네, 나 강아지 보고 싶어.",
+    "vi_n": "Xong luôn, anh muốn gặp bé quá."
    },
    {
     "sp": "B",
     "vi": "Bộ anh thích chó hả? Để em gửi hình nha.",
-    "ko": "오빠가 강아지 좋아해? 사진 보낼게."
+    "ko": "오빠가 강아지 좋아해? 사진 보낼게.",
+    "vi_n": "Anh thích chó hả? Để em gửi hình nhé."
    }
   ],
   "l1": 95,
@@ -118,42 +134,50 @@
    {
     "sp": "A",
     "vi": "Bạn đang làm gì vậy?",
-    "ko": "너 지금 뭐 해?"
+    "ko": "너 지금 뭐 해?",
+    "vi_n": "Bạn đang làm gì thế?"
    },
    {
     "sp": "B",
     "vi": "Đang coi phim, tính bỏ học tiếng Việt luôn á.",
-    "ko": "드라마 보다가 베트남어 공부 포기하려던 참이었어."
+    "ko": "드라마 보다가 베트남어 공부 포기하려던 참이었어.",
+    "vi_n": "Đang xem phim, tính bỏ học tiếng Việt luôn đấy."
    },
    {
     "sp": "A",
     "vi": "Ủa, sao bỏ vậy?",
-    "ko": "어, 왜 포기해?"
+    "ko": "어, 왜 포기해?",
+    "vi_n": "Ơ, sao bỏ thế?"
    },
    {
     "sp": "B",
     "vi": "Mọi người nói khó quá, em nản.",
-    "ko": "다들 어렵다고 해서 나 기운 빠져."
+    "ko": "다들 어렵다고 해서 나 기운 빠져.",
+    "vi_n": "Mọi người nói khó quá, em nản."
    },
    {
     "sp": "A",
     "vi": "Không được, vô học tiếp đi.",
-    "ko": "안 돼, 들어와서 계속 해."
+    "ko": "안 돼, 들어와서 계속 해.",
+    "vi_n": "Không được, vào học tiếp đi."
    },
    {
     "sp": "B",
     "vi": "Anh ở Hàn, dạy em được không?",
-    "ko": "오빠 한국에 사니까, 나 가르쳐 줄 수 있어?"
+    "ko": "오빠 한국에 사니까, 나 가르쳐 줄 수 있어?",
+    "vi_n": "Anh ở Hàn, dạy em được không?"
    },
    {
     "sp": "A",
     "vi": "Được chứ, xong việc anh dạy.",
-    "ko": "되지, 일 끝나면 가르쳐 줄게."
+    "ko": "되지, 일 끝나면 가르쳐 줄게.",
+    "vi_n": "Được chứ, xong việc anh dạy."
    },
    {
     "sp": "B",
     "vi": "Ê, vậy em có hứng lại rồi.",
-    "ko": "야, 그럼 나 다시 의욕 생겼어."
+    "ko": "야, 그럼 나 다시 의욕 생겼어.",
+    "vi_n": "Ê, thế em có hứng lại rồi."
    }
   ],
   "l1": 88,
@@ -174,42 +198,50 @@
    {
     "sp": "A",
     "vi": "Hôm nay anh mệt quá.",
-    "ko": "오늘 나 너무 피곤해."
+    "ko": "오늘 나 너무 피곤해.",
+    "vi_n": "Hôm nay anh mệt quá."
    },
    {
     "sp": "B",
     "vi": "Bạn cũng vậy hả? Em cũng mệt.",
-    "ko": "너도 그래? 나도 피곤해."
+    "ko": "너도 그래? 나도 피곤해.",
+    "vi_n": "Bạn cũng thế hả? Em cũng mệt."
    },
    {
     "sp": "A",
     "vi": "Công việc nhiều, muốn buông hết.",
-    "ko": "일 많아서 다 놓고 싶어."
+    "ko": "일 많아서 다 놓고 싶어.",
+    "vi_n": "Công việc nhiều, muốn buông hết."
    },
    {
     "sp": "B",
     "vi": "Ba mẹ em cũng nói vậy, lo quá.",
-    "ko": "우리 부모님도 그렇게 말해, 걱정돼."
+    "ko": "우리 부모님도 그렇게 말해, 걱정돼.",
+    "vi_n": "Ba mẹ em cũng nói thế, lo quá."
    },
    {
     "sp": "A",
     "vi": "Ừ, sống bình thường cũng khó.",
-    "ko": "응, 평범하게 사는 것도 어려워."
+    "ko": "응, 평범하게 사는 것도 어려워.",
+    "vi_n": "Ừ, sống bình thường cũng khó."
    },
    {
     "sp": "B",
     "vi": "Mấy bạn ở đây ai cũng hiểu em.",
-    "ko": "여기 있는 다들 나를 이해해."
+    "ko": "여기 있는 다들 나를 이해해.",
+    "vi_n": "Mấy bạn ở đây ai cũng hiểu em."
    },
    {
     "sp": "A",
     "vi": "Anh hiểu, đừng bỏ cuộc nha.",
-    "ko": "나 이해해, 포기하지 마."
+    "ko": "나 이해해, 포기하지 마.",
+    "vi_n": "Anh hiểu, đừng bỏ cuộc nhé."
    },
    {
     "sp": "B",
     "vi": "Ôi, cảm ơn anh nhiều.",
-    "ko": "오, 오빠 고마워."
+    "ko": "오, 오빠 고마워.",
+    "vi_n": "Ôi, cảm ơn anh nhiều."
    }
   ],
   "l1": 98,
@@ -226,42 +258,50 @@
    {
     "sp": "A",
     "vi": "Chào bạn, bạn tên gì vậy?",
-    "ko": "안녕, 너 이름이 뭐야?"
+    "ko": "안녕, 너 이름이 뭐야?",
+    "vi_n": "Chào bạn, bạn tên gì thế?"
    },
    {
     "sp": "B",
     "vi": "Em tên Lan. Anh tên gì?",
-    "ko": "나 란이야. 오빠 이름은?"
+    "ko": "나 란이야. 오빠 이름은?",
+    "vi_n": "Em tên Lan. Anh tên gì?"
    },
    {
     "sp": "A",
     "vi": "Anh tên Min. Bạn ở đâu?",
-    "ko": "나 민이야. 너 어디 살아?"
+    "ko": "나 민이야. 너 어디 살아?",
+    "vi_n": "Anh tên Min. Bạn ở đâu?"
    },
    {
     "sp": "B",
     "vi": "Em ở Sài Gòn. Anh vô Việt khi nào?",
-    "ko": "나 사이공에 살아. 오빠 베트남 언제 와?"
+    "ko": "나 사이공에 살아. 오빠 베트남 언제 와?",
+    "vi_n": "Em ở Sài Gòn. Anh vào Việt khi nào?"
    },
    {
     "sp": "A",
     "vi": "Chưa biết, mà muốn gặp bạn.",
-    "ko": "아직 몰라, 근데 너 만나고 싶어."
+    "ko": "아직 몰라, 근데 너 만나고 싶어.",
+    "vi_n": "Chưa biết, mà muốn gặp bạn."
    },
    {
     "sp": "B",
     "vi": "Thiệt hả? Em cũng muốn gặp anh.",
-    "ko": "진짜? 나도 오빠 만나고 싶어."
+    "ko": "진짜? 나도 오빠 만나고 싶어.",
+    "vi_n": "Thật hả? Em cũng muốn gặp anh."
    },
    {
     "sp": "A",
     "vi": "Vậy để anh sắp xếp.",
-    "ko": "그럼 내가 일정 잡을게."
+    "ko": "그럼 내가 일정 잡을게.",
+    "vi_n": "Thế để anh sắp xếp."
    },
    {
     "sp": "B",
     "vi": "Ê, anh dễ thương quá à.",
-    "ko": "야, 오빠 너무 귀여워."
+    "ko": "야, 오빠 너무 귀여워.",
+    "vi_n": "Ê, anh dễ thương quá nhỉ."
    }
   ],
   "l1": 92,
@@ -280,42 +320,50 @@
    {
     "sp": "A",
     "vi": "Hôm nay anh làm gì vậy?",
-    "ko": "오늘 뭐 하고 있어요?"
+    "ko": "오늘 뭐 하고 있어요?",
+    "vi_n": "Hôm nay anh làm gì thế?"
    },
    {
     "sp": "B",
     "vi": "Em ăn phở thôi à. Anh thì sao?",
-    "ko": "저는 쌀국수 먹어요. 오빠는요?"
+    "ko": "저는 쌀국수 먹어요. 오빠는요?",
+    "vi_n": "Em ăn phở thôi đấy. Anh thì sao?"
    },
    {
     "sp": "A",
     "vi": "Ủa, anh cũng ăn phở luôn!",
-    "ko": "어, 저도 쌀국수 먹어요!"
+    "ko": "어, 저도 쌀국수 먹어요!",
+    "vi_n": "Ơ, anh cũng ăn phở luôn!"
    },
    {
     "sp": "B",
     "vi": "Thiệt hả? Ngon ghê á.",
-    "ko": "정말요? 맛있겠다."
+    "ko": "정말요? 맛있겠다.",
+    "vi_n": "Thật hả? Ngon lắm đấy."
    },
    {
     "sp": "A",
     "vi": "Ừ, em ăn cay được không?",
-    "ko": "응, 매운 거 잘 먹어요?"
+    "ko": "응, 매운 거 잘 먹어요?",
+    "vi_n": "Ừ, em ăn cay được không?"
    },
    {
     "sp": "B",
     "vi": "Em ăn vừa thôi. Anh thì sao?",
-    "ko": "저는 적당히만 먹어요. 오빠는요?"
+    "ko": "저는 적당히만 먹어요. 오빠는요?",
+    "vi_n": "Em ăn vừa thôi. Anh thì sao?"
    },
    {
     "sp": "A",
     "vi": "Anh ăn cay nhiều lắm.",
-    "ko": "저는 맵게 많이 먹어요."
+    "ko": "저는 맵게 많이 먹어요.",
+    "vi_n": "Anh ăn cay nhiều lắm."
    },
    {
     "sp": "B",
     "vi": "Vậy lần sau em nấu cho anh nha!",
-    "ko": "그럼 다음에 제가 해 줄게요!"
+    "ko": "그럼 다음에 제가 해 줄게요!",
+    "vi_n": "Thế lần sau em nấu cho anh nhé!"
    }
   ],
   "l1": 92,
@@ -335,42 +383,50 @@
    {
     "sp": "A",
     "vi": "Anh đang học tiếng Việt nè.",
-    "ko": "베트남어 공부하고 있어요."
+    "ko": "베트남어 공부하고 있어요.",
+    "vi_n": "Anh đang học tiếng Việt này."
    },
    {
     "sp": "B",
     "vi": "Ủa, anh học được bao lâu rồi?",
-    "ko": "어, 얼마나 공부했어요?"
+    "ko": "어, 얼마나 공부했어요?",
+    "vi_n": "Ơ, anh học được bao lâu rồi?"
    },
    {
     "sp": "A",
     "vi": "Anh học được ba tháng thôi.",
-    "ko": "세 달 정도 됐어요."
+    "ko": "세 달 정도 됐어요.",
+    "vi_n": "Anh học được ba tháng thôi."
    },
    {
     "sp": "B",
     "vi": "Giỏi ghê vậy! Nói được rồi nè.",
-    "ko": "잘한다! 벌써 말하네요."
+    "ko": "잘한다! 벌써 말하네요.",
+    "vi_n": "Giỏi lắm thế! Nói được rồi này."
    },
    {
     "sp": "A",
     "vi": "Em dạy anh thêm được không?",
-    "ko": "더 가르쳐 줄 수 있어요?"
+    "ko": "더 가르쳐 줄 수 있어요?",
+    "vi_n": "Em dạy anh thêm được không?"
    },
    {
     "sp": "B",
     "vi": "Được chứ, anh muốn học gì?",
-    "ko": "물론이죠, 뭐 배우고 싶어요?"
+    "ko": "물론이죠, 뭐 배우고 싶어요?",
+    "vi_n": "Được chứ, anh muốn học gì?"
    },
    {
     "sp": "A",
     "vi": "Anh muốn nói chuyện tự nhiên thôi.",
-    "ko": "자연스럽게 대화하고 싶어요."
+    "ko": "자연스럽게 대화하고 싶어요.",
+    "vi_n": "Anh muốn nói chuyện tự nhiên thôi."
    },
    {
     "sp": "B",
     "vi": "Vậy mình chat tiếp nha, dễ lắm!",
-    "ko": "그럼 계속 채팅해요, 쉬워요!"
+    "ko": "그럼 계속 채팅해요, 쉬워요!",
+    "vi_n": "Thế mình chat tiếp nhé, dễ lắm!"
    }
   ],
   "l1": 94,
@@ -389,42 +445,50 @@
    {
     "sp": "A",
     "vi": "Bên em hôm nay nóng không?",
-    "ko": "거기 오늘 더워요?"
+    "ko": "거기 오늘 더워요?",
+    "vi_n": "Bên em hôm nay nóng không?"
    },
    {
     "sp": "B",
     "vi": "Nóng ghê luôn, em bật máy lạnh rồi.",
-    "ko": "엄청 더워요, 에어컨 켰어요."
+    "ko": "엄청 더워요, 에어컨 켰어요.",
+    "vi_n": "Nóng lắm luôn, em bật điều hòa rồi."
    },
    {
     "sp": "A",
     "vi": "Ở Hàn Quốc lạnh lắm nè.",
-    "ko": "한국은 엄청 추워요."
+    "ko": "한국은 엄청 추워요.",
+    "vi_n": "Ở Hàn Quốc lạnh lắm này."
    },
    {
     "sp": "B",
     "vi": "Ủa, anh mặc áo dày hả?",
-    "ko": "어, 두꺼운 옷 입었어요?"
+    "ko": "어, 두꺼운 옷 입었어요?",
+    "vi_n": "Ơ, anh mặc áo dày hả?"
    },
    {
     "sp": "A",
     "vi": "Ừ, anh thèm nắng Việt Nam ghê.",
-    "ko": "응, 베트남 햇살이 그리워요."
+    "ko": "응, 베트남 햇살이 그리워요.",
+    "vi_n": "Ừ, anh thèm nắng Việt Nam lắm."
    },
    {
     "sp": "B",
     "vi": "Vậy anh qua đây chơi đi!",
-    "ko": "그럼 여기 놀러 와요!"
+    "ko": "그럼 여기 놀러 와요!",
+    "vi_n": "Thế anh sang đây chơi đi!"
    },
    {
     "sp": "A",
     "vi": "Em mời thiệt hả?",
-    "ko": "진짜 초대해 주는 거예요?"
+    "ko": "진짜 초대해 주는 거예요?",
+    "vi_n": "Em mời thật hả?"
    },
    {
     "sp": "B",
     "vi": "Thiệt nha, anh tới em dẫn đi ăn!",
-    "ko": "진짜요, 오면 맛있는 거 사 줄게요!"
+    "ko": "진짜요, 오면 맛있는 거 사 줄게요!",
+    "vi_n": "Thật nhé, anh tới em dẫn đi ăn!"
    }
   ],
   "l1": 73,
@@ -447,42 +511,50 @@
    {
     "sp": "A",
     "vi": "Em coi gì trên điện thoại vậy?",
-    "ko": "폰으로 뭐 보고 있어요?"
+    "ko": "폰으로 뭐 보고 있어요?",
+    "vi_n": "Em xem gì trên điện thoại thế?"
    },
    {
     "sp": "B",
     "vi": "Em coi phim Hàn thôi à.",
-    "ko": "한국 드라마 보고 있어요."
+    "ko": "한국 드라마 보고 있어요.",
+    "vi_n": "Em xem phim Hàn thôi đấy."
    },
    {
     "sp": "A",
     "vi": "Ủa, anh cũng đang coi phim đó!",
-    "ko": "어, 저도 그 드라마 보고 있어요!"
+    "ko": "어, 저도 그 드라마 보고 있어요!",
+    "vi_n": "Ơ, anh cũng đang xem phim đó!"
    },
    {
     "sp": "B",
     "vi": "Thiệt hả? Hay ghê á.",
-    "ko": "정말요? 재밌죠."
+    "ko": "정말요? 재밌죠.",
+    "vi_n": "Thật hả? Hay lắm đấy."
    },
    {
     "sp": "A",
     "vi": "Ừ, em thích nhân vật nào?",
-    "ko": "응, 누구 캐릭터 좋아해요?"
+    "ko": "응, 누구 캐릭터 좋아해요?",
+    "vi_n": "Ừ, em thích nhân vật nào?"
    },
    {
     "sp": "B",
     "vi": "Em thích nam chính lắm.",
-    "ko": "남자 주인공 엄청 좋아해요."
+    "ko": "남자 주인공 엄청 좋아해요.",
+    "vi_n": "Em thích nam chính lắm."
    },
    {
     "sp": "A",
     "vi": "Anh cũng thích luôn, dễ thương ghê.",
-    "ko": "저도 좋아해요, 귀여워요."
+    "ko": "저도 좋아해요, 귀여워요.",
+    "vi_n": "Anh cũng thích luôn, dễ thương lắm."
    },
    {
     "sp": "B",
     "vi": "Vậy mình cùng coi tiếp nha!",
-    "ko": "그럼 같이 계속 봐요!"
+    "ko": "그럼 같이 계속 봐요!",
+    "vi_n": "Thế mình cùng xem tiếp nhé!"
    }
   ],
   "l1": 92,
@@ -501,42 +573,50 @@
    {
     "sp": "A",
     "vi": "Anh bao nhiêu tuổi vậy?",
-    "ko": "몇 살이에요?"
+    "ko": "몇 살이에요?",
+    "vi_n": "Anh bao nhiêu tuổi thế?"
    },
    {
     "sp": "B",
     "vi": "Em hai mươi lăm rồi nè. Anh thì sao?",
-    "ko": "저 스물다섯이에요. 오빠는요?"
+    "ko": "저 스물다섯이에요. 오빠는요?",
+    "vi_n": "Em hai mươi lăm rồi này. Anh thì sao?"
    },
    {
     "sp": "A",
     "vi": "Anh hai mươi bảy thôi.",
-    "ko": "저 스물일곱이에요."
+    "ko": "저 스물일곱이에요.",
+    "vi_n": "Anh hai mươi bảy thôi."
    },
    {
     "sp": "B",
     "vi": "Ủa, gần bằng nhau luôn hả?",
-    "ko": "어, 거의 비슷하네요?"
+    "ko": "어, 거의 비슷하네요?",
+    "vi_n": "Ơ, gần bằng nhau luôn hả?"
    },
    {
     "sp": "A",
     "vi": "Ừ, em còn trẻ ghê nha.",
-    "ko": "응, 아직 젊네요."
+    "ko": "응, 아직 젊네요.",
+    "vi_n": "Ừ, em còn trẻ lắm nhé."
    },
    {
     "sp": "B",
     "vi": "Anh nói vậy em ngại quá.",
-    "ko": "그렇게 말하니까 부끄러워요."
+    "ko": "그렇게 말하니까 부끄러워요.",
+    "vi_n": "Anh nói thế em ngại quá."
    },
    {
     "sp": "A",
     "vi": "Anh nói thiệt mà, dễ thương lắm.",
-    "ko": "진짜예요, 귀여워요."
+    "ko": "진짜예요, 귀여워요.",
+    "vi_n": "Anh nói thật mà, dễ thương lắm."
    },
    {
     "sp": "B",
     "vi": "Thôi đừng nói nữa, chat tiếp đi!",
-    "ko": "그만 말하고 계속 채팅해요!"
+    "ko": "그만 말하고 계속 채팅해요!",
+    "vi_n": "Thôi đừng nói nữa, chat tiếp đi!"
    }
   ],
   "l1": 84,
@@ -558,42 +638,50 @@
    {
     "sp": "A",
     "vi": "Bánh mì nhìn ngon quá vậy nha.",
-    "ko": "반미 진짜 맛있어 보이네."
+    "ko": "반미 진짜 맛있어 보이네.",
+    "vi_n": "Bánh mì nhìn ngon quá thế nhỉ."
    },
    {
     "sp": "B",
     "vi": "Ủa anh ăn chưa?",
-    "ko": "어, 형 먹어 봤어?"
+    "ko": "어, 형 먹어 봤어?",
+    "vi_n": "Ơ anh ăn chưa?"
    },
    {
     "sp": "A",
     "vi": "Chưa, muốn thử lắm.",
-    "ko": "아직, 꼭 먹어보고 싶어."
+    "ko": "아직, 꼭 먹어보고 싶어.",
+    "vi_n": "Chưa, muốn thử lắm."
    },
    {
     "sp": "B",
     "vi": "Thiệt hả? Tui làm đó.",
-    "ko": "진짜? 내가 만든 거야."
+    "ko": "진짜? 내가 만든 거야.",
+    "vi_n": "Thật hả? Tôi làm đấy."
    },
    {
     "sp": "A",
     "vi": "Ủa anh tự làm?",
-    "ko": "어, 직접 만든 거야?"
+    "ko": "어, 직접 만든 거야?",
+    "vi_n": "Ơ anh tự làm à?"
    },
    {
     "sp": "B",
     "vi": "Ừ, hôm nay rảnh nên làm nè.",
-    "ko": "응, 오늘 한가해서 만들었어."
+    "ko": "응, 오늘 한가해서 만들었어.",
+    "vi_n": "Ừ, hôm nay rảnh nên làm đấy."
    },
    {
     "sp": "A",
     "vi": "Nhìn đẹp ghê, chỉ cách làm đi.",
-    "ko": "진짜 예뻐, 만드는 법 알려줘."
+    "ko": "진짜 예뻐, 만드는 법 알려줘.",
+    "vi_n": "Nhìn đẹp thế, chỉ cách làm đi."
    },
    {
     "sp": "B",
     "vi": "Ok nha, nhắn tin tui nè.",
-    "ko": "알겠어, 디엠 보내."
+    "ko": "알겠어, 디엠 보내.",
+    "vi_n": "Ok nhé, nhắn tin tôi đi."
    }
   ],
   "l1": 89,
@@ -612,42 +700,50 @@
    {
     "sp": "A",
     "vi": "Mèo dễ thương quá vậy.",
-    "ko": "고양이 너무 귀엽다."
+    "ko": "고양이 너무 귀엽다.",
+    "vi_n": "Mèo dễ thương quá thế."
    },
    {
     "sp": "B",
     "vi": "Haha không phải mèo đâu.",
-    "ko": "하하 고양이 아니야."
+    "ko": "하하 고양이 아니야.",
+    "vi_n": "Haha không phải mèo đâu."
    },
    {
     "sp": "A",
     "vi": "Ủa vậy là gì?",
-    "ko": "어 그럼 뭐야?"
+    "ko": "어 그럼 뭐야?",
+    "vi_n": "Ơ thế là gì?"
    },
    {
     "sp": "B",
     "vi": "Là chó đó, tên Bé.",
-    "ko": "강아지야, 이름은 베야."
+    "ko": "강아지야, 이름은 베야.",
+    "vi_n": "Là chó đấy, tên Bé."
    },
    {
     "sp": "A",
     "vi": "Chó mà nhìn giống mèo ghê.",
-    "ko": "강아지인데 고양이 같아."
+    "ko": "강아지인데 고양이 같아.",
+    "vi_n": "Chó mà nhìn giống mèo thế."
    },
    {
     "sp": "B",
     "vi": "Nhiều người nói vậy nè.",
-    "ko": "많은 사람들이 그렇게 말해."
+    "ko": "많은 사람들이 그렇게 말해.",
+    "vi_n": "Nhiều người nói thế đấy."
    },
    {
     "sp": "A",
     "vi": "Bé ngoan không?",
-    "ko": "베는 착해?"
+    "ko": "베는 착해?",
+    "vi_n": "Bé ngoan không?"
    },
    {
     "sp": "B",
     "vi": "Ngoan lắm, thích ngủ hơn chơi.",
-    "ko": "엄청 착해, 노는 것보다 자는 걸 좋아해."
+    "ko": "엄청 착해, 노는 것보다 자는 걸 좋아해.",
+    "vi_n": "Ngoan lắm, thích ngủ hơn chơi."
    }
   ],
   "l1": 79,
@@ -668,42 +764,50 @@
    {
     "sp": "A",
     "vi": "Ảnh đẹp quá, ở đâu vậy?",
-    "ko": "사진 진짜 예쁘다, 어디야?"
+    "ko": "사진 진짜 예쁘다, 어디야?",
+    "vi_n": "Ảnh đẹp quá, ở đâu thế?"
    },
    {
     "sp": "B",
     "vi": "Quán cà phê gần nhà tui.",
-    "ko": "우리 집 근처 카페야."
+    "ko": "우리 집 근처 카페야.",
+    "vi_n": "Quán cà phê gần nhà tôi."
    },
    {
     "sp": "A",
     "vi": "Tui cũng từng đến đó.",
-    "ko": "나도 거기 가봤어."
+    "ko": "나도 거기 가봤어.",
+    "vi_n": "Tôi cũng từng đến đó."
    },
    {
     "sp": "B",
     "vi": "Thiệt hả? Hồi nào?",
-    "ko": "진짜? 언제?"
+    "ko": "진짜? 언제?",
+    "vi_n": "Thật hả? Hồi nào?"
    },
    {
     "sp": "A",
     "vi": "Tháng trước, ngồi góc cửa sổ.",
-    "ko": "지난달에 창가에 앉았어."
+    "ko": "지난달에 창가에 앉았어.",
+    "vi_n": "Tháng trước, ngồi góc cửa sổ."
    },
    {
     "sp": "B",
     "vi": "Ủa anh ngồi chỗ đó luôn?",
-    "ko": "어 형도 거기 앉았어?"
+    "ko": "어 형도 거기 앉았어?",
+    "vi_n": "Ơ anh ngồi chỗ đó luôn à?"
    },
    {
     "sp": "A",
     "vi": "Ừ, view đẹp ghê.",
-    "ko": "응, 뷰가 진짜 좋았어."
+    "ko": "응, 뷰가 진짜 좋았어.",
+    "vi_n": "Ừ, view đẹp thế."
    },
    {
     "sp": "B",
     "vi": "Lần sau đi chung nha.",
-    "ko": "다음에 같이 가자."
+    "ko": "다음에 같이 가자.",
+    "vi_n": "Lần sau đi chung nhé."
    }
   ],
   "l1": 81,
@@ -724,42 +828,50 @@
    {
     "sp": "A",
     "vi": "Bài này hay quá, nghe chưa?",
-    "ko": "이 노래 진짜 좋다, 들어봤어?"
+    "ko": "이 노래 진짜 좋다, 들어봤어?",
+    "vi_n": "Bài này hay quá, nghe chưa?"
    },
    {
     "sp": "B",
     "vi": "Ủa tui cũng thích bài đó.",
-    "ko": "어 나도 그 노래 좋아해."
+    "ko": "어 나도 그 노래 좋아해.",
+    "vi_n": "Ơ tôi cũng thích bài đó."
    },
    {
     "sp": "A",
     "vi": "Thiệt hả? Nghe nhiều không?",
-    "ko": "진짜? 자주 들어?"
+    "ko": "진짜? 자주 들어?",
+    "vi_n": "Thật hả? Nghe nhiều không?"
    },
    {
     "sp": "B",
     "vi": "Mỗi tối nghe một lần nè.",
-    "ko": "매일 밤 한 번씩 들어."
+    "ko": "매일 밤 한 번씩 들어.",
+    "vi_n": "Mỗi tối nghe một lần đấy."
    },
    {
     "sp": "A",
     "vi": "Tui cũng vậy, dễ ngủ.",
-    "ko": "나도 그래, 잠이 잘 와."
+    "ko": "나도 그래, 잠이 잘 와.",
+    "vi_n": "Tôi cũng thế, dễ ngủ."
    },
    {
     "sp": "B",
     "vi": "Vậy hả? Giọng ca sĩ dễ thương.",
-    "ko": "그래? 가수 목소리 귀엽다."
+    "ko": "그래? 가수 목소리 귀엽다.",
+    "vi_n": "Thế hả? Giọng ca sĩ dễ thương."
    },
    {
     "sp": "A",
     "vi": "Ừ, muốn nghe chung.",
-    "ko": "응, 같이 듣고 싶어."
+    "ko": "응, 같이 듣고 싶어.",
+    "vi_n": "Ừ, muốn nghe chung."
    },
    {
     "sp": "B",
     "vi": "Ok, tui mở loa nha.",
-    "ko": "알겠어, 스피커 켤게."
+    "ko": "알겠어, 스피커 켤게.",
+    "vi_n": "Ok, tôi mở loa nhé."
    }
   ],
   "l1": 82,
@@ -780,42 +892,50 @@
    {
     "sp": "A",
     "vi": "Cà phê này ngon không anh?",
-    "ko": "이 커피 맛있어?"
+    "ko": "이 커피 맛있어?",
+    "vi_n": "Cà phê này ngon không anh?"
    },
    {
     "sp": "B",
     "vi": "Ngon lắm, quán gần đây.",
-    "ko": "엄청 맛있어, 여기 근처 가게야."
+    "ko": "엄청 맛있어, 여기 근처 가게야.",
+    "vi_n": "Ngon lắm, quán gần đây."
    },
    {
     "sp": "A",
     "vi": "Cho địa chỉ với.",
-    "ko": "주소 좀 알려줘."
+    "ko": "주소 좀 알려줘.",
+    "vi_n": "Cho địa chỉ với."
    },
    {
     "sp": "B",
     "vi": "Tui đang ở đó luôn nè.",
-    "ko": "지금 내가 거기 있어."
+    "ko": "지금 내가 거기 있어.",
+    "vi_n": "Tôi đang ở đó luôn đấy."
    },
    {
     "sp": "A",
     "vi": "Ủa vậy hả? Mấy giờ đóng?",
-    "ko": "어 그래? 몇 시까지 해?"
+    "ko": "어 그래? 몇 시까지 해?",
+    "vi_n": "Ơ thế hả? Mấy giờ đóng?"
    },
    {
     "sp": "B",
     "vi": "Còn một tiếng nữa.",
-    "ko": "아직 한 시간 남았어."
+    "ko": "아직 한 시간 남았어.",
+    "vi_n": "Còn một tiếng nữa."
    },
    {
     "sp": "A",
     "vi": "Tui chạy qua được không?",
-    "ko": "내가 달려가도 될까?"
+    "ko": "내가 달려가도 될까?",
+    "vi_n": "Tôi chạy qua được không?"
    },
    {
     "sp": "B",
     "vi": "Được nha, tui giữ chỗ cho anh.",
-    "ko": "괜찮아, 자리 맡아둘게."
+    "ko": "괜찮아, 자리 맡아둘게.",
+    "vi_n": "Được nhé, tôi giữ chỗ cho anh."
    }
   ],
   "l1": 88,
@@ -832,42 +952,50 @@
    {
     "sp": "A",
     "vi": "Ủa, cà phê này đẹp ghê.",
-    "ko": "어, 이 커피 진짜 예쁘네."
+    "ko": "어, 이 커피 진짜 예쁘네.",
+    "vi_n": "Ơ, cà phê này đẹp thế."
    },
    {
     "sp": "B",
     "vi": "Tui chụp hồi sáng nha.",
-    "ko": "내가 오늘 아침에 찍은 거야."
+    "ko": "내가 오늘 아침에 찍은 거야.",
+    "vi_n": "Tôi chụp hồi sáng đấy."
    },
    {
     "sp": "A",
     "vi": "Thiệt hả? Vậy là của anh?",
-    "ko": "진짜? 그럼 형 거야?"
+    "ko": "진짜? 그럼 형 거야?",
+    "vi_n": "Thật hả? Thế là của anh?"
    },
    {
     "sp": "B",
     "vi": "Ừ, tui mới pha xong.",
-    "ko": "응, 방금 타 놓은 거야."
+    "ko": "응, 방금 타 놓은 거야.",
+    "vi_n": "Ừ, tôi mới pha xong."
    },
    {
     "sp": "A",
     "vi": "Nhìn ngon quá vậy.",
-    "ko": "보기만 해도 맛있겠다."
+    "ko": "보기만 해도 맛있겠다.",
+    "vi_n": "Nhìn ngon quá thế."
    },
    {
     "sp": "B",
     "vi": "Anh uống thử hông?",
-    "ko": "형 한번 마셔볼래?"
+    "ko": "형 한번 마셔볼래?",
+    "vi_n": "Anh uống thử không?"
    },
    {
     "sp": "A",
     "vi": "Hôm nào tui qua nha.",
-    "ko": "언제 내가 갈게."
+    "ko": "언제 내가 갈게.",
+    "vi_n": "Hôm nào tôi qua nhé."
    },
    {
     "sp": "B",
     "vi": "Được, tui đợi anh đó.",
-    "ko": "좋아, 기다릴게."
+    "ko": "좋아, 기다릴게.",
+    "vi_n": "Được, tôi đợi anh đấy."
    }
   ],
   "l1": 90,
@@ -886,42 +1014,50 @@
    {
     "sp": "A",
     "vi": "Trời mưa to quá nè.",
-    "ko": "비 엄청 많이 오네."
+    "ko": "비 엄청 많이 오네.",
+    "vi_n": "Trời mưa to quá đấy."
    },
    {
     "sp": "B",
     "vi": "Anh có mang dù hông?",
-    "ko": "형 우산 가져갔어?"
+    "ko": "형 우산 가져갔어?",
+    "vi_n": "Anh có mang dù không?"
    },
    {
     "sp": "A",
     "vi": "Hông có, tui quên mất.",
-    "ko": "없어, 깜빡했어."
+    "ko": "없어, 깜빡했어.",
+    "vi_n": "Không có, tôi quên mất."
    },
    {
     "sp": "B",
     "vi": "Vậy sao anh ra ngoài?",
-    "ko": "그런데 왜 밖에 나갔어?"
+    "ko": "그런데 왜 밖에 나갔어?",
+    "vi_n": "Thế sao anh ra ngoài?"
    },
    {
     "sp": "A",
     "vi": "Tui tưởng hết mưa rồi.",
-    "ko": "비 그친 줄 알았어."
+    "ko": "비 그친 줄 알았어.",
+    "vi_n": "Tôi tưởng hết mưa rồi."
    },
    {
     "sp": "B",
     "vi": "Giờ anh ướt hết rồi nha.",
-    "ko": "지금 형 다 젖었겠네."
+    "ko": "지금 형 다 젖었겠네.",
+    "vi_n": "Giờ anh ướt hết rồi đấy."
    },
    {
     "sp": "A",
     "vi": "Ừ, lạnh ghê luôn.",
-    "ko": "응, 진짜 춥다."
+    "ko": "응, 진짜 춥다.",
+    "vi_n": "Ừ, lạnh thế luôn."
    },
    {
     "sp": "B",
     "vi": "Về nhà nhanh đi nha.",
-    "ko": "빨리 집에 가."
+    "ko": "빨리 집에 가.",
+    "vi_n": "Về nhà nhanh đi nhé."
    }
   ],
   "l1": 88,
@@ -940,42 +1076,50 @@
    {
     "sp": "A",
     "vi": "Con mèo này dễ thương quá.",
-    "ko": "이 고양이 너무 귀여워."
+    "ko": "이 고양이 너무 귀여워.",
+    "vi_n": "Con mèo này dễ thương quá."
    },
    {
     "sp": "B",
     "vi": "Tui thấy nó chạy lung tung.",
-    "ko": "내가 보니까 이리저리 뛰어다니네."
+    "ko": "내가 보니까 이리저리 뛰어다니네.",
+    "vi_n": "Tôi thấy nó chạy lung tung."
    },
    {
     "sp": "A",
     "vi": "Anh nuôi mèo hông?",
-    "ko": "형 고양이 키워?"
+    "ko": "형 고양이 키워?",
+    "vi_n": "Anh nuôi mèo không?"
    },
    {
     "sp": "B",
     "vi": "Có một con ở nhà nè.",
-    "ko": "집에 한 마리 있어."
+    "ko": "집에 한 마리 있어.",
+    "vi_n": "Có một con ở nhà đấy."
    },
    {
     "sp": "A",
     "vi": "Ủa, vậy là mèo của anh?",
-    "ko": "어, 그럼 형 고양이야?"
+    "ko": "어, 그럼 형 고양이야?",
+    "vi_n": "Ơ, thế là mèo của anh?"
    },
    {
     "sp": "B",
     "vi": "Ừ, nó hay làm vậy lắm.",
-    "ko": "응, 맨날 저러고 놀아."
+    "ko": "응, 맨날 저러고 놀아.",
+    "vi_n": "Ừ, nó hay làm thế lắm."
    },
    {
     "sp": "A",
     "vi": "Muốn gặp nó quá.",
-    "ko": "보고 싶다."
+    "ko": "보고 싶다.",
+    "vi_n": "Muốn gặp nó quá."
    },
    {
     "sp": "B",
     "vi": "Lúc nào anh qua xem nha.",
-    "ko": "언제 와서 봐."
+    "ko": "언제 와서 봐.",
+    "vi_n": "Lúc nào anh qua xem nhé."
    }
   ],
   "l1": 86,
@@ -996,42 +1140,50 @@
    {
     "sp": "A",
     "vi": "Anh biết quán cơm ngon hông?",
-    "ko": "형 맛있는 밥집 알아?"
+    "ko": "형 맛있는 밥집 알아?",
+    "vi_n": "Anh biết quán cơm ngon không?"
    },
    {
     "sp": "B",
     "vi": "Có một quán gần đây nè.",
-    "ko": "여기 근처에 하나 있어."
+    "ko": "여기 근처에 하나 있어.",
+    "vi_n": "Có một quán gần đây đấy."
    },
    {
     "sp": "A",
     "vi": "Tên gì vậy?",
-    "ko": "이름이 뭐야?"
+    "ko": "이름이 뭐야?",
+    "vi_n": "Tên gì thế?"
    },
    {
     "sp": "B",
     "vi": "Quán nhỏ, cơm rất ngon.",
-    "ko": "작은 집인데 밥이 진짜 맛있어."
+    "ko": "작은 집인데 밥이 진짜 맛있어.",
+    "vi_n": "Quán nhỏ, cơm rất ngon."
    },
    {
     "sp": "A",
     "vi": "Giá mắc hông?",
-    "ko": "비싸?"
+    "ko": "비싸?",
+    "vi_n": "Giá đắt không?"
    },
    {
     "sp": "B",
     "vi": "Hông mắc đâu, vừa phải.",
-    "ko": "안 비싸, 적당해."
+    "ko": "안 비싸, 적당해.",
+    "vi_n": "Không đắt đâu, vừa phải."
    },
    {
     "sp": "A",
     "vi": "Vậy tui ghé thử nha.",
-    "ko": "그럼 한번 가볼게."
+    "ko": "그럼 한번 가볼게.",
+    "vi_n": "Thế tôi ghé thử nhé."
    },
    {
     "sp": "B",
     "vi": "Tui làm ở đó đó.",
-    "ko": "내가 거기서 일해."
+    "ko": "내가 거기서 일해.",
+    "vi_n": "Tôi làm ở đó đấy."
    }
   ],
   "l1": 84,
@@ -1048,42 +1200,50 @@
    {
     "sp": "A",
     "vi": "Anh học tiếng Việt giỏi quá.",
-    "ko": "형 베트남어 진짜 잘해."
+    "ko": "형 베트남어 진짜 잘해.",
+    "vi_n": "Anh học tiếng Việt giỏi quá."
    },
    {
     "sp": "B",
     "vi": "Tui mới học thôi mà.",
-    "ko": "나 이제 막 배우기 시작했는데."
+    "ko": "나 이제 막 배우기 시작했는데.",
+    "vi_n": "Tôi mới học thôi mà."
    },
    {
     "sp": "A",
     "vi": "Nói hay ghê nha.",
-    "ko": "말하는 거 멋있다."
+    "ko": "말하는 거 멋있다.",
+    "vi_n": "Nói hay thế nhỉ."
    },
    {
     "sp": "B",
     "vi": "Cảm ơn anh nhiều.",
-    "ko": "고마워."
+    "ko": "고마워.",
+    "vi_n": "Cảm ơn anh nhiều."
    },
    {
     "sp": "A",
     "vi": "Anh thích tui hông?",
-    "ko": "형 나 좋아해?"
+    "ko": "형 나 좋아해?",
+    "vi_n": "Anh thích tôi không?"
    },
    {
     "sp": "B",
     "vi": "Ủa, sao tự nhiên vậy?",
-    "ko": "어, 갑자기 왜 그래?"
+    "ko": "어, 갑자기 왜 그래?",
+    "vi_n": "Ơ, sao tự nhiên thế?"
    },
    {
     "sp": "A",
     "vi": "Tui gửi nhầm tin nha.",
-    "ko": "메시지 잘못 보냈어."
+    "ko": "메시지 잘못 보냈어.",
+    "vi_n": "Tôi gửi nhầm tin đấy."
    },
    {
     "sp": "B",
     "vi": "Thôi, tui hiểu rồi.",
-    "ko": "괜찮아, 알겠어."
+    "ko": "괜찮아, 알겠어.",
+    "vi_n": "Thôi, tôi hiểu rồi."
    }
   ],
   "l1": 95,
@@ -1102,42 +1262,50 @@
    {
     "sp": "A",
     "vi": "Hôm nay rảnh hông? Đi cà phê đi.",
-    "ko": "오늘 한가해? 커피 마시러 가자."
+    "ko": "오늘 한가해? 커피 마시러 가자.",
+    "vi_n": "Hôm nay rảnh không? Đi cà phê đi."
    },
    {
     "sp": "B",
     "vi": "Rảnh nè anh. Quán cũ được hông?",
-    "ko": "한가해, 오빠. 예전 그 카페 괜찮아?"
+    "ko": "한가해, 오빠. 예전 그 카페 괜찮아?",
+    "vi_n": "Rảnh đây anh. Quán cũ được không?"
    },
    {
     "sp": "A",
     "vi": "Ủa quán đó đóng rồi hả?",
-    "ko": "어, 거기 문 닫았어?"
+    "ko": "어, 거기 문 닫았어?",
+    "vi_n": "Ơ quán đó đóng rồi à?"
    },
    {
     "sp": "B",
     "vi": "Thiệt đó. Đi quán mới đi anh.",
-    "ko": "진짜야. 새 카페로 가자, 오빠."
+    "ko": "진짜야. 새 카페로 가자, 오빠.",
+    "vi_n": "Thật đó. Đi quán mới đi anh."
    },
    {
     "sp": "A",
     "vi": "Ok nha. Em chọn giúp anh.",
-    "ko": "좋아. 네가 골라줘."
+    "ko": "좋아. 네가 골라줘.",
+    "vi_n": "Ok nhé. Em chọn giúp anh."
    },
    {
     "sp": "B",
     "vi": "Anh dễ thương ghê, để em chọn.",
-    "ko": "오빠 진짜 귀엽다, 내가 고를게."
+    "ko": "오빠 진짜 귀엽다, 내가 고를게.",
+    "vi_n": "Anh dễ thương quá, để em chọn."
    },
    {
     "sp": "A",
     "vi": "Em khen vậy anh vui lắm nè.",
-    "ko": "네가 그렇게 칭찬하니까 기분 좋다."
+    "ko": "네가 그렇게 칭찬하니까 기분 좋다.",
+    "vi_n": "Em khen vậy anh vui lắm."
    },
    {
     "sp": "B",
     "vi": "Đi thôi, đừng nói nhiều nha.",
-    "ko": "어서 가자, 말 많이 하지 마."
+    "ko": "어서 가자, 말 많이 하지 마.",
+    "vi_n": "Đi thôi, đừng nói nhiều nhé."
    }
   ],
   "l1": 80,
@@ -1157,42 +1325,50 @@
    {
     "sp": "A",
     "vi": "Em ăn gì vậy? Gửi hình đi.",
-    "ko": "뭐 먹어? 사진 보내줘."
+    "ko": "뭐 먹어? 사진 보내줘.",
+    "vi_n": "Em ăn gì thế? Gửi hình đi."
    },
    {
     "sp": "B",
     "vi": "Ăn bún bò nè. Nhìn xem.",
-    "ko": "분보 먹어. 한번 봐봐."
+    "ko": "분보 먹어. 한번 봐봐.",
+    "vi_n": "Ăn bún bò đây. Nhìn xem."
    },
    {
     "sp": "A",
     "vi": "Ủa cay ghê vậy hả?",
-    "ko": "어, 엄청 매워?"
+    "ko": "어, 엄청 매워?",
+    "vi_n": "Ơ cay quá thế à?"
    },
    {
     "sp": "B",
     "vi": "Cay vừa thôi anh. Thử đi.",
-    "ko": "적당히 매워, 오빠. 먹어봐."
+    "ko": "적당히 매워, 오빠. 먹어봐.",
+    "vi_n": "Cay vừa thôi anh. Thử đi."
    },
    {
     "sp": "A",
     "vi": "Anh sợ cay lắm đó.",
-    "ko": "나 매운 거 진짜 못 먹어."
+    "ko": "나 매운 거 진짜 못 먹어.",
+    "vi_n": "Anh sợ cay lắm đấy."
    },
    {
     "sp": "B",
     "vi": "Không sao, ăn từ từ nha.",
-    "ko": "괜찮아, 천천히 먹어봐."
+    "ko": "괜찮아, 천천히 먹어봐.",
+    "vi_n": "Không sao, ăn từ từ nhé."
    },
    {
     "sp": "A",
     "vi": "Em dám ăn nhiều thiệt.",
-    "ko": "너 진짜 많이 먹는다."
+    "ko": "너 진짜 많이 먹는다.",
+    "vi_n": "Em dám ăn nhiều thật."
    },
    {
     "sp": "B",
     "vi": "Lần sau anh thử với em đi.",
-    "ko": "다음에 나랑 같이 먹어봐."
+    "ko": "다음에 나랑 같이 먹어봐.",
+    "vi_n": "Lần sau anh thử với em đi."
    }
   ],
   "l1": 87,
@@ -1212,42 +1388,50 @@
    {
     "sp": "A",
     "vi": "Chủ nhật đi chợ hông em?",
-    "ko": "일요일에 시장 갈래?"
+    "ko": "일요일에 시장 갈래?",
+    "vi_n": "Chủ nhật đi chợ không em?"
    },
    {
     "sp": "B",
     "vi": "Đi nha. Mua đồ ăn.",
-    "ko": "가자. 먹을 거 사게."
+    "ko": "가자. 먹을 거 사게.",
+    "vi_n": "Đi nhé. Mua đồ ăn."
    },
    {
     "sp": "A",
     "vi": "Ủa trời mưa rồi kìa.",
-    "ko": "어, 비 오네."
+    "ko": "어, 비 오네.",
+    "vi_n": "Ơ trời mưa rồi kìa."
    },
    {
     "sp": "B",
     "vi": "Thiệt hả? Vậy ở nhà đi.",
-    "ko": "진짜? 그럼 집에 있자."
+    "ko": "진짜? 그럼 집에 있자.",
+    "vi_n": "Thật à? Vậy ở nhà đi."
    },
    {
     "sp": "A",
     "vi": "Ở nhà cũng vui nè.",
-    "ko": "집에 있어도 재밌지."
+    "ko": "집에 있어도 재밌지.",
+    "vi_n": "Ở nhà cũng vui đấy."
    },
    {
     "sp": "B",
     "vi": "Anh nấu ăn cho em hông?",
-    "ko": "나한테 요리해 줄 거야?"
+    "ko": "나한테 요리해 줄 거야?",
+    "vi_n": "Anh nấu ăn cho em không?"
    },
    {
     "sp": "A",
     "vi": "Anh nấu được món Hàn đó.",
-    "ko": "나 한식 만들 수 있어."
+    "ko": "나 한식 만들 수 있어.",
+    "vi_n": "Anh nấu được món Hàn đấy."
    },
    {
     "sp": "B",
     "vi": "Vậy hẹn lần sau nha anh.",
-    "ko": "그럼 다음에 보자, 오빠."
+    "ko": "그럼 다음에 보자, 오빠.",
+    "vi_n": "Vậy hẹn lần sau nhé anh."
    }
   ],
   "l1": 89,
@@ -1266,42 +1450,50 @@
    {
     "sp": "A",
     "vi": "Em xem phim gì hay không?",
-    "ko": "재밌는 드라마 봐?"
+    "ko": "재밌는 드라마 봐?",
+    "vi_n": "Em xem phim gì hay không?"
    },
    {
     "sp": "B",
     "vi": "Xem phim Hàn nè. Hay lắm.",
-    "ko": "한국 드라마 봐. 진짜 재밌어."
+    "ko": "한국 드라마 봐. 진짜 재밌어.",
+    "vi_n": "Xem phim Hàn đây. Hay lắm."
    },
    {
     "sp": "A",
     "vi": "Phim gì vậy? Kể anh nghe.",
-    "ko": "무슨 드라마야? 얘기해 줘."
+    "ko": "무슨 드라마야? 얘기해 줘.",
+    "vi_n": "Phim gì thế? Kể anh nghe."
    },
    {
     "sp": "B",
     "vi": "Phim tình cảm đó anh.",
-    "ko": "연애 드라마야, 오빠."
+    "ko": "연애 드라마야, 오빠.",
+    "vi_n": "Phim tình cảm đó anh."
    },
    {
     "sp": "A",
     "vi": "Ủa em thích phim vậy hả?",
-    "ko": "어, 너 그런 드라마 좋아해?"
+    "ko": "어, 너 그런 드라마 좋아해?",
+    "vi_n": "Ơ em thích phim vậy à?"
    },
    {
     "sp": "B",
     "vi": "Thích nha. Anh xem với em đi.",
-    "ko": "좋아해. 나랑 같이 봐."
+    "ko": "좋아해. 나랑 같이 봐.",
+    "vi_n": "Thích nhé. Anh xem với em đi."
    },
    {
     "sp": "A",
     "vi": "Ok, xem chung cũng được.",
-    "ko": "좋아, 같이 보는 것도 괜찮아."
+    "ko": "좋아, 같이 보는 것도 괜찮아.",
+    "vi_n": "Ok, xem chung cũng được."
    },
    {
     "sp": "B",
     "vi": "Vậy tối nay xem nha anh.",
-    "ko": "그럼 오늘 밤에 보자, 오빠."
+    "ko": "그럼 오늘 밤에 보자, 오빠.",
+    "vi_n": "Vậy tối nay xem nhé anh."
    }
   ],
   "l1": 81,
@@ -1321,42 +1513,50 @@
    {
     "sp": "A",
     "vi": "Em mua gì vậy? Đắt hông?",
-    "ko": "뭐 사? 비싸?"
+    "ko": "뭐 사? 비싸?",
+    "vi_n": "Em mua gì thế? Đắt không?"
    },
    {
     "sp": "B",
     "vi": "Mua áo nè. Mắc ghê.",
-    "ko": "옷 사. 엄청 비싸."
+    "ko": "옷 사. 엄청 비싸.",
+    "vi_n": "Mua áo đây. Đắt quá."
    },
    {
     "sp": "A",
     "vi": "Ủa bao nhiêu vậy em?",
-    "ko": "어, 얼마인데?"
+    "ko": "어, 얼마인데?",
+    "vi_n": "Ơ bao nhiêu thế em?"
    },
    {
     "sp": "B",
     "vi": "Năm trăm ngàn đó anh.",
-    "ko": "오십만 동이야, 오빠."
+    "ko": "오십만 동이야, 오빠.",
+    "vi_n": "Năm trăm nghìn đó anh."
    },
    {
     "sp": "A",
     "vi": "Mắc thiệt. Đừng mua đi.",
-    "ko": "진짜 비싸다. 사지 마."
+    "ko": "진짜 비싸다. 사지 마.",
+    "vi_n": "Đắt thật. Đừng mua đi."
    },
    {
     "sp": "B",
     "vi": "Anh nói đúng. Không mua nữa.",
-    "ko": "오빠 말이 맞아. 안 살래."
+    "ko": "오빠 말이 맞아. 안 살래.",
+    "vi_n": "Anh nói đúng. Không mua nữa."
    },
    {
     "sp": "A",
     "vi": "Vậy đi ăn kem đi.",
-    "ko": "그럼 아이스크림 먹으러 가자."
+    "ko": "그럼 아이스크림 먹으러 가자.",
+    "vi_n": "Vậy đi ăn kem đi."
    },
    {
     "sp": "B",
     "vi": "Ok nha, anh mời em đi.",
-    "ko": "좋아, 내가 살게."
+    "ko": "좋아, 내가 살게.",
+    "vi_n": "Ok nhé, anh mời em đi."
    }
   ],
   "l1": 81,
@@ -1377,42 +1577,50 @@
    {
     "sp": "A",
     "vi": "Ủa, trưa nay ăn gì nè?",
-    "ko": "어, 오늘 점심 뭐 먹지?"
+    "ko": "어, 오늘 점심 뭐 먹지?",
+    "vi_n": "Ơ, trưa nay ăn gì đây?"
    },
    {
     "sp": "B",
     "vi": "Chưa biết nữa. Anh thích gì vậy?",
-    "ko": "아직 모르겠어. 오빠는 뭐 좋아해?"
+    "ko": "아직 모르겠어. 오빠는 뭐 좋아해?",
+    "vi_n": "Chưa biết nữa. Anh thích gì thế?"
    },
    {
     "sp": "A",
     "vi": "Ăn phở cay đi. Ngon lắm nha.",
-    "ko": "매운 쌀국수 먹자. 진짜 맛있어."
+    "ko": "매운 쌀국수 먹자. 진짜 맛있어.",
+    "vi_n": "Ăn phở cay đi. Ngon lắm nhé."
    },
    {
     "sp": "B",
     "vi": "Cay hả? Sợ cay ghê.",
-    "ko": "맵다고? 매운 거 엄청 무서워."
+    "ko": "맵다고? 매운 거 엄청 무서워.",
+    "vi_n": "Cay à? Sợ cay quá."
    },
    {
     "sp": "A",
     "vi": "Không cay đâu. Anh ăn được mà.",
-    "ko": "안 매워. 나 먹을 수 있잖아."
+    "ko": "안 매워. 나 먹을 수 있잖아.",
+    "vi_n": "Không cay đâu. Anh ăn được mà."
    },
    {
     "sp": "B",
     "vi": "Thiệt hông? Thử xem.",
-    "ko": "진짜야? 한번 먹어볼게."
+    "ko": "진짜야? 한번 먹어볼게.",
+    "vi_n": "Thật không? Thử xem."
    },
    {
     "sp": "A",
     "vi": "Ừ, ớt nhiều lắm nè.",
-    "ko": "응, 고추 진짜 많이 들었어."
+    "ko": "응, 고추 진짜 많이 들었어.",
+    "vi_n": "Ừ, ớt nhiều lắm đấy."
    },
    {
     "sp": "B",
     "vi": "Trời ơi, cay quá! Uống nước hoài luôn.",
-    "ko": "세상에, 너무 매워! 물 계속 마셔."
+    "ko": "세상에, 너무 매워! 물 계속 마셔.",
+    "vi_n": "Trời ơi, cay quá! Uống nước hoài luôn."
    }
   ],
   "l1": 84,
@@ -1434,42 +1642,50 @@
    {
     "sp": "A",
     "vi": "Cuối tuần này gặp hông?",
-    "ko": "이번 주말에 만날래?"
+    "ko": "이번 주말에 만날래?",
+    "vi_n": "Cuối tuần này gặp không?"
    },
    {
     "sp": "B",
     "vi": "Được chứ. Gặp ở đâu nha?",
-    "ko": "좋지. 어디서 만날까?"
+    "ko": "좋지. 어디서 만날까?",
+    "vi_n": "Được chứ. Gặp ở đâu nhé?"
    },
    {
     "sp": "A",
     "vi": "Quán cà phê gần nhà anh. Mấy giờ vậy?",
-    "ko": "내 집 근처 카페. 몇 시에?"
+    "ko": "내 집 근처 카페. 몇 시에?",
+    "vi_n": "Quán cà phê gần nhà anh. Mấy giờ thế?"
    },
    {
     "sp": "B",
     "vi": "Ba giờ chiều được hông?",
-    "ko": "오후 세 시 괜찮아?"
+    "ko": "오후 세 시 괜찮아?",
+    "vi_n": "Ba giờ chiều được không?"
    },
    {
     "sp": "A",
     "vi": "Ổn. Anh chờ em ở đó.",
-    "ko": "좋아. 거기서 기다릴게."
+    "ko": "좋아. 거기서 기다릴게.",
+    "vi_n": "Ổn. Anh chờ em ở đó."
    },
    {
     "sp": "B",
     "vi": "Ủa, quán đóng cửa rồi.",
-    "ko": "어, 카페 문 닫았어."
+    "ko": "어, 카페 문 닫았어.",
+    "vi_n": "Ơ, quán đóng cửa rồi."
    },
    {
     "sp": "A",
     "vi": "Thiệt hả? Vậy ra trước nhà anh đi.",
-    "ko": "진짜? 그럼 내 집 앞으로 나와."
+    "ko": "진짜? 그럼 내 집 앞으로 나와.",
+    "vi_n": "Thật à? Vậy ra trước nhà anh đi."
    },
    {
     "sp": "B",
     "vi": "Được. Đang đi nè.",
-    "ko": "알았어. 지금 가는 중이야."
+    "ko": "알았어. 지금 가는 중이야.",
+    "vi_n": "Được. Đang đi đây."
    }
   ],
   "l1": 83,
@@ -1486,42 +1702,50 @@
    {
     "sp": "A",
     "vi": "Xem phim gì hay hông?",
-    "ko": "재밌는 영화 없어?"
+    "ko": "재밌는 영화 없어?",
+    "vi_n": "Xem phim gì hay không?"
    },
    {
     "sp": "B",
     "vi": "Có phim ma mới. Anh thích hông?",
-    "ko": "새 귀신 영화 있어. 좋아해?"
+    "ko": "새 귀신 영화 있어. 좋아해?",
+    "vi_n": "Có phim ma mới. Anh thích không?"
    },
    {
     "sp": "A",
     "vi": "Được. Gửi tên đi nha.",
-    "ko": "좋아. 제목 보내줘."
+    "ko": "좋아. 제목 보내줘.",
+    "vi_n": "Được. Gửi tên đi nhé."
    },
    {
     "sp": "B",
     "vi": "Tên là \"Nhà Ma\". Xem đi.",
-    "ko": "제목은 \"유령의 집\"이야. 봐봐."
+    "ko": "제목은 \"유령의 집\"이야. 봐봐.",
+    "vi_n": "Tên là \"Nhà Ma\". Xem đi."
    },
    {
     "sp": "A",
     "vi": "Anh xem rồi. Sợ quá.",
-    "ko": "나 봤어. 너무 무서워."
+    "ko": "나 봤어. 너무 무서워.",
+    "vi_n": "Anh xem rồi. Sợ quá."
    },
    {
     "sp": "B",
     "vi": "Ủa, anh sợ thiệt hả?",
-    "ko": "어, 진짜 무서웠어?"
+    "ko": "어, 진짜 무서웠어?",
+    "vi_n": "Ơ, anh sợ thật à?"
    },
    {
     "sp": "A",
     "vi": "Ừ. Tắt giữa chừng luôn.",
-    "ko": "응. 중간에 꺼버렸어."
+    "ko": "응. 중간에 꺼버렸어.",
+    "vi_n": "Ừ. Tắt giữa chừng luôn."
    },
    {
     "sp": "B",
     "vi": "Ghê vậy. Sợ mà mắc cười.",
-    "ko": "대박이네. 무서운데 웃겨."
+    "ko": "대박이네. 무서운데 웃겨.",
+    "vi_n": "Ghê vậy. Sợ mà buồn cười."
    }
   ],
   "l1": 84,
@@ -1540,42 +1764,50 @@
    {
     "sp": "A",
     "vi": "Hôm nay học từ mới nè.",
-    "ko": "오늘 새 단어 배웠어."
+    "ko": "오늘 새 단어 배웠어.",
+    "vi_n": "Hôm nay học từ mới đây."
    },
    {
     "sp": "B",
     "vi": "Từ gì vậy? Nói thử đi.",
-    "ko": "무슨 단어? 한번 말해봐."
+    "ko": "무슨 단어? 한번 말해봐.",
+    "vi_n": "Từ gì thế? Nói thử đi."
    },
    {
     "sp": "A",
     "vi": "\"Tôi yêu em\" là thích em lắm.",
-    "ko": "\"나는 너를 사랑해\"는 엄청 좋아한다는 뜻이야."
+    "ko": "\"나는 너를 사랑해\"는 엄청 좋아한다는 뜻이야.",
+    "vi_n": "\"Tôi yêu em\" là thích em lắm."
    },
    {
     "sp": "B",
     "vi": "Ủa, không phải đâu. Yêu là yêu thiệt.",
-    "ko": "어, 아니야. 'Yêu'는 진짜 사랑이야."
+    "ko": "어, 아니야. 'Yêu'는 진짜 사랑이야.",
+    "vi_n": "Ơ, không phải đâu. Yêu là yêu thật."
    },
    {
     "sp": "A",
     "vi": "Thiệt hả? Anh nói sai rồi.",
-    "ko": "진짜? 내가 잘못 말했네."
+    "ko": "진짜? 내가 잘못 말했네.",
+    "vi_n": "Thật à? Anh nói sai rồi."
    },
    {
     "sp": "B",
     "vi": "Ừ, sửa lại đi nha.",
-    "ko": "응, 다시 고쳐봐."
+    "ko": "응, 다시 고쳐봐.",
+    "vi_n": "Ừ, sửa lại đi nhé."
    },
    {
     "sp": "A",
     "vi": "Vậy \"tôi thích em\" đúng hông?",
-    "ko": "그럼 \"나는 너를 좋아해\"가 맞아?"
+    "ko": "그럼 \"나는 너를 좋아해\"가 맞아?",
+    "vi_n": "Vậy \"tôi thích em\" đúng không?"
    },
    {
     "sp": "B",
     "vi": "Đúng rồi. Nói vậy được nè.",
-    "ko": "맞아. 그렇게 말하면 돼."
+    "ko": "맞아. 그렇게 말하면 돼.",
+    "vi_n": "Đúng rồi. Nói vậy được đấy."
    }
   ],
   "l1": 98,
@@ -1592,42 +1824,50 @@
    {
     "sp": "A",
     "vi": "Sinh nhật em sắp tới. Thích gì nè?",
-    "ko": "네 생일 곧이야. 뭐 갖고 싶어?"
+    "ko": "네 생일 곧이야. 뭐 갖고 싶어?",
+    "vi_n": "Sinh nhật em sắp tới. Thích gì đây?"
    },
    {
     "sp": "B",
     "vi": "Không cần đâu. Cảm ơn anh.",
-    "ko": "필요 없어. 고마워."
+    "ko": "필요 없어. 고마워.",
+    "vi_n": "Không cần đâu. Cảm ơn anh."
    },
    {
     "sp": "A",
     "vi": "Nói đi. Anh mua cho.",
-    "ko": "말해봐. 내가 사줄게."
+    "ko": "말해봐. 내가 사줄게.",
+    "vi_n": "Nói đi. Anh mua cho."
    },
    {
     "sp": "B",
     "vi": "Một cái túi nhỏ thôi.",
-    "ko": "작은 가방 하나면 돼."
+    "ko": "작은 가방 하나면 돼.",
+    "vi_n": "Một cái túi nhỏ thôi."
    },
    {
     "sp": "A",
     "vi": "Túi nào? Gửi hình đi.",
-    "ko": "어떤 가방? 사진 보내줘."
+    "ko": "어떤 가방? 사진 보내줘.",
+    "vi_n": "Túi nào? Gửi hình đi."
    },
    {
     "sp": "B",
     "vi": "Cái này nè. Hơi mắc.",
-    "ko": "이거야. 좀 비싸."
+    "ko": "이거야. 좀 비싸.",
+    "vi_n": "Cái này đây. Hơi đắt."
    },
    {
     "sp": "A",
     "vi": "Anh mua rồi. Giao tới nhà em.",
-    "ko": "내가 이미 샀어. 네 집으로 보낼게."
+    "ko": "내가 이미 샀어. 네 집으로 보낼게.",
+    "vi_n": "Anh mua rồi. Giao tới nhà em."
    },
    {
     "sp": "B",
     "vi": "Ủa thiệt hả? Cảm ơn anh ghê.",
-    "ko": "어 진짜야? 정말 고마워."
+    "ko": "어 진짜야? 정말 고마워.",
+    "vi_n": "Ơ thật à? Cảm ơn anh quá."
    }
   ],
   "l1": 88,

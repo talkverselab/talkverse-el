@@ -1,0 +1,122 @@
+Grok
+1. 배고픈 밤 음식 얘기
+
+A: Ê bạn thích món gì thế? | 야 너 뭘 좋아해?
+B: Món nào cũng ngon, mà thích phở nhất. | 다 맛있어, 근데 퍼가 제일 좋아.
+A: Ừ, phở ngon thật đấy. | 응, 퍼 진짜 맛있어.
+B: Bạn ở đâu thế? | 너 어디 살아?
+A: Anh ở Seoul. Bạn hay đi quán nào? | 나 서울에 살아. 너 어느 가게 자주 가?
+B: Anh thích đồ Hàn hơn hả? | 오빠가 한국 음식 더 좋아해?
+A: Không, đồ Việt ngon hơn nhiều. | 아니, 베트남 음식이 훨씬 맛있어.
+B: Ôi, anh nói thế làm em vui lắm. | 오, 오빠가 그렇게 말하니 나 너무 기뻐.
+
+2. 강아지 얘기하다 웃음
+
+A: Bạn có anh chị em gì không? | 너 형제자매 있어?
+B: Có dì với bé thôi. | 이모랑 아기만 있어.
+A: Bé là em gái hả? | 아기가 여동생이야?
+B: Không, bé là cún nhà em. | 아니, 우리 집 강아지야.
+A: Ơ, thế hả? Bé dễ thương thế. | 어, 그래? 강아지 귀엽겠네.
+B: Bé thích anh lắm, thấy ảnh anh là chạy tới. | 강아지가 오빠 엄청 좋아해, 오빠 사진 보면 달려와.
+A: Xong luôn, anh muốn gặp bé quá. | 끝났네, 나 강아지 보고 싶어.
+B: Anh thích chó hả? Để em gửi hình nhé. | 오빠가 강아지 좋아해? 사진 보낼게.
+
+3. 공부 포기하려다 만남
+
+A: Bạn đang làm gì thế? | 너 지금 뭐 해?
+B: Đang xem phim, tính bỏ học tiếng Việt luôn đấy. | 드라마 보다가 베트남어 공부 포기하려던 참이었어.
+A: Ơ, sao bỏ thế? | 어, 왜 포기해?
+B: Mọi người nói khó quá, em nản. | 다들 어렵다고 해서 나 기운 빠져.
+A: Không được, vào học tiếp đi. | 안 돼, 들어와서 계속 해.
+B: Anh ở Hàn, dạy em được không? | 오빠 한국에 사니까, 나 가르쳐 줄 수 있어?
+A: Được chứ, xong việc anh dạy. | 되지, 일 끝나면 가르쳐 줄게.
+B: Ê, thế em có hứng lại rồi. | 야, 그럼 나 다시 의욕 생겼어.
+
+4. 같은 고민 발견
+
+A: Hôm nay anh mệt quá. | 오늘 나 너무 피곤해.
+B: Bạn cũng thế hả? Em cũng mệt. | 너도 그래? 나도 피곤해.
+A: Công việc nhiều, muốn buông hết. | 일 많아서 다 놓고 싶어.
+B: Ba mẹ em cũng nói thế, lo quá. | 우리 부모님도 그렇게 말해, 걱정돼.
+A: Ừ, sống bình thường cũng khó. | 응, 평범하게 사는 것도 어려워.
+B: Mấy bạn ở đây ai cũng hiểu em. | 여기 있는 다들 나를 이해해.
+A: Anh hiểu, đừng bỏ cuộc nhé. | 나 이해해, 포기하지 마.
+B: Ôi, cảm ơn anh nhiều. | 오, 오빠 고마워.
+
+5. 심쿵 인사
+
+A: Chào bạn, bạn tên gì thế? | 안녕, 너 이름이 뭐야?
+B: Em tên Lan. Anh tên gì? | 나 란이야. 오빠 이름은?
+A: Anh tên Min. Bạn ở đâu? | 나 민이야. 너 어디 살아?
+B: Em ở Sài Gòn. Anh vào Việt khi nào? | 나 사이공에 살아. 오빠 베트남 언제 와?
+A: Chưa biết, mà muốn gặp bạn. | 아직 몰라, 근데 너 만나고 싶어.
+B: Thật hả? Em cũng muốn gặp anh. | 진짜? 나도 오빠 만나고 싶어.
+A: Thế để anh sắp xếp. | 그럼 내가 일정 잡을게.
+B: Ê, anh dễ thương quá nhỉ. | 야, 오빠 너무 귀여워.
+
+6. 오늘 저녁 뭐 먹어요?
+
+A: Hôm nay anh làm gì thế? | 오늘 뭐 하고 있어요?
+B: Em ăn phở thôi đấy. Anh thì sao? | 저는 쌀국수 먹어요. 오빠는요?
+A: Ơ, anh cũng ăn phở luôn! | 어, 저도 쌀국수 먹어요!
+B: Thật hả? Ngon lắm đấy. | 정말요? 맛있겠다.
+A: Ừ, em ăn cay được không? | 응, 매운 거 잘 먹어요?
+B: Em ăn vừa thôi. Anh thì sao? | 저는 적당히만 먹어요. 오빠는요?
+A: Anh ăn cay nhiều lắm. | 저는 맵게 많이 먹어요.
+B: Thế lần sau em nấu cho anh nhé! | 그럼 다음에 제가 해 줄게요!
+
+7. 베트남어 공부 중이에요
+
+A: Anh đang học tiếng Việt này. | 베트남어 공부하고 있어요.
+B: Ơ, anh học được bao lâu rồi? | 어, 얼마나 공부했어요?
+A: Anh học được ba tháng thôi. | 세 달 정도 됐어요.
+B: Giỏi lắm thế! Nói được rồi này. | 잘한다! 벌써 말하네요.
+A: Em dạy anh thêm được không? | 더 가르쳐 줄 수 있어요?
+B: Được chứ, anh muốn học gì? | 물론이죠, 뭐 배우고 싶어요?
+A: Anh muốn nói chuyện tự nhiên thôi. | 자연스럽게 대화하고 싶어요.
+B: Thế mình chat tiếp nhé, dễ lắm! | 그럼 계속 채팅해요, 쉬워요!
+
+8. 오늘 날씨 어때요?
+
+A: Bên em hôm nay nóng không? | 거기 오늘 더워요?
+B: Nóng lắm luôn, em bật điều hòa rồi. | 엄청 더워요, 에어컨 켰어요.
+A: Ở Hàn Quốc lạnh lắm này. | 한국은 엄청 추워요.
+B: Ơ, anh mặc áo dày hả? | 어, 두꺼운 옷 입었어요?
+A: Ừ, anh thèm nắng Việt Nam lắm. | 응, 베트남 햇살이 그리워요.
+B: Thế anh sang đây chơi đi! | 그럼 여기 놀러 와요!
+A: Em mời thật hả? | 진짜 초대해 주는 거예요?
+B: Thật nhé, anh tới em dẫn đi ăn! | 진짜요, 오면 맛있는 거 사 줄게요!
+
+9. 요즘 뭐 봐요?
+
+A: Em xem gì trên điện thoại thế? | 폰으로 뭐 보고 있어요?
+B: Em xem phim Hàn thôi đấy. | 한국 드라마 보고 있어요.
+A: Ơ, anh cũng đang xem phim đó! | 어, 저도 그 드라마 보고 있어요!
+B: Thật hả? Hay lắm đấy. | 정말요? 재밌죠.
+A: Ừ, em thích nhân vật nào? | 응, 누구 캐릭터 좋아해요?
+B: Em thích nam chính lắm. | 남자 주인공 엄청 좋아해요.
+A: Anh cũng thích luôn, dễ thương lắm. | 저도 좋아해요, 귀여워요.
+B: Thế mình cùng xem tiếp nhé! | 그럼 같이 계속 봐요!
+
+10. 몇 살이에요?
+
+A: Anh bao nhiêu tuổi thế? | 몇 살이에요?
+B: Em hai mươi lăm rồi này. Anh thì sao? | 저 스물다섯이에요. 오빠는요?
+A: Anh hai mươi bảy thôi. | 저 스물일곱이에요.
+B: Ơ, gần bằng nhau luôn hả? | 어, 거의 비슷하네요?
+A: Ừ, em còn trẻ lắm nhé. | 응, 아직 젊네요.
+B: Anh nói thế em ngại quá. | 그렇게 말하니까 부끄러워요.
+A: Anh nói thật mà, dễ thương lắm. | 진짜예요, 귀여워요.
+B: Thôi đừng nói nữa, chat tiếp đi! | 그만 말하고 계속 채팅해요!
+
+Vietnamese Dialect Differences
+Vietnamese Honorifics
+Refine Hanoi tone consistency
+
+
+
+
+빠른
+메시지에 첨부
+메시지에 파일을 추가하려면 여기에 놓으세요
+Grok 응답 완료
