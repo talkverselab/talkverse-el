@@ -1,0 +1,216 @@
+{
+ "id": "r1_rand_s10",
+ "region": "R1",
+ "variant": "south",
+ "place": "chat",
+ "purpose": [
+  "chat"
+ ],
+ "domain": [
+  "chat"
+ ],
+ "title": "몇 살이에요?",
+ "emoji": "💬",
+ "scene": "랜덤 챗방. 나이가 비슷해서 베트남 사람이 갑자기 부끄러워한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "랜덤 챗방에서 처음 만난 사람"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Anh bao nhiêu tuổi vậy?",
+   "rd": "안 바오 니에우 뚜오이 버이?",
+   "ko": "몇 살이에요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bao nhiêu",
+     "bao nhiêu",
+     "바오 니에우"
+    ],
+    [
+     "tuổi",
+     "tuổi",
+     "뚜오이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Em hai mươi lăm rồi nè. Anh thì sao?",
+   "rd": "엠 하이 므어이 람 로이 네. 안 티 싸오?",
+   "ko": "저 스물다섯이에요. 오빠는요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mươi lăm",
+     "mươi lăm",
+     "므어이 람"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Anh hai mươi bảy thôi.",
+   "rd": "안 하이 므어이 바이 토이.",
+   "ko": "저 스물일곱이에요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mươi",
+     "mươi",
+     "므어이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Ủa, gần bằng nhau luôn hả?",
+   "rd": "우어, 건 방 냐우 루온 하?",
+   "ko": "어, 거의 비슷하네요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "gần",
+     "gần",
+     "건"
+    ],
+    [
+     "bằng",
+     "bằng",
+     "방"
+    ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😲"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ừ, em còn trẻ ghê nha.",
+   "rd": "으, 엠 꼰 째 게 냐.",
+   "ko": "응, 아직 젊네요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "trẻ",
+     "trẻ",
+     "째"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Anh nói vậy em ngại quá.",
+   "rd": "안 노이 버이 엠 응아이 꽈.",
+   "ko": "그렇게 말하니까 부끄러워요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "ngại",
+     "ngại",
+     "응아이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Anh nói thiệt mà, dễ thương lắm.",
+   "rd": "안 노이 티엣 마, 예 트엉 람.",
+   "ko": "진짜예요, 귀여워요.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "thiệt",
+     "thiệt",
+     "티엣"
+    ],
+    [
+     "dễ thương",
+     "dễ thương",
+     "예 트엉"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Thôi đừng nói nữa, chat tiếp đi!",
+   "rd": "토이 등 노이 느어, 챗 띠엡 디!",
+   "ko": "그만 말하고 계속 채팅해요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "tiếp",
+     "tiếp",
+     "띠엡"
+    ]
+   ],
+   "emotion": "cheerful"
+  }
+ ],
+ "f_written": false,
+ "cliff": "L1"
+}

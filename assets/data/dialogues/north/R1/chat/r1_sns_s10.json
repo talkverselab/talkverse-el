@@ -1,0 +1,213 @@
+{
+ "id": "r1_sns_s10",
+ "region": "R1",
+ "variant": "north",
+ "place": "chat",
+ "purpose": [
+  "chat"
+ ],
+ "domain": [
+  "chat"
+ ],
+ "title": "언어 공부 디엠",
+ "emoji": "💬",
+ "scene": "SNS. 내가 실수로 보낸 말이 고백처럼 들렸다",
+ "speakers": {
+  "A": "{name}",
+  "B": "SNS 에서 댓글·디엠을 주고받는 사람"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [],
+ "b_gender": "male",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Anh học tiếng Việt giỏi quá.",
+   "rd": "안 혹 띠엥 비엣 조이 꽈.",
+   "ko": "형 베트남어 진짜 잘해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "học",
+     "học",
+     "혹"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "Việt",
+     "việt",
+     "비엣"
+    ],
+    [
+     "giỏi",
+     "giỏi",
+     "조이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Tớ mới học thôi mà.",
+   "rd": "떠 머이 혹 토이 마.",
+   "ko": "나 이제 막 배우기 시작했는데.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "học",
+     "học",
+     "혹"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Nói hay thế nhỉ.",
+   "rd": "노이 하이 테 니.",
+   "ko": "말하는 거 멋있다.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Nói",
+     "nói",
+     "노이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Cảm ơn anh nhiều.",
+   "rd": "깜 언 안 니에우.",
+   "ko": "고마워.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cảm ơn",
+     "cảm ơn",
+     "깜 언"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Anh thích tớ không?",
+   "rd": "안 틱 떠 콩?",
+   "ko": "형 나 좋아해?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thích",
+     "thích",
+     "틱"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ơ, sao tự nhiên lại thế?",
+   "rd": "어, 싸오 뜨 니엔 라이 테?",
+   "ko": "어, 갑자기 왜 그래?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tự nhiên",
+     "tự nhiên",
+     "뜨 니엔"
+    ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😮"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Tớ gửi nhầm tin nhắn đấy.",
+   "rd": "떠 그이 념 띤 냑 더이.",
+   "ko": "메시지 잘못 보냈어.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "gửi",
+     "gửi",
+     "그이"
+    ],
+    [
+     "nhầm",
+     "nhầm",
+     "념"
+    ],
+    [
+     "nhắn",
+     "nhắn",
+     "냑"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ơ, thế gửi cho ai thế?",
+   "rd": "어, 테 그이 쪼 아이 테?",
+   "ko": "누구한테 보낸 거야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "gửi",
+     "gửi",
+     "그이"
+    ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😲"
+  }
+ ],
+ "f_written": false,
+ "cliff": "L1"
+}

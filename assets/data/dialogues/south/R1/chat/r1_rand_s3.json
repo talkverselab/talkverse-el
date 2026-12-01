@@ -1,0 +1,251 @@
+{
+ "id": "r1_rand_s3",
+ "region": "R1",
+ "variant": "south",
+ "place": "chat",
+ "purpose": [
+  "chat"
+ ],
+ "domain": [
+  "chat"
+ ],
+ "title": "공부 포기하려다 만남",
+ "emoji": "💬",
+ "scene": "랜덤 챗방. 상대가 드라마 보다가 베트남어 공부 포기하려다 이 채팅으로 다시 시작",
+ "speakers": {
+  "A": "{name}",
+  "B": "랜덤 챗방에서 처음 만난 사람"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Bạn đang làm gì vậy?",
+   "rd": "반 당 람 이 버이?",
+   "ko": "너 지금 뭐 해?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Đang coi phim, tính bỏ học tiếng Việt luôn á.",
+   "rd": "당 꼬이 핌, 띤 보 혹 띠엥 비엣 루온 아.",
+   "ko": "드라마 보다가 베트남어 공부 포기하려던 참이었어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tính",
+     "tính",
+     "띤"
+    ],
+    [
+     "bỏ",
+     "bỏ",
+     "보"
+    ],
+    [
+     "học",
+     "học",
+     "혹"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "Việt",
+     "việt",
+     "비엣"
+    ],
+    [
+     "á",
+     "á",
+     "아"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Ủa, sao bỏ vậy?",
+   "rd": "우어, 싸오 보 버이?",
+   "ko": "어, 왜 포기해?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bỏ",
+     "bỏ",
+     "보"
+    ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😲"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Mọi người nói khó quá, mình nản.",
+   "rd": "모이 응어이 노이 코 꽈, 민 난.",
+   "ko": "다들 어렵다고 해서 나 기운 빠져.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Mọi",
+     "mọi",
+     "모이"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "khó",
+     "khó",
+     "코"
+    ],
+    [
+     "nản",
+     "nản",
+     "난"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Không được, vô học tiếp đi.",
+   "rd": "콩 득, 보 혹 띠엡 디.",
+   "ko": "안 돼, 들어와서 계속 해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "vô học",
+     "vô học",
+     "보 혹"
+    ],
+    [
+     "tiếp",
+     "tiếp",
+     "띠엡"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Bạn ở Hàn, dạy mình được không?",
+   "rd": "반 어 한, 야이 민 득 콩?",
+   "ko": "너 한국에 사니까, 나 가르쳐 줄 수 있어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "Hàn",
+     "hàn",
+     "한"
+    ],
+    [
+     "dạy",
+     "dạy",
+     "야이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Được chứ, xong việc mình tự dạy bạn.",
+   "rd": "득 쯔, 쏭 비엑 민 뜨 야이 반.",
+   "ko": "되지, 일 끝나면 직접 가르쳐 줄게.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "việc",
+     "việc",
+     "비엑"
+    ],
+    [
+     "tự",
+     "tự",
+     "뜨"
+    ],
+    [
+     "dạy",
+     "dạy",
+     "야이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ê, vậy mình có hứng lại rồi.",
+   "rd": "에, 버이 민 꼬 흥 라이 로이.",
+   "ko": "야, 그럼 나 다시 의욕 생겼어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hứng",
+     "hứng",
+     "흥"
+    ]
+   ],
+   "emotion": "gentle"
+  }
+ ],
+ "f_written": false,
+ "cliff": "L1"
+}

@@ -34,13 +34,13 @@ class DialogueLevel {
 
 /// 주제 이름·이모지. 새 회화 = 폴더 이름, 챗 = topic 그대로.
 const kDomainKo = {
-  'travel': '여행', 'life': '생활', 'friends': '친구', 'love': '연애', 'work': '일', 'culture': '문화', 'study': '공부',
+  'travel': '여행', 'life': '생활', 'friends': '친구', 'love': '연애', 'work': '일', 'culture': '문화', 'study': '공부', 'chat': '채팅',
 };
 const kDomainEmoji = {
-  'travel': '🛵', 'life': '🏠', 'friends': '☕', 'love': '💗', 'work': '💼', 'culture': '🏮', 'study': '📚',
+  'travel': '🛵', 'life': '🏠', 'friends': '☕', 'love': '💗', 'work': '💼', 'culture': '🏮', 'study': '📚', 'chat': '💬',
   '채팅': '💬', '언어교류앱': '🌐', '약속': '📅', '직장': '💼',
 };
-const _domainOrder = ['travel', 'life', 'friends', 'love', 'work', 'culture', 'study'];
+const _domainOrder = ['chat', 'travel', 'life', 'friends', 'love', 'work', 'culture', 'study']; // chat = L1 채팅 회화(2026-12-01) — 맨 위
 
 /// 주제 목록 한 줄 — 회화 편이거나, 사이에 낀 문장 카드 묶음.
 class DomainItem {

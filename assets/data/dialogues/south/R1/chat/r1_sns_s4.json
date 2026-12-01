@@ -1,0 +1,216 @@
+{
+ "id": "r1_sns_s4",
+ "region": "R1",
+ "variant": "south",
+ "place": "chat",
+ "purpose": [
+  "chat"
+ ],
+ "domain": [
+  "chat"
+ ],
+ "title": "노래 추천 디엠",
+ "emoji": "💬",
+ "scene": "SNS. 서로 같은 곡을 좋아했다",
+ "speakers": {
+  "A": "{name}",
+  "B": "SNS 에서 댓글·디엠을 주고받는 사람"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Bài này hay quá, nghe chưa?",
+   "rd": "바이 나이 하이 꽈, 응에 쯔어?",
+   "ko": "이 노래 진짜 좋다, 들어봤어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Bài",
+     "bài",
+     "바이"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Ủa tui cũng thích bài đó.",
+   "rd": "우어 뚜이 꿍 틱 바이 도.",
+   "ko": "어 나도 그 노래 좋아해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thích",
+     "thích",
+     "틱"
+    ],
+    [
+     "bài",
+     "bài",
+     "바이"
+    ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😲"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Thiệt hả? Nghe nhiều không?",
+   "rd": "티엣 하? 응에 니에우 콩?",
+   "ko": "진짜? 자주 들어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thiệt",
+     "thiệt",
+     "티엣"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Mỗi tối nghe một lần nè.",
+   "rd": "모이 또이 응에 못 런 네.",
+   "ko": "매일 밤 한 번씩 들어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Mỗi",
+     "mỗi",
+     "모이"
+    ],
+    [
+     "tối",
+     "tối",
+     "또이"
+    ],
+    [
+     "lần",
+     "lần",
+     "런"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Tui cũng vậy, dễ ngủ.",
+   "rd": "뚜이 꿍 버이, 예 응우.",
+   "ko": "나도 그래, 잠이 잘 와.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "dễ",
+     "dễ",
+     "예"
+    ],
+    [
+     "ngủ",
+     "ngủ",
+     "응우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Vậy hả? Giọng ca sĩ dễ thương.",
+   "rd": "버이 하? 영 까 씨 예 트엉.",
+   "ko": "그래? 가수 목소리 귀엽다.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Giọng",
+     "giọng",
+     "영"
+    ],
+    [
+     "ca sĩ",
+     "ca sĩ",
+     "까 씨"
+    ],
+    [
+     "dễ thương",
+     "dễ thương",
+     "예 트엉"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Ừ, muốn nghe chung.",
+   "rd": "으, 무온 응에 쭝.",
+   "ko": "응, 같이 듣고 싶어.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ok, tui mở loa nha.",
+   "rd": "오케이, 뚜이 머 로아 냐.",
+   "ko": "알겠어, 스피커 켤게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mở",
+     "mở",
+     "머"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  }
+ ],
+ "f_written": false,
+ "cliff": "L1"
+}

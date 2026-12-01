@@ -1,0 +1,184 @@
+{
+ "id": "r1_text_s4",
+ "region": "R1",
+ "variant": "north",
+ "place": "chat",
+ "purpose": [
+  "chat"
+ ],
+ "domain": [
+  "chat"
+ ],
+ "title": "드라마 추천",
+ "emoji": "💬",
+ "scene": "문자. 추천한 드라마가 로맨스라 분위기가 설렘",
+ "speakers": {
+  "A": "{name}",
+  "B": "문자하는 친구"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Em xem phim gì hay không?",
+   "rd": "엠 쌤 핌 지 하이 콩?",
+   "ko": "재밌는 드라마 봐?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Xem phim Hàn đây. Hay lắm.",
+   "rd": "쌤 핌 한 더이. 하이 람.",
+   "ko": "한국 드라마 봐. 진짜 재밌어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hàn đây",
+     "hàn đây",
+     "한 더이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Phim gì thế? Kể anh nghe.",
+   "rd": "핌 지 테? 께 안 응에.",
+   "ko": "무슨 드라마야? 얘기해 줘.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "Kể",
+     "kể",
+     "께"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Phim tình cảm đấy anh.",
+   "rd": "핌 띤 깜 더이 안.",
+   "ko": "연애 드라마야, 오빠.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tình cảm",
+     "tình cảm",
+     "띤 깜"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ơ em thích phim thế à?",
+   "rd": "어 엠 틱 핌 테 아?",
+   "ko": "어, 너 그런 드라마 좋아해?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thích",
+     "thích",
+     "틱"
+    ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😮"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Thích nhé. Anh xem cùng em đi.",
+   "rd": "틱 녜. 안 쌤 꿍 엠 디.",
+   "ko": "좋아해. 나랑 같이 봐.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thích",
+     "thích",
+     "틱"
+    ],
+    [
+     "cùng",
+     "cùng",
+     "꿍"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Ok, xem cùng cũng được.",
+   "rd": "오케이, 쌤 꿍 꿍 득.",
+   "ko": "좋아, 같이 보는 것도 괜찮아.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "cùng",
+     "cùng",
+     "꿍"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Thế tối nay xem nhé anh.",
+   "rd": "테 또이 나이 쌤 녜 안.",
+   "ko": "그럼 오늘 밤에 보자, 오빠.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thế tối",
+     "thế tối",
+     "테 또이"
+    ]
+   ],
+   "emotion": "cheerful"
+  }
+ ],
+ "f_written": false,
+ "cliff": "L1"
+}

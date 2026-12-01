@@ -1,0 +1,209 @@
+{
+ "id": "r1_sns_s6",
+ "region": "R1",
+ "variant": "north",
+ "place": "chat",
+ "purpose": [
+  "chat"
+ ],
+ "domain": [
+  "chat"
+ ],
+ "title": "카페 사진 댓글",
+ "emoji": "💬",
+ "scene": "SNS. 사진 속 잔이 사실은 내 거였다",
+ "speakers": {
+  "A": "{name}",
+  "B": "SNS 에서 댓글·디엠을 주고받는 사람"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Ơ, ly cà phê này đẹp thế.",
+   "rd": "어, 리 까 페 나이 뎁 테.",
+   "ko": "어, 이 커피 진짜 예쁘네.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "cà phê",
+     "cà phê",
+     "까 페"
+    ],
+    [
+     "đẹp",
+     "đẹp",
+     "뎁"
+    ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😲"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Tớ chụp từ hồi sáng đấy.",
+   "rd": "떠 쭙 뜨 호이 쌍 더이.",
+   "ko": "내가 오늘 아침에 찍은 거야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chụp",
+     "chụp",
+     "쭙"
+    ],
+    [
+     "từ",
+     "từ",
+     "뜨"
+    ],
+    [
+     "hồi",
+     "hồi",
+     "호이"
+    ],
+    [
+     "sáng",
+     "sáng",
+     "쌍"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Thật à? Thế là của cậu à?",
+   "rd": "텃 아? 테 라 꾸어 꺼우 아?",
+   "ko": "진짜? 그럼 네 거야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thật",
+     "thật",
+     "텃"
+    ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😲"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Ừ, tớ mới pha xong.",
+   "rd": "으, 떠 머이 파 쏭.",
+   "ko": "응, 방금 타 놓은 거야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mới",
+     "mới",
+     "머이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Nhìn ngon quá thế.",
+   "rd": "년 응온 꽈 테.",
+   "ko": "보기만 해도 맛있겠다.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Nhìn",
+     "nhìn",
+     "년"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Cậu uống thử không?",
+   "rd": "꺼우 우옹 트 콩?",
+   "ko": "한 번 마셔볼래?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "thử",
+     "thử",
+     "트"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Hôm nào tớ qua nhé.",
+   "rd": "홈 나오 떠 꽈 녜.",
+   "ko": "언제 내가 갈게.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Hôm",
+     "hôm",
+     "홈"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Được, tớ đợi cậu đấy.",
+   "rd": "득, 떠 더이 꺼우 더이.",
+   "ko": "좋아, 기다릴게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đợi",
+     "đợi",
+     "더이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  }
+ ],
+ "f_written": false,
+ "cliff": "L1"
+}

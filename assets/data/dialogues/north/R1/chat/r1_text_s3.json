@@ -1,0 +1,211 @@
+{
+ "id": "r1_text_s3",
+ "region": "R1",
+ "variant": "north",
+ "place": "chat",
+ "purpose": [
+  "chat"
+ ],
+ "domain": [
+  "chat"
+ ],
+ "title": "주말 나들이",
+ "emoji": "💬",
+ "scene": "문자. 비가 와서 집에 있기로 했는데, 한식을 해 준다는 말에 바로 택시를 잡는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "문자하는 친구"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Chủ nhật đi chợ không em?",
+   "rd": "쭈 녓 디 쩌 콩 엠?",
+   "ko": "일요일에 시장 갈래?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chủ nhật",
+     "chủ nhật",
+     "쭈 녓"
+    ],
+    [
+     "chợ",
+     "chợ",
+     "쩌"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Đi nhé. Mua đồ ăn.",
+   "rd": "디 녜. 무어 도 안.",
+   "ko": "가자. 먹을 거 사게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đồ ăn",
+     "đồ ăn",
+     "도 안"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Ơ trời mưa rồi kìa.",
+   "rd": "어 쩌이 므어 조이 끼어.",
+   "ko": "어, 비 오네.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mưa",
+     "mưa",
+     "므어"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Thật à? Thế ở nhà đi.",
+   "rd": "텃 아? 테 어 냐 디.",
+   "ko": "진짜? 그럼 집에 있자.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thật",
+     "thật",
+     "텃"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ở nhà cũng vui đấy.",
+   "rd": "어 냐 꿍 부이 더이.",
+   "ko": "집에 있어도 재밌지.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ở",
+     "ở",
+     "어"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Anh nấu ăn cho em không?",
+   "rd": "안 너우 안 쪼 엠 콩?",
+   "ko": "나한테 요리해 줄 거야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nấu ăn",
+     "nấu ăn",
+     "너우 안"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Anh nấu được món Hàn đấy.",
+   "rd": "안 너우 득 먼 한 더이.",
+   "ko": "나 한식 만들 수 있어.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "nấu",
+     "nấu",
+     "너우"
+    ],
+    [
+     "món",
+     "món",
+     "먼"
+    ],
+    [
+     "Hàn",
+     "hàn",
+     "한"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ôi mong quá, em bắt taxi ngay nhé.",
+   "rd": "오이 몽 꽈, 엠 밧 딱시 응아이 녜.",
+   "ko": "오, 너무 기대된다. 바로 택시 잡을게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ôi",
+     "ôi",
+     "오이"
+    ],
+    [
+     "bắt",
+     "bắt",
+     "밧"
+    ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😲"
+  }
+ ],
+ "f_written": false,
+ "cliff": "L1"
+}

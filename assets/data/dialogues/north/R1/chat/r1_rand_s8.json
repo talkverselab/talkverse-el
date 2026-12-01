@@ -1,0 +1,251 @@
+{
+ "id": "r1_rand_s8",
+ "region": "R1",
+ "variant": "north",
+ "place": "chat",
+ "purpose": [
+  "chat"
+ ],
+ "domain": [
+  "chat"
+ ],
+ "title": "오늘 날씨 어때요?",
+ "emoji": "💬",
+ "scene": "랜덤 챗방. 베트남 사람이 더워서 에어컨을 켜자 한국 남자가 부러워한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "랜덤 챗방에서 처음 만난 사람"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Bên em hôm nay nóng không?",
+   "rd": "벤 엠 홈 나이 농 콩?",
+   "ko": "거기 오늘 더워요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Bên",
+     "bên",
+     "벤"
+    ],
+    [
+     "hôm nay",
+     "hôm nay",
+     "홈 나이"
+    ],
+    [
+     "nóng",
+     "nóng",
+     "농"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Nóng lắm luôn, em bật điều hòa rồi.",
+   "rd": "농 람 루온, 엠 벗 디에우 화 조이.",
+   "ko": "엄청 더워요, 에어컨 켰어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Nóng",
+     "nóng",
+     "농"
+    ],
+    [
+     "bật",
+     "bật",
+     "벗"
+    ],
+    [
+     "điều",
+     "điều",
+     "디에우"
+    ],
+    [
+     "hòa",
+     "hòa",
+     "화"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Ở Hàn Quốc lạnh lắm này.",
+   "rd": "어 한 꾸옥 란 람 나이.",
+   "ko": "한국은 엄청 추워요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ở",
+     "ở",
+     "어"
+    ],
+    [
+     "Hàn Quốc",
+     "hàn quốc",
+     "한 꾸옥"
+    ],
+    [
+     "lạnh",
+     "lạnh",
+     "란"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Ơ, anh mặc áo dày hả?",
+   "rd": "어, 안 막 아오 자이 하?",
+   "ko": "어, 두꺼운 옷 입었어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mặc",
+     "mặc",
+     "막"
+    ],
+    [
+     "áo",
+     "áo",
+     "아오"
+    ],
+    [
+     "dày",
+     "dày",
+     "자이"
+    ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😮"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ừ, anh thèm nắng Việt Nam lắm.",
+   "rd": "으, 안 탬 낭 비엣 남 람.",
+   "ko": "응, 베트남 햇살이 그리워요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thèm",
+     "thèm",
+     "탬"
+    ],
+    [
+     "nắng",
+     "nắng",
+     "낭"
+    ],
+    [
+     "Việt Nam",
+     "việt nam",
+     "비엣 남"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Thế anh sang đây chơi đi!",
+   "rd": "테 안 쌍 더이 쩌이 디!",
+   "ko": "그럼 여기 놀러 와요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "chơi",
+     "chơi",
+     "쩌이"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Em mời thật hả?",
+   "rd": "엠 머이 텃 하?",
+   "ko": "진짜 초대해 주는 거예요?",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "mời",
+     "mời",
+     "머이"
+    ],
+    [
+     "thật",
+     "thật",
+     "텃"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Thật nhé, anh tới em dẫn đi ăn!",
+   "rd": "텃 녜, 안 떠이 엠 전 디 안!",
+   "ko": "진짜요, 오면 맛있는 거 사 줄게요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thật",
+     "thật",
+     "텃"
+    ],
+    [
+     "dẫn",
+     "dẫn",
+     "전"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ]
+   ],
+   "emotion": "surprised"
+  }
+ ],
+ "f_written": false,
+ "cliff": "L1"
+}

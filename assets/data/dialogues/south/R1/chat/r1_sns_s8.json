@@ -1,0 +1,206 @@
+{
+ "id": "r1_sns_s8",
+ "region": "R1",
+ "variant": "south",
+ "place": "chat",
+ "purpose": [
+  "chat"
+ ],
+ "domain": [
+  "chat"
+ ],
+ "title": "고양이 영상 댓글",
+ "emoji": "💬",
+ "scene": "SNS. 그 고양이가 사실 내 집 고양이였다",
+ "speakers": {
+  "A": "{name}",
+  "B": "SNS 에서 댓글·디엠을 주고받는 사람"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Con mèo này dễ thương quá.",
+   "rd": "꼰 매오 나이 예 트엉 꽈.",
+   "ko": "이 고양이 너무 귀여워.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mèo",
+     "mèo",
+     "매오"
+    ],
+    [
+     "dễ thương",
+     "dễ thương",
+     "예 트엉"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Tui thấy nó chạy lung tung.",
+   "rd": "뚜이 터이 노 짜이 룽 뚱.",
+   "ko": "내가 보니까 이리저리 뛰어다니네.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ],
+    [
+     "lung tung",
+     "lung tung",
+     "룽 뚱"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Anh nuôi mèo hông?",
+   "rd": "안 누오이 매오 홍?",
+   "ko": "고양이 키워?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nuôi",
+     "nuôi",
+     "누오이"
+    ],
+    [
+     "mèo",
+     "mèo",
+     "매오"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Có một con ở nhà nè.",
+   "rd": "꼬 못 꼰 어 냐 네.",
+   "ko": "집에 한 마리 있어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ủa, vậy là mèo của anh?",
+   "rd": "우어, 버이 라 매오 꾸어 안?",
+   "ko": "어, 그럼 네 고양이야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mèo",
+     "mèo",
+     "매오"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ừ, nó hay làm vậy lắm.",
+   "rd": "으, 노 하이 람 버이 람.",
+   "ko": "응, 맨날 저러고 놀아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "làm",
+     "làm",
+     "람"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Muốn gặp nó quá.",
+   "rd": "무온 갑 노 꽈.",
+   "ko": "보고 싶다.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "gặp",
+     "gặp",
+     "갑"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Lúc nào anh qua xem nha.",
+   "rd": "룩 나오 안 꽈 쌤 냐.",
+   "ko": "언제 와서 봐.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Lúc nào",
+     "lúc nào",
+     "룩 나오"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  }
+ ],
+ "f_written": false,
+ "cliff": "L1"
+}

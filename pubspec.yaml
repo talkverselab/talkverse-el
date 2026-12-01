@@ -106,6 +106,7 @@ flutter:
     - assets/data/dialogues/south/R1/travel/
     - assets/data/dialogues/south/R1/culture/
     - assets/data/dialogues/south/R1/love/
+    - assets/data/dialogues/south/R1/chat/
     - assets/data/dialogues/north/
     - assets/data/dialogues/north/R1/friends/
     - assets/data/dialogues/north/R1/life/
@@ -114,6 +115,7 @@ flutter:
     - assets/data/dialogues/north/R1/travel/
     - assets/data/dialogues/north/R1/culture/
     - assets/data/dialogues/north/R1/love/
+    - assets/data/dialogues/north/R1/chat/
     - assets/data/wordsets/
     - assets/data/map_places.json
     # 오디오 — 지역/성별 분리. 북부=edge-tts, 남부=vbee. R1=여성, R2 챗=A(anh)남성·B(em)여성.

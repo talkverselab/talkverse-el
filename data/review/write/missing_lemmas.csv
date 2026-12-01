@@ -1,15 +1,32 @@
 lemma,reading,count,example,variant
-sài gòn,싸이 곤,5,Cảm ơn em. Mưa Sài Gòn lúc nào cũng vậy hả?,south
+sài gòn,싸이 곤,7,Mình ở Sài Gòn. Bạn vào Việt khi nào?,north
+tự nhiên,뜨 니엔,6,Anh muốn nói chuyện tự nhiên thôi.,north
 chớ,쩌,5,"Tại anh đẹp trai quá, phải chụp chớ!",south
+mươi lăm,므어이 람,4,Em hai mươi lăm rồi này. Anh thì sao?,north
+đóng cửa,동 끄어,3,Ơ thế à? Mấy giờ đóng cửa thế?,north
+bún bò,분 보,3,Ăn bún bò đây. Nhìn xem.,north
 đau bún,다우 분,3,Em đau bún lắm chị ơi. Làm sao bây giờ?,north
 đầu tiên,더우 띠엔,3,Tớ mới học. Cậu dạy tớ câu đầu tiên nhé.,north
 hồ tây,호 떠이,3,Cháu đi Hồ Tây ạ. Cảm ơn chú.,north
 bến thành,벤 탄,3,Dạ chị ơi xe này có ghé Bến Thành hông chị?,south
 bến tre,벤 쩨,3,"Dạ, chợ… chợ Bến Tre nha chú.",south
+anh chị,안 찌,2,Bạn có anh chị em gì không?,north
+em gái,엠 가이,2,Bé là em gái hả?,north
+cún,꾼,2,"Không, bé là cún nhà mình.",north
+nản,난,2,"Mọi người nói khó quá, mình nản.",north
+công việc,꽁 비엑,2,"Công việc nhiều, muốn buông hết.",north
+sắp xếp,쌉 쎕,2,Thế để mình sắp xếp.,north
+nhân vật,년 벗,2,"Ừ, em thích nhân vật nào?",north
+cửa sổ,끄어 쏘,2,"Tháng trước, ngồi góc cửa sổ.",north
+nhất quán,녓 꽌,2,"Đi thôi, em chỉ anh món ngon nhất quán nhé.",north
+chủ nhật,쭈 녓,2,Chủ nhật đi chợ không em?,north
+tình cảm,띤 깜,2,Phim tình cảm đấy anh.,north
+nhà ma,냐 마,2,"Tên là ""Nhà Ma"". Xem đi.",north
+giữa chừng,저어 쯩,2,Ừ. Tắt giữa chừng luôn.,north
 cẩn thận,껀 턴,2,Cảm ơn em. Lần sau anh cẩn thận hơn nhé.,north
 trú,쭈,2,Mưa to thế này. Em có chỗ trú không?,north
 làm sao,람 싸오,2,Em đau bún lắm chị ơi. Làm sao bây giờ?,north
-tự nhiên,뜨 니엔,2,Được chứ. Cậu nói tự nhiên lắm.,north
+ghê á,게 아,2,Thiệt hả? Ngon ghê á.,south
 quẻ,꿰,2,"Dạ bà ơi, quẻ này nghĩa là sao vậy bà?",south
 chúc mừng,쭉 믕,2,Chúc mừng sinh nhật ông nha! Bất ngờ hông?,south
 mít,밋,2,"Người ta nghe lộn, ghi tên ông là Mít.",south
@@ -27,10 +44,17 @@ nhỏ nhỏ,뇨 뇨,2,Suỵt! Anh nói nhỏ nhỏ thôi nha.,south
 ủa lộn,우어 롱,2,"Dạ… dạ phải! Ủa lộn, dạ hông phải!",south
 nộp,놉,2,Bài tập nộp qua điện thoại mà em!,south
 y chang,이 짱,2,Dạ màu đen với dây đỏ giống y chang nhau cô.,south
-mươi lăm,므어이 람,2,Bà bảy mươi lăm mà còn nhảy được! Coi nè!,south
 con đội,꼰 도이,2,"Dạ, con đội trên đầu nè chú.",south
 tít,띳,2,"Ủa, sao nguyên bãi kêu tít tít vậy?",south
 nghỉ việc,응이 비엑,2,"Dạ chị ơi, mai em xin nghỉ việc nha.",south
+thế sao,테 싸오,1,Thế sao cậu lại ra ngoài?,north
+thế cơ,테 꺼,1,"Ừ, lạnh thế cơ mà.",north
+ơ quán,어 꽌,1,Ơ quán đó đóng rồi à?,north
+ơ cay,어 까이,1,Ơ cay quá thế à?,north
+hàn đây,한 더이,1,Xem phim Hàn đây. Hay lắm.,north
+thế tối,테 또이,1,Thế tối nay xem nhé anh.,north
+năm trăm,남 짬,1,Năm trăm nghìn đó anh.,north
+mới đây,머이 더이,1,Hôm nay học từ mới đây.,north
 cầm cốc,껌 꼭,1,Cầm cốc bia lên đi. Không uống thì không được đâu.,north
 một hơi,못 허이,1,Zô một cái đi! Uống hết một hơi nào!,north
 hết cốc,헷 꼭,1,"Ơ, zô là uống hết cốc thế à? Mình không biết!",north
@@ -63,6 +87,11 @@ bao giờ,바오 저,1,Cháu lái xe máy bao giờ chưa?,north
 nhầm cốc,념 꼭,1,"Em ơi, chị nhận nhầm cốc trà sữa của em rồi.",north
 đáy cốc,다이 꼭,1,Có tờ giấy nhỏ dán ở đáy cốc đấy.,north
 anh kết,안 껫,1,Người ta ghi là “Anh kết em đấy”… ngại quá chị ơi!,north
+thiệt á,티엣 아,1,"Ừ, phở ngon thiệt á.",south
+vô học,보 혹,1,"Không được, vô học tiếp đi.",south
+vô việt,보 비엣,1,Mình ở Sài Gòn. Bạn vô Việt khi nào?,south
+máy lạnh,마이 란,1,"Nóng ghê luôn, em bật máy lạnh rồi.",south
+hông thích,홍 틱,1,"Thôi anh, em cũng hông thích lắm đâu.",south
 vui vẻ,부이 배,1,"Dạ, em chúc anh năm mới vui vẻ!",south
 phát tài,팟 따이,1,Dạ cảm ơn anh! Chúc anh năm mới phát tài!,south
 người thương,응어이 트엉,1,Là sắp gặp người thương đó.,south
@@ -101,7 +130,6 @@ mắm nêm,맘 넴,1,"Trời ơi, mắm! Hũ mắm nêm của bà đó con!",sou
 đau họng,다우 홍,1,Dạ em đau đầu với đau họng.,south
 dầm,염,1,"Dạ có, hôm qua em dầm múa lâu lắm.",south
 ăn ngọt,안 응옷,1,Dạ năm muỗng chị. Tại em thích ăn ngọt.,south
-bún bò,분 보,1,"Dạ chú ơi, cho con một tô bún bò nha chú.",south
 năm tuổi,남 뚜오이,1,Dạ anh yếu thiệt. Cái kế bên là của bé năm tuổi.,south
 ủa sao,우어 싸오,1,Dạ! Ủa sao nhiều người quá vậy bà?,south
 nhóc,뇩,1,Trời… chén con đầy nhóc rồi! Nhiều quá bà ơi!,south

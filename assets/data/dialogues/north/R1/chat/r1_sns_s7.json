@@ -1,0 +1,207 @@
+{
+ "id": "r1_sns_s7",
+ "region": "R1",
+ "variant": "north",
+ "place": "chat",
+ "purpose": [
+  "chat"
+ ],
+ "domain": [
+  "chat"
+ ],
+ "title": "비 오는 날 디엠",
+ "emoji": "💬",
+ "scene": "SNS. 우산 없이 나간 게 나였다",
+ "speakers": {
+  "A": "{name}",
+  "B": "SNS 에서 댓글·디엠을 주고받는 사람"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Trời mưa to quá đấy.",
+   "rd": "쩌이 므어 또 꽈 더이.",
+   "ko": "비 엄청 많이 오네.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mưa",
+     "mưa",
+     "므어"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Cậu có mang ô không?",
+   "rd": "꺼우 꼬 망 오 콩?",
+   "ko": "우산 가져갔어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ô",
+     "ô",
+     "오"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Không có, tớ quên mất rồi.",
+   "rd": "콩 꼬, 떠 꾸엔 멋 조이.",
+   "ko": "없어, 깜빡했어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "quên",
+     "quên",
+     "꾸엔"
+    ],
+    [
+     "mất",
+     "mất",
+     "멋"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Thế sao cậu lại ra ngoài?",
+   "rd": "테 싸오 꺼우 라이 자 응오아이?",
+   "ko": "그런데 왜 밖에 나갔어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thế sao",
+     "thế sao",
+     "테 싸오"
+    ],
+    [
+     "ngoài",
+     "ngoài",
+     "응오아이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Tớ tưởng tạnh mưa rồi.",
+   "rd": "떠 뜨엉 딴 므어 조이.",
+   "ko": "비 그친 줄 알았어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tưởng",
+     "tưởng",
+     "뜨엉"
+    ],
+    [
+     "tạnh",
+     "tạnh",
+     "딴"
+    ],
+    [
+     "mưa",
+     "mưa",
+     "므어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Giờ cậu ướt hết rồi đấy.",
+   "rd": "저 꺼우 으엇 헷 조이 더이.",
+   "ko": "지금 다 젖었겠네.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Giờ",
+     "giờ",
+     "저"
+    ],
+    [
+     "ướt",
+     "ướt",
+     "으엇"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Ừ, lạnh thế cơ mà.",
+   "rd": "으, 란 테 꺼 마.",
+   "ko": "응, 진짜 춥다.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "lạnh",
+     "lạnh",
+     "란"
+    ],
+    [
+     "thế cơ",
+     "thế cơ",
+     "테 꺼"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Về nhà nhanh đi nhé.",
+   "rd": "베 냐 냔 디 녜.",
+   "ko": "빨리 집에 가.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  }
+ ],
+ "f_written": false,
+ "cliff": "L1"
+}

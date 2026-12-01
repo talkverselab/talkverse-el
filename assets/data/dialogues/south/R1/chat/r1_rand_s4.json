@@ -1,0 +1,255 @@
+{
+ "id": "r1_rand_s4",
+ "region": "R1",
+ "variant": "south",
+ "place": "chat",
+ "purpose": [
+  "chat"
+ ],
+ "domain": [
+  "chat"
+ ],
+ "title": "같은 고민 발견",
+ "emoji": "💬",
+ "scene": "랜덤 챗방. 서로 같은 고민을 하고 있다는 걸 알고 바로 친해진다",
+ "speakers": {
+  "A": "{name}",
+  "B": "랜덤 챗방에서 처음 만난 사람"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Hôm nay mình mệt quá.",
+   "rd": "홈 나이 민 멧 꽈.",
+   "ko": "오늘 나 너무 피곤해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hôm nay",
+     "hôm nay",
+     "홈 나이"
+    ],
+    [
+     "mệt",
+     "mệt",
+     "멧"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Bạn cũng vậy hả? Mình cũng mệt.",
+   "rd": "반 꿍 버이 하? 민 꿍 멧.",
+   "ko": "너도 그래? 나도 피곤해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mệt",
+     "mệt",
+     "멧"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Công việc nhiều, muốn buông hết.",
+   "rd": "꽁 비엑 니에우, 무온 부옹 헷.",
+   "ko": "일 많아서 다 놓고 싶어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Công việc",
+     "công việc",
+     "꽁 비엑"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "buông",
+     "buông",
+     "부옹"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Dạo này ai cũng nói mệt hết á.",
+   "rd": "야오 나이 아이 꿍 노이 멧 헷 아.",
+   "ko": "요새는 다들 힘들다고 하더라.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Dạo",
+     "dạo",
+     "야오"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "mệt",
+     "mệt",
+     "멧"
+    ],
+    [
+     "á",
+     "á",
+     "아"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ừ, sống bình thường cũng khó.",
+   "rd": "으, 쏭 빈 트엉 꿍 코.",
+   "ko": "응, 평범하게 사는 것도 어려워.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "sống",
+     "sống",
+     "쏭"
+    ],
+    [
+     "bình thường",
+     "bình thường",
+     "빈 트엉"
+    ],
+    [
+     "khó",
+     "khó",
+     "코"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Mấy bạn ở đây có hiểu mình hông ta?",
+   "rd": "머이 반 어 더이 꼬 히에우 민 홍 따?",
+   "ko": "여기 있는 사람들이 나를 이해해 줄까?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "hiểu",
+     "hiểu",
+     "히에우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Mình hiểu, đừng bỏ cuộc nha.",
+   "rd": "민 히에우, 등 보 꾸옥 냐.",
+   "ko": "내가 이해해, 포기하지 마.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "hiểu",
+     "hiểu",
+     "히에우"
+    ],
+    [
+     "đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "bỏ",
+     "bỏ",
+     "보"
+    ],
+    [
+     "cuộc",
+     "cuộc",
+     "꾸옥"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ôi, cảm ơn bạn nhiều.",
+   "rd": "오이, 깜 언 반 니에우.",
+   "ko": "오, 너 고마워.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ôi",
+     "ôi",
+     "오이"
+    ],
+    [
+     "cảm ơn",
+     "cảm ơn",
+     "깜 언"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ]
+   ],
+   "emotion": "surprised"
+  }
+ ],
+ "f_written": false,
+ "cliff": "L1"
+}

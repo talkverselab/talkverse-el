@@ -1,0 +1,256 @@
+{
+ "id": "r1_rand_s2",
+ "region": "R1",
+ "variant": "north",
+ "place": "chat",
+ "purpose": [
+  "chat"
+ ],
+ "domain": [
+  "chat"
+ ],
+ "title": "강아지 얘기하다 웃음",
+ "emoji": "💬",
+ "scene": "랜덤 챗방. \"bé\"가 여동생인 줄 알았는데 사실 강아지였다",
+ "speakers": {
+  "A": "{name}",
+  "B": "랜덤 챗방에서 처음 만난 사람"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [],
+ "b_gender": "male",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Bạn có anh chị em gì không?",
+   "rd": "반 꼬 안 찌 엠 지 콩?",
+   "ko": "너 형제자매 있어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "anh chị",
+     "anh chị",
+     "안 찌"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Có dì với bé thôi.",
+   "rd": "꼬 지 버이 배 토이.",
+   "ko": "이모랑 아기만 있어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "dì",
+     "dì",
+     "지"
+    ],
+    [
+     "bé",
+     "bé",
+     "배"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Bé là em gái hả?",
+   "rd": "배 라 엠 가이 하?",
+   "ko": "아기가 여동생이야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Bé",
+     "bé",
+     "배"
+    ],
+    [
+     "em gái",
+     "em gái",
+     "엠 가이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Không, bé là cún nhà mình.",
+   "rd": "콩, 배 라 꾼 냐 민.",
+   "ko": "아니, 우리 집 강아지야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bé",
+     "bé",
+     "배"
+    ],
+    [
+     "cún",
+     "cún",
+     "꾼"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ơ, thế hả? Bé dễ thương thế.",
+   "rd": "어, 테 하? 배 제 트엉 테.",
+   "ko": "어, 그래? 진짜 귀엽다.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Bé",
+     "bé",
+     "배"
+    ],
+    [
+     "dễ thương",
+     "dễ thương",
+     "제 트엉"
+    ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😮"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Bé thích bạn lắm, thấy ảnh bạn là chạy tới.",
+   "rd": "배 틱 반 람, 터이 안 반 라 짜이 떠이.",
+   "ko": "걔가 너 엄청 좋아해, 네 사진 보면 달려와.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Bé",
+     "bé",
+     "배"
+    ],
+    [
+     "thích",
+     "thích",
+     "틱"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "ảnh",
+     "ảnh",
+     "안"
+    ],
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Xong luôn, mình muốn tới gặp bé quá.",
+   "rd": "쏭 루온, 민 무온 떠이 갑 배 꽈.",
+   "ko": "끝났네, 나 그 강아지 직접 보고 싶어.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "gặp",
+     "gặp",
+     "갑"
+    ],
+    [
+     "bé",
+     "bé",
+     "배"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Bạn cũng thích chó à? Gặp ở công viên nhé?",
+   "rd": "반 꿍 틱 쪼 아? 갑 어 꽁 비엔 녜?",
+   "ko": "너도 강아지 좋아해? 공원에서 볼까?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thích",
+     "thích",
+     "틱"
+    ],
+    [
+     "chó",
+     "chó",
+     "쪼"
+    ],
+    [
+     "Gặp",
+     "gặp",
+     "갑"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "công viên",
+     "công viên",
+     "꽁 비엔"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  }
+ ],
+ "f_written": false,
+ "cliff": "L1"
+}

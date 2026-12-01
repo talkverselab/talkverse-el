@@ -1,0 +1,250 @@
+{
+ "id": "r1_text_s9",
+ "region": "R1",
+ "variant": "north",
+ "place": "chat",
+ "purpose": [
+  "chat"
+ ],
+ "domain": [
+  "chat"
+ ],
+ "title": "언어 연습",
+ "emoji": "💬",
+ "scene": "문자. 한국 남자가 틀린 단어를 써서 친구가 웃으며 고쳐줌",
+ "speakers": {
+  "A": "{name}",
+  "B": "문자하는 친구"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Hôm nay học từ mới đây.",
+   "rd": "홈 나이 혹 뜨 머이 더이.",
+   "ko": "오늘 새 단어 배웠어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hôm nay",
+     "hôm nay",
+     "홈 나이"
+    ],
+    [
+     "học",
+     "học",
+     "혹"
+    ],
+    [
+     "từ",
+     "từ",
+     "뜨"
+    ],
+    [
+     "mới đây",
+     "mới đây",
+     "머이 더이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Từ gì thế? Nói thử đi.",
+   "rd": "뜨 지 테? 노이 트 디.",
+   "ko": "무슨 단어? 한번 말해봐.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Từ",
+     "từ",
+     "뜨"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "Nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "thử",
+     "thử",
+     "트"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "\"Tôi yêu em\" là thích em lắm.",
+   "rd": "\"또이 이에우 엠\" 라 틱 엠 람.",
+   "ko": "\"나는 너를 사랑해\"는 엄청 좋아한다는 뜻이야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "yêu",
+     "yêu",
+     "이에우"
+    ],
+    [
+     "thích",
+     "thích",
+     "틱"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Ơ, không phải đâu. Yêu là yêu thật.",
+   "rd": "어, 콩 파이 더우. 이에우 라 이에우 텃.",
+   "ko": "어, 아니야. 'Yêu'는 진짜 사랑이야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "Yêu",
+     "yêu",
+     "이에우"
+    ],
+    [
+     "yêu",
+     "yêu",
+     "이에우"
+    ],
+    [
+     "thật",
+     "thật",
+     "텃"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Thật à? Anh nói sai rồi.",
+   "rd": "텃 아? 안 노이 싸이 조이.",
+   "ko": "진짜? 내가 잘못 말했네.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thật",
+     "thật",
+     "텃"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ừ, sửa lại đi nhé.",
+   "rd": "으, 스어 라이 디 녜.",
+   "ko": "응, 다시 고쳐봐.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "sửa",
+     "sửa",
+     "스어"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Vậy \"tôi thích em\" đúng không?",
+   "rd": "버이 \"또이 틱 엠\" 둥 콩?",
+   "ko": "그럼 \"나는 너를 좋아해\"가 맞아?",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "thích",
+     "thích",
+     "틱"
+    ],
+    [
+     "đúng",
+     "đúng",
+     "둥"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Đúng rồi. Nói vậy được đấy. Mà anh thích ai thế?",
+   "rd": "둥 조이. 노이 버이 득 더이. 마 안 틱 아이 테?",
+   "ko": "맞아. 그렇게 말하면 돼. 근데 누굴 좋아해?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đúng",
+     "đúng",
+     "둥"
+    ],
+    [
+     "Nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "thích",
+     "thích",
+     "틱"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  }
+ ],
+ "f_written": false,
+ "cliff": "L1"
+}

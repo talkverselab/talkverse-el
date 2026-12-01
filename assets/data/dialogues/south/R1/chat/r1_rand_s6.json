@@ -1,0 +1,216 @@
+{
+ "id": "r1_rand_s6",
+ "region": "R1",
+ "variant": "south",
+ "place": "chat",
+ "purpose": [
+  "chat"
+ ],
+ "domain": [
+  "chat"
+ ],
+ "title": "오늘 저녁 뭐 먹어요?",
+ "emoji": "💬",
+ "scene": "랜덤 챗방. 둘 다 집에서 쌀국수를 먹고 있어서 동시에 웃는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "랜덤 챗방에서 처음 만난 사람"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Hôm nay anh làm gì vậy?",
+   "rd": "홈 나이 안 람 이 버이?",
+   "ko": "오늘 뭐 하고 있어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hôm nay",
+     "hôm nay",
+     "홈 나이"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Em ăn phở thôi à. Anh thì sao?",
+   "rd": "엠 안 퍼 토이 아. 안 티 싸오?",
+   "ko": "저는 쌀국수 먹어요. 오빠는요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "phở",
+     "phở",
+     "퍼"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Ủa, anh cũng ăn phở luôn!",
+   "rd": "우어, 안 꿍 안 퍼 루온!",
+   "ko": "어, 저도 쌀국수 먹어요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "phở",
+     "phở",
+     "퍼"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Thiệt hả? Ngon ghê á.",
+   "rd": "티엣 하? 응온 게 아.",
+   "ko": "정말요? 맛있겠다.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thiệt",
+     "thiệt",
+     "티엣"
+    ],
+    [
+     "ghê á",
+     "ghê á",
+     "게 아"
+    ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😲"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ừ, em ăn cay được không?",
+   "rd": "으, 엠 안 까이 득 콩?",
+   "ko": "응, 매운 거 잘 먹어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ăn cay",
+     "ăn cay",
+     "안 까이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Em ăn vừa thôi. Anh thì sao?",
+   "rd": "엠 안 브어 토이. 안 티 싸오?",
+   "ko": "저는 적당히만 먹어요. 오빠는요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "vừa",
+     "vừa",
+     "브어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Anh ăn cay nhiều lắm.",
+   "rd": "안 안 까이 니에우 람.",
+   "ko": "저는 맵게 많이 먹어요.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "ăn cay",
+     "ăn cay",
+     "안 까이"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Vậy lần sau em nấu cho anh nha!",
+   "rd": "버이 런 싸우 엠 너우 쪼 안 냐!",
+   "ko": "그럼 다음에 제가 해 줄게요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "nấu",
+     "nấu",
+     "너우"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  }
+ ],
+ "f_written": false,
+ "cliff": "L1"
+}

@@ -1,0 +1,238 @@
+{
+ "id": "r1_text_s10",
+ "region": "R1",
+ "variant": "north",
+ "place": "chat",
+ "purpose": [
+  "chat"
+ ],
+ "domain": [
+  "chat"
+ ],
+ "title": "선물 고민",
+ "emoji": "💬",
+ "scene": "문자. 친구가 원하는 게 비싼 거였는데 한국 남자가 이미 샀음",
+ "speakers": {
+  "A": "{name}",
+  "B": "문자하는 친구"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Sinh nhật em sắp tới. Thích gì đây?",
+   "rd": "씬 녓 엠 쌉 떠이. 틱 지 더이?",
+   "ko": "네 생일 곧이야. 뭐 갖고 싶어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Sinh nhật",
+     "sinh nhật",
+     "씬 녓"
+    ],
+    [
+     "sắp",
+     "sắp",
+     "쌉"
+    ],
+    [
+     "Thích",
+     "thích",
+     "틱"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Không cần đâu. Cảm ơn anh.",
+   "rd": "콩 껀 더우. 깜 언 안.",
+   "ko": "필요 없어. 고마워.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "cần",
+     "cần",
+     "껀"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "Cảm ơn",
+     "cảm ơn",
+     "깜 언"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Nói đi. Anh mua cho.",
+   "rd": "노이 디. 안 무어 쪼.",
+   "ko": "말해봐. 내가 사줄게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Nói",
+     "nói",
+     "노이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Một cái túi nhỏ thôi.",
+   "rd": "못 까이 뚜이 뇨 토이.",
+   "ko": "작은 가방 하나면 돼.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "túi",
+     "túi",
+     "뚜이"
+    ],
+    [
+     "nhỏ",
+     "nhỏ",
+     "뇨"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Túi nào? Gửi ảnh đi.",
+   "rd": "뚜이 나오? 그이 안 디.",
+   "ko": "어떤 가방? 사진 보내줘.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Túi",
+     "túi",
+     "뚜이"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "Gửi",
+     "gửi",
+     "그이"
+    ],
+    [
+     "ảnh",
+     "ảnh",
+     "안"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Cái này đây. Hơi đắt.",
+   "rd": "까이 나이 더이. 허이 닷.",
+   "ko": "이거야. 좀 비싸.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "Hơi",
+     "hơi",
+     "허이"
+    ],
+    [
+     "đắt",
+     "đắt",
+     "닷"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Anh mua rồi. Giao tới nhà em.",
+   "rd": "안 무어 조이. 자오 떠이 냐 엠.",
+   "ko": "내가 이미 샀어. 네 집으로 보낼게.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ơ thật à? Cảm ơn anh quá.",
+   "rd": "어 텃 아? 깜 언 안 꽈.",
+   "ko": "어 진짜야? 정말 고마워.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thật",
+     "thật",
+     "텃"
+    ],
+    [
+     "Cảm ơn",
+     "cảm ơn",
+     "깜 언"
+    ]
+   ],
+   "emotion": "surprised"
+  }
+ ],
+ "f_written": false,
+ "cliff": "L1"
+}

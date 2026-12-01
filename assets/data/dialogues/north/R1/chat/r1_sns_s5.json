@@ -1,0 +1,220 @@
+{
+ "id": "r1_sns_s5",
+ "region": "R1",
+ "variant": "north",
+ "place": "chat",
+ "purpose": [
+  "chat"
+ ],
+ "domain": [
+  "chat"
+ ],
+ "title": "커피 사진 댓글",
+ "emoji": "💬",
+ "scene": "SNS. 카페 추천하다 오늘 만남 제안",
+ "speakers": {
+  "A": "{name}",
+  "B": "SNS 에서 댓글·디엠을 주고받는 사람"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Cà phê này ngon không anh?",
+   "rd": "까 페 나이 응온 콩 안?",
+   "ko": "이 커피 맛있어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cà phê",
+     "cà phê",
+     "까 페"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Ngon lắm, quán ở gần đây thôi.",
+   "rd": "응온 람, 꽌 어 건 더이 토이.",
+   "ko": "엄청 맛있어, 여기 근처 가게야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "quán",
+     "quán",
+     "꽌"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "gần",
+     "gần",
+     "건"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Cho xin địa chỉ với.",
+   "rd": "쪼 씬 디어 찌 버이.",
+   "ko": "주소 좀 알려줘.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "địa chỉ",
+     "địa chỉ",
+     "디어 찌"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Tớ đang ở đấy luôn đây này.",
+   "rd": "떠 당 어 더이 루온 더이 나이.",
+   "ko": "지금 내가 거기 있어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ơ thế à? Mấy giờ đóng cửa thế?",
+   "rd": "어 테 아? 머이 저 동 끄어 테?",
+   "ko": "어 그래? 몇 시까지 해?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "giờ",
+     "giờ",
+     "저"
+    ],
+    [
+     "đóng cửa",
+     "đóng cửa",
+     "동 끄어"
+    ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😮"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Còn một tiếng nữa mới đóng.",
+   "rd": "꼰 못 띠엥 느어 머이 동.",
+   "ko": "아직 한 시간 남았어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "đóng",
+     "đóng",
+     "동"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Tớ chạy qua được không?",
+   "rd": "떠 짜이 꽈 득 콩?",
+   "ko": "내가 달려가도 될까?",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Được nhé, tớ giữ chỗ cho cậu.",
+   "rd": "득 녜, 떠 저 쪼 쪼 꺼우.",
+   "ko": "괜찮아, 자리 맡아둘게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "giữ",
+     "giữ",
+     "저"
+    ],
+    [
+     "chỗ",
+     "chỗ",
+     "쪼"
+    ]
+   ],
+   "emotion": "cheerful"
+  }
+ ],
+ "f_written": false,
+ "cliff": "L1"
+}

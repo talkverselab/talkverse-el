@@ -23,7 +23,7 @@ void main() {
 
   test('1단계 주제 — 편 폴더가 주제, 연애에 플러팅 편·문장 카드가 끼고 따로 메뉴는 없다', () async {
     final by = await loadDomains(DialogueLevel.all[0]);
-    expect(by.keys.take(4).toList(), ['travel', 'life', 'friends', 'love']);
+    expect(by.keys.take(5).toList(), ['chat', 'travel', 'life', 'friends', 'love']); // chat = L1 채팅 회화(12-01)
     final love = by['love']!;
     expect(love.where((x) => x.repo == DialogueRepository.flirt).length, 10);
     expect(love.where((x) => x.cardCat != null).map((x) => x.cardCat).toSet(), {'praise', 'date'});
@@ -31,7 +31,7 @@ void main() {
     expect(by['friends']!.where((x) => x.cardCat != null).map((x) => x.cardCat).toList(), ['cafe']); // 술자리·클럽 묶음은 감춤
     expect(by.values.expand((x) => x).any((x) => x.cardCat == 'pub' || x.cardCat == 'club'), isFalse);
     final total = by.values.expand((x) => x).where((x) => x.repo == DialogueRepository.fresh).length;
-    expect(total, 125);
+    expect(total, 155);
   });
 
   test('2단계 주제 — 챗 대화의 topic', () async {

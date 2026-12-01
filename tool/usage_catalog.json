@@ -1,5 +1,5 @@
 {
- "build": 192,
+ "build": 195,
  "pages": [
   {
    "page": "r1_cafe_s1",
@@ -625,6 +625,156 @@
    "page": "r1_office_s8",
    "tier": "free",
    "title": "마이크"
+  },
+  {
+   "page": "r1_rand_s1",
+   "tier": "free",
+   "title": "배고픈 밤 음식 얘기"
+  },
+  {
+   "page": "r1_rand_s2",
+   "tier": "free",
+   "title": "강아지 얘기하다 웃음"
+  },
+  {
+   "page": "r1_rand_s3",
+   "tier": "free",
+   "title": "공부 포기하려다 만남"
+  },
+  {
+   "page": "r1_rand_s4",
+   "tier": "free",
+   "title": "같은 고민 발견"
+  },
+  {
+   "page": "r1_rand_s5",
+   "tier": "free",
+   "title": "심쿵 인사"
+  },
+  {
+   "page": "r1_rand_s6",
+   "tier": "free",
+   "title": "오늘 저녁 뭐 먹어요?"
+  },
+  {
+   "page": "r1_rand_s7",
+   "tier": "free",
+   "title": "베트남어 공부 중이에요"
+  },
+  {
+   "page": "r1_rand_s8",
+   "tier": "free",
+   "title": "오늘 날씨 어때요?"
+  },
+  {
+   "page": "r1_rand_s9",
+   "tier": "free",
+   "title": "요즘 뭐 봐요?"
+  },
+  {
+   "page": "r1_rand_s10",
+   "tier": "free",
+   "title": "몇 살이에요?"
+  },
+  {
+   "page": "r1_sns_s1",
+   "tier": "free",
+   "title": "댓글로 시작된 반미 이야기"
+  },
+  {
+   "page": "r1_sns_s2",
+   "tier": "free",
+   "title": "고양이 사진에 단 댓글"
+  },
+  {
+   "page": "r1_sns_s3",
+   "tier": "free",
+   "title": "여행 사진 디엠"
+  },
+  {
+   "page": "r1_sns_s4",
+   "tier": "free",
+   "title": "노래 추천 디엠"
+  },
+  {
+   "page": "r1_sns_s5",
+   "tier": "free",
+   "title": "커피 사진 댓글"
+  },
+  {
+   "page": "r1_sns_s6",
+   "tier": "free",
+   "title": "카페 사진 댓글"
+  },
+  {
+   "page": "r1_sns_s7",
+   "tier": "free",
+   "title": "비 오는 날 디엠"
+  },
+  {
+   "page": "r1_sns_s8",
+   "tier": "free",
+   "title": "고양이 영상 댓글"
+  },
+  {
+   "page": "r1_sns_s9",
+   "tier": "free",
+   "title": "식당 추천 댓글"
+  },
+  {
+   "page": "r1_sns_s10",
+   "tier": "free",
+   "title": "언어 공부 디엠"
+  },
+  {
+   "page": "r1_text_s1",
+   "tier": "free",
+   "title": "카페 약속"
+  },
+  {
+   "page": "r1_text_s2",
+   "tier": "free",
+   "title": "음식 사진"
+  },
+  {
+   "page": "r1_text_s3",
+   "tier": "free",
+   "title": "주말 나들이"
+  },
+  {
+   "page": "r1_text_s4",
+   "tier": "free",
+   "title": "드라마 추천"
+  },
+  {
+   "page": "r1_text_s5",
+   "tier": "free",
+   "title": "쇼핑 이야기"
+  },
+  {
+   "page": "r1_text_s6",
+   "tier": "free",
+   "title": "점심 뭐 먹지"
+  },
+  {
+   "page": "r1_text_s7",
+   "tier": "free",
+   "title": "주말 약속"
+  },
+  {
+   "page": "r1_text_s8",
+   "tier": "free",
+   "title": "영화 추천"
+  },
+  {
+   "page": "r1_text_s9",
+   "tier": "free",
+   "title": "언어 연습"
+  },
+  {
+   "page": "r1_text_s10",
+   "tier": "free",
+   "title": "선물 고민"
   },
   {
    "page": "r1_1",

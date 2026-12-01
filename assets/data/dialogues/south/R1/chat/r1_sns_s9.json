@@ -1,0 +1,244 @@
+{
+ "id": "r1_sns_s9",
+ "region": "R1",
+ "variant": "south",
+ "place": "chat",
+ "purpose": [
+  "chat"
+ ],
+ "domain": [
+  "chat"
+ ],
+ "title": "식당 추천 댓글",
+ "emoji": "💬",
+ "scene": "SNS. 추천한 곳이 사실 내가 일하는 식당이었다",
+ "speakers": {
+  "A": "{name}",
+  "B": "SNS 에서 댓글·디엠을 주고받는 사람"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [],
+ "b_gender": "male",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Anh biết quán cơm ngon hông?",
+   "rd": "안 비엣 꽌 껌 응온 홍?",
+   "ko": "형 맛있는 밥집 알아?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "quán",
+     "quán",
+     "꽌"
+    ],
+    [
+     "cơm",
+     "cơm",
+     "껌"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Có một quán gần đây nè.",
+   "rd": "꼬 못 꽌 건 더이 네.",
+   "ko": "여기 근처에 하나 있어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "quán",
+     "quán",
+     "꽌"
+    ],
+    [
+     "gần",
+     "gần",
+     "건"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Tên gì vậy?",
+   "rd": "뗀 이 버이?",
+   "ko": "이름이 뭐야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tên",
+     "tên",
+     "뗀"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Quán nhỏ, cơm rất ngon.",
+   "rd": "꽌 뇨, 껌 럿 응온.",
+   "ko": "작은 집인데 밥이 진짜 맛있어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Quán",
+     "quán",
+     "꽌"
+    ],
+    [
+     "nhỏ",
+     "nhỏ",
+     "뇨"
+    ],
+    [
+     "cơm",
+     "cơm",
+     "껌"
+    ],
+    [
+     "rất",
+     "rất",
+     "럿"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Giá mắc hông?",
+   "rd": "야 막 홍?",
+   "ko": "비싸?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Giá",
+     "giá",
+     "야"
+    ],
+    [
+     "mắc",
+     "mắc",
+     "막"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Hông mắc đâu, vừa phải.",
+   "rd": "홍 막 더우, 브어 파이.",
+   "ko": "안 비싸, 적당해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mắc",
+     "mắc",
+     "막"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "vừa phải",
+     "vừa phải",
+     "브어 파이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Vậy tui ghé thử nha.",
+   "rd": "버이 뚜이 개 트 냐.",
+   "ko": "그럼 한번 가볼게.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "ghé",
+     "ghé",
+     "개"
+    ],
+    [
+     "thử",
+     "thử",
+     "트"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Tui làm ở đó đó.",
+   "rd": "뚜이 람 어 도 도.",
+   "ko": "내가 거기서 일해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  }
+ ],
+ "f_written": false,
+ "cliff": "L1"
+}
