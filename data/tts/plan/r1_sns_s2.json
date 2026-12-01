@@ -1,0 +1,32 @@
+{
+ "ep": "r1_sns_s2",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": [
+   "gentle"
+  ],
+  "2": [
+   "gentle"
+  ],
+  "3": [
+   "surprised"
+  ],
+  "4": [
+   "gentle"
+  ],
+  "5": [
+   "cheerful"
+  ],
+  "6": [
+   "cheerful"
+  ],
+  "7": [
+   "gentle"
+  ],
+  "8": [
+   "gentle"
+  ]
+ }
+}

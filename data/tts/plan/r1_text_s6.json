@@ -1,0 +1,32 @@
+{
+ "ep": "r1_text_s6",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": [
+   "surprised"
+  ],
+  "2": [
+   "gentle"
+  ],
+  "3": [
+   "cheerful"
+  ],
+  "4": [
+   "cheerful"
+  ],
+  "5": [
+   "gentle"
+  ],
+  "6": [
+   "surprised"
+  ],
+  "7": [
+   "cheerful"
+  ],
+  "8": [
+   "gentle"
+  ]
+ }
+}
