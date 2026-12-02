@@ -9,16 +9,27 @@ R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 VOICE = {'south': 'sg_female_thaotrinh_full_48k-fhg', 'north': 'hn_female_ngochuyen_full_48k-fhg'}
 FORCE = '--force' in sys.argv
 token = os.environ['VBEE_TOKEN']; app = os.environ.get('VBEE_APP_ID', ''); n = 0
-for u in json.load(open(f'{R}/assets/data/alphabet/vi_sounds.json', encoding='utf-8'))['units']:
-    for d, v in VOICE.items():
-        out = f'{R}/assets/audio/alpha/{d}/{u["key"]}.mp3'
-        if os.path.exists(out) and not FORCE:
-            continue
+from concurrent.futures import ThreadPoolExecutor
+D = json.load(open(f'{R}/assets/data/alphabet/vi_sounds.json', encoding='utf-8'))
+# 글자 소리(소리 이름 + 예시) = <key>.mp3, 예시 낱말 소리 = <w번호>.mp3(meta.words — tools/build_alpha_examples_vi.py)
+jobs = [(u['key'], u.get('say') or f"{u['example']}.", True) for u in D['units']] + [(f, w + '.', False) for f, w in D['meta'].get('words', {}).items()]
+todo = [(d, v, name, text) for name, text, letter in jobs for d, v in VOICE.items()
+        if not os.path.exists(f'{R}/assets/audio/alpha/{d}/{name}.mp3') or (FORCE and letter)]
+
+
+def make(j):
+    d, v, name, text = j
+    try:
         with tempfile.TemporaryDirectory() as td:
             w = f'{td}/a.wav'
-            synth(token, app, v, u.get('say') or f"{u['example']}.", w)
+            synth(token, app, v, text, w)
             subprocess.run(['ffmpeg', '-y', '-i', w, '-af', 'silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse,loudnorm=I=-18:TP=-1.5',
-                            '-ar', '24000', '-ac', '1', '-b:a', '64k', out], check=True, capture_output=True)
-        n += 1
-        print(d, u['key'], flush=True)
-print('만듦', n)
+                            '-ar', '24000', '-ac', '1', '-b:a', '48k', f'{R}/assets/audio/alpha/{d}/{name}.mp3'], check=True, capture_output=True)
+        return None
+    except Exception as e:
+        return f'{d}/{name} {text} {str(e)[:80]}'
+
+
+with ThreadPoolExecutor(6) as ex:
+    errs = [e for e in ex.map(make, todo) if e]
+print('만듦', len(todo) - len(errs), '실패', len(errs), errs[:5])

@@ -80,17 +80,31 @@ class AlphabetData {
 
 /// 알파벳·발음 메뉴 한 칸(`vi_sounds.json`) — 모음·자음·겹자음·끝소리·성조.
 /// ipaS·ipaN = 남부·북부 대표 발음, dialect = 남북 차이 한 줄(같으면 빈 값), place = 조음 위치.
+/// 예시 낱말 하나 — f = 소리 파일 이름(audio/alpha/<south|north>/<f>.mp3), lv = 절벽 구간.
+class SoundWord {
+  final String w, ko, rd, lv, f;
+  const SoundWord(this.w, this.ko, this.rd, this.lv, this.f);
+  factory SoundWord.fromJson(Map<String, dynamic> j) =>
+      SoundWord(j['w'] as String? ?? '', j['ko'] as String? ?? '', j['rd'] as String? ?? '', j['lv'] as String? ?? '', j['f'] as String? ?? '');
+  String audio(bool south) => 'audio/alpha/${south ? 'south' : 'north'}/$f.mp3';
+}
+
 class SoundUnit {
   final String key, group, glyph, name, example, exampleKo, ipaS, ipaN, place, koSim, koDiff, dialect, why, placeN;
+  final List<SoundWord> examples; // 그 글자가 든 낱말(L0·L1 우선)
+  final Map<String, SoundWord> tones; // 성조(ngang·huyen·sac·hoi·nga·nang)마다 한 낱말
   final int step; // 가르치는 차례: 1 모양이 다른 글자 · 2 소리가 다른 글자 · 3 비슷한 글자 · 4 끝소리 · 5 성조
-  const SoundUnit({this.why = '', this.step = 3, this.placeN = '', required this.key, required this.group, required this.glyph, required this.name, required this.example, required this.exampleKo,
+  const SoundUnit({this.why = '', this.step = 3, this.placeN = '', this.examples = const [], this.tones = const {}, required this.key, required this.group, required this.glyph, required this.name, required this.example, required this.exampleKo,
       required this.ipaS, required this.ipaN, required this.place, required this.koSim, required this.koDiff, required this.dialect});
 
   factory SoundUnit.fromJson(Map<String, dynamic> j) {
     String s(String k) => j[k] as String? ?? '';
     return SoundUnit(key: s('key'), group: s('group'), glyph: s('glyph'), name: s('name'), example: s('example'), exampleKo: s('exampleKo'),
         ipaS: s('ipaS'), ipaN: s('ipaN'), place: s('place'), koSim: s('koSim'), koDiff: s('koDiff'), dialect: s('dialect'),
-        why: s('why'), placeN: s('placeN'), step: (j['step'] as num?)?.toInt() ?? 3);
+        why: s('why'), placeN: s('placeN'),
+        examples: [for (final e in (j['examples'] as List? ?? const [])) SoundWord.fromJson(e as Map<String, dynamic>)],
+        tones: {for (final e in ((j['tones'] as Map?) ?? const {}).entries) e.key as String: SoundWord.fromJson(e.value as Map<String, dynamic>)},
+        step: (j['step'] as num?)?.toInt() ?? 3);
   }
 
   bool get differs => ipaS != ipaN;

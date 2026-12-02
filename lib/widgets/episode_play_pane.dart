@@ -24,7 +24,8 @@ class EpisodePlayPane extends StatefulWidget {
   final String emoji; // 장면 카드용(목록 종류별)
   final bool autoPlay;
   final VoidCallback? onDone; // 끝까지 들었을 때(지도 완주 표시)
-  const EpisodePlayPane({super.key, required this.dialogue, this.emoji = '💬', this.autoPlay = false, this.onDone});
+  final VoidCallback? onSpeak; // 끝 화면의 「문장 말하기로 복습」
+  const EpisodePlayPane({super.key, required this.dialogue, this.emoji = '💬', this.autoPlay = false, this.onDone, this.onSpeak});
 
   @override
   State<EpisodePlayPane> createState() => _EpisodePlayPaneState();
@@ -161,7 +162,7 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
       if (!_done) return body;
       return Stack(fit: StackFit.expand, children: [
         body,
-        _DoneOverlay(d: d, onReplay: () => _goto(0, play: true), onClose: () => setState(() => _done = false)),
+        _DoneOverlay(d: d, onReplay: () => _goto(0, play: true), onClose: () => setState(() => _done = false), onSpeak: widget.onSpeak),
       ]);
     });
   }
@@ -536,7 +537,8 @@ class _SceneCard extends StatelessWidget {
 class _DoneOverlay extends StatefulWidget {
   final Dialogue d;
   final VoidCallback onReplay, onClose;
-  const _DoneOverlay({required this.d, required this.onReplay, required this.onClose});
+  final VoidCallback? onSpeak;
+  const _DoneOverlay({required this.d, required this.onReplay, required this.onClose, this.onSpeak});
   @override
   State<_DoneOverlay> createState() => _DoneOverlayState();
 }
@@ -593,11 +595,22 @@ class _DoneOverlayState extends State<_DoneOverlay> with SingleTickerProviderSta
                       ),
                   ]),
                 ],
-                const SizedBox(height: 10),
+                const SizedBox(height: 12),
+                if (widget.onSpeak != null)
+                  SizedBox(
+                    width: double.infinity,
+                    child: FilledButton.icon(
+                      key: const ValueKey('done-speak'),
+                      onPressed: widget.onSpeak,
+                      icon: const Icon(Icons.mic, size: 18),
+                      label: const Text('문장 말하기로 복습'),
+                    ),
+                  ),
+                const SizedBox(height: 4),
                 Row(children: [
                   TextButton.icon(onPressed: widget.onReplay, icon: const Icon(Icons.replay_rounded, size: 18), label: const Text('다시 듣기')),
                   const Spacer(),
-                  FilledButton(onPressed: widget.onClose, child: const Text('닫기')),
+                  (widget.onSpeak != null ? TextButton(onPressed: widget.onClose, child: const Text('닫기')) : FilledButton(onPressed: widget.onClose, child: const Text('닫기'))),
                 ]),
               ]),
             ),

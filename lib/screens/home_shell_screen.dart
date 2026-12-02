@@ -1,3 +1,4 @@
+import 'speaking_practice_screen.dart';
 import 'package:flutter/material.dart';
 
 import '../core/app_prefs.dart';
@@ -479,6 +480,16 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
       _sec('오늘의 한마디'),
       _hero(),
       _sec('복습'),
+      _row(
+        context,
+        '🎙',
+        AppTheme.green2,
+        '문장 말하기',
+        '학습한 회화를 뜻만 보고 말하기 · 10초·5초·3초',
+        (_) => const SpeakingPracticeScreen(),
+        full: true,
+        key: const ValueKey('home-speaking'),
+      ),
       _row(
         context,
         '📝',

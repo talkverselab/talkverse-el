@@ -58,7 +58,8 @@ const _vowelSpot = {
 class _AlphabetScreenState extends State<AlphabetScreen> {
   final _future = AlphabetRepository.instance.sounds();
   AudioPlayer? _player; // 처음 소리를 낼 때 만든다
-  int _i = 0; // 글자 띠에서 고른 칸(가르치는 차례대로 한 줄)
+  int _step = 1; // 1 모양이 다른 글자 · 2 소리가 다른 글자 · 3 나머지
+  int _i = 0; // 그 단계의 글자 띠에서 고른 칸
   bool _south = AppPrefs.isSouth;
 
   @override
@@ -75,6 +76,18 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
       await p.play(AssetSource(u.audio(_south)));
     } catch (_) {
       SpeechService.instance.speak(u.example); // 소리 파일이 없으면 기기 음성
+    }
+  }
+
+  /// 예시 낱말 하나를 읽는다.
+  Future<void> _say(SoundWord w) async {
+    if (AlphabetScreen.muted) return;
+    try {
+      final p = _player ??= (AudioPlayer()..audioCache = AudioCache(prefix: audioPrefix));
+      await p.stop();
+      await p.play(AssetSource(w.audio(_south)));
+    } catch (_) {
+      SpeechService.instance.speak(w.w);
     }
   }
 
@@ -103,12 +116,45 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
           if (!snap.hasData) {
             return Center(child: snap.hasError ? Text('데이터를 불러오지 못했어요\n${snap.error}') : const CircularProgressIndicator());
           }
-          final units = snap.data!.$2;
+          // 남부는 hỏi 와 ngã 가 같은 소리라 성조가 다섯 — ngã 칸을 띠에서 뺀다
+          final units = snap.data!.$2.where((x) => x.step == _step && !(_south && x.key == 't_nga')).toList();
           final u = units[_i.clamp(0, units.length - 1)];
           final step = AlphabetRepository.instance.steps.where((s) => s.$1 == u.step).firstOrNull;
           return SafeArea(
             top: false,
             child: Column(children: [
+              Container(
+                color: AppTheme.paper,
+                padding: const EdgeInsets.fromLTRB(12, 8, 12, 0),
+                child: Row(children: [
+                  for (final (id, label, _) in AlphabetRepository.instance.steps)
+                    Expanded(
+                      child: Padding(
+                        padding: const EdgeInsets.symmetric(horizontal: 3),
+                        child: InkWell(
+                          key: ValueKey('alpha-step-$id'),
+                          borderRadius: BorderRadius.circular(10),
+                          onTap: () => setState(() {
+                            _step = id;
+                            _i = 0;
+                          }),
+                          child: Container(
+                            padding: const EdgeInsets.symmetric(vertical: 8, horizontal: 4),
+                            decoration: BoxDecoration(
+                              color: _step == id ? AppTheme.accent.withValues(alpha: 0.1) : AppTheme.card,
+                              borderRadius: BorderRadius.circular(10),
+                              border: Border.all(color: _step == id ? AppTheme.accent : AppTheme.line, width: _step == id ? 1.6 : 1),
+                            ),
+                            child: Column(children: [
+                              Text('$id단계', style: TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: _step == id ? AppTheme.accentInk : AppTheme.muted)),
+                              Text(label, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: 12.5, fontWeight: FontWeight.w700, color: _step == id ? AppTheme.accentInk : AppTheme.ink2)),
+                            ]),
+                          ),
+                        ),
+                      ),
+                    ),
+                ]),
+              ),
               _letterBar(units), // 1. 글자 띠 — 고르면 바로 소리
               Expanded(
                 child: ListView(
@@ -118,6 +164,8 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
                     const SizedBox(height: 12),
                     _cells(u), // 3. 네 칸
                     const SizedBox(height: 12),
+                    if (u.examples.length > 1) ...[_examples(u), const SizedBox(height: 12)],
+                    if (u.tones.isNotEmpty) ...[_tones(u), const SizedBox(height: 12)],
                     _usage(u), // 4. 읽는 법 카드
                     if (_placeArtic[u.placeOf(_south)] != null || u.place == 'vowel') ...[
                       const SizedBox(height: 12),
@@ -141,7 +189,7 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
           scrollDirection: Axis.horizontal,
           padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 12),
           itemCount: units.length,
-          separatorBuilder: (_, i) => SizedBox(width: units[i].step != units[i + 1].step ? 22 : 8), // 차례가 바뀌는 곳은 띄운다
+          separatorBuilder: (_, i) => SizedBox(width: units[i].group != units[i + 1].group && _step == 3 ? 22 : 8), // 3단계는 글자·끝소리·성조 사이를 띄운다
           itemBuilder: (_, i) {
             final on = i == _i;
             return GestureDetector(
@@ -183,7 +231,7 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
               Text('${u.glyph} · ${u.group == 'tone' ? '성조 ${u.name}' : u.group == 'final' ? '끝소리' : u.name}',
                   style: const TextStyle(fontSize: 17, fontWeight: FontWeight.bold, color: AppTheme.accentInk)),
               const SizedBox(height: 2),
-              Text('IPA [${u.ipa(_south)}] · ${_south ? '남부' : '북부'}${stepName == null ? '' : '   $stepNo. $stepName'}',
+              Text('IPA [${u.ipa(_south)}] · ${_south ? '남부' : '북부'}',
                   style: TextStyle(fontSize: 12, color: AppTheme.ink2, fontFamily: AppTheme.mono)),
             ]),
           ),
@@ -206,7 +254,12 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
         Expanded(child: _cell('한글로', ko, h, small: ko.length > 3)),
       ]),
       const SizedBox(height: 8),
-      _cell('예시', u.example, h, accent: true, sub: u.exampleKo),
+      InkWell(
+        key: const ValueKey('alpha-example'),
+        borderRadius: BorderRadius.circular(14),
+        onTap: () => u.examples.isEmpty ? _play(u) : _say(u.examples.first), // 예시 칸을 누르면 낱말을 읽어 준다
+        child: _cell('예시 🔊', u.example, h, accent: true, sub: u.exampleKo),
+      ),
     ]);
   }
 
@@ -232,6 +285,45 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
         ),
       ]),
     );
+  }
+
+  Widget _chip(SoundWord w, {String? label}) => InkWell(
+        borderRadius: BorderRadius.circular(10),
+        onTap: () => _say(w),
+        child: Container(
+          padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+          decoration: BoxDecoration(color: AppTheme.card, borderRadius: BorderRadius.circular(10), border: Border.all(color: AppTheme.line)),
+          child: Column(mainAxisSize: MainAxisSize.min, children: [
+            if (label != null) Text(label, style: const TextStyle(fontSize: 10.5, fontWeight: FontWeight.w800, color: AppTheme.accentInk)),
+            Text(w.w, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: AppTheme.ink)),
+            Text(w.ko, style: const TextStyle(fontSize: 11.5, color: AppTheme.ink2)),
+          ]),
+        ),
+      );
+
+  /// 그 글자가 든 낱말들(L0·L1 우선) — 누르면 읽어 준다.
+  Widget _examples(SoundUnit u) => _box(Icons.volume_up_outlined, '예시 낱말 ${u.examples.length}개 · 누르면 읽어 줘요', [
+        Wrap(spacing: 8, runSpacing: 8, children: [for (final w in u.examples) _chip(w)]),
+      ]);
+
+  /// 성조마다 한 낱말 — 남부는 다섯(hỏi = ngã), 북부는 여섯.
+  Widget _tones(SoundUnit u) {
+    const names = {'ngang': 'ngang', 'huyen': 'huyền', 'sac': 'sắc', 'hoi': 'hỏi', 'nga': 'ngã', 'nang': 'nặng'};
+    final chips = <Widget>[];
+    for (final k in names.keys) {
+      final w = u.tones[k];
+      if (_south && k == 'nga') continue; // 남부: ngã 는 hỏi 칸에 함께
+      if (_south && k == 'hoi') {
+        final n = u.tones['nga'];
+        if (w != null) chips.add(_chip(w, label: 'hỏi = ngã'));
+        if (n != null) chips.add(_chip(n, label: w == null ? 'hỏi = ngã' : '〃 (ngã)'));
+        continue;
+      }
+      if (w != null) chips.add(_chip(w, label: names[k]));
+    }
+    return _box(Icons.graphic_eq, _south ? '성조별 예시 · 남부는 다섯 성조' : '성조별 예시 · 북부는 여섯 성조', [
+      Wrap(spacing: 8, runSpacing: 8, children: chips),
+    ]);
   }
 
   Widget _usage(SoundUnit u) {
@@ -260,7 +352,7 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
               ? VowelChart(vowel: _vowelSpot[u.key] ?? 'a', color: AppTheme.accent)
               : svg != null
                   ? AspectRatio(
-                      aspectRatio: 96 / 118,
+                      aspectRatio: 173 / 245,
                       child: SvgPicture.asset('assets/images/sagittal/$svg.svg', package: assetPackage, key: ValueKey('sagittal-$svg'), fit: BoxFit.contain),
                     )
                   : MouthSection(place: _placeArtic[place]!, color: AppTheme.accent),
@@ -269,7 +361,7 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
       if (!vowel && svg != null)
         const Padding(
           padding: EdgeInsets.only(top: 4),
-          child: Center(child: Text('옆에서 본 입 안 · 오른쪽이 입술', style: TextStyle(fontSize: 11.5, color: AppTheme.muted))),
+          child: Center(child: Text('옆에서 본 얼굴 · 오른쪽이 입술', style: TextStyle(fontSize: 11.5, color: AppTheme.muted))),
         ),
       const SizedBox(height: 6),
       Center(child: Text('IPA  남부 [${u.ipaS}] · 북부 [${u.ipaN}]', style: TextStyle(fontSize: 13, color: AppTheme.ink2, fontFamily: AppTheme.mono))),
