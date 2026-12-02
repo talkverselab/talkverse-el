@@ -1,5 +1,7 @@
 {
 "files": {
+"cliff/levels_vi.json": "fbdc5e376252",
+"cliff/words_vi.json": "a109d5a66043",
 "dialogues/north/R1/chat/r1_rand_s1.json": "4b167ef67747",
 "dialogues/north/R1/chat/r1_rand_s10.json": "533893b8de83",
 "dialogues/north/R1/chat/r1_rand_s2.json": "b9c14767dfb7",
@@ -224,7 +226,19 @@
 "functionwords/vi_functionwords.json": "4155d726af57",
 "grammar/sense_course.json": "d55f64297562",
 "map_places.json": "597018da996d",
-"particles/vi_particles.json": "7c4405f08fd9"
+"particles/vi_particles.json": "7c4405f08fd9",
+"sentences/addr/vi_l0_anh.json": "afb011b457ba",
+"sentences/addr/vi_l0_chi.json": "c768526fa9e7",
+"sentences/addr/vi_l0_em.json": "a026f827e742",
+"sentences/addr/vi_l0_north_anh.json": "9eabbe6a7bc4",
+"sentences/addr/vi_l0_north_chi.json": "70fe8539c0e7",
+"sentences/addr/vi_l0_north_em.json": "e90d4348e2cd",
+"sentences/addr/vi_l0_north_toi.json": "02449b09e0e7",
+"sentences/addr/vi_l0_toi.json": "445364647a15",
+"sentences/vi_l0_sentences.json": "488540eee937",
+"sentences/vi_ns_diff.json": "88c32727ff93",
+"sentences/vi_r1_sentences.json": "695146e9f9ca",
+"sentences/vi_scene_cards.json": "4e81165e3fa3"
 },
-"rev": 35
+"rev": 36
 }

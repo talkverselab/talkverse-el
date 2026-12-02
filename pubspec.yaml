@@ -93,6 +93,7 @@ flutter:
     - assets/data/sentences/addr/
     - assets/data/words/
     - assets/data/freq/
+    - assets/data/cliff/
     - assets/data/script_rev.json
     - assets/data/curriculum_vi.json
     - assets/data/tone_drill.json

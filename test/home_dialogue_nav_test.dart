@@ -21,23 +21,22 @@ void main() {
     expect(interleave(base, const []).length, 9);
   });
 
-  test('1단계 주제 — 편 폴더가 주제, 연애에 플러팅 편·문장 카드가 끼고 따로 메뉴는 없다', () async {
-    final by = await loadDomains(DialogueLevel.all[0]);
-    expect(by.keys.take(5).toList(), ['chat', 'travel', 'life', 'friends', 'love']); // chat = L1 채팅 회화(12-01)
-    final love = by['love']!;
+  test('단계 = 절벽구간 L1~L4 — 편 파일의 cliff 로 나뉘고, 옛 묶음(챗 대화·플러팅·문장 카드)은 L2 안에 낀다', () async {
+    expect([for (final l in DialogueLevel.all) l.code], ['L1', 'L2', 'L3', 'L4']);
+    final all = [for (final l in DialogueLevel.all) await loadDomains(l)];
+    int fresh(Map<String, List<DomainItem>> by) => by.values.expand((x) => x).where((x) => x.repo == DialogueRepository.fresh).length;
+    expect(all.map(fresh).reduce((a, b) => a + b), 155); // 새 회화 전체가 어느 한 단계에 들어 있다
+    expect(all.every((by) => fresh(by) > 0), isTrue);
+    final l2 = all[1];
+    final love = l2['love']!;
     expect(love.where((x) => x.repo == DialogueRepository.flirt).length, 10);
     expect(love.where((x) => x.cardCat != null).map((x) => x.cardCat).toSet(), {'praise', 'date'});
-    expect(love.take(4).every((x) => x.repo == DialogueRepository.fresh), isTrue); // 앞 4편은 본편
-    expect(by['friends']!.where((x) => x.cardCat != null).map((x) => x.cardCat).toList(), ['cafe']); // 술자리·클럽 묶음은 감춤
-    expect(by.values.expand((x) => x).any((x) => x.cardCat == 'pub' || x.cardCat == 'club'), isFalse);
-    final total = by.values.expand((x) => x).where((x) => x.repo == DialogueRepository.fresh).length;
-    expect(total, 155);
-  });
-
-  test('2단계 주제 — 챗 대화의 topic', () async {
-    final by = await loadDomains(DialogueLevel.all[1]);
-    expect(by.values.expand((x) => x).length, 50);
-    expect(by.keys.first, '언어교류앱');
+    expect(l2.values.expand((x) => x).where((x) => x.repo == DialogueRepository.r2).length, 50); // 옛 챗 대화
+    expect(l2.values.expand((x) => x).any((x) => x.cardCat == 'pub' || x.cardCat == 'club'), isFalse); // 술자리·클럽 묶음은 감춤
+    for (final k in [0, 2, 3]) {
+      expect(all[k].values.expand((x) => x).every((x) => x.repo == DialogueRepository.fresh), isTrue); // 다른 단계에는 옛 묶음이 없다
+    }
+    expect(all[0].keys.first, 'chat'); // L1 = 채팅
   });
 
   for (final size in [const Size(300, 800), const Size(390, 844), const Size(1024, 768)]) {
@@ -74,14 +73,14 @@ void main() {
     await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 800)));
     await t.pump();
     await t.pump(const Duration(milliseconds: 300));
-    expect(find.text('1단계 · 기초 회화'), findsOneWidget);
-    expect(find.text('2단계 · 채팅'), findsOneWidget);
+    expect(find.text('L1 · 챗으로 갈 수 있는 교두보'), findsOneWidget);
+    expect(find.text('L2 · 친구를 만들 수 있는 교두보'), findsOneWidget);
     expect(find.text('연애'), findsNothing); // 주제는 레벨에 들어가야 나온다
-    await t.tap(find.byKey(const ValueKey('dlg-level-R1')));
+    await t.tap(find.byKey(const ValueKey('dlg-level-L2')));
     await t.pump();
     await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 300)));
     await t.pump(const Duration(milliseconds: 500));
-    expect(find.byKey(const ValueKey('dlg-map-R1')), findsOneWidget); // 레벨에 들어오면 도메인 지도가 먼저
+    expect(find.byKey(const ValueKey('dlg-map-L2')), findsOneWidget); // 레벨에 들어오면 도메인 지도가 먼저
     await t.scrollUntilVisible(find.byKey(const ValueKey('dlg-domain-love')), 300, scrollable: find.byType(Scrollable).first);
     expect(find.text('연애'), findsOneWidget);
     await t.tap(find.byKey(const ValueKey('dlg-domain-love')));

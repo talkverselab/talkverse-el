@@ -1,3 +1,4 @@
+import '../services/script_sync.dart';
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
@@ -61,7 +62,7 @@ class KeyboardData {
     return out;
   }
 
-  static Future<List<TypeSet>> _load(String addr, bool south) async => parse(await loadAssetString(wordAsset), await loadAssetString(sentenceAsset(addr, south)));
+  static Future<List<TypeSet>> _load(String addr, bool south) async => parse(await loadAssetString(wordAsset), await ScriptSync.instance.load(sentenceAsset(addr, south).replaceFirst('assets/data/', '')));
 }
 
 /// 다 쳐 본 묶음(묶음 id) — 저장 키는 언어 접두.

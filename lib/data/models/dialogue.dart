@@ -99,6 +99,9 @@ class Dialogue {
   /// 주제 묶음(새 회화: 편 파일 폴더 이름 friends·life·love·travel·work·culture·study). 옛 묶음은 빈 문자열.
   final String domain;
 
+  /// 절벽구간 단계(L1~L4, 편 파일의 `cliff`). 옛 묶음은 빈 문자열.
+  final String cliff;
+
   /// 편 참조 문자열 — 지도·이어서 읽기·장면 컷 매니페스트가 쓰는 값.
   String get ref => key ?? '$id';
 
@@ -113,6 +116,7 @@ class Dialogue {
     required this.lines,
     this.targets = const [],
     this.domain = '',
+    this.cliff = '',
   }) : sceneM = scene;
 
   static List<Lemma>? _lemmas(dynamic v) =>
@@ -129,6 +133,7 @@ class Dialogue {
     final tw = turns.where((t) => t['twist'] == true).firstOrNull;
     return Dialogue(
       domain: domain,
+      cliff: j['cliff'] as String? ?? '',
       key: j['id'] as String,
       scene: j['scene'] as String? ?? '',
       sceneF: j['scene_f'] as String?,

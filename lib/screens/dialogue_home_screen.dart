@@ -15,20 +15,25 @@ import 'custom_script_screen.dart' show kCustomScriptLive, CustomScriptEntryCard
 import 'episode_screen.dart';
 import 'scene_flashcard_screen.dart';
 
-/// 회화 — 레벨 → 주제(도메인) → 편(사용자 지시 2026-11-25 「일본어 앱처럼 · 회화 도메인은 레벨에 들어가면 나오게」).
-/// 1단계 = 새 회화(R1, 편 파일 폴더가 주제) + 사이사이에 플러팅 팩 편·문장 카드 묶음, 2단계 = 챗 대화(R2, topic 이 주제).
-/// 옛 메뉴(플러팅 팩·챗 대화·카페 펍 클럽 회화)는 따로 두지 않고 여기 주제 목록 안에 끼운다.
+/// 회화 — 단계(L1~L4) → 주제(도메인) → 편. 단계는 절벽구간(2026-12-02 확정)이고 편 파일의 `cliff` 로 나뉜다.
+/// L1 챗으로 갈 수 있는 교두보 · L2 친구를 만들 수 있는 교두보 · L3 일상 회화 가능 · L4 원하는 분야의 이야기 가능.
+/// 옛 묶음(챗 대화 50편·플러팅 팩·문장 카드)은 따로 메뉴를 두지 않고 L2 의 주제 목록 안에 끼운다.
 class DialogueLevel {
   final String code, title, sub, emoji;
   final DialogueRepository repo;
   const DialogueLevel(this.code, this.title, this.sub, this.emoji, this.repo);
 
-  /// 이 레벨의 지도에 보일 회화 묶음(지도 자료 map_places.json 의 저장소 키).
-  Set<String> get mapRepos => code == 'R1' ? const {'new', 'flirt', 'r1'} : {repo.key};
+  /// 옛 묶음을 함께 보여 주는 단계.
+  bool get withLegacy => code == 'L2';
+
+  /// 이 단계의 지도에 보일 회화 묶음(지도 자료 map_places.json 의 저장소 키).
+  Set<String> get mapRepos => withLegacy ? const {'new', 'flirt', 'r1', 'r2'} : const {'new'};
 
   static final all = [
-    DialogueLevel('R1', '1단계 · 기초 회화', '여행·생활 8줄 회화 · 한 줄 3~12음절', '🌱', DialogueRepository.fresh),
-    DialogueLevel('R2', '2단계 · 채팅', '메신저로 친해지기 · 한 줄 최대 2문장', '💬', DialogueRepository.r2),
+    DialogueLevel('L1', 'L1 · 챗으로 갈 수 있는 교두보', '짧은 채팅 · 한 편 8줄', '🌱', DialogueRepository.fresh),
+    DialogueLevel('L2', 'L2 · 친구를 만들 수 있는 교두보', '연애 위주의 긴 채팅·대화', '💬', DialogueRepository.fresh),
+    DialogueLevel('L3', 'L3 · 일상 회화 가능', '카페·가게·길·회사의 장면 회화', '☕', DialogueRepository.fresh),
+    DialogueLevel('L4', 'L4 · 원하는 분야의 이야기', '여행·생활·연애·친구·일 주제별 회화', '🧭', DialogueRepository.fresh),
   ];
 }
 
@@ -82,13 +87,18 @@ List<DomainItem> interleave(List<DomainItem> base, List<DomainItem> extra, {int 
 
 /// 레벨의 주제 → 줄 목록. 방언을 바꾸면 다시 읽는다.
 Future<Map<String, List<DomainItem>>> loadDomains(DialogueLevel lv) async {
-  final list = await lv.repo.load();
+  final list = (await lv.repo.load()).where((d) => d.cliff == lv.code);
   final by = <String, List<DomainItem>>{};
   for (final d in list) {
     final key = d.domain.isNotEmpty ? d.domain : d.topic;
     by.putIfAbsent(key, () => []).add(DomainItem.episode(d, lv.repo));
   }
-  if (lv.code == 'R1') {
+  if (lv.withLegacy) {
+    try {
+      for (final d in await DialogueRepository.r2.load()) {
+        by.putIfAbsent(d.topic, () => []).add(DomainItem.episode(d, DialogueRepository.r2));
+      }
+    } catch (_) {}
     final extra = <String, List<DomainItem>>{};
     try {
       for (final d in await DialogueRepository.flirt.load()) {

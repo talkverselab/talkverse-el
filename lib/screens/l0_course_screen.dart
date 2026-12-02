@@ -1,3 +1,4 @@
+import '../services/script_sync.dart';
 import '../services/usage.dart';
 import 'dart:convert';
 
@@ -30,9 +31,7 @@ class L0Data {
   static const perDay = 20;
   static final Map<String, Future<List<L0Item>>> _f = {};
   static Future<List<L0Item>> load() =>
-      _f['${AppPrefs.regionKey}:${AppPrefs.addr}'] ??= loadAssetString(
-        KeyboardData.sentenceAsset(),
-      ).then(parse);
+      _f['${AppPrefs.regionKey}:${AppPrefs.addr}'] ??= ScriptSync.instance.load(KeyboardData.sentenceAsset().replaceFirst('assets/data/', '')).then(parse);   // 서버 원고가 새것이면 그것을(새 빌드 없이 문장 고침)
 
   /// 2일차 맨 위에 트는 「누적 복습」 소개 영상 — 서버에 올라와 있을 때만 보인다(새 빌드 없이 넣고 바꾼다).
   static const reviewVideoUrl =

@@ -4,13 +4,14 @@ import 'package:flutter/material.dart';
 
 import '../core/app_prefs.dart';
 import '../core/speech_service.dart';
+import '../services/script_sync.dart';
 import '../core/theme.dart';
 import '../services/art_service.dart';
 import '../widgets/abstract_glyph.dart';
 import '../services/content_sync.dart';
 import '../core/embed_env.dart';
 
-/// 절벽 단어 — 회화 빈도 1~2,000위를 절벽구간(R1~R5)별 20어 단원으로, 낱말은 네모 타일로 보여 준다(2026-11-07 공통 개편).
+/// 절벽 단어 — 자주 쓰는 낱말 1~2,888위를 절벽구간(L0A·L0B·L1~L4, 내부 키 R1~R6)별 20어 단원으로, 낱말은 네모 타일로 보여 준다(2026-11-07 공통 개편).
 /// 「회화 단어 포함」이면 회화 레마 중 2,000위 밖이고 단어 DB 에 있는 것이 「회화」 구간으로 뒤에 붙는다.
 /// 빈도표와 회화 레마 목록은 합치지 않고 화면에서만 잇는다. 자료 = `tools/freq/build_word_freq_vi.py`.
 class WordFreqScreen extends StatefulWidget {
@@ -20,10 +21,11 @@ class WordFreqScreen extends StatefulWidget {
   State<WordFreqScreen> createState() => _WordFreqScreenState();
 }
 
-/// 절벽 v2 절대 기준(누적 55/60/70/80%) 끝 순위, 음절 단위. R5 는 2,000위에서 끊는다.
-const kCliffs = [89, 115, 199, 362];
-const kWordCap = 2000;
-const kCapPct = 97.9;
+/// 절벽구간 끝 순위(2026-12-02 확정, 낱말 단위): L0A 93 · L0B 120 · L1 525 · L2 879 · L3 1,688 · L4 2,888(학습 범위 끝).
+/// 자료 = assets/data/cliff/(tools/freq/build_cliff_app_vi.py, 서버 원고로도 받는다).
+const kCliffs = [93, 120, 525, 879, 1688];
+const kWordCap = 2888;
+const kCapPct = 95.9;
 const kUnit = 20;
 
 const _regionColors = {
@@ -31,25 +33,27 @@ const _regionColors = {
   'R2': Color(0xFFF08C2E),
   'R3': Color(0xFFC79A00),
   'R4': AppTheme.langVi,
-  'R5': AppTheme.muted,
+  'R5': Color(0xFF3B82C4),
+  'R6': Color(0xFF7A55B8),
   'C': AppTheme.accent,
 };
 
-/// 화면 이름: 절벽 구간 R1~R5 → L0A·L0B·L1·L2·L3(사용자 12-01 — 「L0 문장 과정」이 앞 두 구간을 덮으므로 둘을 L0A·L0B 로 묶고 그다음부터 L1). 내부 키는 R1~R5 그대로.
-const kCliffNames = ['L0A', 'L0B', 'L1', 'L2', 'L3'];
+/// 화면 이름: 내부 키 R1~R6 → L0A·L0B·L1·L2·L3·L4.
+const kCliffNames = ['L0A', 'L0B', 'L1', 'L2', 'L3', 'L4'];
 String cliffLabel(String region) => region.startsWith('R') ? kCliffNames[int.parse(region.substring(1)) - 1] : region;
 
 String regionOf(int rank) {
   for (var i = 0; i < kCliffs.length; i++) {
     if (rank <= kCliffs[i]) return 'R${i + 1}';
   }
-  return 'R5';
+  return 'R${kCliffs.length + 1}';
 }
 
 class _Word {
   final int rank;
   final String word, reading, ko, region;
-  const _Word(this.rank, this.word, this.reading, this.ko, this.region);
+  final bool excluded; // 가르치지 않는 낱말(영어 표기·이름 등) — 지우지 않고 까닭을 적어 보여 준다
+  const _Word(this.rank, this.word, this.reading, this.ko, this.region, {this.excluded = false});
 }
 
 class _WordFreqScreenState extends State<WordFreqScreen> {
@@ -69,9 +73,11 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
   }
 
   Future<void> _load() async {
+    final cliff = ((jsonDecode(await ScriptSync.instance.load('cliff/words_vi.json')) as Map<String, dynamic>)['words'] as List).cast<Map<String, dynamic>>();
     final words = [
-      for (final w in await _read('freq_vi'))
-        _Word(w['rank'] as int, w['word'] as String, w['reading'] as String, w['ko'] as String, regionOf(w['rank'] as int)),
+      for (final w in cliff)
+        _Word(w['rank'] as int, w['word'] as String, w['reading'] as String? ?? '', w['x'] == null ? (w['ko'] as String? ?? '') : '제외 · ${w['x']}',
+            regionOf(w['rank'] as int), excluded: w['x'] != null),
     ];
     final raw = await _read('conv_words_vi');
     final conv = [
@@ -93,7 +99,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
       m['R${i + 1}'] = '${kCliffNames[i]} · ${prev + 1}-${kCliffs[i]}';
       prev = kCliffs[i];
     }
-    m['R5'] = '${kCliffNames[kCliffs.length]} · ${prev + 1}-$kWordCap';
+    m['R${kCliffs.length + 1}'] = '${kCliffNames[kCliffs.length]} · ${prev + 1}-$kWordCap';
     if (_withConv) m['C'] = '회화';
     return m;
   }
@@ -128,7 +134,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
           children: [
             Text('절벽 단어', style: TextStyle(color: AppTheme.ink, fontSize: 16, fontWeight: FontWeight.w800)),
             SizedBox(height: 2),
-            Text('회화 빈도 2,000위 · 20어 단원 · 탭하면 발음', style: TextStyle(color: AppTheme.muted, fontSize: 10.5)),
+            Text('자주 쓰는 낱말 2,888개 · 20어 단원 · 탭하면 발음', style: TextStyle(color: AppTheme.muted, fontSize: 10.5)),
           ],
         ),
       ),
@@ -362,12 +368,12 @@ class _Tile extends StatelessWidget {
     Widget word(double size) => FittedBox(
           fit: BoxFit.scaleDown,
           alignment: Alignment.centerLeft,
-          child: Text(w.word, style: TextStyle(fontSize: size, fontWeight: FontWeight.w800, color: AppTheme.ink)),
+          child: Text(w.word, style: TextStyle(fontSize: size, fontWeight: FontWeight.w800, color: w.excluded ? AppTheme.muted : AppTheme.ink)),
         );
     final gloss = Text(w.ko,
         maxLines: url == null && !AbstractGlyphs.instance.has(w.word) ? 1 : 2,
         overflow: TextOverflow.ellipsis,
-        style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: AppTheme.ink2, height: 1.3));
+        style: TextStyle(fontSize: w.excluded ? 11.5 : 13, fontWeight: FontWeight.w700, color: w.excluded ? AppTheme.muted : AppTheme.ink2, height: 1.3));
     // 추상어는 점토 그림이 연결돼 있어도 선·화살표 도식을 먼저 쓴다(사용자 지시 2026-11-25)
     final glyph = AbstractGlyphs.instance.of(w.word);
     final u = glyph == null ? url : null;

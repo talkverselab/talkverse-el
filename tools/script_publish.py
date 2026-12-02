@@ -30,7 +30,7 @@ PREFIX = 'script/vi'
 def current():
     # 문법 파트(언어감각·종결사·기능어)도 서버 원고로 — 2026-11-23 사용자 지시 「스텝 10까지 미리 만들고 DB 업데이트로 갱신」
     paths = sorted(glob.glob(str(DATA / 'dialogues/**/*.json'), recursive=True)) + sorted(
-        p for d in ('grammar', 'particles', 'functionwords') for p in glob.glob(str(DATA / d / '**/*.json'), recursive=True)) + [str(DATA / 'map_places.json')]
+        p for d in ('grammar', 'particles', 'functionwords', 'cliff', 'sentences') for p in glob.glob(str(DATA / d / '**/*.json'), recursive=True)) + [str(DATA / 'map_places.json')]
     out = {}
     for p in paths:
         b = Path(p).read_bytes()
