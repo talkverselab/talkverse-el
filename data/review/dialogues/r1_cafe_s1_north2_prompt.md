@@ -10,20 +10,20 @@
 
 [남자 학습자판]
 1 B: Anh muốn uống gì ạ? Cà phê sữa đá ngon lắm nhé! / 뭐 드시겠어요? 연유 아이스커피 맛있어요!
-2 A: Cho anh một ly cà phê sữa đá nhé. / 연유 아이스커피 한 잔 주세요.
+2 A: Cho anh một cốc nâu đá nhé. / 연유 아이스커피 한 잔 주세요.
 3 B: Ngọt vừa phải hay ngọt nhiều ạ? / 단맛 보통으로 할까요, 많이 달게 할까요?
 4 A: Ít ngon thôi nhé. Anh không thích ngon quá. / 맛 조금만 나게 해 주세요. 너무 맛있는 건 싫어요.
 5 B: Ít ngon hả anh? Thế là không ngon à? / 맛 적게요? 그럼 맛없게 해 달라는 거예요?
-6 A: Ôi, {name} nói nhầm. Ý là ít ngọt thôi! / 어머, {name}이 잘못 말했어요. 덜 달게 해 달라는 뜻이에요!
-7 B: Ha ha, anh nói ngon thành ngọt thế. Được rồi ạ. / 하하, 맛있다를 달다로 말씀하셨네요. 알겠어요.
-8 A: Cảm ơn em. Lần sau mình cẩn thận hơn nhé. / 고마워요. 다음엔 더 조심할게요.
+6 A: Ôi, anh nói nhầm. Ý là ít ngọt thôi! / 앗, 제가 잘못 말했어요. 덜 달게 해 달라는 뜻이에요!
+7 B: Ha ha, anh nói ngọt thành ngon thế. Được rồi ạ. / 하하, 달다를 맛있다로 말씀하셨네요. 알겠어요.
+8 A: Cảm ơn em. Lần sau anh sẽ chú ý hơn nhé. / 고마워요. 다음엔 더 조심할게요.
 
 [여자 학습자판]
 1 B: Chị muốn uống gì ạ? Cà phê sữa đá ngon lắm nhé! / 뭐 드시겠어요? 연유 아이스커피 맛있어요!
-2 A: Cho chị một ly cà phê sữa đá nhé. / 연유 아이스커피 한 잔 주세요.
+2 A: Cho chị một cốc nâu đá nhé. / 연유 아이스커피 한 잔 주세요.
 3 B: Ngọt vừa phải hay ngọt nhiều ạ? / 단맛 보통으로 할까요, 많이 달게 할까요?
 4 A: Ít ngon thôi nhé. Chị không thích ngon quá. / 맛 조금만 나게 해 주세요. 너무 맛있는 건 싫어요.
 5 B: Ít ngon hả chị? Thế là không ngon à? / 맛 적게요? 그럼 맛없게 해 달라는 거예요?
-6 A: Ôi, {name} nói nhầm. Ý là ít ngọt thôi! / 어머, {name}이 잘못 말했어요. 덜 달게 해 달라는 뜻이에요!
-7 B: Ha ha, chị nói ngon thành ngọt thế. Được rồi ạ. / 하하, 맛있다를 달다로 말씀하셨네요. 알겠어요.
-8 A: Cảm ơn em. Lần sau mình cẩn thận hơn nhé. / 고마워요. 다음엔 더 조심할게요.
+6 A: Ôi, chị nói nhầm. Ý là ít ngọt thôi! / 어머, 제가 잘못 말했어요. 덜 달게 해 달라는 뜻이에요!
+7 B: Ha ha, chị nói ngọt thành ngon thế. Được rồi ạ. / 하하, 달다를 맛있다로 말씀하셨네요. 알겠어요.
+8 A: Cảm ơn em. Lần sau chị sẽ chú ý hơn nhé. / 고마워요. 다음엔 더 조심할게요.

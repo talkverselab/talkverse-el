@@ -12,18 +12,18 @@
 1 B: Anh cần sim gì ạ? Gói data hay gọi? / 어떤 유심 필요하세요? 데이터 패키지요, 통화요?
 2 A: Vâng, cho anh gói data nhé. / 네, 데이터 패키지로 주세요.
 3 B: Anh có cần củ sạc không ạ? / 충전기도 필요하세요?
-4 A: Dạ... vâng ạ. / 다... 네.
-5 B: Thế gậy selfie cũng tiện suốt chuyến đi cơ á. / 그럼 셀카봉도 여행 내내 편할 텐데요.
-6 A: Dạ... dạ được ạ. / 다... 다 괜찮아요.
-7 B: Ôi, anh mua cả sạc với gậy luôn! Nhiều thế cơ á. / 어머, 충전기랑 셀카봉까지 다 사셨어요? 너무 많아요.
-8 A: {name} chỉ muốn sim thôi mà. Sao lại thành thế này! / {name}은 유심만 사고 싶었는데. 왜 이렇게 됐어요!
+4 A: Vâng... được. / 네... 괜찮아요.
+5 B: Thế gậy selfie cũng tiện suốt chuyến đi đấy. / 그럼 셀카봉도 여행 내내 편할 거예요.
+6 A: Ừ... được. / 응... 괜찮아요.
+7 B: Ôi, anh mua cả sạc với gậy luôn! Nhiều thế cơ á. / 어머, 충전기랑 셀카봉까지 다 사셨어요? 그렇게나 많이요?!
+8 A: Mình chỉ muốn sim thôi mà. Sao lại thành thế này! / 유심만 사고 싶었는데. 왜 이렇게 됐어요!
 
 [여자 학습자판]
 1 B: Chị cần sim gì ạ? Gói data hay gọi? / 어떤 유심 필요하세요? 데이터 패키지요, 통화요?
 2 A: Vâng, cho chị gói data nhé. / 네, 데이터 패키지로 주세요.
 3 B: Chị có cần củ sạc không ạ? / 충전기도 필요하세요?
-4 A: Dạ... vâng ạ. / 다... 네.
-5 B: Thế gậy selfie cũng tiện suốt chuyến đi cơ á. / 그럼 셀카봉도 여행 내내 편할 텐데요.
-6 A: Dạ... dạ được ạ. / 다... 다 괜찮아요.
-7 B: Ôi, chị mua cả sạc với gậy luôn! Nhiều thế cơ á. / 어머, 충전기랑 셀카봉까지 다 사셨어요? 너무 많아요.
-8 A: {name} chỉ muốn sim thôi mà. Sao lại thành thế này! / {name}은 유심만 사고 싶었는데. 왜 이렇게 됐어요!
+4 A: Vâng... được. / 네... 괜찮아요.
+5 B: Thế gậy selfie cũng tiện suốt chuyến đi đấy. / 그럼 셀카봉도 여행 내내 편할 거예요.
+6 A: Ừ... được. / 응... 괜찮아요.
+7 B: Ôi, chị mua cả sạc với gậy luôn! Nhiều thế cơ á. / 어머, 충전기랑 셀카봉까지 다 사셨어요? 그렇게나 많이요?!
+8 A: Mình chỉ muốn sim thôi mà. Sao lại thành thế này! / 유심만 사고 싶었는데. 왜 이렇게 됐어요!

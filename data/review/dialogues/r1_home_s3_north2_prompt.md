@@ -10,20 +10,20 @@
 
 [남자 학습자판]
 1 B: Anh check-in một mình à? Phòng đã sẵn sàng rồi ạ. / 혼자 체크인하시나요? 방 준비됐어요.
-2 A: Vâng ạ. Cho anh phòng thường thôi. / 네. 일반 방으로 주세요.
-3 B: Em đưa anh phòng đặc biệt nhé. / 특별 방으로 안내해 드릴게요.
-4 A: Phòng đặc biệt là phòng gì ạ? / 특별 방이 어떤 방이에요?
-5 B: Phòng trang trí hoa hồng đầy đủ ạ. / 장미꽃으로 가득 장식된 방이에요.
+2 A: Vâng. Cho anh phòng thường thôi. / 네. 일반 방으로 주세요.
+3 B: Em xếp cho anh phòng đặc biệt nhé. / 특별 방으로 배정해 드릴게요.
+4 A: Phòng đặc biệt là phòng gì? / 특별 방이 어떤 방이에요?
+5 B: Phòng đầy hoa hồng ạ. / 장미꽃으로 가득 찬 방이에요.
 6 A: Sao lại hoa hồng thế? Anh đi một mình mà. / 왜 장미꽃이에요? 혼자 왔는데.
 7 B: Ôi thôi chết! Em nhầm phòng tuần trăng mật rồi ạ! / 어머 큰일났어요! 신혼여행 방으로 잘못 배정했어요!
-8 A: {name} không cần phòng đó đâu. Đổi phòng khác được không? / {name}은 그 방 필요 없어요. 다른 방으로 바꿔 주세요.
+8 A: Anh không cần phòng đó đâu. Đổi phòng khác được không? / 그 방 필요 없어요. 다른 방으로 바꿔 주세요.
 
 [여자 학습자판]
 1 B: Chị check-in một mình à? Phòng đã sẵn sàng rồi ạ. / 혼자 체크인하시나요? 방 준비됐어요.
-2 A: Vâng ạ. Cho chị phòng thường thôi. / 네. 일반 방으로 주세요.
-3 B: Em đưa chị phòng đặc biệt nhé. / 특별 방으로 안내해 드릴게요.
-4 A: Phòng đặc biệt là phòng gì ạ? Ai đặt thế? / 특별 방이 어떤 방이에요? 누가 예약한 거예요?
-5 B: Phòng trang trí hoa hồng đầy đủ ạ. / 장미꽃으로 가득 장식된 방이에요.
-6 A: Sao lại hoa hồng thế? Chị đi một mình mà. / 왜 장미를 가져왔어? 혼자 다니는데.
+2 A: Vâng. Cho chị phòng thường thôi. / 네. 일반 방으로 주세요.
+3 B: Em xếp cho chị phòng đặc biệt nhé. / 특별 방으로 배정해 드릴게요.
+4 A: Phòng đặc biệt là phòng gì? Ai đặt thế? / 특별 방이 어떤 방이에요? 누가 예약한 거예요?
+5 B: Phòng đầy hoa hồng ạ. / 장미꽃으로 가득 찬 방이에요.
+6 A: Sao lại hoa hồng thế? Chị đi một mình mà. / 왜 장미꽃이에요? 혼자 왔는데.
 7 B: Ôi thôi chết! Em nhầm phòng tuần trăng mật rồi ạ! / 어머 큰일났어요! 신혼여행 방으로 잘못 배정했어요!
-8 A: {name} không cần phòng đó đâu. Đổi phòng khác được không? / {name}은 그 방 필요 없어요. 다른 방으로 바꿔 주세요.
+8 A: Chị không cần phòng đó đâu. Đổi phòng khác được không? / 그 방 필요 없어요. 다른 방으로 바꿔 주세요.

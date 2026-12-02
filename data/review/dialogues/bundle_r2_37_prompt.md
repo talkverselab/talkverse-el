@@ -1,4 +1,4 @@
-[bundle_r2_37] 아래는 한국인 학습자용 베트남어 회화 1편입니다(R2 데이팅앱 채팅). 기준 말투는 **호찌민(남부) 구어**, 학습자 A = 한국인 남성 20대 여행자, 상대 B = 베트남 현지인. 주제: 데이팅앱 · 제목: 우리 집 놀러 와.
+[bundle_r2_37] 아래는 한국인 학습자용 베트남어 회화 1편입니다(R2 데이팅앱 채팅). 기준 말투는 **호찌민(남부) 구어**, 학습자 A = 한국인 남성 20대 여행자, 상대 B = 베트남 현지인. 주제: 언어교류앱 · 제목: 우리 동네 놀러 와.
 당신은 남부 베트남어 원어민 검수자입니다. **문장을 고쳐 쓰지 말고 지적만** 해 주세요. 항목마다 개수를 먼저 쓰고, 해당 줄 번호와 이유를 짧게:
 ① 북부색 표현(종결사·어휘)이 섞인 줄 — 개수·줄·북부형→남부형.
 ② 호찌민 사람이 실제로 이렇게 말하지 않는 줄(교과서체·번역투·어색한 어순) — 개수·줄·이유.
@@ -7,11 +7,11 @@
 ⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
 없으면 "0개". 답은 한국어로, 간결하게.
 
-1 A: Em ơi, đến nhà anh chơi đi, anh nấu ăn cho. / 야, 우리 집 놀러 와, 내가 요리해 줄게.
-2 B: Ủa thiệt hả anh? Em thích nhà anh lắm nè. / 어 진짜? 오빠 집 가고 싶어.
-3 A: Ừ nha, nhà anh rộng, tụi mình thoải mái. / 응, 집 넓어서 우리 편할 거야.
-4 B: Vậy em mang trái cây đến nha, anh thích gì? / 그럼 나 과일 가져갈게, 뭐 좋아해?
-5 A: Em mang gì cũng được, anh hóng gặp em. / 뭐든 좋아, 나 진짜 기대돼.
-6 B: Anh ơi, em thấy ảnh ex anh trong nhà nè... / 오빠, 나 집에 전 여친 사진 봤어...
-7 A: Ủa hả? Thật ra anh còn ở chung với ex nè. / 어? 사실 나 아직 전 여친이랑 같이 살아.
-8 B: Vậy sao anh mời em đến nhà vậy? / 그럼 왜 나 집에 초대했어?
+1 A: Em ơi, cuối tuần này qua khu anh chơi nha. / 저기야, 이번 주말에 오빠 동네 놀러 와.
+2 B: Được luôn á, khu anh có gì vui hông? / 완전 좋지, 오빠 동네 뭐 재밌는 거 있어?
+3 A: Có quán ăn ngon thiệt, để anh dắt em đi. / 진짜 맛있는 집 있어, 오빠가 데려가 줄게.
+4 B: Nghe ham vậy, em cũng muốn ăn thử nè. / 솔깃한데, 나도 먹어 보고 싶다.
+5 A: Vậy mình hẹn chiều thứ bảy nha? / 그럼 우리 토요일 오후에 볼까?
+6 B: Được nha, mà anh qua sớm phụ em chút được hông? / 좋지, 근데 오빠 일찍 와서 나 좀 도와줄 수 있어?
+7 A: Ủa, phụ gì vậy? Em nói đi. / 엥, 뭘 도와줘? 말해 봐.
+8 B: Quán mẹ em đang thiếu người, anh phụ em một tay nha. / 울 엄마 식당 일손이 달려서, 오빠가 좀 거들어 줘.

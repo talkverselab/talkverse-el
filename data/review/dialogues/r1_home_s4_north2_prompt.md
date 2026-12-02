@@ -12,18 +12,18 @@
 1 A: Bà ơi, mẹ cháu gọi video. Bà chào mẹ được không ạ? / 할머니, 엄마가 영상통화 중이에요. 엄마한테 인사해 주실래요?
 2 B: Được chứ! Bà muốn gặp mẹ cháu lắm. / 물론이지! 할머니도 엄마 보고 싶었어.
 3 A: Mẹ ơi, đây là bà chủ nhà. Bà tốt lắm ạ. / 엄마, 이쪽은 집주인 할머니예요. 정말 친절하세요.
-4 B: Chào mẹ cháu! Bà nấu ăn ngon lắm nhé. / 손주 엄마 안녕! 할머니가 요리 정말 잘해.
-5 A: Hai người nói chuyện vui quá. / 두 분 이야기 정말 재미있네요.
-6 B: Bà quên tiếng Hàn rồi. Không sao, ra hiệu được luôn! / 할머니 한국말 잊어버리셨어. 괜찮아, 몸짓으로 하면 돼!
+4 B: Chào mẹ cháu! Bà nấu ăn ngon lắm nhé. / 애 엄마 안녕! 할머니가 요리 정말 잘해요.
+5 A: Bà với mẹ nói chuyện vui quá. / 할머니랑 엄마 이야기 정말 재미있네요.
+6 B: Bà không biết tiếng Hàn. Không sao, ra hiệu được mà! / 할머니 한국말 몰라. 괜찮아, 몸짓으로 하면 돼!
 7 A: Ơ, bà với mẹ nói chuyện quên mất cháu luôn à? / 어, 할머니랑 엄마가 이야기하시다 저를 완전히 잊으셨어요?
-8 B: Không sao đâu cháu. Hai bà già đang vui mà. / 괜찮아. 두 할머니가 즐거워하고 있잖아.
+8 B: Không sao đâu cháu. Bà với mẹ đang vui mà. / 괜찮아. 할머니랑 엄마가 즐거워하고 있잖아.
 
 [여자 학습자판]
 1 A: Bà ơi, mẹ cháu gọi video. Bà chào mẹ được không ạ? / 할머니, 엄마가 영상통화 중이에요. 엄마한테 인사해 주실래요?
 2 B: Được chứ! Bà muốn gặp mẹ cháu lắm. / 물론이지! 할머니도 엄마 보고 싶었어.
 3 A: Mẹ ơi, đây là bà chủ nhà. Bà tốt lắm ạ. / 엄마, 이쪽은 집주인 할머니예요. 정말 친절하세요.
-4 B: Chào mẹ cháu! Bà nấu ăn ngon lắm nhé. / 손주 엄마 안녕! 할머니가 요리 정말 잘해.
-5 A: Hai người nói chuyện vui quá. / 두 분 이야기 정말 재미있네요.
-6 B: Bà quên tiếng Hàn rồi. Không sao, ra hiệu được luôn! / 할머니 한국말 잊어버리셨어. 괜찮아, 몸짓으로 하면 돼!
+4 B: Chào mẹ cháu! Bà nấu ăn ngon lắm nhé. / 애 엄마 안녕! 할머니가 요리 정말 잘해요.
+5 A: Bà với mẹ nói chuyện vui quá. / 할머니랑 엄마 이야기 정말 재미있네요.
+6 B: Bà không biết tiếng Hàn. Không sao, ra hiệu được mà! / 할머니 한국말 몰라. 괜찮아, 몸짓으로 하면 돼!
 7 A: Ơ, bà với mẹ nói chuyện quên mất cháu luôn à? / 어, 할머니랑 엄마가 이야기하시다 저를 완전히 잊으셨어요?
-8 B: Không sao đâu cháu. Hai bà già đang vui mà. / 괜찮아. 두 할머니가 즐거워하고 있잖아.
+8 B: Không sao đâu cháu. Bà với mẹ đang vui mà. / 괜찮아. 할머니랑 엄마가 즐거워하고 있잖아.

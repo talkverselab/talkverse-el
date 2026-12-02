@@ -1,0 +1,49 @@
+[cards_club] 아래는 한국인 학습자용 베트남어 학습 자료입니다(상황별 문장 카드(주제 club, 문장마다 따로)). 기준 말투는 **호찌민(남부) 구어**입니다.
+당신은 남부 베트남어 원어민 검수자입니다. **문장을 고쳐 쓰지 말고 지적만** 해 주세요. 항목마다 개수를 먼저 쓰고, 해당 줄 번호와 이유를 짧게(고친 형태는 한 가지만 제안):
+① 북부색 표현(종결사·어휘)이 섞인 줄 — 개수·줄·바꿀 형태.
+② 원어민이 실제로 이렇게 말하지 않는 줄(문법 오류·교과서체·번역투·어색한 어순) — 개수·줄·이유.
+③ 호칭(anh/em/chị/cô/chú/con/tui/tôi…)과 dạ/ạ 사용이 상황에 맞지 않는 줄 — 개수·줄·이유.
+④ 한국어 번역이 뜻·어감과 어긋나는 줄 — 개수·줄·이유.
+⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
+없으면 "0개". 답은 한국어로, 간결하게.
+
+1 Nhạc quẩy quá trời! / 음악 완전 신난다!
+2 Nhảy với anh một bài đi! / 나랑 한 곡 춰!
+3 Em nhảy đẹp quá! / 너 춤 잘 춘다!
+4 Ở đây ồn quá, ra ngoài nha? / 너무 시끄러, 나갈까?
+5 Anh không nghe rõ, nói lớn chút. / 안 들려, 크게 말해.
+6 Em tên gì? Nói vào tai anh nè. / 이름 뭐야? 귀에 대고 말해.
+7 Quẩy hết mình đi em! / 신나게 놀자!
+8 Anh giữ đồ cho em nha. / 짐 봐줄게.
+9 Em uống gì để anh lấy? / 뭐 마실래, 가져올게?
+10 Đừng đi lạc nha, bám anh nè. / 잃어버리지 마, 붙어 있어.
+11 Nhạc này đỉnh thật! / 이 노래 최고다!
+12 Em nhảy coi dễ thương ghê. / 춤추는 거 귀엽다.
+13 Mình ra khu vắng nói chuyện nha. / 조용한 데 가서 얘기하자.
+14 Anh mệt rồi, nghỉ chút nha. / 나 지쳤어, 좀 쉬자.
+15 Em có đi với bạn không? / 친구랑 왔어?
+16 Để anh dẫn em ra sàn. / 플로어로 데려갈게.
+17 Nóng quá, em uống nước nha. / 더워, 물 마셔.
+18 Anh thích năng lượng của em. / 네 에너지가 좋아.
+19 Tụi mình selfie một tấm nha! / 셀카 한 장 찍자!
+20 Em nhảy nữa không hay nghỉ? / 더 출래 아니면 쉴래?
+21 Ồn thế này nói chuyện mệt ghê. / 이렇게 시끄러우면 얘기 힘들다.
+22 Anh chưa thấy ai quẩy như em. / 너처럼 노는 사람 처음 봐.
+23 Mình đổi qua bar yên hơn nha? / 조용한 바로 옮길까?
+24 Em cầm điện thoại cẩn thận nha. / 폰 조심히 챙겨.
+25 DJ này chơi hay thật đó. / 이 디제이 잘한다.
+26 Anh đứng đây đợi em nè. / 여기서 기다릴게.
+27 Em muốn về chưa, anh đưa. / 갈래? 데려다줄게.
+28 Đông người quá, nắm tay anh nha. / 사람 많아, 손 잡아.
+29 Anh thấy em nổi bật nhất ở đây. / 여기서 네가 제일 눈에 띄어.
+30 Nghỉ chút rồi quẩy tiếp nha. / 좀 쉬고 또 놀자.
+31 Em cười lên, anh chụp nè! / 웃어, 찍는다!
+32 Nhạc chậm rồi, nhảy gần chút nha. / 느린 곡이야, 가까이서 춰.
+33 Anh vui khủng khiếp luôn! / 완전 신난다!
+34 Em có khát không, anh mua nước. / 목말라? 물 사올게.
+35 Đừng buông tay anh giữa đám đông. / 사람들 속에서 손 놓지 마.
+36 Mình quay video quẩy nha! / 노는 거 영상 찍자!
+37 Anh thấy tối nay tuyệt vời ghê. / 오늘 밤 진짜 좋다.
+38 Sắp đóng cửa rồi, quẩy bài cuối nha. / 곧 닫아, 마지막 곡 놀자.
+39 Em mệt thì mình về nha. / 힘들면 가자.
+40 Số em bao nhiêu, anh nhắn sau. / 번호 뭐야? 나중에 문자할게.

@@ -1,0 +1,46 @@
+[cards-pub] 문장 카드 40개를 12세 이용가로 다시 쓰기(남부 호찌민 구어, 화자 = 한국인 남성 anh, 상대 = 또래 em).
+새 장면: 야시장·먹거리(길거리 음식·음료 가게). 술·맥주·칵테일·바·취함·건배는 쓰지 않고 과일 주스·사탕수수 주스·밀크티·꼬치·디저트로 바꿉니다.
+번호마다 [ ] 안의 문법 포인트(그 낱말·구문)는 그대로 살리고, 한 문장 3~12음절, 서로 겹치지 않게. 12세가 봐도 되는 건전한 내용(설레는 정도는 괜찮음).
+출력: 40줄, 줄마다 `번호 [문법 포인트]: 베트남어 / 한국어` 꼴로만(설명 없이).
+
+지금 문장:
+1 [선택 hay] Em uống bia hay cocktail? / 맥주 아니면 칵테일?
+2 [수 hai] Cho anh hai chai bia nha. / 맥주 두 병 주세요.
+3 [청유 nào] Mình cụng ly nào! / 건배하자!
+4 [chúc] Chúc em tối nay vui vẻ. / 오늘 밤 즐거워.
+5 [mấy] Em uống được mấy ly? / 몇 잔 마실 수 있어?
+6 [thêm] Anh gọi thêm đồ nhắm nha. / 안주 더 시킬게.
+7 [ghê] Ở đây nhạc hay ghê. / 여기 음악 좋다.
+8 [금지 đừng] Em đừng uống nhanh quá. / 너무 빨리 마시지 마.
+9 [환기 đó] Anh lo em say đó. / 너 취할까 봐 걱정돼.
+10 [thôi] Uống từ từ thôi em. / 천천히 마셔.
+11 [hay] Em thích bia hay rượu vang? / 맥주가 좋아 와인이 좋아?
+12 [동의 ha] Bar này chill ghê ha. / 이 바 분위기 좋다.
+13 [지시 này] Anh mời em ly cocktail này. / 이 칵테일 살게.
+14 [có…không] Em có hay đi bar không? / 바 자주 가?
+15 [nè] Nhạc này quẩy được nè. / 이 노래 신난다.
+16 [부정 không…đâu] Anh không uống nhiều đâu. / 나 많이 안 마셔.
+17 [cho] Em ngồi gần anh cho ấm. / 옆에 앉아, 따뜻하게.
+18 [hết] Tối nay anh bao hết nha. / 오늘 내가 다 낼게.
+19 [rồi] Say rồi anh đưa em về. / 취하면 데려다줄게.
+20 [với] Em cụng với anh một ly nha. / 나랑 한 잔 건배해.
+21 [ghê] Bia ở đây lạnh đã ghê. / 여기 맥주 시원하다.
+22 [비교 hơn] Anh thích ngồi bar hơn club. / 클럽보다 바가 좋아.
+23 [đi] Em kể chuyện đi, anh nghe. / 얘기해봐, 들을게.
+24 [chút] Mình ra ngoài hóng gió chút nha. / 나가서 바람 좀 쐬자.
+25 [nha] Em uống nước lọc xen kẽ nha. / 물도 중간중간 마셔.
+26 [chưa…đâu] Anh chưa say đâu, yên tâm. / 나 아직 안 취했어, 걱정 마.
+27 [nè] Ly này ngọt, hợp gu em nè. / 이거 달아, 네 취향이야.
+28 [비교 hơn] Tối nay em xinh hơn mọi khi. / 오늘 평소보다 예뻐.
+29 [이유 vì] Anh vui vì được gặp em. / 만나서 좋아.
+30 [mà] Uống chút cho vui thôi mà. / 그냥 기분 좋게 한 잔.
+31 [của] Em giữ đồ uống của mình nha. / 네 잔 잘 챙겨.
+32 [cho] Anh gọi taxi cho em nha. / 택시 불러줄게.
+33 [ha] Chỗ này đông ghê ha. / 여기 사람 많다.
+34 [muốn] Em muốn đổi quán khác không? / 다른 데로 옮길래?
+35 [chưa…đâu] Anh chưa muốn về đâu. / 아직 가기 싫어.
+36 [một] Tụi mình chụp một tấm nha. / 기념으로 한 장 찍자.
+37 [là] Em say là anh biết liền. / 너 취하면 바로 알아.
+38 [cách] Anh thích cách em cười. / 네 웃는 게 좋아.
+39 [luôn] Mình chơi tới khuya luôn nha. / 늦게까지 놀자.
+40 [còn] Về sớm không em, mai còn làm? / 일찍 갈까? 내일 일하잖아.

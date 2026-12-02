@@ -9,21 +9,21 @@
 없으면 "0개". 답은 한국어로, 간결하게.
 
 [남자 학습자판]
-1 A: Chú ơi, em chỉ có tờ năm trăm nghìn thôi ạ. / 아저씨, 저 50만 동짜리밖에 없어요.
+1 A: Chú ơi, cháu chỉ có tờ năm trăm nghìn thôi ạ. / 아저씨, 저 50만 동짜리밖에 없어요.
 2 B: Vé mười nghìn thôi chứ cháu. / 요금은 만 동밖에 안 되는데.
-3 A: Nhưng em không có tiền lẻ chú ạ. / 근데 잔돈이 없어서요.
+3 A: Nhưng cháu không có tiền lẻ chú ạ. / 근데 잔돈이 없어서요.
 4 B: Ôi giời, để chú hỏi mọi người hộ nhé. / 아이고, 제가 다른 분들한테 물어볼게요.
-5 A: Không cần đâu chú, em xuống cũng được ạ. / 괜찮아요, 제가 내릴게요.
-6 B: Mọi người ơi, ai có tiền lẻ cho chú mượn một chút! / 여러분, 잔돈 좀 빌려주실 분 있어요!
-7 A: Chú ơi đừng ạ, em ngại quá. / 아저씨, 그러지 마세요, 너무 민망해요.
-8 B: Thôi miễn cho cháu lần này nhé, lên xe đi. / 이번엔 그냥 타, 올라가.
+5 A: Dạ thôi chú ạ, cháu xuống cũng được. / 아니에요, 제가 내릴게요.
+6 B: Mọi người ơi, ai đổi được tờ này không! / 여러분, 이 지폐 바꿔 주실 분 있어요!
+7 A: Chú ơi đừng ạ, cháu ngại quá. / 아저씨, 그러지 마세요, 너무 민망해요.
+8 B: Thôi miễn cho cháu lần này nhé, vào đi. / 이번엔 그냥 타, 안으로 들어가.
 
 [여자 학습자판]
-1 A: Chú ơi, em chỉ có tờ năm trăm nghìn thôi ạ. / 아저씨, 저 50만 동짜리밖에 없어요.
+1 A: Chú ơi, cháu chỉ có tờ năm trăm nghìn thôi ạ. / 아저씨, 저 50만 동짜리밖에 없어요.
 2 B: Vé mười nghìn thôi chứ cháu. / 요금은 만 동밖에 안 되는데.
-3 A: Nhưng em không có tiền lẻ chú ạ. / 근데 잔돈이 없어서요.
+3 A: Nhưng cháu không có tiền lẻ chú ạ. / 근데 잔돈이 없어서요.
 4 B: Ôi giời, để chú hỏi mọi người hộ nhé. / 아이고, 제가 다른 분들한테 물어볼게요.
-5 A: Không cần đâu chú, em xuống cũng được ạ. / 괜찮아요, 제가 내릴게요.
-6 B: Mọi người ơi, ai có tiền lẻ cho chú mượn một chút! / 여러분, 잔돈 좀 빌려주실 분 있어요!
-7 A: Chú ơi đừng ạ, em ngại quá. / 아저씨, 그러지 마세요, 너무 민망해요.
-8 B: Thôi miễn cho cháu lần này nhé, lên xe đi. / 이번엔 그냥 타, 올라가.
+5 A: Dạ thôi chú ạ, cháu xuống cũng được. / 아니에요, 제가 내릴게요.
+6 B: Mọi người ơi, ai đổi được tờ này không! / 여러분, 이 지폐 바꿔 주실 분 있어요!
+7 A: Chú ơi đừng ạ, cháu ngại quá. / 아저씨, 그러지 마세요, 너무 민망해요.
+8 B: Thôi miễn cho cháu lần này nhé, vào đi. / 이번엔 그냥 타, 안으로 들어가.

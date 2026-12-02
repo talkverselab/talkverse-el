@@ -8,10 +8,10 @@
 없으면 "0개". 답은 한국어로, 간결하게.
 
 1 A: Em làm gì đó, sao không nhìn anh vậy? / 너 뭐 해, 왜 나 안 봐?
-2 B: Anh nói gì vậy, em bận mà. / 뭐라고, 나 바빠.
-3 A: Bận gì đó, mình nói chuyện được không nha? / 뭐가 바빠, 우리 얘기해도 될까?
-4 B: Được sao, anh muốn gì vậy? / 왜, 뭐 하고 싶어?
-5 A: Anh muốn gặp em đi, được không? / 나 너 만나고 싶어, 괜찮아?
-6 B: Gặp làm gì đó, em chưa quyết định mà. / 만나서 뭐 해, 나 아직 결정 안 했어.
+2 B: Dạ, anh nói gì vậy, em bận mà. / 뭐라고 하세요, 나 바빠요.
+3 A: Bận gì đó, mình nói chuyện được hông? / 뭐가 바빠, 우리 얘기해도 될까?
+4 B: Dạ được, anh muốn gì vậy? / 돼요? 뭐 하고 싶어요?
+5 A: Anh muốn gặp em, được hông? / 나 너 만나고 싶어, 괜찮아?
+6 B: Dạ, gặp làm gì đó, em chưa quyết định mà. / 만나서 뭐 해요, 나 아직 결정 안 했어요.
 7 A: Sao vậy, em không thích anh hả? / 왜 그래, 나 안 좋아해?
-8 B: Thích lắm đó, nên mới chơi với anh nha! / 엄청 좋아해서 장난친 거야!
+8 B: Dạ, thích lắm đó, nên mới giỡn với anh nha! / 엄청 좋아해서 장난친 거예요!

@@ -1,0 +1,58 @@
+[r1sent_2] 아래는 한국인 학습자용 베트남어 학습 자료입니다(기초 문장 모음(문장마다 따로)). 기준 말투는 **호찌민(남부) 구어**입니다.
+당신은 남부 베트남어 원어민 검수자입니다. **문장을 고쳐 쓰지 말고 지적만** 해 주세요. 항목마다 개수를 먼저 쓰고, 해당 줄 번호와 이유를 짧게(고친 형태는 한 가지만 제안):
+① 북부색 표현(종결사·어휘)이 섞인 줄 — 개수·줄·바꿀 형태.
+② 원어민이 실제로 이렇게 말하지 않는 줄(문법 오류·교과서체·번역투·어색한 어순) — 개수·줄·이유.
+③ 호칭(anh/em/chị/cô/chú/con/tui/tôi…)과 dạ/ạ 사용이 상황에 맞지 않는 줄 — 개수·줄·이유.
+④ 한국어 번역이 뜻·어감과 어긋나는 줄 — 개수·줄·이유.
+⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
+없으면 "0개". 답은 한국어로, 간결하게.
+
+1 Em là hoa khôi ở đây. / 여기서 제일가는 미인이야.
+2 Cười lên em, anh thích. / 웃어봐, 좋아.
+3 Em có năng lượng tích cực. / 긍정 에너지 느껴져.
+4 Anh mê em rồi. / 너한테 반했어.
+5 Em là kiểu người anh thích. / 내가 좋아하는 타입이야.
+6 Da em mịn quá. / 피부 부드러워.
+7 Em đáng yêu từ cái nhìn đầu. / 첫눈에 사랑스러워.
+8 Anh thích tóc em. / 머리카락 좋아.
+9 Em làm đêm nay đặc biệt. / 너 때문에 오늘 밤 특별해.
+10 Em tuyệt vời. / 최고야.
+11 Em thích làm gì khi rảnh rỗi? / 시간 날 때 뭐 해?
+12 Nhạc ở đây hay quá phải không? / 여기 음악 좋지?
+13 Em đi với bạn à? / 친구랑 왔어?
+14 Em thích quán cà phê nào ở Sài Gòn? / 사이공에서 좋아하는 카페 있어?
+15 Kể anh nghe về em đi. / 너에 대해 이야기해줄래?
+16 Em đang học hay đi làm? / 공부해? 아니면 일해?
+17 Cuối tuần em hay làm gì? / 주말에 뭐 해?
+18 Em thích ăn món gì? / 뭐 먹는 거 좋아해?
+19 Anh là người Hàn Quốc. / 나는 한국 사람이야.
+20 Em có hay đi club không? / 클럽 자주 가?
+21 Hôm nay em vui không? / 오늘 기분 좋아?
+22 Anh muốn biết em hơn. / 너를 더 알고 싶어.
+23 Em ở quận nào? / 어느 구에 살아?
+24 Chúng ta chụp ảnh chung nhé? / 같이 사진 찍을까?
+25 Em thích uống gì? / 뭐 마실래?
+26 Anh mời em nhé. / 내가 살게.
+27 Em cười nhiều đi. / 많이 웃어봐.
+28 Anh thấy em rất đặc biệt. / 너 정말 특별해 보여.
+29 Nói anh nghe em thích gì? / 네가 좋아하는 거 말해줄래?
+30 Chúng ta làm quen được không? / 우리 친해질까?
+31 Mai em rảnh không? / 내일 시간 돼?
+32 Mình đi cà phê nhé? / 커피 한 잔 할까?
+33 Anh thích ở bên em. / 너랑 같이 있고 싶어.
+34 Em làm anh vui lắm. / 너 때문에 기분 좋아.
+35 Cho anh số điện thoại em được không? / 번호 알려줄래?
+36 Mình gặp lại lần sau nhé? / 다음에 또 만나자.
+37 Em nhảy cùng anh đi. / 나랑 춤춰.
+38 Anh không muốn rời em. / 너랑 헤어지기 싫어.
+39 Em là người anh đang tìm. / 네가 내가 찾던 사람이야.
+40 Đi dạo một chút không? / 산책할까?
+41 Em sexy quá đêm nay. / 오늘 밤 정말 섹시해.
+42 Cảm ơn em đã trò chuyện. / 이야기해줘서 고마워.
+43 Mình add Facebook nhé? / 페이스북 친구 추가할까?
+44 Em làm anh muốn hẹn hò. / 너랑 데이트하고 싶어져.
+45 Tối mai mình đi ăn nhé? / 내일 저녁 같이 먹을까?
+46 Em là cô gái tuyệt nhất tối nay. / 오늘 밤 최고의 여자야.
+47 Anh nhớ em rồi. / 벌써 너 생각나.
+48 Hẹn em lần sau. / 다음에 보자.
+49 Chúc em buổi tối vui vẻ! / 좋은 밤 보내!

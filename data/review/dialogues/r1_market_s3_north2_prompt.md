@@ -9,21 +9,21 @@
 없으면 "0개". 답은 한국어로, 간결하게.
 
 [남자 학습자판]
-1 A: Chị ơi, cháu đau bụng quá. Cho cháu thuốc được không ạ? / 언니, 배가 너무 아파요. 약 좀 주세요.
-2 B: Đau bụng à? Ăn gì nhiều thế? / 배가 아프다고요? 뭘 많이 먹었어요?
-3 A: Cháu ăn quá nhiều. Bây giờ khó chịu lắm. / 너무 많이 먹었어요. 지금 힘들어요.
-4 B: Để chị xem. Cháu nói rõ hơn được không? / 제가 볼게요. 좀 더 자세히 말해 주세요.
-5 A: Cháu đau bún lắm chị ơi. Làm sao bây giờ? / 국수가 너무 아파요, 언니. 이제 어떡하죠?
-6 B: Đau bún à? Cháu muốn ăn bún nữa hả? / 국수가 아프다고요? 국수 더 먹고 싶다는 거예요?
-7 A: Không phải! {name} nói nhầm. Ý là đau bụng! / 아니에요! {name}이 잘못 말했어요. 배가 아프다는 뜻이에요!
-8 B: Ha ha, đừng lo. Chị lấy thuốc tiêu hóa cho cháu nhé. / 하하, 걱정 마세요. 소화제 가져다 줄게요.
-
-[여자 학습자판]
-1 A: Chị ơi, em đau bụng quá. Cho em thuốc được không ạ? / 언니, 배가 너무 아파요. 약 좀 주세요.
+1 A: Chị ơi, em đau bụng quá. Chị bán cho em thuốc được không ạ? / 누나, 배가 너무 아파요. 약 좀 주세요.
 2 B: Đau bụng à? Ăn gì nhiều thế? / 배가 아프다고요? 뭘 많이 먹었어요?
 3 A: Em ăn quá nhiều. Bây giờ khó chịu lắm. / 너무 많이 먹었어요. 지금 힘들어요.
-4 B: Để chị xem. Em nói rõ hơn được không? / 제가 볼게요. 좀 더 자세히 말해 주세요.
+4 B: Em đau kiểu gì? Nói chị nghe đi. / 어떻게 아파요? 자세히 말해 봐요.
+5 A: Em đau bún lắm chị ơi. Làm sao bây giờ? / 국수가 너무 아파요, 누나. 이제 어떡하죠?
+6 B: Đau bún à? Em muốn ăn bún nữa hả? / 국수가 아프다고요? 국수 더 먹고 싶다는 거예요?
+7 A: Không phải! Em nói nhầm. Ý là đau bụng! / 아니에요! 제가 잘못 말했어요. 배가 아프다는 뜻이에요!
+8 B: Ha ha, đừng lo. Chị lấy thuốc tiêu hóa cho em nhé. / 하하, 걱정 마세요. 소화제 가져다 줄게요.
+
+[여자 학습자판]
+1 A: Chị ơi, em đau bụng quá. Chị bán cho em thuốc được không ạ? / 언니, 배가 너무 아파요. 약 좀 주세요.
+2 B: Đau bụng à? Ăn gì nhiều thế? / 배가 아프다고요? 뭘 많이 먹었어요?
+3 A: Em ăn quá nhiều. Bây giờ khó chịu lắm. / 너무 많이 먹었어요. 지금 힘들어요.
+4 B: Em đau kiểu gì? Nói chị nghe đi. / 어떻게 아파요? 자세히 말해 봐요.
 5 A: Em đau bún lắm chị ơi. Làm sao bây giờ? / 국수가 너무 아파요, 언니. 이제 어떡하죠?
 6 B: Đau bún à? Em muốn ăn bún nữa hả? / 국수가 아프다고요? 국수 더 먹고 싶다는 거예요?
-7 A: Không phải! {name} nói nhầm. Ý là đau bụng! / 아니에요! {name}이 잘못 말했어요. 배가 아프다는 뜻이에요!
+7 A: Không phải! Em nói nhầm. Ý là đau bụng! / 아니에요! 제가 잘못 말했어요. 배가 아프다는 뜻이에요!
 8 B: Ha ha, đừng lo. Chị lấy thuốc tiêu hóa cho em nhé. / 하하, 걱정 마세요. 소화제 가져다 줄게요.

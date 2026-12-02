@@ -7,11 +7,11 @@
 ⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
 없으면 "0개". 답은 한국어로, 간결하게.
 
-1 A: Em ơi, cafe này ngon quá hả? / 야, 이 카페 진짜 맛있어?
-2 B: Ủa, anh hỏi em làm gì vậy? / 어? 나한테 뭘 물어보는 거야?
-3 A: Không, anh thấy em xinh quá nè. / 아니, 너 진짜 너무 예뻐 보여서.
-4 B: Anh khen gì vậy, em mắc cỡ nha. / 뭐라고 칭찬해, 나 부끄러워.
-5 A: Mình ngồi nói chuyện được không? / 우리 잠깐 얘기해도 될까?
-6 B: Được nha, nhưng em đang chờ người đó. / 돼, 근데 나 그 사람 기다리고 있었어.
-7 A: Á, người đó là ai hả? / 어? 그 사람이 누구야?
-8 B: Là anh đó! Em đợi anh lâu quá rồi nè. / 바로 너야! 나 오래 기다렸어.
+1 A: Em ơi, cafe này ngon quá hả? / 저기요, 이 커피 진짜 맛있어?
+2 B: Dạ, ủa anh hỏi em làm gì vậy? / 어? 나한테 뭘 물어보는 거예요?
+3 A: Không, anh thấy em dễ thương quá nè. / 아니, 너 진짜 귀여워 보여서.
+4 B: Dạ, anh khen gì vậy, em mắc cỡ nha. / 뭐라고 칭찬해요, 나 부끄러워요.
+5 A: Anh ngồi nói chuyện một chút được hông? / 잠깐 얘기해도 될까요?
+6 B: Dạ được nha, nhưng em đang chờ người đó. / 돼요, 근데 나 그 사람 기다리고 있었어요.
+7 A: Á, người đó là ai vậy? / 어? 그 사람이 누구예요?
+8 B: Dạ, là anh đó! Em đợi anh lâu quá rồi nè. / 바로 그쪽이에요! 나 오래 기다렸어요.

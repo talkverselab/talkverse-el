@@ -7,11 +7,11 @@
 ⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
 없으면 "0개". 답은 한국어로, 간결하게.
 
-1 A: Em ơi, anh là manager ở công ty nè, hay không? / 야, 나 회사에서 매니저야, 어때?
-2 B: Ủa, manager thiệt hả anh? Nghe ghê lắm nè. / 어, 진짜 매니저야? 멋지다.
-3 A: Ừ nha, anh quản lý cả đám, em thích hông? / 응, 나 사람들 다 관리해, 좋아?
-4 B: Em thích người có trách nhiệm nha, anh giỏi ghê. / 책임감 있는 사람 좋아해, 오빠 잘하네.
-5 A: Vậy mình hẹn đi ăn tối đi em, anh bao. / 그럼 저녁 먹으러 가자, 내가 살게.
-6 B: Anh ơi, em nghe sếp anh ép nhân viên part-time nè... / 오빠, 나 듣기로 사장이 알바생 압박한다던데...
-7 A: Ủa hả? Vậy em định làm gì vậy? / 어? 그럼 너 어떻게 하려고?
-8 B: Em sẽ báo cáo nha, đừng ép tụi nó nữa. / 나 신고할 거야, 더 이상 압박하지 마.
+1 A: Em ơi, hôm nay anh quản lý ca này nha. / 얘, 오늘 오빠가 이 타임 매니저야.
+2 B: Vậy hả, anh chỉ em làm việc được hông? / 그래요, 오빠 저한테 일 좀 알려줄 수 있어요?
+3 A: Được luôn, em cứ làm theo anh là ổn. / 당연하지, 오빠 하라는 대로만 하면 돼.
+4 B: Hay ghê, em mới vô nên còn bỡ ngỡ lắm. / 좋네요, 저 막 들어와서 아직 엄청 어색해요.
+5 A: Hông sao, anh ở đây lâu lắm rồi. / 걱정 마, 오빠 여기 엄청 오래 있었어.
+6 B: Ủa vậy anh làm ở đây bao lâu rồi vậy? / 어 그럼 오빠 여기서 얼마나 일했어요?
+7 A: Hỏi chi vậy, anh mới vô hôm nay hà. / 그건 왜 물어, 오빠 오늘 처음 들어왔어.
+8 B: Trời ơi anh cũng lính mới hả, mắc cười thiệt. / 헐 오빠도 신입이었어요, 진짜 웃기네.

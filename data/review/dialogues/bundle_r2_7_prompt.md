@@ -7,11 +7,11 @@
 ⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
 없으면 "0개". 답은 한국어로, 간결하게.
 
-1 A: Mình luyện tiếng qua video call được hông em? / 우리 영상통화로 언어 연습해도 돼?
-2 B: Ủa anh muốn thấy mặt em hả? Em cũng muốn nè. / 어, 오빠가 내 얼굴 보고 싶어? 나도 보고 싶어.
-3 A: Thiệt hả? Em nói tiếng Hàn được vậy. / 진짜야? 너 한국어 할 수 있구나.
-4 B: Ừ, anh dạy em nhiều nha. Em thích giọng anh. / 응, 오빠가 나 많이 가르쳐 줘. 나 오빠 목소리 좋아해.
-5 A: Anh cũng thích em rồi nè. / 나도 너 좋아하게 됐어.
-6 B: Ủa thiệt hả anh? Em cũng thấy anh dễ thương ghê. / 어 진짜? 나도 오빠 진짜 귀여워.
-7 A: Ủa đợi chút nha, em có chồng con rồi hả? / 어 잠깐만, 너 남편이랑 아이 있어?
-8 B: Ừ em có rồi nè, video call chỉ để luyện tiếng vậy, mắc cười ghê! / 응 나 있어, 영상통화는 그냥 연습용이야, 웃기네 진짜!
+1 A: Anh gọi video luyện tiếng với em được hông? / 오빠랑 영상통화로 언어 연습해도 돼?
+2 B: Được nha, anh định luyện tiếng Việt hả? / 되지, 오빠 베트남어 연습하려고?
+3 A: Ừ, em luyện tiếng Hàn chung với anh luôn nha. / 응, 너도 나랑 같이 한국어 연습하자.
+4 B: Vậy mình vô luôn đi, em sẵn sàng rồi nè! / 그럼 바로 시작하자, 나 준비됐어!
+5 A: Ok nè, anh bật cam đây. / 오케이, 오빠 캠 켤게.
+6 B: Khoan nha, em bật cam liền đây. / 잠깐만, 나도 바로 켤게.
+7 A: Ủa sao sau lưng em đông người dữ vậy? / 어 왜 네 뒤에 사람이 이렇게 많아?
+8 B: Nhà em đang ngó tụi mình kìa, ngại thiệt á. / 우리 집 식구들이 우리 보고 있잖아, 진짜 창피해.

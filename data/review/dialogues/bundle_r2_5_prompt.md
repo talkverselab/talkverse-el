@@ -7,11 +7,11 @@
 ⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
 없으면 "0개". 답은 한국어로, 간결하게.
 
-1 A: Em sao trả lời chậm vậy nha? / 너 왜 답장이 이렇게 늦어?
-2 B: Ủa anh chờ em hả? Em bận chút nè. / 어, 오빠가 나 기다렸어? 나 좀 바빴어.
-3 A: Thiệt hả? Anh nhớ em rồi vậy. / 진짜야? 나 너 생각났어.
-4 B: Ủa anh nói gì vậy? Em cũng nhớ anh nè. / 어, 오빠가 뭐라고? 나도 오빠 생각했어.
-5 A: Vậy tối nay mình nói chuyện được hông? / 그럼 오늘 밤에 우리 이야기할 수 있어?
-6 B: Ủa đợi chút nha, anh kia cũng nhắn em. / 어 잠깐만, 그 오빠도 나한테 메시지 왔어.
-7 A: Ủa em đang nói chuyện với ai vậy? / 어, 너 지금 누구랑 이야기하고 있어?
-8 B: Em có hai anh nè, mắc cười ghê! / 나 오빠 둘 있어, 웃기네 진짜!
+1 A: Em ơi, sao nhắn tin chậm dữ vậy, em bận hông? / 야, 왜 카톡이 이렇게 느려, 바빠?
+2 B: Ủa anh nhắn gì mà dữ vậy, em mới thấy luôn á. / 어, 오빠 뭐라고 메시지를 그렇게 보냈어, 나 방금 봤거든.
+3 A: Em lặn mất tiêu cả ngày luôn, anh lo thiệt á. / 하루 종일 잠수 탔잖아, 오빠 진짜 걱정했어.
+4 B: Thôi đừng làm quá vậy, em đang cày thi nè. / 아, 오버하지 마, 나 지금 시험 공부 중이거든.
+5 A: Cày thi hả, em không xài điện thoại được luôn hả? / 벼락치기야, 폰 아예 못 쓰는 거야?
+6 B: Em gửi điện thoại cho má giữ rồi nha. / 나 폰 엄마한테 맡겨 뒀지롱.
+7 A: Ủa vậy giờ ai đang rep anh vậy? / 헐, 그럼 지금 누가 오빠한테 답장하는 거야?
+8 B: Má em đó, má khen anh nhắn dễ thương ghê luôn. / 우리 엄마야, 엄마가 오빠 메시지 엄청 귀엽대.

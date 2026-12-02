@@ -7,11 +7,11 @@
 ⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
 없으면 "0개". 답은 한국어로, 간결하게.
 
-1 A: Em ơi, tối nay anh không đi được nha. / 야, 오늘 저녁에 못 갈 것 같아.
-2 B: Ủa, không đi hả? Sao vậy anh? / 어, 못 온다고? 왜?
-3 A: Vì anh phải làm việc rồi, xin lỗi em. / 일해야 해서, 미안해.
-4 B: Vậy à? Đừng lo, lần sau được mà. / 그래? 걱정 마, 다음에 하면 돼.
+1 A: Em ơi, tối nay anh không đi được nha. / 저기, 오늘 저녁에 못 갈 것 같아요.
+2 B: Dạ, không đi hả? Sao vậy anh? / 네, 못 오시는 거예요? 왜요?
+3 A: Anh bận việc rồi, xin lỗi em. / 일이 있어서, 미안해.
+4 B: Dạ, vậy hả? Không sao, lần sau được mà. / 네, 그래요? 괜찮아요, 다음에 하면 돼요.
 5 A: Thôi, anh hứa sẽ bù cho em nghen. / 그럼 내가 꼭 만회할게.
-6 B: Được rồi, không sao đâu anh. / 알겠어, 괜찮아.
-7 A: Cảm ơn em hiểu cho anh nha. / 이해해 줘서 고마워.
-8 B: Thôi được rồi, mai mình đi được không anh? / 그럼 내일 갈 수 있어?
+6 B: Dạ ok, không sao đâu anh. / 네, 괜찮아요.
+7 A: Cảm ơn em thông cảm cho anh nha. / 이해해 줘서 고마워.
+8 B: Dạ, mai mình đi được không anh? / 네, 내일은 갈 수 있어요?

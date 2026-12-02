@@ -1,0 +1,59 @@
+[r1sent_1] 아래는 한국인 학습자용 베트남어 학습 자료입니다(기초 문장 모음(문장마다 따로)). 기준 말투는 **호찌민(남부) 구어**입니다.
+당신은 남부 베트남어 원어민 검수자입니다. **문장을 고쳐 쓰지 말고 지적만** 해 주세요. 항목마다 개수를 먼저 쓰고, 해당 줄 번호와 이유를 짧게(고친 형태는 한 가지만 제안):
+① 북부색 표현(종결사·어휘)이 섞인 줄 — 개수·줄·바꿀 형태.
+② 원어민이 실제로 이렇게 말하지 않는 줄(문법 오류·교과서체·번역투·어색한 어순) — 개수·줄·이유.
+③ 호칭(anh/em/chị/cô/chú/con/tui/tôi…)과 dạ/ạ 사용이 상황에 맞지 않는 줄 — 개수·줄·이유.
+④ 한국어 번역이 뜻·어감과 어긋나는 줄 — 개수·줄·이유.
+⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
+없으면 "0개". 답은 한국어로, 간결하게.
+
+1 Xin chào, anh tên là Minsu. Em tên gì? / 안녕, 나는 민수야. 이름이 뭐야?
+2 Em đẹp quá tối nay. / 오늘 정말 예쁘네.
+3 Anh ngồi đây được không? / 여기 앉아도 돼?
+4 Em hay đến đây không? / 자주 와?
+5 Rất vui được gặp em. / 만나서 반가워.
+6 Chào cô gái xinh đẹp! / 안녕, 미녀!
+7 Anh mời em uống gì không? / 뭐 마실래? 내가 살게.
+8 Em cười đẹp quá. / 미소가 정말 예뻐.
+9 Này em, khỏe không? / 뭐 해? 괜찮아?
+10 Em nhảy giỏi quá! / 춤 진짜 잘 춰!
+11 Em từ đâu đến? / 어디서 왔어?
+12 Anh là du khách Hàn Quốc. / 나는 한국 관광객이야.
+13 Chúng ta nói chuyện chút nhé? / 우리 조금 이야기할까?
+14 Em mặc đẹp quá hôm nay. / 오늘 옷차림 진짜 예뻐.
+15 Anh thấy em ở đây lần đầu. / 여기서 너 처음 보는 것 같아.
+16 Chào em! / 안녕!
+17 Em cười làm anh vui. / 네 미소가 나를 기쁘게 해.
+18 Anh ngồi cùng em được không? / 같이 앉아도 될까?
+19 Tối nay vui không em? / 오늘 밤 즐거워?
+20 Em thích chỗ này à? / 여기 좋아해?
+21 Anh mời em ly nước nhé. / 내가 음료 한 잔 살게.
+22 Em xinh nhất ở đây. / 여기서 제일 예뻐.
+23 Chuyện gì vậy em? / 무슨 일 있어?
+24 Anh muốn làm quen với em. / 너랑 친해지고 싶어.
+25 Em đang nghe nhạc gì? / 무슨 음악 듣고 있어?
+26 Nhảy cùng anh không? / 나랑 춤출까?
+27 Em có bạn trai chưa? / 남자친구 있어?
+28 Anh tên Minsu, em tên gì? / 나는 민수, 너는?
+29 Đêm nay đông vui quá! / 오늘 밤 사람 많고 재밌다!
+30 Anh thích nói chuyện với em. / 너랑 이야기하는 거 좋아.
+31 Đôi mắt em đẹp lắm. / 눈이 정말 아름다워.
+32 Anh thích style của em. / 스타일 좋아.
+33 Em thơm quá. / 향기 좋아.
+34 Tóc em đẹp lắm. / 머리 예뻐.
+35 Em dễ thương quá! / 진짜 귀여워!
+36 Em mặc váy đẹp quá. / 그 드레스 잘 어울려.
+37 Nụ cười em dễ thương. / 미소가 귀여워.
+38 Da em trắng lắm. / 피부 하얗고 좋아.
+39 Em trẻ trung quá. / 정말 젊고 활기차.
+40 Anh mê cách em cười. / 네 웃는 방식에 반했어.
+41 Em có gu thời trang hay. / 패션 센스 좋다.
+42 Giọng em dễ nghe. / 목소리 듣기 좋아.
+43 Em là người vui tính. / 너 재미있는 사람 같아.
+44 Anh thích đôi mắt em. / 네 눈이 마음에 들어.
+45 Em đẹp tự nhiên. / 자연스럽게 예뻐.
+46 Nụ hôn của em chắc ngọt lắm. / 네 입술은 달콤할 것 같아.
+47 Em làm anh muốn biết thêm. / 너 때문에 더 알고 싶어져.
+48 Body em đẹp. / 몸매 좋아.
+49 Em sexy quá. / 섹시하다.
+50 Anh không thể rời mắt khỏi em. / 너한테서 눈을 뗄 수가 없어.

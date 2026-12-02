@@ -9,21 +9,21 @@
 없으면 "0개". 답은 한국어로, 간결하게.
 
 [남자 학습자판]
-1 B: Anh ơi, chó em chạy đến anh kìa! / 저기, 제 강아지가 형한테 달려가요!
+1 B: Anh ơi, chó em chạy đến anh kìa ạ! / 저기, 제 강아지가 오빠한테 달려가요!
 2 A: Không sao đâu. Nó dễ thương quá. / 괜찮아. 너무 귀엽네.
 3 B: Xin lỗi nhé. Nó hay chạy lung tung. / 미안해요. 자꾸 여기저기 뛰어다녀요.
 4 A: Không sao. Mình chụp ảnh cùng nó được không? / 괜찮아. 같이 사진 찍어도 돼?
-5 B: Được chứ. Để em trông nó nhé. / 물론이지. 제가 잡을게요.
-6 A: Ôi, sao nhiều chó thế này? Nó dẫn cả đàn đến à? / 어머, 왜 개가 이렇게 많아? 온 동네 개를 데려온 거야?
-7 B: Linh tinh quá! Em không ngờ nó gọi bạn bè. / 정말 장난꾸러기네요! 친구들을 부를 줄 몰랐어요.
-8 A: {name} chỉ muốn chụp một tấm. Giờ thành họp chó rồi! / {name}은 사진 한 장만 찍고 싶었는데. 지금 강아지 모임이 됐어!
+5 B: Được chứ ạ. Để em trông nó nhé. / 물론이지요. 제가 잡을게요.
+6 A: Úi, sao nhiều chó thế này? Nó dẫn cả đàn đến à? / 우와, 왜 개가 이렇게 많아? 온 동네 개를 데려온 거야?
+7 B: Nghịch quá! Em không ngờ nó gọi bạn bè. / 정말 장난이 심하네요! 친구들을 부를 줄 몰랐어요.
+8 A: Anh chỉ muốn chụp một kiểu. Giờ thành họp chó rồi! / 사진 한 장만 찍고 싶었는데. 지금 강아지 모임이 됐어!
 
 [여자 학습자판]
-1 B: Em ơi, chó anh chạy đến em kìa! / 저기, 제 강아지가 너한테 달려가요!
+1 B: Em ơi, chó anh chạy đến em kìa ạ! / 저기요, 제 강아지가 그쪽한테 달려가요!
 2 A: Không sao đâu. Nó dễ thương quá. / 괜찮아. 너무 귀엽네.
 3 B: Xin lỗi nhé. Nó hay chạy lung tung. / 미안해요. 자꾸 여기저기 뛰어다녀요.
 4 A: Không sao. Mình chụp ảnh cùng nó được không? / 괜찮아. 같이 사진 찍어도 돼?
-5 B: Được chứ. Để anh trông nó nhé. / 물론이지. 제가 잡을게요.
+5 B: Được chứ ạ. Để anh trông nó nhé. / 물론이지요. 제가 잡을게요.
 6 A: Ôi, sao nhiều chó thế này? Nó dẫn cả đàn đến à? / 어머, 왜 개가 이렇게 많아? 온 동네 개를 데려온 거야?
-7 B: Linh tinh quá! Anh không ngờ nó gọi bạn bè. / 정말 장난꾸러기네요! 친구들을 부를 줄 몰랐어요.
-8 A: {name} chỉ muốn chụp một tấm. Giờ thành họp chó rồi! / {name}은 사진 한 장만 찍고 싶었는데. 지금 강아지 모임이 됐어!
+7 B: Nghịch quá! Anh không ngờ nó gọi bạn bè. / 정말 장난이 심하네요! 친구들을 부를 줄 몰랐어요.
+8 A: Em chỉ muốn chụp một kiểu. Giờ thành họp chó rồi! / 사진 한 장만 찍고 싶었는데. 지금 강아지 모임이 됐어!

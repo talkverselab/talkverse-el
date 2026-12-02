@@ -9,21 +9,21 @@
 없으면 "0개". 답은 한국어로, 간결하게.
 
 [남자 학습자판]
-1 A: Chị ơi, quán cà phê tầng thượng ở đâu ạ? / 누나, 옥상 카페가 어디예요?
-2 B: Ở tầng mười hai đấy anh. / 12층이에요.
-3 A: Cảm ơn chị, em lên ngay nhé. / 감사합니다, 바로 올라갈게요.
+1 A: Chị ơi, quán cà phê sân thượng ở đâu ạ? / 누나, 옥상 카페가 어디예요?
+2 B: Ở tầng mười hai đấy em. / 12층이에요.
+3 A: Cảm ơn chị, em lên ngay ạ. / 감사합니다, 바로 올라갈게요.
 4 B: Khoan đã, chị nhớ nhầm tầng rồi. / 잠깐, 제가 층을 잘못 기억했어요.
 5 A: Nhầm ạ? Tầng nào mới đúng thế? / 틀렸어요? 그럼 몇 층이에요?
-6 B: Ơ, anh vào nhầm phòng họp cơ mà! / 어, 회의실로 잘못 들어오셨네요!
+6 B: Ơ, em vào nhầm phòng họp rồi! / 어, 회의실로 잘못 들어오셨네요!
 7 A: Em xin lỗi chị, em tưởng là quán cà phê ạ. / 죄송해요, 카페인 줄 알았어요.
-8 B: Không sao đâu, chị khao anh một ly nhé. / 괜찮아요, 제가 커피 한 잔 살게요.
+8 B: Không sao đâu, chị khao em một cốc nhé. / 괜찮아요, 제가 커피 한 잔 살게요.
 
 [여자 학습자판]
-1 A: Chị ơi, quán cà phê tầng thượng ở đâu ạ? / 언니, 옥상 카페가 어디예요?
+1 A: Chị ơi, quán cà phê sân thượng ở đâu ạ? / 언니, 옥상 카페가 어디예요?
 2 B: Ở tầng mười hai đấy em. / 12층이에요.
-3 A: Cảm ơn chị, em lên ngay nhé. / 감사합니다, 바로 올라갈게요.
+3 A: Cảm ơn chị, em lên ngay ạ. / 감사합니다, 바로 올라갈게요.
 4 B: Khoan đã, chị nhớ nhầm tầng rồi. / 잠깐, 제가 층을 잘못 기억했어요.
 5 A: Nhầm ạ? Tầng nào mới đúng thế? / 틀렸어요? 그럼 몇 층이에요?
-6 B: Ơ, em vào nhầm phòng họp cơ mà! / 어, 회의실로 잘못 들어오셨네요!
+6 B: Ơ, em vào nhầm phòng họp rồi! / 어, 회의실로 잘못 들어오셨네요!
 7 A: Em xin lỗi chị, em tưởng là quán cà phê ạ. / 죄송해요, 카페인 줄 알았어요.
-8 B: Không sao đâu, chị khao em một ly nhé. / 괜찮아요, 제가 커피 한 잔 살게요.
+8 B: Không sao đâu, chị khao em một cốc nhé. / 괜찮아요, 제가 커피 한 잔 살게요.

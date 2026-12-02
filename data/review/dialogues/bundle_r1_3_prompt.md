@@ -7,11 +7,11 @@
 ⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
 없으면 "0개". 답은 한국어로, 간결하게.
 
-1 A: Em ơi, quán cà phê gần đây ở đâu vậy? / 저기, 여기 근처 카페 어디야?
+1 A: Dạ, gần đây có quán cà phê nào không vậy? / 저기요, 이 근처에 카페 있나요?
 2 B: Ủa, anh đi bộ hay gọi Grab vậy? / 어, 걸어갈 거야 아니면 그랩 탈 거야?
 3 A: Anh gọi Grab nha, nhưng không biết đường. / 그랩 탈게, 근데 길을 몰라.
 4 B: Vậy hả? Chỗ đó gần đây thôi mà. / 그래? 거기 여기서 가까운데.
-5 A: Gần vậy mà anh vẫn lạc đường nha. / 가깝다는데도 길을 잃었네.
-6 B: Thôi, em chỉ anh đi tới đó nghen. / 그럼 내가 거기까지 안내해 줄게.
-7 A: Được rồi, cảm ơn em nhiều nha. / 알겠어, 고마워.
-8 B: Vậy mình đi chung Grab luôn nha anh. / 그럼 같이 그랩 타고 가자, 오빠.
+5 A: Gần vậy mà anh vẫn lạc đường. / 가깝다는데도 길을 잃었네.
+6 B: Thôi, em dẫn anh đi tới đó nghen. / 그럼 내가 거기까지 데려다 줄게.
+7 A: Ok, cảm ơn em nhiều nha. / 오케이, 정말 고마워요.
+8 B: Vậy mình đi chung Grab luôn nha anh. / 그럼 같이 그랩 타고 가자.

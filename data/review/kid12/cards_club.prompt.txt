@@ -1,0 +1,46 @@
+[cards-club] 문장 카드 40개를 12세 이용가로 다시 쓰기(남부 호찌민 구어, 화자 = 한국인 남성 anh, 상대 = 또래 em).
+새 장면: 공연·축제(길거리 공연·학교 축제·음악 페스티벌). 클럽·바·술·몸을 붙이는 춤은 쓰지 않고 무대·공연·춤 구경·같이 응원하는 장면으로 바꿉니다.
+번호마다 [ ] 안의 문법 포인트(그 낱말·구문)는 그대로 살리고, 한 문장 3~12음절, 서로 겹치지 않게. 12세가 봐도 되는 건전한 내용(설레는 정도는 괜찮음).
+출력: 40줄, 줄마다 `번호 [문법 포인트]: 베트남어 / 한국어` 꼴로만(설명 없이).
+
+지금 문장:
+1 [감탄 quá trời] Nhạc quẩy quá trời! / 음악 완전 신난다!
+2 [đi] Nhảy với anh một bài đi! / 나랑 한 곡 춰!
+3 [quá] Em nhảy đẹp quá! / 너 춤 잘 춘다!
+4 [quá] Ở đây ồn quá, ra ngoài nha? / 너무 시끄러, 나갈까?
+5 [부정 không] Anh không nghe rõ, nói lớn chút. / 안 들려, 크게 말해.
+6 [nè] Em tên gì? Nói vào tai anh nè. / 이름 뭐야? 귀에 대고 말해.
+7 [đi] Quẩy hết mình đi em! / 신나게 놀자!
+8 [cho] Anh giữ đồ cho em nha. / 짐 봐줄게.
+9 [목적 để] Em uống gì để anh lấy? / 뭐 마실래, 가져올게?
+10 [금지 đừng] Đừng đi lạc nha, bám anh nè. / 잃어버리지 마, 붙어 있어.
+11 [thật] Nhạc này đỉnh thật! / 이 노래 최고다!
+12 [ghê] Em nhảy coi dễ thương ghê. / 춤추는 거 귀엽다.
+13 [nha] Mình ra khu vắng nói chuyện nha. / 조용한 데 가서 얘기하자.
+14 [rồi] Anh mệt rồi, nghỉ chút nha. / 나 지쳤어, 좀 쉬자.
+15 [có…không] Em có đi với bạn không? / 친구랑 왔어?
+16 [để] Để anh dẫn em ra sàn. / 플로어로 데려갈게.
+17 [quá] Nóng quá, em uống nước nha. / 더워, 물 마셔.
+18 [của] Anh thích năng lượng của em. / 네 에너지가 좋아.
+19 [một] Tụi mình selfie một tấm nha! / 셀카 한 장 찍자!
+20 [hay] Em nhảy nữa không hay nghỉ? / 더 출래 아니면 쉴래?
+21 [ghê] Ồn thế này nói chuyện mệt ghê. / 이렇게 시끄러우면 얘기 힘들다.
+22 [chưa] Anh chưa thấy ai quẩy như em. / 너처럼 노는 사람 처음 봐.
+23 [hơn] Mình đổi qua bar yên hơn nha? / 조용한 바로 옮길까?
+24 [nha] Em cầm điện thoại cẩn thận nha. / 폰 조심히 챙겨.
+25 [thật·đó] DJ này chơi hay thật đó. / 이 디제이 잘한다.
+26 [nè] Anh đứng đây đợi em nè. / 여기서 기다릴게.
+27 [chưa] Em muốn về chưa, anh đưa. / 갈래? 데려다줄게.
+28 [quá] Đông người quá, nắm tay anh nha. / 사람 많아, 손 잡아.
+29 [최상 nhất] Anh thấy em nổi bật nhất ở đây. / 여기서 네가 제일 눈에 띄어.
+30 [rồi] Nghỉ chút rồi quẩy tiếp nha. / 좀 쉬고 또 놀자.
+31 [nè] Em cười lên, anh chụp nè! / 웃어, 찍는다!
+32 [gần] Nhạc chậm rồi, nhảy gần chút nha. / 느린 곡이야, 가까이서 춰.
+33 [luôn] Anh vui khủng khiếp luôn! / 완전 신난다!
+34 [có…không] Em có khát không, anh mua nước. / 목말라? 물 사올게.
+35 [đừng] Đừng buông tay anh giữa đám đông. / 사람들 속에서 손 놓지 마.
+36 [nha] Mình quay video quẩy nha! / 노는 거 영상 찍자!
+37 [ghê] Anh thấy tối nay tuyệt vời ghê. / 오늘 밤 진짜 좋다.
+38 [sắp·rồi] Sắp đóng cửa rồi, quẩy bài cuối nha. / 곧 닫아, 마지막 곡 놀자.
+39 [thì] Em mệt thì mình về nha. / 힘들면 가자.
+40 [bao nhiêu] Số em bao nhiêu, anh nhắn sau. / 번호 뭐야? 나중에 문자할게.

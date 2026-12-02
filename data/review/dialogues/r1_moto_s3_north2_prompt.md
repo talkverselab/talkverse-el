@@ -9,21 +9,21 @@
 없으면 "0개". 답은 한국어로, 간결하게.
 
 [남자 학습자판]
-1 B: Anh sang Việt Nam lần này ở bao lâu ạ? / 이번에 베트남 오셔서 얼마나 머무르실 건가요?
+1 B: Anh sang Việt Nam lần này ở bao lâu? / 이번에 베트남 오셔서 얼마나 머무르실 건가요?
 2 A: Em ở một tuần thôi ạ. / 일주일만 있을 거예요.
-3 B: Xem nào, hộ chiếu của anh đây ạ. / 어디 보자, 여권이요.
-4 A: Vâng, em không nhầm đâu ạ. / 네, 착각한 거 아니에요.
+3 B: Xem nào, hộ chiếu của anh đây. / 어디 보자, 여권 여기 있습니다.
+4 A: Vâng, đúng là hộ chiếu của em ạ. / 네, 제 여권 맞아요.
 5 B: Thế là anh về sau một tuần nhỉ? / 그럼 일주일 뒤에 가시는 거죠?
-6 A: Tự dưng em thích ở đây quá, một tháng được không ạ? / 갑자기 여기가 너무 좋아져서, 한 달 있어도 될까요?
-7 B: Cơ à? Anh đổi ý nhanh thế ạ? / 어? 마음이 그렇게 빨리 바뀌셨나요?
-8 A: Vâng ạ, em quyết rồi! / 네, 이미 결정했어요!
+6 A: Em thích ở đây rồi, ở một tháng được không ạ? / 여기가 좋아져서요, 한 달 있어도 될까요?
+7 B: Anh đổi ý nhanh thế? / 마음이 그렇게 빨리 바뀌셨나요?
+8 A: Vâng ạ, em muốn ở một tháng. / 네, 한 달 머물고 싶어요.
 
 [여자 학습자판]
-1 B: Chị sang Việt Nam lần này ở bao lâu ạ? / 이번에 베트남 오셔서 얼마나 머무르실 건가요?
+1 B: Chị sang Việt Nam lần này ở bao lâu? / 이번에 베트남 오셔서 얼마나 머무르실 건가요?
 2 A: Em ở một tuần thôi ạ. / 일주일만 있을 거예요.
-3 B: Xem nào, hộ chiếu của chị đây ạ. / 어디 보자, 여권이요.
-4 A: Vâng, em không nhầm đâu ạ. / 네, 착각한 거 아니에요.
+3 B: Xem nào, hộ chiếu của chị đây. / 어디 보자, 여권 여기 있습니다.
+4 A: Vâng, đúng là hộ chiếu của em ạ. / 네, 제 여권 맞아요.
 5 B: Thế là chị về sau một tuần nhỉ? / 그럼 일주일 뒤에 가시는 거죠?
-6 A: Tự dưng em thích ở đây quá, một tháng được không ạ? / 갑자기 여기가 너무 좋아져서, 한 달 있어도 될까요?
-7 B: Cơ à? Chị đổi ý nhanh thế ạ? / 어? 마음이 그렇게 빨리 바뀌셨나요?
-8 A: Vâng ạ, em quyết rồi! / 네, 이미 결정했어요!
+6 A: Em thích ở đây rồi, ở một tháng được không ạ? / 여기가 좋아져서요, 한 달 있어도 될까요?
+7 B: Chị đổi ý nhanh thế? / 마음이 그렇게 빨리 바뀌셨나요?
+8 A: Vâng ạ, em muốn ở một tháng. / 네, 한 달 머물고 싶어요.

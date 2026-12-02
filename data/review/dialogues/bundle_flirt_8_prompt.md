@@ -7,11 +7,11 @@
 ⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
 없으면 "0개". 답은 한국어로, 간결하게.
 
-1 A: Em ơi, cuối tuần đi chơi được không nha? / 야, 주말에 놀러 갈래?
-2 B: Đi chơi đâu vậy, anh muốn gì ha? / 어디 놀러 가, 뭐 하고 싶어?
-3 A: Đi đâu cũng được, em thích gì đó. / 어디든 괜찮아, 너 뭐 좋아해?
-4 B: Em thích cafe lắm, anh mời được không? / 나 카페 진짜 좋아해, 네가 살게?
+1 A: Em ơi, cuối tuần đi chơi được không nha? / 저기요, 주말에 놀러 갈래?
+2 B: Đi chơi đâu vậy, anh muốn đi đâu ha? / 어디 놀러 가, 어디 가고 싶어?
+3 A: Đi đâu cũng được, em thích gì? / 어디든 괜찮아, 너 뭐 좋아해?
+4 B: Em thích cafe lắm, anh mời được không? / 나 카페 진짜 좋아해, 네가 살래?
 5 A: Được nha, mình gặp ở đâu vậy? / 돼, 우리 어디서 만날까?
-6 B: Gặp ở chỗ đó, em biết chỗ ngon lắm. / 그 자리에서 만나, 나 맛있는 곳 알아.
+6 B: Gặp ở cafe, em biết chỗ ngon lắm. / 카페에서 만나, 나 맛있는 곳 알아.
 7 A: Chỗ đó ở đâu ha, em chỉ đường được không? / 그 자리 어디야, 길 알려줄래?
 8 B: Em đã đặt chỗ rồi đó, anh chỉ cần đến nha! / 나 이미 자리 예약했어, 너 그냥 오면 돼!

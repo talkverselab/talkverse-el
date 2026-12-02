@@ -1,4 +1,4 @@
-[bundle_r2_8] 아래는 한국인 학습자용 베트남어 회화 1편입니다(R2 데이팅앱 채팅). 기준 말투는 **호찌민(남부) 구어**, 학습자 A = 한국인 남성 20대 여행자, 상대 B = 베트남 현지인. 주제: 데이팅앱 · 제목: 수상한 남자.
+[bundle_r2_8] 아래는 한국인 학습자용 베트남어 회화 1편입니다(R2 데이팅앱 채팅). 기준 말투는 **호찌민(남부) 구어**, 학습자 A = 한국인 남성 20대 여행자, 상대 B = 베트남 현지인. 주제: 언어교류앱 · 제목: 수상한 사람.
 당신은 남부 베트남어 원어민 검수자입니다. **문장을 고쳐 쓰지 말고 지적만** 해 주세요. 항목마다 개수를 먼저 쓰고, 해당 줄 번호와 이유를 짧게:
 ① 북부색 표현(종결사·어휘)이 섞인 줄 — 개수·줄·북부형→남부형.
 ② 호찌민 사람이 실제로 이렇게 말하지 않는 줄(교과서체·번역투·어색한 어순) — 개수·줄·이유.
@@ -7,11 +7,11 @@
 ⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
 없으면 "0개". 답은 한국어로, 간결하게.
 
-1 A: Chào em nha, profile em xinh quá vậy. / 안녕, 프로필 진짜 예쁘네.
-2 B: Chào anh, anh muốn nói gì vậy? / 안녕, 오빠가 뭐 말하고 싶어?
-3 A: Anh muốn biết em mặc gì hôm nay nè. / 나 오늘 너 뭐 입고 있는지 알고 싶어.
-4 B: Ủa anh hỏi gì vậy? Em không thích kiểu này. / 어, 오빠가 뭘 물어? 나 이런 거 싫어.
-5 A: Thiệt hả? Anh chỉ tò mò thôi nha. / 진짜야? 나 그냥 궁금했을 뿐이야.
-6 B: Anh kỳ quá, em không muốn nói chuyện nữa. / 오빠 너무 이상해, 나 더 이상 이야기하기 싫어.
-7 A: Ủa em giận hả? Anh xin lỗi vậy. / 어, 너 화났어? 나 미안해.
-8 B: Anh biến đi nha, em chặn anh luôn! / 오빠 꺼져, 나 차단할 거야!
+1 A: Chào em, thấy profile em hay ghê nên anh nhắn thử nè. / 안녕, 프로필 괜찮아 보여서 말 걸어봤어.
+2 B: Cảm ơn anh nha, mà anh đang ở quận mấy vậy? / 고마워요, 근데 오빠는 몇 군에 살아요?
+3 A: Anh ở Quận 1 nè, bữa nào rảnh đi cà phê hông? / 난 1군에 사는데, 언제 시간 되면 커피 한잔할래?
+4 B: Thích ghê, anh nhắn luôn địa chỉ nhà anh cho em đi! / 완전 좋아요, 오빠 집 주소 바로 알려줘요!
+5 A: Ủa địa chỉ nhà hả, tụi mình mới chat mà em? / 어 집 주소라고, 우리 방금 채팅 시작했잖아?
+6 B: Sẵn tiện anh cho em xin mật khẩu wifi nhà anh luôn nha. / 김에 오빠 집 와이파이 비밀번호도 같이 알려줘요.
+7 A: Thôi nghi lắm nha, nói chuyện kiểu này là anh chặn thiệt đó. / 야 좀 수상한데, 이러면 나 진짜 차단한다.
+8 B: Khoan đã anh ơi, em giỡn xíu thôi mà! / 잠깐만요 오빠, 저 그냥 잠깐 장난친 거예요!

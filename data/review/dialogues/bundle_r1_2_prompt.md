@@ -7,11 +7,11 @@
 ⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
 없으면 "0개". 답은 한국어로, 간결하게.
 
-1 A: Em ơi, cho anh một ly cà phê sữa đá nha. / 저기, 나 아이스 연유 커피 하나 줘.
-2 B: Được rồi, anh uống ở đây hay mang đi vậy? / 알겠어, 여기서 마실 거야 아니면 가져갈 거야?
-3 A: Uống ở đây nè, cảm ơn em. / 여기서 마실게, 고마워.
-4 B: Vậy đó, đợi một chút nha anh. / 그래, 잠깐만 기다려.
+1 A: Em ơi, cho anh một ly cà phê sữa đá nha. / 저기요, 아이스 연유 커피 하나 주세요.
+2 B: Dạ, anh uống ở đây hay mang đi vậy? / 네, 여기서 드시겠어요 아니면 가져가시겠어요?
+3 A: Uống ở đây, cảm ơn em. / 여기서 마실게요, 고마워요.
+4 B: Dạ, đợi em một chút nha anh. / 네, 잠깐만 기다려 주세요.
 5 A: Bao nhiêu tiền vậy em? / 얼마야?
-6 B: Một ly này của anh hai mươi ngàn nha. / 이 잔 이만 동이야.
+6 B: Dạ, một ly này của anh hai mươi ngàn nha. / 네, 이 잔은 이만 동이에요.
 7 A: Hai mươi ngàn thôi hả? Rẻ quá vậy. / 이만 동뿐이야? 진짜 싸다.
-8 B: Không, em trả cho anh rồi đó nha. / 아니야, 내가 이미 계산했어.
+8 B: Dạ không, em thối lại cho anh rồi nha. / 아니에요, 제가 이미 잔돈 드렸어요.

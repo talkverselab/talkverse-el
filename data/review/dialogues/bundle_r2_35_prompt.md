@@ -1,4 +1,4 @@
-[bundle_r2_35] 아래는 한국인 학습자용 베트남어 회화 1편입니다(R2 데이팅앱 채팅). 기준 말투는 **호찌민(남부) 구어**, 학습자 A = 한국인 남성 20대 여행자, 상대 B = 베트남 현지인. 주제: 데이팅앱 · 제목: 진지하게 만나요.
+[bundle_r2_35] 아래는 한국인 학습자용 베트남어 회화 1편입니다(R2 데이팅앱 채팅). 기준 말투는 **호찌민(남부) 구어**, 학습자 A = 한국인 남성 20대 여행자, 상대 B = 베트남 현지인. 주제: 언어교류앱 · 제목: 진지하게 친해져요.
 당신은 남부 베트남어 원어민 검수자입니다. **문장을 고쳐 쓰지 말고 지적만** 해 주세요. 항목마다 개수를 먼저 쓰고, 해당 줄 번호와 이유를 짧게:
 ① 북부색 표현(종결사·어휘)이 섞인 줄 — 개수·줄·북부형→남부형.
 ② 호찌민 사람이 실제로 이렇게 말하지 않는 줄(교과서체·번역투·어색한 어순) — 개수·줄·이유.
@@ -7,11 +7,11 @@
 ⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
 없으면 "0개". 답은 한국어로, 간결하게.
 
-1 A: Anh muốn gặp em nghiêm túc nha, không chơi đâu. / 나 진지하게 만나고 싶어, 장난 아니야.
-2 B: Ủa, anh nói vậy thiệt hả? Em cũng thích nghe nè. / 어, 진짜로 말해? 나도 좋아.
-3 A: Ừ, mình hẹn đi ăn tối đi em, anh bao. / 응, 저녁 먹으러 가자, 내가 살게.
-4 B: Được nha, em mặc đẹp cho anh xem luôn. / 좋아, 예쁘게 입고 갈게.
-5 A: Ghê vậy, anh hóng gặp em lắm. / 오, 나 진짜 기대돼.
-6 B: Anh ơi, tháng sau em cưới rồi nè... / 오빠, 다음 달에 나 결혼해...
-7 A: Ủa thiệt hả? Vậy sao em còn nhắn anh vậy? / 어 진짜? 그럼 왜 나한테 연락해?
-8 B: Em xin lỗi nha, anh tìm người khác đi. / 미안해, 다른 사람 찾아봐.
+1 A: Anh thấy mình nói chuyện hợp ghê, làm thân thêm nha. / 나 우리 얘기 잘 통하는 것 같아, 더 친해지자.
+2 B: Nghe anh nói vậy em cũng thấy vui lắm nè. / 오빠가 그렇게 말하니까 나도 기분 좋다.
+3 A: Vậy tối nay mình gọi nói chuyện chút được hông? / 그럼 오늘 밤에 통화 좀 해도 돼?
+4 B: Được chứ, em cũng thích nghe anh kể chuyện lắm. / 되지, 나도 오빠 얘기 듣는 거 좋아해.
+5 A: Thiệt hả, ban ngày anh cũng hay nghĩ tới em lắm á. / 진짜야? 나도 낮에 네 생각 자주 나거든.
+6 B: Anh ơi, em có chuyện này muốn nói nè. / 오빠, 나 할 말 있어.
+7 A: Chuyện gì vậy, em cứ nói đi. / 무슨 일인데, 편하게 말해 봐.
+8 B: Tháng sau em đi du học rồi, hông biết mình còn gặp lại được hông. / 다음 달에 나 유학 가는데, 우리 또 만날 수 있을까.

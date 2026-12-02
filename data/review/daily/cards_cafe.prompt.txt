@@ -1,0 +1,49 @@
+[cards_cafe] 아래는 한국인 학습자용 베트남어 학습 자료입니다(상황별 문장 카드(주제 cafe, 문장마다 따로)). 기준 말투는 **호찌민(남부) 구어**입니다.
+당신은 남부 베트남어 원어민 검수자입니다. **문장을 고쳐 쓰지 말고 지적만** 해 주세요. 항목마다 개수를 먼저 쓰고, 해당 줄 번호와 이유를 짧게(고친 형태는 한 가지만 제안):
+① 북부색 표현(종결사·어휘)이 섞인 줄 — 개수·줄·바꿀 형태.
+② 원어민이 실제로 이렇게 말하지 않는 줄(문법 오류·교과서체·번역투·어색한 어순) — 개수·줄·이유.
+③ 호칭(anh/em/chị/cô/chú/con/tui/tôi…)과 dạ/ạ 사용이 상황에 맞지 않는 줄 — 개수·줄·이유.
+④ 한국어 번역이 뜻·어감과 어긋나는 줄 — 개수·줄·이유.
+⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
+없으면 "0개". 답은 한국어로, 간결하게.
+
+1 Em ơi, quán này có gì ngon? / 여기 뭐가 맛있어요?
+2 Cho anh xem menu với. / 메뉴 좀 보여줘요.
+3 Anh gọi giùm em luôn nha. / 내가 같이 주문해줄게.
+4 Em thích uống gì? / 뭐 마실래?
+5 Ở đây cà phê ngon lắm. / 여기 커피 맛있어.
+6 Mình ngồi gần cửa sổ nha? / 창가 쪽에 앉을까?
+7 Anh mời em ly này. / 이 잔은 내가 살게.
+8 Em uống được cà phê không? / 커피 마실 수 있어?
+9 Quán này yên tĩnh ghê. / 여기 조용하다.
+10 Anh thích chỗ này rồi đó. / 나 여기 마음에 들어.
+11 Em tới đây thường không? / 여기 자주 와?
+12 Wifi ở đây mạnh không em? / 여기 와이파이 빨라?
+13 Anh chụp cho em tấm hình nha. / 사진 찍어줄게.
+14 Em cười tự nhiên đi. / 자연스럽게 웃어봐.
+15 Bánh ở đây ngọt vừa thôi. / 여기 케이크 적당히 달아.
+16 Anh gọi thêm ly nữa nha? / 한 잔 더 시킬까?
+17 Em ngồi thoải mái đi. / 편하게 앉아.
+18 Chỗ này hợp để nói chuyện ghê. / 여기 얘기하기 좋다.
+19 Anh trả tiền rồi nha. / 계산 다 했어.
+20 Lần sau anh dẫn em đi quán khác. / 다음엔 다른 데 데려갈게.
+21 Em muốn ăn gì thêm không? / 뭐 더 먹을래?
+22 Anh thấy em quen quen. / 너 낯이 익어.
+23 Ở đây view đẹp nha. / 여기 뷰 예쁘다.
+24 Mình chụp chung một tấm nha. / 같이 한 장 찍자.
+25 Anh order cho em cà phê sữa nha. / 연유커피 시켜줄게.
+26 Em ngồi đây bao lâu rồi? / 여기 앉은 지 얼마나 됐어?
+27 Anh thích không gian quán này. / 이 카페 분위기 좋아.
+28 Trời mưa, ngồi thêm chút nha. / 비 온다, 좀 더 있자.
+29 Em rảnh thì mình ngồi lâu chút. / 시간 되면 좀 오래 있자.
+30 Anh kể em nghe chuyện này nha. / 이 얘기 해줄게.
+31 Em thử bánh này đi, ngon lắm. / 이 케이크 먹어봐, 맛있어.
+32 Cà phê đắng quá, em thêm đường nha. / 커피 써, 설탕 넣어.
+33 Anh ngồi đối diện cho dễ nói. / 얘기하기 편하게 맞은편에 앉을게.
+34 Ở đây có ổ cắm không em? / 여기 콘센트 있어?
+35 Em muốn ngồi trong hay ngoài? / 안쪽 아니면 바깥쪽?
+36 Anh gọi ít đá thôi nha. / 얼음 적게 시킬게.
+37 Uống xong mình đi dạo nha? / 다 마시고 산책할까?
+38 Quán đóng cửa mấy giờ vậy? / 여기 몇 시에 닫아?
+39 Anh vui khi ngồi với em. / 너랑 앉아 있으니 좋아.
+40 Hôm nào mình cà phê nữa nha. / 언제 또 커피하자.

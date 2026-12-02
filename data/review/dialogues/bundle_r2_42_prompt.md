@@ -7,11 +7,11 @@
 ⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
 없으면 "0개". 답은 한국어로, 간결하게.
 
-1 A: Em ơi, anh chỉ nghĩ về em thôi nha, thật đó. / 야, 나 너만 생각해, 진짜야.
-2 B: Ủa, anh nói vậy với em thôi hông? / 어, 나한테만 그런 말하는 거야?
-3 A: Ừ nè, em khác mấy người kia ghê. / 응, 너는 다른 애들이랑 달라.
-4 B: Anh ngọt vậy em thích lắm nha. / 그렇게 달콤하니까 좋아.
-5 A: Vậy mình gặp nhau đi em, anh hóng. / 그럼 만나자, 나 기대돼.
-6 B: Anh ơi, em có em gái nhỏ hơn nè... anh quen em ấy đi. / 오빠, 나 더 어린 여동생 있어... 걔랑 사귀어.
-7 A: Ủa hả? Anh nói nghĩ em mà em giới thiệu em gái luôn? / 어? 너만 생각한다고 했는데 여동생 소개해?
-8 B: Ừ nha, em gái em dễ thương hơn nhiều. / 응, 내 여동생이 훨씬 귀여워.
+1 A: Em ơi, anh chỉ toàn nghĩ tới em thôi nha. / 야, 오빠는 너만 생각해.
+2 B: Anh nói nghe cưng ghê, em cũng vậy. / 오빠 말 진짜 귀엽다, 나도 그래.
+3 A: Thiệt hông, em đang làm gì vậy? / 진짜야, 너 지금 뭐 해?
+4 B: Em đang làm bài tập, khó muốn xỉu nè. / 나 숙제 중인데, 너무 어려워 죽겠어.
+5 A: Bài gì vậy, anh phụ em được hông? / 무슨 숙제인데, 오빠가 도와줄까?
+6 B: Bài tiếng Hàn á, em hông hiểu gì trơn. / 한국어 숙제야, 나 하나도 모르겠어.
+7 A: Ủa em nhắn là để nhờ anh sửa bài hả? / 어, 너 숙제 도와달라고 톡 보낸 거야?
+8 B: Ừa đúng rồi, anh giúp em chút được hông? / 응 맞아, 오빠 나 좀 도와줄 수 있어?

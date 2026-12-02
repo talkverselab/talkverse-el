@@ -7,11 +7,11 @@
 ⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
 없으면 "0개". 답은 한국어로, 간결하게.
 
-1 B: Anh ơi, em nhắn muộn vậy nha. / 오빠, 나 늦게 연락했어.
-2 A: Ủa em còn thức hả? Sao vậy nè? / 어, 너 아직 안 잤어? 왜 그래?
-3 B: Em uống chút rượu, nhớ anh ghê. / 나 술 좀 마셨어, 오빠 진짜 생각나.
-4 A: Thiệt hả? Anh cũng nhớ em nè. / 진짜야? 나도 너 생각났어.
-5 B: Anh nói yêu em đi vậy. / 오빠가 나 사랑한다고 말해.
-6 A: Ủa em say rồi hả? Anh thích em thôi nha. / 어, 너 취했어? 나 그냥 너 좋아해.
-7 B: Ủa em gửi nhầm nhóm chat rồi! / 어, 나 단체방에 잘못 보냈어!
-8 A: Ủa em gửi cả nhóm hả? Mắc cười ghê vậy! / 어, 너 단체방에 보냈어? 웃기네 진짜!
+1 B: Anh ơi, anh ngủ chưa vậy? / 오빠, 아직 안 잤어?
+2 A: Em cũng chưa ngủ hả, khuya rồi nha. / 너도 안 잤네, 꽤 늦었어.
+3 B: Em nhớ anh quá, muốn tám chuyện nè. / 오빠 너무 보고 싶어, 수다 떨고 싶네.
+4 A: Ủa vậy hả, anh cũng đang nghĩ tới em nè. / 어 진짜? 오빠도 네 생각 하고 있었어.
+5 B: Ủa khoan, anh có mơ thấy em hông? / 어 잠깐, 오빠 꿈에 내가 나왔어?
+6 A: Trời ơi, em nhắn nhầm vô nhóm chat rồi kìa. / 어머, 너 단톡방에 잘못 보냈잖아.
+7 B: Huhu lúc nãy em buồn ngủ quá bấm lộn, quê ghê thiệt. / 흑흑 아까 졸려서 잘못 눌렀어, 진짜 쪽팔려.
+8 A: Cả nhóm thấy hết trơn rồi đó, lo thu hồi liền đi. / 단톡방에 다 떴어, 얼른 삭제해.

@@ -1,6 +1,6 @@
 w more
 Grok
-랜덤챗에서 오늘 뭐 해?
+언어교류앱에서 오늘 뭐 해?
 
 반전: 서로 시간 많다고 해서 같이 베트남어 연습하자고 함
 A: Chào! Hôm nay bạn làm gì vậy? // Chào! Hôm nay bạn làm gì thế? | 안녕! 오늘 뭐 해?

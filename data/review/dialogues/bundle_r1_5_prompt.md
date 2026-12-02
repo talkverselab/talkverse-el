@@ -8,10 +8,10 @@
 없으면 "0개". 답은 한국어로, 간결하게.
 
 1 A: Em rảnh mấy giờ vậy? Mình gặp được không? / 너 몇 시에 시간 돼? 만날 수 있어?
-2 B: Ủa, anh muốn gặp ở đâu vậy? / 어, 어디서 만나고 싶어?
-3 A: Ở quán cà phê gần đó được không nha. / 그 근처 카페에서 어때?
-4 B: Được vậy à? Em còn rảnh chiều nay nha. / 그래? 나 오늘 오후에 시간 있어.
-5 A: Chiều nay được rồi, mấy giờ đó em? / 오늘 오후 좋아, 몇 시야?
-6 B: Năm giờ ở đó được không anh? / 다섯 시에 거기서 어때?
+2 B: Dạ, anh muốn gặp ở đâu vậy? / 어, 어디서 만나고 싶어요?
+3 A: Ở quán cà phê gần đó được không? / 그 근처 카페에서 어때요?
+4 B: Dạ, vậy hả? Em còn rảnh chiều nay nha. / 네, 그래요? 저 오늘 오후에 아직 시간 있어요.
+5 A: Chiều nay được, mấy giờ đó em? / 오늘 오후 괜찮아요, 몇 시예요?
+6 B: Dạ, năm giờ ở đó được không anh? / 네, 다섯 시에 거기서 어때요?
 7 A: Được nha, anh sẽ tới đúng giờ. / 알겠어, 제시간에 갈게.
-8 B: Vậy đó, nhưng em muốn gặp lâu hơn được không? / 그래, 근데 좀 더 오래 만나고 싶은데?
+8 B: Dạ, nhưng em muốn gặp lâu hơn được không? / 네, 근데 좀 더 오래 만나고 싶은데요?

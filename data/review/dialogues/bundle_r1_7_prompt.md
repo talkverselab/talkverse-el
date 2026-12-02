@@ -7,11 +7,11 @@
 ⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
 없으면 "0개". 답은 한국어로, 간결하게.
 
-1 A: Em ơi, anh cần em giúp một chút được không? / 야, 나 좀 도와줄 수 있어?
-2 B: Được nha, anh cần giúp gì vậy? / 그래, 뭐 도와주면 돼?
-3 A: Anh không biết nói, em giúp anh với nha. / 나 말을 못 해, 좀 도와줘.
-4 B: Ủa vậy à? Em giúp cho anh được nè. / 그래? 내가 도와줄게.
+1 A: Em ơi, anh cần em giúp một chút được không? / 저기, 나 좀 도와줄 수 있어?
+2 B: Dạ được nha, anh cần giúp gì vậy? / 네, 뭐 도와주면 돼요?
+3 A: Anh không nói được tiếng Việt, em giúp anh với nha. / 베트남어를 잘 못 해서, 좀 도와줘.
+4 B: Ủa vậy hả? Em giúp cho anh được nè. / 그래요? 내가 도와줄게.
 5 A: Cảm ơn em, cái này khó quá mà. / 고마워, 이거 너무 어려워.
-6 B: Không sao, em giúp anh với cái đó nha. / 괜찮아, 그거 내가 같이 해줄게.
-7 A: Được rồi, anh nhớ ơn em nhiều. / 알겠어, 정말 고마워.
-8 B: Vậy đó, nhưng em cũng cần anh giúp với được không? / 그래, 근데 나도 오빠 도움이 필요한데?
+6 B: Dạ không sao, em giúp anh cái đó nha. / 괜찮아요, 그거 제가 같이 해줄게.
+7 A: Ok, anh cảm ơn em nhiều nha. / 알겠어, 정말 고마워.
+8 B: Dạ, nhưng em cũng cần anh giúp với được không? / 근데 저도 오빠 도움이 필요한데요?

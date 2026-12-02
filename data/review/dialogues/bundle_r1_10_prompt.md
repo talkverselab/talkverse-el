@@ -7,11 +7,11 @@
 ⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
 없으면 "0개". 답은 한국어로, 간결하게.
 
-1 A: Thôi em, anh phải đi rồi nha. / 그럼 나 이제 가야 해.
-2 B: Đi rồi hả? Gặp lại lần sau nha anh. / 가는 거야? 다음에 또 보자.
+1 A: Thôi, anh phải đi rồi nha em. / 그럼 나 이제 가야 해.
+2 B: Đi rồi hả? Lần sau gặp lại nha anh. / 가는 거예요? 다음에 또 봐요.
 3 A: Ừ, cho anh số của em được không? / 응, 번호 좀 줄 수 있어?
-4 B: Được nè, em nhắn số cho anh hen. / 그래, 내가 번호 보내 줄게.
+4 B: Dạ được nè, em nhắn số cho anh hen. / 네, 제가 번호 보내 드릴게요.
 5 A: Cảm ơn em nhiều lắm nha. / 정말 고마워.
 6 B: Nhớ lưu số lại chứ, đừng quên nghen. / 번호 저장해 둬, 잊지 말고.
-7 A: Anh nhớ rồi, lần sau mình gặp lại nha. / 기억할게, 다음에 또 만나자.
-8 B: Vậy đó, em sẽ gọi anh trước hen. / 그래, 내가 먼저 전화할게.
+7 A: Anh sẽ nhớ nha, lần sau mình gặp lại nha. / 기억할게요, 다음에 또 만나자.
+8 B: Em sẽ gọi anh trước hen. / 제가 먼저 전화할게요.
