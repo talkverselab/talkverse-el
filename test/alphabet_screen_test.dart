@@ -36,6 +36,11 @@ void main() {
       await t.tap(find.byKey(const ValueKey('alpha-pick-v_aa'))); // 글자 띠에서 â 를 고르면 본문이 바뀐다
       await t.pump(const Duration(milliseconds: 400));
       expect(find.text('a 위에 고깔(^). 「아」가 아니라 짧은 「어」.'), findsOneWidget);
+      await t.scrollUntilVisible(find.byKey(const ValueKey('alpha-pick-c_dd')), 120, scrollable: find.byType(Scrollable).first);
+      await t.pump(const Duration(milliseconds: 300));
+      await t.tap(find.byKey(const ValueKey('alpha-pick-c_dd'))); // đ = 입 단면 그림(d)
+      await t.pump(const Duration(milliseconds: 400));
+      expect(find.byKey(const ValueKey('sagittal-d'), skipOffstage: false), findsOneWidget);
       await t.tap(find.text('북부'));
       await t.pump(const Duration(milliseconds: 400));
       expect(t.takeException(), isNull);

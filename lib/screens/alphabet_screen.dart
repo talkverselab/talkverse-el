@@ -1,5 +1,6 @@
 import 'package:audioplayers/audioplayers.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 
 import '../core/app_prefs.dart';
 import '../core/embed_env.dart';
@@ -41,6 +42,12 @@ const _placeArtic = {
   'palatal': Artic.palate,
   'velar': Artic.velum,
   'glottal': Artic.glottis,
+};
+// 발음(IPA) → 입 단면 그림(assets/images/sagittal/<이름>.svg — 혀·입술 모양이 그 소리대로 그려진 CC0 조음도).
+const _sagittal = {
+  'ɓ': 'b', 'm': 'm', 'p': 'p', 'f': 'f', 'v': 'v', 'ɗ': 'd', 't': 't', 'tʰ': 't', 'n': 'n', 'l': 'd',
+  's': 's_laminal', 'z': 'z_laminal', 'ʂ': 'sh_apical', 'ʈ': 'retroflex', 'ɹ': 'retroflex',
+  'c': 'c', 'tɕ': 'c', 'ɲ': 'nj', 'j': 'j_fric', 'k': 'k', 'ɣ': 'g', 'x': 'x', 'ŋ': 'ng', 'w': 'u', 'kw': 'k', 'h': 'neutral',
 };
 // 모음 칸 → 모음 위치 그림의 자리
 const _vowelSpot = {
@@ -244,13 +251,26 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
   Widget _picture(SoundUnit u) {
     final vowel = u.place == 'vowel';
     final place = u.placeOf(_south);
+    final svg = _sagittal[u.ipa(_south)];
     return _box(Icons.place_outlined, vowel ? '혀의 자리' : '소리 나는 곳(${_south ? '남부' : '북부'}) · ${_placeKo[place]}', [
       Center(
         child: ConstrainedBox(
-          constraints: const BoxConstraints(maxWidth: 300),
-          child: vowel ? VowelChart(vowel: _vowelSpot[u.key] ?? 'a', color: AppTheme.accent) : MouthSection(place: _placeArtic[place]!, color: AppTheme.accent),
+          constraints: BoxConstraints(maxWidth: vowel || svg == null ? 300 : 240),
+          child: vowel
+              ? VowelChart(vowel: _vowelSpot[u.key] ?? 'a', color: AppTheme.accent)
+              : svg != null
+                  ? AspectRatio(
+                      aspectRatio: 96 / 118,
+                      child: SvgPicture.asset('assets/images/sagittal/$svg.svg', package: assetPackage, key: ValueKey('sagittal-$svg'), fit: BoxFit.contain),
+                    )
+                  : MouthSection(place: _placeArtic[place]!, color: AppTheme.accent),
         ),
       ),
+      if (!vowel && svg != null)
+        const Padding(
+          padding: EdgeInsets.only(top: 4),
+          child: Center(child: Text('옆에서 본 입 안 · 오른쪽이 입술', style: TextStyle(fontSize: 11.5, color: AppTheme.muted))),
+        ),
       const SizedBox(height: 6),
       Center(child: Text('IPA  남부 [${u.ipaS}] · 북부 [${u.ipaN}]', style: TextStyle(fontSize: 13, color: AppTheme.ink2, fontFamily: AppTheme.mono))),
     ]);
