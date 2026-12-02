@@ -37,9 +37,12 @@ class AlphabetRepository {
   }
 
   /// 알파벳·발음 메뉴 데이터: (묶음 [(id, 이름)], 칸 목록).
+  /// 가르치는 차례 (번호, 이름, 한 줄 안내) — sounds() 뒤에 채워진다.
+  List<(int, String, String)> steps = const [];
   Future<(List<(String, String)>, List<SoundUnit>)>? _sounds;
   Future<(List<(String, String)>, List<SoundUnit>)> sounds() => _sounds ??= () async {
         final m = json.decode(await loadAssetString('assets/data/alphabet/vi_sounds.json')) as Map<String, dynamic>;
+        steps = [for (final g in ((m['meta']['steps'] as List?) ?? const [])) ((g as Map)['id'] as int, g['label'] as String, g['lead'] as String)];
         final groups = [for (final g in (m['meta']['groups'] as List)) ((g as Map)['id'] as String, g['label'] as String)];
         final units = [for (final u in (m['units'] as List)) SoundUnit.fromJson(u as Map<String, dynamic>)];
         return (groups, units);

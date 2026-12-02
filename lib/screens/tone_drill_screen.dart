@@ -123,7 +123,7 @@ class _ToneDrillHubScreenState extends State<ToneDrillHubScreen> {
                 contentPadding: EdgeInsets.zero,
                 leading: const CircleAvatar(radius: 18, backgroundColor: AppTheme.blue, child: Text('🔤', style: TextStyle(fontSize: 16))),
                 title: const Text('준비: 한 음절 성조', style: TextStyle(fontWeight: FontWeight.w700, color: AppTheme.ink)),
-                subtitle: const Text('알파벳·발음에서 여섯 성조를 하나씩 들어 보기', style: TextStyle(fontSize: 12)),
+                subtitle: const Text('글자와 발음에서 여섯 성조를 하나씩 들어 보기', style: TextStyle(fontSize: 12)),
                 trailing: const Icon(Icons.chevron_right),
                 onTap: () => openPane(context, (_) => const AlphabetScreen()),
               ),
