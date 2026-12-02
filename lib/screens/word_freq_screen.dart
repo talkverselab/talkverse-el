@@ -1,3 +1,4 @@
+import 'word_flashcard_screen.dart';
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
@@ -134,7 +135,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
           children: [
             Text('절벽 단어', style: TextStyle(color: AppTheme.ink, fontSize: 16, fontWeight: FontWeight.w800)),
             SizedBox(height: 2),
-            Text('자주 쓰는 낱말 2,888개 · 20어 단원 · 탭하면 발음', style: TextStyle(color: AppTheme.muted, fontSize: 10.5)),
+            Text('자주 쓰는 낱말 2,888개 · 20어 묶음 · 묶음마다 플래시카드', style: TextStyle(color: AppTheme.muted, fontSize: 10.5)),
           ],
         ),
       ),
@@ -173,7 +174,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
                     itemCount: (shown.length + kUnit - 1) ~/ kUnit,
                     itemBuilder: (context, i) {
                       final end = (i * kUnit + kUnit).clamp(0, shown.length);
-                      return _Unit(index: i + 1, words: shown.sublist(i * kUnit, end));
+                      return _UnitRow(index: i + 1, words: shown.sublist(i * kUnit, end));
                     },
                   ),
                 ),
@@ -233,6 +234,81 @@ class _Chip extends StatelessWidget {
           ),
         ),
       );
+}
+
+/// 묶음 목록의 한 줄 — 누르면 그 묶음(20어) 화면으로.
+class _UnitRow extends StatelessWidget {
+  final int index;
+  final List<_Word> words;
+  const _UnitRow({required this.index, required this.words});
+
+  @override
+  Widget build(BuildContext context) {
+    final a = words.first, b = words.last;
+    final conv = a.region == 'C';
+    final color = _regionColors[a.region] ?? AppTheme.ink;
+    final teach = words.where((w) => !w.excluded).toList();
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 8),
+      child: Material(
+        color: AppTheme.paper,
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12), side: const BorderSide(color: AppTheme.line)),
+        child: ListTile(
+          key: ValueKey('cliff-unit-$index'),
+          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+          leading: Container(
+            width: 44,
+            height: 44,
+            alignment: Alignment.center,
+            decoration: BoxDecoration(color: color, borderRadius: BorderRadius.circular(10)),
+            child: Text('$index', style: const TextStyle(color: Colors.white, fontSize: 16, fontWeight: FontWeight.w900)),
+          ),
+          title: Text('$index묶음 · ${conv ? '회화' : cliffLabel(a.region)} #${a.rank}-${b.rank}', style: const TextStyle(color: AppTheme.ink, fontSize: 14.5, fontWeight: FontWeight.w800)),
+          subtitle: Text(teach.take(6).map((w) => w.word).join(' · '), maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(color: AppTheme.ink2, fontSize: 12.5)),
+          trailing: const Icon(Icons.chevron_right, color: AppTheme.muted),
+          onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => _UnitScreen(index: index, words: words))),
+        ),
+      ),
+    );
+  }
+}
+
+/// 한 묶음(20어) 화면 — 낱말 격자, 아래에 플래시카드.
+class _UnitScreen extends StatelessWidget {
+  final int index;
+  final List<_Word> words;
+  const _UnitScreen({required this.index, required this.words});
+
+  @override
+  Widget build(BuildContext context) {
+    final teach = words.where((w) => !w.excluded).toList();
+    return Scaffold(
+      backgroundColor: AppTheme.washed,
+      appBar: AppBar(backgroundColor: AppTheme.washed, foregroundColor: AppTheme.ink, elevation: 0, title: Text('$index묶음', style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800))),
+      body: ListView(padding: const EdgeInsets.fromLTRB(12, 4, 12, 12), children: [_Unit(index: index, words: words)]),
+      bottomNavigationBar: SafeArea(
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(16, 6, 16, 12),
+          child: SizedBox(
+            height: 50,
+            child: FilledButton.icon(
+              key: const ValueKey('cliff-flash'),
+              icon: const Icon(Icons.style, size: 18),
+              label: Text('플래시카드 ${teach.length}낱말'),
+              onPressed: teach.isEmpty
+                  ? null
+                  : () => Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (_) => WordFlashcardScreen(title: '$index묶음 플래시카드', cards: [for (final w in teach) WordCard(w.word, w.reading, w.ko)]),
+                        ),
+                      ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
 }
 
 /// 한 단원 = 20어. 머리줄 + 네모 타일 격자.

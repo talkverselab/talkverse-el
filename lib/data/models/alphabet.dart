@@ -92,7 +92,7 @@ class SoundWord {
 class SoundUnit {
   final String key, group, glyph, name, example, exampleKo, ipaS, ipaN, place, koSim, koDiff, dialect, why, placeN;
   final List<SoundWord> examples; // 그 글자가 든 낱말(L0·L1 우선)
-  final Map<String, SoundWord> tones; // 성조(ngang·huyen·sac·hoi·nga·nang)마다 한 낱말
+  final Map<String, List<SoundWord>> tones; // 성조(ngang·huyen·sac·hoi·nga·nang)마다 낱말 몇 개
   final int step; // 가르치는 차례: 1 모양이 다른 글자 · 2 소리가 다른 글자 · 3 비슷한 글자 · 4 끝소리 · 5 성조
   const SoundUnit({this.why = '', this.step = 3, this.placeN = '', this.examples = const [], this.tones = const {}, required this.key, required this.group, required this.glyph, required this.name, required this.example, required this.exampleKo,
       required this.ipaS, required this.ipaN, required this.place, required this.koSim, required this.koDiff, required this.dialect});
@@ -103,7 +103,7 @@ class SoundUnit {
         ipaS: s('ipaS'), ipaN: s('ipaN'), place: s('place'), koSim: s('koSim'), koDiff: s('koDiff'), dialect: s('dialect'),
         why: s('why'), placeN: s('placeN'),
         examples: [for (final e in (j['examples'] as List? ?? const [])) SoundWord.fromJson(e as Map<String, dynamic>)],
-        tones: {for (final e in ((j['tones'] as Map?) ?? const {}).entries) e.key as String: SoundWord.fromJson(e.value as Map<String, dynamic>)},
+        tones: {for (final e in ((j['tones'] as Map?) ?? const {}).entries) e.key as String: [for (final w in (e.value as List)) SoundWord.fromJson(w as Map<String, dynamic>)]},
         step: (j['step'] as num?)?.toInt() ?? 3);
   }
 

@@ -15,9 +15,9 @@ def code(v):
     return MALE if v in MEN else FEMALE
 
 
-def synth(token, app_id, voice, text, out):
+def synth(token, app_id, voice, text, out, speed='1.0'):
     h = {'Authorization': f'Bearer {token}', 'Content-Type': 'application/json'}
-    body = {'app_id': app_id, 'callback_url': 'https://example.com/callback', 'input_text': text, 'voice_code': voice, 'audio_type': 'mp3', 'bitrate': 128, 'speed_rate': '1.0'}
+    body = {'app_id': app_id, 'callback_url': 'https://example.com/callback', 'input_text': text, 'voice_code': voice, 'audio_type': 'mp3', 'bitrate': 128, 'speed_rate': speed}
     j = requests.post('https://vbee.vn/api/v1/tts', json=body, headers=h, timeout=30).json()
     rid = (j.get('result') or {}).get('request_id')
     if not rid:

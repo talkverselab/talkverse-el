@@ -1,3 +1,4 @@
+import 'speaking_practice_screen.dart';
 import '../services/script_sync.dart';
 import '../services/usage.dart';
 import 'dart:convert';
@@ -770,7 +771,23 @@ class _L0ReviewScreenState extends State<L0ReviewScreen> {
           ),
         ),
         const SizedBox(height: 24),
-        FilledButton(
+        FilledButton.icon(
+          key: const ValueKey('l0-review-speak'),
+          icon: const Icon(Icons.mic, size: 18),
+          label: const Text('다음: 문장 말하기'),
+          onPressed: () => Navigator.of(context).pushReplacement(
+            MaterialPageRoute(
+              builder: (_) => SpeakingTestScreen.lines(
+                title: widget.day > 0 ? '${widget.day}일차 복습' : '자주 쓰는 문장',
+                keyId: 'l0_${widget.day}_${widget.items.length}',
+                lines: [for (var i = 0; i < widget.items.length; i++) SpeakLine(i + 1, widget.items[i].vi, widget.items[i].rd, widget.items[i].ko)],
+                stage: 1,
+              ),
+            ),
+          ),
+        ),
+        const SizedBox(height: 8),
+        OutlinedButton(
           key: const ValueKey('l0-review-done'),
           onPressed: () => Navigator.of(context).pop(),
           child: Text(widget.day > 0 ? '새 문장 보러 가기' : '닫기'),

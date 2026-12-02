@@ -6,7 +6,9 @@ import json, os, subprocess, sys, tempfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from vbee_make import synth
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-VOICE = {'south': 'sg_female_thaotrinh_full_48k-fhg', 'north': 'hn_female_ngochuyen_full_48k-fhg'}
+# 2026-12-02 사용자 「남부 음성 너무 빨리 0.8로 하고 여성음성 바꿔 딱딱 끊어서 읽네」 → 남부 Lan Trinh, 속도 0.8
+VOICE = {'south': 'sg_female_lantrinh_vdts_48k-fhg', 'north': 'hn_female_ngochuyen_full_48k-fhg'}
+SPEED = '0.8'
 FORCE = '--force' in sys.argv
 token = os.environ['VBEE_TOKEN']; app = os.environ.get('VBEE_APP_ID', ''); n = 0
 from concurrent.futures import ThreadPoolExecutor
@@ -14,7 +16,7 @@ D = json.load(open(f'{R}/assets/data/alphabet/vi_sounds.json', encoding='utf-8')
 # 글자 소리(소리 이름 + 예시) = <key>.mp3, 예시 낱말 소리 = <w번호>.mp3(meta.words — tools/build_alpha_examples_vi.py)
 jobs = [(u['key'], u.get('say') or f"{u['example']}.", True) for u in D['units']] + [(f, w + '.', False) for f, w in D['meta'].get('words', {}).items()]
 todo = [(d, v, name, text) for name, text, letter in jobs for d, v in VOICE.items()
-        if not os.path.exists(f'{R}/assets/audio/alpha/{d}/{name}.mp3') or (FORCE and letter)]
+        if not os.path.exists(f'{R}/assets/audio/alpha/{d}/{name}.mp3') or FORCE]
 
 
 def make(j):
@@ -22,7 +24,7 @@ def make(j):
     try:
         with tempfile.TemporaryDirectory() as td:
             w = f'{td}/a.wav'
-            synth(token, app, v, text, w)
+            synth(token, app, v, text, w, SPEED)
             subprocess.run(['ffmpeg', '-y', '-i', w, '-af', 'silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse,loudnorm=I=-18:TP=-1.5',
                             '-ar', '24000', '-ac', '1', '-b:a', '48k', f'{R}/assets/audio/alpha/{d}/{name}.mp3'], check=True, capture_output=True)
         return None

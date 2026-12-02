@@ -603,7 +603,7 @@ class _DoneOverlayState extends State<_DoneOverlay> with SingleTickerProviderSta
                       key: const ValueKey('done-speak'),
                       onPressed: widget.onSpeak,
                       icon: const Icon(Icons.mic, size: 18),
-                      label: const Text('문장 말하기로 복습'),
+                      label: const Text('플래시카드 → 문장 말하기로 복습'),
                     ),
                   ),
                 const SizedBox(height: 4),

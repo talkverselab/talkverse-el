@@ -21,6 +21,7 @@ void main() {
     // 예시 낱말은 여러 개, 성조별 예시는 여섯 성조
     final aw = units.firstWhere((u) => u.key == 'v_aw');
     expect(aw.examples.length, greaterThanOrEqualTo(8));
+    expect(aw.tones['sac']!.length, greaterThan(1));
     expect(aw.examples.first.w, aw.example);
     expect(aw.tones.keys.toSet(), {'ngang', 'huyen', 'sac', 'hoi', 'nga', 'nang'});
     expect(units.firstWhere((u) => u.key == 'f_t').tones.keys.toSet(), {'sac', 'nang'}); // 막히는 받침
@@ -41,11 +42,12 @@ void main() {
       expect(find.text('Ă'), findsOneWidget); // 큰 글자 칸
       await t.scrollUntilVisible(find.text('이렇게 읽어요'), 200, scrollable: find.byType(Scrollable).at(1));
       expect(find.text('a 위에 반달(˘). 짧은 「아」.'), findsOneWidget);
-      expect(find.text('성조별 예시 · 남부는 다섯 성조', skipOffstage: false), findsOneWidget);
-      expect(find.text('hỏi = ngã', skipOffstage: false), findsOneWidget);
+      await t.scrollUntilVisible(find.text('성조별 예시 낱말 · 남부 · 누르면 읽어 줘요'), 300, scrollable: find.byType(Scrollable).at(1));
+      expect(find.text('성조별 예시 낱말 · 남부 · 누르면 읽어 줘요', skipOffstage: false), findsOneWidget);
+      expect(find.text('hỏi  ả · ngã  ã', skipOffstage: false), findsOneWidget);
       await t.tap(find.byKey(const ValueKey('alpha-pick-v_aa'))); // 글자 띠에서 â 를 고르면 본문이 바뀐다
       await t.pump(const Duration(milliseconds: 400));
-      await t.scrollUntilVisible(find.text('이렇게 읽어요'), 200, scrollable: find.byType(Scrollable).at(1));
+      await t.scrollUntilVisible(find.text('이렇게 읽어요'), -200, scrollable: find.byType(Scrollable).at(1));
       expect(find.text('a 위에 고깔(^). 「아」가 아니라 짧은 「어」.'), findsOneWidget);
       await t.tap(find.byKey(const ValueKey('alpha-step-2'))); // 2단계 첫 글자 d = 입 단면 그림
       await t.pump(const Duration(milliseconds: 400));

@@ -5,6 +5,7 @@ vi_sounds.json 칸마다 examples(그 글자가 든 한 음절 낱말, L0·L1 �
 import csv, json, os, unicodedata as U
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MAX = 12
+PER = 4  # 성조 하나에 보여 줄 낱말 수
 rows = [x for x in csv.DictReader(open(f'{R}/data/review/cliff_words_2888.csv', encoding='utf-8-sig')) if x['status'] == '학습']
 one = [x for x in rows if ' ' not in x['word'] and x['word'].isalpha() and x['word'] == x['word'].lower()]
 low = lambda x: x['level'] in ('L0A', 'L0B', 'L1')
@@ -81,9 +82,9 @@ for u in d['units']:
             if g == 'final' and gl in ('-t', '-c', '-ch', '-p') and k not in ('sac', 'nang'):
                 continue  # 막히는 받침은 sắc·nặng 두 성조뿐
             cc = [x for x in c if tone(x['word']) == k]
-            best = next((x for x in cc if low(x)), cc[0] if cc else None)
-            if best:
-                t[k] = item(best)
+            pick = [x for x in cc if low(x)][:PER] or cc[:1]  # L0·L1 에서 PER 개까지, 없으면 L2~L4 에서 하나
+            if pick:
+                t[k] = [item(x) for x in pick]
         u['tones'] = t
     stat.append((gl, len(u['examples']), sum(1 for e in u['examples'] if e['lv'] not in ('L0', 'L1')), ''.join('o' if k in u['tones'] else '-' for k, _ in TONES)))
 d['meta']['words'] = {v: k for k, v in ids.items()}  # 소리 파일 이름 → 낱말

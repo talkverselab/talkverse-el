@@ -49,6 +49,11 @@ const _sagittal = {
   's': 's_laminal', 'z': 'z_laminal', 'ʂ': 'sh_apical', 'ʈ': 'retroflex', 'ɹ': 'retroflex',
   'c': 'c', 'tɕ': 'c', 'ɲ': 'nj', 'j': 'j_fric', 'k': 'k', 'ɣ': 'g', 'x': 'x', 'ŋ': 'ng', 'w': 'u', 'kw': 'k', 'h': 'neutral',
 };
+// 모음 칸 → 입 단면 그림(true = 딱 그 소리의 그림이 없어 가장 가까운 소리의 그림)
+const _vowelFace = {
+  'v_a': ('a_vowel', false), 'v_aw': ('a_vowel', false), 'v_e': ('eh_vowel', false), 'v_i': ('i_vowel', false), 'v_y': ('i_vowel', false), 'v_u': ('u', false),
+  'v_ee': ('ih_vowel', true), 'v_o': ('uh_vowel', true), 'v_oo': ('uh_vowel', true), 'v_aa': ('neutral', true), 'v_ow': ('neutral', true), 'v_uw': ('neutral', true),
+};
 // 모음 칸 → 모음 위치 그림의 자리
 const _vowelSpot = {
   'v_a': 'a', 'v_aw': 'a', 'v_aa': 'ə', 'v_e': 'ɛ', 'v_ee': 'e', 'v_i': 'i', 'v_y': 'i',
@@ -63,12 +68,27 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
   bool _south = AppPrefs.isSouth;
 
   @override
+  void initState() {
+    super.initState();
+    // 처음 열면 1초 뒤 첫 글자를 읽어 준다(사용자 2026-12-02)
+    _future.then((d) async {
+      await Future.delayed(const Duration(seconds: 1));
+      if (!mounted || _touched) return;
+      final first = d.$2.where((x) => x.step == _step).firstOrNull;
+      if (first != null) _play(first, auto: true);
+    }).catchError((_) {});
+  }
+
+  bool _touched = false; // 사용자가 이미 무언가 눌렀으면 자동 재생을 하지 않는다
+
+  @override
   void dispose() {
     _player?.dispose();
     super.dispose();
   }
 
-  Future<void> _play(SoundUnit u) async {
+  Future<void> _play(SoundUnit u, {bool auto = false}) async {
+    if (!auto) _touched = true;
     if (AlphabetScreen.muted) return;
     try {
       final p = _player ??= (AudioPlayer()..audioCache = AudioCache(prefix: audioPrefix));
@@ -81,6 +101,7 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
 
   /// 예시 낱말 하나를 읽는다.
   Future<void> _say(SoundWord w) async {
+    _touched = true;
     if (AlphabetScreen.muted) return;
     try {
       final p = _player ??= (AudioPlayer()..audioCache = AudioCache(prefix: audioPrefix));
@@ -164,13 +185,13 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
                     const SizedBox(height: 12),
                     _cells(u), // 3. 네 칸
                     const SizedBox(height: 12),
-                    if (u.examples.length > 1) ...[_examples(u), const SizedBox(height: 12)],
-                    if (u.tones.isNotEmpty) ...[_tones(u), const SizedBox(height: 12)],
                     _usage(u), // 4. 읽는 법 카드
                     if (_placeArtic[u.placeOf(_south)] != null || u.place == 'vowel') ...[
                       const SizedBox(height: 12),
-                      _picture(u), // 5. 소리 나는 곳 그림
+                      _picture(u), // 5. 얼굴 그림(소리 나는 곳) — 예시 낱말보다 위에 둔다(낱말이 많아 아래로 밀려 안 보였음)
                     ],
+                    const SizedBox(height: 12),
+                    if (u.tones.isNotEmpty) _tones(u) else if (u.examples.length > 1) _examples(u), // 6. 예시 낱말
                   ],
                 ),
               ),
@@ -306,23 +327,23 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
         Wrap(spacing: 8, runSpacing: 8, children: [for (final w in u.examples) _chip(w)]),
       ]);
 
-  /// 성조마다 한 낱말 — 남부는 다섯(hỏi = ngã), 북부는 여섯.
+  /// 예시 낱말을 성조별로 나눠 보인다. 남부에서는 hỏi 와 ngã 를 한 줄에 둔다(같은 소리).
   Widget _tones(SoundUnit u) {
-    const names = {'ngang': 'ngang', 'huyen': 'huyền', 'sac': 'sắc', 'hoi': 'hỏi', 'nga': 'ngã', 'nang': 'nặng'};
-    final chips = <Widget>[];
+    const names = {'ngang': 'ngang (부호 없음)', 'huyen': 'huyền  à', 'sac': 'sắc  á', 'hoi': 'hỏi  ả', 'nga': 'ngã  ã', 'nang': 'nặng  ạ'};
+    final rows = <(String, List<SoundWord>)>[];
     for (final k in names.keys) {
-      final w = u.tones[k];
-      if (_south && k == 'nga') continue; // 남부: ngã 는 hỏi 칸에 함께
-      if (_south && k == 'hoi') {
-        final n = u.tones['nga'];
-        if (w != null) chips.add(_chip(w, label: 'hỏi = ngã'));
-        if (n != null) chips.add(_chip(n, label: w == null ? 'hỏi = ngã' : '〃 (ngã)'));
-        continue;
-      }
-      if (w != null) chips.add(_chip(w, label: names[k]));
+      if (_south && k == 'nga') continue;
+      final ws = [...?u.tones[k], if (_south && k == 'hoi') ...?u.tones['nga']];
+      if (ws.isNotEmpty) rows.add((_south && k == 'hoi' ? 'hỏi  ả · ngã  ã' : names[k]!, ws));
     }
-    return _box(Icons.graphic_eq, _south ? '성조별 예시 · 남부는 다섯 성조' : '성조별 예시 · 북부는 여섯 성조', [
-      Wrap(spacing: 8, runSpacing: 8, children: chips),
+    return _box(Icons.volume_up_outlined, '성조별 예시 낱말 · ${_south ? '남부' : '북부'} · 누르면 읽어 줘요', [
+      for (final (label, ws) in rows) ...[
+        Padding(
+          padding: const EdgeInsets.only(top: 6, bottom: 4),
+          child: Text(label, style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w800, color: AppTheme.accentInk)),
+        ),
+        Wrap(spacing: 8, runSpacing: 8, children: [for (final w in ws) _chip(w)]),
+      ],
     ]);
   }
 
@@ -340,29 +361,33 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
     ]);
   }
 
+  Widget _face(String svg) => ConstrainedBox(
+        constraints: const BoxConstraints(maxWidth: 240),
+        child: AspectRatio(
+          aspectRatio: 173 / 245,
+          child: SvgPicture.asset('assets/images/sagittal/$svg.svg', package: assetPackage, key: ValueKey('sagittal-$svg'), fit: BoxFit.contain),
+        ),
+      );
+
   Widget _picture(SoundUnit u) {
     final vowel = u.place == 'vowel';
     final place = u.placeOf(_south);
-    final svg = _sagittal[u.ipa(_south)];
-    return _box(Icons.place_outlined, vowel ? '혀의 자리' : '소리 나는 곳(${_south ? '남부' : '북부'}) · ${_placeKo[place]}', [
-      Center(
-        child: ConstrainedBox(
-          constraints: BoxConstraints(maxWidth: vowel || svg == null ? 300 : 240),
-          child: vowel
-              ? VowelChart(vowel: _vowelSpot[u.key] ?? 'a', color: AppTheme.accent)
-              : svg != null
-                  ? AspectRatio(
-                      aspectRatio: 173 / 245,
-                      child: SvgPicture.asset('assets/images/sagittal/$svg.svg', package: assetPackage, key: ValueKey('sagittal-$svg'), fit: BoxFit.contain),
-                    )
-                  : MouthSection(place: _placeArtic[place]!, color: AppTheme.accent),
+    final vf = _vowelFace[u.key];
+    final svg = vowel ? vf?.$1 : _sagittal[u.ipa(_south)];
+    const cap = TextStyle(fontSize: 11.5, color: AppTheme.muted);
+    return _box(Icons.place_outlined, vowel ? '입 모양과 혀의 자리' : '소리 나는 곳(${_south ? '남부' : '북부'}) · ${_placeKo[place]}', [
+      if (svg != null) ...[
+        Center(child: _face(svg)),
+        Padding(
+          padding: const EdgeInsets.only(top: 4),
+          child: Center(child: Text(vowel && vf!.$2 ? '옆에서 본 얼굴 · 가장 가까운 소리의 그림' : '옆에서 본 얼굴 · 오른쪽이 입술', style: cap)),
         ),
-      ),
-      if (!vowel && svg != null)
-        const Padding(
-          padding: EdgeInsets.only(top: 4),
-          child: Center(child: Text('옆에서 본 얼굴 · 오른쪽이 입술', style: TextStyle(fontSize: 11.5, color: AppTheme.muted))),
-        ),
+      ],
+      if (vowel) ...[
+        const SizedBox(height: 8),
+        Center(child: ConstrainedBox(constraints: const BoxConstraints(maxWidth: 300), child: VowelChart(vowel: _vowelSpot[u.key] ?? 'a', color: AppTheme.accent))),
+      ] else if (svg == null)
+        Center(child: ConstrainedBox(constraints: const BoxConstraints(maxWidth: 300), child: MouthSection(place: _placeArtic[place]!, color: AppTheme.accent))),
       const SizedBox(height: 6),
       Center(child: Text('IPA  남부 [${u.ipaS}] · 북부 [${u.ipaN}]', style: TextStyle(fontSize: 13, color: AppTheme.ink2, fontFamily: AppTheme.mono))),
     ]);

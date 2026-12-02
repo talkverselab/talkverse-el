@@ -1,3 +1,4 @@
+import 'dialogue_flashcard_screen.dart';
 import 'speaking_practice_screen.dart';
 import '../services/usage.dart';
 import 'package:flutter/material.dart';
@@ -94,7 +95,16 @@ class _EpisodeScreenState extends State<EpisodeScreen> {
           if (_intro)
             Expanded(child: EpisodeWordIntro(dialogue: d, onDone: () => setState(() => _intro = false)))
           else
-            Expanded(child: EpisodePlayPane(dialogue: d, emoji: widget.emoji, autoPlay: widget.autoPlay, onDone: () => AppPrefs.markDone(widget.repository.key, d.ref), onSpeak: () => Navigator.push(context, MaterialPageRoute(builder: (_) => SpeakingPracticeScreen(focus: '${widget.repository.key}:${d.ref}'))))),
+            Expanded(child: EpisodePlayPane(dialogue: d, emoji: widget.emoji, autoPlay: widget.autoPlay, onDone: () => AppPrefs.markDone(widget.repository.key, d.ref), onSpeak: () => Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (c) => DialogueFlashcardScreen(
+                    dialogue: d,
+                    onSpeak: () => Navigator.pushReplacement(c, MaterialPageRoute(builder: (_) => SpeakingPracticeScreen(focus: '${widget.repository.key}:${d.ref}'))),
+                  ),
+                ),
+              ),
+            )),
         ]),
       ),
     );

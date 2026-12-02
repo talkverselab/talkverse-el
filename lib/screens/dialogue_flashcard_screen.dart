@@ -14,7 +14,9 @@ import '../widgets/dream_sky.dart';
 /// "한글을 보고 베트남어를 말할 수 있나" 산출형 연습.
 class DialogueFlashcardScreen extends StatefulWidget {
   final Dialogue dialogue;
-  const DialogueFlashcardScreen({super.key, required this.dialogue});
+  /// 있으면 아래에 「다음: 문장 말하기」 버튼을 둔다(회화 → 플래시카드 → 말하기 차례).
+  final VoidCallback? onSpeak;
+  const DialogueFlashcardScreen({super.key, required this.dialogue, this.onSpeak});
 
   @override
   State<DialogueFlashcardScreen> createState() =>
@@ -180,6 +182,18 @@ class _DialogueFlashcardScreenState extends State<DialogueFlashcardScreen>
               ),
             ),
           ),
+          if (widget.onSpeak != null) ...[
+            const SizedBox(height: 10),
+            SizedBox(
+              width: double.infinity,
+              child: FilledButton.icon(
+                key: const ValueKey('flash-speak'),
+                onPressed: widget.onSpeak,
+                icon: const Icon(Icons.mic, size: 18),
+                label: const Text('다음: 문장 말하기'),
+              ),
+            ),
+          ],
         ],
       ),
     );
