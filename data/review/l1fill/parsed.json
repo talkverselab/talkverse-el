@@ -1,0 +1,1237 @@
+[
+ {
+  "src": "f1_grok.md",
+  "title": "베트남 음식 레시피",
+  "twist": "아빠 요리 자랑하다 내일 같이 만들어보자는 약속으로 이어짐",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Chào nha. Bạn từ việt nam phải hông?",
+    "vi_n": "Chào nhé. Bạn từ việt nam phải không?",
+    "ko": "안녕. 베트남 사람 맞지?"
+   },
+   {
+    "sp": "B",
+    "vi": "Ừ. Món phở ngon nhất luôn.",
+    "vi_n": "Ừ. Món phở ngon nhất luôn.",
+    "ko": "응. 쌀국수가 제일 맛있어."
+   },
+   {
+    "sp": "A",
+    "vi": "Nếu thích thì có thể chỉ tôi nấu hông?",
+    "vi_n": "Nếu thích thì có thể chỉ tôi nấu không?",
+    "ko": "좋아하면 나한테 요리법 알려줄 수 있어?"
+   },
+   {
+    "sp": "B",
+    "vi": "Nên thử lúc rảnh nha.",
+    "vi_n": "Nên thử lúc rảnh nhé.",
+    "ko": "한가할 때 해보는 게 좋아."
+   },
+   {
+    "sp": "A",
+    "vi": "Cha tôi cũng hay nấu lắm.",
+    "vi_n": "Cha tôi cũng hay nấu lắm.",
+    "ko": "우리 아빠도 자주 요리해."
+   },
+   {
+    "sp": "B",
+    "vi": "Nhưng mà xin công thức đi.",
+    "vi_n": "Nhưng mà xin công thức đi.",
+    "ko": "그런데 레시피 좀 줘."
+   },
+   {
+    "sp": "A",
+    "vi": "Ngày mai làm thử được hông?",
+    "vi_n": "Ngày mai làm thử được không?",
+    "ko": "내일 해봐도 돼?"
+   },
+   {
+    "sp": "B",
+    "vi": "Được nha. Làm đi cho vui.",
+    "vi_n": "Được nhé. Làm đi cho vui.",
+    "ko": "돼. 재밌게 해봐."
+   }
+  ],
+  "words": 46,
+  "cov": 93,
+  "out": [
+   "công thức",
+   "phở",
+   "rảnh nha"
+  ]
+ },
+ {
+  "src": "f1_grok.md",
+  "title": "응원 팀 이야기",
+  "twist": "다른 팀 이야기하다 같이 게임하자고 초대함",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Ê, bạn thích đội bóng nào?",
+    "vi_n": "Ê, bạn thích đội bóng nào?",
+    "ko": "야, 너 어느 축구팀 좋아해?"
+   },
+   {
+    "sp": "B",
+    "vi": "Đội này nè. Cứ thắng hoài.",
+    "vi_n": "Đội này này. Cứ thắng hoài.",
+    "ko": "이 팀이야. 계속 이겨."
+   },
+   {
+    "sp": "A",
+    "vi": "Quay sang đội khác đi.",
+    "vi_n": "Quay sang đội khác đi.",
+    "ko": "다른 팀으로 돌아서 봐."
+   },
+   {
+    "sp": "B",
+    "vi": "Chính là đội hay nhất.",
+    "vi_n": "Chính là đội hay nhất.",
+    "ko": "바로 이게 제일 좋은 팀이야."
+   },
+   {
+    "sp": "A",
+    "vi": "Tất cả đều thích đội đó.",
+    "vi_n": "Tất cả đều thích đội đó.",
+    "ko": "모두가 그 팀 좋아해."
+   },
+   {
+    "sp": "B",
+    "vi": "Vẫn ủng hộ nhau nha.",
+    "vi_n": "Vẫn ủng hộ nhau nhé.",
+    "ko": "그래도 서로 응원하자."
+   },
+   {
+    "sp": "A",
+    "vi": "Mình chơi với nhau được hông?",
+    "vi_n": "Mình chơi với nhau được không?",
+    "ko": "우리 같이 놀 수 있어?"
+   },
+   {
+    "sp": "B",
+    "vi": "Được, cứ vào đi.",
+    "vi_n": "Được, cứ vào đi.",
+    "ko": "돼, 그냥 들어와."
+   }
+  ],
+  "words": 40,
+  "cov": 95,
+  "out": [
+   "thắng",
+   "ủng hộ"
+  ]
+ },
+ {
+  "src": "f1_grok.md",
+  "title": "친구 구하기",
+  "twist": "구하고 있는 여자가 본인이라고 밝혀 웃음",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Tại sao bạn online vậy?",
+    "vi_n": "Tại sao bạn online thế?",
+    "ko": "왜 온라인이야?"
+   },
+   {
+    "sp": "B",
+    "vi": "Đang cứu một đứa bạn.",
+    "vi_n": "Đang cứu một đứa bạn.",
+    "ko": "친구 하나 구하고 있어."
+   },
+   {
+    "sp": "A",
+    "vi": "Điều gì xảy ra?",
+    "vi_n": "Điều gì xảy ra?",
+    "ko": "무슨 일이야?"
+   },
+   {
+    "sp": "B",
+    "vi": "Nó vừa bị bắt nạt.",
+    "vi_n": "Nó vừa bị bắt nạt.",
+    "ko": "걔가 방금 괴롭힘 당했어."
+   },
+   {
+    "sp": "A",
+    "vi": "Hãy bỏ qua đi.",
+    "vi_n": "Hãy bỏ qua đi.",
+    "ko": "그냥 넘어가."
+   },
+   {
+    "sp": "B",
+    "vi": "Không, mình phải cùng nhau.",
+    "vi_n": "Không, mình phải cùng nhau.",
+    "ko": "안 돼, 같이 해야 해."
+   },
+   {
+    "sp": "A",
+    "vi": "Gái đó là ai?",
+    "vi_n": "Gái đó là ai?",
+    "ko": "그 여자 누구야?"
+   },
+   {
+    "sp": "B",
+    "vi": "Là tôi đó. Haha.",
+    "vi_n": "Là tôi đó. Haha.",
+    "ko": "나야. 하하."
+   }
+  ],
+  "words": 34,
+  "cov": 88,
+  "out": [
+   "bỏ qua",
+   "haha",
+   "nạt",
+   "online"
+  ]
+ },
+ {
+  "src": "f1_grok.md",
+  "title": "베트남어 공부 도전",
+  "twist": "시간 내준다고 하며 도와주겠다는 심쿵",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Học tiếng việt là thử thách lớn.",
+    "vi_n": "Học tiếng việt là thử thách lớn.",
+    "ko": "베트남어 배우는 게 큰 도전이야."
+   },
+   {
+    "sp": "B",
+    "vi": "Ờ, đúng vậy. Có cách nào không?",
+    "vi_n": "Ờ, đúng thế. Có cách nào không?",
+    "ko": "응, 맞아. 방법이 있어?"
+   },
+   {
+    "sp": "A",
+    "vi": "Tôi đánh giá cao thời gian của bạn.",
+    "vi_n": "Tôi đánh giá cao thời gian của bạn.",
+    "ko": "네 시간을 높이 평가해."
+   },
+   {
+    "sp": "B",
+    "vi": "Việc này ngay lúc này được.",
+    "vi_n": "Việc này ngay lúc này được.",
+    "ko": "이 일은 지금 바로 가능해."
+   },
+   {
+    "sp": "A",
+    "vi": "Từng ngày một thôi.",
+    "vi_n": "Từng ngày một thôi.",
+    "ko": "하루하루 하자."
+   },
+   {
+    "sp": "B",
+    "vi": "Ý bạn là sao?",
+    "vi_n": "Ý bạn là sao?",
+    "ko": "네 뜻은 뭐야?"
+   },
+   {
+    "sp": "A",
+    "vi": "Hoa thì đẹp nhưng học mới khó.",
+    "vi_n": "Hoa thì đẹp nhưng học mới khó.",
+    "ko": "꽃은 예쁘지만 공부가 더 어려워."
+   },
+   {
+    "sp": "B",
+    "vi": "Cố lên nha.",
+    "vi_n": "Cố lên nhé.",
+    "ko": "힘내."
+   }
+  ],
+  "words": 42,
+  "cov": 93,
+  "out": [
+   "ngày một",
+   "việt",
+   "đánh giá"
+  ]
+ },
+ {
+  "src": "f1_grok.md",
+  "title": "옷 스타일 조언",
+  "twist": "이상하다고 하다가 딱 네 스타일이라고 함",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Bộ đồ này đẹp hông?",
+    "vi_n": "Bộ đồ này đẹp không?",
+    "ko": "이 옷 세트 예뻐?"
+   },
+   {
+    "sp": "B",
+    "vi": "Kiểu này hơi lạ.",
+    "vi_n": "Kiểu này hơi lạ.",
+    "ko": "이 스타일 좀 이상해."
+   },
+   {
+    "sp": "A",
+    "vi": "Kêu tôi đổi đi.",
+    "vi_n": "Kêu tôi đổi đi.",
+    "ko": "나보고 바꾸라고 해."
+   },
+   {
+    "sp": "B",
+    "vi": "Bao giờ bạn mua đồ mới?",
+    "vi_n": "Bao giờ bạn mua đồ mới?",
+    "ko": "언제 새 옷 사?"
+   },
+   {
+    "sp": "A",
+    "vi": "Đủ tiền rồi.",
+    "vi_n": "Đủ tiền rồi.",
+    "ko": "돈 충분해."
+   },
+   {
+    "sp": "B",
+    "vi": "Lời khuyên là cố gắng.",
+    "vi_n": "Lời khuyên là cố gắng.",
+    "ko": "조언은 열심히 하라는 거야."
+   },
+   {
+    "sp": "A",
+    "vi": "Đời này khó quá.",
+    "vi_n": "Đời này khó quá.",
+    "ko": "이 삶이 너무 어려워."
+   },
+   {
+    "sp": "B",
+    "vi": "Đúng kiểu bạn đó nha.",
+    "vi_n": "Đúng kiểu bạn đó nhé.",
+    "ko": "딱 네 스타일이야."
+   }
+  ],
+  "words": 33,
+  "cov": 88,
+  "out": [
+   "bộ đồ",
+   "khuyên",
+   "lạ",
+   "đổi"
+  ]
+ },
+ {
+  "src": "f2_grok.md",
+  "title": "내일 카페에서 만나기",
+  "twist": "카페가 지하라서 깜짝 놀람",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Mai mình gặp nhau hay là không nha?",
+    "vi_n": "Mai mình gặp nhau hay là không nhé?",
+    "ko": "내일 우리 만날까 아니면 말까?"
+   },
+   {
+    "sp": "B",
+    "vi": "Gặp đi, nhưng anh hơi bận thì sao?",
+    "vi_n": "Gặp đi, nhưng anh hơi bận thì sao ạ?",
+    "ko": "만나자, 그런데 오빠 좀 바쁘면 어떡해?"
+   },
+   {
+    "sp": "A",
+    "vi": "Không bận đâu, khỏi lo.",
+    "vi_n": "Không bận đâu, khỏi lo.",
+    "ko": "안 바빠, 걱정 마."
+   },
+   {
+    "sp": "B",
+    "vi": "Vậy gặp ở nơi nào?",
+    "vi_n": "Vậy gặp ở nơi nào nhỉ?",
+    "ko": "그럼 어디서 만나?"
+   },
+   {
+    "sp": "A",
+    "vi": "Quán cà phê dưới mặt đường.",
+    "vi_n": "Quán cà phê dưới mặt đường.",
+    "ko": "지하 카페에서."
+   },
+   {
+    "sp": "B",
+    "vi": "Mỗi lần anh chọn chỗ lạ vậy hả?",
+    "vi_n": "Mỗi lần anh chọn chỗ lạ thế à?",
+    "ko": "매번 오빠가 이상한 곳 고르네?"
+   },
+   {
+    "sp": "A",
+    "vi": "Không thể tìm chỗ khác được.",
+    "vi_n": "Không thể tìm chỗ khác được.",
+    "ko": "다른 데 못 찾겠어."
+   },
+   {
+    "sp": "B",
+    "vi": "Ủa, vậy nằm dưới đó chờ anh nha.",
+    "vi_n": "Ủa, vậy nằm dưới đó chờ anh nhé.",
+    "ko": "어, 그럼 거기서 누워서 오빠 기다릴게."
+   }
+  ],
+  "words": 51,
+  "cov": 90,
+  "out": [
+   "bận",
+   "cà phê",
+   "lạ",
+   "quán"
+  ]
+ },
+ {
+  "src": "f2_grok.md",
+  "title": "요리 같이 해 보기",
+  "twist": "토끼 모양 쿠키가 경찰 같음",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Mình làm bánh cùng nhau được không?",
+    "vi_n": "Mình làm bánh cùng nhau được không?",
+    "ko": "우리 같이 빵 만들어 볼까?"
+   },
+   {
+    "sp": "B",
+    "vi": "Được, nhưng phải dùng khuôn thỏ nha.",
+    "vi_n": "Được, nhưng phải dùng khuôn thỏ nhé.",
+    "ko": "좋아, 그런데 토끼 틀 써야 해."
+   },
+   {
+    "sp": "A",
+    "vi": "Thỏ gì mà nhìn giống cảnh sát vậy?",
+    "vi_n": "Thỏ gì mà nhìn giống cảnh sát thế?",
+    "ko": "토끼가 뭐가 경찰처럼 생겼어?"
+   },
+   {
+    "sp": "B",
+    "vi": "Tự nhiên ra vậy, không cố ý đâu.",
+    "vi_n": "Tự nhiên ra vậy, không cố ý đâu.",
+    "ko": "저절로 그렇게 됐어, 일부러 아니야."
+   },
+   {
+    "sp": "A",
+    "vi": "Bảo anh cách làm đi.",
+    "vi_n": "Bảo anh cách làm đi.",
+    "ko": "오빠한테 만드는 법 알려 줘."
+   },
+   {
+    "sp": "B",
+    "vi": "Cắt bột thành hình, rồi nướng.",
+    "vi_n": "Cắt bột thành hình, rồi nướng.",
+    "ko": "반죽 모양 자르고 구우면 돼."
+   },
+   {
+    "sp": "A",
+    "vi": "Nói chuyện mà tay vẫn làm được.",
+    "vi_n": "Nói chuyện mà tay vẫn làm được.",
+    "ko": "얘기하면서도 손으로는 할 수 있네."
+   },
+   {
+    "sp": "B",
+    "vi": "Tuyệt thật, nổi luôn đó.",
+    "vi_n": "Tuyệt thật, nổi luôn đấy.",
+    "ko": "진짜 최고야, 바로 유명해질 거야."
+   }
+  ],
+  "words": 48,
+  "cov": 88,
+  "out": [
+   "bánh",
+   "bột",
+   "cố ý",
+   "khuôn",
+   "nướng",
+   "thành hình"
+  ]
+ },
+ {
+  "src": "f2_grok.md",
+  "title": "드라마 같이 보기",
+  "twist": "프로그램이 갑자기 황금색으로 변함",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Tối nay xem chương trình gì nha?",
+    "vi_n": "Tối nay xem chương trình gì nhé?",
+    "ko": "오늘 밤 무슨 프로그램 볼까?"
+   },
+   {
+    "sp": "B",
+    "vi": "Anh dám xem cái này không?",
+    "vi_n": "Anh dám xem cái này không?",
+    "ko": "오빠 이거 볼 용기 있어?"
+   },
+   {
+    "sp": "A",
+    "vi": "Dám chứ, nhưng lưu lại giúp anh.",
+    "vi_n": "Dám chứ, nhưng lưu lại giúp anh.",
+    "ko": "있지, 그런데 오빠 대신 저장해 줘."
+   },
+   {
+    "sp": "B",
+    "vi": "Ổn, cho nên mình xem từ phút mười.",
+    "vi_n": "Ổn, cho nên mình xem từ phút mười.",
+    "ko": "좋아, 그래서 우리는 10분부터 봐."
+   },
+   {
+    "sp": "A",
+    "vi": "Bác ấy nhảy lên bàn luôn.",
+    "vi_n": "Bác ấy nhảy lên bàn luôn.",
+    "ko": "그 아저씨가 바로 탁자 위로 뛰어오르네."
+   },
+   {
+    "sp": "B",
+    "vi": "Vàng hết cả màn hình.",
+    "vi_n": "Vàng hết cả màn hình.",
+    "ko": "화면이 전부 금색이야."
+   },
+   {
+    "sp": "A",
+    "vi": "Kho đồ ăn lại đi.",
+    "vi_n": "Kho đồ ăn lại đi.",
+    "ko": "음식은 나중에 챙겨."
+   },
+   {
+    "sp": "B",
+    "vi": "Nhìn mà cười không được.",
+    "vi_n": "Nhìn mà cười không được.",
+    "ko": "보고 있는데 웃음이 안 나와."
+   }
+  ],
+  "words": 45,
+  "cov": 93,
+  "out": [
+   "bàn",
+   "màn hình",
+   "đồ ăn"
+  ]
+ },
+ {
+  "src": "f2_grok.md",
+  "title": "가족 사진 보여 주기",
+  "twist": "마지막 사진이 약통 자른 것",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Anh tưởng gia đình em đông lắm.",
+    "vi_n": "Anh tưởng gia đình em đông lắm.",
+    "ko": "오빠는 네 가족이 많다고 생각했어."
+   },
+   {
+    "sp": "B",
+    "vi": "Đầu tiên là bố mẹ, cuối cùng là em.",
+    "vi_n": "Đầu tiên là bố mẹ, cuối cùng là em.",
+    "ko": "처음은 부모님, 마지막은 나야."
+   },
+   {
+    "sp": "A",
+    "vi": "Căn nhà màu gì vậy?",
+    "vi_n": "Căn nhà màu gì vậy?",
+    "ko": "집은 무슨 색이야?"
+   },
+   {
+    "sp": "B",
+    "vi": "Màu xanh, đều đẹp hết.",
+    "vi_n": "Màu xanh, đều đẹp hết.",
+    "ko": "파란색인데 전부 예뻐."
+   },
+   {
+    "sp": "A",
+    "vi": "Quả này là gì?",
+    "vi_n": "Quả này là gì?",
+    "ko": "이 과일은 뭐야?"
+   },
+   {
+    "sp": "B",
+    "vi": "Thuốc bổ, cắt ra ăn được.",
+    "vi_n": "Thuốc bổ, cắt ra ăn được.",
+    "ko": "보약인데 잘라서 먹을 수 있어."
+   },
+   {
+    "sp": "A",
+    "vi": "Ủa, sao để trong ảnh vậy?",
+    "vi_n": "Ủa, sao để trong ảnh vậy?",
+    "ko": "어, 왜 사진에 넣어 둔 거야?"
+   },
+   {
+    "sp": "B",
+    "vi": "Vui thôi, không phải thật đâu.",
+    "vi_n": "Vui thôi, không phải thật đâu.",
+    "ko": "그냥 재미로, 진짜 아니야."
+   }
+  ],
+  "words": 44,
+  "cov": 91,
+  "out": [
+   "bố mẹ",
+   "bổ",
+   "xanh",
+   "đông"
+  ]
+ },
+ {
+  "src": "f2_grok.md",
+  "title": "밤에 미션 하기",
+  "twist": "문을 열자 발이 먼저 나옴",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Đêm nay mình có nhiệm vụ nha.",
+    "vi_n": "Đêm nay mình có nhiệm vụ nhé?",
+    "ko": "오늘 밤 우리 미션 있어."
+   },
+   {
+    "sp": "B",
+    "vi": "Nếu như anh im thì em bắt đầu.",
+    "vi_n": "Nếu như anh im thì em bắt đầu.",
+    "ko": "오빠가 조용히 있으면 내가 시작할게."
+   },
+   {
+    "sp": "A",
+    "vi": "Tự em làm đi, anh tiếp theo.",
+    "vi_n": "Tự em làm đi, anh tiếp theo.",
+    "ko": "너 스스로 해, 오빠는 다음에."
+   },
+   {
+    "sp": "B",
+    "vi": "Mở cửa ra, chân em ra trước.",
+    "vi_n": "Mở cửa ra, chân em ra trước.",
+    "ko": "문 열자마자 내 발이 먼저 나와."
+   },
+   {
+    "sp": "A",
+    "vi": "Ủa, sao chân ra trước vậy?",
+    "vi_n": "Ủa, sao chân ra trước vậy?",
+    "ko": "어, 왜 발이 먼저 나와?"
+   },
+   {
+    "sp": "B",
+    "vi": "Vui thôi, không sao đâu.",
+    "vi_n": "Vui thôi, không sao đâu.",
+    "ko": "그냥 재미로, 괜찮아."
+   },
+   {
+    "sp": "A",
+    "vi": "Anh cũng làm được.",
+    "vi_n": "Anh cũng làm được.",
+    "ko": "오빠도 할 수 있어."
+   },
+   {
+    "sp": "B",
+    "vi": "Được rồi, lần sau nữa nha.",
+    "vi_n": "Được rồi, lần sau nữa nhé.",
+    "ko": "좋아, 다음에도 하자."
+   }
+  ],
+  "words": 45,
+  "cov": 98,
+  "out": [
+   "mở cửa"
+  ]
+ },
+ {
+  "src": "f3_grok.md",
+  "title": "미끄러운 바닥 영상 댓글",
+  "twist": "그 영상 속 미끄러진 사람이 바로 한국 남자였어",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Video này trơn quá vậy nha",
+    "vi_n": "Video này trơn quá thế đấy",
+    "ko": "이 영상 진짜 미끄럽네"
+   },
+   {
+    "sp": "B",
+    "vi": "Anh bình tĩnh một chút nha",
+    "vi_n": "Anh bình tĩnh một chút nhé",
+    "ko": "형 좀 진정해"
+   },
+   {
+    "sp": "A",
+    "vi": "Ồ miệng anh đau ghê",
+    "vi_n": "Ồ miệng anh đau thế",
+    "ko": "오 입이 아프네"
+   },
+   {
+    "sp": "B",
+    "vi": "Anh đi bác sĩ hông?",
+    "vi_n": "Anh đi bác sĩ không ạ?",
+    "ko": "의사한테 가?"
+   },
+   {
+    "sp": "A",
+    "vi": "Không cần, một chút thôi nè",
+    "vi_n": "Không cần, một chút thôi",
+    "ko": "필요 없어, 조금만"
+   },
+   {
+    "sp": "B",
+    "vi": "Anh cảm thấy rõ hông?",
+    "vi_n": "Anh cảm thấy rõ không?",
+    "ko": "확실히 느껴?"
+   },
+   {
+    "sp": "A",
+    "vi": "Càng đau hơn thế này",
+    "vi_n": "Càng đau hơn thế này",
+    "ko": "이렇게 더 아파"
+   },
+   {
+    "sp": "B",
+    "vi": "Vậy anh nghỉ đi nha",
+    "vi_n": "Vậy anh nghỉ đi nhé",
+    "ko": "그럼 쉬어"
+   }
+  ],
+  "words": 36,
+  "cov": 94,
+  "out": [
+   "video",
+   "ồ miệng"
+  ]
+ },
+ {
+  "src": "f3_grok.md",
+  "title": "해변 여행 계획 DM",
+  "twist": "데이트인 줄 알았는데 가족 여행이었어",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Tháng này anh bay đi biển hông?",
+    "vi_n": "Tháng này anh bay đi biển không?",
+    "ko": "이번 달 해변 비행기 타고 가?"
+   },
+   {
+    "sp": "B",
+    "vi": "Anh chuẩn bị sẵn sàng chưa nha?",
+    "vi_n": "Anh chuẩn bị sẵn sàng chưa nhé?",
+    "ko": "준비 다 됐어?"
+   },
+   {
+    "sp": "A",
+    "vi": "Rồi, anh đem phần của mình nè",
+    "vi_n": "Rồi, anh đem phần của mình",
+    "ko": "응, 내 몫 가져갈게"
+   },
+   {
+    "sp": "B",
+    "vi": "Bọn mình đi hướng nào vậy?",
+    "vi_n": "Bọn mình đi hướng nào thế?",
+    "ko": "우리 어느 쪽으로 가?"
+   },
+   {
+    "sp": "A",
+    "vi": "Tỉnh nào đẹp cũng được nha",
+    "vi_n": "Tỉnh nào đẹp cũng được nhé",
+    "ko": "예쁜 성이면 어디든"
+   },
+   {
+    "sp": "B",
+    "vi": "Ồ anh em đi chung hông?",
+    "vi_n": "Ồ anh em đi chung không?",
+    "ko": "오 우리 같이 가?"
+   },
+   {
+    "sp": "A",
+    "vi": "Ừ, phần của anh cũng có",
+    "vi_n": "Ừ, phần của anh cũng có",
+    "ko": "응, 네 몫도 있어"
+   },
+   {
+    "sp": "B",
+    "vi": "Vậy anh sẵn sàng chưa?",
+    "vi_n": "Vậy anh sẵn sàng chưa?",
+    "ko": "그럼 준비됐어?"
+   }
+  ],
+  "words": 46,
+  "cov": 100,
+  "out": []
+ },
+ {
+  "src": "f3_grok.md",
+  "title": "공원 나무 오르기 댓글",
+  "twist": "관객이라고 했는데 사실 아무도 없었대",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Anh leo cây này hông?",
+    "vi_n": "Anh leo cây này không?",
+    "ko": "이 나무 올라갈래?"
+   },
+   {
+    "sp": "B",
+    "vi": "Anh bước cẩn thận nha",
+    "vi_n": "Anh bước cẩn thận nhé",
+    "ko": "조심히 걸어"
+   },
+   {
+    "sp": "A",
+    "vi": "Anh ném trái cây xuống nè",
+    "vi_n": "Anh ném trái cây xuống",
+    "ko": "과일 아래로 던질게"
+   },
+   {
+    "sp": "B",
+    "vi": "Vòng tiếp theo là sáu vậy",
+    "vi_n": "Vòng tiếp theo là sáu thế",
+    "ko": "다음 바퀴가 여섯이야"
+   },
+   {
+    "sp": "A",
+    "vi": "Có khán giả không nha?",
+    "vi_n": "Có khán giả không?",
+    "ko": "관객 있어?"
+   },
+   {
+    "sp": "B",
+    "vi": "Báo anh em đến coi nè",
+    "vi_n": "Báo anh em đến coi nhé",
+    "ko": "친구들 와서 보라고 해"
+   },
+   {
+    "sp": "A",
+    "vi": "Anh leo tiếp hông?",
+    "vi_n": "Anh leo tiếp không?",
+    "ko": "더 올라갈래?"
+   },
+   {
+    "sp": "B",
+    "vi": "Ủa khu này không có ai hết vậy",
+    "vi_n": "Ơ khu này không có ai cả thế",
+    "ko": "어? 이 구역엔 아무도 없네"
+   }
+  ],
+  "words": 38,
+  "cov": 97,
+  "out": [
+   "trái cây"
+  ]
+ },
+ {
+  "src": "f3_grok.md",
+  "title": "가족 이야기 DM",
+  "twist": "남편이라고 놀렸는데 사실 오빠 취급이었어",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Anh là chồng của ai vậy nha?",
+    "vi_n": "Anh là chồng của ai thế?",
+    "ko": "누구 남편이야?"
+   },
+   {
+    "sp": "B",
+    "vi": "Mẹ con mình ăn bữa này nè",
+    "vi_n": "Mẹ con mình ăn bữa này",
+    "ko": "엄마랑 나랑 이 끼니 먹을게"
+   },
+   {
+    "sp": "A",
+    "vi": "Anh cảm thấy một mình hông?",
+    "vi_n": "Anh cảm thấy một mình không?",
+    "ko": "혼자라고 느껴?"
+   },
+   {
+    "sp": "B",
+    "vi": "Đàn ông thì riêng tư nha",
+    "vi_n": "Đàn ông thì riêng tư nhé",
+    "ko": "남자는 사생활이 있지"
+   },
+   {
+    "sp": "A",
+    "vi": "Anh em mình chia gà đi",
+    "vi_n": "Anh em mình chia gà đi",
+    "ko": "우리 치킨 나눠 먹자"
+   },
+   {
+    "sp": "B",
+    "vi": "Cảm giác anh là chồng thiệt",
+    "vi_n": "Cảm giác anh là chồng thế",
+    "ko": "남편 같은 느낌이야"
+   },
+   {
+    "sp": "A",
+    "vi": "Không, anh em thôi nè",
+    "vi_n": "Không, anh em thôi",
+    "ko": "아니, 형제지"
+   },
+   {
+    "sp": "B",
+    "vi": "Vậy chia phần gà nha",
+    "vi_n": "Vậy chia phần gà nhé",
+    "ko": "그럼 치킨 나눠"
+   }
+  ],
+  "words": 39,
+  "cov": 95,
+  "out": [
+   "tư nha",
+   "ăn bữa"
+  ]
+ },
+ {
+  "src": "f3_grok.md",
+  "title": "일하면서 채팅",
+  "twist": "일하는 척했는데 사실 쉬는 시간이었어",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Anh làm việc như thế nào vậy?",
+    "vi_n": "Anh làm việc như thế nào thế?",
+    "ko": "일 어떻게 해?"
+   },
+   {
+    "sp": "B",
+    "vi": "Anh nghỉ một đoạn nha",
+    "vi_n": "Anh nghỉ một đoạn nhé",
+    "ko": "잠깐 쉬어"
+   },
+   {
+    "sp": "A",
+    "vi": "Anh trốn việc hông?",
+    "vi_n": "Anh trốn việc không?",
+    "ko": "일 빼먹고 있어?"
+   },
+   {
+    "sp": "B",
+    "vi": "Không, anh cổ đau thôi nè",
+    "vi_n": "Không, anh cổ đau thôi",
+    "ko": "아니, 목 아파서"
+   },
+   {
+    "sp": "A",
+    "vi": "Anh mua chiếc hàng này hông?",
+    "vi_n": "Anh mua chiếc hàng này không?",
+    "ko": "이 물건 살래?"
+   },
+   {
+    "sp": "B",
+    "vi": "Báo rằng anh đến rồi nha",
+    "vi_n": "Báo rằng anh đến rồi nhé",
+    "ko": "왔다고 알려"
+   },
+   {
+    "sp": "A",
+    "vi": "Làm suốt rồi, anh nghỉ thêm một chút nè",
+    "vi_n": "Làm suốt rồi, anh nghỉ thêm một chút",
+    "ko": "계속 일했으니까 조금 더 쉴게"
+   },
+   {
+    "sp": "B",
+    "vi": "Vậy anh trốn thiệt hả?",
+    "vi_n": "Vậy anh trốn thiệt à?",
+    "ko": "그럼 진짜 빼먹는 거야?"
+   }
+  ],
+  "words": 39,
+  "cov": 95,
+  "out": [
+   "cổ đau",
+   "thiệt hả"
+  ]
+ },
+ {
+  "src": "f4_grok.md",
+  "title": "개 생일 파티",
+  "twist": "생일인 줄 알고 준비했는데 강아지 생일이었다.",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Hôm nay sinh nhật hả? Tui làm bánh đỏ đặc biệt nha.",
+    "vi_n": "Hôm nay sinh nhật hả? Tôi làm bánh đỏ đặc biệt nhé.",
+    "ko": "오늘 생일이지? 내가 빨간 특별한 케이크 만들어 줄게."
+   },
+   {
+    "sp": "B",
+    "vi": "Ủa, sinh nhật gì? Của con chó mà.",
+    "vi_n": "Ủa, sinh nhật gì? Của con chó mà.",
+    "ko": "어? 무슨 생일? 강아지 생일인데."
+   },
+   {
+    "sp": "A",
+    "vi": "Vậy à? Mắt tui đỏ hết rồi.",
+    "vi_n": "Thế à? Mắt tôi đỏ hết rồi.",
+    "ko": "그래? 내 눈 다 빨개졌어."
+   },
+   {
+    "sp": "B",
+    "vi": "Khá dễ thương vậy. Nó hạnh phúc lắm.",
+    "vi_n": "Khá dễ thương đấy. Nó hạnh phúc lắm.",
+    "ko": "꽤 귀엽네. 걔 정말 행복해."
+   },
+   {
+    "sp": "A",
+    "vi": "Tui hứa lần sau làm cho người.",
+    "vi_n": "Tôi hứa lần sau làm cho người.",
+    "ko": "다음엔 사람 걸로 만들어 줄게 약속해."
+   },
+   {
+    "sp": "B",
+    "vi": "Tuyệt vời! Cảm ơn anh nhiều.",
+    "vi_n": "Tuyệt vời! Cảm ơn anh nhiều.",
+    "ko": "최고야! 형 고마워."
+   },
+   {
+    "sp": "A",
+    "vi": "Vậy tụi mình ăn chung nha.",
+    "vi_n": "Thế mình ăn chung nhé.",
+    "ko": "그럼 우리 같이 먹자."
+   },
+   {
+    "sp": "B",
+    "vi": "Được luôn! Nó cũng thích vậy.",
+    "vi_n": "Được luôn! Nó cũng thích thế.",
+    "ko": "좋아! 걔도 그걸 좋아해."
+   }
+  ],
+  "words": 50,
+  "cov": 96,
+  "out": [
+   "bánh đỏ",
+   "chung nha"
+  ]
+ },
+ {
+  "src": "f4_grok.md",
+  "title": "넘어지고 울다",
+  "twist": "넘어져서 울었는데 사실 게임에서 진 거였다.",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Anh bị té hả? Thoát được không?",
+    "vi_n": "Anh bị té hả? Thoát được không?",
+    "ko": "넘어졌어? 빠져나올 수 있었어?"
+   },
+   {
+    "sp": "B",
+    "vi": "Không sao, tui cố gắng đứng dậy rồi.",
+    "vi_n": "Không sao, tôi cố gắng đứng dậy rồi.",
+    "ko": "괜찮아, 나 힘써서 일어났어."
+   },
+   {
+    "sp": "A",
+    "vi": "Có lỗi gì không? Bệnh gì không?",
+    "vi_n": "Có lỗi gì không? Bệnh gì không?",
+    "ko": "실수 있었어? 아픈 건 아니고?"
+   },
+   {
+    "sp": "B",
+    "vi": "Không, tui khóc vì thua trò chơi.",
+    "vi_n": "Không, tôi khóc vì thua trò chơi.",
+    "ko": "아니, 게임에서 져서 운 거야."
+   },
+   {
+    "sp": "A",
+    "vi": "Vậy an toàn rồi. Tiếp tục chơi đi.",
+    "vi_n": "Thế an toàn rồi. Tiếp tục chơi đi.",
+    "ko": "그럼 안전하네. 계속 놀아."
+   },
+   {
+    "sp": "B",
+    "vi": "Ừ, tui thoát được rồi.",
+    "vi_n": "Ừ, tôi thoát được rồi.",
+    "ko": "응, 나 빠져나왔어."
+   },
+   {
+    "sp": "A",
+    "vi": "Lần sau đừng khóc nữa nha.",
+    "vi_n": "Lần sau đừng khóc nữa nhé.",
+    "ko": "다음엔 울지 마."
+   },
+   {
+    "sp": "B",
+    "vi": "Được, tui hứa không khóc nữa.",
+    "vi_n": "Được, tôi hứa không khóc nữa.",
+    "ko": "응, 다신 안 울게 약속해."
+   }
+  ],
+  "words": 50,
+  "cov": 94,
+  "out": [
+   "an toàn",
+   "thua",
+   "trò chơi"
+  ]
+ },
+ {
+  "src": "f4_grok.md",
+  "title": "채소 요리 실패",
+  "twist": "요리 기계가 고장 나서 채소가 다 타 버렸다.",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Hôm nay nấu rau gì vậy?",
+    "vi_n": "Hôm nay nấu rau gì thế?",
+    "ko": "오늘 무슨 채소 요리해?"
+   },
+   {
+    "sp": "B",
+    "vi": "Tui nấu canh, nhưng máy hư rồi.",
+    "vi_n": "Tôi nấu canh, nhưng máy hỏng rồi.",
+    "ko": "나 국 끓이는데 기계가 고장 났어."
+   },
+   {
+    "sp": "A",
+    "vi": "Vụ gì vậy? Cao quá hả?",
+    "vi_n": "Vụ gì thế? Cao quá hả?",
+    "ko": "무슨 일이야? 너무 높았어?"
+   },
+   {
+    "sp": "B",
+    "vi": "Không, máy đập liên tục. Rau cháy hết.",
+    "vi_n": "Không, máy đập liên tục. Rau cháy hết.",
+    "ko": "아니, 기계가 계속 두드려서 채소 다 탔어."
+   },
+   {
+    "sp": "A",
+    "vi": "Vậy ăn gì bây giờ?",
+    "vi_n": "Thế ăn gì bây giờ?",
+    "ko": "그럼 이제 뭐 먹어?"
+   },
+   {
+    "sp": "B",
+    "vi": "Tụi mình gọi đồ ăn ngoài vậy.",
+    "vi_n": "Mình gọi đồ ăn ngoài nhé.",
+    "ko": "우리 밖에서 시켜 먹자."
+   },
+   {
+    "sp": "A",
+    "vi": "Được, lần sau tui nấu giúp.",
+    "vi_n": "Được, lần sau tôi nấu giúp.",
+    "ko": "좋아, 다음엔 내가 요리 도와줄게."
+   },
+   {
+    "sp": "B",
+    "vi": "Cảm ơn anh nhiều nha.",
+    "vi_n": "Cảm ơn anh nhiều nhé.",
+    "ko": "형 정말 고마워."
+   }
+  ],
+  "words": 45,
+  "cov": 89,
+  "out": [
+   "canh",
+   "cháy",
+   "hư",
+   "liên tục",
+   "đồ ăn"
+  ]
+ },
+ {
+  "src": "f4_grok.md",
+  "title": "영화 장면 이야기",
+  "twist": "영화 장면인 줄 알았는데 실제 거리 공연이었다.",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Cảnh đó liên quan gì vậy?",
+    "vi_n": "Cảnh đó liên quan gì thế?",
+    "ko": "그 장면은 무슨 관련이 있어?"
+   },
+   {
+    "sp": "B",
+    "vi": "Hình như là diễn viên diễn ngoài đường.",
+    "vi_n": "Hình như là diễn viên diễn ngoài đường.",
+    "ko": "배우가 길에서 연기한 것 같아."
+   },
+   {
+    "sp": "A",
+    "vi": "Phía trước có cầu không?",
+    "vi_n": "Phía trước có cầu không?",
+    "ko": "앞에 다리가 있어?"
+   },
+   {
+    "sp": "B",
+    "vi": "Có, trò vui lắm. Nam diễn viên đẹp trai.",
+    "vi_n": "Có, trò vui lắm. Nam diễn viên đẹp trai.",
+    "ko": "있어, 재미있었어. 남자 배우가 잘생겼어."
+   },
+   {
+    "sp": "A",
+    "vi": "Rõ ràng là phim hả?",
+    "vi_n": "Rõ ràng là phim hả?",
+    "ko": "확실히 영화야?"
+   },
+   {
+    "sp": "B",
+    "vi": "Không, là diễn thật ngoài thành phố.",
+    "vi_n": "Không, là diễn thật ngoài thành phố.",
+    "ko": "아니, 도시에서 진짜 공연이었어."
+   },
+   {
+    "sp": "A",
+    "vi": "Vậy à? Tui muốn xem tiếp tục.",
+    "vi_n": "Thế à? Tôi muốn xem tiếp tục.",
+    "ko": "그래? 나 계속 보고 싶어."
+   },
+   {
+    "sp": "B",
+    "vi": "Được, tui gửi link cho.",
+    "vi_n": "Được, tôi gửi link cho.",
+    "ko": "응, 내가 링크 보내줄게."
+   }
+  ],
+  "words": 44,
+  "cov": 89,
+  "out": [
+   "diễn viên",
+   "gửi",
+   "link",
+   "đẹp trai"
+  ]
+ },
+ {
+  "src": "f4_grok.md",
+  "title": "산 여행 꿈",
+  "twist": "산 여행 꿈인 줄 알았는데 사실 로또 당첨 꿈이었다.",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Lúc nào anh mơ về núi vậy?",
+    "vi_n": "Lúc nào anh mơ về núi thế?",
+    "ko": "언제 산 꿈 꿨어?"
+   },
+   {
+    "sp": "B",
+    "vi": "Đêm qua, cuộc đời tui may mắn quá.",
+    "vi_n": "Đêm qua, cuộc đời tôi may mắn quá.",
+    "ko": "어제 밤, 내 인생이 너무 운이 좋았어."
+   },
+   {
+    "sp": "A",
+    "vi": "Bởi vì gì? Quen ai trên núi hả?",
+    "vi_n": "Bởi vì gì? Quen ai trên núi hả?",
+    "ko": "왜? 산에서 누구 알았어?"
+   },
+   {
+    "sp": "B",
+    "vi": "Không, tui mơ trúng số. Trai đẹp đưa tiền.",
+    "vi_n": "Không, tôi mơ trúng số. Trai đẹp đưa tiền.",
+    "ko": "아니, 로또 당첨 꿈 꿨어. 잘생긴 남자가 돈 줬어."
+   },
+   {
+    "sp": "A",
+    "vi": "Ư, cơ hội tốt vậy.",
+    "vi_n": "Ư, cơ hội tốt đấy.",
+    "ko": "어, 좋은 기회네."
+   },
+   {
+    "sp": "B",
+    "vi": "Ừ, tui cố gắng nhớ lại. Vui trong lòng ghê.",
+    "vi_n": "Ừ, tôi cố gắng nhớ lại. Vui trong lòng lắm.",
+    "ko": "응, 기억해 내려고 애쓰는 중이야. 속으로 엄청 기뻐."
+   },
+   {
+    "sp": "A",
+    "vi": "A-lô, kể tiếp đi.",
+    "vi_n": "A-lô, kể tiếp đi.",
+    "ko": "여보세요, 계속 말해 봐."
+   },
+   {
+    "sp": "B",
+    "vi": "Được, vợ chồng tui sẽ đi núi thật.",
+    "vi_n": "Được, vợ chồng tôi sẽ đi núi thật.",
+    "ko": "응, 우리 부부가 진짜 산 갈 거야."
+   }
+  ],
+  "words": 48,
+  "cov": 98,
+  "out": [
+   "trúng"
+  ]
+ }
+]
