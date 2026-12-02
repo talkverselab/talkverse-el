@@ -101,6 +101,16 @@ for l in LV[1:]:
         inner += f'<details class="lv" style="margin-left:14px"><summary><b>{name}</b><span class="sm">{len(y)}편</span></summary><div class="tw"><table class="ep">{TH}<tbody>{rows}</tbody></table></div></details>'
     dsum = ' · '.join(f'{name} {sum(dom[r["id"]] == k for r in x)}' for k, name in DK.items() if any(dom[r["id"]] == k for r in x))
     secs += f'<details class="lv" open><summary><span class="dot {col[l]}"></span><b>{l} 회화</b><span class="sm">{len(x)}편 · {dsum}</span></summary>{inner}</details>'
+RV = json.load(open('data/review/review_status_vi.json', encoding='utf-8'))
+ST = {'done': ('리뷰 끝', 'c3'), 'wait': ('리뷰 기다림', 'c1'), 'ready': ('다음 묶음', 'c2'), 'none': ('리뷰 전', 'c4'), 'skip': ('리뷰 없음', 'c4')}
+dl = [r for r in RV['rows'] if r['state'] != 'skip']
+rdone = sum(r['n'] for r in dl if r['state'] == 'done'); rall = sum(r['n'] for r in dl)
+rrows = ''.join(f'<tr><th>{e(r["name"])}</th><td>{r["level"]}</td><td>{r["n"]}</td><td class="tx"><span class="dot {ST[r["state"]][1]}"></span>{ST[r["state"]][0]}</td><td class="tx">{e(r["note"])}</td></tr>' for r in RV['rows'])
+review = f'''<section><h2>리뷰 진행</h2>
+<p class="mut">회화 {rall}편 가운데 {rdone}편의 리뷰가 끝났습니다. 지금 볼 것은 「리뷰 기다림」 {sum(r["n"] for r in dl if r["state"] == "wait")}편입니다. 리뷰 페이지: <a href="{RV["link"]}">{RV["link"]}</a></p>
+<div class="bars" style="margin-top:10px"><span class="lab">회화 리뷰</span><div class="bar">{"".join(f'<span class="{ST[k][1]}" style="flex:{sum(r["n"] for r in dl if r["state"] == k)}" title="{ST[k][0]}"></span>' for k in ("done", "wait", "ready", "none"))}</div></div>
+<div class="leg">{"".join(f'<span><span class="dot {ST[k][1]}"></span>{ST[k][0]} {sum(r["n"] for r in dl if r["state"] == k)}편</span>' for k in ("done", "wait", "ready", "none"))}</div>
+<div class="tw" style="margin-top:12px"><table><thead><tr><th>묶음</th><th>레벨</th><th>편 수</th><th style="text-align:left">상태</th><th style="text-align:left">메모</th></tr></thead><tbody>{rrows}</tbody></table></div></section>'''
 head = open(sys.argv[1], encoding='utf-8').read(); style = head[head.index('<meta'):head.index('<main>')]
 body = head[head.index('<main>') + 6:head.rindex('</main>')]
 body = body[body.index('</header>') + 9:]                                   # 머리글 빼고
@@ -155,10 +165,15 @@ page = '<title>베트남어 절벽구간과 진행률</title>\n' + re.sub(r'<tit
 <section><h2>레벨의 뜻과 회화 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">뜻</th><th style="text-align:left">형식</th><th>지금 있는 것</th><th style="text-align:left">새로 쓰는 회화 / 목표</th><th style="text-align:left">북부</th></tr></thead><tbody>{dr}</tbody></table></div>
 <p class="mut" style="margin-top:10px">옛 회화 125편은 장면(여행·생활·연애 등)을 먼저 정하고 쓴 것이라 대부분 L4에 두고 주제별로 나눴습니다. 그중 쓸 만한 편만 L1~L3에 남겼습니다. 낱말의 90% 이상을 알고 그 레벨 밖 낱말이 4종류 이하이면서, 그 레벨 구간의 낱말을 L2는 3종류 이상, L3는 4종류 이상 쓰는 편입니다. L1~L3의 나머지는 절벽구간 낱말에 맞춰 새로 씁니다. 남부 대사와 음성은 모든 편에 있습니다. 「새로 쓰는 회화 / 목표」는 절벽구간 낱말에 맞춰 새로 쓴 편 수와 목표 편 수입니다. 목표 편 수(L1 40 · L2 30 · L3 40)는 기준일 뿐이라 조금 적거나 많아도 됩니다. 리뷰 중이거나 검수 중인 편은 앱에 들어간 뒤에 셉니다.</p></section>
+{review}
 <section><h2>레벨별 낱말 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th>회화 편 수(지금)</th><th>회화 편 수(예정)</th><th>학습 낱말</th><th>제외</th><th>목표(95%)</th><th style="text-align:left">그 레벨까지 배우면서 만나는 낱말 / 목표</th><th>더 넣을 낱말</th><th style="text-align:left">전체 회화 어디에든 나오는 낱말</th></tr></thead><tbody>{wr}</tbody></table></div>
 <p class="mut" style="margin-top:10px">「그 레벨까지 배우면서 만나는 낱말」은 이런 뜻입니다. 예를 들어 L1 줄은, L0 문장과 L1 회화를 모두 공부한 사람이 L1 낱말 {WS["L1"]["learn"]}개 가운데 실제로 한 번이라도 본 낱말 수입니다. 목표는 학습 낱말의 95%입니다. 「더 넣을 낱말」이 목표까지 남은 수이고, 새 회화와 L1 「자주 쓰는 문장」으로 채웁니다. L4는 주제별로 골라 배우는 단계라 낱말 목표를 두지 않습니다. 오른쪽 칸은 레벨과 상관없이 앱의 어느 회화에든 나오는 낱말 수입니다. 뜻풀이와 독음은 학습 낱말 모두에 붙어 있습니다.</p></section>
 {cliff}
 </main>'''
-open(sys.argv[2], 'w', encoding='utf-8').write(page)
+page = page.replace('랜덤 챗방', '언어교류앱')
+m = re.search(r'<title>.*?</title>', page); title = m.group(0); body_ = page.replace(title, '', 1)
+doc = ('<!DOCTYPE html>\n<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
+       + title + '<style>a{color:var(--c3)}</style></head><body>' + body_ + '</body></html>')
+open(sys.argv[2], 'w', encoding='utf-8').write(doc)
 print({l: (D[l]['n'], D[l]['n'] - D[l]['chat'], D[l]['chat'], D[l]['north'], D[l]['naudio']) for l in LV[1:]}); print({l: (WS[l]['learn'], WS[l]['upto'], WS[l]['any']) for l in LV})
