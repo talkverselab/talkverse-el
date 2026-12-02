@@ -118,11 +118,12 @@ class AppPrefs {
     }
   }
 
-  /// 대사의 `{name}` 을 학습자 이름으로. 이름이 비면 「Min」(독음·한국어는 「민」) — 〇〇 은 쓰지 않는다.
+  /// 대사의 `{name}` 을 학습자 이름으로. 이름이 비면 전 언어 공통 기본 이름 Alex(남)·Stella(여) — 한국 이름은 쓰지 않는다(2026-12-02 uk 공지).
   static String fill(String text, {bool hangul = false}) {
     if (!text.contains('{name}')) return text;
     final n = learnerName.value;
-    return text.replaceAll('{name}', n.isNotEmpty ? n : (hangul ? '민' : 'Min'));
+    final f = learnerGender.value == 'female';
+    return text.replaceAll('{name}', n.isNotEmpty ? n : (hangul ? (f ? '스텔라' : '알렉스') : (f ? 'Stella' : 'Alex')));
   }
 
   static bool get isSouth => dialect == Dialect.south;
