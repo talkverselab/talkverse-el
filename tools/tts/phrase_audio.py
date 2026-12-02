@@ -11,7 +11,10 @@ from concurrent.futures import ThreadPoolExecutor
 import requests
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 WORK = os.path.expanduser('~/tts_work/vi_phrase')
-VOICE = {'vi': {'m': 'sg_male_minhhoang_full_48k-fhg', 'f': 'sg_female_thaotrinh_full_48k-fhg'},
+# 2026-12-02 남부: 여자 Lan Trinh, 속도 0.8(사용자 지시). 북부는 그대로.
+SPEED = {'vi': '0.8', 'vin': '1.0'}
+DIR = {'vi': 'vi_08', 'vin': 'vin'}  # 만든 mp3 를 두는 폴더(남부는 새 목소리·속도라 따로)
+VOICE = {'vi': {'m': 'sg_male_minhhoang_full_48k-fhg', 'f': 'sg_female_lantrinh_vdts_48k-fhg'},
          'vin': {'m': 'hn_male_thanhlong_talk_48k-fhg', 'f': 'hn_female_ngochuyen_full_48k-fhg'}}
 W = ['npx', '-y', 'wrangler@4']
 TRIM = ('silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.03,areverse,'
@@ -37,9 +40,9 @@ def rows():
     return out
 
 
-def vbee(token, app_id, voice, text, out):
+def vbee(token, app_id, voice, text, out, speed='1.0'):
     h = {'Authorization': f'Bearer {token}', 'Content-Type': 'application/json'}
-    body = {'app_id': app_id, 'callback_url': 'https://example.com/callback', 'input_text': text, 'voice_code': voice, 'audio_type': 'mp3', 'bitrate': 128, 'speed_rate': '1.0'}
+    body = {'app_id': app_id, 'callback_url': 'https://example.com/callback', 'input_text': text, 'voice_code': voice, 'audio_type': 'mp3', 'bitrate': 128, 'speed_rate': speed}
     for attempt in range(3):
         try:
             j = requests.post('https://vbee.vn/api/v1/tts', json=body, headers=h, timeout=30).json()
@@ -88,14 +91,14 @@ def main():
     token = os.environ.get('VBEE_TOKEN'); app_id = os.environ.get('VBEE_APP_ID', '')
     if not token:
         sys.exit('VBEE_TOKEN 없음')
-    path = lambda lang, vg, vi: f'{WORK}/{lang}/{vg}/{slug(vi)}.mp3'
+    path = lambda lang, vg, vi: f'{WORK}/{DIR[lang]}/{vg}/{slug(vi)}.mp3'
     todo = [u for u in uniq if not os.path.exists(path(*u))]
     for lang in VOICE:
         for vg in 'mf':
-            os.makedirs(f'{WORK}/{lang}/{vg}', exist_ok=True)
+            os.makedirs(f'{WORK}/{DIR[lang]}/{vg}', exist_ok=True)
     print('새로 만들 것', len(todo), flush=True)
     with ThreadPoolExecutor(6) as ex:
-        errs = [e for e in ex.map(lambda u: vbee(token, app_id, VOICE[u[0]][u[1]], u[2], path(*u)), todo) if e]
+        errs = [e for e in ex.map(lambda u: vbee(token, app_id, VOICE[u[0]][u[1]], u[2], path(*u), SPEED[u[0]]), todo) if e]
     print('합성 실패', len(errs), errs[:5], flush=True)
     tmp = tempfile.mkdtemp(); meta = {}
     for u in uniq:

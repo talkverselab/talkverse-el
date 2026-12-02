@@ -34,6 +34,24 @@ class EpisodeWordIntro extends StatefulWidget {
     return _rank = m;
   }
 
+  static Map<String, WordArt>? _cliff;
+
+  /// 절벽 낱말 전체(낱말 → 뜻·독음) — 회화의 「누적 단어 포함」이 쓴다.
+  static Future<Map<String, WordArt>> cliffWords() async {
+    if (_cliff != null) return _cliff!;
+    final m = <String, WordArt>{};
+    try {
+      final j = jsonDecode(await ScriptSync.instance.load('cliff/words_vi.json')) as Map<String, dynamic>;
+      for (final w in (j['words'] as List).cast<Map<String, dynamic>>()) {
+        final ko = w['ko'] as String? ?? '';
+        if (ko.isEmpty || w['excluded'] == true) continue;
+        final k = (w['word'] as String).toLowerCase();
+        m[k] = WordArt(k, ko, w['reading'] as String? ?? '', null);
+      }
+    } catch (_) {}
+    return _cliff = m;
+  }
+
   /// 이 편의 새 낱말(나오는 차례, 겹침 없이).
   static Future<List<WordArt>> wordsOf(Dialogue d) async {
     final rank = await ranks();

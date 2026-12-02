@@ -380,6 +380,24 @@ class _ControlBar extends StatelessWidget {
       chip('베트남어', true, null, fixed: true),
       chip('독음', showRead, onRead),
       chip('한국어', showKo, onKo),
+      const SizedBox(width: 8),
+      ValueListenableBuilder<bool>(
+        valueListenable: AppPrefs.showCum,
+        builder: (context, on, _) => InkWell(
+          key: const ValueKey('cum-words'),
+          borderRadius: BorderRadius.circular(999),
+          onTap: AppPrefs.toggleShowCum,
+          child: Container(
+            padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
+            decoration: BoxDecoration(
+              color: on ? const Color(0xFFFFF3C4) : AppTheme.paper,
+              borderRadius: BorderRadius.circular(999),
+              border: Border.all(color: on ? const Color(0xFFF5B800) : AppTheme.line, width: on ? 1.6 : 1),
+            ),
+            child: Text('누적 단어 포함', style: TextStyle(fontSize: 12, fontWeight: FontWeight.w800, color: on ? AppTheme.ink : AppTheme.muted)),
+          ),
+        ),
+      ),
     ]);
     final speed = Row(mainAxisSize: MainAxisSize.min, children: [
       const Text('속도', style: TextStyle(fontSize: 12, fontWeight: FontWeight.w800, color: AppTheme.ink)),

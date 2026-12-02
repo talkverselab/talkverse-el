@@ -7,7 +7,8 @@
 import os, subprocess, sys, tempfile, time
 import requests
 import ttslib as L
-MALE = 'sg_male_minhhoang_full_48k-fhg'; FEMALE = 'sg_female_thaotrinh_full_48k-fhg'
+# 2026-12-02 사용자 「남부 음성 너무 빨리 0.8로 하고 여성음성 바꿔 딱딱 끊어서 읽네」 → 여자 Lan Trinh(전 Thảo Trinh), 남녀 모두 속도 0.8
+MALE = 'sg_male_minhhoang_full_48k-fhg'; FEMALE = 'sg_female_lantrinh_vdts_48k-fhg'; SPEED = '0.8'
 MEN = {'am', 'khoa', 'man_y', 'man_m', 'man_o'}
 
 
@@ -16,6 +17,16 @@ def code(v):
 
 
 def synth(token, app_id, voice, text, out, speed='1.0'):
+    for attempt in range(3):
+        try:
+            return _synth(token, app_id, voice, text, out, speed)
+        except (SystemExit, Exception) as e:
+            if attempt == 2:
+                raise
+            time.sleep(4 + 4 * attempt)
+
+
+def _synth(token, app_id, voice, text, out, speed='1.0'):
     h = {'Authorization': f'Bearer {token}', 'Content-Type': 'application/json'}
     body = {'app_id': app_id, 'callback_url': 'https://example.com/callback', 'input_text': text, 'voice_code': voice, 'audio_type': 'mp3', 'bitrate': 128, 'speed_rate': speed}
     j = requests.post('https://vbee.vn/api/v1/tts', json=body, headers=h, timeout=30).json()
@@ -49,7 +60,7 @@ def main():
             if dry:
                 print(ep, name, code(v)[:12], text); n += 1; continue
             if not os.path.exists(f):
-                synth(token, app_id, code(v), text, f); n += 1
+                synth(token, app_id, code(v), text, f, SPEED); n += 1
     print('조각', n)
 
 

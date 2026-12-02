@@ -37,10 +37,20 @@ class AppPrefs {
     await p.setBool(_readKey, showRead.value);
   }
 
+  /// 회화에서 「누적 단어 포함」 — 앞 단계에서 이미 배웠다고 치는 낱말(절벽 낱말)에도 노란 줄을 긋고 누르면 단어 창을 띄운다.
+  /// 자주 쓰는 문장(L0)을 건너뛰고 회화부터 보는 사람을 위한 것(사용자 2026-12-02).
+  static final _cumKey = pk('show_cum_words');
+  static final ValueNotifier<bool> showCum = ValueNotifier<bool>(false);
+  static Future<void> toggleShowCum() async {
+    showCum.value = !showCum.value;
+    (await SharedPreferences.getInstance()).setBool(_cumKey, showCum.value);
+  }
+
   /// 앱 시작 시 1회 로드 (main에서 runApp 전에 호출).
   static Future<void> load() async {
     final p = await SharedPreferences.getInstance();
     showRead.value = p.getBool(_readKey) ?? false;
+    showCum.value = p.getBool(_cumKey) ?? false;
     final v = p.getString(_key);
     if (v == 'north') {
       dialect = Dialect.north;

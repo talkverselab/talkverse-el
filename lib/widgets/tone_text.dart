@@ -1,11 +1,13 @@
 import 'package:flutter/material.dart';
 
+import '../core/app_prefs.dart';
 import '../core/speech_service.dart';
 import '../core/theme.dart';
 import '../data/models/alphabet.dart';
 import '../data/models/dialogue.dart';
 import '../data/repositories/alphabet_repository.dart';
 import '../services/art_service.dart';
+import 'episode_word_intro.dart' show EpisodeWordIntro;
 import 'lemma_chips.dart' show showWordSheet;
 
 /// 베트남어 문장에서 **성조가 붙은 글자·특수 글자(ă â đ ê ô ơ ư)** 를 탭하면 작은 팝업으로 성조 이름·설명이 뜬다
@@ -131,13 +133,64 @@ class ToneText extends StatelessWidget {
     if (ch != null) _showPopup(context, ch, toneOf(ch));
   }
 
+  static final _word = RegExp(r'[\p{L}\p{M}]+', unicode: true);
+
+  /// 레마가 아닌 자리 — 「누적 단어 포함」이 켜져 있으면 절벽 낱말(앞 단계에서 배운 것으로 치는 말)에 노란 줄을 긋고
+  /// 누르면 단어 창을 띄운다. 두세 음절 낱말(예: cảm ơn)을 먼저 맞춘다.
+  void _addGap(BuildContext context, String part, List<InlineSpan> spans, Map<String, WordArt>? cum) {
+    if (cum == null || cum.isEmpty) return _addChars(context, part, spans);
+    final ms = _word.allMatches(part).toList();
+    var at = 0, i = 0;
+    while (i < ms.length) {
+      WordArt? hit;
+      var n = 3;
+      for (; n >= 1; n--) {
+        if (i + n > ms.length) continue;
+        // 사이가 빈칸 하나일 때만 한 낱말로 본다
+        var ok = true;
+        for (var k = i; k < i + n - 1; k++) {
+          if (part.substring(ms[k].end, ms[k + 1].start) != ' ') ok = false;
+        }
+        if (!ok) continue;
+        hit = cum[part.substring(ms[i].start, ms[i + n - 1].end).toLowerCase()];
+        if (hit != null) break;
+      }
+      if (hit == null) {
+        i++;
+        continue;
+      }
+      _addChars(context, part.substring(at, ms[i].start), spans);
+      for (var k = i; k < i + n; k++) {
+        if (k > i) spans.add(const TextSpan(text: ' '));
+        final token = part.substring(ms[k].start, ms[k].end);
+        spans.add(WidgetSpan(
+          alignment: PlaceholderAlignment.baseline,
+          baseline: TextBaseline.alphabetic,
+          child: _CumToken(token: token, word: hit, style: style, onLongPress: () => _tonePopup(context, token)),
+        ));
+      }
+      at = ms[i + n - 1].end;
+      i += n;
+    }
+    _addChars(context, part.substring(at), spans);
+  }
+
   @override
   Widget build(BuildContext context) {
+    return ValueListenableBuilder<bool>(
+      valueListenable: AppPrefs.showCum,
+      builder: (context, on, _) => !on
+          ? _build(context, null)
+          : FutureBuilder<Map<String, WordArt>>(future: EpisodeWordIntro.cliffWords(), builder: (context, s) => _build(context, s.data)),
+    );
+  }
+
+  Widget _build(BuildContext context, Map<String, WordArt>? cum) {
     final spans = <InlineSpan>[];
     var at = 0;
     for (final r in _lemmaRanges()) {
       if (r.start < at) continue;
-      _addChars(context, text.substring(at, r.start), spans);
+      _addGap(context, text.substring(at, r.start), spans, cum);
       final token = text.substring(r.start, r.end);
       spans.add(WidgetSpan(
         alignment: PlaceholderAlignment.baseline,
@@ -152,7 +205,7 @@ class ToneText extends StatelessWidget {
       ));
       at = r.end;
     }
-    _addChars(context, text.substring(at), spans);
+    _addGap(context, text.substring(at), spans, cum);
     return Text.rich(TextSpan(style: style, children: spans), textAlign: textAlign, maxLines: maxLines, overflow: maxLines == null ? TextOverflow.clip : TextOverflow.ellipsis);
   }
 
@@ -201,6 +254,30 @@ class _LemmaToken extends StatelessWidget {
                   decorationThickness: 1.5)),
         );
       },
+    );
+  }
+}
+
+/// 누적 단어 한 조각 — 노란 줄. 누르면 단어 창(그림 DB 에 있으면 그림까지), 길게 누르면 성조 팝업.
+class _CumToken extends StatelessWidget {
+  final String token;
+  final WordArt word;
+  final TextStyle style;
+  final VoidCallback onLongPress;
+  const _CumToken({required this.token, required this.word, required this.style, required this.onLongPress});
+
+  @override
+  Widget build(BuildContext context) {
+    return GestureDetector(
+      behavior: HitTestBehavior.opaque,
+      onTap: () async {
+        final art = await ArtService.instance.word(word.word);
+        if (!context.mounted) return;
+        showWordSheet(context, art == null || art.ko.isEmpty ? word : WordArt(word.word, art.ko, art.reading.isNotEmpty ? art.reading : word.reading, art.url));
+      },
+      onLongPress: onLongPress,
+      child: Text(token,
+          style: style.copyWith(decoration: TextDecoration.underline, decorationColor: const Color(0xFFF5B800), decorationThickness: 2.6)),
     );
   }
 }
