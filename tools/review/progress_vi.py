@@ -129,6 +129,18 @@ def chart(x0, cuts, cols, lab):
     return o + '</svg>'
 
 
+FEAT = [   # 구간별 특징(2026-12-02) — 숫자는 빈도표에서, 설명은 낱말을 보고 적은 것
+    ('L0A', 'c0', '말의 뼈대', '부정·의문·대답과 호칭, 문장을 잇는 말. 거의 다 한 음절입니다. 낱말 하나가 5,551~513번 나옵니다.', 'không · rồi · gì · cho · đây · sao · nói · dạ'),
+    ('L0B', 'c1', '뼈대 마무리', '금지·때·이유를 말하는 틀과 인사. 여기까지가 「자주 쓰는 문장」으로 배우는 범위입니다.', 'đừng · khi · nhưng · các · bạn · cảm ơn · tìm'),
+    ('L1', 'c2', '기본 동사·형용사', '몸으로 하는 동작, 가족·시간·수, 기분을 말하는 낱말. 여러 음절 낱말이 나오기 시작합니다(17%). 356~49번.', 'nhưng mà · có thể · tại sao · đứng · trả · thương · ly · điện thoại'),
+    ('L2', 'c3', '생활 낱말', '가게·음식·여행·사람 사이를 말하는 낱말. 여러 음절 낱말이 셋 중 하나(30%). 49~26번.', 'chợ · quán · nhà hàng · du lịch · an toàn · thế giới · người thân'),
+    ('L3', 'c5', '장면 낱말', '직업·성격·생각을 말하는 낱말과 장면마다 다른 물건 이름. 여러 음절 낱말이 41%. 26~10번이라 한 편에 한두 번만 나옵니다.', 'phát hiện · thành viên · tính cách · tương lai · nhân viên · cà phê · taxi'),
+    ('L4', 'c6', '분야 낱말', '여행·일·음식 같은 분야에 들어가야 쓰는 낱말. 절반 넘게 여러 음절(54%). 10~4번뿐이라 순위가 우연에 가깝습니다.', 'hộ chiếu · khách sạn · xe máy · phở · phong cách · mục đích · nước đá'),
+]
+frow = ''.join(f'<tr><th><span class="dot {c}"></span>{n}</th><td class="tx"><b>{t}</b></td><td class="tx">{d}</td><td class="tx" lang="vi">{x}</td></tr>' for n, c, t, d, x in FEAT)
+feat = f'<h2 style="margin-top:22px">구간별 특징</h2><div class="tw"><table><thead><tr><th>구간</th><th style="text-align:left">성격</th><th style="text-align:left">어떤 낱말인가</th><th style="text-align:left">보기</th></tr></thead><tbody>{frow}</tbody></table></div>'
+k = body.find('</table></div>')
+body = body[:k + 14] + feat + body[k + 14:]
 svgs = iter([chart(0, [93, 120], ['c0', 'c1', 'c4'], 'L0 포함'), chart(120, [525], ['c2', 'c4'], 'L0 제외'), chart(525, [879, 1688, 2888], ['c3', 'c5', 'c6', 'c4'], 'L0·L1 제외')])
 body = re.sub(r'<svg.*?</svg>', lambda m: next(svgs), body, count=3, flags=re.S)
 cliff = '<h1 style="margin-top:14px">절벽구간</h1>' + body
