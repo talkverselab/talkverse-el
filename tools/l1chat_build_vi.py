@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""L1 채팅 회화(랜덤 챗방·SNS·친구 문자) 원고 → 앱 편 파일(남부·북부). 2026-12-01.
+"""L1 채팅 회화(언어교류앱·SNS·친구 문자) 원고 → 앱 편 파일(남부·북부). 2026-12-01.
   python3 tools/l1chat_build_vi.py            # data/review/l1chat/final_30.json → assets/data/dialogues/{south,north}/R1/chat/
 원고 = Grok 작성 → Gemini 판 → 사용자 리뷰 반영 → Gemini 2차(남·북). 여자 학습자판은 호칭만 규칙으로 바꾼다(female()).
 독음은 지금 회화의 독음 사전에서 붙이고, 없는 낱말은 READ 에 적는다. 뒤에 add_lemmas_vi.py · add_emoji_vi.py 를 돌릴 것."""
@@ -9,7 +9,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 import finalize_vi as F
 R = F.R
 READ = dict(kv.split('=') for kv in '''buông=부옹 chat=챗 chiều=찌에우 chính=찐 chơi=쩌이 cuộc=꾸옥 cún=꾼 cũ=꾸 cơ=꺼 cậu=꺼우 dì=이 haha=하하 hòa=화 hẹn=핸 hứng=흥 lan=란 loa=로아 lạnh=란 ma=마 min=민 mong=몽 mãi=마이 ngay=응아이 nghìn=응인 nhé=녜 nhầm=념 nhỉ=니 nản=난 ok=오케이 pha=파 rất=럿 sang=쌍 seoul=서울 sổ=쏘 thèm=탬 thật=텃 thế=테 to=또 trẻ=째 tôi=또이 tớ=떠 từng=뜽 view=뷰 vào=바오 vật=벗 xem=쌤 ô=오 ôi=오이 điều=디에우 đấy=더이 đắt=닷 ơ=어 ướt=으엇 ảnh=안 ổn=온'''.split())
-FMT = {'rand': ('랜덤 챗방', '랜덤 챗방에서 처음 만난 사람', 'r1_rand_s'), 'sns': ('SNS', 'SNS 에서 댓글·디엠을 주고받는 사람', 'r1_sns_s'), 'text': ('문자', '문자하는 친구', 'r1_text_s')}
+FMT = {'rand': ('언어교류앱', '언어교류앱에서 처음 만난 사람', 'r1_rand_s'), 'sns': ('SNS', 'SNS 에서 댓글·디엠을 주고받는 사람', 'r1_sns_s'), 'text': ('문자', '문자하는 친구', 'r1_text_s')}
 
 
 def emo(tl):
