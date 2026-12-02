@@ -11,7 +11,8 @@ import collections, glob, json, os, re, subprocess, sys, unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PITCH = os.path.join(ROOT, 'packages', 'talkverse_pitch')
-WAV = {'south': os.path.expanduser('~/tts_work/vi_vbee'), 'north': os.path.expanduser('~/tts_work/vin/wav')}
+WAV = {'south': os.path.expanduser('~/tts_work/vi_vbee08'),  # 2026-12-02 남부 새 목소리·속도 0.8 판
+       'north': os.path.expanduser('~/tts_work/vin/wav')}
 MARK = (('̀', 2), ('́', 3), ('̉', 4), ('̃', 5), ('̣', 6))
 PER = 12
 # 12세 이용가 — 술자리 낱말·줄은 연습 자료에 넣지 않는다
@@ -76,10 +77,19 @@ def words():
         seen.add(w)
         out.append({'vi': PROPER.get(w, w), 'rd': rd, 'ko': ko, 't': [tone(p[0]), tone(p[1])], 'n': lem[w], 'src': src})
 
+    # 사용자 2026-12-02 「성조연습 L0 L1 단어들로 구성, 필요하면 L2~L4 가져와도 됨」 — 절벽 낱말을 순위 차례로(L0·L1 먼저),
+    # 그래도 4개가 안 되는 칸만 옛 단어 DB·보충 목록에서 채운다.
+    import csv
+    for x in csv.DictReader(open(f'{ROOT}/data/review/cliff_words_2888.csv', encoding='utf-8-sig')):
+        if x['status'] == '학습':
+            ko = x['ko'].split('·')[0].split('(')[0].strip() or x['ko']
+            add(x['word'], x.get('reading', ''), ko, 0 if x['level'] in ('L0A', 'L0B', 'L1') else 1)
+            if out and out[-1]['vi'].lower() == x['word'].lower():
+                out[-1]['n'] = -int(x['rank'])
     for e in json.load(open(f'{ROOT}/assets/data/words/vi_conv_words.json', encoding='utf-8'))['entries']:
-        add(e['word'], e.get('reading', ''), e.get('ko', ''), 0)
+        add(e['word'], e.get('reading', ''), e.get('ko', ''), 2)
     for w, ko in json.load(open(f'{ROOT}/tools/tone_drill_extra_vi.json', encoding='utf-8'))['words']:
-        add(w, '', ko, 1)
+        add(w, '', ko, 3)
     return out, miss
 
 
@@ -95,7 +105,7 @@ def contour(wav):
 
 def candidates(dialect):
     """그 방언 R1 회화에서 본보기로 쓸 줄."""
-    W = WAV[dialect]; Q = json.load(open(f'{W}/qa.json', encoding='utf-8')) if os.path.exists(f'{W}/qa.json') else {}
+    W = WAV[dialect]; Q = json.load(open(f'{W}/qa.json', encoding='utf-8')) if os.path.exists(f'{W}/qa.json') else None   # 검사 기록이 없는 폴더는 검사 없이 쓴다
     out = []
     for p in sorted(glob.glob(f'{ROOT}/assets/data/dialogues/{dialect}/R1/*/*.json')):
         e = json.load(open(p, encoding='utf-8')); ep = e['id']
@@ -110,7 +120,7 @@ def candidates(dialect):
             segs = glob.glob(f"{W}/{ep}/{t['num']:02d}_*.wav")
             if len(segs) != 1 or not segs[0].endswith('_0_c.wav'):
                 continue
-            if Q.get(f'{ep}/{os.path.basename(segs[0])}', {}).get('sim', 0) < 0.9:
+            if Q is not None and Q.get(f'{ep}/{os.path.basename(segs[0])}', {}).get('sim', 0) < 0.9:
                 continue
             syl = [core(x) for x in tl.split()]
             out.append({'ep': ep, 'turn': t['num'], 'vi': tl, 'rd': t.get('rd', ''), 'ko': t.get('ko', ''), 'wav': segs[0], 'n': n,

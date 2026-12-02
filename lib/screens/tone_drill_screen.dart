@@ -123,7 +123,7 @@ class _ToneDrillHubScreenState extends State<ToneDrillHubScreen> {
                 contentPadding: EdgeInsets.zero,
                 leading: const CircleAvatar(radius: 18, backgroundColor: AppTheme.blue, child: Text('🔤', style: TextStyle(fontSize: 16))),
                 title: const Text('준비: 한 음절 성조', style: TextStyle(fontWeight: FontWeight.w700, color: AppTheme.ink)),
-                subtitle: const Text('글자와 발음에서 여섯 성조를 하나씩 들어 보기', style: TextStyle(fontSize: 12)),
+                subtitle: const Text('글자와 발음에서 성조를 하나씩 들어 보기', style: TextStyle(fontSize: 12)),
                 trailing: const Icon(Icons.chevron_right),
                 onTap: () => openPane(context, (_) => const AlphabetScreen()),
               ),
@@ -145,7 +145,7 @@ class _ToneDrillHubScreenState extends State<ToneDrillHubScreen> {
                   child: Text('성조 조합(두 음절 낱말)', style: TextStyle(color: AppTheme.muted, fontSize: 12.5, fontWeight: FontWeight.w700, letterSpacing: 0.5)),
                 ),
               ],
-              for (var t = 1; t <= 6; t++) ...[
+              for (final t in [for (var t = 1; t <= 6; t++) if (!(AppPrefs.isSouth && t == 5)) t]) ...[
                 Padding(
                   padding: const EdgeInsets.fromLTRB(2, 14, 2, 4),
                   child: Row(children: [
@@ -156,7 +156,7 @@ class _ToneDrillHubScreenState extends State<ToneDrillHubScreen> {
                     Text(kToneHints[t], style: const TextStyle(color: AppTheme.muted, fontSize: 11.5)),
                   ]),
                 ),
-                for (final c in d.combos.where((c) => c.first == t)) _comboTile(c),
+                for (final c in d.combos.where((c) => c.first == t && !(AppPrefs.isSouth && c.second == 5))) _comboTile(c),
               ],
             ]),
     );
@@ -613,6 +613,18 @@ class _ToneRoundScreenState extends State<ToneRoundScreen> {
         const Text('(참고용)', style: TextStyle(fontSize: 11, color: AppTheme.muted)),
       ]),
       const SizedBox(height: 6),
+      Builder(builder: (_) {
+        final sc = [for (final x in r.syllables) if (x.score != null) x.score!];
+        final good = sc.isNotEmpty && sc.length == r.syllables.length && sc.every((v) => v >= 0.7);
+        return Container(
+          key: const ValueKey('tone-verdict'),
+          width: double.infinity,
+          margin: const EdgeInsets.only(bottom: 8),
+          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+          decoration: BoxDecoration(color: (good ? _good : _close).withValues(alpha: 0.12), borderRadius: BorderRadius.circular(10)),
+          child: Text(good ? '잘했어요! 👏' : '조금 더 연습해요 💪', style: TextStyle(fontSize: 15, fontWeight: FontWeight.w900, color: good ? _good : _close)),
+        );
+      }),
       SizedBox(height: 120, child: CustomPaint(painter: _SylPainter(w.tones, r, _south), size: Size.infinite)),
       const SizedBox(height: 4),
       const Text('채운 곡선 = 목표 · 선 = 내 소리(평소 내 음높이 기준)', style: TextStyle(fontSize: 10.5, color: AppTheme.muted)),
@@ -657,7 +669,9 @@ class _ToneRoundScreenState extends State<ToneRoundScreen> {
         Padding(
           padding: const EdgeInsets.only(top: 8),
           child: Text(
-            r.match == null ? '소리를 잘 못 들었어요 — 또렷하게 한 번 더 말해 봐요' : '참고 점수 ${(r.match!.score * 100).round()}',
+            r.match == null
+                ? '소리를 잘 못 들었어요 — 또렷하게 한 번 더 말해 봐요'
+                : '${r.match!.score >= 0.7 ? '잘했어요! 👏' : '조금 더 연습해요 💪'}  참고 점수 ${(r.match!.score * 100).round()}',
             style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppTheme.ink),
           ),
         ),

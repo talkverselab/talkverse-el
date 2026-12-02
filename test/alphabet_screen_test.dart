@@ -44,7 +44,7 @@ void main() {
       expect(find.text('a 위에 반달(˘). 짧은 「아」.'), findsOneWidget);
       await t.scrollUntilVisible(find.text('성조별 예시 낱말 · 남부 · 누르면 읽어 줘요'), 300, scrollable: find.byType(Scrollable).at(1));
       expect(find.text('성조별 예시 낱말 · 남부 · 누르면 읽어 줘요', skipOffstage: false), findsOneWidget);
-      expect(find.text('hỏi  ả · ngã  ã', skipOffstage: false), findsOneWidget);
+      expect(find.text('hỏi ả · ngã ã', skipOffstage: false), findsOneWidget);
       await t.tap(find.byKey(const ValueKey('alpha-pick-v_aa'))); // 글자 띠에서 â 를 고르면 본문이 바뀐다
       await t.pump(const Duration(milliseconds: 400));
       await t.scrollUntilVisible(find.text('이렇게 읽어요'), -200, scrollable: find.byType(Scrollable).at(1));

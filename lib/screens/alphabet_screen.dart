@@ -274,13 +274,6 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
         const SizedBox(width: 8),
         Expanded(child: _cell('한글로', ko, h, small: ko.length > 3)),
       ]),
-      const SizedBox(height: 8),
-      InkWell(
-        key: const ValueKey('alpha-example'),
-        borderRadius: BorderRadius.circular(14),
-        onTap: () => u.examples.isEmpty ? _play(u) : _say(u.examples.first), // 예시 칸을 누르면 낱말을 읽어 준다
-        child: _cell('예시 🔊', u.example, h, accent: true, sub: u.exampleKo),
-      ),
     ]);
   }
 
@@ -314,10 +307,10 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
         child: Container(
           padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
           decoration: BoxDecoration(color: AppTheme.card, borderRadius: BorderRadius.circular(10), border: Border.all(color: AppTheme.line)),
-          child: Column(mainAxisSize: MainAxisSize.min, children: [
+          child: Column(mainAxisSize: MainAxisSize.min, mainAxisAlignment: MainAxisAlignment.center, children: [
             if (label != null) Text(label, style: const TextStyle(fontSize: 10.5, fontWeight: FontWeight.w800, color: AppTheme.accentInk)),
-            Text(w.w, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: AppTheme.ink)),
-            Text(w.ko, style: const TextStyle(fontSize: 11.5, color: AppTheme.ink2)),
+            FittedBox(fit: BoxFit.scaleDown, child: Text(w.w, maxLines: 1, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: AppTheme.ink))),
+            Text(w.ko, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 11.5, color: AppTheme.ink2)),
           ]),
         ),
       );
@@ -329,21 +322,38 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
 
   /// 예시 낱말을 성조별로 나눠 보인다. 남부에서는 hỏi 와 ngã 를 한 줄에 둔다(같은 소리).
   Widget _tones(SoundUnit u) {
-    const names = {'ngang': 'ngang (부호 없음)', 'huyen': 'huyền  à', 'sac': 'sắc  á', 'hoi': 'hỏi  ả', 'nga': 'ngã  ã', 'nang': 'nặng  ạ'};
+    const names = {'ngang': 'ngang  a', 'huyen': 'huyền  à', 'sac': 'sắc  á', 'hoi': 'hỏi  ả', 'nga': 'ngã  ã', 'nang': 'nặng  ạ'};
     final rows = <(String, List<SoundWord>)>[];
     for (final k in names.keys) {
       if (_south && k == 'nga') continue;
       final ws = [...?u.tones[k], if (_south && k == 'hoi') ...?u.tones['nga']];
-      if (ws.isNotEmpty) rows.add((_south && k == 'hoi' ? 'hỏi  ả · ngã  ã' : names[k]!, ws));
+      if (ws.isNotEmpty) rows.add((_south && k == 'hoi' ? 'hỏi ả · ngã ã' : names[k]!, ws));
     }
+    final depth = rows.fold<int>(0, (m, r) => r.$2.length > m ? r.$2.length : m);
     return _box(Icons.volume_up_outlined, '성조별 예시 낱말 · ${_south ? '남부' : '북부'} · 누르면 읽어 줘요', [
-      for (final (label, ws) in rows) ...[
-        Padding(
-          padding: const EdgeInsets.only(top: 6, bottom: 4),
-          child: Text(label, style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w800, color: AppTheme.accentInk)),
-        ),
-        Wrap(spacing: 8, runSpacing: 8, children: [for (final w in ws) _chip(w)]),
-      ],
+      SingleChildScrollView(
+        scrollDirection: Axis.horizontal,
+        child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          for (final (label, ws) in rows)
+            Padding(
+              padding: const EdgeInsets.only(right: 8),
+              child: Column(children: [
+                Container(
+                  width: 84,
+                  padding: const EdgeInsets.symmetric(vertical: 5),
+                  margin: const EdgeInsets.only(bottom: 6),
+                  decoration: BoxDecoration(color: AppTheme.accent.withValues(alpha: 0.1), borderRadius: BorderRadius.circular(8)),
+                  child: Text(label, textAlign: TextAlign.center, style: const TextStyle(fontSize: 11.5, fontWeight: FontWeight.w800, color: AppTheme.accentInk)),
+                ),
+                for (var k = 0; k < depth; k++)
+                  Padding(
+                    padding: const EdgeInsets.only(bottom: 6),
+                    child: SizedBox(width: 84, height: 58, child: k < ws.length ? _chip(ws[k]) : null),
+                  ),
+              ]),
+            ),
+        ]),
+      ),
     ]);
   }
 
@@ -361,13 +371,46 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
     ]);
   }
 
-  Widget _face(String svg) => ConstrainedBox(
-        constraints: const BoxConstraints(maxWidth: 240),
-        child: AspectRatio(
-          aspectRatio: 173 / 245,
-          child: SvgPicture.asset('assets/images/sagittal/$svg.svg', package: assetPackage, key: ValueKey('sagittal-$svg'), fit: BoxFit.contain),
+  // 소리 나는 곳의 자리 — 그림 좌표(가로 173 × 세로 245, 뒤집기 전 = 오른쪽이 입술)
+  static const _spot = {
+    'bilabial': Offset(159, 137),
+    'labiodental': Offset(154, 140),
+    'alveolar': Offset(143, 127),
+    'retroflex': Offset(136, 122),
+    'palatal': Offset(124, 119),
+    'velar': Offset(104, 124),
+    'glottal': Offset(107, 203),
+  };
+
+  /// 옆얼굴 그림 — 얼굴이 왼쪽을 보게 뒤집고, 분홍 = 혀와 아래턱, 빨간 점 = 소리 나는 곳.
+  Widget _face(String svg, {String? place}) {
+    final spot = _spot[place];
+    return ConstrainedBox(
+      constraints: const BoxConstraints(maxWidth: 240),
+      child: AspectRatio(
+        aspectRatio: 173 / 245,
+        child: Transform.flip(
+          flipX: true,
+          child: LayoutBuilder(
+            builder: (context, c) => Stack(children: [
+              Positioned.fill(child: SvgPicture.asset('assets/images/sagittal/$svg.svg', package: assetPackage, key: ValueKey('sagittal-$svg'), fit: BoxFit.contain)),
+              if (spot != null)
+                Positioned(
+                  left: spot.dx / 173 * c.maxWidth - 9,
+                  top: spot.dy / 245 * c.maxHeight - 9,
+                  child: Container(
+                    key: const ValueKey('artic-spot'),
+                    width: 18,
+                    height: 18,
+                    decoration: BoxDecoration(shape: BoxShape.circle, color: const Color(0xFFE5484D).withValues(alpha: 0.85), border: Border.all(color: Colors.white, width: 2)),
+                  ),
+                ),
+            ]),
+          ),
         ),
-      );
+      ),
+    );
+  }
 
   Widget _picture(SoundUnit u) {
     final vowel = u.place == 'vowel';
@@ -377,10 +420,10 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
     const cap = TextStyle(fontSize: 11.5, color: AppTheme.muted);
     return _box(Icons.place_outlined, vowel ? '입 모양과 혀의 자리' : '소리 나는 곳(${_south ? '남부' : '북부'}) · ${_placeKo[place]}', [
       if (svg != null) ...[
-        Center(child: _face(svg)),
+        Center(child: _face(svg, place: vowel ? null : place)),
         Padding(
           padding: const EdgeInsets.only(top: 4),
-          child: Center(child: Text(vowel && vf!.$2 ? '옆에서 본 얼굴 · 가장 가까운 소리의 그림' : '옆에서 본 얼굴 · 오른쪽이 입술', style: cap)),
+          child: Center(child: Text(vowel ? (vf!.$2 ? '분홍 = 혀와 아래턱 · 가장 가까운 소리의 그림' : '분홍 = 혀와 아래턱') : '분홍 = 혀와 아래턱 · 빨간 점 = 소리 나는 곳', style: cap)),
         ),
       ],
       if (vowel) ...[

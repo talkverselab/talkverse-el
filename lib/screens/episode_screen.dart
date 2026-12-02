@@ -1,3 +1,4 @@
+import '../widgets/episode_grammar_intro.dart';
 import 'dialogue_flashcard_screen.dart';
 import 'speaking_practice_screen.dart';
 import '../services/usage.dart';
@@ -27,7 +28,7 @@ class EpisodeScreen extends StatefulWidget {
 }
 
 class _EpisodeScreenState extends State<EpisodeScreen> {
-  bool _intro = true; // 회화 앞의 「새 단어」를 아직 보는 중
+  int _stage = 0; // 0 새 단어 → 1 문법 한 장 → 2 회화
 
   @override
   void initState() {
@@ -40,6 +41,20 @@ class _EpisodeScreenState extends State<EpisodeScreen> {
   /// 열람 기록 — 잠겨서 안내만 본 편은 세지 않는다.
   void _logView() {
     if (!Locks.episode(widget.repository, widget.dialogue)) Usage.dialogue(widget.repository, widget.dialogue);
+  }
+
+  /// 플래시카드로 — 거기서 「다음: 문장 말하기」로 이어진다.
+  void _flashcards() {
+    final d = widget.dialogue;
+    Navigator.push(
+      context,
+      MaterialPageRoute(
+        builder: (c) => DialogueFlashcardScreen(
+          dialogue: d,
+          onSpeak: () => Navigator.pushReplacement(c, MaterialPageRoute(builder: (_) => SpeakingPracticeScreen(focus: '${widget.repository.key}:${d.ref}'))),
+        ),
+      ),
+    );
   }
 
   @override
@@ -63,7 +78,12 @@ class _EpisodeScreenState extends State<EpisodeScreen> {
                   Text('${widget.repository.label} · ${d.topic} · ${d.id}', style: const TextStyle(color: AppTheme.muted, fontSize: 12)),
                 ]),
               ),
-              const SizedBox(width: 8),
+              IconButton(
+                key: const ValueKey('episode-flashcard'),
+                tooltip: '플래시카드',
+                icon: const Icon(Icons.style_outlined, color: AppTheme.ink),
+                onPressed: _flashcards,
+              ),
               // 방언 전환 — 바꾸면 그 방언의 음성으로 읽는다(회화 DB 는 목록에서 다시 읽음)
               const DialectToggle(),
             ]),
@@ -92,18 +112,12 @@ class _EpisodeScreenState extends State<EpisodeScreen> {
               ),
             )
           else
-          if (_intro)
-            Expanded(child: EpisodeWordIntro(dialogue: d, onDone: () => setState(() => _intro = false)))
+          if (_stage == 0)
+            Expanded(child: EpisodeWordIntro(dialogue: d, onDone: () => setState(() => _stage = 1)))
+          else if (_stage == 1)
+            Expanded(child: EpisodeGrammarIntro(dialogue: d, onDone: () => setState(() => _stage = 2)))
           else
-            Expanded(child: EpisodePlayPane(dialogue: d, emoji: widget.emoji, autoPlay: widget.autoPlay, onDone: () => AppPrefs.markDone(widget.repository.key, d.ref), onSpeak: () => Navigator.push(
-                context,
-                MaterialPageRoute(
-                  builder: (c) => DialogueFlashcardScreen(
-                    dialogue: d,
-                    onSpeak: () => Navigator.pushReplacement(c, MaterialPageRoute(builder: (_) => SpeakingPracticeScreen(focus: '${widget.repository.key}:${d.ref}'))),
-                  ),
-                ),
-              ),
+            Expanded(child: EpisodePlayPane(dialogue: d, emoji: widget.emoji, autoPlay: widget.autoPlay, onDone: () => AppPrefs.markDone(widget.repository.key, d.ref), onSpeak: _flashcards,
             )),
         ]),
       ),
