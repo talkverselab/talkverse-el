@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 import '../core/theme.dart';
 
 /// 조음 위치 6곳.
-enum Artic { lips, teeth, alveolar, palate, velum, glottis }
+enum Artic { lips, teeth, alveolar, retroflex, palate, velum, glottis }
 
 // 미얀마어 앱 「글자와 발음」에서 옮겨 옴(사용자 2026-12-02 「미얀마어의 글자와 발음 메뉴를 베껴와서」).
 // 「글자와 발음」 카드의 그림 — 입 단면(조음 위치)·모음 위치·성조 높낮이. 출시 전 공용 그림으로 바뀐다.
@@ -24,6 +24,7 @@ class MouthSection extends StatelessWidget {
         Artic.lips: '입술',
         Artic.teeth: '이',
         Artic.alveolar: '잇몸',
+        Artic.retroflex: '잇몸 뒤',
         Artic.palate: '센입천장',
         Artic.velum: '여린입천장',
         Artic.glottis: '성문',
@@ -41,15 +42,17 @@ class _MouthPainter extends CustomPainter {
     Artic.lips: Offset(22, 84),
     Artic.teeth: Offset(40, 76),
     Artic.alveolar: Offset(58, 64),
-    Artic.palate: Offset(98, 50),
+    Artic.retroflex: Offset(76, 53),
+    Artic.palate: Offset(104, 49),
     Artic.velum: Offset(140, 58),
     Artic.glottis: Offset(170, 146),
   };
   static const _labelAt = {
     Artic.lips: Offset(2, 104),
     Artic.teeth: Offset(30, 20),
-    Artic.alveolar: Offset(56, 30),
-    Artic.palate: Offset(88, 18),
+    Artic.alveolar: Offset(46, 34),
+    Artic.retroflex: Offset(66, 4),
+    Artic.palate: Offset(98, 18),
     Artic.velum: Offset(134, 28),
     Artic.glottis: Offset(120, 152),
   };

@@ -50,7 +50,8 @@
     "label": "성조",
     "lead": "같은 글자도 성조가 다르면 다른 낱말. 남부는 hỏi 와 ngã 를 같은 소리로 냅니다."
    }
-  ]
+  ],
+  "place": "place = 남부 발음의 조음 위치, placeN = 북부. 그림(입 단면 7곳: 입술·이·잇몸·잇몸 뒤(혀 말기)·센입천장·여린입천장·목청)은 이 값으로 점을 찍는다 — 베트남어 음운에 맞춰 직접 정리(2026-12-02, uk 에 따로 찾아 둔 자료 없음)."
  },
  "units": [
   {
@@ -68,7 +69,8 @@
    "dialect": "",
    "say": "á. ăn.",
    "step": 1,
-   "why": "a 위에 반달(˘). 짧은 「아」."
+   "why": "a 위에 반달(˘). 짧은 「아」.",
+   "placeN": "vowel"
   },
   {
    "key": "v_aa",
@@ -85,7 +87,8 @@
    "dialect": "",
    "say": "ớ. cần.",
    "step": 1,
-   "why": "a 위에 고깔(^). 「아」가 아니라 짧은 「어」."
+   "why": "a 위에 고깔(^). 「아」가 아니라 짧은 「어」.",
+   "placeN": "vowel"
   },
   {
    "key": "v_ee",
@@ -102,7 +105,8 @@
    "dialect": "",
    "say": "ê. đêm.",
    "step": 1,
-   "why": "e 위에 고깔(^). 입을 덜 벌린 「에」."
+   "why": "e 위에 고깔(^). 입을 덜 벌린 「에」.",
+   "placeN": "vowel"
   },
   {
    "key": "v_oo",
@@ -119,7 +123,8 @@
    "dialect": "",
    "say": "ô. cô.",
    "step": 1,
-   "why": "o 위에 고깔(^). 입술을 둥글게 모은 「오」."
+   "why": "o 위에 고깔(^). 입술을 둥글게 모은 「오」.",
+   "placeN": "vowel"
   },
   {
    "key": "v_ow",
@@ -136,7 +141,8 @@
    "dialect": "",
    "say": "ơ. mơ.",
    "step": 1,
-   "why": "o 옆에 뿔. 입술을 편 「어」."
+   "why": "o 옆에 뿔. 입술을 편 「어」.",
+   "placeN": "vowel"
   },
   {
    "key": "v_uw",
@@ -153,7 +159,8 @@
    "dialect": "",
    "say": "ư. như.",
    "step": 1,
-   "why": "u 옆에 뿔. 「우」가 아니라 「으」."
+   "why": "u 옆에 뿔. 「우」가 아니라 「으」.",
+   "placeN": "vowel"
   },
   {
    "key": "c_dd",
@@ -170,7 +177,8 @@
    "dialect": "",
    "say": "đờ. đi.",
    "step": 1,
-   "why": "d 에 가로줄. 이 글자가 「ㄷ」 소리입니다."
+   "why": "d 에 가로줄. 이 글자가 「ㄷ」 소리입니다.",
+   "placeN": "alveolar"
   },
   {
    "key": "c_d",
@@ -187,7 +195,8 @@
    "dialect": "남부 y(이) / 북부 z(ㅈ)",
    "say": "dờ. dạ.",
    "step": 2,
-   "why": "「ㄷ」가 아닙니다. 남부는 「야」의 y, 북부는 「ㅈ」에 가까운 z."
+   "why": "「ㄷ」가 아닙니다. 남부는 「야」의 y, 북부는 「ㅈ」에 가까운 z.",
+   "placeN": "alveolar"
   },
   {
    "key": "d_gi",
@@ -204,7 +213,8 @@
    "dialect": "남부 y / 북부 z",
    "say": "giờ. giờ.",
    "step": 2,
-   "why": "g+i 가 아니라 한 소리. 남부 y, 북부 z."
+   "why": "g+i 가 아니라 한 소리. 남부 y, 북부 z.",
+   "placeN": "alveolar"
   },
   {
    "key": "c_r",
@@ -221,7 +231,8 @@
    "dialect": "남부 r(ㄹ) / 북부 z(ㅈ)",
    "say": "rờ. rồi.",
    "step": 2,
-   "why": "남부는 혀를 만 「ㄹ」, 북부는 z."
+   "why": "남부는 혀를 만 「ㄹ」, 북부는 z.",
+   "placeN": "alveolar"
   },
   {
    "key": "c_c",
@@ -238,7 +249,8 @@
    "dialect": "",
    "say": "cờ. con.",
    "step": 2,
-   "why": "「ㅋ」가 아니라 숨을 안 내는 「ㄲ」."
+   "why": "「ㅋ」가 아니라 숨을 안 내는 「ㄲ」.",
+   "placeN": "velar"
   },
   {
    "key": "c_x",
@@ -255,7 +267,8 @@
    "dialect": "",
    "say": "xờ. xe.",
    "step": 2,
-   "why": "「ㅋㅅ」가 아니라 「ㅆ」."
+   "why": "「ㅋㅅ」가 아니라 「ㅆ」.",
+   "placeN": "alveolar"
   },
   {
    "key": "c_s",
@@ -272,7 +285,8 @@
    "dialect": "남부 ʂ / 북부 s",
    "say": "sờ. sao.",
    "step": 2,
-   "why": "남부는 혀를 만 「ㅅ」(sh), 북부는 x 와 같은 「ㅆ」."
+   "why": "남부는 혀를 만 「ㅅ」(sh), 북부는 x 와 같은 「ㅆ」.",
+   "placeN": "alveolar"
   },
   {
    "key": "c_t",
@@ -289,7 +303,8 @@
    "dialect": "",
    "say": "tờ. tôi.",
    "step": 2,
-   "why": "「ㅌ」가 아니라 숨을 안 내는 「ㄸ」."
+   "why": "「ㅌ」가 아니라 숨을 안 내는 「ㄸ」.",
+   "placeN": "alveolar"
   },
   {
    "key": "d_th",
@@ -306,7 +321,8 @@
    "dialect": "",
    "say": "thờ. thích.",
    "step": 2,
-   "why": "영어 th 가 아니라 숨을 내는 「ㅌ」."
+   "why": "영어 th 가 아니라 숨을 내는 「ㅌ」.",
+   "placeN": "alveolar"
   },
   {
    "key": "d_tr",
@@ -323,7 +339,8 @@
    "dialect": "남부 ʈ / 북부 tɕ",
    "say": "trờ. trời.",
    "step": 2,
-   "why": "t+r 가 아니라 한 소리. 남부는 혀를 만 「ㅉ」, 북부는 ch 와 같음."
+   "why": "t+r 가 아니라 한 소리. 남부는 혀를 만 「ㅉ」, 북부는 ch 와 같음.",
+   "placeN": "palatal"
   },
   {
    "key": "d_ch",
@@ -340,7 +357,8 @@
    "dialect": "남부 c / 북부 tɕ",
    "say": "chờ. chị.",
    "step": 2,
-   "why": "영어 ch 보다 여린 「ㅉ」."
+   "why": "영어 ch 보다 여린 「ㅉ」.",
+   "placeN": "palatal"
   },
   {
    "key": "d_nh",
@@ -357,7 +375,8 @@
    "dialect": "",
    "say": "nhờ. nhà.",
    "step": 2,
-   "why": "n+h 가 아니라 「냐」의 ㄴ."
+   "why": "n+h 가 아니라 「냐」의 ㄴ.",
+   "placeN": "palatal"
   },
   {
    "key": "d_ng",
@@ -374,7 +393,8 @@
    "dialect": "",
    "say": "ngờ. ngon.",
    "step": 2,
-   "why": "낱말 첫머리에 오는 「ㅇ」 받침 소리."
+   "why": "낱말 첫머리에 오는 「ㅇ」 받침 소리.",
+   "placeN": "velar"
   },
   {
    "key": "d_ngh",
@@ -391,7 +411,8 @@
    "dialect": "",
    "say": "ngờ. nghe.",
    "step": 2,
-   "why": "ng 와 같은 소리. e·ê·i 앞에서만 이렇게 씁니다."
+   "why": "ng 와 같은 소리. e·ê·i 앞에서만 이렇게 씁니다.",
+   "placeN": "velar"
   },
   {
    "key": "d_kh",
@@ -408,7 +429,8 @@
    "dialect": "",
    "say": "khờ. không.",
    "step": 2,
-   "why": "「ㅋ」가 아니라 목을 긁는 「ㅎ」."
+   "why": "「ㅋ」가 아니라 목을 긁는 「ㅎ」.",
+   "placeN": "velar"
   },
   {
    "key": "d_ph",
@@ -425,7 +447,8 @@
    "dialect": "",
    "say": "phờ. phim.",
    "step": 2,
-   "why": "「ㅍ」가 아니라 영어 f."
+   "why": "「ㅍ」가 아니라 영어 f.",
+   "placeN": "labiodental"
   },
   {
    "key": "c_g",
@@ -442,7 +465,8 @@
    "dialect": "",
    "say": "gờ. gà.",
    "step": 2,
-   "why": "목 깊은 데서 내는 부드러운 「ㄱ」."
+   "why": "목 깊은 데서 내는 부드러운 「ㄱ」.",
+   "placeN": "velar"
   },
   {
    "key": "d_gh",
@@ -459,7 +483,8 @@
    "dialect": "",
    "say": "gờ. ghê.",
    "step": 2,
-   "why": "g 와 같은 소리. e·ê·i 앞에서만 이렇게 씁니다."
+   "why": "g 와 같은 소리. e·ê·i 앞에서만 이렇게 씁니다.",
+   "placeN": "velar"
   },
   {
    "key": "d_qu",
@@ -470,13 +495,14 @@
    "exampleKo": "지나다·건너다",
    "ipaS": "w",
    "ipaN": "kw",
-   "place": "velar",
+   "place": "bilabial",
    "koSim": "남부 와 · 북부 꽈",
    "koDiff": "남부는 qu를 w처럼, 북부는 kw로 냅니다.",
    "dialect": "남부 w / 북부 kw",
    "say": "quờ. qua.",
    "step": 2,
-   "why": "남부는 「우」로 시작하는 w, 북부는 「꾸」."
+   "why": "남부는 「우」로 시작하는 w, 북부는 「꾸」.",
+   "placeN": "velar"
   },
   {
    "key": "c_q",
@@ -487,13 +513,14 @@
    "exampleKo": "너무",
    "ipaS": "w",
    "ipaN": "kw",
-   "place": "velar",
+   "place": "bilabial",
    "koSim": "남부 ㅇ+w · 북부 꽈",
    "koDiff": "항상 qu로 씁니다. 남부는 「와」처럼 w로, 북부는 「꽈」처럼 냅니다.",
    "dialect": "남부 w / 북부 kw",
    "say": "quờ. quá.",
    "step": 2,
-   "why": "늘 u 와 함께 qu 로만 씁니다."
+   "why": "늘 u 와 함께 qu 로만 씁니다.",
+   "placeN": "velar"
   },
   {
    "key": "v_e",
@@ -510,7 +537,8 @@
    "dialect": "",
    "say": "e. em.",
    "step": 2,
-   "why": "「에」가 아니라 입을 크게 벌린 「애」."
+   "why": "「에」가 아니라 입을 크게 벌린 「애」.",
+   "placeN": "vowel"
   },
   {
    "key": "v_o",
@@ -527,7 +555,8 @@
    "dialect": "",
    "say": "o. có.",
    "step": 2,
-   "why": "「오」가 아니라 입을 크게 벌린 「어」에 가까운 소리."
+   "why": "「오」가 아니라 입을 크게 벌린 「어」에 가까운 소리.",
+   "placeN": "vowel"
   },
   {
    "key": "v_y",
@@ -544,7 +573,8 @@
    "dialect": "",
    "say": "i. ý.",
    "step": 2,
-   "why": "i 와 같은 소리(긴 「이」)."
+   "why": "i 와 같은 소리(긴 「이」).",
+   "placeN": "vowel"
   },
   {
    "key": "v_a",
@@ -561,7 +591,8 @@
    "dialect": "",
    "say": "a. ba.",
    "step": 3,
-   "why": ""
+   "why": "",
+   "placeN": "vowel"
   },
   {
    "key": "v_i",
@@ -578,7 +609,8 @@
    "dialect": "",
    "say": "i. đi.",
    "step": 3,
-   "why": ""
+   "why": "",
+   "placeN": "vowel"
   },
   {
    "key": "v_u",
@@ -595,7 +627,8 @@
    "dialect": "",
    "say": "u. ngủ.",
    "step": 3,
-   "why": ""
+   "why": "",
+   "placeN": "vowel"
   },
   {
    "key": "c_b",
@@ -612,7 +645,8 @@
    "dialect": "",
    "say": "bờ. bạn.",
    "step": 3,
-   "why": ""
+   "why": "",
+   "placeN": "bilabial"
   },
   {
    "key": "c_h",
@@ -629,7 +663,8 @@
    "dialect": "",
    "say": "hờ. hai.",
    "step": 3,
-   "why": ""
+   "why": "",
+   "placeN": "glottal"
   },
   {
    "key": "c_k",
@@ -646,7 +681,8 @@
    "dialect": "",
    "say": "ca. kia.",
    "step": 3,
-   "why": ""
+   "why": "",
+   "placeN": "velar"
   },
   {
    "key": "c_l",
@@ -663,7 +699,8 @@
    "dialect": "",
    "say": "lờ. làm.",
    "step": 3,
-   "why": ""
+   "why": "",
+   "placeN": "alveolar"
   },
   {
    "key": "c_m",
@@ -680,7 +717,8 @@
    "dialect": "",
    "say": "mờ. mẹ.",
    "step": 3,
-   "why": ""
+   "why": "",
+   "placeN": "bilabial"
   },
   {
    "key": "c_n",
@@ -697,7 +735,8 @@
    "dialect": "",
    "say": "nờ. nói.",
    "step": 3,
-   "why": ""
+   "why": "",
+   "placeN": "alveolar"
   },
   {
    "key": "c_p",
@@ -714,7 +753,8 @@
    "dialect": "",
    "say": "pờ. pin.",
    "step": 3,
-   "why": ""
+   "why": "",
+   "placeN": "bilabial"
   },
   {
    "key": "c_v",
@@ -725,13 +765,14 @@
    "exampleKo": "기쁘다",
    "ipaS": "j",
    "ipaN": "v",
-   "place": "labiodental",
+   "place": "palatal",
    "koSim": "남부 이 · 북부 v",
    "koDiff": "북부는 영어 v, 남부는 흔히 「이」(y)처럼 냅니다.",
    "dialect": "남부 y(v도 씀) / 북부 v",
    "say": "vờ. vui.",
    "step": 3,
-   "why": ""
+   "why": "",
+   "placeN": "labiodental"
   },
   {
    "key": "f_n",
@@ -742,13 +783,14 @@
    "exampleKo": "친구",
    "ipaS": "ŋ",
    "ipaN": "n",
-   "place": "alveolar",
+   "place": "velar",
    "koSim": "ㄴ/ㅇ 받침",
    "koDiff": "북부는 ㄴ 받침, 남부는 많은 경우 ㅇ 받침처럼 들립니다(bạn → 방).",
    "dialect": "남부 -n·-ng 합류",
    "say": "bạn.",
    "step": 4,
-   "why": ""
+   "why": "",
+   "placeN": "alveolar"
   },
   {
    "key": "f_ng",
@@ -765,7 +807,8 @@
    "dialect": "",
    "say": "không.",
    "step": 4,
-   "why": ""
+   "why": "",
+   "placeN": "velar"
   },
   {
    "key": "f_nh",
@@ -776,13 +819,14 @@
    "exampleKo": "형, 오빠",
    "ipaS": "n",
    "ipaN": "ɲ",
-   "place": "palatal",
+   "place": "alveolar",
    "koSim": "ㄴ 받침",
    "koDiff": "북부는 「아잉」, 남부는 「안」에 가깝게 들립니다.",
    "dialect": "남부 -n / 북부 -ɲ",
    "say": "anh.",
    "step": 4,
-   "why": ""
+   "why": "",
+   "placeN": "palatal"
   },
   {
    "key": "f_m",
@@ -799,7 +843,8 @@
    "dialect": "",
    "say": "cơm.",
    "step": 4,
-   "why": ""
+   "why": "",
+   "placeN": "bilabial"
   },
   {
    "key": "f_t",
@@ -810,13 +855,14 @@
    "exampleKo": "하나",
    "ipaS": "k",
    "ipaN": "t",
-   "place": "alveolar",
+   "place": "velar",
    "koSim": "ㄷ/ㄱ 받침",
    "koDiff": "북부는 ㄷ 받침, 남부는 많은 경우 ㄱ 받침처럼 들립니다(một → 목).",
    "dialect": "남부 -t·-c 합류",
    "say": "một.",
    "step": 4,
-   "why": ""
+   "why": "",
+   "placeN": "alveolar"
   },
   {
    "key": "f_c",
@@ -833,7 +879,8 @@
    "dialect": "",
    "say": "học.",
    "step": 4,
-   "why": ""
+   "why": "",
+   "placeN": "velar"
   },
   {
    "key": "f_ch",
@@ -844,13 +891,14 @@
    "exampleKo": "방법",
    "ipaS": "t",
    "ipaN": "c",
-   "place": "palatal",
+   "place": "alveolar",
    "koSim": "ㄱ/ㄷ 받침",
    "koDiff": "북부는 「싸익」, 남부는 「싿」에 가깝게 들립니다.",
    "dialect": "남부 -t / 북부 -c",
    "say": "cách.",
    "step": 4,
-   "why": ""
+   "why": "",
+   "placeN": "palatal"
   },
   {
    "key": "f_p",
@@ -867,7 +915,8 @@
    "dialect": "",
    "say": "đẹp.",
    "step": 4,
-   "why": ""
+   "why": "",
+   "placeN": "bilabial"
   },
   {
    "key": "t_ngang",
@@ -884,7 +933,8 @@
    "dialect": "",
    "say": "ba.",
    "step": 5,
-   "why": ""
+   "why": "",
+   "placeN": "tone"
   },
   {
    "key": "t_huyen",
@@ -901,7 +951,8 @@
    "dialect": "",
    "say": "bà.",
    "step": 5,
-   "why": ""
+   "why": "",
+   "placeN": "tone"
   },
   {
    "key": "t_sac",
@@ -918,7 +969,8 @@
    "dialect": "",
    "say": "có.",
    "step": 5,
-   "why": ""
+   "why": "",
+   "placeN": "tone"
   },
   {
    "key": "t_hoi",
@@ -935,7 +987,8 @@
    "dialect": "남부 hỏi = ngã",
    "say": "hỏi.",
    "step": 5,
-   "why": ""
+   "why": "",
+   "placeN": "tone"
   },
   {
    "key": "t_nga",
@@ -952,7 +1005,8 @@
    "dialect": "남부 hỏi = ngã",
    "say": "sẽ.",
    "step": 5,
-   "why": ""
+   "why": "",
+   "placeN": "tone"
   },
   {
    "key": "t_nang",
@@ -969,7 +1023,8 @@
    "dialect": "남부는 끊지 않음",
    "say": "mẹ.",
    "step": 5,
-   "why": ""
+   "why": "",
+   "placeN": "tone"
   }
  ]
 }

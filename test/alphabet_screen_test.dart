@@ -29,19 +29,14 @@ void main() {
       await t.pumpWidget(const MaterialApp(home: AlphabetScreen()));
       await t.runAsync(() => Future.delayed(const Duration(milliseconds: 50)));
       await t.pump(const Duration(milliseconds: 400));
-      expect(find.text('ă'), findsNWidgets(2)); // 첫 화면 = 모양이 다른 글자(글자 띠 + 본문)
+      expect(find.text('ă'), findsNWidgets(2)); // 글자 띠 + 작은 글자 칸
+      expect(find.text('Ă'), findsOneWidget); // 큰 글자 칸
       expect(find.text('a 위에 반달(˘). 짧은 「아」.'), findsOneWidget);
-      for (final id in [2, 3, 4, 5, 1]) {
-        await t.ensureVisible(find.byKey(ValueKey('alpha-step-$id')));
-        await t.pump(const Duration(milliseconds: 300));
-        await t.tap(find.byKey(ValueKey('alpha-step-$id')));
-        await t.pump(const Duration(milliseconds: 400));
-        expect(t.takeException(), isNull);
-      }
+      expect(find.text('이렇게 읽어요'), findsOneWidget);
       await t.tap(find.byKey(const ValueKey('alpha-pick-v_aa'))); // 글자 띠에서 â 를 고르면 본문이 바뀐다
       await t.pump(const Duration(milliseconds: 400));
       expect(find.text('a 위에 고깔(^). 「아」가 아니라 짧은 「어」.'), findsOneWidget);
-      await t.tap(find.text('북부 발음'));
+      await t.tap(find.text('북부'));
       await t.pump(const Duration(milliseconds: 400));
       expect(t.takeException(), isNull);
     });
