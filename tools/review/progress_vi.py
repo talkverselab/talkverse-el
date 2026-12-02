@@ -106,6 +106,31 @@ body = head[head.index('<main>') + 6:head.rindex('</main>')]
 body = body[body.index('</header>') + 9:]                                   # 머리글 빼고
 i = body.find('<section><h2>회화 배치'); j = body.find('<section>', i + 10)
 if i >= 0: body = body[:i] + body[j:]                                        # 옛 회화 배치 구역은 이 페이지의 것으로 대신한다
+XM = 3000                                                                     # 그래프는 3,000 낱말까지만(사용자 12-02)
+FQ = [int(r['freq']) for r in csv.DictReader(open('data/review/cliff_words_all.csv', encoding='utf-8-sig'))]
+
+
+def chart(x0, cuts, cols, lab):
+    base = sum(FQ[x0:]); cum = []; t_ = 0
+    for x in FQ[x0:XM]: t_ += x; cum.append(t_ / base * 100)
+    Wd, H, l, r, t, b = 720, 300, 44, 14, 16, 34; pw = Wd - l - r; ph = H - t - b
+    X = lambda rk: l + (rk - x0) / (XM - x0) * pw; Y = lambda p: t + ph - p / 100 * ph
+    o = f'<svg viewBox="0 0 {Wd} {H}" role="img" aria-label="{lab}">'
+    for p in (0, 20, 40, 60, 80, 100): o += f'<line x1="{l}" x2="{Wd - r}" y1="{Y(p):.1f}" y2="{Y(p):.1f}" class="g"/><text x="{l - 6}" y="{Y(p) + 4:.1f}" class="ax" text-anchor="end">{p}%</text>'
+    prev = x0
+    for i, c in enumerate(cuts + [XM]):
+        pts = [(X(prev), Y(0))] + [(X(k), Y(cum[k - x0 - 1] if k > x0 else 0)) for k in range(prev, c + 1, 2)] + [(X(c), Y(cum[c - x0 - 1])), (X(c), Y(0))]
+        o += f'<polygon points="{" ".join(f"{a:.1f},{q:.1f}" for a, q in pts)}" fill="var(--{cols[i]})" opacity=".8"/>'
+        if i < len(cuts): o += f'<line x1="{X(c):.1f}" x2="{X(c):.1f}" y1="{Y(cum[c - x0 - 1]) - 22:.1f}" y2="{Y(0):.1f}" class="cut"/><text x="{X(c):.1f}" y="{Y(cum[c - x0 - 1]) - 26:.1f}" class="ax" text-anchor="middle">{c:,}위 · {cum[c - x0 - 1]:.0f}%</text>'
+        prev = c
+    o += f'<polyline points="{" ".join(f"{X(k):.1f},{Y(cum[k - x0 - 1]):.1f}" for k in range(x0 + 1, XM + 1, 3))}" fill="none" stroke="var(--fg)" stroke-width="1.6"/>'
+    for xt in (x0 + 1, 1000, 2000, XM):
+        if xt > x0: o += f'<text x="{X(xt):.1f}" y="{H - 12}" class="ax" text-anchor="middle">{xt:,}위</text>'
+    return o + '</svg>'
+
+
+svgs = iter([chart(0, [93, 120], ['c0', 'c1', 'c4'], 'L0 포함'), chart(120, [525], ['c2', 'c4'], 'L0 제외'), chart(525, [879, 1688, 2888], ['c3', 'c5', 'c6', 'c4'], 'L0·L1 제외')])
+body = re.sub(r'<svg.*?</svg>', lambda m: next(svgs), body, count=3, flags=re.S)
 cliff = '<h1 style="margin-top:14px">절벽구간</h1>' + body
 css = '''<style>.mt{display:inline-block;width:70px;height:8px;border-radius:4px;background:var(--line);overflow:hidden;vertical-align:middle;margin-right:6px}.mt span{display:block;height:100%}.mv{font-size:12px;color:var(--mut)}td.m{white-space:nowrap;text-align:left}
 .sb{display:flex;height:12px;border-radius:3px;overflow:hidden;min-width:160px}.sb span{display:block;height:100%}td.bw{width:38%;min-width:170px}table.ep th{font-weight:500;white-space:normal;min-width:150px}.sub{display:block;font-size:11px;color:var(--mut);font-weight:400}table.ep td{font-size:12px;color:var(--mut)}td.tx{text-align:left;white-space:normal;min-width:120px}td .sub{display:block;font-size:11px;color:var(--mut)}</style>'''
