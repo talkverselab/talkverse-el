@@ -1,14 +1,100 @@
 {
  "_meta": "사용자 리뷰 진행(진행률 페이지가 읽는다). done = 리뷰 끝·반영, wait = 리뷰 페이지에 올라가 있음, ready = 검수까지 끝나 다음에 올릴 묶음.",
- "link": "https://claude.ai/artifact/2egdmS3c87HzjcDPXV6v1c",
+ "link": "https://claude.ai/artifact/Bgej34fJgYxi5d5EokKCkC",
  "rows": [
-  {"name": "L0 자주 쓰는 문장 235개", "level": "L0", "n": 235, "state": "skip", "note": "리뷰 없이 Gemini 검수 뒤 바로 반영(사용자 방침)"},
-  {"name": "옛 회화 중 L1 12편", "level": "L1", "n": 12, "state": "done", "note": "12-01 · 4편 고치고 1편 뺌"},
-  {"name": "새 채팅 30편(언어교류앱·SNS·친구 문자)", "level": "L1~L4", "n": 30, "state": "done", "note": "12-01 · 13편 고침"},
-  {"name": "새로 L1 이 된 옛 회화 8편", "level": "L1", "n": 8, "state": "done", "note": "12-02 · 3편 고침"},
-  {"name": "L2 연애 10편", "level": "L2", "n": 10, "state": "wait", "note": "리뷰 페이지에 있음"},
-  {"name": "L1 채팅 8편(낱말 채우기)", "level": "L1", "n": 8, "state": "wait", "note": "리뷰 페이지에 있음"},
-  {"name": "L1 채팅 15편(다시 쓴 것)", "level": "L1", "n": 15, "state": "ready", "note": "Gemini 검수 끝 · 위 18편 리뷰 뒤에 올림"},
-  {"name": "그 밖의 옛 회화 105편", "level": "L2~L4", "n": 105, "state": "none", "note": "사용자 리뷰 전(Gemini 검수·음성은 끝)"}
+  {
+   "name": "L0 자주 쓰는 문장 235개",
+   "level": "L0",
+   "n": 235,
+   "state": "skip",
+   "note": "리뷰 없이 Gemini 검수 뒤 바로 반영(사용자 방침)"
+  },
+  {
+   "name": "옛 회화 중 L1 12편",
+   "level": "L1",
+   "n": 12,
+   "state": "done",
+   "note": "12-01 · 4편 고치고 1편 뺌"
+  },
+  {
+   "name": "새 채팅 30편(언어교류앱·SNS·친구 문자)",
+   "level": "L1~L4",
+   "n": 30,
+   "state": "done",
+   "note": "12-01 · 13편 고침"
+  },
+  {
+   "name": "새로 L1 이 된 옛 회화 8편",
+   "level": "L1",
+   "n": 8,
+   "state": "done",
+   "note": "12-02 · 3편 고침"
+  },
+  {
+   "name": "L2 연애 10편",
+   "level": "L2",
+   "n": 10,
+   "state": "wait",
+   "note": "리뷰 페이지에 있음"
+  },
+  {
+   "name": "L1 채팅 8편(낱말 채우기)",
+   "level": "L1",
+   "n": 8,
+   "state": "wait",
+   "note": "리뷰 페이지에 있음"
+  },
+  {
+   "name": "L1 채팅 15편(다시 쓴 것)",
+   "level": "L1",
+   "n": 15,
+   "state": "wait",
+   "note": "리뷰 페이지에 있음"
+  },
+  {
+   "name": "그 밖의 옛 회화 105편",
+   "level": "L2~L4",
+   "n": 105,
+   "state": "none",
+   "note": "사용자 리뷰 전(Gemini 검수·음성은 끝)"
+  }
+ ],
+ "new": [
+  {
+   "level": "L0",
+   "form": "자주 쓰는 문장",
+   "written": 235,
+   "goal": null,
+   "reviewed": null,
+   "inapp": 235,
+   "note": "리뷰 없이 Gemini 검수 뒤 바로 반영"
+  },
+  {
+   "level": "L1",
+   "form": "짧은 채팅",
+   "written": 53,
+   "goal": 40,
+   "reviewed": 30,
+   "inapp": 30,
+   "note": "23편 리뷰 기다림"
+  },
+  {
+   "level": "L2",
+   "form": "연애 위주 긴 대화",
+   "written": 10,
+   "goal": 30,
+   "reviewed": 0,
+   "inapp": 0,
+   "note": "10편 리뷰 기다림"
+  },
+  {
+   "level": "L3",
+   "form": "장면 회화",
+   "written": 0,
+   "goal": 40,
+   "reviewed": 0,
+   "inapp": 0,
+   "note": "아직 쓰지 않음"
+  }
  ]
 }

@@ -106,11 +106,14 @@ ST = {'done': ('리뷰 끝', 'c3'), 'wait': ('리뷰 기다림', 'c1'), 'ready':
 dl = [r for r in RV['rows'] if r['state'] != 'skip']
 rdone = sum(r['n'] for r in dl if r['state'] == 'done'); rall = sum(r['n'] for r in dl)
 rrows = ''.join(f'<tr><th>{e(r["name"])}</th><td>{r["level"]}</td><td>{r["n"]}</td><td class="tx"><span class="dot {ST[r["state"]][1]}"></span>{ST[r["state"]][0]}</td><td class="tx">{e(r["note"])}</td></tr>' for r in RV['rows'])
+nv = lambda v: '—' if v is None else str(v)
+nrows = ''.join(f'<tr><th>{r["level"]}</th><td class="tx">{e(r["form"])}</td><td>{r["written"]}{"" if r["goal"] is None else " / " + str(r["goal"])}</td><td>{nv(r["reviewed"])}</td><td>{nv(r["inapp"])}</td><td class="tx">{e(r["note"])}</td></tr>' for r in RV['new'])
+newtab = f'<h2 style="margin-top:20px">새 회화 리뷰 진행</h2><div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">형식</th><th>쓴 편 수 / 목표</th><th>리뷰 마친 편</th><th>앱에 넣은 편</th><th style="text-align:left">메모</th></tr></thead><tbody>{nrows}</tbody></table></div><p class="mut" style="margin-top:8px">L1은 쓴 의도(채팅)로 센 수입니다. 앱 안에서는 낱말 범위에 따라 일부가 L2~L4에 놓여 있습니다.</p>'
 review = f'''<section><h2>리뷰 진행</h2>
 <p class="mut">회화 {rall}편 가운데 {rdone}편의 리뷰가 끝났습니다. 지금 볼 것은 「리뷰 기다림」 {sum(r["n"] for r in dl if r["state"] == "wait")}편입니다. 리뷰 페이지: <a href="{RV["link"]}">{RV["link"]}</a></p>
 <div class="bars" style="margin-top:10px"><span class="lab">회화 리뷰</span><div class="bar">{"".join(f'<span class="{ST[k][1]}" style="flex:{sum(r["n"] for r in dl if r["state"] == k)}" title="{ST[k][0]}"></span>' for k in ("done", "wait", "ready", "none"))}</div></div>
 <div class="leg">{"".join(f'<span><span class="dot {ST[k][1]}"></span>{ST[k][0]} {sum(r["n"] for r in dl if r["state"] == k)}편</span>' for k in ("done", "wait", "ready", "none"))}</div>
-<div class="tw" style="margin-top:12px"><table><thead><tr><th>묶음</th><th>레벨</th><th>편 수</th><th style="text-align:left">상태</th><th style="text-align:left">메모</th></tr></thead><tbody>{rrows}</tbody></table></div></section>'''
+<div class="tw" style="margin-top:12px"><table><thead><tr><th>묶음</th><th>레벨</th><th>편 수</th><th style="text-align:left">상태</th><th style="text-align:left">메모</th></tr></thead><tbody>{rrows}</tbody></table></div>{newtab}</section>'''
 head = open(sys.argv[1], encoding='utf-8').read(); style = head[head.index('<meta'):head.index('<main>')]
 body = head[head.index('<main>') + 6:head.rindex('</main>')]
 body = body[body.index('</header>') + 9:]                                   # 머리글 빼고
