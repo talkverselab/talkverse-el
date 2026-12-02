@@ -1,0 +1,944 @@
+[
+ {
+  "src": "r1_grok.md",
+  "title": "랜덤챗에서 오늘 뭐 해?",
+  "twist": "서로 시간 많다고 해서 같이 베트남어 연습하자고 함",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Chào! Hôm nay bạn làm gì vậy?",
+    "vi_n": "Chào! Hôm nay bạn làm gì thế?",
+    "ko": "안녕! 오늘 뭐 해?"
+   },
+   {
+    "sp": "B",
+    "vi": "Ờ, không có việc gì hết. Còn anh?",
+    "vi_n": "Ờ, không có việc gì hết. Còn anh?",
+    "ko": "응, 할 일 없어. 형은?"
+   },
+   {
+    "sp": "A",
+    "vi": "Tôi cũng vậy. Có thể cùng nói chuyện không?",
+    "vi_n": "Tôi cũng thế. Có thể cùng nói chuyện không ạ?",
+    "ko": "나도 그래. 같이 얘기할 수 있어?"
+   },
+   {
+    "sp": "B",
+    "vi": "Được chứ! Anh học tiếng Việt bao lâu rồi?",
+    "vi_n": "Được chứ! Anh học tiếng Việt bao lâu rồi?",
+    "ko": "물론이지! 형은 베트남어 공부한 지 얼마나 됐어?"
+   },
+   {
+    "sp": "A",
+    "vi": "Khoảng một tháng thôi. Nhưng mà vui lắm!",
+    "vi_n": "Khoảng một tháng thôi. Nhưng mà vui lắm!",
+    "ko": "한 달쯤이야. 그런데 정말 재밌어!"
+   },
+   {
+    "sp": "B",
+    "vi": "Vậy thì tốt. Thời gian này anh rảnh hông?",
+    "vi_n": "Vậy thì tốt. Thời gian này anh rảnh không?",
+    "ko": "그럼 좋아. 요즘 형 시간 있어?"
+   },
+   {
+    "sp": "A",
+    "vi": "Rảnh luôn. Anh muốn thử nói thêm không?",
+    "vi_n": "Rảnh luôn. Anh muốn thử nói thêm không?",
+    "ko": "완전 있어. 더 말해볼래?"
+   },
+   {
+    "sp": "B",
+    "vi": "Có! Hãy nói chuyện cùng nhau mỗi ngày nha.",
+    "vi_n": "Có! Hãy nói chuyện cùng nhau mỗi ngày nhé.",
+    "ko": "응! 매일 같이 얘기하자."
+   }
+  ],
+  "words": 59,
+  "cov": 90,
+  "out": [
+   "bao lâu",
+   "khoảng",
+   "rảnh",
+   "việt",
+   "vậy thì"
+  ]
+ },
+ {
+  "src": "r1_grok.md",
+  "title": "음식 이야기 중 반전",
+  "twist": "매운 거 다 먹을 수 있다고 했다가 바로 포기",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Bạn thích ăn đồ Việt không?",
+    "vi_n": "Bạn thích ăn đồ Việt không?",
+    "ko": "베트남 음식 좋아해?"
+   },
+   {
+    "sp": "B",
+    "vi": "Thích chứ. Anh ăn được cay không?",
+    "vi_n": "Thích chứ. Anh ăn được cay không?",
+    "ko": "좋아. 형은 매운 거 먹을 수 있어?"
+   },
+   {
+    "sp": "A",
+    "vi": "Tất cả đều được! Tôi mạnh lắm.",
+    "vi_n": "Tất cả đều được! Tôi mạnh lắm.",
+    "ko": "다 돼! 나 강하다."
+   },
+   {
+    "sp": "B",
+    "vi": "Thật hả? Vậy thử món này đi.",
+    "vi_n": "Thật hả? Vậy thử món này đi.",
+    "ko": "진짜? 그럼 이거 먹어봐."
+   },
+   {
+    "sp": "A",
+    "vi": "Ủa... cay quá! Tôi bỏ cuộc rồi.",
+    "vi_n": "Ủa... cay quá! Tôi bỏ cuộc rồi.",
+    "ko": "어... 너무 매워! 나 포기했어."
+   },
+   {
+    "sp": "B",
+    "vi": "Haha, tại sao nói tất cả được?",
+    "vi_n": "Haha, tại sao nói tất cả được?",
+    "ko": "하하, 왜 다 된다고 했어?"
+   },
+   {
+    "sp": "A",
+    "vi": "Tôi tưởng được thôi. Đồ này cay quá mức.",
+    "vi_n": "Tôi tưởng được thôi. Đồ này cay quá mức.",
+    "ko": "될 줄 알았어. 이거 너무 매워."
+   },
+   {
+    "sp": "B",
+    "vi": "Lần sau đừng nói quá lời nha.",
+    "vi_n": "Lần sau đừng nói quá lời nhé.",
+    "ko": "다음엔 너무 자랑하지 마."
+   }
+  ],
+  "words": 52,
+  "cov": 85,
+  "out": [
+   "bỏ cuộc",
+   "cay",
+   "haha",
+   "mức",
+   "việt",
+   "ăn đồ"
+  ]
+ },
+ {
+  "src": "r1_grok.md",
+  "title": "언어 공부 제안",
+  "twist": "서로 언어 가르쳐주자고 해서 심쿵",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Anh đang học tiếng Việt. Có khó không?",
+    "vi_n": "Anh đang học tiếng Việt. Có khó không?",
+    "ko": "나 베트남어 배우는 중이야. 어려워?"
+   },
+   {
+    "sp": "B",
+    "vi": "Có một chút. Nhưng mà anh giỏi lắm rồi.",
+    "vi_n": "Có một chút. Nhưng mà anh giỏi lắm rồi.",
+    "ko": "조금. 그런데 형은 이미 잘해."
+   },
+   {
+    "sp": "A",
+    "vi": "Cảm ơn! Anh muốn dạy tôi cách nói không?",
+    "vi_n": "Cảm ơn! Anh muốn dạy tôi cách nói không?",
+    "ko": "고마워! 말하는 법 가르쳐 줄래?"
+   },
+   {
+    "sp": "B",
+    "vi": "Được chứ. Anh cũng dạy tôi tiếng Hàn được không?",
+    "vi_n": "Được chứ. Anh cũng dạy tôi tiếng Hàn được không?",
+    "ko": "물론이지. 형도 나 한국어 가르쳐 줄 수 있어?"
+   },
+   {
+    "sp": "A",
+    "vi": "Có! Việc này vui lắm.",
+    "vi_n": "Có! Việc này vui lắm.",
+    "ko": "응! 이거 정말 재밌어."
+   },
+   {
+    "sp": "B",
+    "vi": "Vậy thì tốt. Hãy bắt đầu ngay hôm nay đi.",
+    "vi_n": "Vậy thì tốt. Hãy bắt đầu ngay hôm nay đi.",
+    "ko": "그럼 좋아. 오늘 바로 시작하자."
+   },
+   {
+    "sp": "A",
+    "vi": "Được. Tôi thích ý này.",
+    "vi_n": "Được. Tôi thích ý này.",
+    "ko": "좋아. 나 이 아이디어 맘에 들어."
+   },
+   {
+    "sp": "B",
+    "vi": "Anh dễ thương quá. Cùng học nha.",
+    "vi_n": "Anh dễ thương quá. Cùng học nhé.",
+    "ko": "형 너무 귀여워. 같이 배우자."
+   }
+  ],
+  "words": 55,
+  "cov": 89,
+  "out": [
+   "dạy",
+   "hàn",
+   "thích ý",
+   "việt",
+   "vậy thì"
+  ]
+ },
+ {
+  "src": "r1_grok.md",
+  "title": "꽃 사진 올리기",
+  "twist": "꽃 사진 보냈더니 상대가 감동해서 바로 답장",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Hôm nay tôi chụp được hoa đẹp. Xem không?",
+    "vi_n": "Hôm nay tôi chụp được hoa đẹp. Xem không?",
+    "ko": "오늘 예쁜 꽃 찍었어. 볼래?"
+   },
+   {
+    "sp": "B",
+    "vi": "Ờ, đẹp thật! Anh chụp ở đâu vậy?",
+    "vi_n": "Ờ, đẹp thật! Anh chụp ở đâu thế?",
+    "ko": "응, 진짜 예뻐! 어디서 찍었어?"
+   },
+   {
+    "sp": "A",
+    "vi": "Gần nhà thôi. Bạn thích hoa không?",
+    "vi_n": "Gần nhà thôi. Bạn thích hoa không?",
+    "ko": "집 근처야. 꽃 좋아해?"
+   },
+   {
+    "sp": "B",
+    "vi": "Thích lắm. Hoa này màu gì vậy?",
+    "vi_n": "Thích lắm. Hoa này màu gì thế?",
+    "ko": "정말 좋아. 이 꽃 무슨 색이야?"
+   },
+   {
+    "sp": "A",
+    "vi": "Màu hồng. Tôi quay lại xem thêm không?",
+    "vi_n": "Màu hồng. Tôi quay lại xem thêm không?",
+    "ko": "분홍색이야. 다시 돌아서 더 볼까?"
+   },
+   {
+    "sp": "B",
+    "vi": "Có! Anh gửi thêm đi.",
+    "vi_n": "Có! Anh gửi thêm đi.",
+    "ko": "응! 더 보내줘."
+   },
+   {
+    "sp": "A",
+    "vi": "Được. Tất cả đều đẹp hết.",
+    "vi_n": "Được. Tất cả đều đẹp hết.",
+    "ko": "좋아. 다 예뻐."
+   },
+   {
+    "sp": "B",
+    "vi": "Cảm ơn anh. Hình đẹp quá, tôi thích ngay.",
+    "vi_n": "Cảm ơn anh. Hình đẹp quá, tôi thích ngay.",
+    "ko": "고마워. 사진 너무 예뻐, 바로 맘에 들었어."
+   }
+  ],
+  "words": 55,
+  "cov": 96,
+  "out": [
+   "gửi",
+   "hình đẹp"
+  ]
+ },
+ {
+  "src": "r1_grok.md",
+  "title": "도전 이야기",
+  "twist": "작은 도전을 하자고 했다가 둘 다 포기해서 웃김",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Anh có thử thách gì không?",
+    "vi_n": "Anh có thử thách gì không?",
+    "ko": "너 도전 같은 거 있어?"
+   },
+   {
+    "sp": "B",
+    "vi": "Có một cái nhỏ thôi. Anh muốn thử không?",
+    "vi_n": "Có một cái nhỏ thôi. Anh muốn thử không?",
+    "ko": "작은 거 하나 있어. 해볼래?"
+   },
+   {
+    "sp": "A",
+    "vi": "Được. Là gì vậy?",
+    "vi_n": "Được. Là gì vậy?",
+    "ko": "좋아. 뭐야?"
+   },
+   {
+    "sp": "B",
+    "vi": "Hãy nói một câu tiếng Việt khó. Anh làm được không?",
+    "vi_n": "Hãy nói một câu tiếng Việt khó. Anh làm được không?",
+    "ko": "어려운 베트남어 문장 하나 말해봐. 할 수 있어?"
+   },
+   {
+    "sp": "A",
+    "vi": "Tôi thử... nhưng mà khó quá.",
+    "vi_n": "Tôi thử... nhưng mà khó quá.",
+    "ko": "해볼게... 그런데 너무 어려워."
+   },
+   {
+    "sp": "B",
+    "vi": "Haha, tôi cũng bỏ rồi. Không làm được.",
+    "vi_n": "Haha, tôi cũng bỏ rồi. Không làm được.",
+    "ko": "하하, 나도 포기했어. 못 하겠어."
+   },
+   {
+    "sp": "A",
+    "vi": "Vậy thôi. Lần sau dễ hơn nha.",
+    "vi_n": "Vậy thôi. Lần sau dễ hơn nhé.",
+    "ko": "그럼 됐어. 다음엔 더 쉬운 걸로."
+   },
+   {
+    "sp": "B",
+    "vi": "Đồng ý. Anh vui tính quá.",
+    "vi_n": "Đồng ý. Anh vui tính quá.",
+    "ko": "동의해. 형 너무 재미있어."
+   }
+  ],
+  "words": 53,
+  "cov": 92,
+  "out": [
+   "haha",
+   "việt",
+   "vui tính",
+   "đồng ý"
+  ]
+ },
+ {
+  "src": "r2_grok.md",
+  "title": "발음 연습하다 심쿵",
+  "twist": "베트남 친구가 한국 남자 목소리에 살짝 반함",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Hôm nay học lời nào vậy?",
+    "vi_n": "Hôm nay học lời nào thế?",
+    "ko": "오늘 어떤 말 배워?"
+   },
+   {
+    "sp": "B",
+    "vi": "Cố nói \"đủ rồi\" đi nha!",
+    "vi_n": "Cố nói \"đủ rồi\" đi nhé!",
+    "ko": "\"됐어\"라고 말해 봐!"
+   },
+   {
+    "sp": "A",
+    "vi": "Đủ rồi... hơi sai hông?",
+    "vi_n": "Đủ rồi... hơi sai nhỉ?",
+    "ko": "됐어... 좀 틀렸나?"
+   },
+   {
+    "sp": "B",
+    "vi": "Không, tuyệt lắm đó!",
+    "vi_n": "Không, tuyệt lắm đấy!",
+    "ko": "아니, 완전 잘했어!"
+   },
+   {
+    "sp": "A",
+    "vi": "Thiệt hông? Anh cố lắm.",
+    "vi_n": "Thật nhỉ? Anh cố lắm.",
+    "ko": "진짜? 형 엄청 노력했어."
+   },
+   {
+    "sp": "B",
+    "vi": "Giọng anh hay ghê, nghe muốn nói chuyện tiếp.",
+    "vi_n": "Giọng anh hay thế, nghe muốn nói chuyện tiếp.",
+    "ko": "형 목소리 너무 좋아, 계속 얘기하고 싶어."
+   },
+   {
+    "sp": "A",
+    "vi": "Ủa... anh cũng vậy đó.",
+    "vi_n": "Ủa... anh cũng thế đấy.",
+    "ko": "어... 형도 그래."
+   },
+   {
+    "sp": "B",
+    "vi": "Vậy mai học thêm lời mới nha!",
+    "vi_n": "Vậy mai học thêm lời mới nhé!",
+    "ko": "그럼 내일 새 말 더 배우자!"
+   }
+  ],
+  "words": 43,
+  "cov": 93,
+  "out": [
+   "giọng",
+   "mai học",
+   "thiệt hông"
+  ]
+ },
+ {
+  "src": "r2_grok.md",
+  "title": "주말 약속 잡다 반전",
+  "twist": "만나기로 한 곳이 경찰서 근처라 깜짝",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Cuối tuần hay là gặp nhau?",
+    "vi_n": "Cuối tuần hay là gặp nhau?",
+    "ko": "주말에 만날까?"
+   },
+   {
+    "sp": "B",
+    "vi": "Được, nơi nào khỏi đông quá.",
+    "vi_n": "Được, nơi nào khỏi đông quá.",
+    "ko": "좋아, 너무 붐비지 않는 곳으로."
+   },
+   {
+    "sp": "A",
+    "vi": "Công viên dưới đó được hông?",
+    "vi_n": "Công viên dưới đó được nhỉ?",
+    "ko": "아래 공원 괜찮아?"
+   },
+   {
+    "sp": "B",
+    "vi": "Được, nhưng gần cảnh sát lắm.",
+    "vi_n": "Được, nhưng gần cảnh sát lắm.",
+    "ko": "괜찮아, 근데 경찰서 바로 옆이야."
+   },
+   {
+    "sp": "A",
+    "vi": "Ủa thiệt? Anh hơi sợ.",
+    "vi_n": "Ủa thật? Anh hơi sợ.",
+    "ko": "어 진짜? 형 좀 무서워."
+   },
+   {
+    "sp": "B",
+    "vi": "Thành ra anh sợ cảnh sát hả?",
+    "vi_n": "Thành ra anh sợ cảnh sát ạ?",
+    "ko": "그래서 경찰이 무서워?"
+   },
+   {
+    "sp": "A",
+    "vi": "Không phải, chỉ khỏi gặp thôi.",
+    "vi_n": "Không phải, chỉ khỏi gặp thôi.",
+    "ko": "아니야, 그냥 안 만나고 싶어."
+   },
+   {
+    "sp": "B",
+    "vi": "Vậy đổi nơi khác nha, yên tâm!",
+    "vi_n": "Vậy đổi nơi khác nhé, yên tâm!",
+    "ko": "그럼 다른 곳으로 바꾸자, 안심!"
+   }
+  ],
+  "words": 44,
+  "cov": 89,
+  "out": [
+   "công viên",
+   "tuần",
+   "yên tâm",
+   "đông",
+   "đổi"
+  ]
+ },
+ {
+  "src": "r2_grok.md",
+  "title": "반려동물 얘기하다 웃음",
+  "twist": "베트남 친구 집에 토끼가 있고 매일 눕는다",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Nhà anh có nuôi gì hông?",
+    "vi_n": "Nhà anh có nuôi gì không?",
+    "ko": "집에 뭐 키워?"
+   },
+   {
+    "sp": "B",
+    "vi": "Có thỏ, mỗi ngày nằm đó.",
+    "vi_n": "Có thỏ, mỗi ngày nằm đấy.",
+    "ko": "토끼 있어, 매일 거기 누워 있어."
+   },
+   {
+    "sp": "A",
+    "vi": "Kiểu gì vậy? Nổi tiếng hông?",
+    "vi_n": "Kiểu gì thế? Nổi tiếng không?",
+    "ko": "어떤 스타일이야? 유명해?"
+   },
+   {
+    "sp": "B",
+    "vi": "Thỏ lười, nằm dưới ghế suốt.",
+    "vi_n": "Thỏ lười, nằm dưới ghế suốt.",
+    "ko": "게으른 토끼야, 의자 밑에 계속 누워."
+   },
+   {
+    "sp": "A",
+    "vi": "Ghê vậy! Anh muốn xem.",
+    "vi_n": "Ghê thế! Anh muốn xem.",
+    "ko": "대박! 형도 보고 싶어."
+   },
+   {
+    "sp": "B",
+    "vi": "Mai gửi hình nha, nó tự nhiên lắm.",
+    "vi_n": "Mai gửi hình nhé, nó tự nhiên lắm.",
+    "ko": "내일 사진 보낼게, 완전 자연스러워."
+   },
+   {
+    "sp": "A",
+    "vi": "Được, anh thích thỏ lười.",
+    "vi_n": "Được, anh thích thỏ lười.",
+    "ko": "좋아, 형 게으른 토끼 좋아해."
+   },
+   {
+    "sp": "B",
+    "vi": "Vậy tụi mình cùng nói chuyện về nó!",
+    "vi_n": "Vậy tụi mình cùng nói chuyện về nó!",
+    "ko": "그럼 우리 같이 그 얘기로 대화하자!"
+   }
+  ],
+  "words": 46,
+  "cov": 87,
+  "out": [
+   "ghế",
+   "gửi",
+   "hình nha",
+   "lười",
+   "nổi tiếng"
+  ]
+ },
+ {
+  "src": "r3_grok.md",
+  "title": "프로필 사진 색깔",
+  "twist": "노란 색이 예쁜 줄 알았는데 가족 사진이었다",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Ảnh này màu vàng đẹp quá nha!",
+    "vi_n": "Ảnh này màu vàng đẹp quá nhé!",
+    "ko": "이 사진 노란 색 진짜 예쁘네요!"
+   },
+   {
+    "sp": "B",
+    "vi": "Cám ơn anh, anh tưởng gì vậy?",
+    "vi_n": "Cảm ơn anh, anh tưởng gì thế?",
+    "ko": "고마워요, 뭐라고 생각했어요?"
+   },
+   {
+    "sp": "A",
+    "vi": "Tui tưởng là quả gì đó thôi.",
+    "vi_n": "Tôi tưởng là quả gì đó thôi.",
+    "ko": "그냥 과일인 줄 알았어요."
+   },
+   {
+    "sp": "B",
+    "vi": "Hông phải, đó là ảnh gia đình nè.",
+    "vi_n": "Không phải, đó là ảnh gia đình đấy.",
+    "ko": "아니에요, 가족 사진이에요."
+   },
+   {
+    "sp": "A",
+    "vi": "Gia đình đẹp vậy luôn hả?",
+    "vi_n": "Gia đình đẹp thế luôn à?",
+    "ko": "가족이 이렇게 예뻐요?"
+   },
+   {
+    "sp": "B",
+    "vi": "Ừ, tụi tui chụp lần đầu tiên đó.",
+    "vi_n": "Ừ, chúng tôi chụp lần đầu tiên đấy.",
+    "ko": "응, 우리가 처음 찍은 거예요."
+   },
+   {
+    "sp": "A",
+    "vi": "Vàng quá, nhìn ổn thiệt.",
+    "vi_n": "Vàng quá, nhìn ổn thật.",
+    "ko": "노란 게 너무 많아서 보기 좋네요."
+   },
+   {
+    "sp": "B",
+    "vi": "Hì, anh khen hay thiệt á.",
+    "vi_n": "Hì, anh khen hay thật đấy.",
+    "ko": "히, 칭찬 잘하시네요."
+   }
+  ],
+  "words": 49,
+  "cov": 92,
+  "out": [
+   "cám ơn",
+   "hì",
+   "khen",
+   "thiệt á"
+  ]
+ },
+ {
+  "src": "r3_grok.md",
+  "title": "춤 영상 댓글",
+  "twist": "같이 춤 추자고 했는데 사실 첫 춤이었다",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Anh thấy em nhảy hay quá!",
+    "vi_n": "Anh thấy em nhảy hay quá!",
+    "ko": "춤 정말 잘 추시네요!"
+   },
+   {
+    "sp": "B",
+    "vi": "Dám nhảy với em hông?",
+    "vi_n": "Dám nhảy với em không?",
+    "ko": "저랑 같이 춤출 용기 있어요?"
+   },
+   {
+    "sp": "A",
+    "vi": "Dám chứ, cho nên anh nhắn đó.",
+    "vi_n": "Dám chứ, cho nên anh nhắn đấy.",
+    "ko": "물론이죠, 그래서 연락한 거예요."
+   },
+   {
+    "sp": "B",
+    "vi": "Ổn hông? Tui mới nhảy lần đầu.",
+    "vi_n": "Ổn không? Tôi mới nhảy lần đầu.",
+    "ko": "괜찮아요? 저 처음 추는 거예요."
+   },
+   {
+    "sp": "A",
+    "vi": "Lần đầu mà hay vậy luôn?",
+    "vi_n": "Lần đầu mà hay thế luôn?",
+    "ko": "처음인데 이렇게 잘해요?"
+   },
+   {
+    "sp": "B",
+    "vi": "Hì, chỉ vài phút thôi nè.",
+    "vi_n": "Hì, chỉ vài phút thôi nhé.",
+    "ko": "히, 몇 분밖에 안 됐어요."
+   },
+   {
+    "sp": "A",
+    "vi": "Vậy là ổn rồi, anh thích.",
+    "vi_n": "Thế là ổn rồi, anh thích.",
+    "ko": "그럼 괜찮아요, 저 좋아해요."
+   },
+   {
+    "sp": "B",
+    "vi": "Thiệt hả? Vậy lần sau nhảy chung nha.",
+    "vi_n": "Thật à? Thế lần sau nhảy chung nhé.",
+    "ko": "진짜요? 그럼 다음에 같이 춰요."
+   }
+  ],
+  "words": 49,
+  "cov": 92,
+  "out": [
+   "hì",
+   "nhắn",
+   "thiệt hả",
+   "vài"
+  ]
+ },
+ {
+  "src": "r3_grok.md",
+  "title": "프로그램 저장",
+  "twist": "저장하라고 했는데 마지막 편은 별로였다",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Chương trình này hay thiệt hông?",
+    "vi_n": "Chương trình này hay thật không?",
+    "ko": "이 프로그램 진짜 재밌어요?"
+   },
+   {
+    "sp": "B",
+    "vi": "Hay đó, anh lưu đi nha.",
+    "vi_n": "Hay đấy, anh lưu đi nhé.",
+    "ko": "재밌어요, 저장하세요."
+   },
+   {
+    "sp": "A",
+    "vi": "Lưu rồi, đầu tiên xem ổn.",
+    "vi_n": "Lưu rồi, đầu tiên xem ổn.",
+    "ko": "저장했어요, 처음엔 괜찮아요."
+   },
+   {
+    "sp": "B",
+    "vi": "Cuối cùng hơi chán một chút.",
+    "vi_n": "Cuối cùng hơi chán một chút.",
+    "ko": "마지막은 좀 지루해요."
+   },
+   {
+    "sp": "A",
+    "vi": "Vậy đều hay hông?",
+    "vi_n": "Thế đều hay không?",
+    "ko": "그럼 전부 재밌는 건 아니네요?"
+   },
+   {
+    "sp": "B",
+    "vi": "Hông đều, nhưng vẫn xem được.",
+    "vi_n": "Không đều, nhưng vẫn xem được.",
+    "ko": "전부는 아니지만 볼 만해요."
+   },
+   {
+    "sp": "A",
+    "vi": "Anh lưu rồi, xem tiếp nha.",
+    "vi_n": "Anh lưu rồi, xem tiếp nhé.",
+    "ko": "저장했으니 계속 볼게요."
+   },
+   {
+    "sp": "B",
+    "vi": "Ừ, cuối cùng cũng ổn đó.",
+    "vi_n": "Ừ, cuối cùng cũng ổn đấy.",
+    "ko": "응, 마지막도 괜찮아요."
+   }
+  ],
+  "words": 39,
+  "cov": 92,
+  "out": [
+   "chán",
+   "thiệt hông",
+   "tiếp nha"
+  ]
+ },
+ {
+  "src": "r5_grok.md",
+  "title": "늦은 밤 혼자 있는 기분",
+  "twist": "둘 다 잠 못 들어서 채팅 중인 걸 알게 됨",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Anh cảm thấy một mình suốt đêm nha.",
+    "vi_n": "Anh cảm thấy một mình suốt đêm nhỉ.",
+    "ko": "나 밤새 혼자인 기분이야."
+   },
+   {
+    "sp": "B",
+    "vi": "Ồ, em cũng vậy đó.",
+    "vi_n": "Ồ, em cũng thế đấy.",
+    "ko": "어, 나도 그래."
+   },
+   {
+    "sp": "A",
+    "vi": "Rõ là không ngủ được luôn.",
+    "vi_n": "Rõ là không ngủ được luôn.",
+    "ko": "정말 잠이 안 와."
+   },
+   {
+    "sp": "B",
+    "vi": "Em cũng trốn ngủ riêng nè.",
+    "vi_n": "Em cũng trốn ngủ riêng đấy.",
+    "ko": "나도 혼자 잠 피하고 있어."
+   },
+   {
+    "sp": "A",
+    "vi": "Cảm giác này lạ ghê.",
+    "vi_n": "Cảm giác này lạ thế.",
+    "ko": "이 느낌이 좀 이상해."
+   },
+   {
+    "sp": "B",
+    "vi": "Ừ, càng nói càng tỉnh hơn.",
+    "vi_n": "Ừ, càng nói càng tỉnh hơn.",
+    "ko": "응, 말할수록 더 깨어나."
+   },
+   {
+    "sp": "A",
+    "vi": "Anh không biết tiếp theo sao.",
+    "vi_n": "Anh không biết tiếp theo sao.",
+    "ko": "다음에 어떻게 할지 모르겠어."
+   },
+   {
+    "sp": "B",
+    "vi": "Thì cứ nói chuyện với em vậy.",
+    "vi_n": "Thì cứ nói chuyện với em thế.",
+    "ko": "그럼 그냥 나랑 얘기하면 되지."
+   }
+  ],
+  "words": 44,
+  "cov": 98,
+  "out": [
+   "lạ"
+  ]
+ },
+ {
+  "src": "r5_grok.md",
+  "title": "바다 가고 싶은 마음",
+  "twist": "혼자 가려다 같이 가자는 말이 나옴",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Anh muốn đem đồ ra biển quá.",
+    "vi_n": "Anh muốn đem đồ ra biển quá.",
+    "ko": "나 짐 챙겨서 바다 가고 싶어."
+   },
+   {
+    "sp": "B",
+    "vi": "Ồ, em cũng hướng về phía biển luôn.",
+    "vi_n": "Ồ, em cũng hướng về phía biển luôn.",
+    "ko": "어, 나도 바다 쪽으로 마음이 가."
+   },
+   {
+    "sp": "A",
+    "vi": "Anh định đi một mình thôi.",
+    "vi_n": "Anh định đi một mình thôi.",
+    "ko": "나 혼자 가려고 했어."
+   },
+   {
+    "sp": "B",
+    "vi": "Em cũng định trốn đi riêng nè.",
+    "vi_n": "Em cũng định trốn đi riêng đấy.",
+    "ko": "나도 혼자 몰래 가려고 했어."
+   },
+   {
+    "sp": "A",
+    "vi": "Phần anh thì thích sóng to.",
+    "vi_n": "Phần anh thì thích sóng to.",
+    "ko": "나는 파도가 큰 게 좋아."
+   },
+   {
+    "sp": "B",
+    "vi": "Em cũng vậy, càng to càng thích.",
+    "vi_n": "Em cũng thế, càng to càng thích.",
+    "ko": "나도 그래, 클수록 좋아."
+   },
+   {
+    "sp": "A",
+    "vi": "Vậy mình chia nhau chỗ ngồi không?",
+    "vi_n": "Vậy mình chia nhau chỗ ngồi không?",
+    "ko": "그럼 우리 자리 나눠 앉을까?"
+   },
+   {
+    "sp": "B",
+    "vi": "Được luôn, anh bay sang đây đi.",
+    "vi_n": "Được luôn, anh bay sang đây đi.",
+    "ko": "좋아, 너 이쪽으로 날아와."
+   }
+  ],
+  "words": 53,
+  "cov": 91,
+  "out": [
+   "sóng",
+   "to",
+   "định",
+   "định trốn"
+  ]
+ },
+ {
+  "src": "r5_grok.md",
+  "title": "치킨 이야기하다 웃음",
+  "twist": "둘 다 야식으로 치킨 먹고 있던 중",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Anh đang ăn gà một mình nè.",
+    "vi_n": "Anh đang ăn gà một mình đấy.",
+    "ko": "나 지금 혼자 치킨 먹고 있어."
+   },
+   {
+    "sp": "B",
+    "vi": "Ồ thiệt hả, em cũng vậy.",
+    "vi_n": "Ồ thật hả, em cũng thế.",
+    "ko": "어 진짜? 나도 그래."
+   },
+   {
+    "sp": "A",
+    "vi": "Cảm thấy phần này ngon ghê.",
+    "vi_n": "Cảm thấy phần này ngon thế.",
+    "ko": "이 부분이 되게 맛있어."
+   },
+   {
+    "sp": "B",
+    "vi": "Em ném xương ra ngoài rồi.",
+    "vi_n": "Em ném xương ra ngoài rồi.",
+    "ko": "나 뼈 밖에다 던졌어."
+   },
+   {
+    "sp": "A",
+    "vi": "Bọn đàn ông hay ăn vậy.",
+    "vi_n": "Bọn đàn ông hay ăn thế.",
+    "ko": "남자들은 다 이렇게 먹지."
+   },
+   {
+    "sp": "B",
+    "vi": "Ừ, rõ là không sai.",
+    "vi_n": "Ừ, rõ là không sai.",
+    "ko": "응, 확실히 맞아."
+   },
+   {
+    "sp": "A",
+    "vi": "Sáu miếng là đủ rồi.",
+    "vi_n": "Sáu miếng là đủ rồi.",
+    "ko": "여섯 조각이면 충분해."
+   },
+   {
+    "sp": "B",
+    "vi": "Em còn ăn tiếp theo nữa.",
+    "vi_n": "Em còn ăn tiếp theo nữa.",
+    "ko": "나 더 먹을 거야."
+   }
+  ],
+  "words": 41,
+  "cov": 93,
+  "out": [
+   "sáu miếng",
+   "thiệt hả",
+   "xương"
+  ]
+ },
+ {
+  "src": "r5_grok.md",
+  "title": "다음 주 약속 같은 말",
+  "twist": "처음 만난 사이인데 자연스럽게 다음을 기대함",
+  "lines": [
+   {
+    "sp": "A",
+    "vi": "Anh không biết tiếp theo sao.",
+    "vi_n": "Anh không biết tiếp theo sao.",
+    "ko": "다음에 어떻게 될지 모르겠어."
+   },
+   {
+    "sp": "B",
+    "vi": "Ồ, em cảm thấy sẽ gặp lại.",
+    "vi_n": "Ồ, em cảm thấy sẽ gặp lại.",
+    "ko": "어, 나 또 만날 것 같은 느낌이야."
+   },
+   {
+    "sp": "A",
+    "vi": "Anh đi một mình thì chán.",
+    "vi_n": "Anh đi một mình thì chán.",
+    "ko": "나 혼자 다니면 심심해."
+   },
+   {
+    "sp": "B",
+    "vi": "Vậy mình chia lịch không nè.",
+    "vi_n": "Vậy mình chia lịch không đấy.",
+    "ko": "그럼 일정 나눠볼까?"
+   },
+   {
+    "sp": "A",
+    "vi": "Rõ là em nói thiệt.",
+    "vi_n": "Rõ là em nói thật.",
+    "ko": "너 진짜로 말하는 거지."
+   },
+   {
+    "sp": "B",
+    "vi": "Ừ, bọn mình hẹn sáu giờ.",
+    "vi_n": "Ừ, bọn mình hẹn sáu giờ.",
+    "ko": "응, 우리 여섯 시에 약속하자."
+   },
+   {
+    "sp": "A",
+    "vi": "Anh bay đến đúng giờ.",
+    "vi_n": "Anh bay đến đúng giờ.",
+    "ko": "나 시간에 맞춰 날아갈게."
+   },
+   {
+    "sp": "B",
+    "vi": "Được, đừng trốn nha.",
+    "vi_n": "Được, đừng trốn nhé.",
+    "ko": "좋아, 숨지 마."
+   }
+  ],
+  "words": 42,
+  "cov": 93,
+  "out": [
+   "chán",
+   "hẹn",
+   "lịch"
+  ]
+ }
+]

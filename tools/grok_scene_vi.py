@@ -94,8 +94,9 @@ def do(eid):
     cuts = [((i // 2) + 1, turns[i:i + 2]) for i in range(0, len(turns), 2)]
     out = os.path.join(ART, 'talkverse_art/scene/vi', ep['id'] + ('_f' if FEMALE else ''))
     os.makedirs(out, exist_ok=True)
-    for part, k in enumerate(range(0, len(cuts), 6), 1):  # 2026-11-18 사용자 "6장씩해"
-        chunk = cuts[k:k + 6]
+    N = int(os.environ.get('SCENE_CHUNK', '1'))  # 2026-11-18 오후: 「빠른」이 4장 요청에 1장만 그려 → 요청당 1컷(환경변수로 4·6 가능)
+    for part, k in enumerate(range(0, len(cuts), N), 1):
+        chunk = cuts[k:k + N]
         if all(os.path.exists(os.path.join(out, f'cut{n}.jpg')) for n, _ in chunk):
             print('SKIP', ep['id'], part, flush=True); continue
         pf = os.path.join(ROOT, 'data/review/dialogues', f"{ep['id']}_scene{part}_prompt.md")
