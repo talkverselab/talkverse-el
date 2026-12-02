@@ -25,7 +25,7 @@ void main() {
     await t.pumpWidget(const MaterialApp(home: Scaffold(body: PaywallScreen())));
     await t.pump();
     expect(find.text('₩5,500'), findsNothing);
-    for (final s in ['₩3,900', '₩9,000', '₩19,900', '₩65,000', '₩79,000', '₩329,000', '이전 구매 복원', '이용약관', '개인정보처리방침', '평생 이용권(서비스 운영 기간 동안)', '이용권을 골라 주세요', '토크버스 커리큘럼 2단계 이상']) {
+    for (final s in ['₩3,900', '₩9,000', '₩19,900', '₩65,000', '₩79,000', '₩329,000', '이전 구매 복원', '이용약관', '개인정보처리방침', '평생 이용권(서비스 운영 기간 동안)', '이용권을 골라 주세요', 'L1~L4 회화 전체(무료는 L1 절반·L2~L4 다섯 편씩)']) {
       expect(find.text(s), findsWidgets, reason: s);
     }
     expect(find.textContaining('이용 기록이 스토어에 제공될 수 있습니다'), findsOneWidget);

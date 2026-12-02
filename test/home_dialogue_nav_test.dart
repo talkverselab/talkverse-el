@@ -51,9 +51,15 @@ void main() {
       expect(find.text('복습'), findsWidgets);
       expect(find.text('탐색'), findsWidgets);
       expect(find.byKey(const ValueKey('home-l0')), findsOneWidget);
-      await t.scrollUntilVisible(find.text('주제별 회화'), 200, scrollable: find.byType(Scrollable).first);
-      expect(find.text('주제별 회화'), findsOneWidget);
       expect(find.text('언어감각 익히기'), findsOneWidget);
+      expect(find.text('매일 읽으세요'), findsOneWidget);
+      // 정규과정 = 언어감각 → L0 → L1~L4 → 절벽 단어(사용자 12-02). 토크버스 커리큘럼·주제별 회화 줄은 없다
+      await t.scrollUntilVisible(find.byKey(const ValueKey('home-cliff-words')), 200, scrollable: find.byType(Scrollable).first);
+      for (final k in ['home-L1', 'home-L2', 'home-L3', 'home-L4']) {
+        expect(find.byKey(ValueKey(k), skipOffstage: false), findsOneWidget);
+      }
+      expect(find.text('주제별 회화'), findsNothing);
+      expect(find.text('토크버스 커리큘럼'), findsNothing);
       expect(find.text('플러팅 팩'), findsNothing);
       expect(find.text('챗 대화'), findsNothing);
       expect(find.text('종결사'), findsNothing); // 언어감각 익히기 안에만

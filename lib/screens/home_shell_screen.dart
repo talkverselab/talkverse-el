@@ -9,12 +9,9 @@ import '../widgets/dialect_toggle.dart';
 import '../widgets/home_map.dart';
 import '../widgets/learner_setup_dialog.dart';
 import '../widgets/self_addr.dart';
-import '../widgets/curriculum_card.dart';
 import '../widgets/dream_sky.dart';
 import 'about_screen.dart';
 import 'alphabet_screen.dart';
-import 'custom_script_screen.dart'
-    show kCustomScriptLive, CustomScriptEntryCard;
 import 'dialect_select_screen.dart';
 import 'dialogue_home_screen.dart';
 import 'flashcard_screen.dart';
@@ -402,15 +399,44 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
                 ],
               ),
             ),
+            // 정규과정(사용자 2026-12-02): 언어감각 익히기 → L0~L4 를 차례로 → 절벽 단어
             _sec('정규과정'),
             _row(
               context,
               '🧠',
               AppTheme.sky,
               '언어감각 익히기',
-              '영상 → 대화 통째로 외우기',
+              '매일 읽으세요',
               (_) => const SenseCourseScreen(),
               key: const ValueKey('home-sense'),
+            ),
+            _row(
+              context,
+              '🗣️',
+              AppTheme.green,
+              'L0 · 화자들이 가장 많이 쓰는 문장',
+              '자주 쓰는 문장 · 하루 20문장 · 누적 복습',
+              (_) => const L0CourseScreen(),
+              key: const ValueKey('home-l0'),
+            ),
+            for (final lv in DialogueLevel.all)
+              _row(
+                context,
+                lv.emoji,
+                AppTheme.green2,
+                lv.title,
+                lv.sub,
+                (_) => DialogueLevelScreen(level: lv),
+                key: ValueKey('home-${lv.code}'),
+              ),
+            _row(
+              context,
+              '⛰️',
+              AppTheme.orange,
+              '절벽 단어 L0~L4',
+              '자주 쓰는 낱말 2,888개 · 20어 단원 · 그림 카드',
+              (_) => const WordFreqScreen(),
+              key: const ValueKey('home-cliff-words'),
             ),
             _sec('기초'),
             _row(
@@ -438,39 +464,6 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
               '성조 넣는 법 · 단어·문장 따라 쓰기',
               (_) => const KeyboardPracticeScreen(),
               key: const ValueKey('home-keyboard'),
-            ),
-            // 토크버스 커리큘럼 — 전 언어 공통 메뉴, 회화 메뉴 위(CURRICULUM_SPEC)
-            _sec('토크버스 커리큘럼'),
-            _row(
-              context,
-              '🗣️',
-              AppTheme.green,
-              'L0 자주 쓰는 문장 200',
-              '하루 20문장 · 2일차부터 누적 복습 · 2주에 80%',
-              (_) => const L0CourseScreen(),
-              key: const ValueKey('home-l0'),
-            ),
-            const CurriculumCard(),
-            _sec('회화'),
-            _row(
-              context,
-              '💬',
-              AppTheme.green,
-              '주제별 회화',
-              '레벨 → 주제 → 편 · 모든 문장 듣기 · 그림 컷',
-              (_) => const DialogueHomeScreen(),
-              key: const ValueKey('home-dialogue'),
-            ),
-            // AI 회화 작성(맞춤 회화) — 작성기가 켜지고 사용자가 정할 때까지 숨김(CURRICULUM_SPEC §11)
-            if (kCustomScriptLive) const CustomScriptEntryCard(),
-            _sec('단어'),
-            _row(
-              context,
-              '⛰️',
-              AppTheme.orange,
-              '절벽 단어 L0~L4',
-              '회화 빈도 2,000위 · 20어 단원 · 그림 카드',
-              (_) => const WordFreqScreen(),
             ),
           ],
         ),
@@ -526,7 +519,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
         '⛰️',
         AppTheme.orange,
         '절벽 단어 L0~L4',
-        '회화 빈도 2,000위 · 20어 단원 · 그림 카드',
+        '자주 쓰는 낱말 2,888개 · 20어 단원 · 그림 카드',
         (_) => const WordFreqScreen(),
       ),
       _sec('발음'),

@@ -183,6 +183,8 @@ void main() {
     addTearDown(t.view.reset);
     await t.pumpWidget(const MaterialApp(home: HomeShellScreen()));
     await t.pump(const Duration(milliseconds: 300));
+    // 정규과정(L0~L4·절벽 단어)이 위에 있어 기초 줄은 아래로 내려가 있다
+    await t.scrollUntilVisible(find.text('성조연습'), 200, scrollable: find.byType(Scrollable).first);
     expect(find.text('성조연습'), findsOneWidget);
     final d = (await t.runAsync(() => PitchCoach.instance.data()))!;
     await t.pumpWidget(const MaterialApp(home: ToneDrillHubScreen()));
