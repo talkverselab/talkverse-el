@@ -1,6 +1,6 @@
 {
 "files": {
-"cliff/levels_vi.json": "fbdc5e376252",
+"cliff/levels_vi.json": "84c62f0e38a5",
 "cliff/words_vi.json": "a109d5a66043",
 "dialogues/north/R1/chat/r1_rand_s1.json": "b3913dcf4b0d",
 "dialogues/north/R1/chat/r1_rand_s10.json": "a08b54394e43",
@@ -49,8 +49,8 @@
 "dialogues/north/R1/life/r1_market_s2.json": "144a0b33f4cb",
 "dialogues/north/R1/life/r1_market_s3.json": "30e14098d888",
 "dialogues/north/R1/life/r1_market_s4.json": "61447f5a8e5f",
+"dialogues/north/R1/life/r1_park_s2.json": "1ced8d7ccd6b",
 "dialogues/north/R1/love/r1_park_s1.json": "d419c128442f",
-"dialogues/north/R1/love/r1_park_s2.json": "a4d968ce90e0",
 "dialogues/north/R1/love/r1_park_s3.json": "cd14f5b79bdf",
 "dialogues/north/R1/love/r1_school_s1.json": "8ae013743887",
 "dialogues/north/R1/study/r1_school_s2.json": "2836e87a7fa6",
@@ -62,7 +62,7 @@
 "dialogues/north/R1/travel/r1_moto_s5.json": "49b878747b2d",
 "dialogues/north/R1/work/r1_office_s1.json": "3914a1c5f8b4",
 "dialogues/north/R1/work/r1_office_s2.json": "c04b05f71c63",
-"dialogues/north/index.json": "eea4eedf789f",
+"dialogues/north/index.json": "a182c8c0eaf0",
 "dialogues/south/R1/chat/r1_rand_s1.json": "eeb1f95663cb",
 "dialogues/south/R1/chat/r1_rand_s10.json": "75f182bf7dca",
 "dialogues/south/R1/chat/r1_rand_s2.json": "7379742542da",
@@ -140,6 +140,7 @@
 "dialogues/south/R1/life/r1_market_s2.json": "76fd6907438d",
 "dialogues/south/R1/life/r1_market_s3.json": "a3b47abaee9c",
 "dialogues/south/R1/life/r1_market_s4.json": "c5f111b7c7e6",
+"dialogues/south/R1/life/r1_park_s2.json": "e300e473f99f",
 "dialogues/south/R1/life/r1_pharmacy_s1.json": "e04541ce64b0",
 "dialogues/south/R1/life/r1_sim_s1.json": "63058992e51f",
 "dialogues/south/R1/life/r1_spa_s1.json": "de6f0646dfd0",
@@ -167,7 +168,6 @@
 "dialogues/south/R1/love/r1_market_s7.json": "526b2abe3f0b",
 "dialogues/south/R1/love/r1_moto_s8.json": "8a68a9401d8a",
 "dialogues/south/R1/love/r1_park_s1.json": "c87ecc987298",
-"dialogues/south/R1/love/r1_park_s2.json": "81b34fbab6ef",
 "dialogues/south/R1/love/r1_park_s3.json": "8a16ba1b93f2",
 "dialogues/south/R1/love/r1_park_s4.json": "f91f6121c6e4",
 "dialogues/south/R1/love/r1_park_s5.json": "4ac07fa76adf",
@@ -219,13 +219,13 @@
 "dialogues/south/R1/work/r1_office_s6.json": "863efc809d47",
 "dialogues/south/R1/work/r1_office_s7.json": "1b0ef9bb84ed",
 "dialogues/south/R1/work/r1_office_s8.json": "ec7db98cee97",
-"dialogues/south/index.json": "41c4c48307dc",
+"dialogues/south/index.json": "ce6e5f6169a0",
 "dialogues/vi_flirt_dialogues.json": "acaf0389a60f",
 "dialogues/vi_r1_dialogues.json": "9130b0bea284",
 "dialogues/vi_r2_dialogues.json": "4d588ffa3bf2",
 "functionwords/vi_functionwords.json": "4155d726af57",
 "grammar/sense_course.json": "d55f64297562",
-"map_places.json": "597018da996d",
+"map_places.json": "4eb341a38cfc",
 "particles/vi_particles.json": "7c4405f08fd9",
 "sentences/addr/vi_l0_anh.json": "afb011b457ba",
 "sentences/addr/vi_l0_chi.json": "c768526fa9e7",
@@ -240,5 +240,5 @@
 "sentences/vi_r1_sentences.json": "695146e9f9ca",
 "sentences/vi_scene_cards.json": "4e81165e3fa3"
 },
-"rev": 38
+"rev": 39
 }

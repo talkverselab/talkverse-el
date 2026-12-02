@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'package:flutter/material.dart';
 
 import '../account/locks.dart';
@@ -12,6 +13,7 @@ import '../widgets/dialect_toggle.dart';
 import '../widgets/home_map.dart';
 import '../widgets/today_cut.dart';
 import 'custom_script_screen.dart' show kCustomScriptLive, CustomScriptEntryCard;
+import '../services/script_sync.dart';
 import 'episode_screen.dart';
 import 'scene_flashcard_screen.dart';
 
@@ -37,15 +39,35 @@ class DialogueLevel {
   ];
 }
 
-/// 주제 이름·이모지. 새 회화 = 폴더 이름, 챗 = topic 그대로.
-const kDomainKo = {
-  'travel': '여행', 'life': '생활', 'friends': '친구', 'love': '연애', 'work': '일', 'culture': '문화', 'study': '공부', 'chat': '채팅',
-};
-const kDomainEmoji = {
-  'travel': '🛵', 'life': '🏠', 'friends': '☕', 'love': '💗', 'work': '💼', 'culture': '🏮', 'study': '📚', 'chat': '💬',
-  '채팅': '💬', '언어교류앱': '🌐', '약속': '📅', '직장': '💼',
-};
-const _domainOrder = ['chat', 'travel', 'life', 'friends', 'love', 'work', 'culture', 'study']; // chat = L1 채팅 회화(2026-12-01) — 맨 위
+/// 주제 다섯 개(사용자 2026-12-02 「우리가 먼저 정한 5개 도메인으로 주제목록」): 여행 · 생활 · 연애 · 친구·문화 · 일·공부.
+/// 편의 주제 = 편 파일 폴더 이름(옛 챗 대화는 topic)이고, 여기서 다섯 주제 가운데 하나로 묶는다.
+/// 기본값은 아래 표, 서버 원고 `cliff/levels_vi.json` 의 `domains` 가 있으면 그것을 쓴다(새 빌드 없이 이름·순서·묶음을 바꿈).
+class Domains {
+  static List<String> order = ['travel', 'life', 'love', 'friends', 'work'];
+  static Map<String, String> label = {'travel': '여행', 'life': '생활', 'love': '연애', 'friends': '친구·문화', 'work': '일·공부'};
+  static Map<String, String> emoji = {'travel': '🛵', 'life': '🏠', 'love': '💗', 'friends': '☕', 'work': '💼'};
+  static Map<String, String> merge = {
+    'culture': 'friends', 'chat': 'friends', 'study': 'work',
+    '언어교류앱': 'friends', '채팅': 'friends', '약속': 'love', '직장': 'work',
+  };
+  static bool _loaded = false;
+
+  static String of(String raw) => merge[raw] ?? raw;
+
+  static Future<void> ensure() async {
+    if (_loaded) return;
+    _loaded = true;
+    try {
+      final j = (jsonDecode(await ScriptSync.instance.load('cliff/levels_vi.json')) as Map<String, dynamic>)['domains'] as Map<String, dynamic>?;
+      if (j == null) return;
+      final list = (j['list'] as List).cast<Map<String, dynamic>>();
+      order = [for (final d in list) d['key'] as String];
+      label = {for (final d in list) d['key'] as String: d['label'] as String};
+      emoji = {for (final d in list) d['key'] as String: d['emoji'] as String? ?? '💬'};
+      merge = {for (final e in (j['merge'] as Map<String, dynamic>).entries) e.key: e.value as String};
+    } catch (_) {}
+  }
+}
 
 /// 주제 목록 한 줄 — 회화 편이거나, 사이에 낀 문장 카드 묶음.
 class DomainItem {
@@ -87,16 +109,17 @@ List<DomainItem> interleave(List<DomainItem> base, List<DomainItem> extra, {int 
 
 /// 레벨의 주제 → 줄 목록. 방언을 바꾸면 다시 읽는다.
 Future<Map<String, List<DomainItem>>> loadDomains(DialogueLevel lv) async {
+  await Domains.ensure();
   final list = (await lv.repo.load()).where((d) => d.cliff == lv.code);
   final by = <String, List<DomainItem>>{};
   for (final d in list) {
-    final key = d.domain.isNotEmpty ? d.domain : d.topic;
+    final key = Domains.of(d.domain.isNotEmpty ? d.domain : d.topic);
     by.putIfAbsent(key, () => []).add(DomainItem.episode(d, lv.repo));
   }
   if (lv.withLegacy) {
     try {
       for (final d in await DialogueRepository.r2.load()) {
-        by.putIfAbsent(d.topic, () => []).add(DomainItem.episode(d, DialogueRepository.r2));
+        by.putIfAbsent(Domains.of(d.topic), () => []).add(DomainItem.episode(d, DialogueRepository.r2));
       }
     } catch (_) {}
     final extra = <String, List<DomainItem>>{};
@@ -109,8 +132,9 @@ Future<Map<String, List<DomainItem>>> loadDomains(DialogueLevel lv) async {
       final deck = await SceneCardRepository.instance.load();
       for (final c in deck.cats) {
         final n = deck.cards.where((x) => x.cat == c.key).length;
-        final dom = _cardDomain[c.key];
-        if (n == 0 || dom == null) continue;
+        final raw = _cardDomain[c.key];
+        if (n == 0 || raw == null) continue;
+        final dom = Domains.of(raw);
         extra.putIfAbsent(dom, () => []).add(DomainItem.cards(c.key, c.label, c.emoji, n));
       }
     } catch (_) {}
@@ -120,14 +144,15 @@ Future<Map<String, List<DomainItem>>> loadDomains(DialogueLevel lv) async {
   }
   final keys = by.keys.toList()
     ..sort((a, b) {
-      final ia = _domainOrder.indexOf(a), ib = _domainOrder.indexOf(b);
+      final ia = Domains.order.indexOf(a), ib = Domains.order.indexOf(b);
       if (ia >= 0 || ib >= 0) return (ia < 0 ? 99 : ia).compareTo(ib < 0 ? 99 : ib);
       return by[b]!.length.compareTo(by[a]!.length);
     });
   return {for (final k in keys) k: by[k]!};
 }
 
-String domainLabel(String key) => kDomainKo[key] ?? key;
+String domainLabel(String key) => Domains.label[key] ?? key;
+String domainEmoji(String key) => Domains.emoji[key] ?? '💬';
 
 AppBar _bar(BuildContext context, String title, {String? sub}) => AppBar(
       backgroundColor: AppTheme.washed,
@@ -299,7 +324,7 @@ class _DomainRow extends StatelessWidget {
           child: ListTile(
             key: ValueKey('dlg-domain-$domain'),
             onTap: onTap,
-            leading: Text(kDomainEmoji[domain] ?? '💬', style: const TextStyle(fontSize: 26)),
+            leading: Text(domainEmoji(domain), style: const TextStyle(fontSize: 26)),
             title: Text(domainLabel(domain), style: const TextStyle(fontSize: 15.5, fontWeight: FontWeight.w800, color: AppTheme.ink)),
             subtitle: Text('$eps편${cards > 0 ? ' · 문장 카드 $cards' : ''}${done > 0 ? ' · 들은 편 $done' : ''}', style: const TextStyle(fontSize: 12, color: AppTheme.muted)),
             trailing: const Icon(Icons.chevron_right_rounded, color: AppTheme.muted),
@@ -320,7 +345,7 @@ class DialogueDomainScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: AppTheme.washed,
-      appBar: _bar(context, '${kDomainEmoji[domain] ?? ''} ${domainLabel(domain)}'.trim(), sub: level.title),
+      appBar: _bar(context, '${domainEmoji(domain)} ${domainLabel(domain)}'.trim(), sub: level.title),
       body: ValueListenableBuilder<Dialect>(
         valueListenable: AppPrefs.dialectNotifier,
         builder: (context, _, _) => FutureBuilder<Map<String, List<DomainItem>>>(

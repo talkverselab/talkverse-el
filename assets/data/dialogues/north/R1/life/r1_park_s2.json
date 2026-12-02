@@ -4,11 +4,10 @@
  "variant": "north",
  "place": "park",
  "purpose": [
-  "travel"
+  "life"
  ],
  "domain": [
-  "life",
-  "travel"
+  "life"
  ],
  "title": "어쩌다 체조 선생님",
  "emoji": "🤸",

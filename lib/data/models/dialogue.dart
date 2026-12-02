@@ -128,7 +128,7 @@ class Dialogue {
 
   static const _placeLabel = {
     'cafe': '길가 카페', 'market': '시장', 'school': '학교', 'office': '회사',
-    'park': '공원', 'home': '집', 'moto': '오토바이 정류장', 'rooftop': '밤거리 루프탑',
+    'park': '공원', 'home': '집', 'moto': '여행', 'rooftop': '밤거리 루프탑',
   };
 
   /// 새 스키마 편(turns[{num,speaker,tl,rd,ko,…}]). [n] = 목록 안 순번(정수 id 대용).

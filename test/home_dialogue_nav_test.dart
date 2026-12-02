@@ -31,12 +31,17 @@ void main() {
     final love = l2['love']!;
     expect(love.where((x) => x.repo == DialogueRepository.flirt).length, 10);
     expect(love.where((x) => x.cardCat != null).map((x) => x.cardCat).toSet(), {'praise', 'date'});
-    expect(l2.values.expand((x) => x).where((x) => x.repo == DialogueRepository.r2).length, 50); // 옛 챗 대화
+    expect(l2.values.expand((x) => x).where((x) => x.repo == DialogueRepository.r2).length, 50); // 옛 챗 대화(친구·문화 등에 묶임)
     expect(l2.values.expand((x) => x).any((x) => x.cardCat == 'pub' || x.cardCat == 'club'), isFalse); // 술자리·클럽 묶음은 감춤
     for (final k in [0, 2, 3]) {
       expect(all[k].values.expand((x) => x).every((x) => x.repo == DialogueRepository.fresh), isTrue); // 다른 단계에는 옛 묶음이 없다
     }
-    expect(all[0].keys.first, 'chat'); // L1 = 채팅
+    // 주제는 다섯 개(여행·생활·연애·친구·문화·일·공부)로만 — 채팅 편은 친구·문화에 묶인다
+    for (final by in all) {
+      expect(by.keys.toSet().difference({'travel', 'life', 'love', 'friends', 'work'}), isEmpty);
+    }
+    expect(all[0]['friends']!.length, greaterThanOrEqualTo(7));
+    expect(domainLabel('friends'), '친구·문화');
   });
 
   for (final size in [const Size(300, 800), const Size(390, 844), const Size(1024, 768)]) {

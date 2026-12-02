@@ -33,6 +33,12 @@ doc = {
     'sub': ['L0A', 93, 'L0B', 120],
     'levels': levels,
     'cap': 2888,
+    # 주제 다섯 개(사용자 2026-12-02). merge = 편 폴더·옛 topic → 다섯 주제. 앱은 이 값을 서버 원고로 받는다.
+    'domains': {
+        'list': [{'key': 'travel', 'label': '여행', 'emoji': '🛵'}, {'key': 'life', 'label': '생활', 'emoji': '🏠'}, {'key': 'love', 'label': '연애', 'emoji': '💗'},
+                 {'key': 'friends', 'label': '친구·문화', 'emoji': '☕'}, {'key': 'work', 'label': '일·공부', 'emoji': '💼'}],
+        'merge': {'culture': 'friends', 'chat': 'friends', 'study': 'work', '언어교류앱': 'friends', '채팅': 'friends', '약속': 'love', '직장': 'work'},
+    },
     'method': [
         '말뭉치: 베트남 드라마·예능 대사, 낱말 23만 개.',
         '단위: 낱말 하나를 1개로 셉니다. cà phê(커피)는 두 음절이지만 낱말 하나입니다.',
