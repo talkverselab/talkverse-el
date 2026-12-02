@@ -30,7 +30,7 @@ B: Lần sau đừng nói quá lời nha. // Lần sau đừng nói quá lời n
 A: Mình đang học tiếng Việt. Có khó không? // Mình đang học tiếng Việt. Có khó không? // 나 베트남어 배우는 중이야. 어려워?
 B: Có một chút. Nhưng mà bạn giỏi lắm rồi. // Có một chút. Nhưng mà bạn giỏi lắm rồi. // 조금. 그런데 너 이미 잘해.
 A: Cảm ơn! Mình muốn dạy bạn cách nói không? // Cảm ơn! Mình muốn dạy bạn cách nói không? // 고마워! 말하는 법 가르쳐 줄래?
-B: Được chứ. Bạn cũng dạy mình tiếng Hàn được không? // Được chứ. Bạn cũng dạy mình tiếng Hàn được không? // 물론이지. 너도 나 한국어 가르쳐 줄 수 있어?
+B: Được chứ. Bạn cũng dạy mình tiếng Anh được không? // Được chứ. Bạn cũng dạy mình tiếng Anh được không? // 물론이지. 너도 나 영어 가르쳐 줄 수 있어?
 A: Ừ! Việc này vui lắm. // Ừ! Việc này vui lắm. // 응! 이거 정말 재밌어.
 B: Vậy thì tốt. Mình bắt đầu ngay hôm nay đi. // Vậy thì tốt. Mình bắt đầu ngay hôm nay đi. // 그럼 좋아. 오늘 바로 시작하자.
 A: Được. Mình thích ý này. // Được. Mình thích ý này. // 좋아. 나 이 아이디어 맘에 들어.
