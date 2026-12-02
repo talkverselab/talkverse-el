@@ -48,7 +48,7 @@
 "dialogues/north/R1/life/r1_market_s3.json": "c3b073b352e2",
 "dialogues/north/R1/life/r1_market_s4.json": "61447f5a8e5f",
 "dialogues/north/R1/love/r1_park_s1.json": "d419c128442f",
-"dialogues/north/R1/love/r1_park_s2.json": "70bb7b19d710",
+"dialogues/north/R1/love/r1_park_s2.json": "933d93ccacf1",
 "dialogues/north/R1/love/r1_park_s3.json": "cd14f5b79bdf",
 "dialogues/north/R1/love/r1_school_s1.json": "8ae013743887",
 "dialogues/north/R1/study/r1_school_s2.json": "2836e87a7fa6",
@@ -165,7 +165,7 @@
 "dialogues/south/R1/love/r1_market_s7.json": "526b2abe3f0b",
 "dialogues/south/R1/love/r1_moto_s8.json": "8a68a9401d8a",
 "dialogues/south/R1/love/r1_park_s1.json": "c87ecc987298",
-"dialogues/south/R1/love/r1_park_s2.json": "9637d2923ffd",
+"dialogues/south/R1/love/r1_park_s2.json": "cc61cba8b4dd",
 "dialogues/south/R1/love/r1_park_s3.json": "8a16ba1b93f2",
 "dialogues/south/R1/love/r1_park_s4.json": "f91f6121c6e4",
 "dialogues/south/R1/love/r1_park_s5.json": "4ac07fa76adf",
@@ -226,5 +226,5 @@
 "map_places.json": "597018da996d",
 "particles/vi_particles.json": "7c4405f08fd9"
 },
-"rev": 34
+"rev": 35
 }

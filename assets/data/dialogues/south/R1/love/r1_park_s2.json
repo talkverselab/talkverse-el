@@ -245,25 +245,36 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Dạ trời ơi… vậy mai con tới sớm hơn.",
-   "rd": "야 쩌이 어이… 버이 마이 꼰 떠이 썸 헌.",
-   "ko": "아이고… 그럼 내일 더 일찍 올게요.",
+   "tl": "Dạ trời ơi… vậy mấy bà phải trả tiền học cho con nha!",
+   "rd": "야 쩌이 어이… 버이 머이 바 파이 짜 띠엔 혹 쪼 꼰 냐!",
+   "ko": "아이고… 그럼 수업료는 주셔야죠!",
    "note": "sẽ = ~할 것이다",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "sớm",
-     "sớm",
-     "썸"
+     "phải",
+     "phải",
+     "파이"
     ],
     [
-     "hơn",
-     "hơn",
-     "헌"
+     "trả",
+     "trả",
+     "짜"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
+    ],
+    [
+     "học",
+     "học",
+     "혹"
     ]
    ],
-   "emotion": "shy"
+   "emotion": "shy",
+   "emoji": "☺️"
   }
  ],
  "b_gender": "female",

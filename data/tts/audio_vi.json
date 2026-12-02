@@ -8016,8 +8016,8 @@
 "speaker": "am",
 "emotion": "shy",
 "key": "audio/vi/r1_park_s2/08_m.mp4",
-"sha1": "e6ef012fe5c46ea2583a7e5e1eb67af675d4c595",
-"ms": 2591
+"sha1": "7333048bf603fdb9eb17c5a705744c5bbd2aaf1c",
+"ms": 3300
 },
 {
 "turn": 8,
@@ -8025,8 +8025,8 @@
 "speaker": "af",
 "emotion": "shy",
 "key": "audio/vi/r1_park_s2/08_f.mp4",
-"sha1": "887f75ea35774e05e4b827e95969cef2aefb2a99",
-"ms": 2496
+"sha1": "5717df1251e5f6ce70293897a2351afea7738ca7",
+"ms": 3300
 }
 ],
 "r1_park_s3": [

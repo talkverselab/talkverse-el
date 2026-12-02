@@ -245,28 +245,38 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Cháu chỉ làm theo thôi mà. Cảm ơn các bà ạ!",
-   "rd": "짜우 찌 람 테오 토이 마. 깜 언 깍 바 아!",
-   "ko": "그냥 따라 한 건데요. 할머니들 감사합니다!",
+   "tl": "Ôi… thế các bà phải trả tiền học cho cháu nhé!",
+   "rd": "오이… 테 깍 바 파이 짜 띠엔 혹 쪼 짜우 녜!",
+   "ko": "아이고… 그럼 수업료는 주셔야죠!",
    "tags": [
     "expr:các bà"
    ],
    "twist": false,
    "lemmas": [
     [
-     "chỉ",
-     "chỉ",
-     "찌"
+     "Ôi",
+     "ôi",
+     "오이"
     ],
     [
-     "làm",
-     "làm",
-     "람"
+     "phải",
+     "phải",
+     "파이"
     ],
     [
-     "Cảm ơn",
-     "cảm ơn",
-     "깜 언"
+     "trả",
+     "trả",
+     "짜"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
+    ],
+    [
+     "học",
+     "học",
+     "혹"
     ]
    ],
    "emotion": "shy",
