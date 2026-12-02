@@ -9,6 +9,7 @@ import '../data/models/dialogue.dart';
 import '../data/repositories/dialogue_repository.dart';
 import '../widgets/dialect_toggle.dart';
 import '../widgets/episode_play_pane.dart';
+import '../widgets/episode_word_intro.dart';
 
 /// 편 화면 — 위 바(← · 제목 · 「남부 | 북부」) + [EpisodePlayPane]. 전체 화면(아이패드도 왼쪽 목록을 감춘다).
 /// 연 편은 「이어서 읽기」용으로 저장한다.
@@ -24,6 +25,8 @@ class EpisodeScreen extends StatefulWidget {
 }
 
 class _EpisodeScreenState extends State<EpisodeScreen> {
+  bool _intro = true; // 회화 앞의 「새 단어」를 아직 보는 중
+
   @override
   void initState() {
     super.initState();
@@ -87,7 +90,10 @@ class _EpisodeScreenState extends State<EpisodeScreen> {
               ),
             )
           else
-          Expanded(child: EpisodePlayPane(dialogue: d, emoji: widget.emoji, autoPlay: widget.autoPlay, onDone: () => AppPrefs.markDone(widget.repository.key, d.ref))),
+          if (_intro)
+            Expanded(child: EpisodeWordIntro(dialogue: d, onDone: () => setState(() => _intro = false)))
+          else
+            Expanded(child: EpisodePlayPane(dialogue: d, emoji: widget.emoji, autoPlay: widget.autoPlay, onDone: () => AppPrefs.markDone(widget.repository.key, d.ref))),
         ]),
       ),
     );
