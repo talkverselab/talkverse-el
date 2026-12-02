@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""진행률 페이지(레벨별 회화·낱말, 회화별 구간 낱말 커버율)를 만든다 → 인자로 준 HTML 파일(아티팩트로 올린다).
+"""절벽구간과 진행률 페이지(레벨의 뜻·회화 목표·낱말 목표·구간 특징·그래프·낱말 목록)를 만든다. 회화별 커버율 구역은 뺐다(사용자 12-02) → 인자로 준 HTML 파일(아티팩트로 올린다).
   ~/.venvs/vi-seg2/bin/python tools/review/progress_vi.py <머리(스타일) HTML> <출력 HTML>
 먼저 tools/freq/cliff_classify_vi.py 를 돌려 둘 것."""
 import csv, json, glob, re, os, sys, html, collections, datetime
@@ -158,9 +158,6 @@ page = '<title>베트남어 절벽구간과 진행률</title>\n' + re.sub(r'<tit
 <section><h2>레벨별 낱말 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th>회화 편 수(지금)</th><th>회화 편 수(예정)</th><th>학습 낱말</th><th>제외</th><th>목표(95%)</th><th style="text-align:left">그 레벨까지 배우면서 만나는 낱말 / 목표</th><th>더 넣을 낱말</th><th style="text-align:left">전체 회화 어디에든 나오는 낱말</th></tr></thead><tbody>{wr}</tbody></table></div>
 <p class="mut" style="margin-top:10px">「그 레벨까지 배우면서 만나는 낱말」은 이런 뜻입니다. 예를 들어 L1 줄은, L0 문장과 L1 회화를 모두 공부한 사람이 L1 낱말 {WS["L1"]["learn"]}개 가운데 실제로 한 번이라도 본 낱말 수입니다. 목표는 학습 낱말의 95%입니다. 「더 넣을 낱말」이 목표까지 남은 수이고, 새 회화와 L1 「자주 쓰는 문장」으로 채웁니다. L4는 주제별로 골라 배우는 단계라 낱말 목표를 두지 않습니다. 오른쪽 칸은 레벨과 상관없이 앱의 어느 회화에든 나오는 낱말 수입니다. 뜻풀이와 독음은 학습 낱말 모두에 붙어 있습니다.</p></section>
-<section><h2>회화별 절벽구간 낱말 커버율</h2>
-<p class="mut">편마다 대사 낱말이 어느 구간에 속하는지 나눈 것입니다. 숫자는 %입니다. 「밖」은 2,888위 밖 낱말과 이름입니다.</p>{legend}
-<div style="margin-top:10px">{secs}</div></section>
 {cliff}
 </main>'''
 open(sys.argv[2], 'w', encoding='utf-8').write(page)
