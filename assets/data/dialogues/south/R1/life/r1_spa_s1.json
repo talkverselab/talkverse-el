@@ -12,7 +12,7 @@
  ],
  "title": "살살요",
  "emoji": "💆",
- "scene": "마사지 가게. 학습자가 살살 해 달라는 말을 잘못 해서 마사지사가 더 세게 하고 한 명을 더 부른다",
+ "scene": "마사지 가게. 학습자가 살살 해 달라고 하자 마사지사가 이번엔 너무 살살 해서 간지럽다",
  "speakers": {
   "A": "{name}",
   "B": "chị(마사지사)"
@@ -199,66 +199,47 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Cô ơi qua phụ con! Khách này chịu đau giỏi ghê!",
-   "rd": "꼬 어이 꽈 푸 꼰! 칵 나이 찌우 다우 요이 게!",
-   "ko": "이모 와서 도와줘요! 이 손님 잘 버텨요!",
+   "tl": "Dạ, cỡ này được chưa anh?",
+   "rd": "야, 꺼 나이 득 쯔어 안?",
+   "ko": "이 정도면 괜찮나요?",
    "note": "",
    "tags": [],
    "twist": true,
    "lemmas": [
     [
-     "phụ",
-     "phụ",
-     "푸"
+     "cỡ",
+     "cỡ",
+     "꺼"
     ],
     [
-     "Khách",
-     "khách",
-     "칵"
-    ],
-    [
-     "chịu",
-     "chịu",
-     "찌우"
-    ],
-    [
-     "đau",
-     "đau",
-     "다우"
-    ],
-    [
-     "giỏi",
-     "giỏi",
-     "요이"
+     "chưa",
+     "chưa",
+     "쯔어"
     ]
    ],
    "emotion": "shout",
-   "emoji": "😱"
+   "tl_f": "Dạ, cỡ này được chưa chị?",
+   "rd_f": "야, 꺼 나이 득 쯔어 찌?"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Trời đất ơi… hai người luôn hả em?",
-   "rd": "쩌이 덧 어이… 하이 응어이 루온 하 엠?",
-   "ko": "세상에… 두 명이나요?",
+   "tl": "Hu hu! Nhột quá em ơi!",
+   "rd": "후 후! 뇻 꽈 엠 어이!",
+   "ko": "흑! 너무 간지러워요!",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "đất",
-     "đất",
-     "덧"
-    ],
-    [
-     "người",
-     "người",
-     "응어이"
+     "Nhột",
+     "nhột",
+     "뇻"
     ]
    ],
    "emotion": "flustered"
   }
  ],
  "f_written": true,
- "cliff": "L1"
+ "cliff": "L3"
 }

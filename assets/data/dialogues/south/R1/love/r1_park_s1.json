@@ -13,7 +13,7 @@
  ],
  "title": "제 사진만 찍었어요?",
  "emoji": "🌳",
- "scene": "공원 호숫가. 여행 온 학습자가 현지 여자에게 사진을 부탁했는데 그녀가 자기 셀카만 찍는다 — 가벼운 설렘",
+ "scene": "공원 호숫가. 여행 온 학습자가 현지 여자에게 사진을 부탁했는데 호수는 안 나오고 학습자 얼굴만 찍혀 있다 — 가벼운 설렘",
  "speakers": {
   "A": "{name}",
   "B": "em(여자 주인공)"
@@ -160,9 +160,9 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Cảm ơn em nha! Ủa… sao toàn hình em không vậy?",
-   "rd": "깜 언 엠 냐! 우어… 싸오 또안 힌 엠 콩 버이?",
-   "ko": "고마워요! 어… 왜 온통 그쪽 사진뿐이에요?",
+   "tl": "Cảm ơn em nha! Ủa… sao toàn mặt anh không vậy? Hông thấy hồ đâu hết.",
+   "rd": "깜 언 엠 냐! 우어… 싸오 또안 맛 안 콩 버이? 홍 터이 호 더우 헷.",
+   "ko": "고마워요! 어… 왜 온통 제 얼굴 사진뿐이에요? 호수는 안 보여요.",
    "note": "toàn = 전부",
    "tags": [
     "twist:의외 사실",
@@ -181,28 +181,74 @@
      "또안"
     ],
     [
-     "hình",
-     "hình",
-     "힌"
+     "mặt",
+     "mặt",
+     "맛"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "hồ",
+     "hồ",
+     "호"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
     ]
    ],
    "emotion": "surprised",
-   "tl_f": "Cảm ơn anh nha! Ủa… sao toàn hình anh không vậy?",
-   "rd_f": "깜 언 안 냐! 우어… 싸오 또안 힌 안 콩 버이?",
-   "emoji": "😲"
+   "tl_f": "Cảm ơn anh nha! Ủa… sao toàn mặt em không vậy? Hông thấy hồ đâu hết.",
+   "rd_f": "깜 언 안 냐! 우어… 싸오 또안 맛 엠 콩 버이? 홍 터이 호 더우 헷."
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Tại em đẹp hơn cái hồ mà. Hì hì!",
-   "rd": "따이 엠 뎁 헌 까이 호 마. 히 히!",
-   "ko": "제가 호수보다 예쁘니까요. 헤헤!",
+   "tl": "Tại anh đẹp trai hơn cái hồ mà. Hì hì!",
+   "rd": "따이 안 뎁 짜이 헌 까이 호 마. 히 히!",
+   "ko": "그쪽이 호수보다 멋지니까요. 헤헤!",
    "note": "mắc cỡ = 부끄럽다(남부)",
    "tags": [
     "expr:mà"
    ],
    "twist": false,
    "lemmas": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "đẹp trai",
+     "đẹp trai",
+     "뎁 짜이"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ],
+    [
+     "hồ",
+     "hồ",
+     "호"
+    ],
+    [
+     "Hì hì",
+     "hì hì",
+     "히 히"
+    ]
+   ],
+   "emotion": "shy",
+   "tl_f": "Tại em đẹp hơn cái hồ mà. Hì hì!",
+   "rd_f": "따이 엠 뎁 헌 까이 호 마. 히 히!",
+   "ko_f": "그쪽이 호수보다 예쁘니까요. 헤헤!",
+   "emotion_f": "teasing",
+   "lemmas_f": [
     [
      "Tại",
      "tại",
@@ -227,38 +273,6 @@
      "Hì hì",
      "hì hì",
      "히 히"
-    ]
-   ],
-   "emotion": "shy",
-   "tl_f": "Tại anh đẹp trai quá, phải chụp chớ!",
-   "rd_f": "따이 안 뎁 짜이 꽈, 파이 쭙 쩌!",
-   "ko_f": "제가 너무 잘생겨서 찍어야죠!",
-   "emotion_f": "teasing",
-   "lemmas_f": [
-    [
-     "Tại",
-     "tại",
-     "따이"
-    ],
-    [
-     "đẹp trai",
-     "đẹp trai",
-     "뎁 짜이"
-    ],
-    [
-     "phải",
-     "phải",
-     "파이"
-    ],
-    [
-     "chụp",
-     "chụp",
-     "쭙"
-    ],
-    [
-     "chớ",
-     "chớ",
-     "쩌"
     ]
    ]
   },
@@ -338,5 +352,5 @@
  "scene_f": "공원 호숫가. 여행 온 학습자가 현지 남자에게 사진을 부탁했는데 그가 자기 셀카만 찍는다 — 가벼운 설렘",
  "b_gender_f": "male",
  "f_written": true,
- "cliff": "L1"
+ "cliff": "L2"
 }

@@ -9,21 +9,17 @@ r1_chat_s11,음성 메시지,love,8,67,L1,65.7,76.1,94.0,95.5,98.5,98.5,1,nhắn
 r1_river_s1,마지막 단어,love,8,65,L1,72.3,76.9,93.8,96.9,98.5,98.5,1,ợt
 r1_rand_s4,같은 고민 발견,chat,8,47,L1,55.3,70.2,93.6,95.7,97.9,100.0,0,
 r1_text_s5,쇼핑 이야기,chat,8,45,L1,57.8,60.0,93.3,93.3,95.6,95.6,2,hông thích trăm ngàn
-r1_sim_s1,좋은 번호,life·travel,8,69,L1,59.4,60.9,92.8,95.7,97.1,97.1,2,chủ nợ sim
 r1_rand_s2,강아지 얘기하다 웃음,chat,8,53,L1,52.8,60.4,92.5,92.5,96.2,96.2,2,anh chị em cún
-r1_park_s1,제 사진만 찍었어요?,travel·love,8,64,L1,57.8,62.5,92.2,95.3,98.4,98.4,1,hì hì
 r1_chat_s10,프로필 사진,love,8,62,L1,72.6,74.2,91.9,98.4,98.4,98.4,1,ava
-r1_moto_s6,길 건너기,travel,8,72,L1,61.1,62.5,91.7,95.8,100.0,100.0,0,
 r1_text_s4,드라마 추천,chat,8,44,L1,47.7,54.5,90.9,93.2,95.5,95.5,2,hàn nè thích nha
-r1_karaoke_s1,내 차례,friends,8,66,L1,53.0,56.1,90.9,90.9,95.5,98.5,1,vô hát
-r1_hotel_s1,방 키를 잃어버렸어요,travel,8,66,L1,57.6,59.1,90.9,90.9,95.5,95.5,3,thiệt hông tiếp tân áo khoác
 r1_tet_s2,첫 손님,friends·life,8,65,L1,61.5,61.5,90.8,92.3,96.9,100.0,0,
-r1_chat_s14,잠긴 문,travel,8,75,L1,68.0,69.3,90.7,92.0,93.3,98.7,1,sủa
-r1_spa_s1,살살요,life·travel,8,64,L1,64.1,65.6,90.6,93.8,96.9,96.9,2,nằm xuống thả lỏng
 r1_text_s8,영화 추천,chat,8,42,L1,45.2,50.0,90.5,92.9,97.6,97.6,1,giữa chừng
-r1_chat_s9,부탁해요?,love,8,63,L1,68.3,71.4,90.5,92.1,93.7,96.8,2,sắc ơi dấu
 r1_sns_s5,커피 사진 댓글,chat,8,41,L1,65.9,68.3,90.2,95.1,100.0,100.0,0,
-r1_food_s2,제가 낼게요,love,8,61,L1,57.4,63.9,90.2,93.4,100.0,100.0,0,
+r1_sim_s1,좋은 번호,life·travel,8,69,L2,59.4,60.9,92.8,95.7,97.1,97.1,2,chủ nợ sim
+r1_moto_s6,길 건너기,travel,8,72,L2,61.1,62.5,91.7,95.8,100.0,100.0,0,
+r1_chat_s14,잠긴 문,travel,8,75,L2,68.0,69.3,90.7,92.0,93.3,98.7,1,sủa
+r1_food_s2,제가 낼게요,love,8,61,L2,57.4,63.9,90.2,93.4,100.0,100.0,0,
+r1_park_s1,제 사진만 찍었어요?,travel·love,8,69,L2,59.4,63.8,89.9,92.8,98.6,98.6,1,hì hì
 r1_text_s2,음식 사진,chat,8,49,L2,59.2,61.2,89.8,91.8,91.8,98.0,1,bún bò
 r1_rand_s7,베트남어 공부 중이에요,chat,8,48,L2,62.5,62.5,89.6,91.7,95.8,95.8,2,chat tiếp nha
 r1_sns_s6,카페 사진 댓글,chat,8,38,L2,52.6,57.9,89.5,92.1,100.0,100.0,0,
@@ -32,66 +28,55 @@ r1_cafe_s5,그 자리는 제 자리예요,love·travel,8,75,L2,62.7,65.3,89.3,97
 r1_park_s3,개 열 마리와 인생 사진,love·travel,8,73,L2,61.6,61.6,89.0,93.2,97.3,98.6,1,bông nha
 r1_rand_s3,공부 포기하려다 만남,chat,8,54,L2,50.0,59.3,88.9,92.6,94.4,96.3,2,hàn nản
 r1_rand_s9,요즘 뭐 봐요?,chat,8,45,L2,44.4,51.1,88.9,91.1,93.3,97.8,1,hàn
-r1_rooftop_s3,한국 가수인 줄,culture·friends,8,72,L2,61.1,62.5,88.9,90.3,91.7,94.4,4,hàn hàn nha karaoke ký tên
 r1_school_s3,'tụi mình' 연습이 고백이 됨,friends·love,8,63,L2,65.1,71.4,88.9,93.7,98.4,98.4,1,bắc
 r1_text_s10,선물 고민,chat,8,44,L2,56.8,63.6,88.6,97.7,100.0,100.0,0,
-r1_chat_s5,집주인 할머니의 음성 메시지,life,8,70,L2,64.3,65.7,88.6,91.4,91.4,95.7,3,hũ mắm nêm sớm nha
-r1_office_s4,휴가 신청,work,8,60,L2,68.3,70.0,88.3,90.0,93.3,95.0,2,nghỉ phép nghỉ việc
 r1_sns_s1,댓글로 시작된 반미 이야기,chat,8,41,L2,53.7,61.0,87.8,90.2,100.0,100.0,0,
 r1_sns_s4,노래 추천 디엠,chat,8,41,L2,43.9,58.5,87.8,92.7,97.6,97.6,1,loa
-r1_store_s1,봉투 주세요,life·travel,8,73,L2,65.8,67.1,87.7,93.2,95.9,95.9,3,nước ngọt thôi nha thẻ tích
-r1_bus_s2,자리 양보,travel,8,65,L2,58.5,61.5,87.7,90.8,90.8,92.3,5,kẹo lố mươi lăm trạm ăn lẹ
 r1_market_s5,다섯 개가 오십 개,life·travel,8,73,L2,58.9,58.9,87.7,94.5,97.3,98.6,1,bán xoài
 r1_home_s3,혼자 왔는데 신혼방,travel·life,8,64,L2,62.5,62.5,87.5,90.6,95.3,95.3,3,trăng mật vô phòng xếp lộn
-r1_home_s5,이제 너도 한식구,life·friends,8,71,L2,73.2,73.2,87.3,90.1,93.0,97.2,2,con cháu ủa sao
 r1_flower_s1,노란 장미,love,8,63,L2,63.5,66.7,87.3,92.1,95.2,100.0,0,
-r1_library_s1,쪽지,love·study,8,62,L2,64.5,64.5,87.1,90.3,95.2,98.4,1,nhỏ nhỏ
 r1_moto_s3,벌써 베트남이 좋아요,travel,8,54,L2,63.0,66.7,87.0,90.7,96.3,96.3,2,nhập cảnh ủa lộn
-r1_chat_s17,같은 달,love,8,61,L2,57.4,59.0,86.9,90.2,91.8,95.1,3,ban công thiệt ra vầng
 r1_sns_s9,식당 추천 댓글,chat,8,38,L2,57.9,57.9,86.8,100.0,100.0,100.0,0,
 r1_park_s4,강아지 핑계,love,8,60,L2,63.3,68.3,86.7,91.7,100.0,100.0,0,
 r1_sns_s10,언어 공부 디엠,chat,8,36,L2,55.6,61.1,86.1,91.7,97.2,97.2,1,ghê nha
-r1_alley_s1,외상 커피,life,8,63,L2,66.7,69.8,85.7,92.1,98.4,98.4,1,bà ba
-r1_chat_s12,할머니의 페이스북,life,8,70,L2,70.0,71.4,85.7,91.4,92.9,94.3,4,há hốc like like hình đăng hình
-r1_tailor_s1,아오자이,life·travel,8,70,L2,58.6,58.6,85.7,91.4,92.9,95.7,3,mai nha thước đo
-r1_market_s8,살아 있는 생선,travel·life,8,63,L2,58.7,60.3,85.7,90.5,95.2,96.8,2,tươi nè yên nha
 r1_market_s3,배가 아파요… 분이 아파요?,life·travel,8,62,L2,69.4,72.6,85.5,95.2,95.2,95.2,2,ăn bún đau bún
-r1_grab_s1,별점 다섯 개,love·travel,8,69,L2,63.8,66.7,85.5,91.3,94.2,98.6,1,êm ghê
 r1_sns_s7,비 오는 날 디엠,chat,8,40,L2,62.5,67.5,85.0,97.5,100.0,100.0,0,
-r1_rain_s1,비 오는 날 우비,life·travel,8,58,L2,70.7,72.4,84.5,91.4,94.8,96.6,2,tay áo áo mưa
 r1_text_s7,주말 약속,chat,8,45,L2,62.2,66.7,84.4,91.1,97.8,100.0,0,
 r1_laundry_s1,내 셔츠,life,8,70,L2,62.9,64.3,84.3,94.3,98.6,98.6,1,co
-r1_bus_s1,이 버스 맞아요?,travel,8,75,L2,58.7,61.3,84.0,92.0,93.3,94.7,4,bến thành hông sáu ngàn trạm ăn quán
 r1_market_s1,막(mắc)! 할 줄 아네?,life,8,66,L2,60.6,62.1,83.3,98.5,98.5,98.5,1,ơi xoài
-r1_moto_s4,7천 동에 50만 동 지폐,travel·life,8,74,L2,62.2,66.2,82.4,90.5,91.9,97.3,2,bến thành tiền lẻ
-r1_rooftop_s2,깎았더니 더 받았다,life·travel,8,67,L2,59.7,64.2,82.1,91.0,92.5,97.0,2,mến rưỡi nha
 r1_bakery_s1,빵 주세요,life·travel,8,67,L2,61.2,68.7,82.1,92.5,95.5,95.5,3,bánh nha ngọt nha nói lộn
 r1_blackout_s1,정전,life,8,66,L2,62.1,66.7,81.8,92.4,92.4,95.5,3,hàn sạc tự trừ
 r1_chat_s16,마지막 밤,love,8,66,L2,59.1,63.6,81.8,92.4,97.0,98.5,1,vali
-r1_beach_s1,부표까지,love·travel,8,71,L2,59.2,63.4,81.7,91.5,93.0,97.2,2,vậy đua vọp
 r1_postoffice_s1,엽서,travel,8,60,L2,63.3,63.3,81.7,93.3,93.3,95.0,3,bưu thiếp dán tem
 r1_cafe_s4,우산이 두 개인 이유,love·travel,8,65,L2,58.5,63.1,81.5,93.8,96.9,96.9,2,trú tạnh
 r1_home_s8,떠나는 날,life,8,63,L2,68.3,69.8,81.0,93.7,93.7,96.8,2,vali wifi
 r1_text_s1,카페 약속,chat,8,54,L2,59.3,59.3,79.6,90.7,98.1,98.1,1,nhất quán
 r1_text_s3,주말 나들이,chat,8,43,L2,58.1,60.5,79.1,90.7,95.3,95.3,2,chủ nhật hàn
-r1_airport_s2,무게 초과,travel,8,71,L2,52.1,57.7,78.9,91.5,94.4,95.8,3,lố vali áo khoác
-r1_lottery_s1,복권 한 장,life·travel,8,65,L2,61.5,63.1,76.9,90.8,93.8,95.4,2,cào trăm ngàn
-r1_rain_s2,같이 타요,love·travel,8,65,L3,70.8,73.8,89.2,89.2,90.8,96.9,2,hoảng nhất hả
+r1_karaoke_s1,내 차례,friends,8,66,L3,53.0,56.1,90.9,90.9,95.5,98.5,1,vô hát
+r1_hotel_s1,방 키를 잃어버렸어요,travel,8,66,L3,57.6,59.1,90.9,90.9,95.5,95.5,3,thiệt hông tiếp tân áo khoác
+r1_chat_s9,부탁해요?,love,8,63,L3,68.3,71.4,90.5,92.1,93.7,96.8,2,sắc ơi dấu
 r1_bus_s3,어깨,love,8,62,L3,61.3,61.3,88.7,88.7,95.2,95.2,2,bến trạm
+r1_office_s4,휴가 신청,work,8,60,L3,68.3,70.0,88.3,90.0,93.3,95.0,2,nghỉ phép nghỉ việc
 r1_home_s4,"엄마, 저 잊으셨어요?",life·friends,8,68,L3,61.8,63.2,88.2,89.7,94.1,94.1,4,chào má hoài vậy hàn nha khoái
 r1_midautumn_s1,등불,culture,8,67,L3,53.7,53.7,88.1,89.6,94.0,95.5,3,biểu bánh trung thu lồng
 r1_pagoda_s1,점괘,culture,8,66,L3,66.7,66.7,87.9,87.9,93.9,93.9,3,cổng người thương quẻ
+r1_store_s1,봉투 주세요,life·travel,8,73,L3,65.8,67.1,87.7,93.2,95.9,95.9,3,nước ngọt thôi nha thẻ tích
 r1_sns_s8,고양이 영상 댓글,chat,8,40,L3,62.5,67.5,87.5,87.5,92.5,100.0,0,
 r1_rand_s10,몇 살이에요?,chat,8,47,L3,61.7,66.0,87.2,89.4,91.5,91.5,4,chat ghê nha mươi mươi lăm
+r1_library_s1,쪽지,love·study,8,62,L3,64.5,64.5,87.1,90.3,95.2,98.4,1,nhỏ nhỏ
 r1_office_s7,화상 회의,work,8,70,L3,52.9,57.1,87.1,88.6,95.7,97.1,2,chào cả vẫy
 r1_rand_s5,심쿵 인사,chat,8,46,L3,47.8,67.4,87.0,89.1,95.7,95.7,2,min vô việt
 r1_school_s5,시험,study,8,69,L3,60.9,63.8,87.0,87.0,97.1,100.0,0,
+r1_chat_s17,같은 달,love,8,61,L3,57.4,59.0,86.9,90.2,91.8,95.1,3,ban công thiệt ra vầng
 r1_chat_s6,읽씹의 이유,work·love,8,68,L3,63.2,64.7,86.8,89.7,95.6,95.6,3,gõ khao lựa đồ
 r1_chat_s4,언어교류앱 첫 메시지,love,8,60,L3,73.3,73.3,86.7,86.7,93.3,96.7,2,dở ghê hàn thiệt
 r1_chat_s7,창밖을 봐요,love·travel,8,67,L3,61.2,64.2,86.6,88.1,94.0,95.5,3,buồn ngủ rối ghê xuống đường
 r1_coconut_s1,코코넛,travel,8,67,L3,64.2,64.2,86.6,89.6,97.0,97.0,1,dừa
 r1_airport_s1,내 캐리어,travel,8,74,L3,64.9,64.9,86.5,86.5,91.9,95.9,1,vali
 r1_rand_s1,배고픈 밤 음식 얘기,chat,8,50,L3,38.0,58.0,86.0,88.0,90.0,96.0,2,hàn seoul
+r1_alley_s1,외상 커피,life,8,63,L3,66.7,69.8,85.7,92.1,98.4,98.4,1,bà ba
+r1_market_s8,살아 있는 생선,travel·life,8,63,L3,58.7,60.3,85.7,90.5,95.2,96.8,2,tươi nè yên nha
+r1_grab_s1,별점 다섯 개,love·travel,8,69,L3,63.8,66.7,85.5,91.3,94.2,98.6,1,êm ghê
 r1_office_s8,마이크,work,8,68,L3,58.8,64.7,85.3,86.8,94.1,97.1,2,nhai phim bộ
 r1_visa_s1,여권 사진,travel,8,61,L3,54.1,55.7,85.2,86.9,93.4,96.7,2,gia hạn visa
 r1_barber_s1,조금만요,life·travel,8,74,L3,59.5,60.8,85.1,89.2,90.5,98.6,1,thôi nha
@@ -101,6 +86,7 @@ r1_cafe_s3,어제 우는 거 봤어요,love·friends,8,59,L3,61.0,64.4,84.7,88.1
 r1_sns_s3,여행 사진 디엠,chat,8,39,L3,38.5,43.6,84.6,87.2,94.9,97.4,1,view
 r1_chat_s13,영화관 앞,love·travel,8,71,L3,57.7,57.7,84.5,84.5,91.5,95.8,3,bảy nè nhất thiệt vẫy tay
 r1_school_s1,그 말부터 가르쳐 줘요,friends·love,8,58,L3,53.4,63.8,84.5,86.2,93.1,93.1,4,bạn đọc hàn hả hàn nha lớn tiếng
+r1_rain_s1,비 오는 날 우비,life·travel,8,58,L3,70.7,72.4,84.5,91.4,94.8,96.6,2,tay áo áo mưa
 r1_chat_s3,배달 기사의 메시지,travel·life,8,69,L3,63.8,65.2,84.1,88.4,94.2,97.1,2,ghi lộn nhà thuốc
 r1_cooking_s1,한 숟가락,life·travel,8,62,L3,59.7,64.5,83.9,85.5,95.2,96.8,1,hũ
 r1_market_s7,꽃다발,love·life,8,80,L3,52.5,56.2,83.8,87.5,93.8,96.2,3,con định trăm ngàn tỏ tình
@@ -108,50 +94,64 @@ r1_park_s5,달리기,love,8,55,L3,54.5,56.4,83.6,85.5,100.0,100.0,0,
 r1_office_s5,면접,work,8,55,L3,61.8,61.8,83.6,85.5,92.7,96.4,2,hông mỏi phần mềm
 r1_photo_s1,사진,friends,8,69,L3,59.4,60.9,82.6,88.4,94.2,97.1,2,ló đẹp nha
 r1_taxi_s1,길 안내,travel,8,69,L3,60.9,63.8,82.6,88.4,95.7,97.1,2,bình tây dạ quẹo
-r1_office_s6,회식,work,8,69,L3,59.4,60.9,82.6,85.5,91.3,92.8,5,cụng lọc mất tiêu phần trăm đô
+r1_spa_s1,살살요,life·travel,8,57,L3,66.7,68.4,82.5,86.0,91.2,91.2,4,hu nhột nằm xuống thả lỏng
+r1_rooftop_s2,깎았더니 더 받았다,life·travel,8,67,L3,59.7,64.2,82.1,91.0,92.5,97.0,2,mến rưỡi nha
 r1_rooftop_s5,소원,love,8,66,L3,56.1,59.1,81.8,84.8,95.5,98.5,1,ước lẹ
 r1_pharmacy_s1,약국,life,8,71,L3,64.8,67.6,81.7,85.9,94.4,98.6,1,chè
 r1_market_s4,호텔엔 두리안 금지,life·travel,8,70,L3,61.4,62.9,81.4,87.1,94.3,100.0,0,
 r1_moto_s7,공항까지,travel,8,70,L3,54.3,62.9,81.4,88.6,94.3,95.7,3,lề sân bay yên nha
 r1_lixi_s1,세뱃돈,culture,8,64,L3,57.8,60.9,81.2,87.5,90.6,90.6,3,lì xì sinh đôi tài
 r1_bookstore_s1,베트남어 책,love·study,8,73,L3,65.8,67.1,80.8,89.0,93.2,98.6,1,sách học
-r1_bank_s1,ATM 앞에서,life,8,67,L3,61.2,65.7,80.6,83.6,91.0,94.0,4,hàn hàn hông hàn hả vỗ tay
-r1_gym_s1,역기,life,8,67,L3,55.2,55.2,80.6,80.6,92.5,98.5,1,ợt
 r1_boat_s1,내 모자,travel,8,62,L3,51.6,51.6,80.6,83.9,90.3,95.2,2,ghe ơi nón
 r1_interview_s1,면접,work,8,55,L3,61.8,61.8,80.0,85.5,94.5,94.5,3,cãi lộn mươi lăm rành hông
 r1_balut_s1,오리알,life·travel,8,82,L3,62.2,63.4,79.3,85.4,95.1,97.6,2,bổ húp
-r1_moto_s5,자전거는 맨날 타요,travel,8,77,L3,54.5,57.1,79.2,83.1,90.9,90.9,5,hàn con sắp tông tông tứ tung xe đạp
-r1_chat_s15,0 하나 더,friends,8,70,L3,62.9,64.3,78.6,88.6,90.0,91.4,6,ba chục bấm lộn chung nha lẩu một triệu trăm ngàn
+r1_airport_s2,무게 초과,travel,8,71,L3,52.1,57.7,78.9,91.5,94.4,95.8,3,lố vali áo khoác
 r1_home_s7,한국 배우,life,8,70,L3,64.3,64.3,78.6,85.7,92.9,92.9,4,chữ ký con giống hàn hàn ghê
 r1_home_s6,에어컨 리모컨,life,8,65,L3,61.5,63.1,78.5,86.2,92.3,98.5,1,tối thui
 r1_office_s2,5번 테이블 잘생긴 오빠,work·love,8,69,L3,58.0,59.4,78.3,85.5,97.1,97.1,2,bàn số nhỏ nhỏ
-r1_home_s1,"할머니, 배불러요",life·travel,8,72,L3,61.1,61.1,77.8,83.3,91.7,93.1,5,chè mập ú thôi nha thương nha ốm
 r1_wedding_s1,축하합니다,friends·life,8,62,L3,64.5,69.4,77.4,83.9,91.9,95.2,2,bao thư chú rể
 r1_cinema_s1,커플석,love·travel,8,62,L3,56.5,58.1,77.4,88.7,91.9,98.4,1,trống hông
 r1_birthday_s1,생일 케이크,friends,8,66,L3,62.1,63.6,77.3,86.4,93.9,93.9,3,cảm động mít đèn cầy
 r1_parking_s1,주차표,travel,8,66,L3,47.0,47.0,77.3,84.8,92.4,93.9,3,chìa nguyên bãi tít tít
+r1_lottery_s1,복권 한 장,life·travel,8,65,L3,61.5,63.1,76.9,90.8,93.8,95.4,2,cào trăm ngàn
 r1_tailor_s2,치수,love,8,56,L3,48.2,48.2,76.8,87.5,92.9,94.6,1,đo
 r1_chat_s8,잘못 보낸 메시지,friends·life,8,67,L3,47.8,52.2,76.1,86.6,94.0,94.0,3,gửi lộn mặn thiệt hông
 r1_office_s1,12층? 21층!,travel·work,8,67,L3,56.7,59.7,74.6,79.1,95.5,95.5,3,nói lộn sân thượng thang máy
 r1_rand_s8,오늘 날씨 어때요?,chat,8,45,L3,46.7,51.1,73.3,84.4,93.3,95.6,2,dày máy lạnh
-r1_beach_s2,선크림,love·travel,8,80,L3,50.0,55.0,72.5,80.0,90.0,92.5,4,bôi dày nắng tí rát
 r1_moto_s8,뒤에 타요,love·travel,8,65,L3,56.9,58.5,72.3,81.5,93.8,95.4,3,chật hả eo eo em
 r1_cafe_s1,덜 달게… 덜 맛있게?,life·friends,8,59,L3,49.2,52.5,69.5,76.3,93.2,98.3,1,ngon hả
+r1_rain_s2,같이 타요,love·travel,8,65,L4,70.8,73.8,89.2,89.2,90.8,96.9,2,hoảng nhất hả
+r1_rooftop_s3,한국 가수인 줄,culture·friends,8,72,L4,61.1,62.5,88.9,90.3,91.7,94.4,4,hàn hàn nha karaoke ký tên
+r1_chat_s5,집주인 할머니의 음성 메시지,life,8,70,L4,64.3,65.7,88.6,91.4,91.4,95.7,3,hũ mắm nêm sớm nha
+r1_home_s5,이제 너도 한식구,life·friends,8,71,L4,73.2,73.2,87.3,90.1,93.0,97.2,2,con cháu ủa sao
 r1_rand_s6,오늘 저녁 뭐 먹어요?,chat,8,46,L4,69.6,71.7,87.0,87.0,89.1,95.7,1,ăn cay
 r1_rooftop_s4,아침 체조밖에 못 추는데,culture·friends,8,69,L4,47.8,53.6,87.0,89.9,89.9,95.7,3,hip hop thể dục
-r1_tet_s1,세뱃돈,friends·life,8,66,L4,63.6,66.7,84.8,87.9,89.4,90.9,6,chu đáo hàn lì lì xì vui khỏe xì xếp hàng
+r1_chat_s12,할머니의 페이스북,life,8,70,L4,70.0,71.4,85.7,91.4,92.9,94.3,4,há hốc like like hình đăng hình
+r1_tailor_s1,아오자이,life·travel,8,70,L4,58.6,58.6,85.7,91.4,92.9,95.7,3,mai nha thước đo
 r1_sns_s2,고양이 사진에 단 댓글,chat,8,38,L4,47.4,55.3,84.2,84.2,89.5,97.4,1,haha
-r1_market_s2,매운 거 잘 먹어요(?),life·travel,8,63,L4,63.5,63.5,82.5,84.1,88.9,90.5,5,lè mía ăn cay ơi cay ớt hiểm
-r1_school_s2,칠판 앞으로 불려 나감,study·friends,8,66,L4,51.5,54.5,81.8,86.4,89.4,92.4,5,hàn im đằng sinh viên vô lớp ủa lộn
+r1_bus_s1,이 버스 맞아요?,travel,8,75,L4,58.7,61.3,84.0,92.0,93.3,94.7,4,bến thành hông sáu ngàn trạm ăn quán
+r1_moto_s4,7천 동에 50만 동 지폐,travel·life,8,74,L4,62.2,66.2,82.4,90.5,91.9,97.3,2,bến thành tiền lẻ
+r1_beach_s1,부표까지,love·travel,8,71,L4,59.2,63.4,81.7,91.5,93.0,97.2,2,vậy đua vọp
 r1_text_s6,점심 뭐 먹지,chat,8,48,L4,56.2,58.3,81.2,81.2,87.5,100.0,0,
+r1_bank_s1,ATM 앞에서,life,8,67,L4,61.2,65.7,80.6,83.6,91.0,94.0,4,hàn hàn hông hàn hả vỗ tay
+r1_gym_s1,역기,life,8,67,L4,55.2,55.2,80.6,80.6,92.5,98.5,1,ợt
 r1_cafe_s2,채소를 다 넣었더니,life·travel,8,56,L4,60.7,66.1,80.4,83.9,87.5,92.9,3,tái tái nha vô tô
-r1_food_s1,안 맵게요,life·travel,8,66,L4,68.2,69.7,80.3,83.3,84.8,90.9,5,bún bò cay hông cay nha hàn ăn hông
 r1_clinic_s1,어디가 아파요,life,8,61,L4,63.9,65.6,78.7,83.6,86.9,90.2,4,dầm múa sốt hông thanh nha
 r1_moto_s9,헬멧,travel,8,64,L4,56.2,57.8,78.1,84.4,89.1,92.2,2,con đội nồi
-r1_home_s2,비밀번호는 '할머니가 너 예뻐해',life·travel,8,63,L4,57.1,60.3,74.6,84.1,87.3,90.5,5,bathuongcon bathuongconnhieu dấu nha pass wifi
 r1_durian_s1,두리안,friends,8,59,L4,57.6,57.6,72.9,78.0,88.1,96.6,2,ghê nha xì
+r1_beach_s2,선크림,love·travel,8,80,L4,50.0,55.0,72.5,80.0,90.0,92.5,4,bôi dày nắng tí rát
+r1_bus_s2,자리 양보,travel,8,65,L4 밖,58.5,61.5,87.7,90.8,90.8,92.3,5,kẹo lố mươi lăm trạm ăn lẹ
 r1_market_s6,옷 사이즈,travel·life,8,68,L4 밖,57.4,60.3,85.3,85.3,89.7,89.7,6,chật hàn mập dữ size size m xxl
+r1_tet_s1,세뱃돈,friends·life,8,66,L4 밖,63.6,66.7,84.8,87.9,89.4,90.9,6,chu đáo hàn lì lì xì vui khỏe xì xếp hàng
+r1_office_s6,회식,work,8,69,L4 밖,59.4,60.9,82.6,85.5,91.3,92.8,5,cụng lọc mất tiêu phần trăm đô
+r1_market_s2,매운 거 잘 먹어요(?),life·travel,8,63,L4 밖,63.5,63.5,82.5,84.1,88.9,90.5,5,lè mía ăn cay ơi cay ớt hiểm
+r1_school_s2,칠판 앞으로 불려 나감,study·friends,8,66,L4 밖,51.5,54.5,81.8,86.4,89.4,92.4,5,hàn im đằng sinh viên vô lớp ủa lộn
 r1_moto_s2,'네' 했을 뿐인데,travel,8,62,L4 밖,61.3,61.3,80.6,82.3,83.9,88.7,5,anh dạ hình nha một triệu sim sạc
 r1_rooftop_s1,'요!'는 원샷,culture·friends,8,61,L4 밖,60.7,65.6,80.3,82.0,88.5,88.5,6,bia cạn ly cụng phần trăm ăn ốc ốc
+r1_food_s1,안 맵게요,life·travel,8,66,L4 밖,68.2,69.7,80.3,83.3,84.8,90.9,5,bún bò cay hông cay nha hàn ăn hông
+r1_moto_s5,자전거는 맨날 타요,travel,8,77,L4 밖,54.5,57.1,79.2,83.1,90.9,90.9,5,hàn con sắp tông tông tứ tung xe đạp
+r1_chat_s15,0 하나 더,friends,8,70,L4 밖,62.9,64.3,78.6,88.6,90.0,91.4,6,ba chục bấm lộn chung nha lẩu một triệu trăm ngàn
 r1_moto_s1,벤탄? 벤째?,travel·life,8,70,L4 밖,55.7,60.0,78.6,85.7,85.7,88.6,6,app hông bến thành bến tre dạ lộn hiện điểm trăm ngàn
+r1_home_s1,"할머니, 배불러요",life·travel,8,72,L4 밖,61.1,61.1,77.8,83.3,91.7,93.1,5,chè mập ú thôi nha thương nha ốm
+r1_home_s2,비밀번호는 '할머니가 너 예뻐해',life·travel,8,63,L4 밖,57.1,60.3,74.6,84.1,87.3,90.5,5,bathuongcon bathuongconnhieu dấu nha pass wifi
 r1_chat_s2,단톡방 사고,friends,8,63,L4 밖,50.8,52.4,71.4,82.5,88.9,88.9,6,dở ghê dở muốn gõ minh hát sticker thu hồi

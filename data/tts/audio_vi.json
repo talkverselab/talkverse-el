@@ -7816,8 +7816,8 @@
 "speaker": "am",
 "emotion": "surprised",
 "key": "audio/vi/r1_park_s1/05_m.mp4",
-"sha1": "5f400892508ff33590cd97bf06ca689b0d492d57",
-"ms": 3800
+"sha1": "e3267e412c118dfddefdbad1b74042fd064ade31",
+"ms": 5200
 },
 {
 "turn": 5,
@@ -7825,8 +7825,8 @@
 "speaker": "af",
 "emotion": "surprised",
 "key": "audio/vi/r1_park_s1/05_f.mp4",
-"sha1": "805bd1610cec675439113d37522165de8a0174d1",
-"ms": 3200
+"sha1": "f6b4ec5936325f0f02c9fb53f82bc32600136309",
+"ms": 4600
 },
 {
 "turn": 6,
@@ -7834,8 +7834,8 @@
 "speaker": "thu",
 "emotion": "shy",
 "key": "audio/vi/r1_park_s1/06_m.mp4",
-"sha1": "4b3a13d9ba6df145969eea536929c5a589ce7d40",
-"ms": 2437
+"sha1": "ddce1cd72fdf267441611822c002a6ea3d8a1e02",
+"ms": 2634
 },
 {
 "turn": 6,
@@ -7843,8 +7843,8 @@
 "speaker": "khoa",
 "emotion": "teasing",
 "key": "audio/vi/r1_park_s1/06_f.mp4",
-"sha1": "a0d28661143246e44934bfc7df4def9ef559058d",
-"ms": 2282
+"sha1": "99e119d5b85e08656b97d8c0ff17393ad1d0fa61",
+"ms": 2664
 },
 {
 "turn": 7,
@@ -10918,8 +10918,8 @@
 "speaker": "woman_y",
 "emotion": "shout",
 "key": "audio/vi/r1_spa_s1/07_m.mp4",
-"sha1": "98ec4d43719d007e847222bfccb81bc6db73e46b",
-"ms": 3100
+"sha1": "ff127e72b7b198848c26a1ae2336efeaba0de35c",
+"ms": 1656
 },
 {
 "turn": 7,
@@ -10927,8 +10927,8 @@
 "speaker": "woman_y",
 "emotion": "shout",
 "key": "audio/vi/r1_spa_s1/07_f.mp4",
-"sha1": "98ec4d43719d007e847222bfccb81bc6db73e46b",
-"ms": 3100
+"sha1": "b69a08364cca2cf1e7de0222ff3417f664ac6e05",
+"ms": 1773
 },
 {
 "turn": 8,
@@ -10936,8 +10936,8 @@
 "speaker": "am",
 "emotion": "flustered",
 "key": "audio/vi/r1_spa_s1/08_m.mp4",
-"sha1": "aaaf79fcbf11f22089f5802c370b9412f5fbcfa1",
-"ms": 2208
+"sha1": "e494ebd3487649d5c2ec7dc3c0082d26250e5fb0",
+"ms": 2117
 },
 {
 "turn": 8,
@@ -10945,8 +10945,8 @@
 "speaker": "af",
 "emotion": "flustered",
 "key": "audio/vi/r1_spa_s1/08_f.mp4",
-"sha1": "1b997e6a5191dd16d4d35e8bd491fed98597eea0",
-"ms": 2047
+"sha1": "731fdf88ccfdb775d729f8305c705568dcff3e7f",
+"ms": 1862
 }
 ],
 "r1_store_s1": [
