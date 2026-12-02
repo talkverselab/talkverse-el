@@ -102,6 +102,9 @@ class Dialogue {
   /// 절벽구간 단계(L1~L4, 편 파일의 `cliff`). 옛 묶음은 빈 문자열.
   final String cliff;
 
+  /// 이용권 없이 열리는 편(편 파일의 `free`). L1 의 절반과 L2·L3·L4(여행) 다섯 편씩 — 서버 원고로 바꿀 수 있다.
+  final bool free;
+
   /// 편 참조 문자열 — 지도·이어서 읽기·장면 컷 매니페스트가 쓰는 값.
   String get ref => key ?? '$id';
 
@@ -117,6 +120,7 @@ class Dialogue {
     this.targets = const [],
     this.domain = '',
     this.cliff = '',
+    this.free = false,
   }) : sceneM = scene;
 
   static List<Lemma>? _lemmas(dynamic v) =>
@@ -134,6 +138,7 @@ class Dialogue {
     return Dialogue(
       domain: domain,
       cliff: j['cliff'] as String? ?? '',
+      free: j['free'] == true,
       key: j['id'] as String,
       scene: j['scene'] as String? ?? '',
       sceneF: j['scene_f'] as String?,

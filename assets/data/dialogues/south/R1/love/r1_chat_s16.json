@@ -271,5 +271,6 @@
  "scene_f": "채팅. 귀국 전날 밤, 그가 학습자 신발 속에 편지를 숨겨 두었는데 베트남어가 어려워 못 읽는다",
  "b_gender_f": "male",
  "f_written": true,
- "cliff": "L2"
+ "cliff": "L2",
+ "free": true
 }

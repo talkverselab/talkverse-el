@@ -1,0 +1,33 @@
+{
+ "L1": [
+  "r1_rand_s2",
+  "r1_text_s9",
+  "r1_chat_s10",
+  "r1_park_s2",
+  "r1_tutor_s1",
+  "r1_palm_s1",
+  "r1_office_s3",
+  "r1_rand_s4"
+ ],
+ "L2": [
+  "r1_school_s3",
+  "r1_bakery_s1",
+  "r1_laundry_s1",
+  "r1_chat_s16",
+  "r1_market_s3"
+ ],
+ "L3": [
+  "r1_office_s2",
+  "r1_interview_s1",
+  "r1_moto_s7",
+  "r1_cafe_s1",
+  "r1_rooftop_s5"
+ ],
+ "L4": [
+  "r1_moto_s1",
+  "r1_train_s1",
+  "r1_moto_s9",
+  "r1_airport_s2",
+  "r1_moto_s2"
+ ]
+}

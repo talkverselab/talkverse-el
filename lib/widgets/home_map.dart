@@ -274,7 +274,7 @@ class _PlacePanel extends StatelessWidget {
                                         Text('${repo.label} · ${d.lines.length}줄', style: const TextStyle(fontSize: 11, color: AppTheme.muted)),
                                       ]),
                                     ),
-                                    Icon(Locks.repo(repo) ? Icons.lock_rounded : isDone ? Icons.check_circle_rounded : Icons.chevron_right_rounded, color: isDone ? AppTheme.langVi : AppTheme.muted),
+                                    Icon(Locks.episode(repo, d) ? Icons.lock_rounded : isDone ? Icons.check_circle_rounded : Icons.chevron_right_rounded, color: isDone ? AppTheme.langVi : AppTheme.muted),
                                   ]),
                                 ),
                               ),

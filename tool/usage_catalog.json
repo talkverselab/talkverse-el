@@ -1,5 +1,5 @@
 {
- "build": 196,
+ "build": 197,
  "pages": [
   {
    "page": "r1_cafe_s1",
@@ -8,7 +8,7 @@
   },
   {
    "page": "r1_market_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "막(mắc)! 할 줄 아네?"
   },
   {
@@ -18,17 +18,17 @@
   },
   {
    "page": "r1_rooftop_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "'요!'는 원샷"
   },
   {
    "page": "r1_park_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "제 사진만 찍었어요?"
   },
   {
    "page": "r1_home_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "할머니, 배불러요"
   },
   {
@@ -38,37 +38,37 @@
   },
   {
    "page": "r1_market_s2",
-   "tier": "free",
+   "tier": "pro",
    "title": "매운 거 잘 먹어요(?)"
   },
   {
    "page": "r1_cafe_s2",
-   "tier": "free",
+   "tier": "pro",
    "title": "채소를 다 넣었더니"
   },
   {
    "page": "r1_home_s2",
-   "tier": "free",
+   "tier": "pro",
    "title": "비밀번호는 '할머니가 너 예뻐해'"
   },
   {
    "page": "r1_school_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "그 말부터 가르쳐 줘요"
   },
   {
    "page": "r1_office_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "12층? 21층!"
   },
   {
    "page": "r1_moto_s3",
-   "tier": "free",
+   "tier": "pro",
    "title": "벌써 베트남이 좋아요"
   },
   {
    "page": "r1_home_s3",
-   "tier": "free",
+   "tier": "pro",
    "title": "혼자 왔는데 신혼방"
   },
   {
@@ -78,7 +78,7 @@
   },
   {
    "page": "r1_rooftop_s2",
-   "tier": "free",
+   "tier": "pro",
    "title": "깎았더니 더 받았다"
   },
   {
@@ -88,27 +88,27 @@
   },
   {
    "page": "r1_cafe_s3",
-   "tier": "free",
+   "tier": "pro",
    "title": "어제 우는 거 봤어요"
   },
   {
    "page": "r1_moto_s4",
-   "tier": "free",
+   "tier": "pro",
    "title": "7천 동에 50만 동 지폐"
   },
   {
    "page": "r1_rooftop_s3",
-   "tier": "free",
+   "tier": "pro",
    "title": "한국 가수인 줄"
   },
   {
    "page": "r1_park_s3",
-   "tier": "free",
+   "tier": "pro",
    "title": "개 열 마리와 인생 사진"
   },
   {
    "page": "r1_school_s2",
-   "tier": "free",
+   "tier": "pro",
    "title": "칠판 앞으로 불려 나감"
   },
   {
@@ -118,27 +118,27 @@
   },
   {
    "page": "r1_moto_s5",
-   "tier": "free",
+   "tier": "pro",
    "title": "자전거는 맨날 타요"
   },
   {
    "page": "r1_market_s4",
-   "tier": "free",
+   "tier": "pro",
    "title": "호텔엔 두리안 금지"
   },
   {
    "page": "r1_cafe_s4",
-   "tier": "free",
+   "tier": "pro",
    "title": "우산이 두 개인 이유"
   },
   {
    "page": "r1_home_s5",
-   "tier": "free",
+   "tier": "pro",
    "title": "이제 너도 한식구"
   },
   {
    "page": "r1_rooftop_s4",
-   "tier": "free",
+   "tier": "pro",
    "title": "아침 체조밖에 못 추는데"
   },
   {
@@ -148,72 +148,72 @@
   },
   {
    "page": "r1_lixi_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "세뱃돈"
   },
   {
    "page": "r1_midautumn_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "등불"
   },
   {
    "page": "r1_pagoda_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "점괘"
   },
   {
    "page": "r1_birthday_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "생일 케이크"
   },
   {
    "page": "r1_chat_s15",
-   "tier": "free",
+   "tier": "pro",
    "title": "0 하나 더"
   },
   {
    "page": "r1_chat_s2",
-   "tier": "free",
+   "tier": "pro",
    "title": "단톡방 사고"
   },
   {
    "page": "r1_chat_s8",
-   "tier": "free",
+   "tier": "pro",
    "title": "잘못 보낸 메시지"
   },
   {
    "page": "r1_durian_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "두리안"
   },
   {
    "page": "r1_karaoke_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "내 차례"
   },
   {
    "page": "r1_photo_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "사진"
   },
   {
    "page": "r1_tet_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "세뱃돈"
   },
   {
    "page": "r1_tet_s2",
-   "tier": "free",
+   "tier": "pro",
    "title": "첫 손님"
   },
   {
    "page": "r1_wedding_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "축하합니다"
   },
   {
    "page": "r1_alley_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "외상 커피"
   },
   {
@@ -223,67 +223,67 @@
   },
   {
    "page": "r1_balut_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "오리알"
   },
   {
    "page": "r1_bank_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "ATM 앞에서"
   },
   {
    "page": "r1_barber_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "조금만요"
   },
   {
    "page": "r1_blackout_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "정전"
   },
   {
    "page": "r1_chat_s12",
-   "tier": "free",
+   "tier": "pro",
    "title": "할머니의 페이스북"
   },
   {
    "page": "r1_chat_s5",
-   "tier": "free",
+   "tier": "pro",
    "title": "집주인 할머니의 음성 메시지"
   },
   {
    "page": "r1_clinic_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "어디가 아파요"
   },
   {
    "page": "r1_cooking_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "한 숟가락"
   },
   {
    "page": "r1_food_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "안 맵게요"
   },
   {
    "page": "r1_gym_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "역기"
   },
   {
    "page": "r1_home_s6",
-   "tier": "free",
+   "tier": "pro",
    "title": "에어컨 리모컨"
   },
   {
    "page": "r1_home_s7",
-   "tier": "free",
+   "tier": "pro",
    "title": "한국 배우"
   },
   {
    "page": "r1_home_s8",
-   "tier": "free",
+   "tier": "pro",
    "title": "떠나는 날"
   },
   {
@@ -293,62 +293,62 @@
   },
   {
    "page": "r1_lottery_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "복권 한 장"
   },
   {
    "page": "r1_pharmacy_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "약국"
   },
   {
    "page": "r1_sim_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "좋은 번호"
   },
   {
    "page": "r1_spa_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "살살요"
   },
   {
    "page": "r1_store_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "봉투 주세요"
   },
   {
    "page": "r1_tailor_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "아오자이"
   },
   {
    "page": "r1_beach_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "부표까지"
   },
   {
    "page": "r1_beach_s2",
-   "tier": "free",
+   "tier": "pro",
    "title": "선크림"
   },
   {
    "page": "r1_bookstore_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "베트남어 책"
   },
   {
    "page": "r1_bus_s3",
-   "tier": "free",
+   "tier": "pro",
    "title": "어깨"
   },
   {
    "page": "r1_cafe_s5",
-   "tier": "free",
+   "tier": "pro",
    "title": "그 자리는 제 자리예요"
   },
   {
    "page": "r1_chat_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "잘못 보낸 사진"
   },
   {
@@ -358,12 +358,12 @@
   },
   {
    "page": "r1_chat_s11",
-   "tier": "free",
+   "tier": "pro",
    "title": "음성 메시지"
   },
   {
    "page": "r1_chat_s13",
-   "tier": "free",
+   "tier": "pro",
    "title": "영화관 앞"
   },
   {
@@ -373,77 +373,77 @@
   },
   {
    "page": "r1_chat_s17",
-   "tier": "free",
+   "tier": "pro",
    "title": "같은 달"
   },
   {
    "page": "r1_chat_s4",
-   "tier": "free",
+   "tier": "pro",
    "title": "언어교류앱 첫 메시지"
   },
   {
    "page": "r1_chat_s7",
-   "tier": "free",
+   "tier": "pro",
    "title": "창밖을 봐요"
   },
   {
    "page": "r1_chat_s9",
-   "tier": "free",
+   "tier": "pro",
    "title": "부탁해요?"
   },
   {
    "page": "r1_cinema_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "커플석"
   },
   {
    "page": "r1_flower_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "노란 장미"
   },
   {
    "page": "r1_food_s2",
-   "tier": "free",
+   "tier": "pro",
    "title": "제가 낼게요"
   },
   {
    "page": "r1_grab_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "별점 다섯 개"
   },
   {
    "page": "r1_library_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "쪽지"
   },
   {
    "page": "r1_market_s7",
-   "tier": "free",
+   "tier": "pro",
    "title": "꽃다발"
   },
   {
    "page": "r1_moto_s8",
-   "tier": "free",
+   "tier": "pro",
    "title": "뒤에 타요"
   },
   {
    "page": "r1_park_s4",
-   "tier": "free",
+   "tier": "pro",
    "title": "강아지 핑계"
   },
   {
    "page": "r1_park_s5",
-   "tier": "free",
+   "tier": "pro",
    "title": "달리기"
   },
   {
    "page": "r1_rain_s2",
-   "tier": "free",
+   "tier": "pro",
    "title": "같이 타요"
   },
   {
    "page": "r1_river_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "마지막 단어"
   },
   {
@@ -453,7 +453,7 @@
   },
   {
    "page": "r1_tailor_s2",
-   "tier": "free",
+   "tier": "pro",
    "title": "치수"
   },
   {
@@ -463,22 +463,22 @@
   },
   {
    "page": "r1_chat_s18",
-   "tier": "free",
+   "tier": "pro",
    "title": "약해요"
   },
   {
    "page": "r1_school_s4",
-   "tier": "free",
+   "tier": "pro",
    "title": "숙제"
   },
   {
    "page": "r1_school_s5",
-   "tier": "free",
+   "tier": "pro",
    "title": "시험"
   },
   {
    "page": "r1_airport_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "내 캐리어"
   },
   {
@@ -488,57 +488,57 @@
   },
   {
    "page": "r1_boat_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "내 모자"
   },
   {
    "page": "r1_bus_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "이 버스 맞아요?"
   },
   {
    "page": "r1_bus_s2",
-   "tier": "free",
+   "tier": "pro",
    "title": "자리 양보"
   },
   {
    "page": "r1_chat_s14",
-   "tier": "free",
+   "tier": "pro",
    "title": "잠긴 문"
   },
   {
    "page": "r1_chat_s3",
-   "tier": "free",
+   "tier": "pro",
    "title": "배달 기사의 메시지"
   },
   {
    "page": "r1_coconut_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "코코넛"
   },
   {
    "page": "r1_hotel_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "방 키를 잃어버렸어요"
   },
   {
    "page": "r1_market_s5",
-   "tier": "free",
+   "tier": "pro",
    "title": "다섯 개가 오십 개"
   },
   {
    "page": "r1_market_s6",
-   "tier": "free",
+   "tier": "pro",
    "title": "옷 사이즈"
   },
   {
    "page": "r1_market_s8",
-   "tier": "free",
+   "tier": "pro",
    "title": "살아 있는 생선"
   },
   {
    "page": "r1_moto_s6",
-   "tier": "free",
+   "tier": "pro",
    "title": "길 건너기"
   },
   {
@@ -558,22 +558,22 @@
   },
   {
    "page": "r1_parking_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "주차표"
   },
   {
    "page": "r1_postoffice_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "엽서"
   },
   {
    "page": "r1_rain_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "비 오는 날 우비"
   },
   {
    "page": "r1_taxi_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "길 안내"
   },
   {
@@ -583,12 +583,12 @@
   },
   {
    "page": "r1_visa_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "여권 사진"
   },
   {
    "page": "r1_chat_s6",
-   "tier": "free",
+   "tier": "pro",
    "title": "읽씹의 이유"
   },
   {
@@ -603,32 +603,32 @@
   },
   {
    "page": "r1_office_s4",
-   "tier": "free",
+   "tier": "pro",
    "title": "휴가 신청"
   },
   {
    "page": "r1_office_s5",
-   "tier": "free",
+   "tier": "pro",
    "title": "면접"
   },
   {
    "page": "r1_office_s6",
-   "tier": "free",
+   "tier": "pro",
    "title": "회식"
   },
   {
    "page": "r1_office_s7",
-   "tier": "free",
+   "tier": "pro",
    "title": "화상 회의"
   },
   {
    "page": "r1_office_s8",
-   "tier": "free",
+   "tier": "pro",
    "title": "마이크"
   },
   {
    "page": "r1_rand_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "배고픈 밤 음식 얘기"
   },
   {
@@ -638,7 +638,7 @@
   },
   {
    "page": "r1_rand_s3",
-   "tier": "free",
+   "tier": "pro",
    "title": "공부 포기하려다 만남"
   },
   {
@@ -648,122 +648,122 @@
   },
   {
    "page": "r1_rand_s5",
-   "tier": "free",
+   "tier": "pro",
    "title": "심쿵 인사"
   },
   {
    "page": "r1_rand_s6",
-   "tier": "free",
+   "tier": "pro",
    "title": "오늘 저녁 뭐 먹어요?"
   },
   {
    "page": "r1_rand_s7",
-   "tier": "free",
+   "tier": "pro",
    "title": "베트남어 공부 중이에요"
   },
   {
    "page": "r1_rand_s8",
-   "tier": "free",
+   "tier": "pro",
    "title": "오늘 날씨 어때요?"
   },
   {
    "page": "r1_rand_s9",
-   "tier": "free",
+   "tier": "pro",
    "title": "요즘 뭐 봐요?"
   },
   {
    "page": "r1_rand_s10",
-   "tier": "free",
+   "tier": "pro",
    "title": "몇 살이에요?"
   },
   {
    "page": "r1_sns_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "댓글로 시작된 반미 이야기"
   },
   {
    "page": "r1_sns_s2",
-   "tier": "free",
+   "tier": "pro",
    "title": "고양이 사진에 단 댓글"
   },
   {
    "page": "r1_sns_s3",
-   "tier": "free",
+   "tier": "pro",
    "title": "여행 사진 디엠"
   },
   {
    "page": "r1_sns_s4",
-   "tier": "free",
+   "tier": "pro",
    "title": "노래 추천 디엠"
   },
   {
    "page": "r1_sns_s5",
-   "tier": "free",
+   "tier": "pro",
    "title": "커피 사진 댓글"
   },
   {
    "page": "r1_sns_s6",
-   "tier": "free",
+   "tier": "pro",
    "title": "카페 사진 댓글"
   },
   {
    "page": "r1_sns_s7",
-   "tier": "free",
+   "tier": "pro",
    "title": "비 오는 날 디엠"
   },
   {
    "page": "r1_sns_s8",
-   "tier": "free",
+   "tier": "pro",
    "title": "고양이 영상 댓글"
   },
   {
    "page": "r1_sns_s9",
-   "tier": "free",
+   "tier": "pro",
    "title": "식당 추천 댓글"
   },
   {
    "page": "r1_sns_s10",
-   "tier": "free",
+   "tier": "pro",
    "title": "언어 공부 디엠"
   },
   {
    "page": "r1_text_s1",
-   "tier": "free",
+   "tier": "pro",
    "title": "카페 약속"
   },
   {
    "page": "r1_text_s2",
-   "tier": "free",
+   "tier": "pro",
    "title": "음식 사진"
   },
   {
    "page": "r1_text_s3",
-   "tier": "free",
+   "tier": "pro",
    "title": "주말 나들이"
   },
   {
    "page": "r1_text_s4",
-   "tier": "free",
+   "tier": "pro",
    "title": "드라마 추천"
   },
   {
    "page": "r1_text_s5",
-   "tier": "free",
+   "tier": "pro",
    "title": "쇼핑 이야기"
   },
   {
    "page": "r1_text_s6",
-   "tier": "free",
+   "tier": "pro",
    "title": "점심 뭐 먹지"
   },
   {
    "page": "r1_text_s7",
-   "tier": "free",
+   "tier": "pro",
    "title": "주말 약속"
   },
   {
    "page": "r1_text_s8",
-   "tier": "free",
+   "tier": "pro",
    "title": "영화 추천"
   },
   {
@@ -773,7 +773,7 @@
   },
   {
    "page": "r1_text_s10",
-   "tier": "free",
+   "tier": "pro",
    "title": "선물 고민"
   },
   {
@@ -828,52 +828,52 @@
   },
   {
    "page": "flirt_1",
-   "tier": "free",
+   "tier": "pro",
    "title": "축제에서 첫 인사"
   },
   {
    "page": "flirt_2",
-   "tier": "free",
+   "tier": "pro",
    "title": "카페에서 말 걸기"
   },
   {
    "page": "flirt_3",
-   "tier": "free",
+   "tier": "pro",
    "title": "언어교류앱 첫 메시지"
   },
   {
    "page": "flirt_4",
-   "tier": "free",
+   "tier": "pro",
    "title": "칭찬 주고받기"
   },
   {
    "page": "flirt_5",
-   "tier": "free",
+   "tier": "pro",
    "title": "번호 물어보기"
   },
   {
    "page": "flirt_6",
-   "tier": "free",
+   "tier": "pro",
    "title": "음료·춤 권유"
   },
   {
    "page": "flirt_7",
-   "tier": "free",
+   "tier": "pro",
    "title": "어디 살아·뭐 해"
   },
   {
    "page": "flirt_8",
-   "tier": "free",
+   "tier": "pro",
    "title": "데이트 신청"
   },
   {
    "page": "flirt_9",
-   "tier": "free",
+   "tier": "pro",
    "title": "밀당·장난"
   },
   {
    "page": "flirt_10",
-   "tier": "free",
+   "tier": "pro",
    "title": "작별·다음 약속"
   },
   {

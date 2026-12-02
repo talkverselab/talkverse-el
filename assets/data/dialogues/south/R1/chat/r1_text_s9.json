@@ -261,5 +261,6 @@
   "A": "{name}",
   "B": "문자하는 친구(남자)"
  },
- "b_gender_f": "male"
+ "b_gender_f": "male",
+ "free": true
 }

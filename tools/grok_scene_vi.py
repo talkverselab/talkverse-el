@@ -38,6 +38,20 @@ CAST['anh(남자 주인공)'] = ('첨부 4 남자 주인공(호찌민 20대 중�
                          '갈색 로퍼, 가죽 손목시계 — 첨부 1 의 남자와 다른 사람)')
 
 
+# 채팅 편의 상대(B)는 편마다 다른 사람(2026-12-02 사용자 「회화마다 주인공은 다르게」) — 편 id 로 고정해 같은 편의 컷끼리는 같은 사람
+HAIR_F = ['짧은 단발', '하나로 묶은 긴 생머리', '곱슬 단발', '틀어 올린 머리', '앞머리 있는 긴 머리', '짧은 커트 머리']
+HAIR_M = ['짧은 스포츠 머리', '살짝 긴 머리', '곱슬머리', '단정한 가르마 머리', '뒤로 묶은 긴 머리', '아주 짧은 머리']
+TOP = ['노란 티셔츠', '연두색 셔츠', '회색 후드티', '분홍 카디건', '하늘색 줄무늬 티셔츠', '주황색 니트', '남색 청재킷']
+EXTRA = ['', '동그란 안경을 쓴 ', '', '모자를 쓴 ', '']
+
+
+def partner(ep, male):
+    ids = sorted(os.path.basename(f)[:-5] for f in glob.glob(os.path.join(ROOT, 'assets/data/dialogues/south/R1/chat/*.json')))
+    n = ids.index(ep['id']) if ep['id'] in ids else sum(ord(c) for c in ep['id'])
+    hair = (HAIR_M if male else HAIR_F)[n % 6]
+    return f"{EXTRA[n % 5]}{hair}에 {TOP[n % 7]}를 입은 {'20대 남자' if male else '20대 여자'}(이 편에만 나오는 사람 — 시트의 인물과 다른 얼굴)"
+
+
 def who(name):
     if name in CAST: return CAST[name]
     return f'{name}(시트에 없는 조연)'
@@ -56,8 +70,15 @@ def prompt(ep, cuts, part):
     sp = ep['speakers_f'] if hero(ep) else ep['speakers']
     F = FEMALE
     cast = ', '.join(f'{k}={who(v)}' for k, v in sp.items())
+    if ep.get('place') == 'chat':
+        male_b = (ep.get('b_gender_f') if hero(ep) else ep.get('b_gender')) == 'male'
+        cast = f"A={who(sp['A'])}, B={partner(ep, male_b)}"
     lines = [f"{n}. " + ' / '.join(f"{t['speaker']}: {t.get('ko_f', t['ko']) if F else t['ko']}" for t in pair) for n, pair in cuts]
+    # 채팅 편(2026-12-02 사용자 「화면을 반을 짤라서 한명은 침실에서 한명은 거실에서 채팅하는 그림 … 표정변화가 많은걸로」)
+    chat = ("화면을 세로로 반 나눠, 왼쪽은 침실에 있는 A, 오른쪽은 거실에 있는 B. 둘 다 휴대폰으로 채팅 중. "
+            "이 컷의 대사에 맞게 두 사람의 표정과 몸짓을 크게, 컷마다 다르게.\n") if ep.get('place') == 'chat' else ''
     return (f"[SC-{ep['id']}{'-F' if F else ''}-{part}] 지금 바로 이미지 {len(cuts)}장 생성(글 설명 없이 그림만, 컷마다 1장). 첨부 시트 인물 그대로, 점토 인형 톤, 3:2, 글자·말풍선 없음.\n"
+            + chat +
             f"장면: {ep.get('scene_f', ep['scene']) if F else ep['scene']}\n등장: {cast}\n" + '\n'.join(lines))
 
 def imgs_ready(c, want):

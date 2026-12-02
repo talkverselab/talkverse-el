@@ -34,7 +34,7 @@ class _EpisodeScreenState extends State<EpisodeScreen> {
 
   /// 열람 기록 — 잠겨서 안내만 본 편은 세지 않는다.
   void _logView() {
-    if (!Locks.repo(widget.repository)) Usage.dialogue(widget.repository, widget.dialogue);
+    if (!Locks.episode(widget.repository, widget.dialogue)) Usage.dialogue(widget.repository, widget.dialogue);
   }
 
   @override
@@ -65,7 +65,7 @@ class _EpisodeScreenState extends State<EpisodeScreen> {
           ),
           const Divider(height: 1, color: AppTheme.line),
           // 이용권 잠금(PAYWALL_SPEC §2) — 잠긴 편은 리더 대신 안내와 결제 단추
-          if (Locks.repo(widget.repository))
+          if (Locks.episode(widget.repository, widget.dialogue))
             Expanded(
               child: Center(
                 child: Padding(

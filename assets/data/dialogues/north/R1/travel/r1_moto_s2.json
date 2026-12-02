@@ -257,5 +257,6 @@
  ],
  "b_gender": "male",
  "f_written": true,
- "cliff": "L4"
+ "cliff": "L4",
+ "free": true
 }

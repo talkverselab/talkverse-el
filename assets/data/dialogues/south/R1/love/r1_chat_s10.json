@@ -247,5 +247,6 @@
  "scene_f": "채팅. 그가 프로필 사진을 바꿨는데, 사진 속 손이 학습자 손이다",
  "b_gender_f": "male",
  "f_written": true,
- "cliff": "L1"
+ "cliff": "L1",
+ "free": true
 }

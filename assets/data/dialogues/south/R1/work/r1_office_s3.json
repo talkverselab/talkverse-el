@@ -236,5 +236,6 @@
  ],
  "b_gender": "female",
  "f_written": true,
- "cliff": "L1"
+ "cliff": "L1",
+ "free": true
 }

@@ -186,7 +186,6 @@ class _LevelRow extends StatelessWidget {
         final by = snap.data;
         final n = by == null ? 0 : by.values.fold<int>(0, (a, l) => a + l.where((x) => x.dialogue != null).length);
         if (by != null && n == 0) return const SizedBox.shrink(); // 편이 없는 레벨은 보이지 않는다
-        final locked = Locks.repo(level.repo);
         return Padding(
           padding: const EdgeInsets.only(bottom: 10),
           child: Container(
@@ -217,7 +216,7 @@ class _LevelRow extends StatelessWidget {
                         Text(by == null ? ' ' : '주제 ${by.length}개 · $n편', style: const TextStyle(color: AppTheme.langVi, fontSize: 12, fontWeight: FontWeight.w700)),
                       ]),
                     ),
-                    Icon(locked ? Icons.lock_rounded : Icons.chevron_right_rounded, color: AppTheme.muted),
+                    const Icon(Icons.chevron_right_rounded, color: AppTheme.muted) /* 단계마다 무료 편이 있어 단계에는 자물쇠를 달지 않는다 — 편마다 표시 */,
                   ]),
                 ),
               ),
@@ -354,7 +353,7 @@ class DialogueDomainScreen extends StatelessWidget {
                         title: Text(d.title, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppTheme.ink)),
                         subtitle: Text(d.scene.isNotEmpty ? d.scene : d.lines.first.vi,
                             maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 11.5, color: AppTheme.muted, height: 1.3)),
-                        trailing: Locks.repo(repo)
+                        trailing: Locks.episode(repo, d)
                             ? const Icon(Icons.lock_rounded, color: AppTheme.muted)
                             : isDone
                                 ? const Icon(Icons.check_circle_rounded, color: AppTheme.langVi)
