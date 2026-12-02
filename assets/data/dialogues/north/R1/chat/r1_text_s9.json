@@ -260,5 +260,9 @@
   "B": "문자하는 친구(남자)"
  },
  "b_gender_f": "male",
- "free": true
+ "free": true,
+ "scene_temp": {
+  "m": "r1_chat_s11",
+  "f": "r1_chat_s11_f"
+ }
 }

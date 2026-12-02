@@ -251,5 +251,9 @@
   "A": "{name}",
   "B": "문자하는 친구(남자)"
  },
- "b_gender_f": "male"
+ "b_gender_f": "male",
+ "scene_temp": {
+  "m": "r1_chat_s12",
+  "f": "r1_chat_s12_f"
+ }
 }

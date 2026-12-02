@@ -243,5 +243,9 @@
   "A": "{name}",
   "B": "랜덤 챗방에서 처음 만난 사람(남자)"
  },
- "b_gender_f": "male"
+ "b_gender_f": "male",
+ "scene_temp": {
+  "m": "r1_chat_s7",
+  "f": "r1_chat_s7_f"
+ }
 }

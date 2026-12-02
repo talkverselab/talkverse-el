@@ -205,5 +205,9 @@
   }
  ],
  "f_written": true,
- "cliff": "L2"
+ "cliff": "L2",
+ "scene_temp": {
+  "m": "r1_chat_s16",
+  "f": "r1_chat_s16_f"
+ }
 }

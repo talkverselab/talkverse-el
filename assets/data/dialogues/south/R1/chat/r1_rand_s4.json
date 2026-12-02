@@ -252,5 +252,9 @@
  ],
  "f_written": true,
  "cliff": "L1",
- "free": true
+ "free": true,
+ "scene_temp": {
+  "m": "r1_chat_s4",
+  "f": "r1_chat_s4_f"
+ }
 }
