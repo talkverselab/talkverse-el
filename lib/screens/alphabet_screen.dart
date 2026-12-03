@@ -301,16 +301,16 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
     );
   }
 
-  Widget _chip(SoundWord w, {String? label}) => InkWell(
+  Widget _chip(SoundWord w, {String? label, bool dense = false}) => InkWell(
         borderRadius: BorderRadius.circular(10),
         onTap: () => _say(w),
         child: Container(
-          padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
-          decoration: BoxDecoration(color: AppTheme.card, borderRadius: BorderRadius.circular(10), border: Border.all(color: AppTheme.line)),
+          padding: dense ? const EdgeInsets.symmetric(horizontal: 3, vertical: 3) : const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+          decoration: BoxDecoration(color: AppTheme.card, borderRadius: BorderRadius.circular(dense ? 7 : 10), border: Border.all(color: AppTheme.line)),
           child: Column(mainAxisSize: MainAxisSize.min, mainAxisAlignment: MainAxisAlignment.center, children: [
             if (label != null) Text(label, style: const TextStyle(fontSize: 10.5, fontWeight: FontWeight.w800, color: AppTheme.accentInk)),
-            FittedBox(fit: BoxFit.scaleDown, child: Text(w.w, maxLines: 1, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: AppTheme.ink))),
-            Text(w.ko, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 11.5, color: AppTheme.ink2)),
+            FittedBox(fit: BoxFit.scaleDown, child: Text(w.w, maxLines: 1, style: TextStyle(fontSize: dense ? 13.5 : 18, fontWeight: FontWeight.w800, color: AppTheme.ink))),
+            Text(w.ko, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: dense ? 9.5 : 11.5, color: AppTheme.ink2)),
           ]),
         ),
       );
@@ -327,33 +327,32 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
     for (final k in names.keys) {
       if (_south && k == 'nga') continue;
       final ws = [...?u.tones[k], if (_south && k == 'hoi') ...?u.tones['nga']];
-      if (ws.isNotEmpty) rows.add((_south && k == 'hoi' ? 'hỏi ả · ngã ã' : names[k]!, ws));
+      if (ws.isNotEmpty) rows.add((_south && k == 'hoi' ? 'hỏi  ả' : names[k]!, ws));
     }
     final depth = rows.fold<int>(0, (m, r) => r.$2.length > m ? r.$2.length : m);
     return _box(Icons.volume_up_outlined, '성조별 예시 낱말 · ${_south ? '남부' : '북부'} · 누르면 읽어 줘요', [
-      SingleChildScrollView(
-        scrollDirection: Axis.horizontal,
-        child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          for (final (label, ws) in rows)
-            Padding(
-              padding: const EdgeInsets.only(right: 8),
+      Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        for (final (n, (label, ws)) in rows.indexed)
+          Expanded(
+            child: Padding(
+              padding: EdgeInsets.only(left: n == 0 ? 0 : 4),
               child: Column(children: [
                 Container(
-                  width: 84,
-                  padding: const EdgeInsets.symmetric(vertical: 5),
-                  margin: const EdgeInsets.only(bottom: 6),
-                  decoration: BoxDecoration(color: AppTheme.accent.withValues(alpha: 0.1), borderRadius: BorderRadius.circular(8)),
-                  child: Text(label, textAlign: TextAlign.center, style: const TextStyle(fontSize: 11.5, fontWeight: FontWeight.w800, color: AppTheme.accentInk)),
+                  width: double.infinity,
+                  padding: const EdgeInsets.symmetric(vertical: 4),
+                  margin: const EdgeInsets.only(bottom: 4),
+                  decoration: BoxDecoration(color: AppTheme.accent.withValues(alpha: 0.1), borderRadius: BorderRadius.circular(6)),
+                  child: FittedBox(fit: BoxFit.scaleDown, child: Text(label, maxLines: 1, style: const TextStyle(fontSize: 10.5, fontWeight: FontWeight.w800, color: AppTheme.accentInk))),
                 ),
                 for (var k = 0; k < depth; k++)
                   Padding(
-                    padding: const EdgeInsets.only(bottom: 6),
-                    child: SizedBox(width: 84, height: 58, child: k < ws.length ? _chip(ws[k]) : null),
+                    padding: const EdgeInsets.only(bottom: 4),
+                    child: SizedBox(width: double.infinity, height: 42, child: k < ws.length ? _chip(ws[k], dense: true) : null),
                   ),
               ]),
             ),
-        ]),
-      ),
+          ),
+      ]),
     ]);
   }
 
@@ -382,11 +381,17 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
     'glottal': Offset(107, 203),
   };
 
+  // 모음 그림마다 혀가 가장 높이 올라간 곳(같은 좌표)
+  static const _vowelTop = {
+    'a_vowel': Offset(120, 135), 'eh_vowel': Offset(127, 130), 'i_vowel': Offset(131, 125), 'u': Offset(108, 126),
+    'ih_vowel': Offset(128, 127), 'uh_vowel': Offset(112, 131), 'neutral': Offset(118, 131),
+  };
+
   /// 옆얼굴 그림 — 얼굴이 왼쪽을 보게 뒤집고, 분홍 = 혀와 아래턱, 빨간 점 = 소리 나는 곳.
   Widget _face(String svg, {String? place}) {
-    final spot = _spot[place];
+    final spot = _spot[place] ?? (place == 'vowel' ? _vowelTop[svg] : null);
     return ConstrainedBox(
-      constraints: const BoxConstraints(maxWidth: 240),
+      constraints: const BoxConstraints(maxWidth: 170),
       child: AspectRatio(
         aspectRatio: 173 / 245,
         child: Transform.flip(
@@ -396,13 +401,13 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
               Positioned.fill(child: SvgPicture.asset('assets/images/sagittal/$svg.svg', package: assetPackage, key: ValueKey('sagittal-$svg'), fit: BoxFit.contain)),
               if (spot != null)
                 Positioned(
-                  left: spot.dx / 173 * c.maxWidth - 9,
-                  top: spot.dy / 245 * c.maxHeight - 9,
+                  left: spot.dx / 173 * c.maxWidth - 8,
+                  top: spot.dy / 245 * c.maxHeight - 8,
                   child: Container(
                     key: const ValueKey('artic-spot'),
-                    width: 18,
-                    height: 18,
-                    decoration: BoxDecoration(shape: BoxShape.circle, color: const Color(0xFFE5484D).withValues(alpha: 0.85), border: Border.all(color: Colors.white, width: 2)),
+                    width: 16,
+                    height: 16,
+                    decoration: BoxDecoration(shape: BoxShape.circle, color: const Color(0xFFE5282D), border: Border.all(color: Colors.white, width: 2), boxShadow: const [BoxShadow(color: Color(0x66E5282D), blurRadius: 6, spreadRadius: 2)]),
                   ),
                 ),
             ]),
@@ -420,10 +425,10 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
     const cap = TextStyle(fontSize: 11.5, color: AppTheme.muted);
     return _box(Icons.place_outlined, vowel ? '입 모양과 혀의 자리' : '소리 나는 곳(${_south ? '남부' : '북부'}) · ${_placeKo[place]}', [
       if (svg != null) ...[
-        Center(child: _face(svg, place: vowel ? null : place)),
+        Center(child: _face(svg, place: vowel ? 'vowel' : place)),
         Padding(
           padding: const EdgeInsets.only(top: 4),
-          child: Center(child: Text(vowel ? (vf!.$2 ? '분홍 = 혀와 아래턱 · 가장 가까운 소리의 그림' : '분홍 = 혀와 아래턱') : '분홍 = 혀와 아래턱 · 빨간 점 = 소리 나는 곳', style: cap)),
+          child: Center(child: Text(vowel ? (vf!.$2 ? '분홍 = 혀 · 빨간 점 = 혀가 가장 높은 곳 · 가장 가까운 소리의 그림' : '분홍 = 혀 · 빨간 점 = 혀가 가장 높은 곳') : '분홍 = 혀 · 빨간 점 = 소리 나는 곳', style: cap)),
         ),
       ],
       if (vowel) ...[

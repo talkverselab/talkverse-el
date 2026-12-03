@@ -1,7 +1,9 @@
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 
+import '../core/embed_env.dart';
 import '../core/theme.dart';
 import '../services/script_sync.dart';
 
@@ -50,6 +52,7 @@ class _AboutScreenState extends State<AboutScreen> {
               for (var i = 0; i < levels.length; i++) _LevelCard(levels[i], _levelColors[i % _levelColors.length]),
               const SizedBox(height: 12),
               const _H('2. 절벽구간'),
+              _CliffChart(levels),
               _CliffTable(levels, d['cap'] as int),
               const SizedBox(height: 18),
               const _H('3. 어떻게 나눴나'),
@@ -181,4 +184,100 @@ class _CliffTable extends StatelessWidget {
       ]),
     );
   }
+}
+
+/// 절벽 그래프: 가로 = 낱말 순위, 세로 = 대화에서 아는 낱말의 비율(누적 %). 단계 경계마다 세로줄과 점.
+class _CliffChart extends StatelessWidget {
+  final List<Map<String, dynamic>> levels;
+  const _CliffChart(this.levels);
+
+  static final Future<List<Offset>> _pts = rootBundle.loadString(assetPath('assets/data/cliff/curve_vi.json')).then((s) => [
+        for (final p in ((jsonDecode(s) as Map<String, dynamic>)['points'] as List)) Offset(((p as List)[0] as num).toDouble(), (p[1] as num).toDouble()),
+      ]);
+
+  @override
+  Widget build(BuildContext context) => FutureBuilder<List<Offset>>(
+        future: _pts,
+        builder: (context, snap) => snap.data == null
+            ? const SizedBox.shrink()
+            : Container(
+                key: const ValueKey('about-cliff-chart'),
+                margin: const EdgeInsets.only(bottom: 10),
+                padding: const EdgeInsets.fromLTRB(8, 12, 12, 8),
+                decoration: BoxDecoration(color: AppTheme.paper, border: Border.all(color: AppTheme.line), borderRadius: BorderRadius.circular(AppTheme.rMd)),
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  AspectRatio(aspectRatio: 1.45, child: CustomPaint(painter: _CliffPainter(snap.data!, levels), size: Size.infinite)),
+                  const Padding(
+                    padding: EdgeInsets.fromLTRB(6, 6, 0, 0),
+                    child: Text('가로 = 자주 쓰는 순서로 센 낱말 수 · 세로 = 대화에서 아는 낱말의 비율', style: TextStyle(color: AppTheme.muted, fontSize: 11, height: 1.4)),
+                  ),
+                ]),
+              ),
+      );
+}
+
+class _CliffPainter extends CustomPainter {
+  final List<Offset> pts;
+  final List<Map<String, dynamic>> levels;
+  _CliffPainter(this.pts, this.levels);
+
+  static const _maxRank = 3200.0;
+
+  void _text(Canvas c, String s, Offset at, {Color color = AppTheme.muted, double size = 10, bool bold = false, bool right = false, bool center = false}) {
+    final tp = TextPainter(text: TextSpan(text: s, style: TextStyle(color: color, fontSize: size, fontWeight: bold ? FontWeight.w800 : FontWeight.w500)), textDirection: TextDirection.ltr)..layout();
+    tp.paint(c, at - Offset(right ? tp.width : center ? tp.width / 2 : 0, 0));
+  }
+
+  @override
+  void paint(Canvas c, Size size) {
+    const l = 30.0, b = 18.0, t = 14.0;
+    final w = size.width - l, h = size.height - b - t;
+    Offset at(double rank, double pct) => Offset(l + rank / _maxRank * w, t + (1 - pct / 100) * h);
+    final grid = Paint()..color = AppTheme.line..strokeWidth = 1;
+    for (final p in [0, 25, 50, 75, 100]) {
+      c.drawLine(at(0, p.toDouble()), at(_maxRank, p.toDouble()), grid);
+      _text(c, '$p%', at(0, p.toDouble()) + const Offset(-4, -6), right: true);
+    }
+    for (final r in [1000, 2000, 3000]) {
+      _text(c, _n(r), at(r.toDouble(), 0) + const Offset(0, 4), center: true);
+    }
+    // 단계별 색 띠와 곡선
+    var from = 0.0;
+    for (var i = 0; i < levels.length; i++) {
+      final to = (levels[i]['to'] as int).toDouble();
+      final col = _levelColors[i % _levelColors.length];
+      final seg = [for (final p in pts) if (p.dx >= from && p.dx <= to) p];
+      if (seg.isEmpty) continue;
+      final area = Path()..moveTo(at(seg.first.dx, 0).dx, at(0, 0).dy);
+      for (final p in seg) {
+        area.lineTo(at(p.dx, p.dy).dx, at(p.dx, p.dy).dy);
+      }
+      area
+        ..lineTo(at(seg.last.dx, 0).dx, at(0, 0).dy)
+        ..close();
+      c.drawPath(area, Paint()..color = col.withValues(alpha: 0.16));
+      final line = Path()..moveTo(at(seg.first.dx, seg.first.dy).dx, at(seg.first.dx, seg.first.dy).dy);
+      for (final p in seg.skip(1)) {
+        line.lineTo(at(p.dx, p.dy).dx, at(p.dx, p.dy).dy);
+      }
+      c.drawPath(line, Paint()..color = col..style = PaintingStyle.stroke..strokeWidth = 2.6..strokeJoin = StrokeJoin.round);
+      from = to;
+    }
+    // 경계의 점과 이름표 — 앞쪽은 붙어 있어 위아래로 엇갈린다
+    for (var i = 0; i < levels.length; i++) {
+      final to = (levels[i]['to'] as int).toDouble(), cum = (levels[i]['cum'] as num).toDouble();
+      final col = _levelColors[i % _levelColors.length];
+      final p = at(to, cum);
+      c.drawCircle(p, 4.2, Paint()..color = Colors.white);
+      c.drawCircle(p, 3.2, Paint()..color = col);
+      final label = '${levels[i]['key']} ${_n(to.toInt())}개 · ${cum.round()}%';
+      // 이름표는 곡선 아래 빈 자리에 한 줄씩(점 옆에 두면 서로 겹친다)
+      final at0 = Offset(l + w * 0.46, t + h * 0.36 + i * 17.0);
+      c.drawCircle(at0 + const Offset(4, 7), 3.2, Paint()..color = col);
+      _text(c, label, at0 + const Offset(13, 0), color: col, size: 11, bold: true);
+    }
+  }
+
+  @override
+  bool shouldRepaint(_CliffPainter old) => old.pts != pts || old.levels != levels;
 }

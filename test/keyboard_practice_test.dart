@@ -40,8 +40,7 @@ void main() {
     final sets = KeyboardData.parse(File(KeyboardData.wordAsset).readAsStringSync(), File(KeyboardData.sentenceAsset('em')).readAsStringSync());
     final words = sets.where((s) => s.id.startsWith('w')).toList();
     final sents = sets.where((s) => !s.id.startsWith('w')).toList();
-    expect(words.expand((s) => s.items).length, inInclusiveRange(105, 115));
-    expect(words.expand((s) => s.items).any((w) => KeyboardData.skip.contains(w.vi)), isFalse);
+    expect(words, isEmpty); // 낱말 묶음은 뺌 — L0 문장만(2026-12-03)
     expect(sents.where((s) => s.id.startsWith('l0_')).expand((s) => s.items).length, 100);
     expect(sents.where((s) => s.id.startsWith('l0plus_')).expand((s) => s.items).length, 100);
     for (final it in sets.expand((s) => s.items)) {
@@ -113,7 +112,7 @@ void main() {
       await t.pump();
     }
     expect(find.text('성조 넣는 법 (Telex)'), findsOneWidget);
-    expect(find.text('단어 따라 쓰기'), findsOneWidget);
+    expect(find.text('단어 따라 쓰기'), findsNothing); // L0 문장만
     await t.scrollUntilVisible(find.text('문장 따라 쓰기'), 300, scrollable: find.byType(Scrollable).first);
     expect(find.text('문장 따라 쓰기'), findsOneWidget);
     expect(t.takeException(), isNull);

@@ -66,23 +66,7 @@ class AccountSection extends StatelessWidget {
               : () => Entitlement.showPaywall(context),
         )),
       ),
-      const SizedBox(height: 8),
-      _card(ListTile(
-        leading: const Icon(Icons.restore, color: AppTheme.accent),
-        title: const Text('구매 복원'),
-        subtitle: ValueListenableBuilder<String?>(
-          valueListenable: Purchase.status,
-          builder: (_, st, _) => Text(
-              switch (st) {
-                'pending' => '확인 중…',
-                'restored' => '복원했습니다',
-                'nothing' => '복원할 구매가 없습니다',
-                _ => '이전에 산 이용권을 이 기기에서 다시 엽니다',
-              },
-              style: const TextStyle(fontSize: 12)),
-        ),
-        onTap: () => Purchase.restore(),
-      )),
+      // 「구매 복원」 줄은 뺐다 — 이용권 화면 안에 「이전 구매 복원」이 있다(사용자 2026-12-03)
     ]);
   }
 

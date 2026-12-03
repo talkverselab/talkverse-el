@@ -8,7 +8,6 @@ import '../core/theme.dart';
 import '../widgets/account_section.dart';
 import '../widgets/dialect_toggle.dart';
 import '../widgets/home_map.dart';
-import '../widgets/learner_setup_dialog.dart';
 import '../widgets/self_addr.dart';
 import '../widgets/dream_sky.dart';
 import 'about_screen.dart';
@@ -453,7 +452,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
               '🎙️',
               AppTheme.purple,
               '성조연습',
-              '성조 조합 36개 · 낱말 2→3→4개 → 문장 · 따라 말하기',
+              '성조 조합 · 낱말 2→3→4개 → 문장 · 따라 말하기',
               (_) => const ToneDrillHubScreen(),
               key: const ValueKey('home-tone-drill'),
             ),
@@ -462,7 +461,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
               '⌨️',
               AppTheme.green2,
               '키보드 연습',
-              '성조 넣는 법 · 단어·문장 따라 쓰기',
+              '성조 넣는 법 · L0 문장 따라 쓰기',
               (_) => const KeyboardPracticeScreen(),
               key: const ValueKey('home-keyboard'),
             ),
@@ -653,7 +652,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
       // 계정(Talkverse ID, 선택) · 평생 이용권 · 구매 복원
       const AccountSection(),
       const SizedBox(height: 4),
-      const LearnerTile(), // 회화 속 이름·성별(2026-11-04)
+      // 「회화 속 나」(이름·성별) 줄은 뺐다(사용자 2026-12-03)
       _sec('설정'),
       if (Embed.onSwitchLanguage != null)
         _listRow(

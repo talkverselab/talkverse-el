@@ -12,7 +12,6 @@ import '../services/dialogue_audio.dart';
 import '../services/pitch_coach.dart';
 import '../services/tone_recorder.dart';
 import '../widgets/dialect_toggle.dart';
-import '../widgets/self_addr.dart';
 import 'alphabet_screen.dart';
 
 /// 성조연습(2026-11-25 사용자 지시 — 중국어앱 성조연습을 베트남어 6성에 맞게, ~/talkverse/TONE_DRILL_PORT.md).
@@ -127,24 +126,11 @@ class _ToneDrillHubScreenState extends State<ToneDrillHubScreen> {
                 trailing: const Icon(Icons.chevron_right),
                 onTap: () => openPane(context, (_) => const AlphabetScreen()),
               ),
-              if (d.phrases.isNotEmpty) ...[
-                const Padding(
-                  padding: EdgeInsets.fromLTRB(2, 14, 2, 4),
-                  child: Text('자주 쓰는 짧은 문장', style: TextStyle(color: AppTheme.ink, fontSize: 13.5, fontWeight: FontWeight.w800)),
-                ),
-                InkWell(
-                  onTap: () => showSelfAddrDialog(context),
-                  child: Padding(
-                    padding: const EdgeInsets.fromLTRB(2, 0, 2, 4),
-                    child: Text('내 호칭: ${selfAddrLabel()} — 바꾸기', style: const TextStyle(fontSize: 12.5, color: AppTheme.accentInk, fontWeight: FontWeight.w700)),
-                  ),
-                ),
-                for (final p in d.phrases) _phraseTile(p),
-                const Padding(
-                  padding: EdgeInsets.fromLTRB(2, 18, 2, 0),
-                  child: Text('성조 조합(두 음절 낱말)', style: TextStyle(color: AppTheme.muted, fontSize: 12.5, fontWeight: FontWeight.w700, letterSpacing: 0.5)),
-                ),
-              ],
+              // 「자주 쓰는 짧은 문장」 묶음은 뺐다(사용자 2026-12-03) — L0 과정·문장 말하기에서 연습한다
+              const Padding(
+                padding: EdgeInsets.fromLTRB(2, 18, 2, 0),
+                child: Text('성조 조합(두 음절 낱말)', style: TextStyle(color: AppTheme.muted, fontSize: 12.5, fontWeight: FontWeight.w700, letterSpacing: 0.5)),
+              ),
               for (final t in [for (var t = 1; t <= 6; t++) if (!(AppPrefs.isSouth && t == 5)) t]) ...[
                 Padding(
                   padding: const EdgeInsets.fromLTRB(2, 14, 2, 4),
@@ -162,6 +148,7 @@ class _ToneDrillHubScreenState extends State<ToneDrillHubScreen> {
     );
   }
 
+  // ignore: unused_element
   Widget _phraseTile(DrillPhraseSet p) {
     final ws = p.words;
     final done = ws.where((w) => (_days[w.vi] ?? 0) >= PitchCoach.daysToFinish).length;

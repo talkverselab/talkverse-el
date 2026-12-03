@@ -194,8 +194,8 @@ void main() {
     }
     expect(find.text('준비: 한 음절 성조'), findsOneWidget);
     expect(find.text('앞 음절 ngang'), findsOneWidget);
-    expect(find.text('자주 쓰는 짧은 문장'), findsOneWidget);
-    expect(find.byKey(const ValueKey('tone-phrase-2음절 문장')), findsOneWidget);
+    expect(find.text('자주 쓰는 짧은 문장'), findsNothing); // 묶음을 뺌(2026-12-03)
+    expect(find.textContaining('ngã', skipOffstage: false), findsNothing); // 남부는 ngã 칸이 없다
     expect(t.takeException(), isNull);
     final combo = d.combos.firstWhere((c) => c.cell == '5-2'); // ngã + huyền — 남부 안내가 붙는 조합
     final key = GlobalKey();

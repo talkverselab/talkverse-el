@@ -17,7 +17,7 @@ import '../widgets/self_addr.dart';
 /// 키보드 연습(사용자 지시 2026-11-25 「성조 넣는 법만 설명하고 바로 단어 따라 쓰기, 문장 따라 쓰기」).
 /// 첫 화면 = 성조·글자 넣는 법(Telex) 한 장 + 「단어 따라 쓰기」「문장 따라 쓰기」 줄. 설명은 여기까지만.
 /// 따라 쓰기 = 보이는 낱말·문장을 그대로 친다. 음절마다 맞으면 초록, 다 맞으면 다음으로. 틀렸다는 표시는 하지 않는다.
-/// 자료: 낱말 = 절벽 단어 1–115위(assets/data/freq/freq_vi.json), 문장 = 자주 쓰는 짧은 문장(assets/data/sentences/vi_l0_sentences.json).
+/// 자료: L0 자주 쓰는 문장(assets/data/sentences/addr/) — 2026-12-03 부터 낱말 묶음 없이 문장만.
 class TypeItem {
   final String vi, rd, ko;
   const TypeItem(this.vi, this.rd, this.ko);
@@ -36,7 +36,6 @@ class KeyboardData {
 
   /// 12세 이용가 — 거친 말은 따라 쓰기에 넣지 않는다.
   static const skip = {'mày', 'tao', 'thằng', 'chết'};
-  static const _wordCap = 115; // 절벽 L0·L1
   static const _chunk = 20;
 
   static final Map<String, Future<List<TypeSet>>> _f = {};
@@ -44,14 +43,7 @@ class KeyboardData {
 
   static List<TypeSet> parse(String words, String sentences) {
     final out = <TypeSet>[];
-    final ws = [
-      for (final w in ((json.decode(words) as Map<String, dynamic>)['words'] as List).cast<Map<String, dynamic>>())
-        if ((w['rank'] as int) <= _wordCap && !skip.contains(w['word'])) TypeItem(w['word'] as String, w['reading'] as String? ?? '', w['ko'] as String? ?? ''),
-    ];
-    for (var i = 0; i < ws.length; i += _chunk) {
-      final part = ws.sublist(i, i + _chunk > ws.length ? ws.length : i + _chunk);
-      out.add(TypeSet('w${i ~/ _chunk + 1}', '단어 ${i ~/ _chunk + 1}', '${part.first.vi} · ${part[1].vi} · ${part[2].vi} …', part));
-    }
+    // 낱말 묶음(옛 음절 목록)은 뺐다 — 따라 쓰기는 L0 자주 쓰는 문장으로만(사용자 2026-12-03)
     for (final s in ((json.decode(sentences) as Map<String, dynamic>)['sets'] as List).cast<Map<String, dynamic>>()) {
       final all = [for (final x in (s['sentences'] as List).cast<Map<String, dynamic>>()) TypeItem(x['vi'] as String, x['rd'] as String? ?? '', x['ko'] as String? ?? '')];
       for (var i = 0; i < all.length; i += _chunk) {
@@ -131,8 +123,6 @@ class _KeyboardPracticeScreenState extends State<KeyboardPracticeScreen> {
           ? const Center(child: CircularProgressIndicator())
           : ListView(padding: EdgeInsets.fromLTRB(16, 8, 16, 24 + bottomInset(context)), children: [
               const _TelexCard(),
-              _head('단어 따라 쓰기'),
-              for (final s in sets.where((s) => s.id.startsWith('w'))) _tile(s),
               _head('문장 따라 쓰기'),
               Padding(
                 padding: const EdgeInsets.only(bottom: 8),
