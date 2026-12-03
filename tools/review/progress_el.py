@@ -41,7 +41,7 @@ w_rows = wrow('L0', 'c0', 1, B, '문장(개수 미정)') + wrow('L1', 'c2', B + 
 o_rows = ''
 for o in OPT['options']:
     on = o['N'] == N; ee = o['ends']
-    o_rows += (f'<tr{" class=on" if on else ""}><th>상위 {n(o["N"])}개{" · 지금 앱" if on else ""}</th><td>{ee[0]}</td><td>{ee[1]}</td><td>{ee[2]}</td><td>{n(ee[3])}</td><td><b>{n(ee[4])}</b></td>'
+    o_rows += (f'<tr{" class=on" if on else ""}><th>상위 {n(o["N"])}개{" · 확정" if on else ""}</th><td>{ee[0]}</td><td>{ee[1]}</td><td>{ee[2]}</td><td>{n(ee[3])}</td><td><b>{n(ee[4])}</b></td>'
                f'<td><b>{n(o["learn_to_L3"])}</b></td><td>{o["cum_all"][1]} · {o["cum_all"][2]} · {o["cum_all"][3]} · {o["cum_all"][4]}%</td><td>{o["pop_cov"]}%</td></tr>')
 it = ' · '.join(f'상위 {n(o["N"])}개 → {n(o["it_style"][4])}위' for o in OPT['options'])
 
@@ -59,7 +59,7 @@ FEAT = [('L0A', 'c0', '말의 뼈대', f'관사·부정·미래(θα)·접속(ν
         ('L0B', 'c1', '뼈대 마무리', f'「해야 한다·하지 마」, 「왜·지금·여기」, 오다·보다·가지다. 여기까지가 「자주 쓰는 문장」으로 배우는 범위입니다.', ex(A + 1, B)),
         ('L1', 'c2', '기본 동사·대답 말', f'괜찮아·고마워 같은 대답, 누구·누군가·아무도, 생각하다·떠나다·듣다·주다 같은 기본 동사. {n(FQ[E1 - 1])}번 넘게 나옵니다.', ex(B + 1, E1)),
         ('L2', 'c3', '생활 낱말', f'내일·오늘 밤, 방·의사·도움, 열다·닫다·앉다·자다·지불하다처럼 하루를 말하는 낱말. {n(FQ[E2 - 1])}번 넘게.', ex(E1 + 1, E2)),
-        ('L3', 'c5', '장면 낱말', f'바다·신발·가방·약·신문처럼 장면마다 다른 물건 이름과 성격·감정을 말하는 낱말. 영화 대사라 보안관·악마 같은 낱말도 섞여 있어 확정 때 함께 봅니다. {n(FQ[E3 - 1])}번 넘게.', ex(E2 + 1, E3))]
+        ('L3', 'c5', '장면 낱말', f'바다·신발·가방·약·신문처럼 장면마다 다른 물건 이름과 성격·감정을 말하는 낱말. 영화 대사라 보안관·악마 같은 낱말도 섞여 있어 회화에는 쓰지 않습니다. {n(FQ[E3 - 1])}번 넘게.', ex(E2 + 1, E3))]
 f_rows = ''.join(f'<tr><th><span class="dot {c}"></span>{l}</th><td class="tx"><b>{t}</b></td><td class="tx">{d}</td><td class="tx" lang="el">{e(x)}</td></tr>' for l, c, t, d, x in FEAT)
 
 XM = 3000
@@ -105,7 +105,7 @@ page = f'''<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>그리스어 절벽구간과 진행률</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Noto+Sans+KR:wght@400;500;700;900&display=swap">{css}</head><body><main>
 <header><h1>그리스어 절벽구간과 진행률</h1>
-<p class="mut">{now} 기준입니다. 그리스어는 소수언어라 L3 까지(L4 없음), 학습 낱말 약 1,500개를 목표로 합니다. <b>절벽구간은 아직 확정 전입니다</b> — 아래 「고를 안」에서 모집단(상위 몇 개 원형을 100%로 놓을지)을 골라 주세요. 지금 앱에는 상위 {n(N)}개 안(L0 1~{B}위 · L1 ~{E1} · L2 ~{E2} · L3 ~{n(E3)}위)을 임시로 넣었습니다. 회화와 L0 문장은 구간이 정해진 뒤에 씁니다.</p></header>
+<p class="mut">{now} 기준입니다. 그리스어는 소수언어라 L3 까지(L4 없음), 학습 낱말 약 1,500개를 목표로 합니다. <b>절벽구간 확정(12월 3일)</b>: 상위 {n(N)}개 안 — L0 1~{B}위 · L1 ~{E1} · L2 ~{E2} · L3 ~{n(E3)}위(원형 단위). {n(E3 + 1)}위부터는 모두 학습범위 밖입니다. 이 구간으로 L0 문장과 회화를 씁니다.</p></header>
 <section><h2>레벨의 뜻과 회화 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">뜻</th><th style="text-align:left">형식</th><th>지금 있는 것</th><th style="text-align:left">새로 쓰는 회화 / 목표</th><th style="text-align:left">음성</th></tr></thead><tbody>{g_rows}</tbody></table></div>
 <p class="mut" style="margin-top:10px">소수언어 계획(L1 20편 × 8턴 · L2 30편 × 12턴 · L3 는 턴 수 제한 없이 주제별)을 따릅니다. 그리스어는 옛 회화가 없어 모두 새로 씁니다. 회화는 Claude 밑글 → 젬마 다듬기 → Claude 검토 → Gemini 검수 순서로 씁니다. 녹음이 없어 지금은 기기 음성으로 읽습니다.</p>
@@ -114,7 +114,7 @@ page = f'''<!DOCTYPE html>
 <div class="tw"><table><thead><tr><th>레벨</th><th>회화 편 수(지금)</th><th>회화 편 수(예정)</th><th>학습 낱말</th><th>제외</th><th>목표(95%)</th><th style="text-align:left">그 레벨까지 배우면서 만나는 낱말 / 목표</th><th>더 넣을 낱말</th><th style="text-align:left">전체 회화 어디에든 나오는 낱말</th></tr></thead><tbody>{w_rows}</tbody></table></div>
 <p class="mut" style="margin-top:10px">「그 레벨까지 배우면서 만나는 낱말」은 L0 문장과 그 레벨까지의 회화를 모두 공부한 사람이 그 레벨 학습 낱말 가운데 한 번이라도 본 낱말 수입니다. 아직 문장·회화가 없어 모두 0 입니다.</p></section>
 <h1 style="margin-top:14px">절벽구간</h1>
-<section><h2>고를 안 — 모집단을 몇 개로 놓을까</h2>
+<section><h2>견준 안 — 상위 {n(N)}개 안으로 확정</h2>
 <div class="tw"><table><thead><tr><th>모집단</th><th>L0A 끝</th><th>L0B 끝</th><th>L1 끝</th><th>L2 끝</th><th>L3 끝</th><th>L3 까지 학습 낱말</th><th>전체 누적 L0 · L1 · L2 · L3</th><th>모집단이 덮는 몫</th></tr></thead><tbody>{o_rows}</tbody></table></div>
 <p class="mut" style="margin-top:10px">끊는 법은 몽골어·카자흐어에서 확정한 소수언어 방식입니다: 상위 N개 원형의 빈도 합을 100%로 놓고 L0A·L0B 는 55·60% 직전, L1 은 L0 를 뺀 나머지의 55%, L2 는 L0·L1 을 뺀 나머지의 60%, L3 는 L2 까지 뺀 나머지의 60%입니다. 세 안 모두 모집단 안에서는 L0 60% · L1 82% · L2 93% · L3 97% 근처로 같고, 모집단을 크게 잡을수록 L3 가 길어집니다. 견줄 값 — 이탈리아어 조건(L1 뒤 나머지의 60·70%)으로 끊으면 L3 끝은 {it}이라 1,500 에 못 미칩니다.</p></section>
 <section><h2>구간 — L0 · L1 · L2 · L3 (상위 {n(N)}개 안)</h2>

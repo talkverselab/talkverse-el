@@ -23,7 +23,7 @@ class WordFreqScreen extends StatefulWidget {
   State<WordFreqScreen> createState() => _WordFreqScreenState();
 }
 
-/// 그리스어 절벽구간 끝 순위(2026-12-03, 모집단 상위 2,500 원형 — 사용자 확정 전): L0A 29 · L0B 41 · L1 253 · L2 824 · L3 1,518(학습 범위 끝). 소수언어라 L4 없음.
+/// 그리스어 절벽구간 끝 순위(2026-12-03, 모집단 상위 2,500 원형 — 사용자 확정 12-03): L0A 29 · L0B 41 · L1 253 · L2 824 · L3 1,518(학습 범위 끝). 소수언어라 L4 없음.
 /// 자료 = assets/data/cliff/(tools/freq/cliff_el.py, 서버 원고로도 받는다). 모집단을 바꾸면 이 숫자도 함께 바꾼다.
 const kCliffs = [41, 253, 824]; // L0 · L1 · L2 끝 순위(L3 = 1,518까지). L0A·L0B 구분은 화면에서 뺌
 const kWordCap = 1518;
