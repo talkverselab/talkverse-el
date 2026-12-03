@@ -72,7 +72,7 @@ if __name__ == '__main__':
     T = tiers()
     for f in files:
         e = load(f)
-        if cmd == 'prompt': print(prompt(e, 'rewrite_grok_vi.md'))
+        if cmd == 'prompt': raise SystemExit('옛 재작성 프롬프트는 없앴다(2026-12-03) — 새 회화 요청은 tools/dialogue_prompt_vi.py')
         elif cmd in ('prompt_m', 'prompt_f'):  # 2026-11-09: 판마다 따로 짧게 — 규칙은 Grok 방 「지시 사항」(tools/prompts/grok_project_instructions_vi.md)에 한 번
             print(short(e, cmd[-1]))
         elif cmd == 'gemini': print(prompt(e, 'review_gemini_vi_north.md' if e.get('variant') == 'north' else 'review_gemini_vi.md'))

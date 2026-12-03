@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Grok 이 대사를 처음부터 쓰는 도구(2026-11-19 — 「클로드 초안 → 그록 작성, 클로드 지문 없애기」, uk: 첨부는 뼈대만·초안 한국어 옮겨 적지 말 것).
+"""[옛 방식 — 2026-12-03 새 회화 요청은 tools/dialogue_prompt_vi.py. 아래 prompt 류는 옛 편을 다시 볼 때만, take 는 답 가져오기에 그대로 쓴다]
+Grok 이 대사를 처음부터 쓰는 도구(2026-11-19 — 「클로드 초안 → 그록 작성, 클로드 지문 없애기」, uk: 첨부는 뼈대만·초안 한국어 옮겨 적지 말 것).
   python3 tools/grok_write_vi.py prompt <편id> m|f --north     뼈대 요청(장면·인물·말투·반전 줄·화자 순서·표현) 출력
   python3 tools/grok_write_vi.py take <편id> <m답> <f답> --north  Grok 답 → data/review/final/<편id>_north.txt (예전 것은 _north_gemini.txt 로 보관)
 가져올 때 줄 수·화자 순서를 뼈대와 견준다. 메모(note)는 예전 낱말 풀이 중 새 대사에 그 낱말이 있는 것만 남기고 clean_notes_vi.clean 을 거친다.
