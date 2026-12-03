@@ -453,6 +453,15 @@ class _Unit extends StatelessWidget {
   }
 }
 
+/// 다른 화면(부록 수능 어휘 등)에서 쓰는 단어 카드 격자 — 그림 있는 낱말은 큰 그림 카드, 없으면 낮은 카드. (낱말, 독음, 뜻)
+class WordCardGrid extends StatelessWidget {
+  final List<(String, String, String)> words;
+  const WordCardGrid({super.key, required this.words});
+
+  @override
+  Widget build(BuildContext context) => _CardGrid(words: [for (final w in words) _Word(0, w.$1, w.$2, w.$3, 'X')]);
+}
+
 /// 단어 카드 묶음(일본어앱 단어장과 같은 꼴, 사용자 지시 2026-11-25 「그림을 더 크게」) —
 /// 그림 있는 낱말은 큰 그림 카드 격자, 그림 없는 낱말은 그 아래 낮은 카드 격자(큰 빈칸을 남기지 않는다).
 class _CardGrid extends StatefulWidget {
@@ -535,7 +544,7 @@ class _Tile extends StatelessWidget {
   Widget build(BuildContext context) {
     final color = _regionColors[w.region] ?? AppTheme.ink;
     // 순위 번호는 오른쪽 아래에 옅게(사용자 지시 2026-11-25 — 번호보다 낱말·독음이 먼저 보이게)
-    final badge = Text(w.region == 'C' ? '회화' : '#${w.rank}',
+    final badge = Text(w.region == 'C' ? '회화' : (w.rank > 0 ? '#${w.rank}' : ''),
         style: TextStyle(fontSize: 9.5, fontWeight: FontWeight.w700, color: color.withValues(alpha: 0.45)));
     final reading = ValueListenableBuilder<bool>(
       valueListenable: AppPrefs.showRead,

@@ -4,6 +4,8 @@ import 'package:flutter/material.dart';
 import '../core/app_prefs.dart';
 import '../core/speech_service.dart';
 import '../core/theme.dart';
+import '../services/art_service.dart';
+import '../services/content_sync.dart' show artProvider;
 
 class WordCard {
   final String vi, rd, ko;
@@ -115,6 +117,20 @@ class _WordFlashcardScreenState extends State<WordFlashcardScreen> {
                       : Column(mainAxisSize: MainAxisSize.min, children: [
                           const Text('뜻을 보고 베트남어로 말해 보기', style: TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppTheme.muted)),
                           const SizedBox(height: 14),
+                          // 낱말 그림이 있으면 뜻 위에(없으면 글자만)
+                          FutureBuilder<String?>(
+                            key: ValueKey('wordflash-art-${c.vi}'),
+                            future: ArtService.instance.urlFor(c.vi),
+                            builder: (context, s) => s.data == null
+                                ? const SizedBox.shrink()
+                                : Padding(
+                                    padding: const EdgeInsets.only(bottom: 14),
+                                    child: ClipRRect(
+                                      borderRadius: BorderRadius.circular(16),
+                                      child: Image(image: artProvider(s.data!), width: 190, height: 190, fit: BoxFit.cover, errorBuilder: (_, _, _) => const SizedBox.shrink()),
+                                    ),
+                                  ),
+                          ),
                           Text(c.ko, textAlign: TextAlign.center, style: const TextStyle(fontSize: 30, fontWeight: FontWeight.w800, color: AppTheme.ink)),
                           const SizedBox(height: 14),
                           const Text('누르면 뒤집어요', style: TextStyle(fontSize: 12, color: AppTheme.muted)),

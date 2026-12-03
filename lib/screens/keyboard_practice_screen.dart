@@ -243,6 +243,10 @@ class _TypingScreenState extends State<TypingScreen> {
   void initState() {
     super.initState();
     _c.addListener(_check);
+    // 문장이 나오면 바로 들려준다(사용자 2026-12-03) — 첫 문장은 화면이 뜬 뒤에.
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) speakPhrase(_it.vi);
+    });
   }
 
   @override
@@ -276,6 +280,7 @@ class _TypingScreenState extends State<TypingScreen> {
     });
     _c.clear();
     _focus.requestFocus();
+    speakPhrase(_it.vi);
   }
 
   @override

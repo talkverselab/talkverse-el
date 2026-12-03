@@ -2,11 +2,10 @@ import 'dart:convert';
 
 import 'package:flutter/material.dart';
 
-import '../core/app_prefs.dart';
-import '../core/speech_service.dart';
 import '../core/theme.dart';
 import '../services/script_sync.dart';
 import 'word_flashcard_screen.dart';
+import 'word_freq_screen.dart' show WordCardGrid;
 
 /// 부록 — 정규과정 밖의 자료 모음(사용자 2026-12-03 「부록 메뉴 하나 만들어서 거기 넣어줘」).
 /// 첫 자료: 수능 베트남어 기본 어휘(교육부 고시 교육과정 [별책 16] 기본 어휘표의 표제어. 뜻·독음은 이 앱에서 붙였다).
@@ -149,6 +148,9 @@ class _CsatWordsScreenState extends State<CsatWordsScreen> {
       );
 }
 
+/// 표제어에서 카드에 쓸 한 낱말만 — 「a / b」는 앞의 것, 괄호 설명은 뺀다(그림·발음을 이 낱말로 찾는다).
+String csatHead(String w) => w.split('/').first.replaceAll(RegExp(r'\(.*?\)'), '').trim();
+
 class _CsatUnitScreen extends StatelessWidget {
   final int n;
   final List<CsatWord> words;
@@ -158,38 +160,12 @@ class _CsatUnitScreen extends StatelessWidget {
   Widget build(BuildContext context) => Scaffold(
         backgroundColor: AppTheme.washed,
         appBar: AppBar(title: Text('수능 어휘 $n묶음')),
-        body: ValueListenableBuilder<bool>(
-          valueListenable: AppPrefs.showRead,
-          builder: (context, showRead, _) => ListView.separated(
-            padding: const EdgeInsets.fromLTRB(16, 8, 16, 16),
-            itemCount: words.length,
-            separatorBuilder: (_, _) => const SizedBox(height: 6),
-            itemBuilder: (context, i) {
-              final w = words[i];
-              return Material(
-                color: AppTheme.paper,
-                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12), side: const BorderSide(color: AppTheme.line)),
-                child: InkWell(
-                  borderRadius: BorderRadius.circular(12),
-                  onTap: () => SpeechService.instance.speak(w.word.split('/').first.replaceAll(RegExp(r'\(.*?\)'), '').trim()),
-                  child: Padding(
-                    padding: const EdgeInsets.fromLTRB(14, 9, 12, 9),
-                    child: Row(children: [
-                      Expanded(
-                        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                          Text(w.word, style: const TextStyle(fontSize: 16.5, fontWeight: FontWeight.w800, color: AppTheme.ink)),
-                          if (showRead && w.reading.isNotEmpty)
-                            Text(w.reading, style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w700, color: AppTheme.accentInk)),
-                        ]),
-                      ),
-                      const SizedBox(width: 10),
-                      Flexible(child: Text(w.ko, textAlign: TextAlign.right, style: const TextStyle(fontSize: 13.5, color: AppTheme.ink2))),
-                    ]),
-                  ),
-                ),
-              );
-            },
-          ),
+        // 절벽 단어와 같은 단어 카드 — 그림 있는 낱말은 큰 그림 카드, 누르면 발음(사용자 2026-12-03 「그림까지 나오게」).
+        body: ListView(
+          padding: const EdgeInsets.fromLTRB(12, 8, 12, 16),
+          children: [
+            WordCardGrid(key: const ValueKey('csat-cards'), words: [for (final w in words) (csatHead(w.word), w.reading.split(' / ').first, w.ko)]),
+          ],
         ),
         bottomNavigationBar: SafeArea(
           child: Padding(
@@ -204,7 +180,7 @@ class _CsatUnitScreen extends StatelessWidget {
                   context,
                   MaterialPageRoute(
                     builder: (_) => WordFlashcardScreen(
-                        title: '수능 어휘 $n묶음', cards: [for (final w in words) WordCard(w.word.split('/').first.trim(), w.reading.split(' / ').first, w.ko)]),
+                        title: '수능 어휘 $n묶음', cards: [for (final w in words) WordCard(csatHead(w.word), w.reading.split(' / ').first, w.ko)]),
                   ),
                 ),
               ),
