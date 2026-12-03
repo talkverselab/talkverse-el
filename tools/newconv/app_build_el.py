@@ -16,8 +16,16 @@ B_KO = {'Ελένη': '엘레니', 'Νίκος': '니코스(이웃)', 'Μαρί�
         'Θανάσης': '타나시스(선생님)', 'Λένα': '레나(친구)', 'Ρένα': '레나 아주머니', 'Πέτρος': '페트로스(동료)', 'Βασίλης': '바실리스(행인)'}
 GR = re.compile(r"[α-ωάέήίόύώϊϋΐΰςΑ-ΩΆΈΉΊΌΎΏ]+")
 EMOJI = {'chat': '💬', 'life': '🏠', 'travel': '🚕', 'friends': '☕', 'love': '💗', 'work': '📚'}
-DOMAIN = {'01': 'chat', '02': 'life', '03': 'life', '04': 'travel', '05': 'chat', '06': 'chat', '07': 'friends', '08': 'travel', '09': 'chat', '10': 'life', '11': 'chat', '12': 'life',
-          '13': 'chat', '14': 'work', '15': 'chat', '16': 'friends', '17': 'chat', '18': 'travel', '19': 'love', '20': 'love'}
+DOMAIN = {'l1': {'01': 'chat', '02': 'life', '03': 'life', '04': 'travel', '05': 'chat', '06': 'chat', '07': 'friends', '08': 'travel', '09': 'chat', '10': 'life', '11': 'chat', '12': 'life',
+                 '13': 'chat', '14': 'work', '15': 'chat', '16': 'friends', '17': 'chat', '18': 'travel', '19': 'love', '20': 'love'},
+          'l2': {'01': 'love', '02': 'love', '03': 'love', '04': 'love', '05': 'life', '06': 'life', '07': 'life', '08': 'friends', '09': 'work', '10': 'love', '11': 'friends', '12': 'life',
+                 '13': 'life', '14': 'travel', '15': 'travel', '16': 'love', '17': 'work', '18': 'life', '19': 'friends', '20': 'life', '21': 'work', '22': 'life', '23': 'travel',
+                 '24': 'travel', '25': 'love', '26': 'friends', '27': 'friends', '28': 'love', '29': 'travel', '30': 'love'}}
+FREE = {'l1': 10, 'l2': 5, 'l3': 5}          # 무료 편 수(앞에서부터) — L1 절반 · L2~ 다섯 편씩
+WRITER = {'l1': 'cg', 'l2': 'c', 'l3': 'c'}  # l1 = 바꿔쓰기 거침, l2~ = 밑글이 본문(NOTICES 12-03 밤)
+B_KO.update({'Παναγιώτης': '파나요티스(연인의 아버지)', 'Δήμητρα': '디미트라 아주머니(집주인)', 'Αλέξης': '알렉시스(의사)', 'Όλγα': '올가(사장)', 'Τάσος': '타소스(은행 직원)',
+             'Κυριάκος': '키리아코스(호텔 직원)', 'Στέλιος': '스텔리오스(경찰관)'})
+MALE |= {'Παναγιώτης', 'Αλέξης', 'Τάσος', 'Κυριάκος', 'Στέλιος'}
 
 
 def reading(el):
@@ -34,32 +42,48 @@ def chips(el, names):
     return out
 
 
-eps, cur = [], None
+eps, cur, FN = [], None, None   # FN = (그리스어 이름, 여자판 이름, 한국어 이름, 여자판 한국어 이름)
 for f in sorted((R / 'data/newconv/review').glob('l*.txt')):
+    FN = None
     for l in open(f, encoding='utf-8'):
         l = l.rstrip('\n')
+        if l.startswith('#F-NAME|'): FN = tuple(x.split(' ')[0] for x in l.split('|')[1:5])
         if not l or l.startswith('#'): continue
         if l.startswith('@'):
-            i, b, title, scene = l[1:].split('|'); cur = {'id': i, 'b': b, 'title': title, 'scene': scene, 'turns': [], 'expr': []}; eps.append(cur)
+            i, b, title, scene = l[1:].split('|'); cur = {'id': i, 'b': b, 'title': title, 'scene': scene, 'turns': [], 'expr': [], 'fn': FN}; eps.append(cur)
         elif l.startswith('+|'): cur['expr'].append(l.split('|')[1:])
-        else: cur['turns'].append(l.split('|'))
-files = []
-for old in OUT.glob('R1/*/l1_sh_*.json'): old.unlink()
-for n, ep in enumerate(eps, 1):
-    k = ep['id'][-2:]; dom = DOMAIN[k]; names = {unicodedata.normalize('NFC', ep['b'].lower())}
-    chat = ep['scene'].startswith(('메신저', '언어교류앱'))
+        elif l.startswith('=F|'): cur['turns'][-1]['f'] = l.split('|')[1:3]     # 바로 앞줄의 여자 학습자판
+        else:
+            x = l.split('|'); cur['turns'].append({'s': x[0], 'el': x[1], 'ko': x[2], 'src': x[3] if len(x) > 3 else 'claude'})
+files, nfree, ids = [], 0, {}
+for old in OUT.glob('R1/*/l[123]_*.json'): old.unlink()
+count = {}
+for ep in eps:
+    lv = ep['id'][:2]; count[lv] = n = count.get(lv, 0) + 1; ids.setdefault(lv, []).append(ep['id'])
+    k = ep['id'][-2:]; dom = DOMAIN[lv][k]; fn = ep['fn']
+    names = {unicodedata.normalize('NFC', x.lower()) for x in ([ep['b']] + ([fn[0], fn[1]] if fn else []))}
+    chat = ep['scene'].startswith(('메신저', '언어교류앱', '전화')); free = n <= FREE[lv]; nfree += free
+    kof = (lambda t: t.replace(fn[2], fn[3])) if fn else (lambda t: t)
+    turns = []
+    for i, t in enumerate(ep['turns'], 1):
+        d = {'num': i, 'speaker': t['s'], 'tl': t['el'], 'rd': reading(t['el']), 'ko': t['ko'], 'note': '', 'tags': [], 'twist': False, 'lemmas': chips(t['el'], names), 'src': t['src']}
+        fel, fko = t.get('f') or (t['el'], kof(t['ko']))
+        if fel != t['el'] or fko != t['ko']:
+            d.update(tl_f=fel, rd_f=reading(fel), ko_f=fko, lemmas_f=chips(fel, names))
+        turns.append(d)
     j = {'id': ep['id'], 'region': 'R1', 'variant': 'south', 'place': 'chat' if chat else dom, 'domain': [dom], 'title': ep['title'], 'emoji': EMOJI[dom] if not chat else '💬',
          'scene': ep['scene'], 'speakers': {'A': '{name}', 'B': B_KO.get(ep['b'], ep['b'])}, 'register': 'polite', 'flags': [],
          'expressions': [x[0] for x in ep['expr']], 'expr_notes': [{'el': x[0], 'ko': x[1], 'use': x[2]} for x in ep['expr']],
-         'b_gender': 'male' if ep['b'] in MALE else 'female', 'written_by': 'cg', 'cliff': 'L1', 'free': n <= len(eps) // 2,
-         'turns': [{'num': i, 'speaker': s, 'tl': el, 'rd': reading(el), 'ko': ko, 'note': '', 'tags': [], 'twist': False, 'lemmas': chips(el, names), 'src': src}
-                   for i, (s, el, ko, src) in enumerate(ep['turns'], 1)]}
+         'b_gender': 'male' if ep['b'] in MALE else 'female', 'written_by': WRITER[lv], 'cliff': lv.upper(), 'free': free, 'turns': turns}
+    if kof(ep['scene']) != ep['scene']: j['scene_f'] = kof(ep['scene'])
+    if fn and ep['b'] == fn[0]: j['speakers_f'] = {'A': '{name}', 'B': fn[3]}
     p = OUT / 'R1' / dom / f"{ep['id']}.json"; p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(json.dumps(j, ensure_ascii=False, indent=1) + '\n', encoding='utf-8'); files.append(f"R1/{dom}/{ep['id']}.json")
 (OUT / 'index.json').write_text(json.dumps({'episodes': files}, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
-c = json.load(open(R / 'assets/data/curriculum_el.json', encoding='utf-8'))
-ids = [e['id'] for e in eps]
-if c['stages'][0]['dialogueIds'] != ids:
-    c['stages'][0].update(dialogueIds=ids, desc='L1 · 짧은 채팅과 대화'); c['rev'] = c.get('rev', 1) + 1
+c = json.load(open(R / 'assets/data/curriculum_el.json', encoding='utf-8')); ch = False
+for k, (lv, desc) in enumerate((('l1', 'L1 · 짧은 채팅과 대화'), ('l2', 'L2 · 긴 채팅과 대화'))):
+    if ids.get(lv) and c['stages'][k].get('dialogueIds') != ids[lv]: c['stages'][k].update(dialogueIds=ids[lv], desc=desc); ch = True
+if ch:
+    c['rev'] = c.get('rev', 1) + 1
     json.dump(c, open(R / 'assets/data/curriculum_el.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-print(len(files), '편', '무료', sum(1 for n in range(1, len(eps) + 1) if n <= len(eps) // 2), '커리큘럼 rev', c['rev'], sorted({f.split('/')[1] for f in files}))
+print(len(files), '편', count, '무료', nfree, '커리큘럼 rev', c['rev'], sorted({f.split('/')[1] for f in files}))
