@@ -11,7 +11,7 @@ import 'package:sign_in_with_apple/sign_in_with_apple.dart';
 import '../core/embed_env.dart';
 
 /// Talkverse ID — 언어앱·talkverse.uk 와 같은 공용 계정(auth.talkverse.uk, 2026-11-02).
-/// 로그인은 선택: 안 해도 앱 전체가 동작한다. 로그인하면 이용권(lang = 'vi')을 서버에서 받는다.
+/// 로그인은 선택: 안 해도 앱 전체가 동작한다. 로그인하면 이용권(lang = 'el')을 서버에서 받는다.
 /// 앱: 브라우저(ASWebAuthenticationSession/Custom Tabs)로 /oauth/<p>/start(PKCE) → talkverse.vi://auth?code= → POST /token.
 /// iOS 의 Apple 로그인은 네이티브(심사 지침 4.8) → identityToken 을 POST /token grant apple_native.
 class Account {

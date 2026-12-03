@@ -1,3 +1,5 @@
+import sys as _s
+_s.exit("그리스어앱: 이 도구는 아직 베트남어 자리(audio/vi · D1 lang vi/vin)에 쓴다 — el 자리로 고치기 전에는 돌리지 않는다(12-03, uk 확인 요청). HANDOFF.md 참고.")
 """회화 음성 공통(베트남어 남부·북부). 일본어앱 tools/tts/ttslib.py 와 같은 구조, 절차는 일본어앱 docs/DIALOGUE_AUDIO.md.
 모든 도구는 `--lang vi`(남부, 기본) 또는 `--lang vin`(북부)을 받는다 — D1 lang·R2 경로·PC 폴더가 이 값으로 갈린다.
 감정 계획은 두 방언이 함께 쓴다: data/tts/plan/<편id>.json = {cast, cast_f, turns:{"1":["감정",…]}}.

@@ -18,14 +18,14 @@ void main() {
     expect(Locks.senseLevel(0), isFalse);
     expect(Locks.senseLevel(1), isTrue);
 
-    Purchase.owned.value = {'lang_vi_life': 0};
+    Purchase.owned.value = {'lang_el_life': 0};
     expect(Locks.stage(st[1].free), isFalse);
     expect(Locks.repo(DialogueRepository.r2), isFalse);
     expect(Locks.senseLevel(5), isFalse);
 
     Purchase.owned.value = {'all_1y': DateTime.now().add(const Duration(days: 30)).millisecondsSinceEpoch};
     expect(Locks.repo(DialogueRepository.r2), isFalse); // 종합 이용권도 유효
-    Purchase.owned.value = {'lang_vi_1m': DateTime.now().subtract(const Duration(days: 1)).millisecondsSinceEpoch};
+    Purchase.owned.value = {'lang_el_1m': DateTime.now().subtract(const Duration(days: 1)).millisecondsSinceEpoch};
     expect(Locks.repo(DialogueRepository.r2), isTrue); // 기한 지난 구독은 잠김
   });
 }

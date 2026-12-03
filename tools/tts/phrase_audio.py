@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+import sys as _s
+_s.exit("그리스어앱: 이 도구는 아직 베트남어 자리(audio/vi · D1 lang vi/vin)에 쓴다 — el 자리로 고치기 전에는 돌리지 않는다(12-03, uk 확인 요청). HANDOFF.md 참고.")
 """자주 쓰는 짧은 문장 음성(vbee) → 서버(R2 + D1 audio_lines) — 앱은 음성 목록을 받아 저절로 쓴다(새 빌드 없이).
 사용자 지시 2026-11-25 「VBEE는 서버에 넣으면 자동으로 가져오게 만들어서 심사에 무리없게」「남부음성으로」「북부까지」.
   doppler run -p keys -c prd --no-check-version -- python3 tools/tts/phrase_audio.py [--dry] [--no-upload]

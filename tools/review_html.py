@@ -60,7 +60,7 @@ h1{font-size:20px}h2{font-size:17px;margin:28px 0 4px}h3{font-size:15px;margin:1
 .rv button{border:0;border-radius:8px;padding:0 12px;background:var(--pri);color:#fff;font-size:13px;cursor:pointer}.rv button.ok{background:#1b7f3b}.rv button.err{background:#b42318}.rs{font-size:11px;color:var(--mut);margin-top:2px}
 .au{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:6px}.pl{border:1px solid var(--line);border-radius:16px;padding:5px 12px;background:var(--bg);color:var(--fg);font-size:13px;cursor:pointer}.pl.on{background:var(--pri);border-color:var(--pri);color:#fff}
 .em{font-size:12px;color:var(--warm)}.aubox{margin:10px 0;padding:10px 12px;border:1px solid var(--warm);border-radius:12px;font-size:14px}"""
-JS = """const API='https://talkverse.uk/api/review/vi',LS='review_vi_v1';
+JS = """const API='https://talkverse.uk/api/review/el',LS='review_el_v1';
 function ld(){try{return JSON.parse(localStorage.getItem(LS)||'{}')}catch(e){return {}}}
 function st(k,m,c){const el=document.querySelector(`[data-s="${k}"]`);if(el)el.textContent=m;document.querySelector(`[data-k="${k}"]`).nextElementSibling.className=c||'';}
 function fill(d){for(const k in d){const t=document.querySelector(`[data-k="${k}"]`);if(t&&!t.value){t.value=d[k].text||'';const s=document.querySelector(`[data-s="${k}"]`);if(s)s.textContent='저장됨 '+(d[k].at||'');}}}

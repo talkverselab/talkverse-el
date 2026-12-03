@@ -26,14 +26,12 @@ bool _syncFirst = false;
 Future<void>? _init;
 
 /// 가격표 = ~/talkverse/PRICING.md(사용자 확정 2026-11-09, 평생 2026-11-28 인상) — 앱 할인가(30%)·앱 정가. 스토어 등록은 사용자.
+// 그리스어: 상품 ID lang_el_*(vi 복제 때 lang_vi_* 로 남아 있던 것을 12-03 고침). 프로+OPI 는 OPI 메뉴가 없어 팔지 않는다.
 const plans = [
-  Plan('lang_vi_1m', 1, 3900, 5500),
-  Plan('lang_vi_3m', 3, 9000, 12900),
-  Plan('lang_vi_1y', 12, 19900, 28500),
-  Plan('lang_vi_exam_1m', 1, 5900, 8400, exam: true), // 프로+OPI(12-03)
-  Plan('lang_vi_exam_3m', 3, 13500, 19300, exam: true),
-  Plan('lang_vi_exam_1y', 12, 29900, 42700, exam: true),
-  Plan('lang_vi_life', 0, 65000, 92900), // 2026-11-28 인상(전 49,000 · 69,900)
+  Plan('lang_el_1m', 1, 3900, 5500),
+  Plan('lang_el_3m', 3, 9000, 12900),
+  Plan('lang_el_1y', 12, 19900, 28500),
+  Plan('lang_el_life', 0, 65000, 92900), // 2026-11-28 인상(전 49,000 · 69,900)
   Plan('all_1y', 12, 79000, 112900, bundle: true),
   Plan('all_life', 0, 329000, 469000, bundle: true),
 ];

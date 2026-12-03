@@ -1,3 +1,5 @@
+import sys as _s
+_s.exit("그리스어앱: 이 도구는 아직 베트남어 자리(audio/vi · D1 lang vi/vin)에 쓴다 — el 자리로 고치기 전에는 돌리지 않는다(12-03, uk 확인 요청). HANDOFF.md 참고.")
 # -*- coding: utf-8 -*-
 """카페·펍·클럽 회화 카드 200문장 TTS 합성 (남부 여성 vbee).
 
