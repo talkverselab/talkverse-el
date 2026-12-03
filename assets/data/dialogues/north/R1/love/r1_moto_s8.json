@@ -1,0 +1,289 @@
+{
+ "id": "r1_moto_s8",
+ "region": "R1",
+ "variant": "north",
+ "place": "street",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love",
+  "travel"
+ ],
+ "title": "뒤에 타요",
+ "emoji": "🛵",
+ "scene": "오토바이. 그녀가 학습자를 태우는데 어디를 잡아야 할지 몰라 허둥대다 심장이 뛴다",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(여자 주인공)"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "emotion",
+ "flags": [],
+ "expressions": [
+  "chở",
+  "ôm",
+  "nón bảo hiểm",
+  "chạy chậm"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Anh lên xe đi, em chở nhé.",
+   "rd": "안 렌 쎄 디, 엠 쩌 녜.",
+   "ko": "타요, 제가 태워 줄게요.",
+   "tags": [
+    "expr:chở"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "chở",
+     "chở",
+     "쩌"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Em lên xe đi, anh chở nhé.",
+   "rd_f": "엠 렌 쎄 디, 안 쩌 녜.",
+   "ko_f": "타, 내가 태워 줄게.",
+   "emoji": "😊"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Em chở anh à? Anh nặng lắm đấy em.",
+   "rd": "엠 쩌 안 아? 안 낭 람 더이 엠.",
+   "ko": "나를요? 나 무거운데요.",
+   "tags": [
+    "expr:chở"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "chở",
+     "chở",
+     "쩌"
+    ],
+    [
+     "nặng",
+     "nặng",
+     "낭"
+    ]
+   ],
+   "emotion": "worried",
+   "tl_f": "Anh chở em à? Em nặng lắm đấy anh.",
+   "rd_f": "안 쩌 엠 아? 엠 낭 람 더이 안."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Em chở bao gạo mãi mà. Ôm eo em đi anh.",
+   "rd": "엠 쩌 바오 가오 마이 마. 옴 애오 엠 디 안.",
+   "ko": "쌀자루도 맨날 실어요. 허리 잡아요.",
+   "tags": [
+    "expr:chở",
+    "expr:ôm"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "chở",
+     "chở",
+     "쩌"
+    ],
+    [
+     "gạo",
+     "gạo",
+     "가오"
+    ],
+    [
+     "mãi",
+     "mãi",
+     "마이"
+    ],
+    [
+     "Ôm",
+     "ôm",
+     "옴"
+    ]
+   ],
+   "emotion": "teasing",
+   "tl_f": "Anh chở bao gạo mãi mà. Ôm eo anh đi em.",
+   "rd_f": "안 쩌 바오 가오 마이 마. 옴 애오 안 디 엠.",
+   "ko_f": "쌀자루도 맨날 실어. 허리 잡아."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Ôm chỗ nào thế em? Anh không biết.",
+   "rd": "옴 쪼 나오 테 엠? 안 콩 비엣.",
+   "ko": "어디를 잡아요? 모르겠어요.",
+   "tags": [
+    "expr:ôm"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ôm",
+     "ôm",
+     "옴"
+    ],
+    [
+     "chỗ",
+     "chỗ",
+     "쪼"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ]
+   ],
+   "emotion": "flustered",
+   "tl_f": "Ôm chỗ nào thế anh? Em không biết.",
+   "rd_f": "옴 쪼 나오 테 안? 엠 콩 비엣."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Trời ơi, eo này! Ôm chặt nhé, ngã bây giờ!",
+   "rd": "쩌이 어이, 애오 나이! 옴 짯 녜, 응아 버이 저!",
+   "ko": "세상에, 허리요! 꽉 잡아요, 떨어져요!",
+   "tags": [
+    "expr:ôm"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ôm",
+     "ôm",
+     "옴"
+    ],
+    [
+     "chặt",
+     "chặt",
+     "짯"
+    ],
+    [
+     "ngã",
+     "ngã",
+     "응아"
+    ],
+    [
+     "bây giờ",
+     "bây giờ",
+     "버이 저"
+    ]
+   ],
+   "emotion": "amused",
+   "ko_f": "세상에, 허리! 꽉 잡아, 그러다 떨어져!"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Ừ ôm rồi đấy. Tim anh đập lắm.",
+   "rd": "으 옴 조이 더이. 띰 안 덥 람.",
+   "ko": "잡았어요. 심장이 엄청 뛰어요.",
+   "tags": [
+    "expr:ôm"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "ôm",
+     "ôm",
+     "옴"
+    ],
+    [
+     "đập",
+     "đập",
+     "덥"
+    ]
+   ],
+   "emotion": "shy",
+   "tl_f": "Dạ ôm rồi đấy. Tim em đập lắm.",
+   "rd_f": "자 옴 조이 더이. 띰 엠 덥 람.",
+   "ko_f": "네 잡았어요. 심장이 엄청 뛰어요."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ơ, mũ bảo hiểm chật à anh?",
+   "rd": "어, 무 바오 히엠 쩟 아 안?",
+   "ko": "어, 헬멧이 꽉 껴요?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mũ bảo hiểm",
+     "mũ bảo hiểm",
+     "무 바오 히엠"
+    ],
+    [
+     "chật",
+     "chật",
+     "쩟"
+    ]
+   ],
+   "emotion": "teasing",
+   "tl_f": "Ơ, mũ bảo hiểm chật à em?",
+   "rd_f": "어, 무 바오 히엠 쩟 아 엠?",
+   "ko_f": "어, 헬멧이 꽉 껴?"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Không, tại em đấy. Chạy chậm chút nhé.",
+   "rd": "콩, 따이 엠 더이. 짜이 쩜 쭛 녜.",
+   "ko": "아니에요, 너 때문이에요. 천천히 가요.",
+   "tags": [
+    "expr:chạy chậm"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "Chạy",
+     "chạy",
+     "짜이"
+    ],
+    [
+     "chậm",
+     "chậm",
+     "쩜"
+    ],
+    [
+     "chút",
+     "chút",
+     "쭛"
+    ]
+   ],
+   "emotion": "shy",
+   "tl_f": "Không ạ, tại anh đấy. Chạy chậm chút nhé.",
+   "rd_f": "콩 아, 따이 안 더이. 짜이 쩜 쭛 녜.",
+   "ko_f": "아니요, 오빠 때문이에요. 천천히 가요.",
+   "emoji": "😳"
+  }
+ ],
+ "speakers_f": {
+  "A": "{name}",
+  "B": "anh(남자 주인공)"
+ },
+ "scene_f": "오토바이. 그가 학습자를 태우는데 어디를 잡아야 할지 몰라 허둥대다 심장이 뛴다",
+ "b_gender_f": "male",
+ "f_written": true,
+ "cliff": "L3"
+}

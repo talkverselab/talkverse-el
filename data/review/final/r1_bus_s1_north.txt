@@ -1,0 +1,21 @@
+twist 6
+read ghé=개 bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+expr xuống | kêu | chỉ giùm | cãi nhau
+[m]
+1 A polite | Dạ chị ơi xe này có ghé Bến Thành không chị? | 벤탄 시장 가는 버스예요?
+2 B cheerful | Đi chứ em! Lên nhanh này, xe chạy liền! | 가지! 얼른 타, 바로 출발해!
+3 A polite | Dạ tiền xe này chị. | 네, 차비 여기요.
+4 B polite | Sáu nghìn nhé em. Em xuống trạm nào thế? | 6천 동이야. 어느 정류장에서 내려?
+5 A flustered | Dạ em không biết, đến nơi chị gọi giúp em nhé. | 전혀 몰라요, 도착하면 불러 주세요.
+6 B shout | Bà con ơi! Ai chỉ giúp em này quán ăn ngon nhé! | 여러분! 이 친구한테 맛집 좀 알려 줘요!
+7 A surprised | Ơ sao mọi người cãi nhau để chỉ quán thế chị? | 어, 왜 다들 맛집 가지고 싸워요?
+8 B amused | Năm người chỉ năm quán, em ăn quán nào cũng ngon này! | 다섯 명이 다섯 군데를 알려 주네, 어디 가도 맛있어!
+[f]
+1 A polite | Dạ chị ơi xe này có ghé Bến Thành không chị? | 벤탄 시장 가는 버스예요?
+2 B cheerful | Đi chứ em! Lên nhanh này, xe chạy liền! | 가지! 얼른 타, 바로 출발해!
+3 A polite | Dạ tiền xe này chị. | 네, 차비 여기요.
+4 B polite | Sáu nghìn nhé em. Em xuống trạm nào thế? | 6천 동이야. 어느 정류장에서 내려?
+5 A flustered | Dạ em không biết, đến nơi chị gọi giúp em nhé. | 전혀 몰라요, 도착하면 불러 주세요.
+6 B shout | Bà con ơi! Ai chỉ giúp em này quán ăn ngon nhé! | 여러분! 이 친구한테 맛집 좀 알려 줘요!
+7 A surprised | Ơ sao mọi người cãi nhau để chỉ quán thế chị? | 어, 왜 다들 맛집 가지고 싸워요?
+8 B amused | Năm người chỉ năm quán, em ăn quán nào cũng ngon này! | 다섯 명이 다섯 군데를 알려 주네, 어디 가도 맛있어!

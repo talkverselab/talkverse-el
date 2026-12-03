@@ -1,0 +1,20 @@
+twist 8
+read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 A polite | Để anh trả tiền nhé em. | 제가 낼게요.
+2 B cheerful | Không, em trả. Em bao anh mà. | 아니요, 제가 내요. 제가 사기로 했잖아요.
+3 A gentle | Thôi để anh trả, em đừng giành nhé. | 그냥 제가 낼게요, 다투지 마요.
+4 B amused | Thôi em trả rồi. Lúc nãy anh đi rửa tay. | 이미 냈어요. 손 씻으러 갔을 때요.
+5 A surprised | Ơ nhanh thế? Thế lần sau anh mời nhé. | 어 그렇게 빨리요? 그럼 다음엔 제가 살게요.
+6 B teasing | Dạ được. Mà lần sau là khi nào? | 네. 근데 다음이 언제예요?
+7 A shy | Ừm ngày mai được không em? | 음 내일 어때요?
+8 B shy | Dạ được, em đặt bàn từ hôm qua rồi. | 좋아요, 어제 벌써 예약해 뒀어요.
+[f]
+1 A polite | Anh ơi để em trả tiền nhé. | 제가 낼게요.
+2 B cheerful | Không, anh trả. Anh bao em mà. | 아니, 내가 낼게. 내가 사기로 했잖아.
+3 A gentle | Anh mời mãi rồi, lần này để em nhé. | 오빠가 맨날 샀잖아요, 이번엔 제가 낼게요.
+4 B amused | Thôi anh trả rồi. Lúc nãy em đi rửa tay. | 벌써 냈어. 네가 손 씻으러 갔을 때.
+5 A surprised | Ơ nhanh thế? Thế lần sau em mời nhé. | 어 그렇게 빨리요? 그럼 다음엔 제가 살게요.
+6 B teasing | Ừ được. Mà lần sau là khi nào? | 그래. 근데 다음이 언제야?
+7 A shy | Ừm ngày mai được không anh? | 음 내일 어때요?
+8 B shy | Được, anh đặt bàn từ hôm qua rồi. | 좋아, 어제 벌써 예약해 뒀어.

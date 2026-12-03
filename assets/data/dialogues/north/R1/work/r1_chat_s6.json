@@ -1,0 +1,252 @@
+{
+ "id": "r1_chat_s6",
+ "region": "R1",
+ "variant": "north",
+ "place": "chat",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work",
+  "love"
+ ],
+ "title": "읽씹의 이유",
+ "emoji": "👀",
+ "scene": "채팅. 회사 선배가 학습자의 메시지를 읽고 답이 없다. 알고 보니 답을 고민하느라였다",
+ "speakers": {
+  "A": "{name}",
+  "B": "chị(회사 선배)"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [
+  "chat"
+ ],
+ "expressions": [
+  "rảnh",
+  "khao",
+  "tin nhắn",
+  "chút xíu",
+  "khoan"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Dạ chị ơi, mai chị rảnh không?",
+   "rd": "자 찌 어이, 마이 찌 잔 콩?",
+   "ko": "선배, 내일 시간 있어요?",
+   "tags": [
+    "expr:rảnh"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "rảnh",
+     "rảnh",
+     "잔"
+    ]
+   ],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Ơ, sao thế em? Có chuyện gì à?",
+   "rd": "어, 싸오 테 엠? 꼬 쭈옌 지 아?",
+   "ko": "어, 왜? 무슨 일 있어?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chuyện",
+     "chuyện",
+     "쭈옌"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😲"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ, em muốn khao chị một bữa tối.",
+   "rd": "자, 엠 무온 카오 찌 못 브어 또이.",
+   "ko": "저녁 한 끼 사 드리고 싶어요.",
+   "tags": [
+    "expr:khao"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "bữa",
+     "bữa",
+     "브어"
+    ],
+    [
+     "tối",
+     "tối",
+     "또이"
+    ]
+   ],
+   "emotion": "shy"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Chị ơi, chị đọc tin nhắn em rồi à?",
+   "rd": "찌 어이, 찌 덥 띤 냑 엠 조이 아?",
+   "ko": "선배, 제 메시지 읽으셨죠?",
+   "tags": [
+    "expr:tin nhắn"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "đọc",
+     "đọc",
+     "덥"
+    ],
+    [
+     "nhắn",
+     "nhắn",
+     "냑"
+    ]
+   ],
+   "emotion": "worried",
+   "emoji": "😟"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Chị xin lỗi nhé. Lúc nãy chị bận một tí.",
+   "rd": "찌 씬 로이 녜. 룩 나이 찌 번 못 띠.",
+   "ko": "미안해. 아까 잠깐 바빴어.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "xin lỗi",
+     "xin lỗi",
+     "씬 로이"
+    ],
+    [
+     "Lúc",
+     "lúc",
+     "룩"
+    ],
+    [
+     "nãy",
+     "nãy",
+     "나이"
+    ],
+    [
+     "bận",
+     "bận",
+     "번"
+    ],
+    [
+     "một tí",
+     "một tí",
+     "못 띠"
+    ]
+   ],
+   "emotion": "polite"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Dạ không sao đâu chị. Để bữa khác nhé.",
+   "rd": "자 콩 싸오 더우 찌. 데 브어 칵 녜.",
+   "ko": "괜찮아요, 선배. 다음에 해요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "Để",
+     "để",
+     "데"
+    ],
+    [
+     "bữa",
+     "bữa",
+     "브어"
+    ],
+    [
+     "khác",
+     "khác",
+     "칵"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Khoan! Chị gõ mười lần rồi xóa hết đấy!",
+   "rd": "코안! 찌 고 므어이 런 조이 쏘아 헷 더이!",
+   "ko": "잠깐! 나 열 번 썼다가 다 지웠어!",
+   "tags": [
+    "expr:khoan"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "gõ",
+     "gõ",
+     "고"
+    ],
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "xóa",
+     "xóa",
+     "쏘아"
+    ]
+   ],
+   "emotion": "flustered",
+   "emoji": "😳"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Đi nhé. Chị đang lựa đồ cho mai rồi này.",
+   "rd": "디 녜. 찌 당 르어 도 쪼 마이 조이 나이.",
+   "ko": "가자. 벌써 내일 입을 옷 고르는 중이야.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "lựa đồ",
+     "lựa đồ",
+     "르어 도"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  }
+ ],
+ "b_gender": "female",
+ "f_written": true,
+ "cliff": "L3"
+}

@@ -1,0 +1,275 @@
+{
+ "id": "r1_park_s4",
+ "region": "R1",
+ "variant": "north",
+ "place": "park",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "강아지 핑계",
+ "emoji": "🐕",
+ "scene": "공원. 그녀가 강아지 산책을 핑계로 매일 같은 시간에 나온다는 걸 학습자가 알게 된다",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(여자 주인공)"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "dắt",
+  "đi dạo",
+  "hơi mệt",
+  "nói nhỏ"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Ơ, em lại ra đây giờ này nữa à?",
+   "rd": "어, 엠 라이 자 더이 저 나이 느어 아?",
+   "ko": "어, 또 이 시간에 나왔어요?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "저"
+    ]
+   ],
+   "emotion": "surprised",
+   "tl_f": "Ơ, anh lại ra đây giờ này nữa à?",
+   "rd_f": "어, 안 라이 자 더이 저 나이 느어 아?",
+   "emoji": "😲"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Dạ, em dắt Hoa đi dạo thôi mà.",
+   "rd": "자, 엠 잣 화 디 자오 토이 마.",
+   "ko": "네, 봉이 산책시키는 거예요.",
+   "tags": [
+    "expr:dắt",
+    "expr:đi dạo"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "dắt Hoa",
+     "dắt hoa",
+     "잣 화"
+    ],
+    [
+     "dạo",
+     "dạo",
+     "자오"
+    ]
+   ],
+   "emotion": "polite",
+   "tl_f": "Đâu có, anh dắt Hoa đi dạo thôi mà.",
+   "rd_f": "더우 꼬, 안 잣 화 디 자오 토이 마.",
+   "ko_f": "아니, 봉이 산책시키는 거예요.",
+   "lemmas_f": [
+    [
+     "Đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "dắt Hoa",
+     "dắt hoa",
+     "잣 화"
+    ],
+    [
+     "dạo",
+     "dạo",
+     "자오"
+    ]
+   ],
+   "emoji": "😊"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Hôm qua em cũng ra giờ này luôn đấy.",
+   "rd": "홈 꽈 엠 꿍 자 저 나이 루온 더이.",
+   "ko": "어제도 이 시간에 나왔잖아요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hôm qua",
+     "hôm qua",
+     "홈 꽈"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "저"
+    ]
+   ],
+   "emotion": "surprised",
+   "tl_f": "Hôm qua anh cũng ra giờ này luôn mà.",
+   "rd_f": "홈 꽈 안 꿍 자 저 나이 루온 마.",
+   "emoji": "😮"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Tại Hoa thích giờ này đấy anh.",
+   "rd": "따이 화 틱 저 나이 더이 안.",
+   "ko": "봉이가 이 시간을 좋아해서요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "Hoa thích",
+     "hoa thích",
+     "화 틱"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "저"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Tại Hoa thích giờ này đấy em.",
+   "rd_f": "따이 화 틱 저 나이 더이 엠."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Mà Hoa đang ngủ say kìa em.",
+   "rd": "마 화 당 응우 싸이 끼어 엠.",
+   "ko": "근데 봉이 쿨쿨 자고 있는데요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ngủ",
+     "ngủ",
+     "응우"
+    ]
+   ],
+   "emotion": "amused",
+   "tl_f": "Mà Hoa đang ngủ say kìa anh.",
+   "rd_f": "마 화 당 응우 싸이 끼어 안."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Dạ… chắc nó hơi mệt thôi anh.",
+   "rd": "자… 짝 노 허이 멧 토이 안.",
+   "ko": "네… 좀 피곤한가 봐요.",
+   "tags": [
+    "expr:hơi mệt"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "chắc",
+     "chắc",
+     "짝"
+    ],
+    [
+     "hơi",
+     "hơi",
+     "허이"
+    ],
+    [
+     "mệt",
+     "mệt",
+     "멧"
+    ]
+   ],
+   "emotion": "flustered",
+   "tl_f": "À… chắc nó hơi mệt thôi em.",
+   "rd_f": "아… 짝 노 허이 멧 토이 엠.",
+   "ko_f": "아… 좀 피곤한가 봐요."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Hay là em ra đây để gặp anh?",
+   "rd": "하이 라 엠 자 더이 데 갑 안?",
+   "ko": "혹시 나 보려고 나온 거예요?",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "gặp",
+     "gặp",
+     "갑"
+    ]
+   ],
+   "emotion": "teasing",
+   "tl_f": "Hay là anh ra đây để gặp em?",
+   "rd_f": "하이 라 안 자 더이 데 갑 엠?"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Nói nhỏ thôi! Hoa nó biết đấy!",
+   "rd": "노이 뇨 토이! 화 노 비엣 더이!",
+   "ko": "작게 말해요! 봉이 눈치채요!",
+   "tags": [
+    "expr:nói nhỏ"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "nhỏ",
+     "nhỏ",
+     "뇨"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ]
+   ],
+   "emotion": "shy",
+   "emoji": "😳"
+  }
+ ],
+ "b_gender": "female",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "anh(남자 주인공)"
+ },
+ "scene_f": "공원. 그가 강아지 산책을 핑계로 매일 같은 시간에 나온다는 걸 학습자가 알게 된다",
+ "b_gender_f": "male",
+ "f_written": true,
+ "cliff": "L2"
+}

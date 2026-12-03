@@ -1,0 +1,233 @@
+{
+ "id": "r1_moto_s6",
+ "region": "R1",
+ "variant": "north",
+ "place": "moto",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "길 건너기",
+ "emoji": "🚦",
+ "scene": "큰길. 학습자가 오토바이 물결 앞에서 길을 못 건너자 할머니가 손을 잡고 건네 준다",
+ "speakers": {
+  "A": "{name}",
+  "B": "bà(길 가던 할머니)"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "đừng",
+  "từ từ",
+  "nắm tay",
+  "sợ"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Bà ơi, xe đông thế! Sao con qua đường đây bà?",
+   "rd": "바 어이, 쎄 동 테! 싸오 꼰 꽈 드엉 더이 바?",
+   "ko": "할머니, 차가 엄청 많아요! 저 어떻게 건너요?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đông",
+     "đông",
+     "동"
+    ],
+    [
+     "đường",
+     "đường",
+     "드엉"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ]
+   ],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Đừng có chạy nhé con. Đi từ từ thôi.",
+   "rd": "등 꼬 짜이 녜 꼰. 디 뜨 뜨 토이.",
+   "ko": "뛰지 말거라. 천천히 가.",
+   "tags": [
+    "expr:đừng",
+    "expr:từ từ"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ],
+    [
+     "từ từ",
+     "từ từ",
+     "뜨 뜨"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ… xe đâu chịu dừng gì hết bà!",
+   "rd": "자… 쎄 더우 찌우 중 지 헷 바!",
+   "ko": "네… 차가 하나도 안 서요 할머니!",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "chịu",
+     "chịu",
+     "찌우"
+    ],
+    [
+     "dừng",
+     "dừng",
+     "중"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ],
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Nắm tay bà này con. Qua đi.",
+   "rd": "남 따이 바 나이 꼰. 꽈 디.",
+   "ko": "할머니 손 잡아. 건너가.",
+   "tags": [
+    "expr:nắm tay"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Nắm",
+     "nắm",
+     "남"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ơ, sao xe né hết thế bà?",
+   "rd": "어, 싸오 쎄 네 헷 테 바?",
+   "ko": "어, 왜 차들이 다 비켜 가요 할머니?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "né",
+     "né",
+     "네"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Tại bọn nó sợ bà hết mà! Bà la lớn lắm nhé.",
+   "rd": "따이 본 노 써 바 헷 마! 바 라 런 람 녜.",
+   "ko": "걔네들이 다 할머니 무서워해! 할머니가 엄청 크게 소리치거든.",
+   "tags": [
+    "expr:sợ"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "sợ",
+     "sợ",
+     "써"
+    ],
+    [
+     "lớn",
+     "lớn",
+     "런"
+    ]
+   ],
+   "emotion": "amused",
+   "emoji": "😆"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Dạ, mai con qua đường với bà nữa nhé bà.",
+   "rd": "자, 마이 꼰 꽈 드엉 버이 바 느어 녜 바.",
+   "ko": "네, 내일도 할머니랑 같이 건널래요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đường",
+     "đường",
+     "드엉"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Được, năm chục nghìn một lần nhé con.",
+   "rd": "득, 남 쭉 응인 못 런 녜 꼰.",
+   "ko": "좋아, 한 번에 5만 동이야.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chục",
+     "chục",
+     "쭉"
+    ],
+    [
+     "nghìn",
+     "nghìn",
+     "응인"
+    ],
+    [
+     "lần",
+     "lần",
+     "런"
+    ]
+   ],
+   "emotion": "teasing"
+  }
+ ],
+ "b_gender": "female",
+ "f_written": true,
+ "cliff": "L2"
+}

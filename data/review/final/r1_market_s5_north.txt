@@ -1,0 +1,20 @@
+twist 6
+read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 A polite | Cô ơi, cho con năm chục quả xoài nhé. | 아주머니, 망고 50개 주세요.
+2 B surprised | Năm chục quả luôn? Con mở quán à? | 50개나? 가게라도 차려?
+3 A polite | Dạ không cô, con ăn một mình thôi. | 아니요, 혼자 먹을 거예요.
+4 B shout | Trời ơi! Con ăn một mình năm chục quả thật à? | 세상에! 혼자 50개 진짜로 먹을 거야?
+5 A surprised | Ơ cô ơi, năm chục là năm quả đúng không cô? | 어 아주머니, 'năm chục'이 다섯 개 맞죠?
+6 B amused | Lỡ rồi! Cô gói hết rồi, xe chờ ngoài kia này! | 이미 늦었어! 다 포장했고 오토바이 밖에서 기다려!
+7 A flustered | Dạ xe nào thế cô? Con đi bộ đến mà. | 네… 무슨 오토바이요? 저 걸어왔는데요.
+8 B teasing | Thôi ngồi đây bán xoài với cô đi con. | 됐다, 여기 앉아서 나랑 망고 팔자.
+[f]
+1 A polite | Cô ơi, cho con năm chục quả xoài nhé. | 아주머니, 망고 50개 주세요.
+2 B surprised | Năm chục quả luôn? Con mở quán à? | 50개나? 가게라도 차려?
+3 A polite | Dạ không cô, con ăn một mình thôi. | 아니요, 혼자 먹을 거예요.
+4 B shout | Trời ơi! Con ăn một mình năm chục quả thật à? | 세상에! 혼자 50개 진짜로 먹을 거야?
+5 A surprised | Ơ cô ơi, năm chục là năm quả đúng không cô? | 어 아주머니, 'năm chục'이 다섯 개 맞죠?
+6 B amused | Lỡ rồi! Cô gói hết rồi, xe chờ ngoài kia này! | 이미 늦었어! 다 포장했고 오토바이 밖에서 기다려!
+7 A flustered | Dạ xe nào thế cô? Con đi bộ đến mà. | 네… 무슨 오토바이요? 저 걸어왔는데요.
+8 B teasing | Thôi ngồi đây bán xoài với cô đi con. | 됐다, 여기 앉아서 나랑 망고 팔자.

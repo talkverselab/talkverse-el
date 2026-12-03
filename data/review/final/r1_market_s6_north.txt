@@ -1,0 +1,20 @@
+twist 4
+read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 A polite | Dạ chị ơi, cái áo này có size lớn hơn không chị? | 이 옷 더 큰 사이즈 있어요?
+2 B cheerful | Có này! Em mặc size nào thế? | 있어요! 사이즈 뭐 입으세요?
+3 A polite | Dạ bên Hàn em mặc size M thôi à chị. | 한국에선 M밖에 안 입어요.
+4 B surprised | Ơ thật à? Bên đây chắc em phải mặc XXL ấy. | 진짜요? 여기선 아마 XXL 입으셔야 할 거예요.
+5 A flustered | Trời, em không béo thế đâu chị! | 에이, 저 그렇게 안 뚱뚱해요!
+6 B amused | Áo bên đây nhỏ lắm, thử đi em! | 여기 옷이 작아서 그래요, 입어 보세요!
+7 A shout | Trời ơi chật ghê, em không thở nổi! | 세상에, 꽉 껴요, 숨을 못 쉬겠어요!
+8 B teasing | Đẹp mà! Thế đừng thở nhé em! | 예쁘잖아요! 그럼 숨 쉬지 마세요!
+[f]
+1 A polite | Dạ chị ơi, cái áo này có size lớn hơn không chị? | 이 옷 더 큰 사이즈 있어요?
+2 B cheerful | Có này! Em mặc size nào thế? | 있어요! 사이즈 뭐 입으세요?
+3 A polite | Dạ bên Hàn em mặc size M thôi à chị. | 한국에선 M밖에 안 입어요.
+4 B surprised | Ơ thật à? Bên đây chắc em phải mặc XXL ấy. | 진짜요? 여기선 아마 XXL 입으셔야 할 거예요.
+5 A flustered | Trời, em không béo thế đâu chị! | 에이, 저 그렇게 안 뚱뚱해요!
+6 B amused | Áo bên đây nhỏ lắm, thử đi em! | 여기 옷이 작아서 그래요, 입어 보세요!
+7 A shout | Trời ơi chật ghê, em không thở nổi! | 세상에, 꽉 껴요, 숨을 못 쉬겠어요!
+8 B teasing | Đẹp mà! Thế đừng thở nhé em! | 예쁘잖아요! 그럼 숨 쉬지 마세요!

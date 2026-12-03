@@ -1,0 +1,20 @@
+twist 5
+read cúp=꿉 trừ=쯔 vẫn=번 mỗi=모이 bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 A worried | Em ơi, nhà em cũng cúp điện à? | 저기요, 그쪽 집도 정전이에요?
+2 B cheerful | Không ạ. Nhà em vẫn có điện bình thường. | 아니요. 우리 집은 전기 잘 들어와요.
+3 A surprised | Ơ, sao mỗi nhà anh cúp điện thế? | 어, 왜 우리 집만 불이 나갔죠?
+4 B polite | Anh đóng tiền điện tháng này chưa thế? | 이번 달 전기세 냈어요?
+5 A flustered | Tiền điện à? Đóng ở đâu thế em? | 전기세요? 어디서 내는 거예요?
+6 B surprised | Trời ơi! Anh ở đây mấy tháng rồi? | 세상에! 여기 몇 달 살았어요?
+7 A shy | Bốn tháng rồi. Ở Hàn là tự trừ tiền mà. | 넉 달요. 한국은 자동으로 빠지는데.
+8 B gentle | Thôi anh qua nhà em sạc điện thoại đi nhé. | 일단 우리 집에서 폰 충전해요.
+[f]
+1 A worried | Em ơi, nhà em cũng cúp điện à? | 저기요, 그쪽 집도 정전이에요?
+2 B polite | Không ạ. Nhà em vẫn có điện mà. | 아니요. 우리 집은 전기 들어와요.
+3 A surprised | Ơ, sao mỗi nhà chị cúp điện thế ta? | 어, 왜 우리 집만 나갔지?
+4 B polite | Chị đóng tiền điện tháng này chưa? | 이번 달 전기세 냈어요?
+5 A surprised | Tiền điện à? Đóng ở đâu thế em? | 전기세요? 어디서 내요?
+6 B shout | Trời ơi! Chị ở đây mấy tháng rồi? | 세상에! 여기 몇 달 살았어요?
+7 A flustered | Bốn tháng rồi. Ở Hàn tự trừ tiền mà. | 넉 달이요. 한국은 자동으로 빠지는데요.
+8 B gentle | Thôi chị qua nhà em sạc điện thoại đi nhé. | 일단 우리 집에서 폰 충전해요.

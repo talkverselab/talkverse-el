@@ -1,0 +1,20 @@
+twist 5
+read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 A polite | Chú ơi cho con một quả dừa nhé. | 코코넛 하나 주세요.
+2 B cheerful | Có liền! Con uống đây không? | 바로 줄게! 여기서 마셔?
+3 A surprised | Dạ. Ơ chú ơi, có ống hút không chú? | 네. 어, 아저씨 빨대 있어요?
+4 B polite | Hết sạch rồi. Uống thẳng luôn đi con. | 다 떨어졌어. 그냥 입 대고 마셔.
+5 A flustered | Trời ơi, nước đổ hết lên áo con rồi! | 세상에, 옷에 다 쏟았어요!
+6 B cheerful | Để chú chặt miệng to ra cho dễ uống nhé. | 마시기 쉽게 입구를 크게 잘라 줄게.
+7 A shout | Trời ơi chú! Chú chặt hết quả luôn rồi! | 아이고 아저씨! 코코넛을 다 잘랐잖아요!
+8 B amused | Thế ăn cơm dừa đi, khỏi uống này! | 그럼 과육 먹어, 마실 필요 없어!
+[f]
+1 A polite | Chú ơi cho con một quả dừa nhé. | 코코넛 하나 주세요.
+2 B cheerful | Có liền! Con uống đây không? | 바로 줄게! 여기서 마셔?
+3 A surprised | Dạ. Ơ chú ơi, có ống hút không chú? | 네. 어, 아저씨 빨대 있어요?
+4 B polite | Hết sạch rồi. Uống thẳng luôn đi con. | 다 떨어졌어. 그냥 입 대고 마셔.
+5 A flustered | Trời ơi, nước đổ hết lên áo con rồi! | 세상에, 옷에 다 쏟았어요!
+6 B cheerful | Để chú chặt miệng to ra cho dễ uống nhé. | 마시기 쉽게 입구를 크게 잘라 줄게.
+7 A shout | Trời ơi chú! Chú chặt hết quả luôn rồi! | 아이고 아저씨! 코코넛을 다 잘랐잖아요!
+8 B amused | Thế ăn cơm dừa đi, khỏi uống này! | 그럼 과육 먹어, 마실 필요 없어!

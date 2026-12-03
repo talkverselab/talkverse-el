@@ -1,0 +1,20 @@
+twist 8
+read biểu=비에우 lồng=롱 trung=쭝 bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 B excited | Anh ơi, cầm đèn đi với bọn em nhé! | 형, 우리랑 같이 등 들고 가자!
+2 A surprised | Ơ, đi đâu thế em? | 어, 어디 가는데?
+3 B cheerful | Đi quanh ngõ, vừa đi vừa hát! | 골목 한 바퀴 돌면서 노래 부르게!
+4 A worried | Anh chả biết hát tiếng Việt đâu. | 형은 베트남 노래 못 부르는데.
+5 B cheerful | Dễ ợt, anh cứ hát theo bọn em! | 완전 쉬워, 우리 따라 부르면 돼!
+6 A amused | Ơ, sao lại cười anh thế? | 어, 왜 형 보고 웃어?
+7 B teasing | Anh hát to nhất ngõ luôn đấy, mẹ ra kìa! | 형 골목에서 제일 크게 불러, 엄마 나온다!
+8 A flustered | Mẹ đưa bánh trung thu… bảo anh hát nhỏ lại. | 너희 엄마가 월병 주시면서… 작게 부르래.
+[f]
+1 B excited | Chị ơi, cầm đèn đi với bọn em nhé! | 누나, 우리랑 같이 등 들고 가자!
+2 A surprised | Ơ, đi đâu thế em? | 어, 어디 가는데?
+3 B cheerful | Đi quanh ngõ, vừa đi vừa hát! | 골목 한 바퀴 돌면서 노래 부르게!
+4 A worried | Chị chả biết hát tiếng Việt đâu. | 누나는 베트남 노래 못 부르는데.
+5 B cheerful | Dễ ợt, chị cứ hát theo bọn em! | 완전 쉬워, 우리 따라 부르면 돼!
+6 A amused | Ơ, sao lại cười chị thế? | 어, 왜 누나 보고 웃어?
+7 B teasing | Chị hát to nhất ngõ luôn đấy, mẹ ra kìa! | 누나 골목에서 제일 크게 불러, 엄마 나온다!
+8 A flustered | Mẹ đưa bánh trung thu… bảo chị hát nhỏ lại. | 너희 엄마가 월병 주시면서… 작게 부르래.

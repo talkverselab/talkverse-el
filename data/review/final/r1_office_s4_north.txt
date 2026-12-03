@@ -1,0 +1,20 @@
+twist 4
+read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 A polite | Dạ chị ơi, mai em xin nghỉ việc nhé. | 내일 퇴사할게요.
+2 B surprised | À? Em mới vào có một tuần mà! | 뭐? 들어온 지 일주일인데!
+3 A cheerful | Dạ em tính đi Đà Lạt hai ngày thôi. | 달랏에 이틀만 다녀오려고요.
+4 B flustered | Trời ơi! Nghỉ việc là bỏ luôn đấy em! | 세상에! 그건 아예 그만둔다는 말이야!
+5 A worried | Chết! Em nói với sếp rồi chị ơi! | 큰일 났다! 사장님께 이미 말했어요!
+6 B surprised | Rồi sếp nói sao? | 그래서 사장님이 뭐래?
+7 A sad | Dạ sếp buồn, mua bánh chia tay em luôn. | 사장님이 서운해하시면서 송별 케이크를 사 주셨어요.
+8 B tsukkomi | Đi nói lại nhanh đi! Nghỉ phép nhé em! | 얼른 다시 말해! 휴가라고!
+[f]
+1 A polite | Dạ chị ơi, mai em xin nghỉ việc nhé. | 내일 퇴사할게요.
+2 B surprised | À? Em mới vào có một tuần mà! | 뭐? 들어온 지 일주일인데!
+3 A cheerful | Dạ em tính đi Đà Lạt hai ngày thôi. | 달랏에 이틀만 다녀오려고요.
+4 B flustered | Trời ơi! Nghỉ việc là bỏ luôn đấy em! | 세상에! 그건 아예 그만둔다는 말이야!
+5 A worried | Chết! Em nói với sếp rồi chị ơi! | 큰일 났다! 사장님께 이미 말했어요!
+6 B surprised | Rồi sếp nói sao? | 그래서 사장님이 뭐래?
+7 A sad | Dạ sếp buồn, mua bánh chia tay em luôn. | 사장님이 서운해하시면서 송별 케이크를 사 주셨어요.
+8 B tsukkomi | Đi nói lại nhanh đi! Nghỉ phép nhé em! | 얼른 다시 말해! 휴가라고!

@@ -1,0 +1,20 @@
+twist 7
+read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 B cheerful | Mai anh đi rồi này, em dạy anh từ cuối nhé. | 내일 떠나니까 마지막 단어 하나 가르쳐 줄게.
+2 A surprised | Ơ từ gì thế em? Khó không? | 어, 무슨 단어야? 어려워?
+3 B teasing | Dễ ợt. "Ở lại" là không đi nữa đấy. | 엄청 쉬워. 'ở lại'는 안 간다는 뜻이야.
+4 A polite | "Ở lại". Anh đọc đúng không em? | 'ở lại'. 맞게 읽었어?
+5 B amused | Đúng rồi đấy. Giờ đặt câu đi anh. | 맞았어. 이제 문장 하나 만들어 봐.
+6 A shy | "Anh ở lại…" Rồi sao nữa em? | '내가 남아서…' 그다음은?
+7 B shy | "Anh ở lại với em." Hết bài rồi nhé. | '오빠는 나랑 같이 남는다.' 수업 끝이야.
+8 A flustered | Bài tập này… anh làm thật được không? | 이 숙제… 진짜로 해도 돼?
+[f]
+1 B gentle | Mai em đi rồi đấy, anh dạy em từ cuối nhé. | 내일 떠나니까 마지막 단어 하나 알려 줄게.
+2 A surprised | Từ gì thế anh? Có khó không? | 무슨 단어야? 어려워?
+3 B cheerful | Dễ lắm nhé. "Ở lại" là không đi. | 쉬워. 'ở lại'는 안 간다는 뜻이야.
+4 A shy | "Ở lại". Em đọc đúng không anh? | 'ở lại'. 맞게 읽었어?
+5 B gentle | Đúng rồi em. Giờ đặt câu đi nhé. | 맞아. 이제 문장 만들어 봐.
+6 A shy | "Em ở lại…" Rồi sao nữa anh? | '내가 남아서…' 그다음은?
+7 B gentle | "Em ở lại với anh." Hết bài rồi nhé. | '너는 나랑 같이 남는다.' 수업 끝이야.
+8 A flustered | Bài tập này… em làm thật được không? | 이 숙제… 진짜 해도 돼?

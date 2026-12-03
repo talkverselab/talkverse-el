@@ -1,0 +1,20 @@
+twist 8
+read dám=얌 bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 A polite | Ông ơi, câu ba ghi "sẽ" hay "và" thế? | 3번에 sẽ 써, và 써?
+2 B worried | Suỵt! Cô đang đứng sau lưng ông kìa. | 쉿! 선생님이 네 뒤에 계셔.
+3 A surprised | Ơ, sau lưng à? Tôi không thấy gì hết. | 어, 뒤에? 아무것도 안 보이는데.
+4 B worried | Quay từ từ thôi nhé, đừng để cô thấy. | 천천히 돌아봐, 들키지 말고.
+5 A polite | Dạ em xin lỗi cô. Em không dám nữa. | 죄송해요, 선생님. 다시는 안 그럴게요.
+6 B amused | Cô gọi ông ghi "sẽ" rồi nộp bài đi. | 선생님이 sẽ 쓰고 내래.
+7 A surprised | Ơ thật à? Cô chỉ bài cho tôi luôn à? | 어, 진짜? 선생님이 아예 답을 알려 주신 거야?
+8 B teasing | Không! Cô gọi tuần sau ông thi lại nhé. | 아니! 다음 주에 재시험 보래.
+[f]
+1 A polite | Bà ơi, câu ba ghi "sẽ" hay "và" thế? | 3번에 sẽ 써, và 써?
+2 B worried | Suỵt! Cô đang đứng sau lưng bà kìa. | 쉿! 선생님이 네 뒤에 계셔.
+3 A surprised | Ơ, sau lưng à? Tôi không thấy gì hết. | 어, 뒤에? 아무것도 안 보이는데.
+4 B worried | Quay từ từ thôi nhé, đừng để cô thấy. | 천천히 돌아봐, 들키지 말고.
+5 A polite | Dạ em xin lỗi cô. Em không dám nữa. | 죄송해요, 선생님. 다시는 안 그럴게요.
+6 B amused | Cô gọi bà ghi "sẽ" rồi nộp bài đi. | 선생님이 sẽ 쓰고 내래.
+7 A surprised | Ơ thật à? Cô chỉ bài cho tôi luôn à? | 어, 진짜? 선생님이 아예 답을 알려 주신 거야?
+8 B teasing | Không! Cô gọi tuần sau bà thi lại nhé. | 아니! 다음 주에 재시험 보래.

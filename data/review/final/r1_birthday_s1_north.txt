@@ -1,0 +1,20 @@
+twist 7
+read bất=벗 mít=밋 ngờ=응어 nhật=녓 cầy=꺼이 thổi=토이 đèn=댄 động=동 bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 B cheerful | Ông ơi, ra đây xem cái này này. | 이리 와서 이거 좀 봐.
+2 A surprised | Ơ sao thế bà? Sao tắt hết đèn thế? | 어? 왜 이래? 왜 불을 다 껐어?
+3 B excited | Chúc mừng sinh nhật ông nhé! Bất ngờ chưa? | 생일 축하해! 깜짝 놀랐지?
+4 A gentle | Ôi giời, mấy bà nhớ thật à? Xúc động thế. | 세상에, 너희 진짜 기억했어? 완전 감동이다.
+5 B cheerful | Thổi nến đi ông, bọn tớ đặt bánh đấy. | 촛불 불어, 우리가 케이크 주문했어.
+6 A surprised | Cơ mà trên bánh viết gì thế bà? | 근데 케이크에 뭐라고 적힌 거야?
+7 B amused | Họ nghe nhầm, viết tên ông thành Mít. | 가게에서 잘못 듣고 네 이름을 밋이라고 썼어.
+8 A tsukkomi | Giời ạ, tớ thành quả mít luôn rồi à bà! | 아이고, 나 잭프루트 돼 버렸네!
+[f]
+1 B cheerful | Bà ơi, ra đây xem cái này này. | 여기 와서 이거 좀 봐.
+2 A surprised | Ơ sao thế bà? Sao tắt hết đèn thế? | 어? 왜 이래? 왜 불을 다 껐어?
+3 B excited | Chúc mừng sinh nhật nhé! Bất ngờ chưa? | 생일 축하해! 깜짝 놀랐지?
+4 A gentle | Ôi giời, mấy bà nhớ thật à? Xúc động thế. | 세상에, 너희 진짜 기억했어? 완전 감동이다.
+5 B cheerful | Thổi nến đi bà, bọn tớ đặt bánh đấy. | 촛불 불어, 우리가 케이크 주문했어.
+6 A surprised | Cơ mà trên bánh viết gì thế bà? | 근데 케이크에 뭐라고 적힌 거야?
+7 B amused | Họ nghe nhầm, viết tên bà thành Mít. | 가게에서 잘못 듣고 네 이름을 밋이라고 썼어.
+8 A tsukkomi | Giời ạ, tớ thành quả mít luôn rồi à bà! | 아이고, 나 잭프루트 돼 버렸네!

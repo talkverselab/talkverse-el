@@ -1,0 +1,20 @@
+twist 6
+read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 A polite | Dạ cô ơi, con muốn may một bộ áo dài. | 아줌마, 아오자이 맞추고 싶어요.
+2 B cheerful | Đứng yên cô đo nhé con. Bụng con bao nhiêu thế? | 가만히 서, 잴게. 배 둘레가 얼마야?
+3 A shy | Dạ con không biết luôn, chắc cũng vừa vừa. | 전혀 모르겠어요, 아마 보통일 거예요.
+4 B surprised | Trời ơi! Để cô lấy thêm cây thước khác. | 세상에! 줄자 하나 더 가져올게.
+5 A surprised | Ơ sao cô gọi thêm người thế cô? | 어, 왜 사람을 더 불러요?
+6 B amused | Tại vải không đủ, cô gọi người ta giao thêm luôn. | 천이 모자라서 더 갖다 달라고 했어.
+7 A worried | Dạ… mai con lấy được không cô? | 저기… 내일 찾을 수 있어요?
+8 B teasing | Được! Mà con nhịn ăn đến mai nhé. | 되지! 근데 내일까지 굶어.
+[f]
+1 A polite | Dạ cô ơi, con muốn may một bộ áo dài. | 아줌마, 아오자이 맞추고 싶어요.
+2 B cheerful | Đứng yên cô đo nhé con. Eo con bao nhiêu thế? | 가만히 서, 잴게. 허리가 얼마야?
+3 A shy | Dạ con không biết luôn, chắc nhỏ lắm. | 전혀 모르겠어요, 아마 가늘 거예요.
+4 B surprised | Trời ơi! Để cô lấy thêm cây thước khác. | 세상에! 줄자 하나 더 가져올게.
+5 A surprised | Ơ sao cô gọi thêm người thế cô? | 어, 왜 사람을 더 불러요?
+6 B amused | Tại vải không đủ, cô gọi người ta giao thêm luôn. | 천이 모자라서 더 갖다 달라고 했어.
+7 A worried | Dạ… mai con lấy được không cô? | 저기… 내일 찾을 수 있어요?
+8 B teasing | Được! Mà con nhịn ăn đến mai nhé. | 되지! 근데 내일까지 굶어.

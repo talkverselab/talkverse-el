@@ -1,0 +1,248 @@
+{
+ "id": "r1_chat_s10",
+ "region": "R1",
+ "variant": "north",
+ "place": "chat",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "프로필 사진",
+ "emoji": "💬",
+ "scene": "채팅. 그녀가 프로필 사진을 바꿨는데, 사진 속 손이 학습자 손이다",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(여자 주인공)"
+ },
+ "register": "polite",
+ "twist": 4,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "ava",
+  "nhận ra",
+  "trả lời",
+  "chưa biết"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Em ơi, sao em đổi ava thế?",
+   "rd": "엠 어이, 싸오 엠 도이 아바 테?",
+   "ko": "왜 프로필 사진 바꿨어요?",
+   "tags": [
+    "expr:ava"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "đổi",
+     "đổi",
+     "도이"
+    ]
+   ],
+   "emotion": "surprised",
+   "tl_f": "Anh ơi, sao anh đổi ava thế?",
+   "rd_f": "안 어이, 싸오 안 도이 아바 테?",
+   "emoji": "😮"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Em đổi sáng nay đấy. Anh thấy sao?",
+   "rd": "엠 도이 쌍 나이 더이. 안 터이 싸오?",
+   "ko": "아침에 바꿨어요. 어때요?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đổi",
+     "đổi",
+     "도이"
+    ],
+    [
+     "sáng",
+     "sáng",
+     "쌍"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Anh đổi sáng nay đấy. Em thấy sao?",
+   "rd_f": "안 도이 쌍 나이 더이. 엠 터이 싸오?",
+   "ko_f": "아침에 바꿨어. 어때?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Ơ, tay trong hình là của ai thế?",
+   "rd": "어, 따이 쫑 힌 라 꾸어 아이 테?",
+   "ko": "어, 사진 속 손은 누구 거예요?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hình",
+     "hình",
+     "힌"
+    ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😲"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Tay của anh đấy. Anh không nhận ra à?",
+   "rd": "따이 꾸어 안 더이. 안 콩 년 자 아?",
+   "ko": "오빠 손이에요. 못 알아봤어요?",
+   "tags": [
+    "expr:nhận ra"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "nhận",
+     "nhận",
+     "년"
+    ]
+   ],
+   "emotion": "teasing",
+   "tl_f": "Tay của em đấy. Em không nhận ra à?",
+   "rd_f": "따이 꾸어 엠 더이. 엠 콩 년 자 아?",
+   "ko_f": "네 손이야. 못 알아봤어?",
+   "emoji": "😏"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Trời! Hình đi chợ hôm qua à em?",
+   "rd": "쩌이! 힌 디 쩌 홈 꽈 아 엠?",
+   "ko": "세상에! 어제 시장 갔을 때 사진이에요?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hình",
+     "hình",
+     "힌"
+    ],
+    [
+     "chợ",
+     "chợ",
+     "쩌"
+    ],
+    [
+     "hôm qua",
+     "hôm qua",
+     "홈 꽈"
+    ]
+   ],
+   "emotion": "surprised",
+   "tl_f": "Trời! Hình đi chợ hôm qua à anh?",
+   "rd_f": "쩌이! 힌 디 쩌 홈 꽈 아 안?"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Dạ. Bạn em hỏi anh là ai lắm.",
+   "rd": "자. 반 엠 호이 안 라 아이 람.",
+   "ko": "네. 친구들이 누구냐고 엄청 물어요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ]
+   ],
+   "emotion": "amused",
+   "tl_f": "Ừ. Bạn anh hỏi em là ai lắm.",
+   "rd_f": "으. 반 안 호이 엠 라 아이 람.",
+   "ko_f": "응. 친구들이 누구냐고 엄청 물어봐."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Rồi em trả lời sao thế?",
+   "rd": "조이 엠 짜 러이 싸오 테?",
+   "ko": "그래서 뭐라고 했어요?",
+   "tags": [
+    "expr:trả lời"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "trả lời",
+     "trả lời",
+     "짜 러이"
+    ]
+   ],
+   "emotion": "flustered",
+   "tl_f": "Rồi anh trả lời sao thế?",
+   "rd_f": "조이 안 짜 러이 싸오 테?",
+   "emoji": "😅"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Em nói chưa biết. Anh muốn em trả lời sao?",
+   "rd": "엠 노이 쯔어 비엣. 안 무온 엠 짜 러이 싸오?",
+   "ko": "아직 모른다고 했어요. 뭐라고 대답할까요?",
+   "tags": [
+    "expr:trả lời",
+    "expr:chưa biết"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "trả lời",
+     "trả lời",
+     "짜 러이"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Anh nói chưa biết. Em muốn anh trả lời sao?",
+   "rd_f": "안 노이 쯔어 비엣. 엠 무온 안 짜 러이 싸오?",
+   "ko_f": "아직 모른다고 했어. 뭐라고 대답할까?"
+  }
+ ],
+ "speakers_f": {
+  "A": "{name}",
+  "B": "anh(남자 주인공)"
+ },
+ "scene_f": "채팅. 그가 프로필 사진을 바꿨는데, 사진 속 손이 학습자 손이다",
+ "b_gender_f": "male",
+ "f_written": true,
+ "cliff": "L1",
+ "free": true
+}

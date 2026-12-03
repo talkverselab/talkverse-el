@@ -1,0 +1,20 @@
+twist 4
+read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 B polite | Dạ anh lấy gì ạ? | 뭐 드릴까요?
+2 A cheerful | Cho anh một cái bạn ngọt nhé em. | 단 친구 하나 주세요.
+3 B surprised | Hả? Một cái bạn à anh? Nói lại giúp em đi. | 어? 친구 하나요? 다시 말해 주세요.
+4 A flustered | Bạn ngọt ấy! Đói bụng lắm rồi, lấy bạn cho anh! | 단 친구라니까요! 엄청 배고파요, 친구 주세요!
+5 B surprised | Ôi giời! Anh định mua bạn thật à anh? | 아이고! 친구를 진짜 사시게요?
+6 A flustered | Ơ, cái này cơ mà, bánh… bánh ngọt! | 어, 이거 말이에요, 빵… 단 빵이요!
+7 B amused | À, bánh! Lúc nãy cả quán giật mình đấy anh. | 아, 빵! 아까 가게 사람들 다 깜짝 놀랐어요.
+8 A flustered | Nói nhầm mất rồi, cho anh hai cái bánh nhé. | 잘못 말했네요, 빵 두 개 주세요.
+[f]
+1 B polite | Dạ chị lấy gì ạ? | 뭐 드릴까요?
+2 A cheerful | Cho chị một cái bạn ngọt nhé em. | 단 친구 하나 주세요.
+3 B surprised | Hả? Một cái bạn à chị? Nói lại giúp em đi. | 어? 친구 하나요? 다시 말해 주세요.
+4 A flustered | Bạn ngọt ấy! Đói bụng lắm rồi, lấy bạn cho chị! | 단 친구라니까요! 엄청 배고파요, 친구 주세요!
+5 B surprised | Ôi giời! Chị định mua bạn thật à chị? | 아이고! 친구를 진짜 사시게요?
+6 A flustered | Ơ, cái này cơ mà, bánh… bánh ngọt! | 어, 이거 말이에요, 빵… 단 빵이요!
+7 B amused | À, bánh! Lúc nãy cả quán giật mình đấy chị. | 아, 빵! 아까 가게 사람들 다 깜짝 놀랐어요.
+8 A flustered | Nói nhầm mất rồi, cho chị hai cái bánh nhé. | 잘못 말했네요, 빵 두 개 주세요.

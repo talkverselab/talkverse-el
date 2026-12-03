@@ -1,0 +1,314 @@
+{
+ "id": "r1_chat_s4",
+ "region": "R1",
+ "variant": "north",
+ "place": "chat",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "언어교류앱 첫 메시지",
+ "emoji": "💘",
+ "scene": "언어교류앱에서 연결된 직후. 그녀가 먼저 말을 걸고, 학습자의 서툰 베트남어가 오히려 그녀를 설레게 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(여자 주인공)"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "emotion",
+ "flags": [
+  "chat"
+ ],
+ "expressions": [
+  "hông sao đâu",
+  "nhắn tin",
+  "đầu tiên",
+  "suốt đời"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Chào anh! Anh là người Hàn thật à?",
+   "rd": "짜오 안! 안 라 응어이 한 텃 아?",
+   "ko": "안녕! 진짜 한국 사람이야?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chào",
+     "chào",
+     "짜오"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "Hàn",
+     "hàn",
+     "한"
+    ],
+    [
+     "thật",
+     "thật",
+     "텃"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Chào em! Em là người Hàn thật à?",
+   "rd_f": "짜오 엠! 엠 라 응어이 한 텃 아?",
+   "emoji": "😄"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Đúng rồi, anh {name} này. Tiếng Việt dở ghê.",
+   "rd": "둥 조이, 안 {name} 나이. 띠엥 비엣 저 게.",
+   "ko": "맞아, 나 {name}야. 베트남어 진짜 못해.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đúng",
+     "đúng",
+     "둥"
+    ],
+    [
+     "Tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "Việt",
+     "việt",
+     "비엣"
+    ],
+    [
+     "dở",
+     "dở",
+     "저"
+    ]
+   ],
+   "emotion": "shy",
+   "tl_f": "Dạ đúng rồi, em {name} này. Tiếng Việt dở ghê.",
+   "rd_f": "자 둥 조이, 엠 {name} 나이. 띠엥 비엣 저 게.",
+   "ko_f": "네, 저 {name}이에요. 베트남어 진짜 못해요.",
+   "lemmas_f": [
+    [
+     "đúng",
+     "đúng",
+     "둥"
+    ],
+    [
+     "Tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "Việt",
+     "việt",
+     "비엣"
+    ],
+    [
+     "dở",
+     "dở",
+     "저"
+    ]
+   ],
+   "emoji": "☺️"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Không sao đâu nhé. Anh đang làm gì đấy?",
+   "rd": "콩 싸오 더우 녜. 안 당 람 지 더이?",
+   "ko": "괜찮아. 뭐 하고 있어?",
+   "tags": [
+    "expr:hông sao đâu"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Không sao đâu nhé. Em đang làm gì đấy?",
+   "rd_f": "콩 싸오 더우 녜. 엠 당 람 지 더이?",
+   "emoji": "😌"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Anh đang tập nhắn tin với em đấy.",
+   "rd": "안 당 떱 냑 띤 버이 엠 더이.",
+   "ko": "너랑 채팅 연습 중이야.",
+   "tags": [
+    "expr:nhắn tin"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "tập",
+     "tập",
+     "떱"
+    ],
+    [
+     "nhắn tin",
+     "nhắn tin",
+     "냑 띤"
+    ]
+   ],
+   "emotion": "amused",
+   "tl_f": "Em đang tập nhắn tin với anh đấy.",
+   "rd_f": "엠 당 떱 냑 띤 버이 안 더이.",
+   "ko_f": "오빠랑 채팅 연습 중이에요.",
+   "emoji": "😆"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Tập với em à? Mấy người rồi thế?",
+   "rd": "떱 버이 엠 아? 머이 응어이 조이 테?",
+   "ko": "나랑 연습? 몇 명이랑 했어?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tập",
+     "tập",
+     "떱"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ]
+   ],
+   "emotion": "teasing",
+   "tl_f": "Tập với anh à? Mấy người rồi thế?",
+   "rd_f": "떱 버이 안 아? 머이 응어이 조이 테?",
+   "emoji": "😜"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Em là người đầu tiên đấy.",
+   "rd": "엠 라 응어이 더우 띠엔 더이.",
+   "ko": "네가 처음이야.",
+   "tags": [
+    "expr:đầu tiên"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "đầu tiên",
+     "đầu tiên",
+     "더우 띠엔"
+    ]
+   ],
+   "emotion": "shy",
+   "tl_f": "Anh là người đầu tiên đấy.",
+   "rd_f": "안 라 응어이 더우 띠엔 더이.",
+   "ko_f": "오빠가 처음이에요.",
+   "emoji": "😳"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Thế em sửa tiếng Việt cho anh nhé. Em hồi hộp quá.",
+   "rd": "테 엠 스어 띠엥 비엣 쪼 안 녜. 엠 호이 홉 꽈.",
+   "ko": "그럼 내가 고쳐 줄게. 너무 떨려.",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "sửa",
+     "sửa",
+     "스어"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "Việt",
+     "việt",
+     "비엣"
+    ],
+    [
+     "hồi hộp",
+     "hồi hộp",
+     "호이 홉"
+    ]
+   ],
+   "emotion": "flustered",
+   "tl_f": "Thế anh sửa tiếng Việt cho em nhé. Anh hồi hộp quá.",
+   "rd_f": "테 안 스어 띠엥 비엣 쪼 엠 녜. 안 호이 홉 꽈."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Sửa suốt đời được không em?",
+   "rd": "스어 쑤옷 더이 득 콩 엠?",
+   "ko": "평생 고쳐 줄 수 있어?",
+   "tags": [
+    "expr:suốt đời"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Sửa",
+     "sửa",
+     "스어"
+    ],
+    [
+     "suốt",
+     "suốt",
+     "쑤옷"
+    ],
+    [
+     "đời",
+     "đời",
+     "더이"
+    ]
+   ],
+   "emotion": "teasing",
+   "tl_f": "Sửa suốt đời được không anh?",
+   "rd_f": "스어 쑤옷 더이 득 콩 안?",
+   "ko_f": "평생 고쳐 줄 수 있어요?"
+  }
+ ],
+ "b_gender": "female",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "anh(남자 주인공)"
+ },
+ "scene_f": "언어교류앱에서 연결된 직후. 그가 먼저 말을 걸고, 학습자의 서툰 베트남어가 오히려 그를 설레게 한다",
+ "b_gender_f": "male",
+ "f_written": true,
+ "cliff": "L4"
+}

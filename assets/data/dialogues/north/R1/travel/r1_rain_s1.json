@@ -1,0 +1,220 @@
+{
+ "id": "r1_rain_s1",
+ "region": "R1",
+ "variant": "north",
+ "place": "street",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "life",
+  "travel"
+ ],
+ "title": "비 오는 날 우비",
+ "emoji": "🌧️",
+ "scene": "길가. 갑자기 비가 와서 우비를 샀는데 아저씨가 팔던 게 식탁보다",
+ "speakers": {
+  "A": "{name}",
+  "B": "chú(우비 파는 아저씨)"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "áo mưa",
+  "bao nhiêu",
+  "rẻ",
+  "che mưa"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Chú ơi, áo mưa bao nhiêu thế chú?",
+   "rd": "쭈 어이, 아오 므어 바오 니에우 테 쭈?",
+   "ko": "아저씨, 우비 얼마예요?",
+   "tags": [
+    "expr:áo mưa",
+    "expr:bao nhiêu"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "áo mưa",
+     "áo mưa",
+     "아오 므어"
+    ],
+    [
+     "bao nhiêu",
+     "bao nhiêu",
+     "바오 니에우"
+    ]
+   ],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Hai chục nghìn thôi con. Rẻ lắm nhé.",
+   "rd": "하이 쭉 응인 토이 꼰. 재 람 녜.",
+   "ko": "2만 동밖에 안 해. 엄청 싸.",
+   "tags": [
+    "expr:rẻ"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "chục",
+     "chục",
+     "쭉"
+    ],
+    [
+     "nghìn",
+     "nghìn",
+     "응인"
+    ],
+    [
+     "Rẻ",
+     "rẻ",
+     "재"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ, cho con một cái nhé chú.",
+   "rd": "자, 쪼 꼰 못 까이 녜 쭈.",
+   "ko": "네, 하나 주세요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Này con. Mặc vào liền đi.",
+   "rd": "나이 꼰. 막 바오 리엔 디.",
+   "ko": "자. 바로 입어.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Mặc",
+     "mặc",
+     "막"
+    ],
+    [
+     "liền",
+     "liền",
+     "리엔"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ơ, sao cái này không có tay áo thế?",
+   "rd": "어, 싸오 까이 나이 콩 꼬 따이 아오 테?",
+   "ko": "어, 왜 소매가 없어요?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tay áo",
+     "tay áo",
+     "따이 아오"
+    ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😮"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Tại nó là khăn bàn mà con!",
+   "rd": "따이 노 라 칸 반 마 꼰!",
+   "ko": "그거 식탁보거든!",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "khăn",
+     "khăn",
+     "칸"
+    ],
+    [
+     "bàn",
+     "bàn",
+     "반"
+    ]
+   ],
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Dạ? Thế sao chú bán cho con?",
+   "rd": "자? 테 싸오 쭈 반 쪼 꼰?",
+   "ko": "네? 그럼 왜 저한테 파셨어요?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thế sao",
+     "thế sao",
+     "테 싸오"
+    ],
+    [
+     "bán",
+     "bán",
+     "반"
+    ]
+   ],
+   "emotion": "flustered"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Con đâu có hỏi. Mà che mưa được nhé!",
+   "rd": "꼰 더우 꼬 호이. 마 쩨 므어 득 녜!",
+   "ko": "안 물어봤잖아. 근데 비는 가려져!",
+   "tags": [
+    "expr:che mưa"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ],
+    [
+     "mưa",
+     "mưa",
+     "므어"
+    ]
+   ],
+   "emotion": "teasing",
+   "emoji": "😏"
+  }
+ ],
+ "b_gender": "male",
+ "f_written": true,
+ "cliff": "L4"
+}

@@ -1,0 +1,21 @@
+twist 6
+expr thử|hết hồn
+read hồn=혼 bổ=보 húp=훕 hột=홋 trứng=쯩 vịt=빗 bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 B cheerful | Con thử trứng vịt nhầm không này? Ngon lắm đấy! | 곤 오리알 한번 먹어 볼래? 진짜 맛있어!
+2 A surprised | Dạ cô ơi, hột gì thế cô? Nhìn lạ ghê! | 아주머니, 이건 무슨 알이에요? 신기하게 생겼네요!
+3 B amused | Trứng vịt nhầm con ơi! Bổ lắm, ăn cho chắc bụng nhé. | 곤 오리알이야! 몸에 엄청 좋아, 든든하게 먹어.
+4 A polite | Dạ con thử một hột nhé cô. Được không cô? | 네, 하나 먹어 볼게요. 괜찮죠?
+5 B gentle | Đập nhẹ thôi nhé, húp nước trước rồi ăn. | 살살 깨고, 국물부터 마시고 먹어.
+6 A surprised>shout | Ơ cô! Sao trong hột có con vịt con thế? Hết hồn! | 어, 아주머니! 알 속에 왜 새끼 오리가 있어요? 깜짝이야!
+7 B teasing | Thì trứng vịt nhầm đấy con! Nó đang chào con này! | 그러니까 곤 오리알이지! 봐, 너한테 인사하잖아!
+8 A flustered>shy | Dạ con chào nó trước nhé cô. Xin lỗi nó cái. | 네… 제가 먼저 인사할게요. 미안하다고 좀 할게요.
+[f]
+1 B cheerful | Con ăn trứng vịt nhầm không này? Ngon lắm luôn đấy! | 곤 오리알 먹어 볼래? 진짜 맛있어!
+2 A surprised | Dạ cô ơi, đây là hột gì thế? Nhìn lạ thật cô! | 아주머니, 이건 무슨 알이에요? 진짜 신기하게 생겼어요!
+3 B amused | Trứng vịt nhầm con ơi! Bổ lắm nhé. | 곤 오리알이야! 몸에 엄청 좋아.
+4 A polite | Dạ con thử một hột được không cô? | 네, 하나 먹어 봐도 돼요?
+5 B gentle | Đập nhẹ thôi nhé con, húp nước trước đi. | 살살 깨고, 국물부터 마셔 봐.
+6 A surprised>shout | Ơ cô! Sao có con vịt con trong hột thế? Hết hồn! | 어, 아주머니! 알 속에 왜 새끼 오리가 있어요? 깜짝이야!
+7 B teasing | Trứng vịt nhầm mà con! Nhìn này, nó đang cười với con! | 곤 오리알이잖아! 봐, 너 보고 웃고 있어!
+8 A flustered>shy | Dạ… con nói chuyện với nó chút nhé cô. Được không? | 네… 얘랑 잠깐 얘기 좀 해도 돼요?

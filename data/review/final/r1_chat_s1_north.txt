@@ -1,0 +1,20 @@
+twist 6
+read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 A flustered | Ơ, anh gửi nhầm rồi! Không phải ảnh đấy đâu em! | 어, 잘못 보냈어요! 그 사진 아니에요!
+2 B surprised | Hình gì thế anh? Anh mặc đồ ngủ à? | 무슨 사진이에요? 잠옷 입은 거예요?
+3 A shy | Xóa đi em ơi! Xấu hổ lắm luôn! | 지워 줘요! 너무 창피해요!
+4 B teasing | Không xóa đâu. Em lưu làm hình nền rồi này. | 안 지울래요. 배경화면으로 저장했어요.
+5 A annoyed | Lưu chi thế trời? Hình xấu lắm mà! | 왜 저장해요? 사진 엄청 못 나왔는데!
+6 B gentle | Tại em muốn ngắm anh mỗi ngày mà. | 매일 보고 싶어서 그런 건데요.
+7 A surprised | À? Em nói thật hay giỡn thế? | 네? 진심이에요, 농담이에요?
+8 B cheerful | Tối nay gặp nhé, rồi em trả lời. | 오늘 밤 만나요, 그럼 대답할게요.
+[f]
+1 A flustered | Ơ, em gửi nhầm rồi anh ơi! Không phải ảnh đấy đâu! | 어, 잘못 보냈어요! 그 사진 아니에요!
+2 B surprised | Hình gì thế em? Em mặc đồ ngủ à? | 무슨 사진이야? 잠옷 입은 거야?
+3 A shy | Xóa đi anh ơi! Xấu hổ lắm luôn! | 지워 주세요! 너무 창피해요!
+4 B teasing | Không xóa đâu. Anh lưu làm hình nền rồi này. | 안 지울래. 배경화면으로 저장했어.
+5 A annoyed | Lưu chi thế anh? Hình xấu lắm mà! | 왜 저장해요? 사진 엄청 못 나왔는데요!
+6 B gentle | Tại anh muốn ngắm em mỗi ngày mà. | 매일 보고 싶어서 그렇지.
+7 A surprised | À? Anh nói thật hay giỡn thế? | 네? 진심이에요, 농담이에요?
+8 B cheerful | Tối nay gặp nhé, rồi anh trả lời. | 오늘 밤 만나, 그때 대답할게.

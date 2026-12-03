@@ -1,0 +1,20 @@
+twist 6
+read bữa=브어 ngang=응앙 bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 A polite | Bà ơi, cho cháu cốc cà phê sữa đá ạ. | 할머니, 연유 아이스커피 한 잔 주세요.
+2 B cheerful | Hôm nay cháu không đi làm à? | 오늘은 출근 안 하니?
+3 A surprised | Ơ, sao bà biết cháu đi làm thế? | 어, 제가 일하는 건 어떻게 아세요?
+4 B gentle | Ngày nào cháu chả qua đây lúc tám giờ. | 매일 여덟 시에 여기 지나가잖아.
+5 A surprised | Bà nhớ cháu thật à? | 저를 진짜 기억하세요?
+6 B teasing | Nhớ chứ. Cháu còn nợ bà ba cốc đấy. | 기억하지. 커피 세 잔 값도 아직 안 냈잖니.
+7 A flustered | Ôi trời! Sao bà không nhắc cháu? | 세상에! 왜 말씀 안 하셨어요?
+8 B gentle | Nhắc làm gì, tại cháu hay cười với bà. | 말해서 뭐 해, 네가 늘 나한테 웃어 주잖니.
+[f]
+1 A polite | Bà ơi, cho cháu cốc cà phê sữa đá ạ. | 할머니, 연유 아이스커피 한 잔 주세요.
+2 B cheerful | Hôm nay cháu không đi làm à? | 오늘은 출근 안 하니?
+3 A surprised | Ơ, sao bà biết cháu đi làm thế? | 어, 제가 일하는 건 어떻게 아세요?
+4 B gentle | Ngày nào cháu chả qua đây lúc tám giờ. | 매일 여덟 시에 여기 지나가잖아.
+5 A surprised | Bà nhớ cháu thật à? | 저를 진짜 기억하세요?
+6 B teasing | Nhớ chứ. Cháu còn nợ bà ba cốc đấy. | 기억하지. 커피 세 잔 값도 아직 안 냈잖니.
+7 A flustered | Ôi trời! Sao bà không nhắc cháu? | 세상에! 왜 말씀 안 하셨어요?
+8 B gentle | Nhắc làm gì, tại cháu hay cười với bà. | 말해서 뭐 해, 네가 늘 나한테 웃어 주잖니.

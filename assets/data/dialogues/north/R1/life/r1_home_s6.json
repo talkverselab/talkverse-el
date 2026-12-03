@@ -1,0 +1,259 @@
+{
+ "id": "r1_home_s6",
+ "region": "R1",
+ "variant": "north",
+ "place": "home",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "에어컨 리모컨",
+ "emoji": "❄️",
+ "scene": "홈스테이. 에어컨 리모컨을 잘못 눌러 온 집 전기가 나간다. 할머니는 웃는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "bà(집주인 할머니)"
+ },
+ "register": "polite",
+ "twist": 5,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "nóng quá",
+  "tối thui",
+  "cả xóm",
+  "mát"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Bà ơi, phòng con nóng quá bà.",
+   "rd": "바 어이, 퐁 꼰 농 꽈 바.",
+   "ko": "할머니, 방이 너무 더워요.",
+   "tags": [
+    "expr:nóng quá"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "phòng",
+     "phòng",
+     "퐁"
+    ],
+    [
+     "nóng",
+     "nóng",
+     "농"
+    ]
+   ],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Bấm cái nút xanh đấy nhé con.",
+   "rd": "밤 까이 눗 싼 더이 녜 꼰.",
+   "ko": "저 파란 버튼 누르렴.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Bấm",
+     "bấm",
+     "밤"
+    ],
+    [
+     "nút",
+     "nút",
+     "눗"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ… ơ nút nào màu xanh thế bà?",
+   "rd": "자… 어 눗 나오 마우 싼 테 바?",
+   "ko": "네… 어, 어떤 게 파란 거예요?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ơ nút",
+     "ơ nút",
+     "어 눗"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "màu",
+     "màu",
+     "마우"
+    ]
+   ],
+   "emotion": "flustered"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Cái trên cùng ấy, bấm mạnh vào đi con.",
+   "rd": "까이 쩬 꿍 어이, 밤 만 바오 디 꼰.",
+   "ko": "맨 위에 거, 세게 누르렴.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "trên",
+     "trên",
+     "쩬"
+    ],
+    [
+     "cùng",
+     "cùng",
+     "꿍"
+    ],
+    [
+     "ấy",
+     "ấy",
+     "어이"
+    ],
+    [
+     "bấm",
+     "bấm",
+     "밤"
+    ],
+    [
+     "mạnh",
+     "mạnh",
+     "만"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Trời ơi! Cả nhà tối thui rồi bà ơi!",
+   "rd": "쩌이 어이! 까 냐 또이 투이 조이 바 어이!",
+   "ko": "헐! 온 집이 깜깜해졌어요 할머니!",
+   "tags": [
+    "expr:tối thui"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "Cả",
+     "cả",
+     "까"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ],
+    [
+     "tối thui",
+     "tối thui",
+     "또이 투이"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "À? Con bấm cái gì thế con?",
+   "rd": "아? 꼰 밤 까이 지 테 꼰?",
+   "ko": "뭐? 뭘 누른 거야?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bấm",
+     "bấm",
+     "밤"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Dạ cả xóm cũng cúp điện luôn rồi bà ơi!",
+   "rd": "자 까 쏨 꿍 꿉 디엔 루온 조이 바 어이!",
+   "ko": "온 동네도 정전됐어요, 할머니!",
+   "tags": [
+    "expr:cả xóm"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "xóm",
+     "xóm",
+     "쏨"
+    ],
+    [
+     "cúp",
+     "cúp",
+     "꿉"
+    ],
+    [
+     "điện",
+     "điện",
+     "디엔"
+    ]
+   ],
+   "emotion": "flustered"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Thế ra sân ngồi đi con, mát lắm nhé.",
+   "rd": "테 자 썬 응오이 디 꼰, 맛 람 녜.",
+   "ko": "그럼 마당에 나와 앉으렴, 시원하단다.",
+   "tags": [
+    "expr:mát"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "sân",
+     "sân",
+     "썬"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "mát",
+     "mát",
+     "맛"
+    ]
+   ],
+   "emotion": "amused",
+   "emoji": "😂"
+  }
+ ],
+ "b_gender": "female",
+ "f_written": true,
+ "cliff": "L4"
+}

@@ -1,0 +1,20 @@
+twist 8
+read nên=넨 bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 A polite | Em ơi cho anh một vé phim bảy giờ. | 7시 영화표 한 장 주세요.
+2 B polite | Dạ còn ghế đôi thôi anh. | 커플석밖에 없어요.
+3 A surprised | Ơ ghế đôi à? Anh đi một mình mà. | 어 커플석요? 혼자 왔는데요.
+4 B gentle | Dạ ngồi một mình cũng được mà anh. | 혼자 앉으셔도 돼요.
+5 A surprised | Ơ sao đắt gấp đôi thế em? | 어 왜 가격이 두 배예요?
+6 B polite | Dạ tại ghế đôi nên giá thế đấy anh. | 커플석이라 가격이 그래요.
+7 A worried | Thế ghế bên cạnh trống không em? | 그럼 옆자리는 비어 있어요?
+8 B shy | Không ạ, chỗ đấy của em. Em hết ca rồi. | 아니요, 거기 제 자리예요. 저 퇴근했어요.
+[f]
+1 A polite | Anh ơi cho em một vé phim bảy giờ. | 7시 영화표 한 장 주세요.
+2 B polite | Chỉ còn ghế đôi thôi em ơi. | 커플석밖에 안 남았어요.
+3 A surprised | Ơ ghế đôi à? Em đi một mình mà. | 어 커플석요? 혼자 왔는데요.
+4 B gentle | Em ngồi một mình cũng được mà. | 혼자 앉으셔도 돼요.
+5 A surprised | Ơ sao đắt gấp đôi thế anh? | 어 왜 가격이 두 배예요?
+6 B polite | Tại ghế đôi nên giá thế đấy em. | 커플석이라 가격이 그래요.
+7 A worried | Thế ghế bên cạnh trống không anh? | 그럼 옆자리는 비어 있어요?
+8 B shy | Không, chỗ đấy của anh. Anh hết ca rồi. | 아니요, 거기 제 자리예요. 저 퇴근했어요.

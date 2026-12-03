@@ -1,0 +1,20 @@
+twist 7
+read giáo=야오 bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 B cheerful | Hôm nay bọn mình học câu mới nhé anh. | 오늘 우리 새 문장 배워 봐요.
+2 A surprised | Ơ, câu gì thế cô giáo? | 어, 무슨 문장이에요, 선생님~?
+3 B teasing | Câu này dễ này: Em ăn cơm chưa? | 이거 쉬워요. 밥 먹었어요?
+4 A tsukkomi | Ơ, câu này anh biết rồi mà. | 어, 그 문장 알고 있는데요.
+5 B amused | Người Việt hay hỏi người mình thương thế đấy. | 베트남 사람은 좋아하는 사람한테 그렇게 물어요.
+6 A flustered | Thật à? Thế… em ăn cơm chưa? | 진짜요? 그럼… 밥 먹었어요?
+7 B shy | Chưa này. Anh mời em không? | 아직이요. 사 줄 거예요?
+8 A excited | Mời chứ. Bài này anh thích ghê. | 사야죠. 이 수업 진짜 좋네요.
+[f]
+1 B cheerful | Hôm nay mình học câu mới nhé em. | 오늘 우리 새 문장 배워 봐요.
+2 A polite | Dạ, câu gì thế thầy? | 네, 무슨 문장이에요, 선생님~?
+3 B amused | Câu này dễ này: Anh ăn cơm chưa? | 이거 쉬워요. 밥 먹었어요?
+4 A tsukkomi | Dạ, câu này em biết rồi mà. | 어, 그건 이미 알고 있는데요.
+5 B teasing | Người Việt hay hỏi người mình thương thế đấy. | 베트남 사람은 좋아하는 사람한테 그렇게 물어요.
+6 A flustered | Thật à anh? Thế… anh ăn cơm chưa? | 진짜요? 그럼… 밥 먹었어요?
+7 B gentle | Chưa. Em mời anh không? | 아직이요. 사 줄 거예요?
+8 A shy | Dạ mời chứ. Bài này em thích ghê. | 사야죠. 이 수업 정말 좋네요.

@@ -1,0 +1,272 @@
+{
+ "id": "r1_boat_s1",
+ "region": "R1",
+ "variant": "north",
+ "place": "boat",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "내 모자",
+ "emoji": "🛶",
+ "scene": "메콩 쪽배. 학습자 모자가 강에 빠지자 사공 아주머니가 건져 주는데, 알고 보니 손님 모자를 모아 되판다",
+ "speakers": {
+  "A": "{name}",
+  "B": "cô(쪽배 사공 아주머니)"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "nón",
+  "coi chừng",
+  "bán lại",
+  "bao nhiêu"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Ngồi yên giữa thuyền nhé con, gió mạnh ghê.",
+   "rd": "응오이 옌 저어 투옌 녜 꼰, 저 만 게.",
+   "ko": "가운데 가만히 앉아, 바람 세다.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "yên",
+     "yên",
+     "옌"
+    ],
+    [
+     "giữa",
+     "giữa",
+     "저어"
+    ],
+    [
+     "thuyền",
+     "thuyền",
+     "투옌"
+    ],
+    [
+     "gió",
+     "gió",
+     "저"
+    ],
+    [
+     "mạnh",
+     "mạnh",
+     "만"
+    ]
+   ],
+   "emotion": "polite",
+   "emoji": "😊"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Dạ con chụp một tấm thôi cô.",
+   "rd": "자 꼰 쭙 못 떰 토이 꼬.",
+   "ko": "네, 사진 한 장만 찍을게요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chụp",
+     "chụp",
+     "쭙"
+    ],
+    [
+     "tấm",
+     "tấm",
+     "떰"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Xem chừng! Mũ con bay kìa!",
+   "rd": "쌤 쯩! 무 꼰 바이 끼어!",
+   "ko": "조심해! 모자 날아간다!",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chừng",
+     "chừng",
+     "쯩"
+    ],
+    [
+     "Mũ",
+     "mũ",
+     "무"
+    ]
+   ],
+   "emotion": "shout"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Trời ơi mũ con mới mua đấy cô!",
+   "rd": "쩌이 어이 무 꼰 머이 무어 더이 꼬!",
+   "ko": "세상에, 방금 산 모자인데!",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mũ",
+     "mũ",
+     "무"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ]
+   ],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Khỏi lo nhé, cô vớt lên cho con liền.",
+   "rd": "코이 로 녜, 꼬 벗 렌 쪼 꼰 리엔.",
+   "ko": "걱정 마, 바로 건져 줄게.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Khỏi",
+     "khỏi",
+     "코이"
+    ],
+    [
+     "vớt",
+     "vớt",
+     "벗"
+    ],
+    [
+     "liền",
+     "liền",
+     "리엔"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Ơ sao thuyền cô nhiều mũ thế?",
+   "rd": "어 싸오 투옌 꼬 니에우 무 테?",
+   "ko": "어, 배에 모자가 왜 이렇게 많아요?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ơ sao",
+     "ơ sao",
+     "어 싸오"
+    ],
+    [
+     "thuyền",
+     "thuyền",
+     "투옌"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ],
+    [
+     "mũ",
+     "mũ",
+     "무"
+    ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😮"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Khách làm rớt mãi, cô vớt rồi bán lại này.",
+   "rd": "칵 람 젓 마이, 꼬 벗 조이 반 라이 나이.",
+   "ko": "손님들이 자꾸 떨어뜨려서 건져서 되팔지.",
+   "tags": [
+    "expr:bán lại"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "Khách",
+     "khách",
+     "칵"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "rớt",
+     "rớt",
+     "젓"
+    ],
+    [
+     "mãi",
+     "mãi",
+     "마이"
+    ],
+    [
+     "vớt",
+     "vớt",
+     "벗"
+    ],
+    [
+     "bán",
+     "bán",
+     "반"
+    ]
+   ],
+   "emotion": "amused",
+   "emoji": "😂"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Dạ… thế mũ con bao nhiêu thế cô?",
+   "rd": "자… 테 무 꼰 바오 니에우 테 꼬?",
+   "ko": "네… 그럼 제 모자는 얼마예요?",
+   "tags": [
+    "expr:bao nhiêu"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "mũ",
+     "mũ",
+     "무"
+    ],
+    [
+     "bao nhiêu",
+     "bao nhiêu",
+     "바오 니에우"
+    ]
+   ],
+   "emotion": "flustered"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L4"
+}

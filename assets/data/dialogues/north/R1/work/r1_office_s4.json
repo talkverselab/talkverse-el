@@ -1,0 +1,240 @@
+{
+ "id": "r1_office_s4",
+ "region": "R1",
+ "variant": "north",
+ "place": "office",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "휴가 신청",
+ "emoji": "🏢",
+ "scene": "회사. 학습자가 휴가(nghỉ phép)를 퇴사(nghỉ việc)로 잘못 말해 사장이 송별 케이크를 산다",
+ "speakers": {
+  "A": "{name}",
+  "B": "chị(회사 선배)"
+ },
+ "register": "polite",
+ "twist": 4,
+ "twist_type": "slip",
+ "flags": [],
+ "expressions": [
+  "nghỉ việc",
+  "nghỉ phép",
+  "sếp",
+  "chia tay"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Dạ chị ơi, mai em xin nghỉ việc nhé.",
+   "rd": "자 찌 어이, 마이 엠 씬 응이 비엑 녜.",
+   "ko": "내일 퇴사할게요.",
+   "tags": [
+    "expr:nghỉ việc"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "nghỉ việc",
+     "nghỉ việc",
+     "응이 비엑"
+    ]
+   ],
+   "emotion": "polite",
+   "emoji": "🙏"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "À? Em mới vào có một tuần mà!",
+   "rd": "아? 엠 머이 바오 꼬 못 뚜언 마!",
+   "ko": "뭐? 들어온 지 일주일인데!",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "tuần",
+     "tuần",
+     "뚜언"
+    ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😲"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ em tính đi Đà Lạt hai ngày thôi.",
+   "rd": "자 엠 띤 디 다 랏 하이 응아이 토이.",
+   "ko": "달랏에 이틀만 다녀오려고요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tính",
+     "tính",
+     "띤"
+    ],
+    [
+     "Đà Lạt",
+     "đà lạt",
+     "다 랏"
+    ],
+    [
+     "ngày",
+     "ngày",
+     "응아이"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Trời ơi! Nghỉ việc là bỏ luôn đấy em!",
+   "rd": "쩌이 어이! 응이 비엑 라 보 루온 더이 엠!",
+   "ko": "세상에! 그건 아예 그만둔다는 말이야!",
+   "tags": [
+    "expr:nghỉ việc"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "Nghỉ việc",
+     "nghỉ việc",
+     "응이 비엑"
+    ],
+    [
+     "bỏ",
+     "bỏ",
+     "보"
+    ]
+   ],
+   "emotion": "flustered"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Chết! Em nói với sếp rồi chị ơi!",
+   "rd": "쩻! 엠 노이 버이 쎕 조이 찌 어이!",
+   "ko": "큰일 났다! 사장님께 이미 말했어요!",
+   "tags": [
+    "expr:sếp"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chết",
+     "chết",
+     "쩻"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "sếp",
+     "sếp",
+     "쎕"
+    ]
+   ],
+   "emotion": "worried"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Rồi sếp nói sao?",
+   "rd": "조이 쎕 노이 싸오?",
+   "ko": "그래서 사장님이 뭐래?",
+   "tags": [
+    "expr:sếp"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "sếp",
+     "sếp",
+     "쎕"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Dạ sếp buồn, mua bánh chia tay em luôn.",
+   "rd": "자 쎕 부온, 무어 반 찌어 따이 엠 루온.",
+   "ko": "사장님이 서운해하시면서 송별 케이크를 사 주셨어요.",
+   "tags": [
+    "expr:sếp",
+    "expr:chia tay"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "sếp",
+     "sếp",
+     "쎕"
+    ],
+    [
+     "buồn",
+     "buồn",
+     "부온"
+    ],
+    [
+     "bánh",
+     "bánh",
+     "반"
+    ],
+    [
+     "chia tay",
+     "chia tay",
+     "찌어 따이"
+    ]
+   ],
+   "emotion": "sad"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Đi nói lại nhanh đi! Nghỉ phép nhé em!",
+   "rd": "디 노이 라이 냔 디! 응이 팹 녜 엠!",
+   "ko": "얼른 다시 말해! 휴가라고!",
+   "tags": [
+    "expr:nghỉ phép"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "Nghỉ phép",
+     "nghỉ phép",
+     "응이 팹"
+    ]
+   ],
+   "emotion": "tsukkomi"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L4"
+}

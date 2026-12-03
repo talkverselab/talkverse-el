@@ -1,0 +1,20 @@
+twist 7
+read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 A worried | Em ơi anh đến rồi mà cửa khóa này. | 도착했는데 문이 잠겼어요.
+2 B polite | Dạ anh bấm một hai ba bốn nhé. | 1234 누르세요.
+3 A flustered | Em ơi, anh bấm không được. Chó sủa lắm luôn. | 저기요, 눌러도 안 돼요. 개가 엄청 짖어요.
+4 B surprised | Ơ nhà em đâu có nuôi chó. | 어, 저희 집엔 개가 없는데요.
+5 A surprised | Có chú nào đi ra nhìn anh kìa. | 웬 아저씨가 나와서 저를 봐요.
+6 B polite | Dạ anh đứng trước nhà số mấy? Nhà em số mười bảy. | 몇 번지에 계세요? 저희는 17번지예요.
+7 A flustered | Số mười một. Trời ơi anh bấm nhầm nhà rồi! | 11번지요. 세상에, 다른 집을 눌렀어요!
+8 B amused | Dạ nhà đấy nhà bố em, bố đang gọi em này! | 네, 거기 우리 아빠 집이에요, 아빠한테 전화 오네요!
+[f]
+1 A worried | Em ơi chị đến rồi mà cửa khóa này. | 도착했는데 문이 잠겼어요.
+2 B polite | Dạ chị bấm một hai ba bốn nhé. | 1234 누르세요.
+3 A flustered | Em ơi, chị bấm không được. Chó sủa lắm luôn. | 저기요, 눌러도 안 돼요. 개가 엄청 짖어요.
+4 B surprised | Ơ nhà em đâu có nuôi chó. | 어, 저희 집엔 개가 없는데요.
+5 A surprised | Có chú nào đi ra nhìn chị kìa. | 웬 아저씨가 나와서 저를 봐요.
+6 B polite | Dạ chị đứng trước nhà số mấy? Nhà em số mười bảy. | 몇 번지에 계세요? 저희는 17번지예요.
+7 A flustered | Số mười một. Trời ơi chị bấm nhầm nhà rồi! | 11번지요. 세상에, 다른 집을 눌렀어요!
+8 B amused | Dạ nhà đấy nhà bố em, bố đang gọi em này! | 네, 거기 우리 아빠 집이에요, 아빠한테 전화 오네요!

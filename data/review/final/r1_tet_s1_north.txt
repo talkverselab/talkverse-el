@@ -1,0 +1,20 @@
+twist 6
+read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 A polite | Dạ con chúc cô năm mới mạnh khỏe nhé. | 새해 복 많이 받으세요.
+2 B cheerful | Ừ, cảm ơn con! Mứt đây này, ăn đi. | 응, 고마워! 다과 여기 있어, 먹어.
+3 A gentle | Dạ, con lì xì cho bé nhé cô. | 네, 아이 세뱃돈 줄게요.
+4 B amused | Ôi, con chu đáo thế! Bé cảm ơn chú đi. | 어머, 세심해라! 아가, 삼촌한테 인사해야지.
+5 A surprised | Ơ cô, sao mấy đứa kia chạy sang thế? | 어, 저 애들은 왜 이리로 달려와요?
+6 B teasing | Cả ngõ biết có chú Hàn lì xì rồi! | 한국 삼촌이 세뱃돈 준다고 골목에 다 났어!
+7 A flustered | Dạ… con còn đúng hai cái thôi cô ạ. | 네… 저 봉투 딱 두 개 남았어요.
+8 B cheerful | Ngoài cổng còn hai chục đứa xếp hàng đấy! | 대문 밖에 스무 명이나 줄 섰어!
+[f]
+1 A polite | Dạ con chúc cô năm mới mạnh khỏe nhé. | 새해 복 많이 받으세요.
+2 B cheerful | Ừ, cảm ơn con! Mứt đây này, ăn đi. | 응, 고마워! 다과 여기 있어, 먹어.
+3 A gentle | Dạ, con lì xì cho bé nhé cô. | 네, 아이 세뱃돈 줄게요.
+4 B amused | Ôi, con chu đáo thế! Bé cảm ơn cô đi. | 어머, 세심해라! 아가, 이모한테 인사해야지.
+5 A surprised | Ơ cô, sao mấy đứa kia chạy sang thế? | 어, 저 애들은 왜 이리로 달려와요?
+6 B teasing | Cả ngõ biết có cô Hàn lì xì rồi! | 한국 이모가 세뱃돈 준다고 골목에 다 났어!
+7 A flustered | Dạ… con còn đúng hai cái thôi cô ạ. | 네… 저 봉투 딱 두 개 남았어요.
+8 B cheerful | Ngoài cổng còn hai chục đứa xếp hàng đấy! | 대문 밖에 스무 명이나 줄 섰어!

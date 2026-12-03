@@ -1,0 +1,19 @@
+twist 6
+[m]
+1 A polite | Dạ con chúc cô năm mới vui khỏe nhé. | 새해 복 많이 받으세요.
+2 B cheerful | Cảm ơn con! Mứt đây này, ăn đi con. | 고마워! 명절 다과 여기 있어, 먹어.
+3 A gentle | Dạ, con lì xì cho bé nhé cô. | 네, 아이 세뱃돈 줄게요.
+4 B amused | Trời, con chu đáo quá! Bé cảm ơn chú đi. | 어머, 세심해라! 아가, 삼촌한테 고맙다고 해.
+5 A surprised | Ơ cô, sao mấy bé kia chạy đến thế? | 어, 저 아이들은 왜 뛰어와요?
+6 B teasing | Tại cả xóm biết có chú người Hàn lì xì! | 한국 삼촌이 세뱃돈 준다고 동네에 소문났어!
+7 A flustered | Dạ… con còn đúng hai cái thôi cô ơi. | 네… 봉투 딱 두 개 남았어요.
+8 B cheerful | Ngoài cửa còn hai chục đứa xếp hàng đấy! | 문밖에 스무 명이나 줄 서 있어!
+[f]
+1 A polite | Dạ con chúc cô năm mới vui khỏe nhé. | 새해 복 많이 받으세요.
+2 B cheerful | Cảm ơn con! Mứt đây này, ăn đi con. | 고마워! 명절 다과 여기 있어, 먹어.
+3 A gentle | Dạ, con lì xì cho bé nhé cô. | 네, 아이 세뱃돈 줄게요.
+4 B amused | Trời, con chu đáo quá! Bé cảm ơn cô đi. | 어머, 세심해라! 아가, 이모한테 고맙다고 해.
+5 A surprised | Ơ cô, sao mấy bé kia chạy đến thế? | 어, 저 아이들은 왜 뛰어와요?
+6 B teasing | Tại cả xóm biết có cô người Hàn lì xì! | 한국 이모가 세뱃돈 준다고 동네에 소문났어!
+7 A flustered | Dạ… con còn đúng hai cái thôi cô ơi. | 네… 봉투 딱 두 개 남았어요.
+8 B cheerful | Ngoài cửa còn hai chục đứa xếp hàng đấy! | 문밖에 스무 명이나 줄 서 있어!

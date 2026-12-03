@@ -1,0 +1,286 @@
+{
+ "id": "r1_chat_s11",
+ "region": "R1",
+ "variant": "north",
+ "place": "chat",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "음성 메시지",
+ "emoji": "💬",
+ "scene": "채팅. 그녀의 음성 메시지를 학습자가 두 단어만 알아듣는데, 토요일에 엄마를 만나자는 말이었다",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(여자 주인공)"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "tin nhắn voice",
+  "quan trọng",
+  "nhanh",
+  "thứ bảy"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Anh nghe tin nhắn voice của em chưa thế?",
+   "rd": "안 응에 띤 냑 보이스 꾸어 엠 쯔어 테?",
+   "ko": "제 음성 메시지 들었어요?",
+   "tags": [
+    "expr:tin nhắn voice"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "nhắn voice",
+     "nhắn voice",
+     "냑 보이스"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Em nghe tin nhắn voice của anh chưa thế?",
+   "rd_f": "엠 응에 띤 냑 보이스 꾸어 안 쯔어 테?",
+   "ko_f": "내 음성 메시지 들었어?",
+   "emoji": "😄"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Chưa em, anh đang đi xe ôm này.",
+   "rd": "쯔어 엠, 안 당 디 쎄 옴 나이.",
+   "ko": "아직요, 오토바이 타고 있어요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "xe ôm",
+     "xe ôm",
+     "쎄 옴"
+    ]
+   ],
+   "emotion": "polite",
+   "tl_f": "Dạ chưa anh, em đang đi xe ôm này.",
+   "rd_f": "자 쯔어 안, 엠 당 디 쎄 옴 나이.",
+   "lemmas_f": [
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "xe ôm",
+     "xe ôm",
+     "쎄 옴"
+    ]
+   ],
+   "emoji": "😊"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Nghe đi anh! Em có chuyện quan trọng lắm.",
+   "rd": "응에 디 안! 엠 꼬 쭈옌 꽌 쫑 람.",
+   "ko": "들어 봐요! 중요한 얘기예요.",
+   "tags": [
+    "expr:quan trọng"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "chuyện",
+     "chuyện",
+     "쭈옌"
+    ],
+    [
+     "quan trọng",
+     "quan trọng",
+     "꽌 쫑"
+    ]
+   ],
+   "emotion": "excited",
+   "tl_f": "Nghe đi em! Anh có chuyện quan trọng lắm.",
+   "rd_f": "응에 디 엠! 안 꼬 쭈옌 꽌 쫑 람.",
+   "ko_f": "들어 봐! 중요한 얘기야."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Anh nghe rồi, mà em nói nhanh quá.",
+   "rd": "안 응에 조이, 마 엠 노이 냔 꽈.",
+   "ko": "들었는데, 너무 빨라요.",
+   "tags": [
+    "expr:nhanh"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ]
+   ],
+   "emotion": "flustered",
+   "tl_f": "Dạ em nghe rồi, mà anh nói nhanh quá.",
+   "rd_f": "자 엠 응에 조이, 마 안 노이 냔 꽈."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Thế anh nghe được mấy chữ?",
+   "rd": "테 안 응에 득 머이 쯔?",
+   "ko": "그럼 몇 단어나 알아들었어요?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chữ",
+     "chữ",
+     "쯔"
+    ]
+   ],
+   "emotion": "surprised",
+   "tl_f": "Thế em nghe được mấy chữ?",
+   "rd_f": "테 엠 응에 득 머이 쯔?",
+   "ko_f": "그럼 몇 단어나 들었어?"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Anh chỉ nghe được hai từ \"thứ bảy\" với \"mẹ em\".",
+   "rd": "안 찌 응에 득 하이 뜨 \"트 바이\" 버이 \"메 엠\".",
+   "ko": "'토요일'이랑 '엄마' 두 단어만요.",
+   "tags": [
+    "expr:thứ bảy"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "từ",
+     "từ",
+     "뜨"
+    ],
+    [
+     "thứ",
+     "thứ",
+     "트"
+    ],
+    [
+     "mẹ",
+     "mẹ",
+     "메"
+    ]
+   ],
+   "emotion": "shy",
+   "tl_f": "Dạ em chỉ nghe được hai từ \"thứ bảy\" với \"mẹ anh\".",
+   "rd_f": "자 엠 찌 응에 득 하이 뜨 \"트 바이\" 버이 \"메 안\"."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Trời ơi, thứ bảy mẹ em muốn gặp anh đấy!",
+   "rd": "쩌이 어이, 트 바이 메 엠 무온 갑 안 더이!",
+   "ko": "세상에, 토요일에 엄마가 오빠 만나고 싶대요!",
+   "tags": [
+    "expr:thứ bảy"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "thứ",
+     "thứ",
+     "트"
+    ],
+    [
+     "mẹ",
+     "mẹ",
+     "메"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "gặp",
+     "gặp",
+     "갑"
+    ]
+   ],
+   "emotion": "surprised",
+   "tl_f": "Trời ơi, thứ bảy mẹ anh muốn gặp em đấy!",
+   "rd_f": "쩌이 어이, 트 바이 메 안 무온 갑 엠 더이!",
+   "ko_f": "세상에, 토요일에 엄마가 너 만나 보고 싶어 하셔!",
+   "emoji": "😮"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Khoan… để anh học thêm tiếng Việt cái đã!",
+   "rd": "코안… 데 안 혹 템 띠엥 비엣 까이 다!",
+   "ko": "잠깐… 베트남어부터 더 배울게요!",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "học",
+     "học",
+     "혹"
+    ],
+    [
+     "thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "Việt",
+     "việt",
+     "비엣"
+    ]
+   ],
+   "emotion": "flustered",
+   "tl_f": "Khoan… để em học thêm tiếng Việt cái đã!",
+   "rd_f": "코안… 데 엠 혹 템 띠엥 비엣 까이 다!"
+  }
+ ],
+ "speakers_f": {
+  "A": "{name}",
+  "B": "anh(남자 주인공)"
+ },
+ "scene_f": "채팅. 그의 음성 메시지를 학습자가 두 단어만 알아듣는데, 토요일에 엄마를 만나자는 말이었다",
+ "b_gender_f": "male",
+ "f_written": true,
+ "cliff": "L1"
+}

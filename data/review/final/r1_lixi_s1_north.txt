@@ -1,0 +1,20 @@
+twist 7
+read phát=팟 vẻ=배 bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 B cheerful | Dạ, em chúc anh năm mới vui vẻ! | 새해 복 많이 받으세요!
+2 A gentle | Cảm ơn bé nhé. Chúc bé chăm ngoan nha. | 고마워. 새해엔 씩씩하고 착하게 자라렴.
+3 B teasing | Anh có lì xì cho em không nhỉ? | 세뱃돈 주실 거예요?
+4 A gentle | Có chứ. Đây, lì xì cho bé đây. | 당연하지. 자, 여기 세뱃돈.
+5 B excited | Dạ cảm ơn anh ạ! Chúc anh năm mới phát tài! | 고마워요! 새해 부자 되세요!
+6 A surprised | Ơ, bé lại sang nữa à? | 어, 너 또 왔어?
+7 B polite | Không ạ, em là sinh đôi với nó đấy ạ. | 아니에요, 저는 걔 쌍둥이예요.
+8 A tsukkomi | Thế sao bé cầm phong bao anh vừa đưa thế? | 그럼 왜 내가 방금 준 봉투를 들고 있어?
+[f]
+1 B cheerful | Dạ, em chúc chị năm mới vui vẻ! | 새해 복 많이 받으세요!
+2 A gentle | Cảm ơn bé nhé. Chúc bé chăm ngoan nha. | 고마워. 새해엔 씩씩하고 착하게 자라렴.
+3 B teasing | Chị có lì xì cho em không nhỉ? | 세뱃돈 주실 거예요?
+4 A gentle | Có chứ. Đây, lì xì cho bé đây. | 당연하지. 자, 여기 세뱃돈.
+5 B excited | Dạ cảm ơn chị ạ! Chúc chị năm mới phát tài! | 고마워요! 새해 부자 되세요!
+6 A surprised | Ơ, bé lại sang nữa à? | 어, 너 또 왔어?
+7 B polite | Không ạ, em là sinh đôi với nó đấy ạ. | 아니에요, 저는 걔 쌍둥이예요.
+8 A tsukkomi | Thế sao bé cầm phong bao chị vừa đưa thế? | 그럼 왜 내가 방금 준 봉투를 들고 있어?

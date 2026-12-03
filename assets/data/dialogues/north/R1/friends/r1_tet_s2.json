@@ -1,0 +1,239 @@
+{
+ "id": "r1_tet_s2",
+ "region": "R1",
+ "variant": "north",
+ "place": "home",
+ "purpose": [
+  "friends",
+  "travel"
+ ],
+ "domain": [
+  "friends",
+  "life"
+ ],
+ "title": "첫 손님",
+ "emoji": "🧧",
+ "scene": "뗏 아침. 학습자가 그 해 첫 손님이 되어 온 집안의 운을 맡게 되는데 들어서자마자 컵을 깬다",
+ "speakers": {
+  "A": "{name}",
+  "B": "chú(친구 아버지)"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "xông đất",
+  "hên xui",
+  "bể",
+  "lỡ tay"
+ ],
+ "b_gender": "male",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Năm nay con xông đất nhà chú đấy!",
+   "rd": "남 나이 꼰 쏭 덧 냐 쭈 더이!",
+   "ko": "올해 첫 손님은 너야!",
+   "tags": [
+    "expr:xông đất"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "xông",
+     "xông",
+     "쏭"
+    ],
+    [
+     "đất",
+     "đất",
+     "덧"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Dạ, con đến sớm quá à chú?",
+   "rd": "자, 꼰 덴 썸 꽈 아 쭈?",
+   "ko": "제가 너무 일찍 왔나요?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "sớm",
+     "sớm",
+     "썸"
+    ]
+   ],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Đâu có! Xông đất quan trọng lắm đấy nhé.",
+   "rd": "더우 꼬! 쏭 덧 꽌 쫑 람 더이 녜.",
+   "ko": "아니야! 첫 손님이 엄청 중요하거든.",
+   "tags": [
+    "expr:xông đất"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "Xông",
+     "xông",
+     "쏭"
+    ],
+    [
+     "đất",
+     "đất",
+     "덧"
+    ],
+    [
+     "quan trọng",
+     "quan trọng",
+     "꽌 쫑"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Dạ sao lại quan trọng thế chú?",
+   "rd": "자 싸오 라이 꽌 쫑 테 쭈?",
+   "ko": "왜 그렇게 중요한데요?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "quan trọng",
+     "quan trọng",
+     "꽌 쫑"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Cả năm nhà chú ra sao là do con đấy.",
+   "rd": "까 남 냐 쭈 자 싸오 라 조 꼰 더이.",
+   "ko": "우리 집 한 해 운이 너한테 달렸어.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cả",
+     "cả",
+     "까"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ]
+   ],
+   "emotion": "stiff",
+   "emoji": "😬"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Ối chú ơi, con lỡ làm vỡ cốc rồi!",
+   "rd": "오이 쭈 어이, 꼰 러 람 버 꼭 조이!",
+   "ko": "아이고 아저씨, 제가 컵을 깨버렸어요!",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Ối",
+     "ối",
+     "오이"
+    ],
+    [
+     "lỡ",
+     "lỡ",
+     "러"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "vỡ cốc",
+     "vỡ cốc",
+     "버 꼭"
+    ]
+   ],
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Trời ơi! Mùng một mà vỡ cốc!",
+   "rd": "쩌이 어이! 뭉 못 마 버 꼭!",
+   "ko": "세상에! 새해 첫날부터 컵이 깨지다니!",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Mùng",
+     "mùng",
+     "뭉"
+    ],
+    [
+     "vỡ cốc",
+     "vỡ cốc",
+     "버 꼭"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Dạ con xin lỗi chú, con trượt tay thật.",
+   "rd": "자 꼰 씬 로이 쭈, 꼰 쯔엇 따이 텃.",
+   "ko": "정말 죄송해요, 손이 미끄러졌어요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "xin lỗi",
+     "xin lỗi",
+     "씬 로이"
+    ],
+    [
+     "trượt",
+     "trượt",
+     "쯔엇"
+    ],
+    [
+     "thật",
+     "thật",
+     "텃"
+    ]
+   ],
+   "emotion": "flustered"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L1"
+}

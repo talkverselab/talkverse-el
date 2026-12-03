@@ -1,0 +1,328 @@
+{
+ "id": "r1_cinema_s1",
+ "region": "R1",
+ "variant": "north",
+ "place": "cinema",
+ "purpose": [
+  "love",
+  "travel"
+ ],
+ "domain": [
+  "love",
+  "travel"
+ ],
+ "title": "커플석",
+ "emoji": "🎬",
+ "scene": "영화관. 혼자 온 학습자에게 커플석만 남았는데, 옆자리는 교대를 마친 직원이 앉는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(영화관 직원)"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "emotion",
+ "flags": [],
+ "expressions": [
+  "vé",
+  "ghế đôi",
+  "gấp đôi",
+  "hết ca"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Em ơi cho anh một vé phim bảy giờ.",
+   "rd": "엠 어이 쪼 안 못 배 핌 바이 저.",
+   "ko": "7시 영화표 한 장 주세요.",
+   "tags": [
+    "expr:vé"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "vé",
+     "vé",
+     "배"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "저"
+    ]
+   ],
+   "emotion": "polite",
+   "tl_f": "Anh ơi cho em một vé phim bảy giờ.",
+   "rd_f": "안 어이 쪼 엠 못 배 핌 바이 저."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Dạ còn ghế đôi thôi anh.",
+   "rd": "자 꼰 게 도이 토이 안.",
+   "ko": "커플석밖에 없어요.",
+   "tags": [
+    "expr:ghế đôi"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "ghế",
+     "ghế",
+     "게"
+    ],
+    [
+     "đôi",
+     "đôi",
+     "도이"
+    ]
+   ],
+   "emotion": "polite",
+   "tl_f": "Chỉ còn ghế đôi thôi em ơi.",
+   "rd_f": "찌 꼰 게 도이 토이 엠 어이.",
+   "ko_f": "커플석밖에 안 남았어요.",
+   "lemmas_f": [
+    [
+     "Chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "ghế",
+     "ghế",
+     "게"
+    ],
+    [
+     "đôi",
+     "đôi",
+     "도이"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Ơ ghế đôi à? Anh đi một mình mà.",
+   "rd": "어 게 도이 아? 안 디 못 민 마.",
+   "ko": "어 커플석요? 혼자 왔는데요.",
+   "tags": [
+    "expr:ghế đôi"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ơ ghế",
+     "ơ ghế",
+     "어 게"
+    ],
+    [
+     "đôi",
+     "đôi",
+     "도이"
+    ]
+   ],
+   "emotion": "surprised",
+   "tl_f": "Ơ ghế đôi à? Em đi một mình mà.",
+   "rd_f": "어 게 도이 아? 엠 디 못 민 마.",
+   "emoji": "😮"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Dạ ngồi một mình cũng được mà anh.",
+   "rd": "자 응오이 못 민 꿍 득 마 안.",
+   "ko": "혼자 앉으셔도 돼요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Em ngồi một mình cũng được mà.",
+   "rd_f": "엠 응오이 못 민 꿍 득 마.",
+   "emoji_f": "😌"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ơ sao đắt gấp đôi thế em?",
+   "rd": "어 싸오 닷 갑 도이 테 엠?",
+   "ko": "어 왜 가격이 두 배예요?",
+   "tags": [
+    "expr:gấp đôi"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ơ sao",
+     "ơ sao",
+     "어 싸오"
+    ],
+    [
+     "đắt",
+     "đắt",
+     "닷"
+    ],
+    [
+     "gấp",
+     "gấp",
+     "갑"
+    ],
+    [
+     "đôi",
+     "đôi",
+     "도이"
+    ]
+   ],
+   "emotion": "surprised",
+   "tl_f": "Ơ sao đắt gấp đôi thế anh?",
+   "rd_f": "어 싸오 닷 갑 도이 테 안?"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Dạ tại ghế đôi nên giá thế đấy anh.",
+   "rd": "자 따이 게 도이 넨 자 테 더이 안.",
+   "ko": "커플석이라 가격이 그래요.",
+   "tags": [
+    "expr:ghế đôi"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "ghế",
+     "ghế",
+     "게"
+    ],
+    [
+     "đôi",
+     "đôi",
+     "도이"
+    ],
+    [
+     "nên",
+     "nên",
+     "넨"
+    ],
+    [
+     "giá",
+     "giá",
+     "자"
+    ]
+   ],
+   "emotion": "polite",
+   "tl_f": "Tại ghế đôi nên giá thế đấy em.",
+   "rd_f": "따이 게 도이 넨 자 테 더이 엠.",
+   "lemmas_f": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "ghế",
+     "ghế",
+     "게"
+    ],
+    [
+     "đôi",
+     "đôi",
+     "도이"
+    ],
+    [
+     "nên",
+     "nên",
+     "넨"
+    ],
+    [
+     "giá",
+     "giá",
+     "자"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Thế ghế bên cạnh trống không em?",
+   "rd": "테 게 벤 깐 쫑 콩 엠?",
+   "ko": "그럼 옆자리는 비어 있어요?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thế ghế",
+     "thế ghế",
+     "테 게"
+    ],
+    [
+     "bên",
+     "bên",
+     "벤"
+    ],
+    [
+     "cạnh",
+     "cạnh",
+     "깐"
+    ],
+    [
+     "trống",
+     "trống",
+     "쫑"
+    ]
+   ],
+   "emotion": "worried",
+   "tl_f": "Thế ghế bên cạnh trống không anh?",
+   "rd_f": "테 게 벤 깐 쫑 콩 안?"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Không ạ, chỗ đấy của em. Em hết ca rồi.",
+   "rd": "콩 아, 쪼 더이 꾸어 엠. 엠 헷 까 조이.",
+   "ko": "아니요, 거기 제 자리예요. 저 퇴근했어요.",
+   "tags": [
+    "expr:hết ca"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "chỗ",
+     "chỗ",
+     "쪼"
+    ]
+   ],
+   "emotion": "shy",
+   "tl_f": "Không, chỗ đấy của anh. Anh hết ca rồi.",
+   "rd_f": "콩, 쪼 더이 꾸어 안. 안 헷 까 조이."
+  }
+ ],
+ "speakers_f": {
+  "A": "{name}",
+  "B": "anh(남자 주인공)"
+ },
+ "scene_f": "영화관. 혼자 온 학습자에게 커플석만 남았는데, 옆자리는 교대를 마친 직원이 앉는다",
+ "b_gender_f": "male",
+ "f_written": true,
+ "cliff": "L4"
+}

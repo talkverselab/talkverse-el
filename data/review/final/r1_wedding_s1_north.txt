@@ -1,0 +1,20 @@
+twist 4
+read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 A polite | Cháu chào chú ạ! Cháu là {name}, bạn chú rể. | 안녕하세요! 저 {name}, 신랑 친구예요.
+2 B cheerful | Quý hóa quá! Ngồi đây ăn cỗ với chú nhé. | 반갑네! 여기 앉아서 나랑 같이 먹자.
+3 A surprised | Vâng ạ, thế thằng Minh đâu rồi chú nhỉ? | 네, 근데 민은 어디 갔죠?
+4 B surprised | Minh nào? Chú rể tên Tuấn cơ mà cháu. | 민이 누구야? 신랑은 뚜언인데.
+5 A flustered | Ơ, thế đây không phải đám cưới bạn cháu à? | 어, 그럼 여기 제 친구 결혼식 아니에요?
+6 B amused | Thôi kệ! Vào mâm rồi là người nhà hết! | 됐어! 상에 앉았으면 다 가족이지!
+7 A worried | Chết dở… cháu lỡ bỏ phong bì rồi chú ơi. | 큰일 났네… 저 이미 축의금 냈는데요.
+8 B cheerful | Thế uống đi cho đỡ phí! Một hai ba zô! | 그럼 아까우니까 마셔! 하나 둘 셋 건배!
+[f]
+1 A polite | Cháu chào chú ạ! Cháu là {name}, bạn chú rể. | 안녕하세요! 저 {name}, 신랑 친구예요.
+2 B cheerful | Quý hóa quá! Ngồi đây ăn cỗ với chú nhé. | 반갑네! 여기 앉아서 나랑 같이 먹자.
+3 A surprised | Vâng ạ, thế bạn Minh đâu rồi chú nhỉ? | 네, 근데 민은 어디 갔죠?
+4 B surprised | Minh nào? Chú rể tên Tuấn cơ mà cháu. | 민이 누구야? 신랑은 뚜언인데.
+5 A flustered | Ơ, thế đây không phải đám cưới bạn cháu à? | 어, 그럼 여기 제 친구 결혼식 아니에요?
+6 B amused | Thôi kệ! Vào mâm rồi là người nhà hết! | 됐어! 상에 앉았으면 다 가족이지!
+7 A worried | Chết dở… cháu lỡ bỏ phong bì rồi chú ơi. | 큰일 났네… 저 이미 축의금 냈는데요.
+8 B cheerful | Thế uống đi cho đỡ phí! Một hai ba zô! | 그럼 아까우니까 마셔! 하나 둘 셋 건배!

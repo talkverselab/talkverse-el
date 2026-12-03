@@ -1,0 +1,20 @@
+twist 4
+read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 A surprised | Em ơi, sao em đổi ava thế? | 왜 프로필 사진 바꿨어요?
+2 B cheerful | Em đổi sáng nay đấy. Anh thấy sao? | 아침에 바꿨어요. 어때요?
+3 A surprised | Ơ, tay trong hình là của ai thế? | 어, 사진 속 손은 누구 거예요?
+4 B teasing | Tay của anh đấy. Anh không nhận ra à? | 오빠 손이에요. 못 알아봤어요?
+5 A surprised | Trời! Hình đi chợ hôm qua à em? | 세상에! 어제 시장 갔을 때 사진이에요?
+6 B amused | Dạ. Bạn em hỏi anh là ai lắm. | 네. 친구들이 누구냐고 엄청 물어요.
+7 A flustered | Rồi em trả lời sao thế? | 그래서 뭐라고 했어요?
+8 B gentle | Em nói chưa biết. Anh muốn em trả lời sao? | 아직 모른다고 했어요. 뭐라고 대답할까요?
+[f]
+1 A surprised | Anh ơi, sao anh đổi ava thế? | 왜 프로필 사진 바꿨어요?
+2 B cheerful | Anh đổi sáng nay đấy. Em thấy sao? | 아침에 바꿨어. 어때?
+3 A surprised | Ơ, tay trong hình là của ai thế? | 어, 사진 속 손은 누구 거예요?
+4 B teasing | Tay của em đấy. Em không nhận ra à? | 네 손이야. 못 알아봤어?
+5 A surprised | Trời! Hình đi chợ hôm qua à anh? | 세상에! 어제 시장 갔을 때 사진이에요?
+6 B amused | Ừ. Bạn anh hỏi em là ai lắm. | 응. 친구들이 누구냐고 엄청 물어봐.
+7 A flustered | Rồi anh trả lời sao thế? | 그래서 뭐라고 했어요?
+8 B gentle | Anh nói chưa biết. Em muốn anh trả lời sao? | 아직 모른다고 했어. 뭐라고 대답할까?

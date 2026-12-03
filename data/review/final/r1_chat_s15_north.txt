@@ -1,0 +1,20 @@
+twist 6
+read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 A cheerful | Ông ơi, tớ vừa chuyển tiền ăn cho ông rồi đấy. | 밥값 방금 보냈어.
+2 B surprised | Ơ, sao ông chuyển một triệu thế? | 어, 왜 백만 동이나 보냈어?
+3 A surprised | Hả? Tớ chuyển có một trăm nghìn thôi mà. | 뭐? 십만 동만 보냈는데.
+4 B teasing | Một triệu cơ mà, thừa một số không kìa. | 백만이야, 0이 하나 더 있어.
+5 A flustered | Chết thật! Tớ bấm nhầm rồi! Chuyển lại cho tớ đi! | 큰일이네! 잘못 눌렀어! 다시 보내 줘!
+6 B amused | Muộn rồi ông ơi. Tớ đặt lẩu cho cả lớp rồi. | 늦었어. 반 전체 전골 시켰어.
+7 A worried | Sao thế? Lớp mình bao nhiêu người cơ? | 뭐야? 우리 반 몇 명인데?
+8 B cheerful | Ba chục người. Tối nay ông qua ăn cùng nhé! | 서른 명. 오늘 밤 와서 같이 먹어!
+[f]
+1 A cheerful | Bà ơi, tớ vừa chuyển tiền ăn cho bà rồi đấy. | 밥값 방금 보냈어.
+2 B surprised | Ơ, sao bà chuyển một triệu thế? | 어, 왜 백만 동이나 보냈어?
+3 A surprised | Hả? Tớ chuyển có một trăm nghìn thôi mà. | 뭐? 십만 동만 보냈는데.
+4 B teasing | Một triệu cơ mà, thừa một số không kìa. | 백만이야, 0이 하나 더 있어.
+5 A flustered | Chết thật! Tớ bấm nhầm rồi! Chuyển lại cho tớ đi! | 큰일이네! 잘못 눌렀어! 다시 보내 줘!
+6 B amused | Muộn rồi bà ơi. Tớ đặt lẩu cho cả lớp rồi. | 늦었어. 반 전체 전골 시켰어.
+7 A worried | Sao thế? Lớp mình bao nhiêu người cơ? | 뭐야? 우리 반 몇 명인데?
+8 B cheerful | Ba chục người. Tối nay bà qua ăn cùng nhé! | 서른 명. 오늘 밤 와서 같이 먹어!

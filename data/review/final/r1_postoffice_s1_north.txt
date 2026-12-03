@@ -1,0 +1,20 @@
+twist 5
+read bưu=브우 chính=찐 dán=얀 tem=뗌 thiếp=티엡 trùng=쭝 bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 A polite | Dạ cô ơi, con muốn gửi tấm bưu thiếp này. | 저기요, 이 엽서 보내고 싶어요.
+2 B polite | Gửi đi đâu thế con? | 어디로 보내니?
+3 A cheerful | Dạ về Hàn Quốc đấy cô. | 한국으로요.
+4 B surprised | Ơ, tên người nhận giống tên con này. | 어, 받는 사람 이름이 너랑 똑같네.
+5 A shy | Dạ, con gửi cho con đấy cô. | 네, 저한테 보내는 거예요.
+6 B amused | Gửi cho mình làm chi thế con? | 자기한테는 왜 보내?
+7 A gentle | Dạ để sau này xem lại cho nhớ Sài Gòn đấy cô. | 나중에 다시 보면서 사이공을 떠올리려고요.
+8 B cheerful | Thế cô dán thêm cho con con tem đẹp nhé. | 그럼 예쁜 우표 하나 더 붙여 줄게.
+[f]
+1 A polite | Dạ cô ơi, con muốn gửi tấm bưu thiếp này. | 저기요, 이 엽서 보내고 싶어요.
+2 B cheerful | Gửi đi đâu thế con? | 어디로 보내니?
+3 A polite | Dạ về Hàn Quốc đấy cô. | 한국으로요.
+4 B surprised | Ơ, người nhận trùng tên con này. | 어, 받는 사람이 네 이름이랑 같네.
+5 A shy | Dạ, con gửi cho con đấy cô. | 네, 저한테 보내는 거예요.
+6 B amused | Gửi cho mình chi thế con? | 자기한테는 왜 보내?
+7 A gentle | Dạ để sau này xem lại cho nhớ Sài Gòn thôi cô. | 그냥 나중에 다시 보면서 사이공을 떠올리려고요.
+8 B gentle | Thế cô dán thêm cho con con tem đẹp nhé. | 그럼 예쁜 우표 하나 더 붙여 줄게.

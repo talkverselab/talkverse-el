@@ -1,0 +1,20 @@
+twist 8
+read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 B teasing | Anh chậm thế! Mới một vòng này. | 너무 느려요! 겨우 한 바퀴인데요.
+2 A worried | Em nhanh ghê. Anh thở không nổi. | 엄청 빠르네요. 숨이 안 쉬어져요.
+3 B cheerful | Hồi ấy em chạy thi cho trường đấy. | 예전에 학교 대표로 뛰었어요.
+4 A amused | Hèn chi. Đợi anh với nhé! | 어쩐지. 같이 가요!
+5 B teasing | Không đợi! Bắt được em thì em bao cà phê. | 안 기다려요! 잡으면 커피 살게요.
+6 A excited | Thật à? Thế anh chạy này! | 진짜요? 그럼 뛸게요!
+7 B surprised | Ơ, sao giờ anh nhanh thế? | 어, 왜 갑자기 빨라졌어요?
+8 A shy | Tại cà phê… với có em nữa. | 커피 때문에… 너도 있고.
+[f]
+1 B teasing | Em chậm thế! Mới một vòng này. | 너무 느리다! 겨우 한 바퀴인데.
+2 A worried | Anh nhanh ghê. Em thở không nổi. | 엄청 빠르네요. 숨이 안 쉬어져요.
+3 B cheerful | Hồi ấy anh chạy thi cho trường đấy. | 예전에 학교 대표로 뛰었어.
+4 A amused | Hèn chi. Đợi em với nhé! | 어쩐지. 같이 가요!
+5 B teasing | Không đợi! Bắt được anh thì anh bao cà phê. | 안 기다려! 잡으면 커피 살게.
+6 A excited | Thật à? Thế em chạy này! | 진짜요? 그럼 뛸게요!
+7 B surprised | Ơ, sao giờ em nhanh thế? | 어, 왜 갑자기 빨라졌어?
+8 A shy | Tại cà phê… với có anh nữa. | 커피 때문에요… 오빠도 있고요.

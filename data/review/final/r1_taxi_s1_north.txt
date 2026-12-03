@@ -1,0 +1,20 @@
+twist 7
+read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 B cheerful | Con đi đâu? Chú chở cho nhé. | 어디 가? 태워 줄게.
+2 A polite | Dạ chú cho con đến chợ Bình Tây. | 빈떠이 시장으로 가 주세요 아저씨.
+3 B worried | Rồi. Mà đường này chú không rành lắm. | 알았어. 근데 이쪽 길은 잘 몰라.
+4 A neutral | Dạ để con mở bản đồ cho chú xem nhé. | 제가 지도를 열어 드릴게요.
+5 B surprised | Giỏi thật! Rẽ quả hay rẽ phải thế con? | 잘한다! 왼쪽이야, 오른쪽이야?
+6 A polite | Dạ rẽ phải chú ơi, rồi chú đi thẳng nhé. | 오른쪽이요, 그다음 직진이요.
+7 B amused | Đến rồi! Con chỉ đường giỏi ghê, khỏi trả tiền. | 도착! 길 잘 알려 줬으니 돈은 됐어.
+8 A excited | Dạ thật à chú? Chắc mai mốt con chạy taxi luôn quá! | 진짜요? 이러다 저도 택시 몰아야겠어요!
+[f]
+1 B cheerful | Con đi đâu? Chú chở cho nhé. | 어디 가? 태워 줄게.
+2 A polite | Dạ chú cho con đến chợ Bình Tây. | 빈떠이 시장으로 가 주세요 아저씨.
+3 B worried | Rồi. Mà đường này chú không rành lắm. | 알았어. 근데 이쪽 길은 잘 몰라.
+4 A neutral | Dạ để con mở bản đồ cho chú xem nhé. | 제가 지도를 열어 드릴게요.
+5 B surprised | Giỏi thật! Rẽ quả hay rẽ phải thế con? | 잘한다! 왼쪽이야, 오른쪽이야?
+6 A polite | Dạ rẽ phải chú ơi, rồi chú đi thẳng nhé. | 오른쪽이요, 그다음 직진이요.
+7 B amused | Đến rồi! Con chỉ đường giỏi ghê, khỏi trả tiền. | 도착! 길 잘 알려 줬으니 돈은 됐어.
+8 A excited | Dạ thật à chú? Chắc mai mốt con chạy taxi luôn quá! | 진짜요? 이러다 저도 택시 몰아야겠어요!

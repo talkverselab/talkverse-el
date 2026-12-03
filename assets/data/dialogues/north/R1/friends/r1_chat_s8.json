@@ -1,0 +1,331 @@
+{
+ "id": "r1_chat_s8",
+ "region": "R1",
+ "variant": "north",
+ "place": "chat",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends",
+  "life"
+ ],
+ "title": "잘못 보낸 메시지",
+ "emoji": "💬",
+ "scene": "채팅. 학습자가 홈스테이 음식이 짜다는 말을 친구에게 보내려다 아주머니네 가족 단톡방에 보낸다",
+ "speakers": {
+  "A": "{name}",
+  "B": "ông(베트남 친구)"
+ },
+ "register": "polite",
+ "twist": 5,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "gửi lộn",
+  "tin nhắn",
+  "mặn",
+  "thả tim"
+ ],
+ "b_gender": "male",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Ông ơi, tôi vừa gửi nhầm tin nhắn rồi!",
+   "rd": "옹 어이, 또이 브어 그이 념 띤 냑 조이!",
+   "ko": "야, 나 방금 메시지 잘못 보냈어!",
+   "tags": [
+    "expr:tin nhắn"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "vừa",
+     "vừa",
+     "브어"
+    ],
+    [
+     "gửi",
+     "gửi",
+     "그이"
+    ],
+    [
+     "nhầm",
+     "nhầm",
+     "념"
+    ],
+    [
+     "nhắn",
+     "nhắn",
+     "냑"
+    ]
+   ],
+   "emotion": "flustered",
+   "tl_f": "Bà ơi, tôi vừa gửi nhầm tin nhắn rồi!",
+   "rd_f": "바 어이, 또이 브어 그이 념 띤 냑 조이!"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Ơ gửi nhầm gì thế? Kể nghe xem nào.",
+   "rd": "어 그이 념 지 테? 께 응에 쌤 나오.",
+   "ko": "뭘 잘못 보냈는데? 어서 말해 봐.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "gửi",
+     "gửi",
+     "그이"
+    ],
+    [
+     "nhầm",
+     "nhầm",
+     "념"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "Kể",
+     "kể",
+     "께"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Tôi bảo canh cô chủ nhà nấu mặn chát.",
+   "rd": "또이 바오 깐 꼬 쭈 냐 너우 만 짯.",
+   "ko": "집주인 아주머니가 끓인 국이 엄청 짜다고 했거든.",
+   "tags": [
+    "expr:mặn"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "bảo canh",
+     "bảo canh",
+     "바오 깐"
+    ],
+    [
+     "chủ",
+     "chủ",
+     "쭈"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ],
+    [
+     "nấu",
+     "nấu",
+     "너우"
+    ],
+    [
+     "mặn chát",
+     "mặn chát",
+     "만 짯"
+    ]
+   ],
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Rồi sao nữa? Ông gửi vào đâu thế?",
+   "rd": "조이 싸오 느어? 옹 그이 바오 더우 테?",
+   "ko": "그래서 어떻게 됐는데? 어디다 보냈어?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "gửi",
+     "gửi",
+     "그이"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ]
+   ],
+   "emotion": "amused",
+   "tl_f": "Rồi sao nữa? Bà gửi vào đâu thế?",
+   "rd_f": "조이 싸오 느어? 바 그이 바오 더우 테?",
+   "emoji": "😂"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Vào nhóm gia đình cô, cả nhà đọc hết rồi!",
+   "rd": "바오 뇸 자 딘 꼬, 까 냐 덥 헷 조이!",
+   "ko": "아주머니 가족 단톡방에, 온 식구가 다 읽었어!",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "nhóm",
+     "nhóm",
+     "뇸"
+    ],
+    [
+     "gia đình",
+     "gia đình",
+     "자 딘"
+    ],
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ],
+    [
+     "đọc",
+     "đọc",
+     "덥"
+    ]
+   ],
+   "emotion": "flustered"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Trời đất ơi thật á? Cô đã đọc chưa?",
+   "rd": "쩌이 덧 어이 텃 아? 꼬 다 덥 쯔어?",
+   "ko": "세상에 진짜야? 아주머니가 벌써 읽으셨어?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đất",
+     "đất",
+     "덧"
+    ],
+    [
+     "thật",
+     "thật",
+     "텃"
+    ],
+    [
+     "á",
+     "á",
+     "아"
+    ],
+    [
+     "đọc",
+     "đọc",
+     "덥"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Cô thả tim, bảo tối nay nấu thêm canh mặn.",
+   "rd": "꼬 타 띰, 바오 또이 나이 너우 템 깐 만.",
+   "ko": "하트 누르고, 오늘 밤에 짠 국 더 끓여 주신대.",
+   "tags": [
+    "expr:mặn",
+    "expr:thả tim"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "thả",
+     "thả",
+     "타"
+    ],
+    [
+     "bảo",
+     "bảo",
+     "바오"
+    ],
+    [
+     "tối",
+     "tối",
+     "또이"
+    ],
+    [
+     "nấu",
+     "nấu",
+     "너우"
+    ],
+    [
+     "thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "mặn",
+     "mặn",
+     "만"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Toang rồi ông ơi! Tối nay uống nhiều nước nhé.",
+   "rd": "또앙 조이 옹 어이! 또이 나이 우옹 니에우 느억 녜.",
+   "ko": "망했다 야! 오늘 밤에 물 많이 마셔라.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tối",
+     "tối",
+     "또이"
+    ],
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ],
+    [
+     "nước",
+     "nước",
+     "느억"
+    ]
+   ],
+   "emotion": "teasing",
+   "tl_f": "Toang rồi bà ơi! Tối nay uống nhiều nước nhé.",
+   "rd_f": "또앙 조이 바 어이! 또이 나이 우옹 니에우 느억 녜.",
+   "emoji": "😜"
+  }
+ ],
+ "speakers_f": {
+  "A": "{name}",
+  "B": "bà(베트남 친구)"
+ },
+ "b_gender_f": "female",
+ "f_written": true,
+ "cliff": "L3"
+}

@@ -1,0 +1,20 @@
+twist 6
+read giấy=여이 sai=싸이 ghi=기 bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 A polite | Em ơi, chỗ này có ai ngồi không em? | 저기요, 이 자리 누구 있어요?
+2 B polite | Suỵt! Anh nói nhỏ nhỏ thôi nhé. | 쉿! 좀 작게 말해 주세요.
+3 A flustered | Xin lỗi em. Để anh ghi ra giấy hỏi nhé. | 미안해요. 쪽지로 물어볼게요.
+4 B amused | Ơ, mà anh viết sai rồi này. | 어, 근데 틀리게 쓰셨어요.
+5 A surprised | Sai chữ nào thế em? | 어느 글자가 틀렸어요?
+6 B teasing | "Chỗ" chứ không phải "chó" nhé anh. | 'chỗ(자리)'예요, 'chó(개)'가 아니라.
+7 A flustered | Trời ơi! Anh mới hỏi có chó ngồi ở đây à? | 세상에! 여기 개가 앉아 있냐고 물은 거예요?
+8 B gentle | Dạ, mà chỗ bên cạnh em trống đấy. | 네, 근데 제 옆자리는 비어 있어요.
+[f]
+1 A polite | Dạ anh ơi, chỗ này có ai ngồi không anh? | 저기요, 이 자리 누구 있어요?
+2 B tsukkomi | Suỵt! Nói nhỏ nhỏ thôi nhé em. | 쉿! 작게 말해요.
+3 A shy | Xin lỗi anh. Để em ghi ra giấy hỏi nhé. | 미안해요. 쪽지로 물어볼게요.
+4 B teasing | Ơ, mà em viết sai rồi đấy. | 어, 근데 틀리게 썼어요.
+5 A surprised | Sai chữ nào thế anh? | 어느 글자가 틀렸어요?
+6 B amused | "Chỗ" chứ không phải "chó" nhé em. | 'chỗ(자리)'예요, 'chó(개)'가 아니라.
+7 A flustered | Trời ơi! Em mới hỏi có chó ngồi ở đây à? | 세상에! 여기 개가 앉아 있냐고 물은 거예요?
+8 B gentle | Ừa, mà chỗ kế anh trống đấy nhé. | 네, 근데 제 옆자리는 비어 있어요.

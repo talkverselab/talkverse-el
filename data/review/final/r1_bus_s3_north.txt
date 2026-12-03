@@ -1,0 +1,21 @@
+twist 8
+expr bến cuối|xin lỗi
+read cuối=꾸오이 dựa=으어 bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 A surprised | Ơ đến đâu rồi thế em? Anh ngủ quên mất tiêu. | 어, 어디까지 왔어요? 깜빡 잠들어 버렸네요.
+2 B polite | Đến bến cuối rồi anh ơi. | 종점이에요.
+3 A shout | Trời ơi! Anh dựa vai em lúc nào thế? | 세상에! 제가 언제부터 어깨에 기댔어요?
+4 B amused | Dạ, dựa gần một tiếng luôn đấy. | 네, 거의 한 시간이나요.
+5 A flustered | Xin lỗi em nhiều nhé. Sao không gọi anh dậy? | 정말 미안해요. 왜 안 깨웠어요?
+6 B gentle | Tại anh ngủ ngon quá mà. | 너무 잘 자서요.
+7 A polite | Mà em xuống trạm nào thế? | 그런데 어느 정류장에서 내려요?
+8 B shy | Em qua trạm nhà em lâu rồi nhé. | 우리 집 정류장은 벌써 지났어요.
+[f]
+1 A surprised | Ơ anh ơi, đến đâu rồi thế? Em ngủ quên mất tiêu. | 어, 어디까지 왔어요? 깜빡 잠들었네요.
+2 B gentle | Đến bến cuối rồi em nhé. | 종점까지 다 왔어요.
+3 A flustered | Trời ơi! Em dựa vai anh thật à? | 세상에! 제가 진짜 어깨에 기댔어요?
+4 B amused | Thì dựa gần một tiếng đấy em. | 거의 한 시간이나 기댔어요.
+5 A shy | Xin lỗi anh nhiều nhé. Sao anh không gọi em? | 정말 미안해요. 왜 안 깨웠어요?
+6 B gentle | Tại em ngủ ngon quá mà. | 너무 잘 자길래.
+7 A surprised | Mà anh xuống trạm nào thế anh? | 그런데 어느 정류장에서 내려요?
+8 B shy | Anh qua trạm nhà anh lâu rồi em ơi. | 우리 집 정류장은 벌써 한참 지났어.

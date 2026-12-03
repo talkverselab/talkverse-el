@@ -1,0 +1,290 @@
+{
+ "id": "r1_moto_s9",
+ "region": "R1",
+ "variant": "north",
+ "place": "street",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "헬멧",
+ "emoji": "🛵",
+ "scene": "길가 단속. 학습자가 집주인 할머니가 준 냄비를 헬멧으로 쓰고 있다가 교통경찰에게 걸린다",
+ "speakers": {
+  "A": "{name}",
+  "B": "chú(교통경찰)"
+ },
+ "register": "polite",
+ "twist": 3,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "nón bảo hiểm",
+  "đội",
+  "cái nồi",
+  "đổi"
+ ],
+ "b_gender": "male",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Dừng lại xem con! Mũ bảo hiểm đâu thế?",
+   "rd": "중 라이 쌤 꼰! 무 바오 히엠 더우 테?",
+   "ko": "총각, 멈춰 봐! 헬멧 어디 있어?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Dừng",
+     "dừng",
+     "중"
+    ],
+    [
+     "Mũ bảo hiểm",
+     "mũ bảo hiểm",
+     "무 바오 히엠"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ]
+   ],
+   "emotion": "annoyed",
+   "ko_f": "아가씨, 멈춰 봐! 헬멧 어디 있어?",
+   "emoji": "😒"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Dạ, con đội trên đầu này chú.",
+   "rd": "자, 꼰 도이 쩬 더우 나이 쭈.",
+   "ko": "네, 머리에 쓰고 있어요 아저씨.",
+   "tags": [
+    "expr:đội"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "con đội",
+     "con đội",
+     "꼰 도이"
+    ],
+    [
+     "trên",
+     "trên",
+     "쩬"
+    ],
+    [
+     "đầu",
+     "đầu",
+     "더우"
+    ]
+   ],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Trời ơi! Con lấy cái nồi đội lên đầu à?",
+   "rd": "쩌이 어이! 꼰 러이 까이 노이 도이 렌 더우 아?",
+   "ko": "세상에! 냄비를 머리에 쓴 거야?",
+   "tags": [
+    "expr:đội",
+    "expr:cái nồi"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "lấy",
+     "lấy",
+     "러이"
+    ],
+    [
+     "nồi",
+     "nồi",
+     "노이"
+    ],
+    [
+     "đội",
+     "đội",
+     "도이"
+    ],
+    [
+     "đầu",
+     "đầu",
+     "더우"
+    ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😮"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Dạ, bà chủ nhà đưa con đội đỡ đấy chú!",
+   "rd": "자, 바 쭈 냐 드어 꼰 도이 더 더이 쭈!",
+   "ko": "네, 집주인 할머니가 임시로 쓰라고 주셨어요!",
+   "tags": [
+    "expr:đội"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "chủ",
+     "chủ",
+     "쭈"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ],
+    [
+     "đưa",
+     "đưa",
+     "드어"
+    ],
+    [
+     "con đội",
+     "con đội",
+     "꼰 도이"
+    ],
+    [
+     "đỡ",
+     "đỡ",
+     "더"
+    ]
+   ],
+   "emotion": "flustered"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Trời đất! Nồi nấu canh à con?",
+   "rd": "쩌이 덧! 노이 너우 깐 아 꼰?",
+   "ko": "세상에! 국 끓이는 냄비야?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đất",
+     "đất",
+     "덧"
+    ],
+    [
+     "Nồi",
+     "nồi",
+     "노이"
+    ],
+    [
+     "nấu",
+     "nấu",
+     "너우"
+    ]
+   ],
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Dạ, bà nói đội vào cho an toàn.",
+   "rd": "자, 바 노이 도이 바오 쪼 안 또안.",
+   "ko": "네, 안전하게 쓰라고 하셨어요.",
+   "tags": [
+    "expr:đội"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "đội",
+     "đội",
+     "도이"
+    ],
+    [
+     "an toàn",
+     "an toàn",
+     "안 또안"
+    ]
+   ],
+   "emotion": "shy"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Thôi, về nhà đổi mũ đi con.",
+   "rd": "토이, 베 냐 도이 무 디 꼰.",
+   "ko": "됐어, 집에 가서 바꿔 써.",
+   "tags": [
+    "expr:đổi"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ],
+    [
+     "đổi",
+     "đổi",
+     "도이"
+    ],
+    [
+     "mũ",
+     "mũ",
+     "무"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Dạ… để con đem nồi về, bà còn nấu canh.",
+   "rd": "자… 데 꼰 뎀 노이 베, 바 꼰 너우 깐.",
+   "ko": "네… 냄비 돌려드릴게요, 국 끓이셔야 하니까요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "đem",
+     "đem",
+     "뎀"
+    ],
+    [
+     "nồi",
+     "nồi",
+     "노이"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "nấu",
+     "nấu",
+     "너우"
+    ]
+   ],
+   "emotion": "worried"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L4",
+ "free": true
+}

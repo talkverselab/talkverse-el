@@ -1,0 +1,20 @@
+twist 6
+read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 A worried | Cô ơi, thẻ của con bị kẹt không ra được. | 아주머니, 제 카드가 걸려서 안 나와요.
+2 B cheerful | Con bấm cái nút xanh chưa thế? | 파란 버튼 눌러봤어?
+3 A stiff | Dạ bấm rồi. Máy hiện chữ gì thế cô? | 네 눌렀어요. 화면에 뭐라고 떠요?
+4 B surprised | Để cô xem cho này. Ơ máy để tiếng Hàn à? | 내가 좀 볼게. 어, 기계가 한국어로 돼 있네?
+5 A flustered | Dạ con chọn tiếng Hàn đấy cô. | 네 제가 한국어로 선택했어요.
+6 B shout | Mọi người ơi! Ai biết tiếng Hàn không? | 여러분! 한국어 아는 분 계세요?
+7 A surprised | Ơ… sao mọi người đến xem hết thế cô? | 어… 왜 사람들이 다 보러 와요?
+8 B excited | Thẻ ra rồi này! Mọi người vỗ tay luôn! | 카드 나왔다! 다들 박수 치네!
+[f]
+1 A worried | Cô ơi, thẻ con bị kẹt trong máy không ra. | 아주머니, 제 카드가 기계에 걸려서 안 나와요.
+2 B cheerful | Con bấm nút xanh chưa thế? | 파란 버튼 눌러봤어?
+3 A stiff | Dạ con bấm rồi. Máy hiện chữ gì thế cô? | 네 눌렀어요. 화면에 뭐라고 떠요?
+4 B surprised | Để cô xem này. Ơ máy để tiếng Hàn à? | 내가 좀 볼게. 어, 기계가 한국어로 돼 있네?
+5 A flustered | Dạ con chọn tiếng Hàn đấy cô. | 네 제가 한국어를 선택했어요.
+6 B shout | Mọi người ơi! Ai biết tiếng Hàn không? | 여러분! 한국어 아는 분 계세요?
+7 A surprised | Ơ… sao mọi người đến xem hết thế cô? | 어… 왜 사람들이 다 보러 와요?
+8 B excited | Thẻ ra rồi này! Mọi người vỗ tay luôn! | 카드 나왔다! 다들 박수 치네!

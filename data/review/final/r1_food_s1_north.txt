@@ -1,0 +1,21 @@
+twist 6
+read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+expr tô|ăn cay|miễn phí|coi
+[m]
+1 A polite | Dạ chú ơi, cho con một bát bún bò nhé chú. | 아저씨, 분보 한 그릇 주세요.
+2 B cheerful | Cay hay không cay thế con? | 맵게 할까 안 맵게 할까?
+3 A worried | Dạ không cay nhé chú, con ăn cay không được. | 안 맵게 해 주세요, 매운 거 못 먹어요.
+4 B surprised | Người Hàn mà ăn cay không được à con? | 한국 사람이 매운 걸 못 먹어?
+5 A stiff | Dạ thật mà chú, con ăn không nổi. | 진짜예요, 못 먹어요.
+6 B excited | Ăn hết bát này chú cho miễn phí luôn này! | 이거 다 먹으면 공짜야!
+7 A surprised | Dạ sao cả quán đứng xem con ăn thế chú? | 어, 왜 식당 사람들이 다 저 먹는 걸 봐요?
+8 B amused | Tại ai cũng cá là con khóc đấy! | 다들 네가 운다에 걸었거든!
+[f]
+1 A polite | Dạ chú ơi, cho con một bát bún bò nhé chú. | 아저씨, 분보 한 그릇 주세요.
+2 B cheerful | Cay hay không cay thế con? | 맵게 할까 안 맵게 할까?
+3 A worried | Dạ không cay nhé chú, con ăn cay không được. | 안 맵게 해 주세요, 매운 거 못 먹어요.
+4 B surprised | Người Hàn mà ăn cay không được à con? | 한국 사람이 매운 걸 못 먹어?
+5 A stiff | Dạ thật mà chú, con ăn không nổi. | 진짜예요, 못 먹어요.
+6 B excited | Ăn hết bát này chú cho miễn phí luôn này! | 이거 다 먹으면 공짜야!
+7 A surprised | Dạ sao cả quán đứng xem con ăn thế chú? | 어, 왜 식당 사람들이 다 저 먹는 걸 봐요?
+8 B amused | Tại ai cũng cá là con khóc đấy! | 다들 네가 운다에 걸었거든!

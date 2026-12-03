@@ -1,0 +1,20 @@
+twist 6
+read né=네 bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 A worried | Bà ơi, xe đông thế! Sao con qua đường đây bà? | 할머니, 차가 엄청 많아요! 저 어떻게 건너요?
+2 B gentle | Đừng có chạy nhé con. Đi từ từ thôi. | 뛰지 말거라. 천천히 가.
+3 A worried | Dạ… xe đâu chịu dừng gì hết bà! | 네… 차가 하나도 안 서요 할머니!
+4 B cheerful | Nắm tay bà này con. Qua đi. | 할머니 손 잡아. 건너가.
+5 A surprised | Ơ, sao xe né hết thế bà? | 어, 왜 차들이 다 비켜 가요 할머니?
+6 B amused | Tại bọn nó sợ bà hết mà! Bà la lớn lắm nhé. | 걔네들이 다 할머니 무서워해! 할머니가 엄청 크게 소리치거든.
+7 A cheerful | Dạ, mai con qua đường với bà nữa nhé bà. | 네, 내일도 할머니랑 같이 건널래요.
+8 B teasing | Được, năm chục nghìn một lần nhé con. | 좋아, 한 번에 5만 동이야.
+[f]
+1 A worried | Bà ơi, xe đông thế! Sao con qua đường đây bà? | 할머니, 차가 엄청 많아요! 저 어떻게 건너요?
+2 B gentle | Đừng có chạy nhé con. Đi từ từ thôi. | 뛰지 말거라. 천천히 가.
+3 A worried | Dạ… xe đâu chịu dừng gì hết bà! | 네… 차가 하나도 안 서요 할머니!
+4 B cheerful | Nắm tay bà này con. Qua đi. | 할머니 손 잡아. 건너가.
+5 A surprised | Ơ, sao xe né hết thế bà? | 어, 왜 차들이 다 비켜 가요 할머니?
+6 B amused | Tại bọn nó sợ bà hết mà! Bà la lớn lắm nhé. | 걔네들이 다 할머니 무서워해! 할머니가 엄청 크게 소리치거든.
+7 A cheerful | Dạ, mai con qua đường với bà nữa nhé bà. | 네, 내일도 할머니랑 같이 건널래요.
+8 B teasing | Được, năm chục nghìn một lần nhé con. | 좋아, 한 번에 5만 동이야.

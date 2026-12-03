@@ -1,0 +1,250 @@
+{
+ "id": "r1_interview_s1",
+ "region": "R1",
+ "variant": "north",
+ "place": "office",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "면접",
+ "emoji": "💼",
+ "scene": "회사 면접. 학습자가 어제 주차 자리로 어떤 여자와 싸웠다고 자랑하는데, 그 사람이 면접관이다",
+ "speakers": {
+  "A": "{name}",
+  "B": "chị(면접관)"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Mời em ngồi. Em giới thiệu bản thân đi.",
+   "rd": "머이 엠 응오이. 엠 저이 티에우 반 턴 디.",
+   "ko": "앉으세요. 자기소개 해 보세요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Mời",
+     "mời",
+     "머이"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "giới thiệu",
+     "giới thiệu",
+     "저이 티에우"
+    ],
+    [
+     "bản thân",
+     "bản thân",
+     "반 턴"
+    ]
+   ],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Dạ, em là người Hàn Quốc, hai mươi lăm tuổi.",
+   "rd": "자, 엠 라 응어이 한 꾸옥, 하이 므어이 람 뚜오이.",
+   "ko": "네, 저는 한국 사람이고 스물다섯 살입니다.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "Hàn Quốc",
+     "hàn quốc",
+     "한 꾸옥"
+    ],
+    [
+     "mươi lăm",
+     "mươi lăm",
+     "므어이 람"
+    ],
+    [
+     "tuổi",
+     "tuổi",
+     "뚜오이"
+    ]
+   ],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Em nói tiếng Việt rành không?",
+   "rd": "엠 노이 띠엥 비엣 잔 콩?",
+   "ko": "베트남어는 잘하세요?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "Việt",
+     "việt",
+     "비엣"
+    ],
+    [
+     "rành",
+     "rành",
+     "잔"
+    ]
+   ],
+   "emotion": "cheerful",
+   "ko_f": "베트남어는 잘해요?"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Dạ được. Hôm qua em còn cãi nhầm được luôn.",
+   "rd": "자 득. 홈 꽈 엠 꼰 까이 념 득 루온.",
+   "ko": "네. 어제는 말싸움까지 했어요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hôm qua",
+     "hôm qua",
+     "홈 꽈"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "cãi nhầm",
+     "cãi nhầm",
+     "까이 념"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Cãi với ai thế em?",
+   "rd": "까이 버이 아이 테 엠?",
+   "ko": "누구랑 싸우셨어요?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cãi",
+     "cãi",
+     "까이"
+    ]
+   ],
+   "emotion": "amused",
+   "ko_f": "누구랑 싸웠어요?"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Dạ một chị giành chỗ đỗ xe với em.",
+   "rd": "자 못 찌 잔 쪼 도 쎄 버이 엠.",
+   "ko": "주차 자리를 뺏은 어떤 여자분이요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "giành",
+     "giành",
+     "잔"
+    ],
+    [
+     "chỗ",
+     "chỗ",
+     "쪼"
+    ],
+    [
+     "đỗ",
+     "đỗ",
+     "도"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Chị đấy mặc áo đỏ phải không?",
+   "rd": "찌 더이 막 아오 도 파이 콩?",
+   "ko": "그분, 빨간 옷 입고 있었죠?",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "mặc",
+     "mặc",
+     "막"
+    ],
+    [
+     "áo",
+     "áo",
+     "아오"
+    ],
+    [
+     "đỏ",
+     "đỏ",
+     "도"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ]
+   ],
+   "emotion": "surprised",
+   "ko_f": "그 사람, 빨간 옷 입고 있었죠?"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Dạ đúng… Ơ… là chị à?",
+   "rd": "자 둥… 어… 라 찌 아?",
+   "ko": "네, 맞아요… 어… 설마 그분이세요?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đúng",
+     "đúng",
+     "둥"
+    ]
+   ],
+   "emotion": "flustered",
+   "emoji": "😅"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "free": true
+}

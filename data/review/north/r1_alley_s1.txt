@@ -1,0 +1,20 @@
+twist 6
+read bữa=브어 ngang=응앙
+[m]
+1 A polite | Bà ơi, cho con cốc cà phê sữa đá nhé. | 할머니, 연유 아이스커피 한 잔 주세요.
+2 B cheerful | Bữa nay con không đi làm à? | 오늘은 출근 안 하니?
+3 A surprised | Dạ, sao bà biết con đi làm thế? | 제가 일하는 건 어떻게 아세요?
+4 B gentle | Ngày nào con cũng đi ngang đây lúc tám giờ. | 매일 여덟 시에 여기 지나가잖아.
+5 A surprised | Dạ, bà nhớ con luôn à? | 저를 기억하세요?
+6 B teasing | Nhớ chứ. Con còn nợ bà ba cốc đấy. | 기억하지. 커피 세 잔 값도 아직 안 냈잖니.
+7 A flustered | Trời ơi! Dạ sao bà không nhắc con? | 세상에! 왜 말씀 안 하셨어요?
+8 B gentle | Nói chi. Tại con hay cười với bà mà. | 말해서 뭐 해. 네가 늘 나한테 웃어 주잖니.
+[f]
+1 A polite | Bà ơi, bà cho con cốc cà phê sữa đá nhé. | 할머니, 연유 아이스커피 한 잔 주세요.
+2 B cheerful | Bữa nay con không đi làm à? | 오늘은 출근 안 하니?
+3 A surprised | Dạ, sao bà biết con đi làm? | 어, 제가 일하는 건 어떻게 아세요?
+4 B gentle | Ngày nào con cũng đi ngang đây lúc tám giờ. | 매일 여덟 시에 여기 지나가잖아.
+5 A surprised | Dạ, bà nhớ con luôn à bà? | 저를 기억하세요?
+6 B teasing | Nhớ chứ. Con còn nợ bà ba cốc đấy. | 기억하지. 커피 세 잔 값도 아직 안 냈잖니.
+7 A flustered | Trời ơi! Dạ sao bà không nhắc con? | 세상에! 왜 말씀 안 하셨어요?
+8 B gentle | Nói chi. Tại con hay cười với bà mà. | 말해서 뭐 해. 네가 늘 나한테 웃어 주잖니.

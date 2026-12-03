@@ -1,0 +1,20 @@
+twist 5
+read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 A polite | Bà ơi, phòng con nóng quá bà. | 할머니, 방이 너무 더워요.
+2 B gentle | Bấm cái nút xanh đấy nhé con. | 저 파란 버튼 누르렴.
+3 A flustered | Dạ… ơ nút nào màu xanh thế bà? | 네… 어, 어떤 게 파란 거예요?
+4 B cheerful | Cái trên cùng ấy, bấm mạnh vào đi con. | 맨 위에 거, 세게 누르렴.
+5 A surprised | Trời ơi! Cả nhà tối thui rồi bà ơi! | 헐! 온 집이 깜깜해졌어요 할머니!
+6 B surprised | À? Con bấm cái gì thế con? | 뭐? 뭘 누른 거야?
+7 A flustered | Dạ cả xóm cũng cúp điện luôn rồi bà ơi! | 온 동네도 정전됐어요, 할머니!
+8 B amused | Thế ra sân ngồi đi con, mát lắm nhé. | 그럼 마당에 나와 앉으렴, 시원하단다.
+[f]
+1 A polite | Bà ơi, phòng con nóng quá bà. | 할머니, 방이 너무 더워요.
+2 B gentle | Bấm cái nút xanh đấy nhé con. | 저 파란 버튼 누르렴.
+3 A flustered | Dạ… ơ nút nào màu xanh thế bà? | 네… 어, 어떤 게 파란 거예요?
+4 B cheerful | Cái trên cùng ấy, bấm mạnh vào đi con. | 맨 위에 거, 세게 누르렴.
+5 A surprised | Trời ơi! Cả nhà tối thui rồi bà ơi! | 헐! 온 집이 깜깜해졌어요 할머니!
+6 B surprised | À? Con bấm cái gì thế con? | 뭐? 뭘 누른 거야?
+7 A flustered | Dạ cả xóm cũng cúp điện luôn rồi bà ơi! | 온 동네도 정전됐어요, 할머니!
+8 B amused | Thế ra sân ngồi đi con, mát lắm nhé. | 그럼 마당에 나와 앉으렴, 시원하단다.

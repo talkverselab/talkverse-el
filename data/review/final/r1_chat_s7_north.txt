@@ -1,0 +1,20 @@
+twist 4
+read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 B cheerful | Anh ơi anh dậy chưa thế? Em chờ này. | 일어났어요? 기다리고 있어요.
+2 A worried | Mới dậy này em. Còn buồn ngủ ghê. Sao thế? | 방금 일어났어요. 아직 졸려요. 왜요?
+3 B teasing | Anh kéo màn nhìn xuống đường đi nhé. | 커튼 열고 아래 좀 봐요.
+4 A surprised | Ơ em đang đứng trước khách sạn à? | 어 호텔 앞에 서 있어요?
+5 B gentle | Dạ em mua bánh mì cho anh này. | 네 반미 사 왔어요.
+6 A flustered | Trời ơi anh chưa rửa mặt. Tóc rối ghê luôn! | 세상에 세수도 안 했고 머리도 산발인데!
+7 B amused | Em thấy rồi này. Anh kéo màn ra rồi mà. | 봤어요. 커튼 열었잖아요.
+8 A flustered | Thôi anh xuống liền. Đừng chụp ảnh anh nhé! | 알았어요 바로 내려갈게요. 사진 찍지 마요!
+[f]
+1 B cheerful | Em ơi em dậy chưa thế? Anh chờ này. | 일어났어요? 기다리고 있어요.
+2 A worried | Dạ mới dậy này anh. Còn buồn ngủ ghê. Sao thế anh? | 방금 일어났어요. 아직 졸려요. 왜요?
+3 B teasing | Em kéo màn nhìn xuống đường đi nhé. | 커튼 열고 아래 좀 봐요.
+4 A surprised | Ơ anh đang đứng trước khách sạn à? | 어 호텔 앞에 서 있어요?
+5 B gentle | Ừ anh mua bánh mì cho em này. | 응, 반미 사 왔어.
+6 A flustered | Trời ơi em chưa rửa mặt. Tóc rối ghê luôn! | 세상에 세수도 안 했고 머리도 산발인데!
+7 B amused | Anh thấy rồi này. Em kéo màn ra rồi mà. | 봤어요. 커튼 열었잖아요.
+8 A flustered | Thôi em xuống liền. Đừng chụp ảnh em nhé! | 알았어요 바로 내려갈게요. 사진 찍지 마요!

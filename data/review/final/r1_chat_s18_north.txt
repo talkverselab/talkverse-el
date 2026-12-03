@@ -1,0 +1,20 @@
+twist 6
+read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 A polite | Dạ hôm nay em yêu quá cô ơi. | 선생님, 오늘 저 너무 사랑해요.
+2 B surprised | Ơ, em yêu ai thế? | 어, 누구를 사랑해요?
+3 A polite | Dạ em yêu lắm, cho em nghỉ học nhé cô. | 저 너무 사랑해요, 수업 쉬게 해 주세요.
+4 B surprised | Trời ơi em! Ơ… em nói gì thế? | 세상에! 어… 무슨 말이에요?
+5 A polite | Dạ em sốt cao lắm, em yêu lắm cô ơi. | 열이 많이 나요, 너무 사랑해요 선생님.
+6 B amused | À, em "yếu" à? Lên dấu sắc nhé em! | 아, 약하다고요? 성조를 올려야죠!
+7 A flustered | Dạ đúng rồi! Em yếu, không phải yêu đâu cô. | 맞아요! 약해요, 사랑이 아니라요.
+8 B teasing | Nghỉ đi em. Cô cũng yếu tim luôn. | 쉬어요. 선생님 심장 떨어질 뻔했어요.
+[f]
+1 A polite | Dạ hôm nay em yêu quá cô ơi. | 선생님, 오늘 저 너무 사랑해요.
+2 B surprised | Ơ, em yêu ai thế? | 어, 누구를 사랑해요?
+3 A polite | Dạ em yêu lắm, cho em nghỉ học nhé cô. | 저 너무 사랑해요, 수업 쉬게 해 주세요.
+4 B surprised | Trời ơi em! Ơ… em nói gì thế? | 세상에! 어… 무슨 말이에요?
+5 A polite | Dạ em sốt cao lắm, em yêu lắm cô ơi. | 열이 많이 나요, 너무 사랑해요 선생님.
+6 B amused | À, em "yếu" à? Lên dấu sắc nhé em! | 아, 약하다고요? 성조를 올려야죠!
+7 A flustered | Dạ đúng rồi! Em yếu, không phải yêu đâu cô. | 맞아요! 약해요, 사랑이 아니라요.
+8 B teasing | Nghỉ đi em. Cô cũng yếu tim luôn. | 쉬어요. 선생님 심장 떨어질 뻔했어요.

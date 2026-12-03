@@ -1,0 +1,20 @@
+twist 5
+read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 A polite | Dạ cô ơi, hình như cái vali đen này của con. | 아주머니, 이 검은 캐리어 제 것 같은데요.
+2 B annoyed | Đâu có, vali của cô mà con. | 아니야, 내 캐리어야.
+3 A polite | Dạ màu đen với dây đỏ giống y hệt nhau cô. | 검은색에 빨간 끈까지 완전 똑같아요.
+4 B cheerful | Mở ra xem đi con, biết liền à. | 열어 봐, 바로 알지.
+5 A shout | Trời ơi cô, mắm chảy ra hết sạch rồi! | 세상에 아주머니, 젓갈이 다 샜어요!
+6 B surprised | Đúng của cô rồi! Cô mua cho con gái cô. | 맞아 내 거네! 딸 주려고 산 거야.
+7 A worried | Dạ thế vali của con đâu rồi cô? | 그럼 제 캐리어는 어디 간 거예요?
+8 B amused | Ông kia kéo đi rồi! Chạy nhanh đi con, cô giữ mắm! | 저 아저씨가 끌고 갔어! 얼른 뛰어, 젓갈은 내가 볼게!
+[f]
+1 A polite | Dạ cô ơi, hình như cái vali đen này của con. | 아주머니, 이 검은 캐리어 제 것 같은데요.
+2 B annoyed | Đâu có, vali của cô mà con. | 아니야, 내 캐리어야.
+3 A polite | Dạ màu đen với dây đỏ giống y hệt nhau cô. | 검은색에 빨간 끈까지 완전 똑같아요.
+4 B cheerful | Mở ra xem đi con, biết liền à. | 열어 봐, 바로 알지.
+5 A shout | Trời ơi cô, mắm chảy ra hết sạch rồi! | 세상에 아주머니, 젓갈이 다 샜어요!
+6 B surprised | Đúng của cô rồi! Cô mua cho con gái cô. | 맞아 내 거네! 딸 주려고 산 거야.
+7 A worried | Dạ thế vali của con đâu rồi cô? | 그럼 제 캐리어는 어디 간 거예요?
+8 B amused | Ông kia kéo đi rồi! Chạy nhanh đi con, cô giữ mắm! | 저 아저씨가 끌고 갔어! 얼른 뛰어, 젓갈은 내가 볼게!

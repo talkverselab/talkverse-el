@@ -1,0 +1,229 @@
+{
+ "id": "r1_market_s8",
+ "region": "R1",
+ "variant": "north",
+ "place": "market",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel",
+  "life"
+ ],
+ "title": "살아 있는 생선",
+ "emoji": "🐟",
+ "scene": "시장. 살아 있는 생선이 학습자 옷 속으로 뛰어들어 시장 사람들이 함께 잡는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "chị(생선 장수)"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "cá tươi",
+  "còn sống",
+  "chui",
+  "phụ"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Cá tươi này em! Mua một con đi nhé!",
+   "rd": "까 뜨어이 나이 엠! 무어 못 꼰 디 녜!",
+   "ko": "싱싱한 생선이야! 한 마리 사!",
+   "tags": [
+    "expr:cá tươi"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cá tươi",
+     "cá tươi",
+     "까 뜨어이"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Dạ chị ơi, con này còn sống thật à chị?",
+   "rd": "자 찌 어이, 꼰 나이 꼰 쏭 텃 아 찌?",
+   "ko": "이거 진짜 살아 있어요?",
+   "tags": [
+    "expr:còn sống"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "sống",
+     "sống",
+     "쏭"
+    ],
+    [
+     "thật",
+     "thật",
+     "텃"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Sống chứ! Cầm thử xem em!",
+   "rd": "쏭 쯔! 껌 트 쌤 엠!",
+   "ko": "살아 있지! 들어 봐!",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Sống",
+     "sống",
+     "쏭"
+    ],
+    [
+     "Cầm",
+     "cầm",
+     "껌"
+    ],
+    [
+     "thử",
+     "thử",
+     "트"
+    ]
+   ],
+   "emotion": "amused"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Á! Nó nhảy vào áo em rồi!",
+   "rd": "아! 노 냐이 바오 아오 엠 조이!",
+   "ko": "악! 옷 속으로 뛰어들었어요!",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Á",
+     "á",
+     "아"
+    ],
+    [
+     "nhảy",
+     "nhảy",
+     "냐이"
+    ],
+    [
+     "áo",
+     "áo",
+     "아오"
+    ]
+   ],
+   "emotion": "shout"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Đứng yên nhé! Chị bắt ra cho!",
+   "rd": "등 옌 녜! 찌 밧 자 쪼!",
+   "ko": "가만있어! 내가 꺼내 줄게!",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đứng",
+     "đứng",
+     "등"
+    ],
+    [
+     "yên",
+     "yên",
+     "옌"
+    ],
+    [
+     "bắt",
+     "bắt",
+     "밧"
+    ]
+   ],
+   "emotion": "worried"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Trời ơi chị ơi! Nó chui xuống lưng em rồi!",
+   "rd": "쩌이 어이 찌 어이! 노 쭈이 쑤옹 릉 엠 조이!",
+   "ko": "세상에! 등으로 내려갔어요!",
+   "tags": [
+    "expr:chui"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "lưng",
+     "lưng",
+     "릉"
+    ]
+   ],
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Bà con ơi! Phụ bắt cá giúp với!",
+   "rd": "바 꼰 어이! 푸 밧 까 줍 버이!",
+   "ko": "여러분! 생선 좀 같이 잡아 줘요!",
+   "tags": [
+    "expr:phụ"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Phụ",
+     "phụ",
+     "푸"
+    ],
+    [
+     "bắt",
+     "bắt",
+     "밧"
+    ],
+    [
+     "cá",
+     "cá",
+     "까"
+    ],
+    [
+     "giúp",
+     "giúp",
+     "줍"
+    ]
+   ],
+   "emotion": "shout"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Dạ… thôi chị, em mua luôn con này nhé chị!",
+   "rd": "자… 토이 찌, 엠 무어 루온 꼰 나이 녜 찌!",
+   "ko": "에휴… 그냥 이 생선 아예 살게요!",
+   "tags": [],
+   "twist": false,
+   "lemmas": [],
+   "emotion": "amused"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L4"
+}

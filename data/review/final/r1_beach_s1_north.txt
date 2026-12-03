@@ -1,0 +1,21 @@
+twist 6
+read trách=짝 nhiệm=니엠 bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+expr biết bơi | đua | vọp bẻ | chịu trách nhiệm
+[m]
+1 B excited | Anh biết bơi không? Xuống đây với em đi! | 수영할 줄 아세요? 여기로 내려와요!
+2 A cheerful | Biết chứ! Hồi bé anh bơi giỏi lắm đấy. | 알죠! 어릴 때 잘했어요.
+3 B teasing | Thế đua với em đến cái phao kia nhé. | 그럼 저 부표까지 시합해요.
+4 A excited | Được luôn! Thua thì tính sao em? | 좋아요! 지면 어떻게 해요?
+5 B amused | Thua thì mời em ăn hải sản nhé. | 지면 저 해산물 사 줘요.
+6 A flustered | Khoan! Chân anh bị vọp bẻ, tại mê nhìn em đấy! | 잠깐! 다리에 쥐 났어, 너 보느라!
+7 B worried | Trời ơi! Nắm tay em này, em kéo anh vào. | 세상에! 손 잡아요, 끌어 줄게요.
+8 A gentle | Em cứu mạng anh rồi, giờ em phải chịu trách nhiệm nhé! | 목숨 구해 줬으니, 이제 책임져요!
+[f]
+1 B excited | Em biết bơi không? Xuống đây với anh đi! | 수영할 줄 알아? 여기로 내려와!
+2 A cheerful | Dạ biết chứ! Hồi bé em bơi giỏi lắm đấy. | 알죠! 어릴 때 잘했어요.
+3 B teasing | Thế đua với anh đến cái phao kia nhé. | 그럼 저 부표까지 시합하자.
+4 A excited | Được luôn anh! Thua thì tính sao anh? | 좋아요! 지면 어떻게 해요?
+5 B amused | Thua thì mời anh ăn hải sản nhé. | 지면 나 해산물 사 줘.
+6 A flustered | Khoan anh! Chân em bị vọp bẻ, tại mê nhìn anh đấy! | 잠깐요! 다리에 쥐 났어요, 오빠 보느라요!
+7 B worried | Trời ơi! Nắm tay anh này, anh kéo em vào. | 세상에! 손 잡아, 끌어 줄게.
+8 A gentle | Anh cứu mạng em rồi, giờ anh phải chịu trách nhiệm nhé! | 목숨 구해 줬으니, 이제 책임져요!

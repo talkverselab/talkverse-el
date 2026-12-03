@@ -1,0 +1,20 @@
+twist 8
+read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 B gentle | Anh ngủ chưa thế? Nhìn lên trời xem nhé. | 자요? 하늘 좀 봐요.
+2 A surprised | Ơ trên trời có gì thế em? | 어 하늘에 뭐가 있어요?
+3 B cheerful | Trăng tròn lắm này. Em ngồi ban công xem. | 달이 아주 둥글어요. 발코니에서 보고 있어요.
+4 A cheerful | Anh thấy rồi này. Đẹp ghê luôn. | 봤어요. 정말 예쁘네요.
+5 B gentle | Thế bọn mình xem chung một vầng trăng. | 그럼 우리 같은 달을 보는 거네요.
+6 A sad | Thật ra bên Hàn Quốc đang mưa em ơi. | 사실 한국은 지금 비가 와요.
+7 B surprised | Ơ thế lúc nãy anh thấy gì thế? | 어 그럼 아까 뭘 봤어요?
+8 A shy | Anh mở hình em ra xem thôi. | 네 사진 열어 본 거예요.
+[f]
+1 B gentle | Em ngủ chưa thế? Nhìn lên trời xem nhé. | 자요? 하늘 좀 봐요.
+2 A surprised | Ơ trên trời có gì thế anh? | 어 하늘에 뭐가 있어요?
+3 B cheerful | Trăng tròn lắm này. Anh ngồi ban công xem. | 달이 아주 둥글어요. 발코니에서 보고 있어요.
+4 A cheerful | Em thấy rồi này. Đẹp ghê luôn. | 봤어요. 정말 예쁘네요.
+5 B gentle | Thế bọn mình xem chung một vầng trăng. | 그럼 우리 같은 달을 보는 거네요.
+6 A sad | Thật ra bên Hàn Quốc đang mưa anh ơi. | 사실 한국은 지금 비가 와요.
+7 B surprised | Ơ thế lúc nãy em thấy gì thế? | 어 그럼 아까 뭘 봤어요?
+8 A shy | Em mở hình anh ra xem thôi. | 오빠 사진을 열어 봤어요.

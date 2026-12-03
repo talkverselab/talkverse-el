@@ -1,0 +1,20 @@
+twist 7
+read chính=찐 vàng=방 bông=봉 bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 A cheerful | Em ơi, em thích hoa gì nhất thế? | 저기요, 무슨 꽃을 제일 좋아해요?
+2 B cheerful | Dạ hoa hồng vàng. Anh mua tặng ai thế? | 노란 장미요. 누구한테 선물하시게요?
+3 A gentle | Tặng một người anh mới quen này. | 얼마 전에 알게 된 사람한테요.
+4 B amused | Chắc người đấy vui ghê luôn ấy. | 그 사람 진짜 좋아하겠네요.
+5 A polite | Thế gói giúp anh một bó nhé. | 그럼 한 다발 포장해 주세요.
+6 B cheerful | Dạ xong rồi này, của anh đây. | 다 됐어요, 여기요.
+7 A shy | Bó này tặng em. Người đấy là em đấy. | 이 꽃, 그쪽 주려고 산 거예요. 그 사람이 바로 그쪽이에요.
+8 B tsukkomi | Dạ cảm ơn anh, mà anh chưa trả tiền này. | 고마워요, 근데 아직 계산 안 하셨어요.
+[f]
+1 A polite | Anh ơi, anh thích hoa gì nhất thế? | 저기요, 무슨 꽃을 제일 좋아해요?
+2 B cheerful | Dạ hoa hồng vàng. Em mua tặng ai thế? | 노란 장미요. 누구한테 선물하시게요?
+3 A shy | Tặng một người em mới quen thôi. | 얼마 전에 알게 된 사람이요.
+4 B amused | Người đấy chắc vui ghê đấy nhé. | 그분 진짜 좋아하겠네요.
+5 A polite | Thế gói giúp em một bó nhé. | 그럼 한 다발 포장해 주세요.
+6 B gentle | Dạ xong rồi này, của em này. | 다 됐어요, 여기요.
+7 A flustered | Dạ bó này tặng anh. Người đấy là anh đấy. | 이 꽃, 그쪽 주려고 산 거예요. 그 사람이 바로 그쪽이에요.
+8 B surprised | Cảm ơn em nhé, mà em chưa trả tiền này. | 고마워요, 근데 아직 계산 안 하셨어요.

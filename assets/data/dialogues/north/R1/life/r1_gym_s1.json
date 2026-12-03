@@ -1,0 +1,294 @@
+{
+ "id": "r1_gym_s1",
+ "region": "R1",
+ "variant": "north",
+ "place": "gym",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "역기",
+ "emoji": "🏋️",
+ "scene": "헬스장. 큰소리치던 학습자가 역기를 못 드는데, 알고 보니 바닥에 고정된 것이고 옆 것은 어린이용이다",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(헬스장 트레이너)"
+ },
+ "register": "polite",
+ "twist": 5,
+ "twist_type": "slip",
+ "flags": [],
+ "expressions": [
+  "nâng",
+  "tạ",
+  "nhúc nhích",
+  "yếu"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Dạ anh thử nâng cái này xem.",
+   "rd": "자 안 트 넝 까이 나이 쌤.",
+   "ko": "이거 한 번 들어 보세요.",
+   "tags": [
+    "expr:nâng"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "thử",
+     "thử",
+     "트"
+    ],
+    [
+     "nâng",
+     "nâng",
+     "넝"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Dạ chị thử nâng cái này xem.",
+   "rd_f": "자 찌 트 넝 까이 나이 쌤."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Dễ ợt em ơi. Hồi ấy anh tập lắm.",
+   "rd": "제 엇 엠 어이. 호이 어이 안 떱 람.",
+   "ko": "식은 죽 먹기죠. 예전에 엄청 빡세게 했어요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Dễ",
+     "dễ",
+     "제"
+    ],
+    [
+     "ợt",
+     "ợt",
+     "엇"
+    ],
+    [
+     "Hồi",
+     "hồi",
+     "호이"
+    ],
+    [
+     "ấy",
+     "ấy",
+     "어이"
+    ],
+    [
+     "tập",
+     "tập",
+     "떱"
+    ]
+   ],
+   "emotion": "excited",
+   "tl_f": "Dễ ợt em ơi. Hồi ấy chị tập lắm.",
+   "rd_f": "제 엇 엠 어이. 호이 어이 찌 떱 람."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Dạ anh nâng lên đi một hai ba.",
+   "rd": "자 안 넝 렌 디 못 하이 바.",
+   "ko": "들어 보세요 하나 둘 셋.",
+   "tags": [
+    "expr:nâng"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "nâng",
+     "nâng",
+     "넝"
+    ]
+   ],
+   "emotion": "polite",
+   "tl_f": "Dạ chị nâng lên đi một hai ba.",
+   "rd_f": "자 찌 넝 렌 디 못 하이 바."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Ơ sao nó không nhúc nhích gì hết thế?",
+   "rd": "어 싸오 노 콩 눅 닉 지 헷 테?",
+   "ko": "어, 왜 꿈쩍도 안 하죠?",
+   "tags": [
+    "expr:nhúc nhích"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ơ sao",
+     "ơ sao",
+     "어 싸오"
+    ],
+    [
+     "nhúc nhích",
+     "nhúc nhích",
+     "눅 닉"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😮"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Anh ơi, tạ đấy gắn chặt dưới sàn mà.",
+   "rd": "안 어이, 따 더이 간 짯 즈어이 산 마.",
+   "ko": "그거 바닥에 고정된 거예요.",
+   "tags": [
+    "expr:tạ"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "tạ",
+     "tạ",
+     "따"
+    ],
+    [
+     "gắn",
+     "gắn",
+     "간"
+    ],
+    [
+     "chặt",
+     "chặt",
+     "짯"
+    ],
+    [
+     "dưới",
+     "dưới",
+     "즈어이"
+    ],
+    [
+     "sàn",
+     "sàn",
+     "산"
+    ]
+   ],
+   "emotion": "amused",
+   "tl_f": "Chị ơi, tạ đấy gắn chặt dưới sàn mà.",
+   "rd_f": "찌 어이, 따 더이 간 짯 즈어이 산 마.",
+   "emoji": "😂"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Hèn chi! Anh tưởng anh yếu thật.",
+   "rd": "핸 찌! 안 뜨엉 안 이에우 텃.",
+   "ko": "어쩐지! 내가 진짜 약한 줄 알았어요.",
+   "tags": [
+    "expr:yếu"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hèn chi",
+     "hèn chi",
+     "핸 찌"
+    ],
+    [
+     "tưởng",
+     "tưởng",
+     "뜨엉"
+    ],
+    [
+     "yếu",
+     "yếu",
+     "이에우"
+    ],
+    [
+     "thật",
+     "thật",
+     "텃"
+    ]
+   ],
+   "emotion": "flustered",
+   "tl_f": "Hèn chi! Chị tưởng chị yếu thật.",
+   "rd_f": "핸 찌! 찌 뜨엉 찌 이에우 텃."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Dạ anh yếu thật. Cái bên cạnh là của bé năm tuổi.",
+   "rd": "자 안 이에우 텃. 까이 벤 깐 라 꾸어 배 남 뚜오이.",
+   "ko": "약하신 거 맞아요. 옆에 건 다섯 살 아이 거예요.",
+   "tags": [
+    "expr:yếu"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "yếu",
+     "yếu",
+     "이에우"
+    ],
+    [
+     "thật",
+     "thật",
+     "텃"
+    ],
+    [
+     "bên",
+     "bên",
+     "벤"
+    ],
+    [
+     "cạnh",
+     "cạnh",
+     "깐"
+    ],
+    [
+     "bé",
+     "bé",
+     "배"
+    ],
+    [
+     "năm tuổi",
+     "năm tuổi",
+     "남 뚜오이"
+    ]
+   ],
+   "emotion": "teasing",
+   "tl_f": "Dạ chị yếu thật. Cái bên cạnh là của bé năm tuổi.",
+   "rd_f": "자 찌 이에우 텃. 까이 벤 깐 라 꾸어 배 남 뚜오이."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Thôi anh về mai anh tập lại nhé.",
+   "rd": "토이 안 베 마이 안 떱 라이 녜.",
+   "ko": "집에 갈게요 내일 다시 할게요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tập",
+     "tập",
+     "떱"
+    ]
+   ],
+   "emotion": "sad",
+   "tl_f": "Thôi chị về mai chị tập lại nhé.",
+   "rd_f": "토이 찌 베 마이 찌 떱 라이 녜.",
+   "emoji": "😢"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L4"
+}

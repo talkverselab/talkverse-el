@@ -1,0 +1,295 @@
+{
+ "id": "r1_tet_s1",
+ "region": "R1",
+ "variant": "north",
+ "place": "home",
+ "purpose": [
+  "friends",
+  "travel"
+ ],
+ "domain": [
+  "friends",
+  "life"
+ ],
+ "title": "세뱃돈",
+ "emoji": "🧧",
+ "scene": "뗏 명절. 친구 집에서 아이에게 세뱃돈을 줬더니 온 동네 아이들이 줄을 선다",
+ "speakers": {
+  "A": "{name}",
+  "B": "cô(친구 어머니)"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "năm mới",
+  "lì xì",
+  "cả xóm",
+  "xếp hàng"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Dạ con chúc cô năm mới mạnh khỏe nhé.",
+   "rd": "자 꼰 쭉 꼬 남 머이 만 코에 녜.",
+   "ko": "새해 복 많이 받으세요.",
+   "tags": [
+    "expr:năm mới"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "chúc",
+     "chúc",
+     "쭉"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "mạnh",
+     "mạnh",
+     "만"
+    ],
+    [
+     "khỏe",
+     "khỏe",
+     "코에"
+    ]
+   ],
+   "emotion": "polite",
+   "emoji": "😊"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Ừ, cảm ơn con! Mứt đây này, ăn đi.",
+   "rd": "으, 깜 언 꼰! 믓 더이 나이, 안 디.",
+   "ko": "응, 고마워! 다과 여기 있어, 먹어.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "cảm ơn",
+     "cảm ơn",
+     "깜 언"
+    ],
+    [
+     "Mứt",
+     "mứt",
+     "믓"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ, con lì xì cho bé nhé cô.",
+   "rd": "자, 꼰 리 씨 쪼 배 녜 꼬.",
+   "ko": "네, 아이 세뱃돈 줄게요.",
+   "tags": [
+    "expr:lì xì"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "lì xì",
+     "lì xì",
+     "리 씨"
+    ],
+    [
+     "bé",
+     "bé",
+     "배"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Ôi, con chu đáo thế! Bé cảm ơn chú đi.",
+   "rd": "오이, 꼰 쭈 다오 테! 배 깜 언 쭈 디.",
+   "ko": "어머, 세심해라! 아가, 삼촌한테 인사해야지.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ôi",
+     "ôi",
+     "오이"
+    ],
+    [
+     "chu đáo",
+     "chu đáo",
+     "쭈 다오"
+    ],
+    [
+     "Bé",
+     "bé",
+     "배"
+    ],
+    [
+     "cảm ơn",
+     "cảm ơn",
+     "깜 언"
+    ]
+   ],
+   "emotion": "amused",
+   "tl_f": "Ôi, con chu đáo thế! Bé cảm ơn cô đi.",
+   "rd_f": "오이, 꼰 쭈 다오 테! 배 깜 언 꼬 디.",
+   "ko_f": "어머, 세심해라! 아가, 이모한테 인사해야지."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ơ cô, sao mấy đứa kia chạy sang thế?",
+   "rd": "어 꼬, 싸오 머이 드어 끼어 짜이 쌍 테?",
+   "ko": "어, 저 애들은 왜 이리로 달려와요?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đứa",
+     "đứa",
+     "드어"
+    ],
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😮"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Cả ngõ biết có chú Hàn lì xì rồi!",
+   "rd": "까 응오 비엣 꼬 쭈 한 리 씨 조이!",
+   "ko": "한국 삼촌이 세뱃돈 준다고 골목에 다 났어!",
+   "tags": [
+    "expr:lì xì"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "Cả",
+     "cả",
+     "까"
+    ],
+    [
+     "ngõ",
+     "ngõ",
+     "응오"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "Hàn lì",
+     "hàn lì",
+     "한 리"
+    ],
+    [
+     "xì",
+     "xì",
+     "씨"
+    ]
+   ],
+   "emotion": "teasing",
+   "tl_f": "Cả ngõ biết có cô Hàn lì xì rồi!",
+   "rd_f": "까 응오 비엣 꼬 꼬 한 리 씨 조이!",
+   "ko_f": "한국 이모가 세뱃돈 준다고 골목에 다 났어!"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Dạ… con còn đúng hai cái thôi cô ạ.",
+   "rd": "자… 꼰 꼰 둥 하이 까이 토이 꼬 아.",
+   "ko": "네… 저 봉투 딱 두 개 남았어요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "đúng",
+     "đúng",
+     "둥"
+    ]
+   ],
+   "emotion": "flustered",
+   "emoji": "😅"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ngoài cổng còn hai chục đứa xếp hàng đấy!",
+   "rd": "응오아이 꽁 꼰 하이 쭉 드어 쎕 항 더이!",
+   "ko": "대문 밖에 스무 명이나 줄 섰어!",
+   "tags": [
+    "expr:xếp hàng"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ngoài",
+     "ngoài",
+     "응오아이"
+    ],
+    [
+     "cổng",
+     "cổng",
+     "꽁"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "chục",
+     "chục",
+     "쭉"
+    ],
+    [
+     "đứa",
+     "đứa",
+     "드어"
+    ],
+    [
+     "xếp hàng",
+     "xếp hàng",
+     "쎕 항"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L4"
+}

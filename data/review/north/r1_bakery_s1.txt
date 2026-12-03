@@ -1,0 +1,19 @@
+twist 4
+[m]
+1 B polite | Dạ anh mua gì ạ? | 뭐 드릴까요?
+2 A cheerful | Cho anh một cái bạn ngọt nhé em. | 단 친구 하나 주세요.
+3 B surprised | Dạ? Một cái bạn à anh? Anh nói lại giùm em nhé. | 네? 친구 하나요? 다시 말씀해 주세요.
+4 A flustered | Bạn ngọt! Anh đói bụng quá, lấy bạn cho anh! | 단 친구요! 배고파요, 친구 주세요!
+5 B surprised | Trời ơi! Anh muốn mua bạn à anh? | 세상에! 친구를 사겠다고요?
+6 A flustered | Ơ, cái này này, bánh… bánh ngọt! | 어, 이거요, 빵… 단 빵이요!
+7 B amused | À, bánh! Hồi nãy cả tiệm hết hồn luôn đấy anh. | 아, 빵! 방금 가게 사람들 다 깜짝 놀랐어요.
+8 A flustered | Anh nói lộn, cho anh hai cái bánh nhé. | 제가 잘못 말했어요, 빵 두 개 주세요.
+[f]
+1 B polite | Dạ chị mua gì ạ? | 뭐 드릴까요?
+2 A cheerful | Cho chị một cái bạn ngọt nhé em. | 단 친구 하나 주세요.
+3 B surprised | Dạ? Một cái bạn à chị? Chị nói lại giùm em nhé. | 네? 친구 하나요? 다시 말씀해 주세요.
+4 A flustered | Bạn ngọt! Chị đói bụng quá, lấy bạn cho chị! | 단 친구요! 배고파요, 친구 주세요!
+5 B surprised | Trời ơi! Chị muốn mua bạn à chị? | 세상에! 친구를 사겠다고요?
+6 A flustered | Ơ, cái này này, bánh… bánh ngọt! | 어, 이거요, 빵… 단 빵이요!
+7 B amused | À, bánh! Hồi nãy cả tiệm hết hồn luôn đấy chị. | 아, 빵! 방금 가게 사람들 다 깜짝 놀랐어요.
+8 A flustered | Chị nói lộn, cho chị hai cái bánh nhé. | 제가 잘못 말했어요, 빵 두 개 주세요.

@@ -1,0 +1,21 @@
+twist 5
+expr chưa|dữ lắm|từ nay
+read biển=비엔 chịu=찌우 giỏi=여이 bôi=보이 chống=쫑 da=야 dày=야이 kem=껨 nắng=낭 rát=랏 đụng=둥 cát=깟 dính=인 dùm=윰 luộc=루옥 rực=륵 tí=띠 tôm=똠 bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 B cheerful | Anh ơi, kem chống nắng bôi chưa thế? | 오빠, 선크림은 발랐어요?
+2 A stiff | Chưa nhé, anh không sợ nắng tí nào đâu. | 아직이요, 나 햇볕 하나도 안 무서워요.
+3 B teasing | Nắng biển gắt lắm đấy. Để em bôi giúp anh đi. | 바다 햇볕 진짜 세요. 제가 발라 줄게요.
+4 A amused | Thôi khỏi đi, da anh dày như da trâu mà. | 됐어요, 내 피부는 소가죽처럼 두꺼워요.
+5 B surprised>flustered | Ơ trời ơi! Lưng anh đỏ như tôm luộc luôn ấy! | 어머 세상에! 등이 삶은 새우처럼 새빨개요!
+6 A shout | Á đau! Đừng đụng em ơi, cát dính rát ghê! | 악, 아파요! 만지지 마요, 모래 붙어서 따가워요!
+7 B gentle>shy | Em nhắc rồi mà… Nằm xuống đi, em bôi nhẹ thôi nhé. | 내가 말했잖아요… 누워요, 살살 발라 줄게요.
+8 A shy | Ừ… từ nay anh nghe lời em hết luôn nhé. | 응… 이제부터 네 말 다 들을게요.
+[f]
+1 B cheerful | Em ơi, bôi kem chống nắng chưa này? | 너, 선크림 발랐어?
+2 A stiff | Dạ chưa, em không sợ nắng tí nào đâu. | 아직이요, 저 햇볕 하나도 안 무서워요.
+3 B teasing | Nắng ngoài này gắt lắm đấy. Để anh bôi cho em đi. | 여기 햇볕 세다니까. 내가 발라 줄게.
+4 A amused | Thôi khỏi anh ơi, da em chịu nắng giỏi lắm. | 됐어요 오빠, 제 피부는 햇볕 엄청 잘 견뎌요.
+5 B surprised>worried | Ơ trời ơi! Lưng em đỏ rực như tôm luộc thế! | 어 세상에! 등이 삶은 새우처럼 새빨개!
+6 A shout | Á! Đừng đụng anh ơi, rát quá cát dính rồi! | 악! 만지지 마요 오빠, 모래 붙어서 너무 따가워요!
+7 B gentle>shy | Anh nói rồi mà… Nằm xuống để anh bôi nhẹ nhé. | 말했잖아… 누워, 살살 발라 줄게.
+8 A shy | Dạ… từ nay em nghe lời anh hết luôn nhé. | 네… 이제부터 오빠 말 다 들을게요.

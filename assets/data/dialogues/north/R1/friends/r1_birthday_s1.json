@@ -1,0 +1,278 @@
+{
+ "id": "r1_birthday_s1",
+ "region": "R1",
+ "variant": "north",
+ "place": "home",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "생일 케이크",
+ "emoji": "🎂",
+ "scene": "생일. 친구들이 깜짝 파티를 해 주는데, 가게에서 이름을 잘못 알아들어 케이크에 '밋(잭프루트)'이라고 적혀 있다",
+ "speakers": {
+  "A": "{name}",
+  "B": "bà(현지 친구)"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Ông ơi, ra đây xem cái này này.",
+   "rd": "옹 어이, 자 더이 쌤 까이 나이 나이.",
+   "ko": "이리 와서 이거 좀 봐.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đây",
+     "đây",
+     "더이"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Bà ơi, ra đây xem cái này này.",
+   "rd_f": "바 어이, 자 더이 쌤 까이 나이 나이.",
+   "ko_f": "여기 와서 이거 좀 봐.",
+   "emoji": "😊"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Ơ sao thế bà? Sao tắt hết đèn thế?",
+   "rd": "어 싸오 테 바? 싸오 딱 헷 댄 테?",
+   "ko": "어? 왜 이래? 왜 불을 다 껐어?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ơ sao",
+     "ơ sao",
+     "어 싸오"
+    ],
+    [
+     "Sao tắt",
+     "sao tắt",
+     "싸오 딱"
+    ],
+    [
+     "đèn",
+     "đèn",
+     "댄"
+    ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😮"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Chúc mừng sinh nhật ông nhé! Bất ngờ chưa?",
+   "rd": "쭉 믕 씬 녓 옹 녜! 벗 응어 쯔어?",
+   "ko": "생일 축하해! 깜짝 놀랐지?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chúc mừng",
+     "chúc mừng",
+     "쭉 믕"
+    ],
+    [
+     "sinh nhật",
+     "sinh nhật",
+     "씬 녓"
+    ],
+    [
+     "Bất ngờ",
+     "bất ngờ",
+     "벗 응어"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ]
+   ],
+   "emotion": "excited",
+   "tl_f": "Chúc mừng sinh nhật nhé! Bất ngờ chưa?",
+   "rd_f": "쭉 믕 씬 녓 녜! 벗 응어 쯔어?"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Ôi giời, mấy bà nhớ thật à? Xúc động thế.",
+   "rd": "오이 저이, 머이 바 녀 텃 아? 쑥 동 테.",
+   "ko": "세상에, 너희 진짜 기억했어? 완전 감동이다.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ôi",
+     "ôi",
+     "오이"
+    ],
+    [
+     "nhớ",
+     "nhớ",
+     "녀"
+    ],
+    [
+     "thật",
+     "thật",
+     "텃"
+    ],
+    [
+     "Xúc động",
+     "xúc động",
+     "쑥 동"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Thổi nến đi ông, bọn tớ đặt bánh đấy.",
+   "rd": "토이 넨 디 옹, 본 떠 닷 반 더이.",
+   "ko": "촛불 불어, 우리가 케이크 주문했어.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thổi",
+     "thổi",
+     "토이"
+    ],
+    [
+     "nến",
+     "nến",
+     "넨"
+    ],
+    [
+     "đặt",
+     "đặt",
+     "닷"
+    ],
+    [
+     "bánh",
+     "bánh",
+     "반"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Thổi nến đi bà, bọn tớ đặt bánh đấy.",
+   "rd_f": "토이 넨 디 바, 본 떠 닷 반 더이.",
+   "emoji": "😄"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Cơ mà trên bánh viết gì thế bà?",
+   "rd": "꺼 마 쩬 반 비엣 지 테 바?",
+   "ko": "근데 케이크에 뭐라고 적힌 거야?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cơ",
+     "cơ",
+     "꺼"
+    ],
+    [
+     "trên",
+     "trên",
+     "쩬"
+    ],
+    [
+     "bánh",
+     "bánh",
+     "반"
+    ],
+    [
+     "viết",
+     "viết",
+     "비엣"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Họ nghe nhầm, viết tên ông thành Mít.",
+   "rd": "호 응에 념, 비엣 뗀 옹 탄 밋.",
+   "ko": "가게에서 잘못 듣고 네 이름을 밋이라고 썼어.",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "nhầm",
+     "nhầm",
+     "념"
+    ],
+    [
+     "viết",
+     "viết",
+     "비엣"
+    ],
+    [
+     "tên",
+     "tên",
+     "뗀"
+    ],
+    [
+     "thành",
+     "thành",
+     "탄"
+    ],
+    [
+     "Mít",
+     "mít",
+     "밋"
+    ]
+   ],
+   "emotion": "amused",
+   "tl_f": "Họ nghe nhầm, viết tên bà thành Mít.",
+   "rd_f": "호 응에 념, 비엣 뗀 바 탄 밋."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Giời ạ, tớ thành quả mít luôn rồi à bà!",
+   "rd": "저이 아, 떠 탄 꾸아 밋 루온 조이 아 바!",
+   "ko": "아이고, 나 잭프루트 돼 버렸네!",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thành quả",
+     "thành quả",
+     "탄 꾸아"
+    ],
+    [
+     "mít",
+     "mít",
+     "밋"
+    ]
+   ],
+   "emotion": "tsukkomi"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3"
+}

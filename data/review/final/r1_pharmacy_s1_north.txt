@@ -1,0 +1,20 @@
+twist 8
+read phình=핑 to=또 trưa=쯔어 căng=깡 món=먼 bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 A worried | Em ơi, có thuốc đau bụng không? Anh đau quá. | 저기요, 배 아픈 약 있어요? 너무 아파요.
+2 B polite | Dạ có anh. Anh đau từ lúc nào thế? | 네, 있어요. 언제부터 아프셨어요?
+3 A worried | Từ trưa này. Bụng anh căng ghê luôn. | 점심부터요. 배가 엄청 빵빵해요.
+4 B polite | Dạ, trưa nay anh ăn món gì thế anh? | 오늘 점심에 뭐 드셨어요?
+5 A cheerful | Anh ăn có ba bát bún thôi. | 국수 세 그릇밖에 안 먹었어요.
+6 B surprised | Dạ, ba bát thật à anh? Rồi còn gì nữa không? | 세 그릇이요, 진짜요? 또 뭐 드셨어요?
+7 A cheerful | Ăn thêm chè với hai cái bánh mì nữa. | 쩨랑 반미 두 개도 더 먹었어요.
+8 B amused | Dạ, cái này không phải bệnh đâu, anh no quá thôi. | 이거 병 아니에요, 그냥 너무 배부른 거예요.
+[f]
+1 A worried | Em ơi, có thuốc đau bụng không? Chị đau lắm. | 저기요, 배 아픈 약 있어요? 너무너무 아파요.
+2 B polite | Dạ có chị. Chị đau từ lúc nào thế? | 네, 있어요. 언제부터 아프셨어요?
+3 A worried | Từ trưa này. Bụng chị căng ghê luôn. | 점심부터요. 배가 엄청 빵빵해요.
+4 B polite | Dạ, trưa nay chị ăn món gì thế chị? | 오늘 점심에 뭐 드셨어요?
+5 A shy | Chị ăn có ba bát bún thôi. | 국수 세 그릇밖에 안 먹었어요.
+6 B surprised | Dạ, ba bát thật à chị? Rồi còn gì nữa không? | 세 그릇이요, 진짜요? 또 뭐 드셨어요?
+7 A excited | Ăn thêm chè với hai cái bánh mì nữa. | 쩨랑 반미 두 개도 더 먹었어요.
+8 B amused | Dạ, cái này không phải bệnh đâu, chị no quá đấy. | 이건 병이 아니에요, 그냥 너무 배부른 거예요.

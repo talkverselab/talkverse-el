@@ -1,0 +1,268 @@
+{
+ "id": "r1_chat_s17",
+ "region": "R1",
+ "variant": "north",
+ "place": "chat",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "같은 달",
+ "emoji": "💬",
+ "scene": "채팅. 귀국한 학습자에게 그녀가 같은 달을 보자고 하는데, 한국은 비가 와서 학습자는 그녀 사진을 보고 있었다",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(여자 주인공)"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "emotion",
+ "flags": [],
+ "expressions": [
+  "trăng tròn",
+  "ban công",
+  "coi chung",
+  "mở hình"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Anh ngủ chưa thế? Nhìn lên trời xem nhé.",
+   "rd": "안 응우 쯔어 테? 년 렌 쩌이 쌤 녜.",
+   "ko": "자요? 하늘 좀 봐요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ngủ",
+     "ngủ",
+     "응우"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "Nhìn",
+     "nhìn",
+     "년"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Em ngủ chưa thế? Nhìn lên trời xem nhé.",
+   "rd_f": "엠 응우 쯔어 테? 년 렌 쩌이 쌤 녜.",
+   "emoji": "🥰"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Ơ trên trời có gì thế em?",
+   "rd": "어 쩬 쩌이 꼬 지 테 엠?",
+   "ko": "어 하늘에 뭐가 있어요?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "trên",
+     "trên",
+     "쩬"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ],
+   "emotion": "surprised",
+   "tl_f": "Ơ trên trời có gì thế anh?",
+   "rd_f": "어 쩬 쩌이 꼬 지 테 안?"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Trăng tròn lắm này. Em ngồi ban công xem.",
+   "rd": "짱 쫀 람 나이. 엠 응오이 반 꽁 쌤.",
+   "ko": "달이 아주 둥글어요. 발코니에서 보고 있어요.",
+   "tags": [
+    "expr:trăng tròn",
+    "expr:ban công"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Trăng",
+     "trăng",
+     "짱"
+    ],
+    [
+     "tròn",
+     "tròn",
+     "쫀"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "công",
+     "công",
+     "꽁"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Trăng tròn lắm này. Anh ngồi ban công xem.",
+   "rd_f": "짱 쫀 람 나이. 안 응오이 반 꽁 쌤."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Anh thấy rồi này. Đẹp ghê luôn.",
+   "rd": "안 터이 조이 나이. 뎁 게 루온.",
+   "ko": "봤어요. 정말 예쁘네요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "Đẹp",
+     "đẹp",
+     "뎁"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Em thấy rồi này. Đẹp ghê luôn.",
+   "rd_f": "엠 터이 조이 나이. 뎁 게 루온."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Thế bọn mình xem chung một vầng trăng.",
+   "rd": "테 본 민 쌤 쭝 못 벙 짱.",
+   "ko": "그럼 우리 같은 달을 보는 거네요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "vầng trăng",
+     "vầng trăng",
+     "벙 짱"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Thật ra bên Hàn Quốc đang mưa em ơi.",
+   "rd": "텃 자 벤 한 꾸옥 당 므어 엠 어이.",
+   "ko": "사실 한국은 지금 비가 와요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thật",
+     "thật",
+     "텃"
+    ],
+    [
+     "bên",
+     "bên",
+     "벤"
+    ],
+    [
+     "Hàn Quốc",
+     "hàn quốc",
+     "한 꾸옥"
+    ],
+    [
+     "mưa",
+     "mưa",
+     "므어"
+    ]
+   ],
+   "emotion": "sad",
+   "tl_f": "Thật ra bên Hàn Quốc đang mưa anh ơi.",
+   "rd_f": "텃 자 벤 한 꾸옥 당 므어 안 어이."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ơ thế lúc nãy anh thấy gì thế?",
+   "rd": "어 테 룩 나이 안 터이 지 테?",
+   "ko": "어 그럼 아까 뭘 봤어요?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "lúc",
+     "lúc",
+     "룩"
+    ],
+    [
+     "nãy",
+     "nãy",
+     "나이"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ],
+   "emotion": "surprised",
+   "tl_f": "Ơ thế lúc nãy em thấy gì thế?",
+   "rd_f": "어 테 룩 나이 엠 터이 지 테?",
+   "emoji": "😲"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Anh mở hình em ra xem thôi.",
+   "rd": "안 머 힌 엠 자 쌤 토이.",
+   "ko": "네 사진 열어 본 거예요.",
+   "tags": [
+    "expr:mở hình"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "mở",
+     "mở",
+     "머"
+    ],
+    [
+     "hình",
+     "hình",
+     "힌"
+    ]
+   ],
+   "emotion": "shy",
+   "tl_f": "Em mở hình anh ra xem thôi.",
+   "rd_f": "엠 머 힌 안 자 쌤 토이.",
+   "ko_f": "오빠 사진을 열어 봤어요."
+  }
+ ],
+ "speakers_f": {
+  "A": "{name}",
+  "B": "anh(남자 주인공)"
+ },
+ "scene_f": "채팅. 귀국한 학습자에게 그가 같은 달을 보자고 하는데, 한국은 비가 와서 학습자는 그 사진을 보고 있었다",
+ "b_gender_f": "male",
+ "f_written": true,
+ "cliff": "L4"
+}

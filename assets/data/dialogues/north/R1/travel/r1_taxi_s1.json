@@ -1,0 +1,274 @@
+{
+ "id": "r1_taxi_s1",
+ "region": "R1",
+ "variant": "north",
+ "place": "taxi",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "길 안내",
+ "emoji": "🚕",
+ "scene": "택시. 길을 모르는 기사를 학습자가 지도로 안내하고, 기사가 고맙다며 요금을 안 받는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "chú(택시 기사)"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "emotion",
+ "flags": [],
+ "expressions": [
+  "rành",
+  "bản đồ",
+  "quẹo",
+  "đi thẳng"
+ ],
+ "b_gender": "male",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Con đi đâu? Chú chở cho nhé.",
+   "rd": "꼰 디 더우? 쭈 쩌 쪼 녜.",
+   "ko": "어디 가? 태워 줄게.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "chở",
+     "chở",
+     "쩌"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Dạ chú cho con đến chợ Bình Tây.",
+   "rd": "자 쭈 쪼 꼰 덴 쩌 빈 떠이.",
+   "ko": "빈떠이 시장으로 가 주세요 아저씨.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chợ",
+     "chợ",
+     "쩌"
+    ],
+    [
+     "Bình Tây",
+     "bình tây",
+     "빈 떠이"
+    ]
+   ],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Rồi. Mà đường này chú không rành lắm.",
+   "rd": "조이. 마 드엉 나이 쭈 콩 잔 람.",
+   "ko": "알았어. 근데 이쪽 길은 잘 몰라.",
+   "tags": [
+    "expr:rành"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "đường",
+     "đường",
+     "드엉"
+    ],
+    [
+     "rành",
+     "rành",
+     "잔"
+    ]
+   ],
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Dạ để con mở bản đồ cho chú xem nhé.",
+   "rd": "자 데 꼰 머 반 도 쪼 쭈 쌤 녜.",
+   "ko": "제가 지도를 열어 드릴게요.",
+   "tags": [
+    "expr:bản đồ"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "mở",
+     "mở",
+     "머"
+    ],
+    [
+     "bản đồ",
+     "bản đồ",
+     "반 도"
+    ]
+   ],
+   "emotion": "neutral",
+   "emoji": "🙂"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Giỏi thật! Rẽ quả hay rẽ phải thế con?",
+   "rd": "조이 텃! 재 꾸아 하이 재 파이 테 꼰?",
+   "ko": "잘한다! 왼쪽이야, 오른쪽이야?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Giỏi",
+     "giỏi",
+     "조이"
+    ],
+    [
+     "thật",
+     "thật",
+     "텃"
+    ],
+    [
+     "Rẽ quả",
+     "rẽ quả",
+     "재 꾸아"
+    ],
+    [
+     "rẽ",
+     "rẽ",
+     "재"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Dạ rẽ phải chú ơi, rồi chú đi thẳng nhé.",
+   "rd": "자 재 파이 쭈 어이, 조이 쭈 디 탕 녜.",
+   "ko": "오른쪽이요, 그다음 직진이요.",
+   "tags": [
+    "expr:đi thẳng"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "rẽ",
+     "rẽ",
+     "재"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "thẳng",
+     "thẳng",
+     "탕"
+    ]
+   ],
+   "emotion": "polite",
+   "emoji": "🙏"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Đến rồi! Con chỉ đường giỏi ghê, khỏi trả tiền.",
+   "rd": "덴 조이! 꼰 찌 드엉 조이 게, 코이 짜 띠엔.",
+   "ko": "도착! 길 잘 알려 줬으니 돈은 됐어.",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "đường",
+     "đường",
+     "드엉"
+    ],
+    [
+     "giỏi",
+     "giỏi",
+     "조이"
+    ],
+    [
+     "khỏi",
+     "khỏi",
+     "코이"
+    ],
+    [
+     "trả",
+     "trả",
+     "짜"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
+    ]
+   ],
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Dạ thật à chú? Chắc mai mốt con chạy taxi luôn quá!",
+   "rd": "자 텃 아 쭈? 짝 마이 못 꼰 짜이 딱시 루온 꽈!",
+   "ko": "진짜요? 이러다 저도 택시 몰아야겠어요!",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thật",
+     "thật",
+     "텃"
+    ],
+    [
+     "Chắc",
+     "chắc",
+     "짝"
+    ],
+    [
+     "mai mốt",
+     "mai mốt",
+     "마이 못"
+    ],
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ]
+   ],
+   "emotion": "excited"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3"
+}

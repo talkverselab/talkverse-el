@@ -1,0 +1,335 @@
+{
+ "id": "r1_chat_s7",
+ "region": "R1",
+ "variant": "north",
+ "place": "chat",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love",
+  "travel"
+ ],
+ "title": "창밖을 봐요",
+ "emoji": "💬",
+ "scene": "채팅. 그녀가 아침 안부를 묻더니 학습자가 묵는 숙소 앞까지 와 있다",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(여자 주인공)"
+ },
+ "register": "polite",
+ "twist": 4,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "dậy",
+  "màn",
+  "rửa mặt",
+  "buồn ngủ"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Anh ơi anh dậy chưa thế? Em chờ này.",
+   "rd": "안 어이 안 저이 쯔어 테? 엠 쩌 나이.",
+   "ko": "일어났어요? 기다리고 있어요.",
+   "tags": [
+    "expr:dậy"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "dậy",
+     "dậy",
+     "저이"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "chờ",
+     "chờ",
+     "쩌"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Em ơi em dậy chưa thế? Anh chờ này.",
+   "rd_f": "엠 어이 엠 저이 쯔어 테? 안 쩌 나이.",
+   "emoji": "😄"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Mới dậy này em. Còn buồn ngủ ghê. Sao thế?",
+   "rd": "머이 저이 나이 엠. 꼰 부온 응우 게. 싸오 테?",
+   "ko": "방금 일어났어요. 아직 졸려요. 왜요?",
+   "tags": [
+    "expr:dậy",
+    "expr:buồn ngủ"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "dậy",
+     "dậy",
+     "저이"
+    ],
+    [
+     "Còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "buồn",
+     "buồn",
+     "부온"
+    ],
+    [
+     "ngủ",
+     "ngủ",
+     "응우"
+    ]
+   ],
+   "emotion": "worried",
+   "tl_f": "Dạ mới dậy này anh. Còn buồn ngủ ghê. Sao thế anh?",
+   "rd_f": "자 머이 저이 나이 안. 꼰 부온 응우 게. 싸오 테 안?",
+   "lemmas_f": [
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "dậy",
+     "dậy",
+     "저이"
+    ],
+    [
+     "Còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "buồn",
+     "buồn",
+     "부온"
+    ],
+    [
+     "ngủ",
+     "ngủ",
+     "응우"
+    ]
+   ],
+   "emoji": "😟",
+   "emoji_f": ""
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Anh kéo màn nhìn xuống đường đi nhé.",
+   "rd": "안 깨오 만 년 쑤옹 드엉 디 녜.",
+   "ko": "커튼 열고 아래 좀 봐요.",
+   "tags": [
+    "expr:màn"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "kéo",
+     "kéo",
+     "깨오"
+    ],
+    [
+     "màn",
+     "màn",
+     "만"
+    ],
+    [
+     "nhìn",
+     "nhìn",
+     "년"
+    ],
+    [
+     "xuống đường",
+     "xuống đường",
+     "쑤옹 드엉"
+    ]
+   ],
+   "emotion": "teasing",
+   "tl_f": "Em kéo màn nhìn xuống đường đi nhé.",
+   "rd_f": "엠 깨오 만 년 쑤옹 드엉 디 녜.",
+   "emoji": "😜"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Ơ em đang đứng trước khách sạn à?",
+   "rd": "어 엠 당 등 쯔억 칵 산 아?",
+   "ko": "어 호텔 앞에 서 있어요?",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "đứng",
+     "đứng",
+     "등"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ],
+    [
+     "khách sạn",
+     "khách sạn",
+     "칵 산"
+    ]
+   ],
+   "emotion": "surprised",
+   "tl_f": "Ơ anh đang đứng trước khách sạn à?",
+   "rd_f": "어 안 당 등 쯔억 칵 산 아?",
+   "emoji": "😮"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Dạ em mua bánh mì cho anh này.",
+   "rd": "자 엠 무어 반 미 쪼 안 나이.",
+   "ko": "네 반미 사 왔어요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bánh mì",
+     "bánh mì",
+     "반 미"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Ừ anh mua bánh mì cho em này.",
+   "rd_f": "으 안 무어 반 미 쪼 엠 나이.",
+   "ko_f": "응, 반미 사 왔어.",
+   "emoji": "🥰"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Trời ơi anh chưa rửa mặt. Tóc rối ghê luôn!",
+   "rd": "쩌이 어이 안 쯔어 즈어 맛. 똑 조이 게 루온!",
+   "ko": "세상에 세수도 안 했고 머리도 산발인데!",
+   "tags": [
+    "expr:rửa mặt"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "rửa",
+     "rửa",
+     "즈어"
+    ],
+    [
+     "mặt",
+     "mặt",
+     "맛"
+    ],
+    [
+     "Tóc rối",
+     "tóc rối",
+     "똑 조이"
+    ]
+   ],
+   "emotion": "flustered",
+   "tl_f": "Trời ơi em chưa rửa mặt. Tóc rối ghê luôn!",
+   "rd_f": "쩌이 어이 엠 쯔어 즈어 맛. 똑 조이 게 루온!"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Em thấy rồi này. Anh kéo màn ra rồi mà.",
+   "rd": "엠 터이 조이 나이. 안 깨오 만 자 조이 마.",
+   "ko": "봤어요. 커튼 열었잖아요.",
+   "tags": [
+    "expr:màn"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "kéo",
+     "kéo",
+     "깨오"
+    ],
+    [
+     "màn",
+     "màn",
+     "만"
+    ]
+   ],
+   "emotion": "amused",
+   "tl_f": "Anh thấy rồi này. Em kéo màn ra rồi mà.",
+   "rd_f": "안 터이 조이 나이. 엠 깨오 만 자 조이 마.",
+   "emoji": "😆"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Thôi anh xuống liền. Đừng chụp ảnh anh nhé!",
+   "rd": "토이 안 쑤옹 리엔. 등 쭙 안 안 녜!",
+   "ko": "알았어요 바로 내려갈게요. 사진 찍지 마요!",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "liền",
+     "liền",
+     "리엔"
+    ],
+    [
+     "Đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "chụp",
+     "chụp",
+     "쭙"
+    ],
+    [
+     "ảnh",
+     "ảnh",
+     "안"
+    ]
+   ],
+   "emotion": "flustered",
+   "tl_f": "Thôi em xuống liền. Đừng chụp ảnh em nhé!",
+   "rd_f": "토이 엠 쑤옹 리엔. 등 쭙 안 엠 녜!",
+   "emoji": "😳"
+  }
+ ],
+ "speakers_f": {
+  "A": "{name}",
+  "B": "anh(남자 주인공)"
+ },
+ "scene_f": "채팅. 그가 아침 안부를 묻더니 학습자가 묵는 숙소 앞까지 와 있다",
+ "b_gender_f": "male",
+ "f_written": true,
+ "cliff": "L4"
+}

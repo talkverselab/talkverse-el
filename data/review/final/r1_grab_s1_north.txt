@@ -1,0 +1,21 @@
+twist 7
+expr gặp lại|viết
+read chấm=쩜 giúp=윱 êm=엠 bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 A cheerful | Em ơi, đến rồi à? Cảm ơn em nhiều nhé. | 도착했어요? 정말 고마워요.
+2 B polite | Dạ anh chấm năm sao giúp em nhé. | 네, 별 다섯 개 눌러 주세요.
+3 A amused | Được chứ, em chạy êm ghê luôn ấy. | 그럼요, 진짜 부드럽게 잘 달리던데요.
+4 B teasing | Thế anh viết khen em tí đi nhé. | 그럼 칭찬도 한 줄 써 주세요.
+5 A amused | Viết gì giờ em? “Chạy tốt” à? | 뭐라고 쓸까요? “잘 달려요”?
+6 B shy | Không, viết “tài xế đẹp” đi anh, em thích lắm. | 아니요, “기사님 예뻐요”라고 써 주세요. 그게 좋아요.
+7 A surprised | Rồi này. Ơ, app hỏi có muốn gặp lại không á? | 썼어요. 어, 앱이 다시 만나고 싶냐고 묻는데요?
+8 B flustered>shy | Dạ bấm có đi anh… em cũng muốn gặp lại. | 그럼 ‘예’ 눌러 주세요… 저도 다시 만나고 싶어요.
+[f]
+1 A cheerful | Dạ đến rồi à anh? Cảm ơn anh nhiều nhé. | 도착했어요? 정말 고마워요.
+2 B polite | Em nhớ chấm năm sao cho anh nhé. | 별 다섯 개 꼭 눌러 주세요.
+3 A amused | Dạ, anh chạy êm ghê luôn ấy. | 네, 진짜 부드럽게 잘 달리시더라고요.
+4 B teasing | Thế em viết khen anh một câu đi nhé. | 그럼 칭찬도 한 줄 써 주세요.
+5 A amused | Dạ viết gì bây giờ anh? “Chạy giỏi” à? | 뭐라고 쓸까요? “운전 잘해요”?
+6 B teasing | Viết “tài xế đẹp trai” đi em, anh thích thế. | “기사님 잘생겼어요”라고 써 주세요. 그게 좋아요.
+7 A surprised | Rồi này. Ơ, app hỏi có muốn gặp lại không á? | 썼어요. 어, 앱이 다시 만나고 싶냐고 묻는데요?
+8 B flustered>shy | Bấm có đi em… anh cũng muốn gặp lại. | ‘예’ 눌러요… 나도 다시 만나고 싶어요.

@@ -1,0 +1,21 @@
+twist 8
+expr duyên|ở gần
+read cổng=꽁 duyên=유이엔 nghĩa=응이아 quẻ=꿰 đậu=더우 bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 A polite | Dạ bà ơi, quẻ này nghĩa là sao thế bà? | 할머니, 이 점괘 무슨 뜻이에요?
+2 B cheerful | Để bà xem nào. Năm nay cháu có duyên đấy. | 어디 보자. 올해 인연이 있네.
+3 A polite | Dạ, duyên là gì thế bà? | 인연이 뭐예요, 할머니?
+4 B teasing | Là sắp gặp người thương đấy cháu. | 곧 좋아하는 사람 만난다는 거야.
+5 A excited | Dạ người ấy ở đâu thế bà? | 그 사람 어디 있어요?
+6 B gentle | Quẻ bảo người ấy ở gần lắm nhé. | 점괘에 아주 가까이 있대.
+7 A surprised | Ơ gần? Ở đây có mỗi bà với cháu thôi mà. | 가깝다고요? 여기 할머니랑 저 둘뿐인데요.
+8 B amused | Cháu gái bà đang đỗ xe ngoài cổng kìa. | 내 손녀가 문밖에 차 세우고 있거든.
+[f]
+1 A polite | Dạ bà ơi, quẻ này nghĩa là sao thế bà? | 할머니, 이 점괘 무슨 뜻이에요?
+2 B gentle | Để bà xem nào. Năm nay cháu có duyên đấy. | 어디 보자. 올해 인연이 있네.
+3 A surprised | Dạ, duyên là gì thế bà? | 인연이 뭐예요, 할머니?
+4 B amused | Là sắp gặp người thương đấy cháu. | 곧 좋아하는 사람 만난다는 거야.
+5 A excited | Dạ người ấy ở đâu thế bà? | 그 사람 어디 있어요?
+6 B teasing | Quẻ bảo người ấy ở gần lắm nhé. | 점괘에 아주 가까이 있대.
+7 A surprised | Ơ gần? Ở đây có mỗi bà với cháu thôi mà. | 가깝다고요? 여기 할머니랑 저 둘뿐인데요.
+8 B cheerful | Cháu trai bà đang đỗ xe ngoài cổng kìa. | 내 손자가 문밖에 차 세우고 있거든.

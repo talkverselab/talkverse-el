@@ -1,0 +1,20 @@
+twist 5
+read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 B cheerful | Ông hát đi! Tới lượt ông rồi cơ mà! | 노래해! 네 차례잖아!
+2 A shy | Mình hát dở òm, ông trước đi. | 나 노래 완전 못해, 네가 먼저 해.
+3 B amused | Sao được! Mọi người đợi ông nãy giờ kìa! | 어딜! 다들 아까부터 네 기다리잖아!
+4 A cheerful | Ừ thì, mình hát nhạc Việt cho. | 알았어, 그럼 베트남 노래 해줄게.
+5 B surprised | Úi! Ông hát kiểu gì mà bảo vệ lao vào thế? | 헐! 뭘 어쨌길래 경비 아저씨가 돌진해?
+6 A surprised | Ơ, mình hát to quá à ông? | 어, 나 너무 크게 불렀어?
+7 B teasing | Đâu, khen hay quá, lôi thêm hai chú vào hát cùng! | 아니, 잘한다고 아저씨 둘 더 끌고 와서 같이 부르재!
+8 A excited | Vậy mai mình đi thi luôn cho máu! | 그럼 내일 대회 바로 나간다!
+[f]
+1 B cheerful | Bà hát đi! Tới lượt bà rồi cơ mà! | 노래해! 네 차례잖아!
+2 A shy | Mình hát dở òm, bà trước đi. | 나 노래 완전 못해, 네가 먼저 해.
+3 B amused | Sao được! Mọi người đợi bà nãy giờ kìa! | 어딜! 다들 아까부터 네 기다리잖아!
+4 A cheerful | Ừ thì, mình hát nhạc Việt cho. | 알았어, 그럼 베트남 노래 해줄게.
+5 B surprised | Úi! Bà hát kiểu gì mà bảo vệ lao vào thế? | 헐! 뭘 어쨌길래 경비 아저씨가 돌진해?
+6 A surprised | Ơ, mình hát to quá à bà? | 어, 나 너무 크게 불렀어?
+7 B teasing | Đâu, khen hay quá, lôi thêm hai chú vào hát cùng! | 아니, 잘한다고 아저씨 둘 더 끌고 와서 같이 부르재!
+8 A excited | Vậy mai mình đi thi luôn cho máu! | 그럼 내일 대회 바로 나간다!

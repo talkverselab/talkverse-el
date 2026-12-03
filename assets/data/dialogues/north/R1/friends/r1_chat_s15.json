@@ -1,0 +1,308 @@
+{
+ "id": "r1_chat_s15",
+ "region": "R1",
+ "variant": "north",
+ "place": "chat",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "0 하나 더",
+ "emoji": "💬",
+ "scene": "채팅. 학습자가 10만 동을 100만 동으로 잘못 보내고, 친구는 벌써 반 전체 전골을 시켰다",
+ "speakers": {
+  "A": "{name}",
+  "B": "ông(베트남 친구)"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [
+  "chuyển tiền",
+  "bấm lộn",
+  "đặt lẩu",
+  "cả lớp"
+ ],
+ "b_gender": "male",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Ông ơi, tớ vừa chuyển tiền ăn cho ông rồi đấy.",
+   "rd": "옹 어이, 떠 브어 쭈옌 띠엔 안 쪼 옹 조이 더이.",
+   "ko": "밥값 방금 보냈어.",
+   "tags": [
+    "expr:chuyển tiền"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "vừa",
+     "vừa",
+     "브어"
+    ],
+    [
+     "chuyển",
+     "chuyển",
+     "쭈옌"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Bà ơi, tớ vừa chuyển tiền ăn cho bà rồi đấy.",
+   "rd_f": "바 어이, 떠 브어 쭈옌 띠엔 안 쪼 바 조이 더이.",
+   "emoji": "😊"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Ơ, sao ông chuyển một triệu thế?",
+   "rd": "어, 싸오 옹 쭈옌 못 찌에우 테?",
+   "ko": "어, 왜 백만 동이나 보냈어?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chuyển",
+     "chuyển",
+     "쭈옌"
+    ],
+    [
+     "triệu",
+     "triệu",
+     "찌에우"
+    ]
+   ],
+   "emotion": "surprised",
+   "tl_f": "Ơ, sao bà chuyển một triệu thế?",
+   "rd_f": "어, 싸오 바 쭈옌 못 찌에우 테?",
+   "emoji": "😮"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Hả? Tớ chuyển có một trăm nghìn thôi mà.",
+   "rd": "하? 떠 쭈옌 꼬 못 짬 응인 토이 마.",
+   "ko": "뭐? 십만 동만 보냈는데.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chuyển",
+     "chuyển",
+     "쭈옌"
+    ],
+    [
+     "trăm nghìn",
+     "trăm nghìn",
+     "짬 응인"
+    ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😮"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Một triệu cơ mà, thừa một số không kìa.",
+   "rd": "못 찌에우 꺼 마, 트어 못 쏘 콩 끼어.",
+   "ko": "백만이야, 0이 하나 더 있어.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "triệu",
+     "triệu",
+     "찌에우"
+    ],
+    [
+     "cơ",
+     "cơ",
+     "꺼"
+    ],
+    [
+     "thừa",
+     "thừa",
+     "트어"
+    ],
+    [
+     "một số",
+     "một số",
+     "못 쏘"
+    ]
+   ],
+   "emotion": "teasing"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Chết thật! Tớ bấm nhầm rồi! Chuyển lại cho tớ đi!",
+   "rd": "쩻 텃! 떠 밤 념 조이! 쭈옌 라이 쪼 떠 디!",
+   "ko": "큰일이네! 잘못 눌렀어! 다시 보내 줘!",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chết",
+     "chết",
+     "쩻"
+    ],
+    [
+     "thật",
+     "thật",
+     "텃"
+    ],
+    [
+     "bấm",
+     "bấm",
+     "밤"
+    ],
+    [
+     "nhầm",
+     "nhầm",
+     "념"
+    ],
+    [
+     "Chuyển",
+     "chuyển",
+     "쭈옌"
+    ]
+   ],
+   "emotion": "flustered"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Muộn rồi ông ơi. Tớ đặt lẩu cho cả lớp rồi.",
+   "rd": "무온 조이 옹 어이. 떠 닷 러우 쪼 까 럽 조이.",
+   "ko": "늦었어. 반 전체 전골 시켰어.",
+   "tags": [
+    "expr:đặt lẩu",
+    "expr:cả lớp"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "Muộn",
+     "muộn",
+     "무온"
+    ],
+    [
+     "đặt",
+     "đặt",
+     "닷"
+    ],
+    [
+     "lẩu",
+     "lẩu",
+     "러우"
+    ],
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "lớp",
+     "lớp",
+     "럽"
+    ]
+   ],
+   "emotion": "amused",
+   "tl_f": "Muộn rồi bà ơi. Tớ đặt lẩu cho cả lớp rồi.",
+   "rd_f": "무온 조이 바 어이. 떠 닷 러우 쪼 까 럽 조이."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Sao thế? Lớp mình bao nhiêu người cơ?",
+   "rd": "싸오 테? 럽 민 바오 니에우 응어이 꺼?",
+   "ko": "뭐야? 우리 반 몇 명인데?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Lớp",
+     "lớp",
+     "럽"
+    ],
+    [
+     "bao nhiêu",
+     "bao nhiêu",
+     "바오 니에우"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "cơ",
+     "cơ",
+     "꺼"
+    ]
+   ],
+   "emotion": "worried",
+   "emoji": "😟"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ba chục người. Tối nay ông qua ăn cùng nhé!",
+   "rd": "바 쭉 응어이. 또이 나이 옹 꽈 안 꿍 녜!",
+   "ko": "서른 명. 오늘 밤 와서 같이 먹어!",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chục",
+     "chục",
+     "쭉"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "Tối",
+     "tối",
+     "또이"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "cùng",
+     "cùng",
+     "꿍"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Ba chục người. Tối nay bà qua ăn cùng nhé!",
+   "rd_f": "바 쭉 응어이. 또이 나이 바 꽈 안 꿍 녜!",
+   "emoji": "😊"
+  }
+ ],
+ "speakers_f": {
+  "A": "{name}",
+  "B": "bà(베트남 친구)"
+ },
+ "b_gender_f": "female",
+ "f_written": true,
+ "cliff": "L4"
+}

@@ -1,0 +1,20 @@
+twist 5
+read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 B cheerful | Dạ anh thử nâng cái này xem. | 이거 한 번 들어 보세요.
+2 A excited | Dễ ợt em ơi. Hồi ấy anh tập lắm. | 식은 죽 먹기죠. 예전에 엄청 빡세게 했어요.
+3 B polite | Dạ anh nâng lên đi một hai ba. | 들어 보세요 하나 둘 셋.
+4 A surprised | Ơ sao nó không nhúc nhích gì hết thế? | 어, 왜 꿈쩍도 안 하죠?
+5 B amused | Anh ơi, tạ đấy gắn chặt dưới sàn mà. | 그거 바닥에 고정된 거예요.
+6 A flustered | Hèn chi! Anh tưởng anh yếu thật. | 어쩐지! 내가 진짜 약한 줄 알았어요.
+7 B teasing | Dạ anh yếu thật. Cái bên cạnh là của bé năm tuổi. | 약하신 거 맞아요. 옆에 건 다섯 살 아이 거예요.
+8 A sad | Thôi anh về mai anh tập lại nhé. | 집에 갈게요 내일 다시 할게요.
+[f]
+1 B cheerful | Dạ chị thử nâng cái này xem. | 이거 한 번 들어 보세요.
+2 A excited | Dễ ợt em ơi. Hồi ấy chị tập lắm. | 식은 죽 먹기죠. 예전에 엄청 빡세게 했어요.
+3 B polite | Dạ chị nâng lên đi một hai ba. | 들어 보세요 하나 둘 셋.
+4 A surprised | Ơ sao nó không nhúc nhích gì hết thế? | 어, 왜 꿈쩍도 안 하죠?
+5 B amused | Chị ơi, tạ đấy gắn chặt dưới sàn mà. | 그거 바닥에 고정된 거예요.
+6 A flustered | Hèn chi! Chị tưởng chị yếu thật. | 어쩐지! 내가 진짜 약한 줄 알았어요.
+7 B teasing | Dạ chị yếu thật. Cái bên cạnh là của bé năm tuổi. | 약하신 거 맞아요. 옆에 건 다섯 살 아이 거예요.
+8 A sad | Thôi chị về mai chị tập lại nhé. | 집에 갈게요 내일 다시 할게요.

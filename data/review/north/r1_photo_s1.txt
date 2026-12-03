@@ -1,0 +1,20 @@
+twist 7
+read biến=비엔 cam=깜 góc=곱 ló=러 tai=따이 ê=에
+[m]
+1 B excited | Ê ông, đứng yên cái này, tôi chụp cho! | 야, 가만히 있어, 찍어 줄게!
+2 A cheerful | Chụp đẹp nhé bà. Tôi gửi về cho nhà xem. | 잘 찍어 줘. 집에 보내서 보여 줄 거야.
+3 B cheerful | Một hai ba! Xong rồi này, xem đi. | 하나 둘 셋! 다 됐어, 봐.
+4 A surprised | Ơ, sao toàn mặt bà không thế? | 어, 왜 전부 네 얼굴뿐이야?
+5 B flustered | Trời, tôi lỡ bật cam trước rồi. | 어머, 실수로 전면 카메라 눌렀어.
+6 A tsukkomi | Ba mươi tấm mà tôi biến đâu hết thế bà? | 서른 장인데 나는 어디로 사라졌어?
+7 B amused | Đây này, chỉ có tai ông ló ra góc thôi. | 여기, 네 귀만 구석에 나와 있어.
+8 A amused | Cảm ơn bà nhé. Tôi gửi tai về cho mẹ cười. | 고마워. 귀를 집에 보내서 엄마 웃겨 줄게.
+[f]
+1 B cheerful | Đứng yên bà ơi, tôi chụp cho này! | 가만히 있어 봐, 내가 찍어 줄게!
+2 A cheerful | Chụp đẹp nhé bà. Tôi gửi về nhà đấy. | 예쁘게 찍어 줘. 집에 보낼 거야.
+3 B excited | Một hai ba này! Xong rồi, xem đi. | 하나 둘 셋! 다 됐어, 봐 봐.
+4 A surprised | Ơ, sao toàn mặt bà không thế? | 어, 왜 전부 네 얼굴이야?
+5 B flustered | Chết rồi, tôi bật lộn cam trước. | 아 망했다, 전면 카메라 잘못 눌렀어.
+6 A tsukkomi | Ba mươi tấm mà tôi ở đâu thế? | 서른 장인데 나는 어디 있어?
+7 B amused | Đây này, tai bà ở góc hình thôi. | 여기 봐, 구석에 네 귀가 있네.
+8 A amused | Cảm ơn bà nhé. Tôi gửi cái tai về nhà. | 고마워. 귀를 집에 보낼게.

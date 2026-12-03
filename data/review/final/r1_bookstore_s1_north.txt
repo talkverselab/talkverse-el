@@ -1,0 +1,20 @@
+twist 6
+read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 A polite | Dạ cho hỏi, ở đây có sách học tiếng Việt không? | 베트남어 공부 책 있어요?
+2 B cheerful | Dạ có. Anh học được bao lâu rồi anh? | 네. 얼마나 배웠어요?
+3 A neutral | Dạ ba tháng thôi. Anh đọc được sách rồi đấy. | 석 달요. 이제 책도 읽을 줄 안다니까요.
+4 B teasing | Dạ thế anh đọc thử cuốn này nhé. | 그럼 이 책 읽어 보세요.
+5 A flustered | "Con mèo… đi… ăn"… Ơ, sách gì thế em? | '고양이가… 먹으러… 가요'… 어, 무슨 책이에요?
+6 B amused | Dạ sách cho bé ba tuổi đấy anh. | 세 살 아이 책이에요.
+7 A surprised | Trời ơi! Anh đọc còn chậm hơn mấy bé nữa! | 세상에! 아이보다 더 느려요!
+8 B gentle | Dạ mua đi anh, em dạy anh đọc cho nhé. | 사세요, 제가 읽는 법 가르쳐 드릴게요.
+[f]
+1 A polite | Anh ơi, có sách học tiếng Việt không anh? | 베트남어 공부 책 있어요?
+2 B cheerful | Dạ có em. Em học được bao lâu rồi? | 있어요. 얼마나 배웠어요?
+3 A neutral | Dạ ba tháng thôi. Em đọc được sách rồi đấy. | 석 달요. 이제 책도 읽을 줄 안다니까요.
+4 B teasing | Thế em đọc thử cuốn này nhé. | 그럼 이 책 읽어 보세요.
+5 A flustered | "Con mèo… đi… ăn"… Ơ, sách gì thế anh? | '고양이가… 먹으러… 가요'… 어, 무슨 책이에요?
+6 B amused | Sách cho bé ba tuổi đấy em. | 세 살 아이 책이에요.
+7 A surprised | Trời ơi! Em đọc còn chậm hơn mấy bé nữa! | 세상에! 아이보다 더 느려요!
+8 B gentle | Mua đi em, anh dạy em đọc cho nhé. | 사세요, 제가 읽는 법 가르쳐 드릴게요.

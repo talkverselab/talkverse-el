@@ -1,0 +1,276 @@
+{
+ "id": "r1_sim_s1",
+ "region": "R1",
+ "variant": "north",
+ "place": "store",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "life",
+  "travel"
+ ],
+ "title": "좋은 번호",
+ "emoji": "📱",
+ "scene": "폰 가게. 유심을 사려는데 좋은 번호는 500만 동이고, 가장 싼 번호는 빚쟁이 전화가 온다",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(폰 가게 직원)"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "chọn số",
+  "mắc",
+  "hên",
+  "chủ nợ"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Em ơi bán cho anh một cái sim nhé.",
+   "rd": "엠 어이 반 쪼 안 못 까이 씸 녜.",
+   "ko": "유심 하나 주세요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bán",
+     "bán",
+     "반"
+    ]
+   ],
+   "emotion": "polite",
+   "tl_f": "Em ơi bán cho chị một cái sim nhé.",
+   "rd_f": "엠 어이 반 쪼 찌 못 까이 씸 녜.",
+   "emoji": "🙏"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Dạ anh chọn số đi anh. Số này đẹp này.",
+   "rd": "자 안 쫀 쏘 디 안. 쏘 나이 뎁 나이.",
+   "ko": "번호 고르세요. 이거 좋은 번호예요.",
+   "tags": [
+    "expr:chọn số"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "chọn",
+     "chọn",
+     "쫀"
+    ],
+    [
+     "số",
+     "số",
+     "쏘"
+    ],
+    [
+     "Số",
+     "số",
+     "쏘"
+    ],
+    [
+     "đẹp",
+     "đẹp",
+     "뎁"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Dạ chị chọn số đi chị. Số này đẹp này.",
+   "rd_f": "자 찌 쫀 쏘 디 찌. 쏘 나이 뎁 나이.",
+   "emoji": "😊"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Đẹp là sao em? Bao nhiêu thế?",
+   "rd": "뎁 라 싸오 엠? 바오 니에우 테?",
+   "ko": "좋은 번호가 뭐예요? 얼마예요?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đẹp",
+     "đẹp",
+     "뎁"
+    ],
+    [
+     "Bao nhiêu",
+     "bao nhiêu",
+     "바오 니에우"
+    ]
+   ],
+   "emotion": "polite",
+   "emoji": "🙏"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Dạ năm triệu thôi anh. Toàn số tám.",
+   "rd": "자 남 찌에우 토이 안. 또안 쏘 땀.",
+   "ko": "단돈 500만 동이에요. 전부 8이에요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "triệu",
+     "triệu",
+     "찌에우"
+    ],
+    [
+     "Toàn",
+     "toàn",
+     "또안"
+    ],
+    [
+     "số",
+     "số",
+     "쏘"
+    ]
+   ],
+   "emotion": "amused",
+   "tl_f": "Dạ năm triệu thôi chị. Toàn số tám.",
+   "rd_f": "자 남 찌에우 토이 찌. 또안 쏘 땀."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Trời ơi đắt ghê! Anh chỉ cần gọi được thôi mà.",
+   "rd": "쩌이 어이 닷 게! 안 찌 껀 고이 득 토이 마.",
+   "ko": "세상에, 비싸네요! 전화만 되면 되는데요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đắt",
+     "đắt",
+     "닷"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "cần",
+     "cần",
+     "껀"
+    ],
+    [
+     "gọi",
+     "gọi",
+     "고이"
+    ]
+   ],
+   "emotion": "surprised",
+   "tl_f": "Trời ơi đắt ghê! Chị chỉ cần gọi được thôi mà.",
+   "rd_f": "쩌이 어이 닷 게! 찌 찌 껀 고이 득 토이 마.",
+   "emoji": "😲"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Dạ số này may lắm đấy anh.",
+   "rd": "자 쏘 나이 마이 람 더이 안.",
+   "ko": "이 번호 운이 정말 좋아요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Dạ số",
+     "dạ số",
+     "자 쏘"
+    ]
+   ],
+   "emotion": "teasing",
+   "tl_f": "Dạ số này may lắm đấy chị.",
+   "rd_f": "자 쏘 나이 마이 람 더이 찌."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Thế số rẻ nhất là số nào em?",
+   "rd": "테 쏘 재 녓 라 쏘 나오 엠?",
+   "ko": "그럼 제일 싼 번호는 뭐예요?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thế số",
+     "thế số",
+     "테 쏘"
+    ],
+    [
+     "rẻ",
+     "rẻ",
+     "재"
+    ],
+    [
+     "nhất",
+     "nhất",
+     "녓"
+    ],
+    [
+     "số",
+     "số",
+     "쏘"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ]
+   ],
+   "emotion": "polite"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Dạ số này này anh, mà chủ nợ gọi tìm mãi.",
+   "rd": "자 쏘 나이 나이 안, 마 쭈 너 고이 띰 마이.",
+   "ko": "이거요, 근데 빚쟁이가 찾는 전화가 계속 와요.",
+   "tags": [
+    "expr:chủ nợ"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "số",
+     "số",
+     "쏘"
+    ],
+    [
+     "chủ nợ",
+     "chủ nợ",
+     "쭈 너"
+    ],
+    [
+     "gọi",
+     "gọi",
+     "고이"
+    ],
+    [
+     "tìm",
+     "tìm",
+     "띰"
+    ],
+    [
+     "mãi",
+     "mãi",
+     "마이"
+    ]
+   ],
+   "emotion": "amused",
+   "tl_f": "Dạ số này này chị, mà chủ nợ gọi tìm mãi.",
+   "rd_f": "자 쏘 나이 나이 찌, 마 쭈 너 고이 띰 마이."
+  }
+ ],
+ "f_written": true,
+ "cliff": "L4"
+}

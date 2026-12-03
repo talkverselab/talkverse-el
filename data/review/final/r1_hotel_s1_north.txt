@@ -1,0 +1,20 @@
+twist 6
+read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 A flustered | Xin lỗi em, em gọi lễ tân giúp anh được không? | 실례지만, 프런트 좀 불러 주실 수 있어요?
+2 B surprised | Ơ sao anh đứng ngoài này thế? | 어? 왜 밖에 서 있어요?
+3 A flustered | Anh quên thẻ phòng trong đấy, cửa khóa rồi. | 카드를 안에 두고 나왔는데 문이 잠겼어요.
+4 B gentle | Dạ anh đợi chút. Em cho mượn áo khoác nhé. | 잠깐만요. 겉옷 빌려줄게요.
+5 A shy | Cảm ơn em. Anh xấu hổ lắm. | 고마워요. 너무 창피해요.
+6 B gentle | Dạ không sao. Anh mặc áo này cũng đẹp ghê. | 괜찮아요. 이 옷 입으니까 잘 어울리네요.
+7 A surprised | Ơ em nói thật không? | 어, 진심이에요?
+8 B shy | Dạ mai trả áo nhé. Phòng em ở tầng năm. | 내일 옷 돌려줘요. 저 5층이에요.
+[f]
+1 A flustered | Dạ xin lỗi anh, anh gọi lễ tân giúp em được không? | 실례지만, 프런트 좀 불러 주실 수 있어요?
+2 B surprised | Ơ sao em đứng ngoài này thế? | 어? 왜 밖에 서 있어요?
+3 A flustered | Dạ em quên thẻ phòng trong đấy, cửa khóa rồi. | 카드를 안에 두고 나왔는데 문이 잠겼어요.
+4 B gentle | Em đợi chút. Anh cho mượn áo khoác nhé. | 잠깐만요. 겉옷 빌려줄게요.
+5 A shy | Dạ cảm ơn anh. Em xấu hổ lắm. | 고마워요. 너무 창피해요.
+6 B gentle | Không sao. Em mặc áo này cũng đẹp ghê. | 괜찮아요. 이 옷 입으니까 잘 어울리네요.
+7 A surprised | Ơ anh nói thật không? | 어, 진심이에요?
+8 B shy | Mai trả áo nhé. Phòng anh ở tầng năm. | 옷은 내일 돌려줘요. 내 방은 5층이에요.

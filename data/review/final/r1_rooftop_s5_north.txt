@@ -1,0 +1,20 @@
+twist 6
+read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 B cheerful | Anh ơi nhìn kìa, pháo hoa sắp bắn rồi đấy! | 저기 봐요, 불꽃놀이 곧 터져요!
+2 A excited | Đẹp ghê! Em ước nhanh đi nhé. | 진짜 예쁘네요! 얼른 소원 빌어요.
+3 B teasing | Em ước xong rồi. Anh đoán thử xem. | 다 빌었어요. 맞춰 봐요.
+4 A amused | Chắc em ước trúng số à? | 복권 당첨 빌었나 봐요?
+5 B shy | Dạ không đâu. Em ước người bên cạnh em thương em. | 아니요. 제 옆에 있는 사람이 저를 좋아하게 해 달라고요.
+6 A surprised | Ơ, thế chú kia à? Để anh chào chú nhé! | 어, 그럼 저 아저씨요? 인사할게요!
+7 B flustered | Trời ơi! Bên này này, là anh đấy! | 아유 정말! 이쪽이요, 그쪽이라고요!
+8 A shy | À… thế anh đứng sát em hơn nhé. | 아… 그럼 더 바짝 설게요.
+[f]
+1 B cheerful | Em ơi nhìn kìa, pháo hoa sắp bắn rồi đấy! | 저기 봐요, 불꽃놀이 곧 터져요!
+2 A excited | Đẹp ghê! Anh ước nhanh đi nhé. | 진짜 예쁘네요! 얼른 소원 빌어요.
+3 B teasing | Anh ước xong rồi. Em đoán thử xem. | 다 빌었어요. 맞춰 봐요.
+4 A amused | Dạ chắc anh ước trúng số à? | 복권 당첨 빌었나 봐요?
+5 B shy | Không đâu. Anh ước người bên cạnh anh thương anh. | 아니에요. 제 옆에 있는 사람이 저를 좋아하게 해 달라고요.
+6 A surprised | Ơ, thế chú kia à? Để em chào chú nhé! | 어, 그럼 저 아저씨요? 인사할게요!
+7 B flustered | Trời ơi! Bên này này, là em đấy! | 아유 정말! 이쪽이에요, 그쪽이라고요!
+8 A shy | À… thế em đứng sát anh hơn nhé. | 아… 그럼 더 바짝 설게요.

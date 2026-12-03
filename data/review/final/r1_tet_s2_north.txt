@@ -1,0 +1,21 @@
+twist 6
+read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+expr xông đất | hên xui | bể | lỡ tay
+[m]
+1 B cheerful | Năm nay con xông đất nhà chú đấy! | 올해 첫 손님은 너야!
+2 A polite | Dạ, con đến sớm quá à chú? | 제가 너무 일찍 왔나요?
+3 B gentle | Đâu có! Xông đất quan trọng lắm đấy nhé. | 아니야! 첫 손님이 엄청 중요하거든.
+4 A surprised | Dạ sao lại quan trọng thế chú? | 왜 그렇게 중요한데요?
+5 B stiff | Cả năm nhà chú ra sao là do con đấy. | 우리 집 한 해 운이 너한테 달렸어.
+6 A flustered | Ối chú ơi, con lỡ làm vỡ cốc rồi! | 아이고 아저씨, 제가 컵을 깨버렸어요!
+7 B surprised | Trời ơi! Mùng một mà vỡ cốc! | 세상에! 새해 첫날부터 컵이 깨지다니!
+8 A flustered | Dạ con xin lỗi chú, con trượt tay thật. | 정말 죄송해요, 손이 미끄러졌어요.
+[f]
+1 B cheerful | Năm nay con xông đất nhà chú đấy! | 올해 첫 손님은 너야!
+2 A polite | Dạ, con đến sớm quá à chú? | 제가 너무 일찍 왔나요?
+3 B gentle | Đâu có! Xông đất quan trọng lắm đấy nhé. | 아니야! 첫 손님이 엄청 중요하거든.
+4 A surprised | Dạ sao lại quan trọng thế chú? | 왜 그렇게 중요한데요?
+5 B stiff | Cả năm nhà chú ra sao là do con đấy. | 우리 집 한 해 운이 너한테 달렸어.
+6 A flustered | Ối chú ơi, con lỡ làm vỡ cốc rồi! | 아이고 아저씨, 제가 컵을 깨버렸어요!
+7 B surprised | Trời ơi! Mùng một mà vỡ cốc! | 세상에! 새해 첫날부터 컵이 깨지다니!
+8 A flustered | Dạ con xin lỗi chú, con trượt tay thật. | 정말 죄송해요, 손이 미끄러졌어요.

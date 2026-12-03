@@ -1,0 +1,272 @@
+{
+ "id": "r1_visa_s1",
+ "region": "R1",
+ "variant": "north",
+ "place": "office",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "여권 사진",
+ "emoji": "🛂",
+ "scene": "출입국 사무소. 여권 사진과 지금 얼굴이 너무 달라 직원이 사진처럼 웃어 보라고 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "chị(출입국 사무소 직원)"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "gia hạn",
+  "hộ chiếu",
+  "mập",
+  "y chang"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Dạ chị ơi, em muốn gia hạn visa ạ.",
+   "rd": "자 찌 어이, 엠 무온 자 한 비자 아.",
+   "ko": "저기요, 비자 연장하고 싶어요.",
+   "tags": [
+    "expr:gia hạn"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "gia hạn",
+     "gia hạn",
+     "자 한"
+    ]
+   ],
+   "emotion": "polite",
+   "emoji": "🙏"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Đưa hộ chiếu chị xem. Ơ, hình này em thật à?",
+   "rd": "드어 호 찌에우 찌 쌤. 어, 힌 나이 엠 텃 아?",
+   "ko": "여권 좀 볼게요. 어, 이 사진 본인 맞아요?",
+   "tags": [
+    "expr:hộ chiếu"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đưa",
+     "đưa",
+     "드어"
+    ],
+    [
+     "hộ chiếu",
+     "hộ chiếu",
+     "호 찌에우"
+    ],
+    [
+     "hình",
+     "hình",
+     "힌"
+    ],
+    [
+     "thật",
+     "thật",
+     "텃"
+    ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😮"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ, hồi ấy em béo hơn nhiều lắm.",
+   "rd": "자, 호이 어이 엠 배오 헌 니에우 람.",
+   "ko": "네, 그때는 훨씬 더 뚱뚱했어요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hồi",
+     "hồi",
+     "호이"
+    ],
+    [
+     "ấy",
+     "ấy",
+     "어이"
+    ],
+    [
+     "béo",
+     "béo",
+     "배오"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ]
+   ],
+   "emotion": "polite"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Béo ghê! Như hai người khác nhau luôn.",
+   "rd": "배오 게! 느 하이 응어이 칵 냐우 루온.",
+   "ko": "엄청 뚱뚱했네요! 완전 다른 사람 같아요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Béo",
+     "béo",
+     "배오"
+    ],
+    [
+     "Như",
+     "như",
+     "느"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "khác",
+     "khác",
+     "칵"
+    ]
+   ],
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Dạ tại qua đây em đi bộ nhiều quá.",
+   "rd": "자 따이 꽈 더이 엠 디 보 니에우 꽈.",
+   "ko": "여기 와서 많이 걸어서요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "bộ",
+     "bộ",
+     "보"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Thôi, em cười giống trong hình xem nhé.",
+   "rd": "토이, 엠 끄어이 종 쫑 힌 쌤 녜.",
+   "ko": "자, 사진처럼 웃어 보세요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "cười",
+     "cười",
+     "끄어이"
+    ],
+    [
+     "giống",
+     "giống",
+     "종"
+    ],
+    [
+     "hình",
+     "hình",
+     "힌"
+    ]
+   ],
+   "emotion": "teasing",
+   "emoji": "😏"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Dạ như thế này được không chị?",
+   "rd": "자 느 테 나이 득 콩 찌?",
+   "ko": "이렇게요?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "như",
+     "như",
+     "느"
+    ]
+   ],
+   "emotion": "flustered"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Giống rồi! Cười xấu y hệt luôn!",
+   "rd": "종 조이! 끄어이 써우 이 헷 루온!",
+   "ko": "똑같네요! 못생기게 웃는 게 완전 똑같아요!",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Giống",
+     "giống",
+     "종"
+    ],
+    [
+     "Cười",
+     "cười",
+     "끄어이"
+    ],
+    [
+     "xấu",
+     "xấu",
+     "써우"
+    ],
+    [
+     "y hệt",
+     "y hệt",
+     "이 헷"
+    ]
+   ],
+   "emotion": "amused"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L4"
+}

@@ -1,0 +1,20 @@
+twist 6
+read ngoại=응오아이 bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 B surprised | Ơ vali anh lố năm ký rồi này anh. | 어, 캐리어가 5킬로 초과예요.
+2 A flustered | Trời ơi toàn đồ ăn bà ngoại cho luôn ấy. | 세상에, 다 외할머니가 주신 음식이에요.
+3 B polite | Anh đóng thêm tiền hay bỏ bớt ra nhé. | 돈을 더 내시거나 좀 빼세요.
+4 A cheerful | Thế để anh mặc thêm áo vào luôn. | 그럼 옷을 더 껴입을게요.
+5 B surprised | Ơ anh mặc mấy lớp rồi thế? | 어, 몇 겹째예요?
+6 A amused | Anh mặc năm cái áo, hai quần, ba áo khoác luôn! | 윗옷 다섯, 바지 둘, 외투 셋이요!
+7 B worried | Trời ơi anh đừng xỉu nhé! Còn dư một ký nữa. | 세상에, 쓰러지지 마세요! 아직 1킬로 넘어요.
+8 A excited | Thế anh ăn luôn một ký bánh liền! | 그럼 빵 1킬로 지금 먹을게요!
+[f]
+1 B surprised | Ơ vali chị lố năm ký rồi này chị. | 어, 캐리어가 5킬로 초과예요.
+2 A flustered | Trời ơi toàn đồ ăn bà ngoại cho luôn ấy. | 세상에, 다 외할머니가 주신 음식이에요.
+3 B polite | Chị đóng thêm tiền hay bỏ bớt ra nhé. | 돈을 더 내시거나 좀 빼세요.
+4 A cheerful | Thế để chị mặc thêm áo vào luôn. | 그럼 옷을 더 껴입을게요.
+5 B surprised | Ơ chị mặc mấy lớp rồi thế? | 어, 몇 겹째예요?
+6 A amused | Chị mặc năm cái áo, hai quần, ba áo khoác luôn! | 윗옷 다섯, 바지 둘, 외투 셋이요!
+7 B worried | Trời ơi chị đừng xỉu nhé! Còn dư một ký nữa. | 세상에, 쓰러지지 마세요! 아직 1킬로 넘어요.
+8 A excited | Thế chị ăn luôn một ký bánh liền! | 그럼 빵 1킬로 지금 먹을게요!

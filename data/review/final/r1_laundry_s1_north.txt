@@ -1,0 +1,21 @@
+twist 5
+read nên=넨 nít=닛 co=꼬 bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+expr gửi | nhỏ xíu | co lại | quần
+[m]
+1 A polite | Dạ cô ơi, con đến lấy đồ gửi hôm qua. | 아줌마, 어제 맡긴 빨래 찾으러 왔어요.
+2 B cheerful | Đây này áo trắng của con đấy. | 여기 있어, 네 흰 셔츠야.
+3 A surprised | Ơ sao áo này nhỏ tí thế cô? | 어, 이 옷 왜 이렇게 작아요?
+4 B amused | Nước nóng quá nó co lại chút thôi nhé. | 물이 뜨거워서 조금 줄어든 거야.
+5 A shout | Dạ đâu phải chút đâu cô, trẻ con mặc vừa luôn ấy! | 조금이 아닌데요, 애가 입어도 맞겠어요!
+6 B teasing | Đừng giận cô nhé, quần còn nguyên đây này. | 화내지 마, 바지는 멀쩡하잖아.
+7 A flustered | Dạ cô ơi, quần này đâu phải của con! | 어, 아줌마, 이 바지 제 거 아닌데요!
+8 B amused | Thế à? Ông kia lấy mặc đi luôn rồi! | 그래? 저 아저씨가 입고 가 버렸어!
+[f]
+1 A polite | Dạ cô ơi, con đến lấy đồ gửi hôm qua. | 아줌마, 어제 맡긴 빨래 찾으러 왔어요.
+2 B cheerful | Đây này áo trắng của con đấy. | 여기 있어, 네 흰 셔츠야.
+3 A surprised | Ơ sao áo này nhỏ tí thế cô? | 어, 이 옷 왜 이렇게 작아요?
+4 B amused | Nước nóng quá nó co lại chút thôi nhé. | 물이 뜨거워서 조금 줄어든 거야.
+5 A shout | Dạ đâu phải chút đâu cô, trẻ con mặc vừa luôn ấy! | 조금이 아닌데요, 애가 입어도 맞겠어요!
+6 B teasing | Đừng giận cô nhé, quần còn nguyên đây này. | 화내지 마, 바지는 멀쩡하잖아.
+7 A flustered | Dạ cô ơi, quần này đâu phải của con! | 어, 아줌마, 이 바지 제 거 아닌데요!
+8 B amused | Thế à? Ông kia lấy mặc đi luôn rồi! | 그래? 저 아저씨가 입고 가 버렸어!

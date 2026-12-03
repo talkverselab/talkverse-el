@@ -1,0 +1,245 @@
+{
+ "id": "r1_chat_s5",
+ "region": "R1",
+ "variant": "north",
+ "place": "chat",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "집주인 할머니의 음성 메시지",
+ "emoji": "🎙️",
+ "scene": "채팅. 집주인 할머니가 문자를 못 쳐서 음성 인식으로 보내는데 글자가 엉망이 된다",
+ "speakers": {
+  "A": "{name}",
+  "B": "bà(집주인 할머니)"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "slip",
+ "flags": [
+  "chat"
+ ],
+ "expressions": [
+  "nhắn tin",
+  "điện thoại",
+  "nhớ mua",
+  "mắm nêm"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Con ơi, tối nay ăn cá kho nhé con.",
+   "rd": "꼰 어이, 또이 나이 안 까 코 녜 꼰.",
+   "ko": "얘야, 오늘 저녁 생선조림 먹자.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tối",
+     "tối",
+     "또이"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "cá",
+     "cá",
+     "까"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Dạ! Ơ bà biết nhắn tin rồi à bà?",
+   "rd": "자! 어 바 비엣 냑 띤 조이 아 바?",
+   "ko": "네! 어 할머니 문자 하실 줄 아세요?",
+   "tags": [
+    "expr:nhắn tin"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "nhắn tin",
+     "nhắn tin",
+     "냑 띤"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Không, bà nói vào điện thoại thôi con.",
+   "rd": "콩, 바 노이 바오 디엔 토아이 토이 꼰.",
+   "ko": "아니, 전화기에 말로 하는 거야.",
+   "tags": [
+    "expr:điện thoại"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "điện thoại",
+     "điện thoại",
+     "디엔 토아이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Dạ bà giỏi quá! Tối con về sớm nhé bà.",
+   "rd": "자 바 조이 꽈! 또이 꼰 베 썸 녜 바.",
+   "ko": "와 할머니 대단해요! 저녁에 일찍 올게요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "giỏi",
+     "giỏi",
+     "조이"
+    ],
+    [
+     "Tối",
+     "tối",
+     "또이"
+    ],
+    [
+     "sớm",
+     "sớm",
+     "썸"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Con nhớ mua mắt cho bà nhé con.",
+   "rd": "꼰 녀 무어 맛 쪼 바 녜 꼰.",
+   "ko": "눈 꼭 사다 줘.",
+   "tags": [
+    "expr:nhớ mua"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "nhớ",
+     "nhớ",
+     "녀"
+    ],
+    [
+     "mắt",
+     "mắt",
+     "맛"
+    ]
+   ],
+   "emotion": "worried"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Ơ, mua mắt à bà? Mua ở đâu thế bà?",
+   "rd": "어, 무어 맛 아 바? 무어 어 더우 테 바?",
+   "ko": "어, 눈을 사요 할머니? 어디서 사요?",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mắt",
+     "mắt",
+     "맛"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Trời ơi, mắm! Hũ mắm nêm của bà đấy con!",
+   "rd": "쩌이 어이, 맘! 후 맘 넴 꾸어 바 더이 꼰!",
+   "ko": "아이고, 젓갈! 할머니 젓갈 한 통 말이야!",
+   "tags": [
+    "expr:mắm nêm"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "mắm",
+     "mắm",
+     "맘"
+    ],
+    [
+     "Hũ",
+     "hũ",
+     "후"
+    ],
+    [
+     "mắm nêm",
+     "mắm nêm",
+     "맘 넴"
+    ]
+   ],
+   "emotion": "flustered"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Dạ, mắm thì được, mắt thì con chịu nhé bà!",
+   "rd": "자, 맘 티 득, 맛 티 꼰 찌우 녜 바!",
+   "ko": "네, 젓갈은 돼요, 눈은 못 사요!",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mắm",
+     "mắm",
+     "맘"
+    ],
+    [
+     "mắt",
+     "mắt",
+     "맛"
+    ],
+    [
+     "chịu",
+     "chịu",
+     "찌우"
+    ]
+   ],
+   "emotion": "amused"
+  }
+ ],
+ "b_gender": "female",
+ "f_written": true,
+ "cliff": "L4"
+}

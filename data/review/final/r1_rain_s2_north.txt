@@ -1,0 +1,20 @@
+twist 7
+read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 B polite | Dạ anh ơi, anh đặt xe về quận Nhất à? | 1군으로 가는 차 부르셨어요?
+2 A surprised | Đúng rồi. Xin lỗi, mà em là ai thế? | 네, 근데 누구세요?
+3 B cheerful | Em cũng về quận Nhất. Cho em đi ké nhé! | 저도 1군 가요. 같이 좀 타요!
+4 A polite | Được nhé em, xe đến chưa thế? | 그래요, 차는 왔어요?
+5 B excited | Đến rồi này! Chú tài xế hỏi em là ai. | 왔어요! 기사님이 제가 누구냐고 해요.
+6 A surprised | Ơ, rồi em nói sao? | 어, 그래서 뭐라고 했어요?
+7 B flustered | Em hoảng quá, nói đại là bạn gái anh. | 당황해서 그냥 여자친구라고 해 버렸어요.
+8 A surprised | Trời! Giờ chú tưởng thật rồi đấy em. | 세상에! 이제 기사님이 진짜로 믿겠어요.
+[f]
+1 B polite | Em ơi, em đặt xe về quận Nhất à? | 1군으로 가는 차 부르셨어요?
+2 A surprised | Dạ đúng rồi. Xin lỗi, mà anh là ai thế? | 네, 근데 누구세요?
+3 B cheerful | Anh cũng về quận Nhất. Cho anh đi ké nhé! | 저도 1군 가요. 같이 좀 타요!
+4 A polite | Dạ được, xe đến chưa thế anh? | 네, 그러세요. 차는 왔어요?
+5 B excited | Đến rồi này! Chú tài xế hỏi anh là ai. | 왔어요! 기사님이 제가 누구냐고 해요.
+6 A surprised | Ơ, rồi anh nói sao? | 어, 그래서 뭐라고 했어요?
+7 B flustered | Anh hoảng quá, nói đại là bạn trai em. | 당황해서 그냥 남자친구라고 해 버렸어요.
+8 A surprised | Trời! Giờ chú tưởng thật rồi đấy anh. | 세상에! 이제 기사님이 진짜로 믿겠어요.

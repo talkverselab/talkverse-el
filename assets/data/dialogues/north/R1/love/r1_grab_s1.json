@@ -1,0 +1,383 @@
+{
+ "id": "r1_grab_s1",
+ "region": "R1",
+ "variant": "north",
+ "place": "street",
+ "purpose": [
+  "love",
+  "travel"
+ ],
+ "domain": [
+  "love",
+  "travel"
+ ],
+ "title": "별점 다섯 개",
+ "emoji": "🛵",
+ "scene": "오토바이 호출. 여성 기사가 별점과 후기를 부탁하더니 다시 만날지를 앱으로 묻는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(오토바이 기사)"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "emotion",
+ "flags": [],
+ "expressions": [
+  "gặp lại",
+  "viết"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Em ơi, đến rồi à? Cảm ơn em nhiều nhé.",
+   "rd": "엠 어이, 덴 조이 아? 깜 언 엠 니에우 녜.",
+   "ko": "도착했어요? 정말 고마워요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cảm ơn",
+     "cảm ơn",
+     "깜 언"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Dạ đến rồi à anh? Cảm ơn anh nhiều nhé.",
+   "rd_f": "자 덴 조이 아 안? 깜 언 안 니에우 녜.",
+   "emoji": "😊"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Dạ anh chấm năm sao giúp em nhé.",
+   "rd": "자 안 쩜 남 싸오 줍 엠 녜.",
+   "ko": "네, 별 다섯 개 눌러 주세요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chấm",
+     "chấm",
+     "쩜"
+    ],
+    [
+     "giúp",
+     "giúp",
+     "줍"
+    ]
+   ],
+   "emotion": "polite",
+   "tl_f": "Em nhớ chấm năm sao cho anh nhé.",
+   "rd_f": "엠 녀 쩜 남 싸오 쪼 안 녜.",
+   "ko_f": "별 다섯 개 꼭 눌러 주세요.",
+   "lemmas_f": [
+    [
+     "nhớ",
+     "nhớ",
+     "녀"
+    ],
+    [
+     "chấm",
+     "chấm",
+     "쩜"
+    ]
+   ],
+   "emoji": "😊"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Được chứ, em chạy êm ghê luôn ấy.",
+   "rd": "득 쯔, 엠 짜이 엠 게 루온 어이.",
+   "ko": "그럼요, 진짜 부드럽게 잘 달리던데요.",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ],
+    [
+     "êm",
+     "êm",
+     "엠"
+    ],
+    [
+     "ấy",
+     "ấy",
+     "어이"
+    ]
+   ],
+   "emotion": "amused",
+   "tl_f": "Dạ, anh chạy êm ghê luôn ấy.",
+   "rd_f": "자, 안 짜이 엠 게 루온 어이.",
+   "ko_f": "네, 진짜 부드럽게 잘 달리시더라고요.",
+   "emoji": "😆"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Thế anh viết khen em tí đi nhé.",
+   "rd": "테 안 비엣 캔 엠 띠 디 녜.",
+   "ko": "그럼 칭찬도 한 줄 써 주세요.",
+   "tags": [
+    "expr:viết"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "viết",
+     "viết",
+     "비엣"
+    ],
+    [
+     "tí",
+     "tí",
+     "띠"
+    ]
+   ],
+   "emotion": "teasing",
+   "tl_f": "Thế em viết khen anh một câu đi nhé.",
+   "rd_f": "테 엠 비엣 캔 안 못 꺼우 디 녜.",
+   "lemmas_f": [
+    [
+     "viết",
+     "viết",
+     "비엣"
+    ],
+    [
+     "câu",
+     "câu",
+     "꺼우"
+    ]
+   ],
+   "emoji": "😏"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Viết gì giờ em? “Chạy tốt” à?",
+   "rd": "비엣 지 저 엠? “짜이 똣” 아?",
+   "ko": "뭐라고 쓸까요? “잘 달려요”?",
+   "tags": [
+    "expr:viết"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Viết",
+     "viết",
+     "비엣"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "저"
+    ],
+    [
+     "Chạy",
+     "chạy",
+     "짜이"
+    ],
+    [
+     "tốt",
+     "tốt",
+     "똣"
+    ]
+   ],
+   "emotion": "amused",
+   "tl_f": "Dạ viết gì bây giờ anh? “Chạy giỏi” à?",
+   "rd_f": "자 비엣 지 버이 저 안? “짜이 조이” 아?",
+   "ko_f": "뭐라고 쓸까요? “운전 잘해요”?",
+   "lemmas_f": [
+    [
+     "viết",
+     "viết",
+     "비엣"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "bây giờ",
+     "bây giờ",
+     "버이 저"
+    ],
+    [
+     "Chạy giỏi",
+     "chạy giỏi",
+     "짜이 조이"
+    ]
+   ],
+   "emoji": "😆"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Không, viết “tài xế đẹp” đi anh, em thích lắm.",
+   "rd": "콩, 비엣 “따이 쎄 뎁” 디 안, 엠 틱 람.",
+   "ko": "아니요, “기사님 예뻐요”라고 써 주세요. 그게 좋아요.",
+   "tags": [
+    "expr:viết"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "viết",
+     "viết",
+     "비엣"
+    ],
+    [
+     "tài xế",
+     "tài xế",
+     "따이 쎄"
+    ],
+    [
+     "đẹp",
+     "đẹp",
+     "뎁"
+    ],
+    [
+     "thích",
+     "thích",
+     "틱"
+    ]
+   ],
+   "emotion": "shy",
+   "tl_f": "Viết “tài xế đẹp trai” đi em, anh thích thế.",
+   "rd_f": "비엣 “따이 쎄 뎁 짜이” 디 엠, 안 틱 테.",
+   "ko_f": "“기사님 잘생겼어요”라고 써 주세요. 그게 좋아요.",
+   "emotion_f": "teasing",
+   "lemmas_f": [
+    [
+     "Viết",
+     "viết",
+     "비엣"
+    ],
+    [
+     "tài xế",
+     "tài xế",
+     "따이 쎄"
+    ],
+    [
+     "đẹp trai",
+     "đẹp trai",
+     "뎁 짜이"
+    ],
+    [
+     "thích",
+     "thích",
+     "틱"
+    ]
+   ],
+   "emoji_f": "😳"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Rồi này. Ơ, app hỏi có muốn gặp lại không á?",
+   "rd": "조이 나이. 어, 앱 호이 꼬 무온 갑 라이 콩 아?",
+   "ko": "썼어요. 어, 앱이 다시 만나고 싶냐고 묻는데요?",
+   "tags": [
+    "expr:gặp lại"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "gặp",
+     "gặp",
+     "갑"
+    ],
+    [
+     "á",
+     "á",
+     "아"
+    ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😲"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Dạ bấm có đi anh… em cũng muốn gặp lại.",
+   "rd": "자 밤 꼬 디 안… 엠 꿍 무온 갑 라이.",
+   "ko": "그럼 ‘예’ 눌러 주세요… 저도 다시 만나고 싶어요.",
+   "tags": [
+    "expr:gặp lại"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "bấm",
+     "bấm",
+     "밤"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "gặp",
+     "gặp",
+     "갑"
+    ]
+   ],
+   "emotion": "flustered",
+   "tl_f": "Bấm có đi em… anh cũng muốn gặp lại.",
+   "rd_f": "밤 꼬 디 엠… 안 꿍 무온 갑 라이.",
+   "ko_f": "‘예’ 눌러요… 나도 다시 만나고 싶어요.",
+   "lemmas_f": [
+    [
+     "Bấm",
+     "bấm",
+     "밤"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "gặp",
+     "gặp",
+     "갑"
+    ]
+   ]
+  }
+ ],
+ "speakers_f": {
+  "A": "{name}",
+  "B": "anh(남자 주인공)"
+ },
+ "scene_f": "오토바이 호출. 여성 기사가 별점과 후기를 부탁하더니 다시 만날지를 앱으로 묻는다",
+ "b_gender_f": "male",
+ "f_written": true,
+ "cliff": "L4"
+}

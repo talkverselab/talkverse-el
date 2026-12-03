@@ -1,0 +1,20 @@
+twist 6
+read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 A teasing | Bà ơi, Minh hát dở muốn khóc luôn ấy. | 야, 민이 노래 진짜 못해서 울 뻔했어.
+2 B surprised | Ơ {name}! Ông gửi nhầm vào nhóm lớp rồi đấy! | 어 {name}! 그거 반 단톡방에 보냈어!
+3 A flustered | Trời ơi! Thu hồi thế nào đây bà? | 세상에! 어떻게 회수해?
+4 B worried | Muộn rồi. Minh đọc rồi, đang gõ kìa. | 늦었어. 민이 읽고 지금 치고 있어.
+5 A surprised | Ơ, sao cả lớp gửi sticker lắm thế? | 어, 왜 온 반이 스티커를 엄청 보내?
+6 B amused | Thầy cũng ở trong nhóm đấy! Ông toi rồi! | 선생님도 방에 계셔! 너 큰일 났다!
+7 A worried | Thầy bảo gì thế bà? Tớ sợ quá! | 선생님이 뭐래? 나 무서워!
+8 B cheerful | Thầy bảo: "Đúng thế, Minh hát dở thật!" | 선생님이 '맞아, 민 노래 진짜 못해!'래.
+[f]
+1 A teasing | Bà ơi, Minh hát dở muốn khóc luôn ấy. | 야, 민이 노래 진짜 못해서 울 뻔했어.
+2 B surprised | Ơ {name}! Bà gửi nhầm vào nhóm lớp rồi đấy! | 어 {name}! 그거 반 단톡방에 보냈어!
+3 A flustered | Trời ơi! Thu hồi thế nào đây bà? | 세상에! 어떻게 회수해?
+4 B worried | Muộn rồi. Minh đọc rồi, đang gõ kìa. | 늦었어. 민이 읽고 지금 치고 있어.
+5 A surprised | Ơ, sao cả lớp gửi sticker lắm thế? | 어, 왜 온 반이 스티커를 엄청 보내?
+6 B amused | Thầy cũng ở trong nhóm đấy! Bà toi rồi! | 선생님도 방에 계셔! 너 큰일 났다!
+7 A worried | Thầy bảo gì thế bà? Tớ sợ quá! | 선생님이 뭐래? 나 무서워!
+8 B cheerful | Thầy bảo: "Đúng thế, Minh hát dở thật!" | 선생님이 '맞아, 민 노래 진짜 못해!'래.

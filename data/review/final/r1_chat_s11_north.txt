@@ -1,0 +1,20 @@
+twist 7
+read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 B cheerful | Anh nghe tin nhắn voice của em chưa thế? | 제 음성 메시지 들었어요?
+2 A polite | Chưa em, anh đang đi xe ôm này. | 아직요, 오토바이 타고 있어요.
+3 B excited | Nghe đi anh! Em có chuyện quan trọng lắm. | 들어 봐요! 중요한 얘기예요.
+4 A flustered | Anh nghe rồi, mà em nói nhanh quá. | 들었는데, 너무 빨라요.
+5 B surprised | Thế anh nghe được mấy chữ? | 그럼 몇 단어나 알아들었어요?
+6 A shy | Anh chỉ nghe được hai từ "thứ bảy" với "mẹ em". | '토요일'이랑 '엄마' 두 단어만요.
+7 B surprised | Trời ơi, thứ bảy mẹ em muốn gặp anh đấy! | 세상에, 토요일에 엄마가 오빠 만나고 싶대요!
+8 A flustered | Khoan… để anh học thêm tiếng Việt cái đã! | 잠깐… 베트남어부터 더 배울게요!
+[f]
+1 B cheerful | Em nghe tin nhắn voice của anh chưa thế? | 내 음성 메시지 들었어?
+2 A polite | Dạ chưa anh, em đang đi xe ôm này. | 아직요, 오토바이 타고 있어요.
+3 B excited | Nghe đi em! Anh có chuyện quan trọng lắm. | 들어 봐! 중요한 얘기야.
+4 A flustered | Dạ em nghe rồi, mà anh nói nhanh quá. | 들었는데, 너무 빨라요.
+5 B surprised | Thế em nghe được mấy chữ? | 그럼 몇 단어나 들었어?
+6 A shy | Dạ em chỉ nghe được hai từ "thứ bảy" với "mẹ anh". | '토요일'이랑 '엄마' 두 단어만요.
+7 B surprised | Trời ơi, thứ bảy mẹ anh muốn gặp em đấy! | 세상에, 토요일에 엄마가 너 만나 보고 싶어 하셔!
+8 A flustered | Khoan… để em học thêm tiếng Việt cái đã! | 잠깐… 베트남어부터 더 배울게요!

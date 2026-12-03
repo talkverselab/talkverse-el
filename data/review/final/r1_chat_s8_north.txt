@@ -1,0 +1,20 @@
+twist 5
+read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 A flustered | Ông ơi, tôi vừa gửi nhầm tin nhắn rồi! | 야, 나 방금 메시지 잘못 보냈어!
+2 B surprised | Ơ gửi nhầm gì thế? Kể nghe xem nào. | 뭘 잘못 보냈는데? 어서 말해 봐.
+3 A worried | Tôi bảo canh cô chủ nhà nấu mặn chát. | 집주인 아주머니가 끓인 국이 엄청 짜다고 했거든.
+4 B amused | Rồi sao nữa? Ông gửi vào đâu thế? | 그래서 어떻게 됐는데? 어디다 보냈어?
+5 A flustered | Vào nhóm gia đình cô, cả nhà đọc hết rồi! | 아주머니 가족 단톡방에, 온 식구가 다 읽었어!
+6 B surprised | Trời đất ơi thật á? Cô đã đọc chưa? | 세상에 진짜야? 아주머니가 벌써 읽으셨어?
+7 A surprised | Cô thả tim, bảo tối nay nấu thêm canh mặn. | 하트 누르고, 오늘 밤에 짠 국 더 끓여 주신대.
+8 B teasing | Toang rồi ông ơi! Tối nay uống nhiều nước nhé. | 망했다 야! 오늘 밤에 물 많이 마셔라.
+[f]
+1 A flustered | Bà ơi, tôi vừa gửi nhầm tin nhắn rồi! | 야, 나 방금 메시지 잘못 보냈어!
+2 B surprised | Ơ gửi nhầm gì thế? Kể nghe xem nào. | 뭘 잘못 보냈는데? 어서 말해 봐.
+3 A worried | Tôi bảo canh cô chủ nhà nấu mặn chát. | 집주인 아주머니가 끓인 국이 엄청 짜다고 했거든.
+4 B amused | Rồi sao nữa? Bà gửi vào đâu thế? | 그래서 어떻게 됐는데? 어디다 보냈어?
+5 A flustered | Vào nhóm gia đình cô, cả nhà đọc hết rồi! | 아주머니 가족 단톡방에, 온 식구가 다 읽었어!
+6 B surprised | Trời đất ơi thật á? Cô đã đọc chưa? | 세상에 진짜야? 아주머니가 벌써 읽으셨어?
+7 A surprised | Cô thả tim, bảo tối nay nấu thêm canh mặn. | 하트 누르고, 오늘 밤에 짠 국 더 끓여 주신대.
+8 B teasing | Toang rồi bà ơi! Tối nay uống nhiều nước nhé. | 망했다 야! 오늘 밤에 물 많이 마셔라.

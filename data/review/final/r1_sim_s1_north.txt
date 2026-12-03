@@ -1,0 +1,20 @@
+twist 8
+read kiếm=끼엠 bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 A polite | Em ơi bán cho anh một cái sim nhé. | 유심 하나 주세요.
+2 B cheerful | Dạ anh chọn số đi anh. Số này đẹp này. | 번호 고르세요. 이거 좋은 번호예요.
+3 A polite | Đẹp là sao em? Bao nhiêu thế? | 좋은 번호가 뭐예요? 얼마예요?
+4 B amused | Dạ năm triệu thôi anh. Toàn số tám. | 단돈 500만 동이에요. 전부 8이에요.
+5 A surprised | Trời ơi đắt ghê! Anh chỉ cần gọi được thôi mà. | 세상에, 비싸네요! 전화만 되면 되는데요.
+6 B teasing | Dạ số này may lắm đấy anh. | 이 번호 운이 정말 좋아요.
+7 A polite | Thế số rẻ nhất là số nào em? | 그럼 제일 싼 번호는 뭐예요?
+8 B amused | Dạ số này này anh, mà chủ nợ gọi tìm mãi. | 이거요, 근데 빚쟁이가 찾는 전화가 계속 와요.
+[f]
+1 A polite | Em ơi bán cho chị một cái sim nhé. | 유심 하나 주세요.
+2 B cheerful | Dạ chị chọn số đi chị. Số này đẹp này. | 번호 고르세요. 이거 좋은 번호예요.
+3 A polite | Đẹp là sao em? Bao nhiêu thế? | 좋은 번호가 뭐예요? 얼마예요?
+4 B amused | Dạ năm triệu thôi chị. Toàn số tám. | 단돈 500만 동이에요. 전부 8이에요.
+5 A surprised | Trời ơi đắt ghê! Chị chỉ cần gọi được thôi mà. | 세상에, 비싸네요! 전화만 되면 되는데요.
+6 B teasing | Dạ số này may lắm đấy chị. | 이 번호 운이 정말 좋아요.
+7 A polite | Thế số rẻ nhất là số nào em? | 그럼 제일 싼 번호는 뭐예요?
+8 B amused | Dạ số này này chị, mà chủ nợ gọi tìm mãi. | 이거요, 근데 빚쟁이가 찾는 전화가 계속 와요.

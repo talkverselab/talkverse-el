@@ -1,0 +1,20 @@
+twist 8
+read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 A polite | Dạ bà ơi, mai con về Hàn Quốc rồi. | 할머니, 내일 한국 가요.
+2 B surprised | Ơ sao gấp thế con? | 어, 왜 이렇게 급해?
+3 A gentle | Dạ con ở đây gần ba tháng rồi bà. | 벌써 석 달 가까이 있었어요, 할머니.
+4 B cheerful | Thế bà gói đồ ăn cho con này. | 그럼 먹을 거 싸 줄게.
+5 A flustered | Trời ơi nhiều lắm! Vali con đầy rồi bà. | 세상에, 너무 많아요! 캐리어가 꽉 찼어요.
+6 B gentle | Đem theo đi, ăn cho đỡ nhớ bà nhé. | 가져가, 먹으면서 할머니 그리움 달래렴.
+7 A shy | Dạ… mai mốt con về thăm bà nhé. | 네… 다시 뵈러 올게요.
+8 B gentle | Ừ, bà không đổi mật khẩu wifi đâu nhé. | 그래, 와이파이 비밀번호 안 바꿀게.
+[f]
+1 A polite | Dạ bà ơi, mai con về Hàn Quốc rồi. | 할머니, 내일 한국 가요.
+2 B surprised | Ơ sao gấp thế con? | 어, 왜 이렇게 급해?
+3 A gentle | Dạ con ở đây gần ba tháng rồi bà. | 벌써 석 달 가까이 있었어요, 할머니.
+4 B cheerful | Thế bà gói đồ ăn cho con này. | 그럼 먹을 거 싸 줄게.
+5 A flustered | Trời ơi nhiều lắm! Vali con đầy rồi bà. | 세상에, 너무 많아요! 캐리어가 꽉 찼어요.
+6 B gentle | Đem theo đi, ăn cho đỡ nhớ bà nhé. | 가져가, 먹으면서 할머니 그리움 달래렴.
+7 A shy | Dạ… mai mốt con về thăm bà nhé. | 네… 다시 뵈러 올게요.
+8 B gentle | Ừ, bà không đổi mật khẩu wifi đâu nhé. | 그래, 와이파이 비밀번호 안 바꿀게.

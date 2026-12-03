@@ -1,0 +1,20 @@
+twist 8
+read biểu=비에우 lồng=롱 trung=쭝
+[m]
+1 B excited | Anh ơi, cầm lồng đèn đi với tụi em nhé! | 형, 우리랑 같이 등 들고 가요!
+2 A surprised | Ơ, mình đi đâu thế bé? | 어, 어디 가는데?
+3 B cheerful | Dạ, đi vòng vòng xóm, vừa đi vừa hát! | 동네 한 바퀴요, 노래하면서요!
+4 A worried | Anh không biết hát tiếng Việt đâu. | 형은 베트남 노래 못 하는데.
+5 B cheerful | Dạ dễ lắm! Anh cứ hát theo tụi em. | 쉬워요! 우리 따라 부르면 돼요.
+6 A amused | Ơ, sao tụi em cười anh thế? | 어, 왜 형 보고 웃어?
+7 B teasing | Anh hát lớn nhất xóm luôn đấy! Mẹ em ra kìa. | 형 동네에서 제일 크게 불러요! 엄마 나왔다.
+8 A flustered | Mẹ em đưa bánh trung thu… biểu anh hát nhỏ lại. | 너희 엄마가 월병 주시면서… 좀 작게 부르래.
+[f]
+1 B excited | Chị ơi, cầm lồng đèn đi với tụi em nhé! | 누나, 우리랑 같이 등 들고 가요!
+2 A surprised | Ơ, mình đi đâu thế bé? | 어, 어디 가는데?
+3 B cheerful | Dạ, đi vòng vòng xóm, vừa đi vừa hát! | 동네 한 바퀴요, 노래하면서요!
+4 A worried | Chị không biết hát tiếng Việt đâu. | 누나는 베트남 노래 못 하는데.
+5 B cheerful | Dạ dễ lắm! Chị cứ hát theo tụi em. | 쉬워요! 우리 따라 부르면 돼요.
+6 A amused | Ơ, sao tụi em cười chị thế? | 어, 왜 누나 보고 웃어?
+7 B teasing | Chị hát lớn nhất xóm luôn đấy! Mẹ em ra kìa. | 누나 동네에서 제일 크게 불러요! 엄마 나왔다.
+8 A flustered | Mẹ em đưa bánh trung thu… biểu chị hát nhỏ lại. | 너희 엄마가 월병 주시면서… 좀 작게 부르래.

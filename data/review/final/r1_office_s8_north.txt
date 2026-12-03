@@ -1,0 +1,20 @@
+twist 7
+read nhai=냐이 tắt=딱 bộ=보 bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+[m]
+1 B worried | Anh ơi, tắt mic đi nhé anh! | 선배, 마이크 좀 꺼요!
+2 A surprised | Ơ sao thế em? Anh đang ăn cơm này. | 어? 왜? 나 밥 먹고 있는데.
+3 B teasing | Cả công ty nghe anh nhai rõ luôn đấy. | 회사 전체가 씹는 소리 똑똑히 듣고 있어요.
+4 A flustered | Trời ơi! Thế nãy giờ mọi người nghe hết à em? | 세상에! 그럼 아까부터 다 들었다고?
+5 B amused | Anh nói sếp nói dài như phim bộ đấy. | 사장님 말이 드라마처럼 길다고 했어요.
+6 A worried | Chết anh rồi! Sếp có nghe không thế? | 큰일 났다! 사장님이 들으셨어?
+7 B amused | Sếp cười rồi nhé. Sếp gọi họp thêm một tiếng nữa. | 웃으셨어요. 회의 한 시간 더 하신대요.
+8 A shy | Anh xin lỗi nhé, anh tắt mic liền. | 미안, 바로 마이크 끌게.
+[f]
+1 B teasing | Chị ơi, tắt mic đi nhé! | 선배, 마이크 좀 꺼요!
+2 A surprised | Ơ, sao thế em? Chị đang ăn này. | 어? 왜? 나 밥 먹고 있는데.
+3 B amused | Mọi người nghe chị nhai hết rồi đấy. | 다들 씹는 소리 다 들었어요.
+4 A surprised | Trời ơi! Thế nãy giờ nghe hết à em? | 세상에! 그럼 아까부터 다 들었다고?
+5 B teasing | Chị nói sếp nói dài như phim bộ ấy. | 사장님 말이 드라마처럼 길다고 했어요.
+6 A worried | Chết thật rồi! Sếp có nghe không? | 진짜 큰일이다! 사장님이 들으셨어?
+7 B amused | Sếp cười rồi này chị. Sếp gọi họp thêm một tiếng. | 웃으셨어요. 한 시간 더 하자고 하세요.
+8 A flustered | Chị xin lỗi nhé, chị tắt mic liền. | 미안, 바로 마이크 끌게.

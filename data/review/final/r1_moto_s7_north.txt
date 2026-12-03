@@ -1,0 +1,21 @@
+twist 8
+read kịp=낍 leo=레오 vịn=빈 bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+expr sân bay | leo lề | kẹt xe | ngày mai
+[m]
+1 A worried | Dạ chị ơi, đến sân bay mất bao lâu thế chị? | 공항까지 얼마나 걸려요 누나?
+2 B polite | Hai chục phút thôi. Mấy giờ em bay thế? | 이십 분 정도. 몇 시 비행기야?
+3 A worried | Dạ ba giờ! Giờ hai giờ rưỡi rồi chị ơi! | 세 시요! 지금 두 시 반이에요 누나!
+4 B shout | Trời ơi! Vịn chặt nhé, chị chạy nhanh đây! | 세상에! 꽉 잡아, 누나가 빨리 달릴게!
+5 A surprised | Chị ơi! Sao chị leo lề thế chị? | 누나! 왜 인도로 올라가요?
+6 B amused | Kẹt xe mà! Ngồi yên nhé, đừng la! | 길이 막히잖아! 가만히 앉아, 소리치지 마!
+7 A cheerful | May quá! Đến kịp rồi, cảm ơn chị nhiều! | 다행이다! 늦지 않았어요, 고마워요 누나!
+8 B surprised | Ơ, đưa vé chị xem này… bay ngày mai mà em! | 어, 표 좀 보자… 내일 비행기잖아!
+[f]
+1 A worried | Dạ chị ơi, đến sân bay mất bao lâu thế chị? | 공항까지 얼마나 걸려요 언니?
+2 B polite | Hai chục phút thôi. Mấy giờ em bay thế? | 이십 분 정도. 몇 시 비행기야?
+3 A worried | Dạ ba giờ! Giờ hai giờ rưỡi rồi chị ơi! | 세 시요! 지금 두 시 반이에요 언니!
+4 B shout | Trời ơi! Ôm chặt nhé, chị chạy nhanh đây! | 세상에! 꽉 잡아, 언니가 빨리 달릴게!
+5 A surprised | Chị ơi! Sao chị leo lề thế chị? | 언니! 왜 인도로 올라가요?
+6 B amused | Kẹt xe mà! Ngồi yên nhé, đừng la! | 길이 막히잖아! 가만히 앉아, 소리치지 마!
+7 A cheerful | May quá! Đến kịp rồi, cảm ơn chị nhiều! | 다행이다! 늦지 않았어요, 고마워요 언니!
+8 B surprised | Ơ, đưa vé chị xem này… bay ngày mai mà em! | 어, 표 좀 보자… 내일 비행기잖아!

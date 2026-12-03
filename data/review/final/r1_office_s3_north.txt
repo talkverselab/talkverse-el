@@ -1,0 +1,21 @@
+twist 6
+read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=꼭 cỗ=꼬 dã=야 dùng=융 giật=엿 giời=여이 gắt=갓 hóa=호아 hệt=헷 hổ=호 lao=라오 lôi=로이 lễ=레 man=만 muộn=무온 máu=마우 mâm=멈 mãi=마이 mùng=뭉 mũ=무 mối=모이 nghìn=응인 ngã=응아 ngõ=응오 nhạc=냑 nhỉ=니 nến=넨 nức=늑 phong=퐁 phết=펫 quanh=꾸안 quý=꾸이 quả=꾸아 rò=로 rẽ=래 sạch=싹 thuyền=투옌 thìa=티어 thừa=트어 toang=또앙 toi=또이 trượt=쯔엇 tìm=띰 tầng=떵 tớ=떠 vâng=벙 vỡ=버 xúc=쑥 zô=요 òm=옴 úi=우이 đấy=더이 đỗ=도 ơ=어 ấy=어이 ối=오이
+expr mới vô làm | đi theo | qua đó | sếp
+[m]
+1 A polite | Dạ chào chị! Em là {name}, mới vào làm. | 안녕하세요! 저 {name}, 신입이에요.
+2 B polite | Chào em. Em đi theo chị nhé. | 안녕. 나 따라와.
+3 A surprised | Dạ. Ơ, bạn kia là ai thế chị? | 네. 어, 저분은 누구예요?
+4 B teasing | Em qua đấy chào đi nhé. | 저기 가서 인사해 봐.
+5 A cheerful | Chào bạn! Mới vào làm à? Tôi chỉ cho nhé! | 안녕! 너도 신입이야? 내가 알려 줄게!
+6 B surprised | Trời đất ơi! Đấy là sếp đấy em! | 세상에! 저분 사장님이야!
+7 A flustered | Dạ… giờ em nói sao đây chị? | 네… 이제 뭐라고 말해요?
+8 B amused | Sếp cười rồi. Sếp nói mai em làm thư ký. | 사장님이 웃으셨어. 내일부터 비서래.
+[f]
+1 A polite | Dạ chào chị! Em là {name}, mới vào làm. | 안녕하세요! 저 {name}, 신입이에요.
+2 B polite | Chào em. Em đi theo chị nhé. | 안녕. 나 따라와.
+3 A surprised | Dạ. Ơ, bạn kia là ai thế chị? | 네. 어, 저분은 누구예요?
+4 B teasing | Em qua đấy chào đi nhé. | 저기 가서 인사해 봐.
+5 A cheerful | Chào bạn! Mới vào làm à? Tôi chỉ cho nhé! | 안녕! 너도 신입이야? 내가 알려 줄게!
+6 B surprised | Trời đất ơi! Đấy là sếp đấy em! | 세상에! 저분 사장님이야!
+7 A flustered | Dạ… giờ em nói sao đây chị? | 네… 이제 뭐라고 말해요?
+8 B amused | Sếp cười rồi. Sếp nói mai em làm thư ký. | 사장님이 웃으셨어. 내일부터 비서래.
