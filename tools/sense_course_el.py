@@ -314,7 +314,7 @@ def main():
         ]})
     # 빈 급(서버 원고로 나중에 채울 자리) — 베트남어판과 같은 꼴. 회차가 없으면 화면에 안 보인다.
     levels += [{'id': f'L{n}', 'title': '', 'lessons': []} for n in range(11, 16)]
-    OUT.write_text(json.dumps({'written_by': 'c', 'title': '언어감각 익히기', 'subtitle': '정규과정 · 영상 → 대화 통째로 외우기 → 참고', 'levels': levels},
+    OUT.write_text(json.dumps({'title': '언어감각 익히기', 'subtitle': '정규과정 · 영상 → 대화 통째로 외우기 → 참고', 'levels': levels},
                               ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     print(OUT, sum(len(lv['lessons']) for lv in levels), '회차')
 

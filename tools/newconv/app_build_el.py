@@ -22,6 +22,7 @@ DOMAIN = {'l1': {'01': 'chat', '02': 'life', '03': 'life', '04': 'travel', '05':
                  '13': 'life', '14': 'travel', '15': 'travel', '16': 'love', '17': 'work', '18': 'life', '19': 'friends', '20': 'life', '21': 'work', '22': 'life', '23': 'travel',
                  '24': 'travel', '25': 'love', '26': 'friends', '27': 'friends', '28': 'love', '29': 'travel', '30': 'love'}}
 FREE = {'l1': 10, 'l2': 5, 'l3': 5}          # 무료 편 수(앞에서부터) — L1 절반 · L2~ 다섯 편씩
+# 글쓴이 표시(c/cg)는 앱 자료에 넣지 않는다(NOTICES 12-03) — ~/talkverse/train/written_by/el.tsv 에만
 WRITER = {'l1': 'cg', 'l2': 'c', 'l3': 'c'}  # l1 = 바꿔쓰기 거침, l2~ = 밑글이 본문(NOTICES 12-03 밤)
 B_KO.update({'Παναγιώτης': '파나요티스(연인의 아버지)', 'Δήμητρα': '디미트라 아주머니(집주인)', 'Αλέξης': '알렉시스(의사)', 'Όλγα': '올가(사장)', 'Τάσος': '타소스(은행 직원)',
              'Κυριάκος': '키리아코스(호텔 직원)', 'Στέλιος': '스텔리오스(경찰관)'})
@@ -66,7 +67,7 @@ for ep in eps:
     kof = (lambda t: t.replace(fn[2], fn[3])) if fn else (lambda t: t)
     turns = []
     for i, t in enumerate(ep['turns'], 1):
-        d = {'num': i, 'speaker': t['s'], 'tl': t['el'], 'rd': reading(t['el']), 'ko': t['ko'], 'note': '', 'tags': [], 'twist': False, 'lemmas': chips(t['el'], names), 'src': t['src']}
+        d = {'num': i, 'speaker': t['s'], 'tl': t['el'], 'rd': reading(t['el']), 'ko': t['ko'], 'note': '', 'tags': [], 'twist': False, 'lemmas': chips(t['el'], names)}
         fel, fko = t.get('f') or (t['el'], kof(t['ko']))
         if fel != t['el'] or fko != t['ko']:
             d.update(tl_f=fel, rd_f=reading(fel), ko_f=fko, lemmas_f=chips(fel, names))
@@ -74,7 +75,7 @@ for ep in eps:
     j = {'id': ep['id'], 'region': 'R1', 'variant': 'south', 'place': 'chat' if chat else dom, 'domain': [dom], 'title': ep['title'], 'emoji': EMOJI[dom] if not chat else '💬',
          'scene': ep['scene'], 'speakers': {'A': '{name}', 'B': B_KO.get(ep['b'], ep['b'])}, 'register': 'polite', 'flags': [],
          'expressions': [x[0] for x in ep['expr']], 'expr_notes': [{'el': x[0], 'ko': x[1], 'use': x[2]} for x in ep['expr']],
-         'b_gender': 'male' if ep['b'] in MALE else 'female', 'written_by': WRITER[lv], 'cliff': lv.upper(), 'free': free, 'turns': turns}
+         'b_gender': 'male' if ep['b'] in MALE else 'female', 'cliff': lv.upper(), 'free': free, 'turns': turns}
     if kof(ep['scene']) != ep['scene']: j['scene_f'] = kof(ep['scene'])
     if fn and ep['b'] == fn[0]: j['speakers_f'] = {'A': '{name}', 'B': fn[3]}
     p = OUT / 'R1' / dom / f"{ep['id']}.json"; p.parent.mkdir(parents=True, exist_ok=True)
