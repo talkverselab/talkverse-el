@@ -36,6 +36,34 @@ GOAL = [('L0', 'c0', '화자들이 가장 많이 쓰는 문장', '자주 쓰는 
         ('L3', 'c5', '일상 회화 가능', '장면 회화 — 턴 수 제한 없이 주제별로', '0편', '주제별(편 수 미정)')]
 g_rows = ''.join(f'<tr><th><span class="dot {c}"></span>{l}</th><td class="tx">{m}</td><td class="tx">{f}</td><td>{now}</td><td class="tx">{goal}</td><td class="tx">기기 음성</td></tr>' for l, c, m, f, now, goal in GOAL)
 
+# 줄 출처(확정 후보 파일의 넷째 칸)와 지금 상태 표
+import collections
+SRC = collections.Counter()
+for f in sorted((ROOT / 'data/newconv/review').glob('l*.txt')):
+    for l in open(f, encoding='utf-8'):
+        if l[:1] in 'AB' and l[1:2] == '|': SRC[l.rstrip('\n').split('|')[3]] += 1
+NL = sum(SRC.values()); GM = sum(v for k, v in SRC.items() if k.endswith('+gemini'))
+G0 = sum(v for k, v in SRC.items() if k.startswith('gemma') and not k.startswith('gemma+claude')); GC = sum(v for k, v in SRC.items() if k.startswith('gemma+claude')); D0 = NL - G0 - GC
+SRC_NOTE = f'{NL}줄 가운데 바꿔쓰기 모델 문장 그대로 {G0} · 그 문장을 고친 것 {GC} · 밑글 {D0}, 검수 모델 지적으로 고친 줄 {GM}.'
+CAT = json.load(open(ROOT / 'tool/usage_catalog.json', encoding='utf-8'))['pages']
+UI = json.load(open(ROOT / 'data/i18n/ui_src.json', encoding='utf-8'))
+NUI = len(UI['s']) + len(UI['t']); NLANG = len(list((ROOT / 'assets/data/i18n').glob('*.json')))
+VER = [l.split(':')[1].strip() for l in open(ROOT / 'pubspec.yaml', encoding='utf-8') if l.startswith('version:')][0]
+STATE = [
+ ('회화', f"앱에 든 것 0편 · 새로 쓴 것 L1 {NEP['L1']}편(검토·검수 끝, 앱 반영 전) · L2 0 / 30편 · L3 0편"),
+ ('L0 문장', '0개 — 아직 쓰지 않음'),
+ ('무료 범위', 'L0 전부 · L1 절반 · L2·L3 다섯 편씩, 나머지는 이용권. 언어감각은 S5 까지 무료. 회화가 앱에 들어갈 때 적용'),
+ ('화면 목록', f"{len(CAT)}쪽(무료 {sum(x['tier'] == 'free' for x in CAT)} · 유료 {sum(x['tier'] == 'pro' for x in CAT)}) — 지금은 언어감각뿐"),
+ ('화면 언어', f'22개 가운데 고름(한국어 + 번역 {NLANG}개) · 화면 문구 {NUI}개 번역 끝 · 뜻풀이 번역은 학습 자료가 들어온 뒤'),
+ ('음성', f'녹음 있는 줄 0 · 지금은 기기 음성 · 녹음 대기 {NL}줄(앱 반영 뒤)'),
+ ('낱말 그림', f'없음 — 학습 낱말 {n(len(learn(1, E3)))}개 모두 그림 전'),
+ ('마지막 빌드', f'설치본 0.1.0+2(안드로이드). 그 뒤 바뀐 것(화면 언어 고르기 · 이용권 상품 번호)은 다음 빌드에 들어감. iOS 는 스토어 앱 등록 전'),
+]
+ASK = ['OPI·OPIc 메뉴를 뺀 채로 둘지', '부록을 빼고 자판 연습만 둘지, 다른 자료로 채울지', '학습자 대사의 성별 꼴을 지금처럼 피할지, 남자판·여자판을 따로 둘지',
+       'iOS 스토어 앱 등록', 'L2 회화(30편 × 12턴) 밑글을 시작할지', 'L1 회화 20편 리뷰 뒤 앱 반영']
+state_rows = ''.join(f'<tr><th style="white-space:nowrap">{e(a)}</th><td class="tx">{e(b)}</td></tr>' for a, b in STATE)
+ask_rows = ''.join(f'<li>{e(x)}</li>' for x in ASK)
+
 # ② 레벨별 낱말 목표
 def wrow(l, c, a, b, plan):
     L = len(learn(a, b)); X = len(excl(a, b)); goal = round(L * 0.95)
@@ -108,20 +136,23 @@ css = css.replace('family=Be+Vietnam+Pro', 'family=Inter').replace('"Be Vietnam 
 css += '''<style>.mt{display:inline-block;width:70px;height:8px;border-radius:4px;background:var(--line);overflow:hidden;vertical-align:middle;margin-right:6px}.mt span{display:block;height:100%}.mv{font-size:12px;color:var(--mut)}td.m{white-space:nowrap;text-align:left}
 .sub{display:block;font-size:11px;color:var(--mut);font-weight:400}td.tx{text-align:left;white-space:normal;min-width:120px}tr.on th,tr.on td{background:color-mix(in srgb,var(--c3) 12%,transparent)}
 .note{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--c1);border-radius:6px;padding:12px 14px}a{color:var(--c3)}</style>'''
-REVIEW_NOTE = f"L1 {NEP['L1']}편 확정 후보 — 앱·음성 반영 전. 줄마다 출처: 젬마 그대로 · 젬마를 Claude 가 고침 · 밑글, Gemini 지적을 받은 줄은 +gemini." if EPS else '리뷰 페이지 없음 — 초안 0편.'
+REVIEW_NOTE = f"L1 {NEP['L1']}편 확정 후보 — 앱·음성 반영 전. {SRC_NOTE}" if EPS else '리뷰 페이지 없음 — 초안 0편.'
 now = datetime.datetime.now().strftime('%Y년 %-m월 %-d일 %H:%M')
 page = f'''<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>그리스어 절벽구간과 진행률</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Noto+Sans+KR:wght@400;500;700;900&display=swap">{css}</head><body><main>
 <header><h1>그리스어 절벽구간과 진행률</h1>
 <p class="mut">{now} 기준입니다. 그리스어는 소수언어라 L3 까지(L4 없음), 학습 낱말 약 1,500개를 목표로 합니다. <b>절벽구간 확정(12월 3일)</b>: 상위 {n(N)}개 안 — L0 1~{B}위 · L1 ~{E1} · L2 ~{E2} · L3 ~{n(E3)}위(원형 단위). {n(E3 + 1)}위부터는 모두 학습범위 밖입니다. 이 구간으로 L0 문장과 회화를 씁니다.</p></header>
+<section><h2>지금 상태</h2>
+<div class="tw"><table><tbody>{state_rows}</tbody></table></div>
+<h2 style="margin-top:20px">사용자가 정할 것</h2><ol class="mut" style="margin:6px 0 0 18px;padding:0">{ask_rows}</ol></section>
 <section><h2>레벨의 뜻과 회화 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">뜻</th><th style="text-align:left">형식</th><th>지금 있는 것</th><th style="text-align:left">새로 쓰는 회화 / 목표</th><th style="text-align:left">음성</th></tr></thead><tbody>{g_rows}</tbody></table></div>
-<p class="mut" style="margin-top:10px">소수언어 계획(L1 20편 × 8턴 · L2 30편 × 12턴 · L3 는 턴 수 제한 없이 주제별)을 따릅니다. 그리스어는 옛 회화가 없어 모두 새로 씁니다. 회화는 Claude 밑글 → 젬마 다듬기 → Claude 검토 → Gemini 검수 순서로 씁니다. 녹음이 없어 지금은 기기 음성으로 읽습니다.</p>
+<p class="mut" style="margin-top:10px">소수언어 계획(L1 20편 × 8턴 · L2 30편 × 12턴 · L3 는 턴 수 제한 없이 주제별)을 따릅니다. 그리스어는 옛 회화가 없어 모두 새로 씁니다. 회화는 밑글 → 바꿔쓰기 모델 → 검토 → 검수 모델 순서로 씁니다. 녹음이 없어 지금은 기기 음성으로 읽습니다.</p>
 <h2 style="margin-top:20px">새 회화 리뷰 진행</h2><p class="mut">{e(REVIEW_NOTE)}</p></section>
 <section><h2>레벨별 낱말 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th>회화 편 수(지금)</th><th>회화 편 수(예정)</th><th>학습 낱말</th><th>제외</th><th>목표(95%)</th><th style="text-align:left">그 레벨까지 배우면서 만나는 낱말 / 목표</th><th>더 넣을 낱말</th><th style="text-align:left">전체 회화 어디에든 나오는 낱말</th></tr></thead><tbody>{w_rows}</tbody></table></div>
-<p class="mut" style="margin-top:10px">「그 레벨까지 배우면서 만나는 낱말」은 L0 문장과 그 레벨까지의 회화를 모두 공부한 사람이 그 레벨 학습 낱말 가운데 한 번이라도 본 낱말 수입니다. 지금은 L1 회화 확정 후보 20편(Claude 밑글 → 젬마 → Claude 검토 → Gemini 검수)으로 셉니다. L0 문장은 아직 없습니다.</p></section>
+<p class="mut" style="margin-top:10px">「그 레벨까지 배우면서 만나는 낱말」은 L0 문장과 그 레벨까지의 회화를 모두 공부한 사람이 그 레벨 학습 낱말 가운데 한 번이라도 본 낱말 수입니다. 지금은 L1 회화 확정 후보 20편(밑글 → 바꿔쓰기 모델 → 검토 → 검수 모델)으로 셉니다. L0 문장은 아직 없습니다.</p></section>
 <h1 style="margin-top:14px">절벽구간</h1>
 <section><h2>견준 안 — 상위 {n(N)}개 안으로 확정</h2>
 <div class="tw"><table><thead><tr><th>모집단</th><th>L0 끝</th><th>L1 끝</th><th>L2 끝</th><th>L3 끝</th><th>L3 까지 학습 낱말</th><th>전체 누적 L0 · L1 · L2 · L3</th><th>모집단이 덮는 몫</th></tr></thead><tbody>{o_rows}</tbody></table></div>
