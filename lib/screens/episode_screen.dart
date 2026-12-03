@@ -2,7 +2,8 @@ import '../widgets/episode_grammar_intro.dart';
 import 'dialogue_flashcard_screen.dart';
 import 'speaking_practice_screen.dart';
 import '../services/usage.dart';
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
+import '../core/tr_text.dart';
 
 import '../account/entitlement.dart';
 import '../account/locks.dart';
@@ -80,7 +81,7 @@ class _EpisodeScreenState extends State<EpisodeScreen> {
               ),
               IconButton(
                 key: const ValueKey('episode-flashcard'),
-                tooltip: '플래시카드',
+                tooltip: UiLang.tr('플래시카드'),
                 icon: const Icon(Icons.style_outlined, color: AppTheme.ink),
                 onPressed: _flashcards,
               ),

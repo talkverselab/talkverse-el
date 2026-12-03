@@ -1,5 +1,6 @@
 import '../account/locks.dart';
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
+import '../core/tr_text.dart';
 
 import '../core/app_prefs.dart';
 import '../core/theme.dart';

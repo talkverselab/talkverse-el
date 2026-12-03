@@ -4,7 +4,8 @@ import 'dart:ui' show PlatformDispatcher;
 
 import 'screens/sense_course_screen.dart' show SenseCourse;
 import 'screens/l0_course_screen.dart' show L0Data;
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
+import 'core/tr_text.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -60,6 +61,7 @@ Future<void> _doInit(bool embedded) async {
   try {
     await script.timeout(ScriptSync.startupWait);
   } catch (_) {}
+  await UiLang.init(); // 화면 언어(설명 언어) — 번역 묶음은 서버 원고로도 받는다
   // 그림(장면 컷·단어 그림)·회화 음성 기기 내려받기: 버전이 다르면 로딩 화면에서 받고 시작(사용자 지시 2026-11-04)
   final v = PlatformDispatcher.instance.views.first;
   final large = (v.physicalSize / v.devicePixelRatio).shortestSide >= 600; // 태블릿 = 큰 컷(1168)
@@ -84,14 +86,19 @@ class TalkverseApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-      title: '그리스어 유니버스',
-      scaffoldMessengerKey: AppPrefs.messengerKey,
-      debugShowCheckedModeBanner: false,
-      theme: AppTheme.light(),
-      themeMode: ThemeMode.light,
-      // 흐름: 스플래시 → 로그인 → 방언 선택 → 홈(daydream 셸)
-      home: syncFirst ? const SyncScreen(next: SplashScreen()) : const SplashScreen(),
+    // 화면 언어가 바뀌면 앱을 처음(스플래시)부터 다시 그린다 — const 화면까지 새 언어로 나오게
+    return ValueListenableBuilder<String>(
+      valueListenable: UiLang.notifier,
+      builder: (context, lang, _) => MaterialApp(
+        key: ValueKey('app-$lang'),
+        title: '그리스어 유니버스',
+        scaffoldMessengerKey: AppPrefs.messengerKey,
+        debugShowCheckedModeBanner: false,
+        theme: AppTheme.light(),
+        themeMode: ThemeMode.light,
+        // 흐름: 스플래시 → 로그인 → (처음이면 화면 언어) → 방언 선택 → 홈(daydream 셸)
+        home: syncFirst ? const SyncScreen(next: SplashScreen()) : const SplashScreen(),
+      ),
     );
   }
 }

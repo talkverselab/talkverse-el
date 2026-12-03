@@ -1,6 +1,7 @@
 import 'achievement_screen.dart';
 import 'speaking_practice_screen.dart';
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
+import '../core/tr_text.dart';
 
 import '../core/app_prefs.dart';
 import '../core/pane.dart';
@@ -11,6 +12,7 @@ import '../widgets/dialect_toggle.dart';
 import '../widgets/home_map.dart';
 import '../widgets/dream_sky.dart';
 import 'about_screen.dart';
+import 'ui_lang_select_screen.dart';
 import 'alphabet_screen.dart';
 import 'dialogue_home_screen.dart';
 import 'flashcard_screen.dart';
@@ -637,6 +639,15 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
       const SizedBox(height: 4),
       // 「회화 속 나」(이름·성별) 줄은 뺐다(사용자 2026-12-03)
       _sec('설정'),
+      _listRow(
+        '🌐',
+        AppTheme.green2,
+        '화면 언어',
+        '${UiLang.nameOf(UiLang.code)} — ${UiLang.tr('탭해서 변경')}',
+        onTap: () => Navigator.of(context, rootNavigator: true).push(
+          MaterialPageRoute<void>(builder: (_) => const UiLangSelectScreen()),
+        ),
+      ),
       if (Embed.onSwitchLanguage != null)
         _listRow(
           '🌐',

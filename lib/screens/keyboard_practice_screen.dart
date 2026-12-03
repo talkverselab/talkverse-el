@@ -2,7 +2,8 @@ import '../services/achievements.dart';
 import '../services/script_sync.dart';
 import 'dart:convert';
 
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
+import '../core/tr_text.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../core/app_prefs.dart';
@@ -361,7 +362,7 @@ class _TypingScreenState extends State<TypingScreen> {
         },
         style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w700, color: AppTheme.ink),
         decoration: InputDecoration(
-          hintText: '여기에 따라 쓰세요',
+          hintText: UiLang.tr('여기에 따라 쓰세요'),
           filled: true,
           fillColor: AppTheme.card,
           border: OutlineInputBorder(borderRadius: BorderRadius.circular(12), borderSide: const BorderSide(color: AppTheme.line)),

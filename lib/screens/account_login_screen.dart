@@ -1,4 +1,5 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
+import '../core/tr_text.dart';
 import 'package:sign_in_with_apple/sign_in_with_apple.dart';
 
 import '../core/theme.dart';
@@ -103,9 +104,9 @@ class _AccountLoginScreenState extends State<AccountLoginScreen> {
                     ),
                   ),
                   if (emailOpen) ...[
-                    TextField(controller: emailCtl, keyboardType: TextInputType.emailAddress, autocorrect: false, decoration: InputDecoration(hintText: '이메일')),
+                    TextField(controller: emailCtl, keyboardType: TextInputType.emailAddress, autocorrect: false, decoration: InputDecoration(hintText: UiLang.tr('이메일'))),
                     const SizedBox(height: 8),
-                    TextField(controller: pwCtl, obscureText: true, decoration: InputDecoration(hintText: '비밀번호'), onSubmitted: (_) => _goEmail()),
+                    TextField(controller: pwCtl, obscureText: true, decoration: InputDecoration(hintText: UiLang.tr('비밀번호')), onSubmitted: (_) => _goEmail()),
                     const SizedBox(height: 10),
                     FilledButton(onPressed: busy != null ? null : _goEmail, child: Text('로그인')),
                   ],

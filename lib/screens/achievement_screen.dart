@@ -1,4 +1,5 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
+import '../core/tr_text.dart';
 
 import '../core/platform.dart';
 import '../core/theme.dart';
@@ -149,7 +150,7 @@ class AchievementPane extends StatelessWidget {
             Text(a.emoji, style: const TextStyle(fontSize: 16)),
             const SizedBox(width: 8),
             Expanded(child: Text(a.title, style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w700, color: AppTheme.ink))),
-            Text('${a.done} / ${a.total}${a.unit}', style: const TextStyle(fontSize: 12, color: AppTheme.muted)),
+            Text('${a.done} / ${a.total}${UiLang.code == 'ko' ? a.unit : ' ${UiLang.tr(a.unit == '일' ? '일(날)' : a.unit)}'}', style: const TextStyle(fontSize: 12, color: AppTheme.muted)),
             const SizedBox(width: 8),
             SizedBox(width: 44, child: Text(a.complete ? '🏅' : '${a.pct}%', textAlign: TextAlign.right, style: TextStyle(fontSize: 14, fontWeight: FontWeight.w900, color: a.done == 0 ? AppTheme.muted : AppTheme.accentInk))),
           ]),

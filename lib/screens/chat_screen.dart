@@ -1,5 +1,6 @@
 import 'dart:async';
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
+import '../core/tr_text.dart';
 
 import '../core/app_prefs.dart';
 import '../core/speech_service.dart';
@@ -135,7 +136,7 @@ class _ChatScreenState extends State<ChatScreen> {
           IconButton(
             onPressed: _restart,
             icon: const Icon(Icons.replay_rounded, color: AppTheme.ink2),
-            tooltip: '처음부터',
+            tooltip: UiLang.tr('처음부터'),
           ),
         ]),
       );

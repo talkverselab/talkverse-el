@@ -1,7 +1,8 @@
 import 'word_flashcard_screen.dart';
 import 'dart:convert';
 
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
+import '../core/tr_text.dart';
 
 import '../core/app_prefs.dart';
 import '../core/speech_service.dart';
@@ -221,7 +222,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
                 Padding(
                   padding: const EdgeInsets.fromLTRB(12, 6, 12, 8),
                   child: Row(children: [
-                    _ModeButton(label: '절벽구간 단어만', selected: !_withConv, onTap: () => _mode(false)),
+                    _ModeButton(label: UiLang.tr('절벽구간 단어만'), selected: !_withConv, onTap: () => _mode(false)),
                     const SizedBox(width: 8),
                     _ModeButton(label: '회화 단어 포함 (+${_conv.length})', selected: _withConv, onTap: () => _mode(true)),
                   ]),

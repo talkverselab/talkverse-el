@@ -1,13 +1,22 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
+import '../core/tr_text.dart';
 
 import '../core/theme.dart';
 import 'home_shell_screen.dart';
+import 'ui_lang_select_screen.dart';
 
 /// 로그인/온보딩 — daydream 종이톤: 잉크 워드마크 + 둥근 인증 버튼.
 class LoginScreen extends StatelessWidget {
   const LoginScreen({super.key});
 
   void _enter(BuildContext context) {
+    // 처음이면 화면 언어부터 고른다(43개국 출시, 2026-12-03, vi d0b2495) — 고르면 이 함수로 돌아와 메인으로.
+    if (!UiLang.chosen) {
+      Navigator.of(context).push(MaterialPageRoute<void>(
+        builder: (c) => UiLangSelectScreen(onDone: () => _enter(c)),
+      ));
+      return;
+    }
     // 그리스어는 방언 선택 없이 바로 메인으로.
     Navigator.of(context).pushReplacement(
       PageRouteBuilder<void>(

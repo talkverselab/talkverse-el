@@ -1,5 +1,6 @@
 import 'usage_rate_tile.dart';
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
+import '../core/tr_text.dart';
 
 import '../account/account.dart';
 import '../account/entitlement.dart';

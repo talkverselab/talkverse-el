@@ -1,6 +1,7 @@
 import 'dart:convert';
 
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
+import '../core/tr_text.dart';
 
 import '../core/app_prefs.dart';
 import '../core/embed_env.dart';
@@ -152,7 +153,7 @@ class _NorthDiffScreenState extends State<NorthDiffScreen> {
             ]),
           ),
           IconButton(
-            tooltip: '듣기',
+            tooltip: UiLang.tr('듣기'),
             onPressed: () => speakPhrase(x.vi),
             icon: const Icon(Icons.volume_up, color: AppTheme.muted, size: 20),
           ),

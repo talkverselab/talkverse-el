@@ -1,6 +1,7 @@
 import 'dart:io';
 
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
+import '../core/tr_text.dart';
 
 import '../services/update_service.dart';
 
@@ -238,9 +239,9 @@ class _UpdateScreenState extends State<UpdateScreen> {
           ],
         );
       case _Stage.ready:
-        return _Button(label: '설치', color: cs.primary, onTap: _install);
+        return _Button(label: UiLang.tr('설치'), color: cs.primary, onTap: _install);
       case _Stage.available:
-        return _Button(label: '내려받아 설치', color: cs.primary, onTap: _download);
+        return _Button(label: UiLang.tr('내려받아 설치'), color: cs.primary, onTap: _download);
       case _Stage.checking:
         return const SizedBox(
           height: 46,
@@ -249,7 +250,7 @@ class _UpdateScreenState extends State<UpdateScreen> {
       case _Stage.idle:
       case _Stage.upToDate:
         return _Button(
-          label: '다시 확인',
+          label: UiLang.tr('다시 확인'),
           color: cs.secondary,
           onTap: _check,
         );

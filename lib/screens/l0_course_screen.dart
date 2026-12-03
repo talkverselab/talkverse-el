@@ -9,7 +9,8 @@ import '../services/script_sync.dart';
 import '../services/usage.dart';
 import 'dart:convert';
 
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
+import '../core/tr_text.dart';
 import 'package:http/http.dart' as http;
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -1024,7 +1025,7 @@ class _L0ReviewScreenState extends State<L0ReviewScreen> {
                   IconButton(
                     onPressed: () => speakPhrase(x.vi),
                     icon: const Icon(Icons.volume_up_rounded),
-                    tooltip: '다시 듣기',
+                    tooltip: UiLang.tr('다시 듣기'),
                   ),
                 ] else
                   const Text(

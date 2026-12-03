@@ -96,6 +96,7 @@ flutter:
     - assets/data/curriculum_el.json
     - assets/data/tone_drill.json
     - assets/data/grammar/
+    - assets/data/i18n/
     - assets/data/dialogues/
     - assets/data/dialogues/south/
     - assets/data/dialogues/north/

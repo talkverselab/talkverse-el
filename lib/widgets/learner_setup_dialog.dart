@@ -1,4 +1,5 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
+import '../core/tr_text.dart';
 
 import '../core/app_prefs.dart';
 import '../core/theme.dart';
@@ -26,7 +27,7 @@ Future<void> showLearnerSetupDialog(BuildContext context) async {
         content: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
           const Text('대사에서 내 이름이 나오는 자리에 들어갑니다. 「나」 탭에서 언제든 바꿀 수 있어요.', style: TextStyle(fontSize: 12.5, color: AppTheme.ink2, height: 1.4)),
           const SizedBox(height: 12),
-          TextField(controller: c, maxLength: 20, autofocus: true, decoration: const InputDecoration(hintText: '이름 (예: Minjun, Mina)', counterText: '')),
+          TextField(controller: c, maxLength: 20, autofocus: true, decoration: InputDecoration(hintText: UiLang.tr('이름 (예: Alex, Stella)'), counterText: '')),
           const SizedBox(height: 10),
           SegmentedButton<String>(
             segments: const [ButtonSegment(value: 'male', label: Text('남')), ButtonSegment(value: 'female', label: Text('여'))],

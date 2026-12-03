@@ -1,6 +1,7 @@
 import '../services/achievements.dart';
 import 'package:audioplayers/audioplayers.dart';
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
+import '../core/tr_text.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
 import '../core/embed_env.dart';
@@ -238,7 +239,7 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
                   style: TextStyle(fontSize: 12, color: AppTheme.ink2, fontFamily: AppTheme.mono)),
             ]),
           ),
-          IconButton(icon: const Icon(Icons.volume_up_rounded), color: AppTheme.accent, tooltip: '발음 듣기', onPressed: () => _play(u)),
+          IconButton(icon: const Icon(Icons.volume_up_rounded), color: AppTheme.accent, tooltip: UiLang.tr('발음 듣기'), onPressed: () => _play(u)),
         ]),
       );
 

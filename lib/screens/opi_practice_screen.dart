@@ -1,6 +1,7 @@
 import 'dart:convert';
 
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
+import '../core/tr_text.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../core/speech_service.dart';
@@ -194,7 +195,7 @@ class _OpiPracticeScreenState extends State<OpiPracticeScreen> {
           textInputAction: TextInputAction.done,
           onSubmitted: (v) => v.trim().isEmpty ? null : _answer(s['id'] as String, v.trim()),
           decoration: InputDecoration(
-            hintText: '예: Minsu',
+            hintText: UiLang.tr('예: Alex'),
             filled: true,
             fillColor: AppTheme.paper,
             border: OutlineInputBorder(borderRadius: BorderRadius.circular(12), borderSide: const BorderSide(color: AppTheme.line)),

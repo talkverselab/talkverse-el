@@ -3,6 +3,7 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:greek_universe/core/tr_text.dart' as tr;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:greek_universe/core/app_prefs.dart';
@@ -123,7 +124,7 @@ void main() {
     expect(find.text('건너뛰기'), findsOneWidget);
     await t.enterText(find.byKey(const ValueKey('kbd-input')), 'cảm');
     await t.pump();
-    expect((t.widget(find.byKey(const ValueKey('kbd-syl-0'))) as Text).style!.color, const Color(0xFF2FB37F));
+    expect((t.widget(find.byKey(const ValueKey('kbd-syl-0'))) as tr.Text).style!.color, const Color(0xFF2FB37F));
     expect(find.text('건너뛰기'), findsOneWidget);
     await t.enterText(find.byKey(const ValueKey('kbd-input')), 'Cảm ơn');
     await t.pump();

@@ -1,5 +1,6 @@
 import '../services/achievements.dart';
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
+import 'tr_text.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'embed_env.dart';
 

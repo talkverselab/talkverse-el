@@ -1,0 +1,42 @@
+{
+ "s": {
+  "1-1,518위": "Posizioni 1–1.518",
+  "1-253위": "Posizioni 1–253",
+  "1-824위": "Posizioni 1–824",
+  "3단계 · 뜻 4지선다 10문제": "Fase 3 · scegli il significato, 10 domande a risposta multipla",
+  "L2까지": "Fino a L2",
+  "Ελληνικά · 남성": "Ελληνικά · voce maschile",
+  "Ελληνικά · 여성": "Ελληνικά · voce femminile",
+  "강세": "Accento",
+  "그리스 문자 자판": "Tastiera greca",
+  "그리스 문자 자판 · L0 문장 따라 쓰기": "Tastiera greca · L0 copiare frasi",
+  "그리스어": "Greco",
+  "그리스어\n유니버스": "Greco\nUniverso",
+  "그리스어 유니버스": "Universo Greco",
+  "그리스어로 말해 보세요": "Prova a dirlo in greco",
+  "그리스어를 잘 못 해요.": "Non parlo molto bene il greco.",
+  "글쇠 뒤 모음 · 폰은 모음 길게": "Prima il tasto dell’accento, poi la vocale · su telefono, tieni premuta la vocale",
+  "낯선 글자 10개": "10 lettere sconosciute",
+  "두 모음을 따로 읽기": "Leggere due vocali separatamente",
+  "뜻 고르기 10문제씩. 틀린 단어는 다음에 먼저 나와요.": "Scegli il significato, 10 domande alla volta. Le parole sbagliate escono per prime la volta dopo.",
+  "뜻을 보고 그리스어로 말해 보기": "Guarda il significato e dillo in greco",
+  "로그인은 선택입니다. 계정 하나로 그리스어 유니버스와 다른 Talkverse 언어 앱, talkverse.uk 를 함께 씁니다.": "L’accesso è facoltativo. Con un solo account usi Universo Greco, le altre app di lingue Talkverse e talkverse.uk.",
+  "문자와 강세부터": "Prima le lettere e gli accenti",
+  "분음": "Dieresi",
+  "영어 할 줄 알아요?": "Parli inglese?",
+  "음성 인식을 쓸 수 없습니다. 마이크 권한과 기기의 음성 인식(그리스어) 설치를 확인해 주세요.": "Il riconoscimento vocale non è disponibile. Controlla il permesso del microfono e che il riconoscimento vocale (greco) sia installato sul dispositivo.",
+  "자주 쓰는 낱말 1,518위까지 · 20어 단원 · 그림 카드": "Fino alle 1.518 parole più usate · unità da 20 parole · carte illustrate",
+  "자주 쓰는 낱말 1,518위까지 · 분야별 묶음 · 묶음마다 플래시카드": "Fino alle 1.518 parole più usate · gruppi per argomento · flashcard per ogni gruppo",
+  "저는 외국에서 왔어요.": "Vengo dall’estero.",
+  "절벽 단어 L0~L3": "Parole scogliera L0~L3",
+  "집에 누구 있어요?": "C’è qualcuno in casa?",
+  "탭 → 그리스어": "Tocca → greco",
+  "한국어 → 그리스어로 말해보기": "Parla in coreano → greco",
+  "혀끝 + 윗니(이 사이)": "Punta della lingua + denti superiori (tra i denti)",
+  "휴대폰 키보드에 「그리스어」를 추가하세요. 강세 부호(΄)는 강세 글쇠를 먼저 누르고 모음을 칩니다. 끝 시그마 ς 는 자판에 따로 있어요.": "Aggiungi «Greco» alla tastiera del telefono. Per l’accento (΄), premi prima il tasto dell’accento, poi digita la vocale. Il sigma finale ς ha un tasto a parte."
+ },
+ "t": {
+  "Ελληνικά · {0}회": "Ελληνικά · {0} volte",
+  "소리 나는 곳 · {0}": "Luogo di articolazione · {0}"
+ }
+}
