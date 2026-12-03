@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """그리스어 절벽구간과 진행률 페이지 — 베트남어 페이지(vi tools/review/progress_vi.py)와 같은 틀.
-  python3 tools/review/progress_el.py <출력 HTML>
+  ~/corpus/el/venv/bin/python tools/review/progress_el.py <출력 HTML>   (simplemma 필요 — 회화 커버율)
 자료: tools/freq/cliff_el.py 의 빈도표(~/corpus/el/el_lemma.csv)·assets/data/cliff/words_el.json·tools/freq/cliff_el_options.json.
 절벽구간이 사용자 확정 전이라 「고를 안」 표를 맨 앞에 둔다. 회화·L0 문장이 생기면 ①② 칸을 채운다."""
 import csv, json, sys, html, datetime, pathlib, importlib.util
@@ -21,20 +21,29 @@ OUT = '학습범위 밖'
 learn = lambda a, b: [x for x in W if a <= x['rank'] <= b and not x.get('x')]
 excl = lambda a, b: [x for x in W if a <= x['rank'] <= b and x.get('x') and x['x'] != OUT]
 n = lambda v: f'{v:,}'
+# 회화 커버율(확정 후보 data/newconv/review/l*.txt — coverage_el.py 와 같은 셈)
+spec = importlib.util.spec_from_file_location('cov', ROOT / 'tools/newconv/coverage_el.py'); V = importlib.util.module_from_spec(spec); spec.loader.exec_module(V)
+import unicodedata
+EPS = V.episodes(sorted(str(p) for p in (ROOT / 'data/newconv/review').glob('l*.txt')))
+SEEN = set()
+for ep in EPS: SEEN |= set(V.lemmas(' '.join(ep['lines']), {unicodedata.normalize('NFC', ep['b'].lower())}))
+NEP = {k: sum(ep['id'].startswith(k.lower()) for ep in EPS) for k in ('L1', 'L2', 'L3')}
 
 # ① 레벨의 뜻과 회화 목표(소수언어: L3 까지, L1 20편·L2 30편, L3 주제별)
 GOAL = [('L0', 'c0', '화자들이 가장 많이 쓰는 문장', '자주 쓰는 문장', '아직 없음', '절벽구간 확정 뒤 초안'),
-        ('L1', 'c2', '챗으로 갈 수 있는 교두보', '짧은 채팅(8턴)', '0편', '0 / 20편'),
-        ('L2', 'c3', '친구를 만들 수 있는 교두보', '연애 위주의 긴 채팅·대화(12턴)', '0편', '0 / 30편'),
+        ('L1', 'c2', '챗으로 갈 수 있는 교두보', '짧은 채팅(8턴)', f"{NEP['L1']}편(검수 끝, 앱 반영 전)", f"{NEP['L1']} / 20편"),
+        ('L2', 'c3', '친구를 만들 수 있는 교두보', '연애 위주의 긴 채팅·대화(12턴)', f"{NEP['L2']}편", f"{NEP['L2']} / 30편"),
         ('L3', 'c5', '일상 회화 가능', '장면 회화 — 턴 수 제한 없이 주제별로', '0편', '주제별(편 수 미정)')]
 g_rows = ''.join(f'<tr><th><span class="dot {c}"></span>{l}</th><td class="tx">{m}</td><td class="tx">{f}</td><td>{now}</td><td class="tx">{goal}</td><td class="tx">기기 음성</td></tr>' for l, c, m, f, now, goal in GOAL)
 
 # ② 레벨별 낱말 목표
 def wrow(l, c, a, b, plan):
     L = len(learn(a, b)); X = len(excl(a, b)); goal = round(L * 0.95)
-    return (f'<tr><th><span class="dot {c}"></span>{l}</th><td>{"문장 0개" if l == "L0" else "0편"}</td><td>{plan}</td><td>{n(L)}</td><td>{X}</td><td>{n(goal)}</td>'
-            f'<td class="m"><div class="mt"><span class="{c}" style="width:0%"></span></div><span class="mv">0/{n(goal)} · 0%</span></td><td>{n(goal)}</td>'
-            f'<td class="m"><div class="mt"><span class="{c}" style="width:0%"></span></div><span class="mv">0/{n(L)} · 0%</span></td></tr>')
+    hit = len(V.POOL[l] & SEEN); pg = min(hit / goal * 100, 100) if goal else 0; pl = hit / L * 100 if L else 0
+    have = '문장 0개 · 회화에서 만남' if l == 'L0' else f"{NEP[l]}편"
+    return (f'<tr><th><span class="dot {c}"></span>{l}</th><td>{have}</td><td>{plan}</td><td>{n(L)}</td><td>{X}</td><td>{n(goal)}</td>'
+            f'<td class="m"><div class="mt"><span class="{c}" style="width:{pg:.1f}%"></span></div><span class="mv">{n(hit)}/{n(goal)} · {pg:.0f}%</span></td><td>{n(max(goal - hit, 0))}</td>'
+            f'<td class="m"><div class="mt"><span class="{c}" style="width:{pl:.1f}%"></span></div><span class="mv">{n(hit)}/{n(L)} · {pl:.1f}%</span></td></tr>')
 w_rows = wrow('L0', 'c0', 1, B, '문장(개수 미정)') + wrow('L1', 'c2', B + 1, E1, '20편<span class="sub">새 20</span>') + wrow('L2', 'c3', E1 + 1, E2, '30편<span class="sub">새 30</span>') + wrow('L3', 'c5', E2 + 1, E3, '주제별')
 
 # ③ 고를 안
@@ -99,6 +108,7 @@ css = css.replace('family=Be+Vietnam+Pro', 'family=Inter').replace('"Be Vietnam 
 css += '''<style>.mt{display:inline-block;width:70px;height:8px;border-radius:4px;background:var(--line);overflow:hidden;vertical-align:middle;margin-right:6px}.mt span{display:block;height:100%}.mv{font-size:12px;color:var(--mut)}td.m{white-space:nowrap;text-align:left}
 .sub{display:block;font-size:11px;color:var(--mut);font-weight:400}td.tx{text-align:left;white-space:normal;min-width:120px}tr.on th,tr.on td{background:color-mix(in srgb,var(--c3) 12%,transparent)}
 .note{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--c1);border-radius:6px;padding:12px 14px}a{color:var(--c3)}</style>'''
+REVIEW_NOTE = f"L1 {NEP['L1']}편 확정 후보 — 앱·음성 반영 전. 줄마다 출처: 젬마 그대로 · 젬마를 Claude 가 고침 · 밑글, Gemini 지적을 받은 줄은 +gemini." if EPS else '리뷰 페이지 없음 — 초안 0편.'
 now = datetime.datetime.now().strftime('%Y년 %-m월 %-d일 %H:%M')
 page = f'''<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>그리스어 절벽구간과 진행률</title>
@@ -108,10 +118,10 @@ page = f'''<!DOCTYPE html>
 <section><h2>레벨의 뜻과 회화 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">뜻</th><th style="text-align:left">형식</th><th>지금 있는 것</th><th style="text-align:left">새로 쓰는 회화 / 목표</th><th style="text-align:left">음성</th></tr></thead><tbody>{g_rows}</tbody></table></div>
 <p class="mut" style="margin-top:10px">소수언어 계획(L1 20편 × 8턴 · L2 30편 × 12턴 · L3 는 턴 수 제한 없이 주제별)을 따릅니다. 그리스어는 옛 회화가 없어 모두 새로 씁니다. 회화는 Claude 밑글 → 젬마 다듬기 → Claude 검토 → Gemini 검수 순서로 씁니다. 녹음이 없어 지금은 기기 음성으로 읽습니다.</p>
-<h2 style="margin-top:20px">새 회화 리뷰 진행</h2><p class="mut">리뷰 페이지 없음 — 초안 0편.</p></section>
+<h2 style="margin-top:20px">새 회화 리뷰 진행</h2><p class="mut">{e(REVIEW_NOTE)}</p></section>
 <section><h2>레벨별 낱말 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th>회화 편 수(지금)</th><th>회화 편 수(예정)</th><th>학습 낱말</th><th>제외</th><th>목표(95%)</th><th style="text-align:left">그 레벨까지 배우면서 만나는 낱말 / 목표</th><th>더 넣을 낱말</th><th style="text-align:left">전체 회화 어디에든 나오는 낱말</th></tr></thead><tbody>{w_rows}</tbody></table></div>
-<p class="mut" style="margin-top:10px">「그 레벨까지 배우면서 만나는 낱말」은 L0 문장과 그 레벨까지의 회화를 모두 공부한 사람이 그 레벨 학습 낱말 가운데 한 번이라도 본 낱말 수입니다. 아직 문장·회화가 없어 모두 0 입니다.</p></section>
+<p class="mut" style="margin-top:10px">「그 레벨까지 배우면서 만나는 낱말」은 L0 문장과 그 레벨까지의 회화를 모두 공부한 사람이 그 레벨 학습 낱말 가운데 한 번이라도 본 낱말 수입니다. 지금은 L1 회화 확정 후보 20편(Claude 밑글 → 젬마 → Claude 검토 → Gemini 검수)으로 셉니다. L0 문장은 아직 없습니다.</p></section>
 <h1 style="margin-top:14px">절벽구간</h1>
 <section><h2>견준 안 — 상위 {n(N)}개 안으로 확정</h2>
 <div class="tw"><table><thead><tr><th>모집단</th><th>L0 끝</th><th>L1 끝</th><th>L2 끝</th><th>L3 끝</th><th>L3 까지 학습 낱말</th><th>전체 누적 L0 · L1 · L2 · L3</th><th>모집단이 덮는 몫</th></tr></thead><tbody>{o_rows}</tbody></table></div>
