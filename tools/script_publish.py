@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """원고를 서버에 올려 깔린 앱이 심사·새 빌드 없이 받게 한다(사용자 지시 2026-11-17). 규격 = docs/CONTENT_SYNC.md §6.
 
-대상: 회화 `assets/data/dialogues/**.json`(남부·북부 편 + 편 목록 index.json + 옛 R1·R2·플러팅 묶음) + 언어감각 과정 `assets/data/grammar/sense_course.json`. 일본어앱 도구를 베트남어판으로(2026-11-18).
+대상: 회화 `assets/data/dialogues/**.json`(남부·북부 편 + 편 목록 index.json + 옛 R1·R2·플러팅 묶음) + 언어감각 과정 `assets/data/grammar/sense_course.json`. 일본어앱 도구 → 베트남어판 → 그리스어판(2026-12-03, 서버 자리 script/el).
 앱 안 기준표 `assets/data/script_rev.json`(rev·파일별 sha1 앞 12자리)과 지금 파일을 견주어 바뀐 것만 올린다.
 
   python3 tools/script_publish.py             # 무엇이 바뀌었는지만 본다(아무것도 안 올림)
   python3 tools/script_publish.py --publish   # 턴 번호 잠금 검사 → 바뀐 파일을 R2 에 → index.json → 기준표 rev+1 (기준표는 커밋할 것)
   python3 tools/script_publish.py --init      # 처음 한 번: 지금 상태를 rev 1 기준표로 찍고 index.json 만 올림
 
-서버: R2 `talkverse-art` 의 `script/vi/<경로>` · 앱이 읽는 주소 `https://auth.talkverse.uk/art/script/vi/<경로>`.
+서버: R2 `talkverse-art` 의 `script/el/<경로>` · 앱이 읽는 주소 `https://auth.talkverse.uk/art/script/el/<경로>`.
 앱은 서버 rev 가 앱 안 rev 보다 클 때만 받는다 — 올린 뒤에 만든 빌드는 같은 rev 를 싣고 나가므로 다시 받지 않는다.
 편을 지우면 index 에서 빠져 앱에서 숨는다. 턴 번호·편 id 는 다시 매기지 말 것(tools/turn_lock.py).
 """
@@ -24,13 +24,13 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'assets/data'
 BASE = DATA / 'script_rev.json'
 BUCKET = 'talkverse-art'
-PREFIX = 'script/vi'
+PREFIX = 'script/el'
 
 
 def current():
     # 문법 파트(언어감각·종결사·기능어)도 서버 원고로 — 2026-11-23 사용자 지시 「스텝 10까지 미리 만들고 DB 업데이트로 갱신」
     paths = sorted(glob.glob(str(DATA / 'dialogues/**/*.json'), recursive=True)) + sorted(
-        p for d in ('grammar', 'particles', 'functionwords', 'cliff', 'sentences') for p in glob.glob(str(DATA / d / '**/*.json'), recursive=True)) + [str(DATA / 'map_places.json')]
+        p for d in ('grammar', 'particles', 'functionwords', 'cliff', 'sentences', 'opi') for p in glob.glob(str(DATA / d / '**/*.json'), recursive=True)) + [str(DATA / 'map_places.json')]
     out = {}
     for p in paths:
         b = Path(p).read_bytes()

@@ -4,7 +4,7 @@ _2026-12-03 시작. 사용자 지시 「베트남어 최신 빌드 가져와서 
 
 ## 운영 사실
 - 이름: Android applicationId `com.talkverse.el`(namespace·Kotlin 패키지는 vi 것 그대로) · iOS 번들 ID `com.talkverse.el` · 표시 이름 「그리스어 유니버스」 / Greek Universe.
-- Zealot 앱 이름 **「그리스어유니버스」** — 빌드 1: https://apps.talkverse.uk/3CRLK/887
+- Zealot 앱 이름 **「그리스어유니버스」** — 빌드 1(베트남어 내용): https://apps.talkverse.uk/3CRLK/887 · 빌드 2(그리스어 내용, 12-03): https://apps.talkverse.uk/3CRLK/890 · PC 백업 `D:\OneDrive\app project\greek_universe\greek_universe-latest.apk`
 - 서명: `android/key.properties` 없음 → M6 `~/.android/debug.keystore`(Doppler `ANDROID_DEBUG_KEYSTORE_B64`)로 서명. 새 키를 만들지 않았다.
 - 빌드: `flutter build apk --release --build-number=<N>` → `~/bin/zealot-upload build/app/outputs/flutter-apk/app-release.apk "그리스어유니버스" -c "<한 줄>"`.
 - git: 로컬 저장소만 있다(원격 없음). GitHub `talkverselab/talkverse-el` 은 아직 없다 — 만들지는 사용자가 정한다. 앱 안 업데이트 확인은 그 주소를 보게 바꿔 두었다(지금은 없는 주소라 조용히 실패).
@@ -25,3 +25,4 @@ _2026-12-03 시작. 사용자 지시 「베트남어 최신 빌드 가져와서 
 - 글꼴은 Inter(그리스 문자 포함). 독음 κ π τ = ㄲ ㅃ ㄸ.
 - 12-03 L1 밑글 20편(160줄) `data/newconv/draft/l1.txt`, 계획 `data/newconv/plan_l1.tsv`. 커버율 `~/corpus/el/venv/bin/python tools/newconv/coverage_el.py data/newconv/draft/l1.txt --ep --miss L1` → L0 95.1% · L1 81.0%(170/210). 이름은 `data/newconv/names.txt` 에 넣어 셈에서 뺀다.
 - 젬마: `python3 tools/newconv/gemma_para_el.py data/newconv/draft/l1.txt` → `data/newconv/gemma/<id>.json`. **uk 「젬마 시작」 뒤에만** 돌리고, 다 받으면 uk 에 「젬마 끝」. 검토본은 `data/newconv/review/l1.txt`(줄 끝에 출처 gemma / gemma+claude / draft) → Gemini 검수 → 커밋.
+- 12-03 vi 일주일 체크리스트(`~/talkverse/vi/docs/WEEK_CHECKLIST_20261203.md`) 확인: 1장 서버 갱신 11가지는 vi 7690f90 복사본이라 코드가 다 있음(서버 자리 `art/el`·`script/el`·`api/curriculum/el`·`video/el` — 12-03 기준 비어 있음). 빠져 있던 것: 원고 올리기 도구가 `script/vi` 를 가리킴 → `script/el` + `opi` 폴더 추가, 영상 올리기 `video/el`, Zealot 이름, iOS 번들 ID 주석. 그리스어에 없는 것(사용자 확인 대기): OPI·OPIc 메뉴, 부록(수능 어휘), 남자판·여자판, iOS 앱 레코드.
