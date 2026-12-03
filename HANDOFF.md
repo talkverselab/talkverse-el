@@ -7,7 +7,7 @@ _2026-12-03 시작. 사용자 지시 「베트남어 최신 빌드 가져와서 
 - Zealot 앱 이름 **「그리스어유니버스」** — 빌드 1(베트남어 내용): https://apps.talkverse.uk/3CRLK/887 · 빌드 2(그리스어 내용, 12-03): https://apps.talkverse.uk/3CRLK/890 · PC 백업 `D:\OneDrive\app project\greek_universe\greek_universe-latest.apk`
 - 서명: `android/key.properties` 없음 → M6 `~/.android/debug.keystore`(Doppler `ANDROID_DEBUG_KEYSTORE_B64`)로 서명. 새 키를 만들지 않았다.
 - 빌드: `flutter build apk --release --build-number=<N>` → `~/bin/zealot-upload build/app/outputs/flutter-apk/app-release.apk "그리스어유니버스" -c "<한 줄>"`.
-- git: 원격 `origin` = GitHub `talkverselab/talkverse-el`(비공개, 12-03 만듦). 앱 안 업데이트 확인은 그 주소를 보게 바꿔 두었다(비공개 저장소라 앱에서는 읽지 못해 조용히 실패).
+- git: 원격 `origin` = GitHub `talkverselab/talkverse-el`(12-03 만듦, 같은 날 사용자 「공개로 해」로 공개). 앱 안 업데이트 확인은 그 주소를 보게 바꿔 두었다(릴리스를 아직 올리지 않아 조용히 실패).
 - Gemini 크롬: M4 9268 `~/chrome-gemini-el`(이 세션 전용, 구글 로그인은 사용자가 직접). 작업이 끝나면 직접 끈다.
 
 ## 정해진 것
