@@ -35,13 +35,12 @@ class DialogueLevel {
     DialogueLevel('L1', 'L1 · 챗으로 갈 수 있는 교두보', '짧은 채팅 · 한 편 8줄', '🌱', DialogueRepository.fresh),
     DialogueLevel('L2', 'L2 · 친구를 만들 수 있는 교두보', '친구와의 긴 대화', '💬', DialogueRepository.fresh),
     DialogueLevel('L3', 'L3 · 일상 회화 가능', '카페·가게·길·회사의 장면 회화', '☕', DialogueRepository.fresh),
-    DialogueLevel('L4', 'L4 · 원하는 분야의 이야기', '여행·생활·연애·친구·일 주제별 회화', '🧭', DialogueRepository.fresh),
   ];
 }
 
 /// 주제 다섯 개(사용자 2026-12-02 「우리가 먼저 정한 5개 도메인으로 주제목록」): 여행 · 생활 · 연애 · 친구·문화 · 일·공부.
 /// 편의 주제 = 편 파일 폴더 이름(옛 챗 대화는 topic)이고, 여기서 다섯 주제 가운데 하나로 묶는다.
-/// 기본값은 아래 표, 서버 원고 `cliff/levels_vi.json` 의 `domains` 가 있으면 그것을 쓴다(새 빌드 없이 이름·순서·묶음을 바꿈).
+/// 기본값은 아래 표, 서버 원고 `cliff/levels_el.json` 의 `domains` 가 있으면 그것을 쓴다(새 빌드 없이 이름·순서·묶음을 바꿈).
 class Domains {
   static List<String> order = ['travel', 'life', 'love', 'friends', 'work'];
   static Map<String, String> label = {'travel': '여행', 'life': '생활', 'love': '연애', 'friends': '친구·문화', 'work': '일·공부'};
@@ -58,7 +57,7 @@ class Domains {
     if (_loaded) return;
     _loaded = true;
     try {
-      final j = (jsonDecode(await ScriptSync.instance.load('cliff/levels_vi.json')) as Map<String, dynamic>)['domains'] as Map<String, dynamic>?;
+      final j = (jsonDecode(await ScriptSync.instance.load('cliff/levels_el.json')) as Map<String, dynamic>)['domains'] as Map<String, dynamic>?;
       if (j == null) return;
       final list = (j['list'] as List).cast<Map<String, dynamic>>();
       order = [for (final d in list) d['key'] as String];

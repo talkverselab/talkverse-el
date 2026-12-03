@@ -2,7 +2,7 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:vietnamese_universe/widgets/abstract_glyph.dart';
+import 'package:greek_universe/widgets/abstract_glyph.dart';
 
 /// 추상어 선·화살표 그림 원고 — 모든 낱말이 그려지고(예외 없음), 아는 도형 이름만 쓴다.
 void main() {

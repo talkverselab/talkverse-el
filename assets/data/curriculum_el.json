@@ -1,0 +1,45 @@
+{
+ "lang": "el",
+ "rev": 1,
+ "stages": [
+  {
+   "n": 1,
+   "title": "1단계",
+   "desc": "여행·일상 기초 회화",
+   "dialogueIds": [],
+   "pick": [
+    3,
+    5,
+    10
+   ],
+   "pass": 80,
+   "daily": {
+    "light": 1,
+    "normal": 2,
+    "focus": 3
+   },
+   "free": true
+  },
+  {
+   "n": 2,
+   "title": "2단계",
+   "desc": "언어교류앱 채팅",
+   "dialogueIds": [],
+   "pick": [
+    3,
+    5,
+    10
+   ],
+   "pass": 80,
+   "daily": {
+    "light": 1,
+    "normal": 2,
+    "focus": 3
+   },
+   "free": false
+  }
+ ],
+ "prep": [],
+ "freeSteps": 2,
+ "freeSenseLevels": 5
+}

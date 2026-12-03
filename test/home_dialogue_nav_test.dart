@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:vietnamese_universe/data/models/dialogue.dart';
-import 'package:vietnamese_universe/data/repositories/dialogue_repository.dart';
-import 'package:vietnamese_universe/screens/dialogue_home_screen.dart';
-import 'package:vietnamese_universe/screens/home_shell_screen.dart';
+import 'package:greek_universe/data/models/dialogue.dart';
+import 'package:greek_universe/data/repositories/dialogue_repository.dart';
+import 'package:greek_universe/screens/dialogue_home_screen.dart';
+import 'package:greek_universe/screens/home_shell_screen.dart';
 
 /// 2026-11-25 「일본어 앱처럼 · 회화 도메인은 레벨에 들어가면 · 플러팅·문장 카드는 회화 사이사이」.
 void main() {

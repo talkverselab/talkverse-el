@@ -35,7 +35,7 @@ class SpeechService {
 
   Future<void> _initTts() async {
     if (_ttsReady) return;
-    await _tts.setLanguage('vi-VN');
+    await _tts.setLanguage('el-GR');
     await _tts.setSpeechRate(0.45);
     await _tts.setPitch(1.0);
     _ttsReady = true;

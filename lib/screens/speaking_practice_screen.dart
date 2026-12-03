@@ -17,16 +17,16 @@ import 'dialogue_home_screen.dart' show domainEmoji, domainLabel;
 
 /// 학습한 회화가 없을 때의 예시 10문장 — 자주 쓰는 문장(L0)에서 고른, 남부·북부가 같은 말.
 const _samples = [
-  SpeakLine(1, 'Anh tên là gì?', '안 뗀 라 이?', '이름이 뭐예요?'),
-  SpeakLine(2, 'Anh muốn ăn gì?', '안 무온 안 이?', '뭐 먹고 싶어요?'),
-  SpeakLine(3, 'Nhà vệ sinh ở đâu?', '냐 베 씬 어 더우?', '화장실 어디예요?'),
-  SpeakLine(4, 'Cái này ăn được không?', '까이 나이 안 득 콩?', '이거 먹어도 돼요?'),
-  SpeakLine(5, 'Cho em thêm chút nữa.', '쪼 엠 템 쭛 느어.', '조금만 더 주세요.'),
-  SpeakLine(6, 'Có ai ở nhà không?', '꼬 아이 어 냐 콩?', '집에 사람 있어요?'),
-  SpeakLine(7, 'Nói chậm chút được không?', '노이 쩜 쭛 득 콩?', '좀 천천히 말해 줄래요?'),
-  SpeakLine(8, 'Em là người nước ngoài.', '엠 라 응어이 느억 응오아이.', '저는 외국 사람이에요.'),
-  SpeakLine(9, 'Em không biết nói tiếng Việt.', '엠 콩 비엣 노이 띠엥 비엣.', '저 베트남어 못 해요.'),
-  SpeakLine(10, 'Anh nói tiếng Anh được không?', '안 노이 띠엥 안 득 콩?', '영어 하실 수 있어요?'),
+  SpeakLine(1, 'Πώς σε λένε;', '포스 세 레네?', '이름이 뭐예요?'),
+  SpeakLine(2, 'Τι θέλεις να φας;', '띠 쎌리스 나 파스?', '뭐 먹고 싶어요?'),
+  SpeakLine(3, 'Πού είναι η τουαλέτα;', '뿌 이네 이 뚜알레따?', '화장실 어디예요?'),
+  SpeakLine(4, 'Μπορώ να το φάω αυτό;', '보로 나 또 파오 아프또?', '이거 먹어도 돼요?'),
+  SpeakLine(5, 'Λίγο ακόμα, παρακαλώ.', '리고 아꼬마, 빠라깔로.', '조금만 더 주세요.'),
+  SpeakLine(6, 'Είναι κανείς στο σπίτι;', '이네 까니스 스또 스삐띠?', '집에 누구 있어요?'),
+  SpeakLine(7, 'Μπορείς να μιλάς πιο αργά;', '보리스 나 밀라스 삐오 아르가?', '좀 천천히 말해 줄래요?'),
+  SpeakLine(8, 'Είμαι από το εξωτερικό.', '이메 아뽀 또 엑소떼리꼬.', '저는 외국에서 왔어요.'),
+  SpeakLine(9, 'Δεν μιλάω καλά ελληνικά.', '덴 밀라오 깔라 엘리니까.', '그리스어를 잘 못 해요.'),
+  SpeakLine(10, 'Μιλάς αγγλικά;', '밀라스 앙글리까?', '영어 할 줄 알아요?'),
 ];
 
 /// 단계별 제한 시간(초).
@@ -73,7 +73,7 @@ class SpeakMedals {
 }
 
 /// 문장 말하기 — 한국어앱의 같은 화면을 옮김(2026-12-02 사용자 지시).
-/// 한국어 뜻을 보고 베트남어로 말한다. 세트 = 내가 학습한 회화(끝까지 들은 편 + 마지막으로 연 편)마다 하나.
+/// 한국어 뜻을 보고 그리스어로 말한다. 세트 = 내가 학습한 회화(끝까지 들은 편 + 마지막으로 연 편)마다 하나.
 class SpeakingPracticeScreen extends StatefulWidget {
   /// 회화를 막 끝내고 들어왔을 때 그 편(`저장소키:id`)을 맨 위에 둔다.
   final String? focus;
@@ -336,7 +336,7 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
       if (!mounted) return;
       setState(() {
         _phase = _Phase.error;
-        _error = '음성 인식을 쓸 수 없습니다. 마이크 권한과 기기의 음성 인식(베트남어) 설치를 확인해 주세요.';
+        _error = '음성 인식을 쓸 수 없습니다. 마이크 권한과 기기의 음성 인식(그리스어) 설치를 확인해 주세요.';
       });
       return;
     }
@@ -404,7 +404,7 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
       _pass = pass;
       _phase = _Phase.judged;
     });
-    _delay = Timer(const Duration(seconds: 3), _next); // 판정 문구와 베트남어 문장을 3초 보여 준다
+    _delay = Timer(const Duration(seconds: 3), _next); // 판정 문구와 그리스어 문장을 3초 보여 준다
   }
 
   /// 건너뛰기 — 이 문장은 틀린 것으로 적고 바로 다음 문장으로.

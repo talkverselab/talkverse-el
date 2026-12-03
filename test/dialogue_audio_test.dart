@@ -2,10 +2,10 @@ import 'dart:convert';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:vietnamese_universe/core/app_prefs.dart';
-import 'package:vietnamese_universe/data/models/dialogue.dart';
-import 'package:vietnamese_universe/services/content_sync.dart';
-import 'package:vietnamese_universe/services/dialogue_audio.dart';
+import 'package:greek_universe/core/app_prefs.dart';
+import 'package:greek_universe/data/models/dialogue.dart';
+import 'package:greek_universe/services/content_sync.dart';
+import 'package:greek_universe/services/dialogue_audio.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();

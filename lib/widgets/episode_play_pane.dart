@@ -377,7 +377,7 @@ class _ControlBar extends StatelessWidget {
     final subs = Row(mainAxisSize: MainAxisSize.min, children: [
       const Text('자막', style: TextStyle(fontSize: 12, fontWeight: FontWeight.w800, color: AppTheme.ink)),
       const SizedBox(width: 4),
-      chip('베트남어', true, null, fixed: true),
+      chip('그리스어', true, null, fixed: true),
       chip('독음', showRead, onRead),
       chip('한국어', showKo, onKo),
       const SizedBox(width: 8),

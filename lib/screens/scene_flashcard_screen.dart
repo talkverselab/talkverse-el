@@ -287,7 +287,7 @@ class _SceneFlashcardScreenState extends State<SceneFlashcardScreen>
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              const Text('한국어 → 베트남어로 말해보기',
+              const Text('한국어 → 그리스어로 말해보기',
                   style: TextStyle(
                       color: AppTheme.muted,
                       fontSize: 13,
@@ -318,7 +318,7 @@ class _SceneFlashcardScreenState extends State<SceneFlashcardScreen>
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Text('Tiếng Việt · ${c.focus}',
+            Text('Ελληνικά · ${c.focus}',
                 textAlign: TextAlign.center,
                 style: TextStyle(
                     color: AppTheme.washed.withValues(alpha: 0.7),

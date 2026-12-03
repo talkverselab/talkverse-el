@@ -2,13 +2,13 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:vietnamese_universe/screens/appendix_screen.dart';
-import 'package:vietnamese_universe/screens/opi_practice_screen.dart';
-import 'package:vietnamese_universe/screens/sense_course_screen.dart';
+import 'package:greek_universe/screens/appendix_screen.dart';
+import 'package:greek_universe/screens/opi_practice_screen.dart';
+import 'package:greek_universe/screens/sense_course_screen.dart';
 
 void main() {
   test('실전연습: 고른 답으로 베트남어·한국어 답안이 채워지고 조사가 받침에 맞는다', () {
-    final j = jsonDecode(File('assets/data/opi/practice_vi.json').readAsStringSync()) as Map<String, dynamic>;
+    final j = jsonDecode(File('assets/data/opi/practice_el.json').readAsStringSync()) as Map<String, dynamic>;
     final topics = (j['topics'] as List).cast<Map<String, dynamic>>();
     expect(topics.length, greaterThanOrEqualTo(8));
     for (final t in topics) {
@@ -56,7 +56,7 @@ void main() {
   });
 
   test('말하기 시험 낱말: 단원마다 묶음 이름과 낱말·뜻이 있다', () {
-    final j = jsonDecode(File('assets/data/wordsets/opi_vi.json').readAsStringSync()) as Map<String, dynamic>;
+    final j = jsonDecode(File('assets/data/wordsets/opi_el.json').readAsStringSync()) as Map<String, dynamic>;
     final units = (j['units'] as List).cast<Map<String, dynamic>>();
     expect(units.length, greaterThan(20));
     for (final u in units) {
@@ -96,7 +96,7 @@ void main() {
   });
 
   test('수능 기본 어휘: 두 판의 낱말 수와 뜻·독음', () {
-    final all = CsatWord.parse(File('assets/data/wordsets/csat_vi.json').readAsStringSync());
+    final all = CsatWord.parse(File('assets/data/wordsets/csat_el.json').readAsStringSync());
     expect(all.where((w) => w.y22).length, 856);
     expect(all.where((w) => w.y15).length, 828);
     expect(all.every((w) => w.ko.isNotEmpty && w.reading.isNotEmpty && !w.reading.contains('?')), isTrue);

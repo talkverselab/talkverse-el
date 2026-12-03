@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:vietnamese_universe/embed.dart';
-import 'package:vietnamese_universe/screens/splash_screen.dart';
+import 'package:greek_universe/embed.dart';
+import 'package:greek_universe/screens/splash_screen.dart';
 
 void main() {
   group('Talkverse 앱', () {

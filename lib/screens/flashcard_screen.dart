@@ -39,7 +39,7 @@ class _FlashcardScreenState extends State<FlashcardScreen>
     (8, '8단계 · 데이트'),
   ];
 
-  // 호칭 관계 프리셋(코어 5종). vi_r1_sentences.json 의 variants.rel 과 일치.
+  // 호칭 관계 프리셋(코어 5종). el_r1_sentences.json 의 variants.rel 과 일치.
   // (rel, 칩라벨=베트남어 짝, 한국어 설명)
   static const _rels = [
     ('peer', 'tôi·bạn', '또래·중립'),
@@ -335,7 +335,7 @@ class _FlashcardScreenState extends State<FlashcardScreen>
                       fontWeight: FontWeight.w800,
                       height: 1.3)),
               const SizedBox(height: 16),
-              Text('탭 → 베트남어',
+              Text('탭 → 그리스어',
                   style: TextStyle(
                       color: AppTheme.muted.withValues(alpha: 0.7),
                       fontSize: 13)),
@@ -354,7 +354,7 @@ class _FlashcardScreenState extends State<FlashcardScreen>
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             // freq=0 은 코퍼스 빈도가 없는 문장(플러팅 팩) — 횟수 숨김.
-            Text(s.freq > 0 ? 'Tiếng Việt · ${s.freq}회' : 'Tiếng Việt',
+            Text(s.freq > 0 ? 'Ελληνικά · ${s.freq}회' : 'Ελληνικά',
                 style: TextStyle(
                     color: Colors.white.withValues(alpha: 0.7),
                     fontSize: 12,

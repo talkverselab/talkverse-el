@@ -3,9 +3,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:integration_test/integration_test.dart';
-import 'package:vietnamese_universe/core/app_prefs.dart';
-import 'package:vietnamese_universe/core/theme.dart';
-import 'package:vietnamese_universe/screens/home_shell_screen.dart';
+import 'package:greek_universe/core/app_prefs.dart';
+import 'package:greek_universe/core/theme.dart';
+import 'package:greek_universe/screens/home_shell_screen.dart';
 
 void main() {
   final binding = IntegrationTestWidgetsFlutterBinding.ensureInitialized();

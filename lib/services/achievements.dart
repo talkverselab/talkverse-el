@@ -1,4 +1,3 @@
-import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -11,7 +10,6 @@ import '../screens/keyboard_practice_screen.dart';
 import '../screens/l0_course_screen.dart';
 import '../screens/sense_course_screen.dart';
 import '../screens/word_freq_screen.dart' show cliffUnitCount;
-import 'pitch_coach.dart';
 
 /// 한 갈래의 달성률 — 한 것 / 전체.
 class AchArea {
@@ -155,19 +153,6 @@ class Achieve {
     final kb = await _safe(() async => (await KeyboardData.load()).length, 0);
     final kbDone = (await KeyboardProgress.done()).length.clamp(0, kb == 0 ? 9999 : kb);
 
-    // 성조연습 — 한 번이라도 말해 본 낱말
-    final tone = await _safe(() => PitchCoach.instance.data(), null);
-    final toneWords = <String>{
-      if (tone != null)
-        for (final c in tone.combos)
-          if (!(south && c.cell.contains('5')))
-            for (final w in c.words) w.vi,
-    };
-    var toneDone = 0;
-    try {
-      final j = jsonDecode(p.getString(pk('pitch_coach_days_v1')) ?? '{}') as Map<String, dynamic>;
-      toneDone = toneWords.where((w) => (j[w] as List?)?.isNotEmpty ?? false).length;
-    } catch (_) {}
 
     // 절벽 단어 — 플래시카드를 끝낸 묶음
     final cliffUnits = (await marks('cliff_unit')).length;
@@ -178,11 +163,10 @@ class Achieve {
 
     final areas = [
       AchArea('alpha', '🔤', '글자와 발음', alphaSeen.length, alphaAll.length, '칸'),
-      AchArea('tone', '🎙️', '성조연습', toneDone, toneWords.length, '낱말'),
       AchArea('keyboard', '⌨️', '키보드 연습', kbDone, kb, '묶음'),
       AchArea('sense', '🧠', '언어감각 익히기(3번씩)', senseDone, sense, '번'),
       AchArea('l0', '🗣️', 'L0 자주 쓰는 문장', l0Done, l0Days, '일'),
-      for (final lv in ['L1', 'L2', 'L3', 'L4'])
+      for (final lv in ['L1', 'L2', 'L3'])
         if (tt(lv) > 0) AchArea('dlg_$lv', '💬', '$lv 회화', dn(lv), tt(lv), '편'),
       AchArea('cliff', '⛰️', '절벽 단어', cliffUnits.clamp(0, cliffAll), cliffAll, '묶음'),
     ];
@@ -190,8 +174,6 @@ class Achieve {
     final badges = [
       AchBadge('alpha1', '🔡', '낯선 글자 7개', '글자와 발음 1단계를 모두 듣기', step1.isNotEmpty && alphaSeen.containsAll(step1)),
       AchBadge('alpha', '🔤', '글자 박사', '글자와 발음을 모두 듣기', has('alpha')),
-      AchBadge('tone1', '🎙️', '첫 성조', '성조연습에서 낱말 하나 말하기', toneDone >= 1),
-      AchBadge('tone20', '🎶', '성조 스무 낱말', '성조연습 낱말 20개 말하기', toneDone >= 20),
       AchBadge('kb1', '⌨️', '첫 타자', '키보드 연습 한 묶음 끝내기', kbDone >= 1),
       AchBadge('kb', '🖋️', '타자 완주', '키보드 연습을 모두 끝내기', has('keyboard')),
       AchBadge('sense1', '🧠', '감각의 시작', '언어감각 한 회 읽기', senseDone >= 1),
@@ -212,11 +194,10 @@ class Achieve {
       AchBadge('cliff1', '⛰️', '첫 낱말 묶음', '절벽 단어 플래시카드 한 묶음 끝내기', cliffUnits >= 1),
       AchBadge('cliff6', '🏔️', '낱말 수집가', '절벽 단어 6묶음 끝내기', cliffUnits >= 6),
       AchBadge('cliff26', '🗻', '낱말 부자', '절벽 단어 26묶음 끝내기', cliffUnits >= 26),
-      AchBadge('tone', '🎼', '성조 박사', '성조연습 낱말을 모두 말하기', has('tone')),
       AchBadge('streak3', '✨', '3일 연속', '3일 이어서 공부하기', streak >= 3),
       AchBadge('streak7', '🔥', '7일 연속', '7일 이어서 공부하기', streak >= 7),
       AchBadge('streak30', '🌟', '30일 연속', '30일 이어서 공부하기', streak >= 30),
-      AchBadge('all', '👑', '베트남어 유니버스', '모든 갈래를 100% 채우기', areas.every((a) => a.complete)),
+      AchBadge('all', '👑', '그리스어 유니버스', '모든 갈래를 100% 채우기', areas.every((a) => a.complete)),
     ];
     return AchSnapshot(areas, badges, streak, days.length);
   }

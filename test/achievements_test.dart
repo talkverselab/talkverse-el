@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:vietnamese_universe/core/app_prefs.dart';
-import 'package:vietnamese_universe/screens/achievement_screen.dart';
-import 'package:vietnamese_universe/services/achievements.dart';
+import 'package:greek_universe/core/app_prefs.dart';
+import 'package:greek_universe/screens/achievement_screen.dart';
+import 'package:greek_universe/services/achievements.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();

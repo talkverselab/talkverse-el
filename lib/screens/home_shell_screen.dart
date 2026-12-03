@@ -9,22 +9,17 @@ import '../core/theme.dart';
 import '../widgets/account_section.dart';
 import '../widgets/dialect_toggle.dart';
 import '../widgets/home_map.dart';
-import '../widgets/self_addr.dart';
 import '../widgets/dream_sky.dart';
 import 'about_screen.dart';
 import 'alphabet_screen.dart';
-import 'dialect_select_screen.dart';
 import 'dialogue_home_screen.dart';
 import 'flashcard_screen.dart';
 import 'keyboard_practice_screen.dart';
 import 'l0_course_screen.dart';
-import 'north_diff_screen.dart';
 import 'scene_flashcard_screen.dart';
 import 'sense_course_screen.dart';
-import 'tone_drill_screen.dart';
 import 'word_quiz_screen.dart';
 import 'word_freq_screen.dart';
-import 'appendix_screen.dart';
 import '../core/embed_env.dart';
 
 /// 메인 — 일본어앱(main_screen)과 같은 구조(사용자 지시 2026-11-25 「일본어 앱처럼 수정」).
@@ -66,15 +61,6 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
     if (mounted) setState(() {});
   }
 
-  Future<void> _reselectDialect() async {
-    await Navigator.of(context, rootNavigator: true).push(
-      MaterialPageRoute<void>(
-        builder: (_) => const DialectSelectScreen(reselect: true),
-      ),
-    );
-    if (mounted) setState(() {});
-  }
-
   @override
   Widget build(BuildContext context) {
     final appBar = AppBar(
@@ -100,7 +86,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
               fit: BoxFit.scaleDown,
               alignment: Alignment.centerLeft,
               child: Text(
-                '베트남어 유니버스',
+                '그리스어 유니버스',
                 style: TextStyle(
                   color: AppTheme.ink,
                   fontSize: 20,
@@ -457,49 +443,19 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
               '🔤',
               AppTheme.blue,
               '글자와 발음',
-              '문자와 성조부터',
+              '문자와 강세부터',
               (_) => const AlphabetScreen(),
               ach: 'alpha',
-            ),
-            _row(
-              context,
-              '🎙️',
-              AppTheme.purple,
-              '성조연습',
-              '성조 조합 · 낱말 2→3→4개 → 문장 · 따라 말하기',
-              (_) => const ToneDrillHubScreen(),
-              key: const ValueKey('home-tone-drill'),
-              ach: 'tone',
             ),
             _row(
               context,
               '⌨️',
               AppTheme.green2,
               '키보드 연습',
-              '성조 넣는 법 · L0 문장 따라 쓰기',
+              '그리스 문자 자판 · L0 문장 따라 쓰기',
               (_) => const KeyboardPracticeScreen(),
               key: const ValueKey('home-keyboard'),
               ach: 'keyboard',
-            ),
-            _sec('말하기 시험'),
-            _row(
-              context,
-              '🎤',
-              AppTheme.blue,
-              'OPI · OPIc',
-              '실전연습(내 답안 만들기) · 주제별 낱말',
-              (_) => const OpiScreen(),
-              key: const ValueKey('home-opi'),
-            ),
-            _sec('부록'),
-            _row(
-              context,
-              '📝',
-              AppTheme.purple,
-              '부록',
-              '수능 베트남어 기본 어휘',
-              (_) => const AppendixScreen(),
-              key: const ValueKey('home-appendix'),
             ),
           ],
         ),
@@ -530,7 +486,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
         '📝',
         AppTheme.purple,
         '단어 퀴즈',
-        '3단계 · 뜻·성조 4지선다 10문제',
+        '3단계 · 뜻 4지선다 10문제',
         (_) => const WordQuizHome(),
       ),
       _row(
@@ -574,17 +530,8 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
         '🔤',
         AppTheme.blue,
         '글자와 발음',
-        '문자와 성조부터',
+        '문자와 강세부터',
         (_) => const AlphabetScreen(),
-      ),
-      _row(
-        context,
-        '🧭',
-        AppTheme.orange,
-        AppPrefs.isSouth ? '북부 발음과의 차이' : '남부 발음과의 차이',
-        '자주 쓰는 문장에서 남부·북부가 다르게 들리는 곳',
-        (_) => const NorthDiffScreen(),
-        key: const ValueKey('home-ns-diff'),
       ),
     ],
   );
@@ -698,23 +645,6 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
           'Talkverse 언어 목록으로',
           onTap: Embed.onSwitchLanguage!,
         ),
-      ValueListenableBuilder<String>(
-        valueListenable: AppPrefs.selfAddr,
-        builder: (context, _, _) => _listRow(
-          '🙋',
-          AppTheme.green2,
-          '내 호칭',
-          '${selfAddrLabel()} — 탭해서 변경',
-          onTap: () => showSelfAddrDialog(context),
-        ),
-      ),
-      _listRow(
-        '🌏',
-        AppTheme.blue,
-        '방언 전환',
-        '지금: ${AppPrefs.label} — 탭해서 변경',
-        onTap: _reselectDialect,
-      ),
       ValueListenableBuilder<bool>(
         valueListenable: AppPrefs.showRead,
         builder: (context, on, _) => _listRow(

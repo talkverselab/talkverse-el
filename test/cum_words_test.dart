@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:vietnamese_universe/core/app_prefs.dart';
-import 'package:vietnamese_universe/data/models/dialogue.dart';
-import 'package:vietnamese_universe/widgets/episode_word_intro.dart';
-import 'package:vietnamese_universe/widgets/tone_text.dart';
+import 'package:greek_universe/core/app_prefs.dart';
+import 'package:greek_universe/data/models/dialogue.dart';
+import 'package:greek_universe/widgets/episode_word_intro.dart';
+import 'package:greek_universe/widgets/tone_text.dart';
 
 void main() {
   testWidgets('누적 단어 포함: 손금 첫 문장에서 tay·bà·coi·cho·nha·con 에 노란 줄', (t) async {

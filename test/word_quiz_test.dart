@@ -2,7 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:vietnamese_universe/screens/word_quiz_screen.dart';
+import 'package:greek_universe/screens/word_quiz_screen.dart';
 
 void main() {
   test('성조 틀린 보기 — 한 음절의 성조만 바꾸고, 실제 단어와 겹치면 뺀다', () {

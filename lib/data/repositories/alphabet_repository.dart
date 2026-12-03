@@ -9,7 +9,7 @@ class AlphabetRepository {
   static final AlphabetRepository instance = AlphabetRepository._();
   AlphabetRepository._();
 
-  static const _assetPath = 'assets/data/alphabet/vi_alphabet.json';
+  static const _assetPath = 'assets/data/alphabet/el_alphabet.json';
 
   AlphabetData? _cache;
   Future<AlphabetData>? _inflight;
@@ -41,7 +41,7 @@ class AlphabetRepository {
   List<(int, String, String)> steps = const [];
   Future<(List<(String, String)>, List<SoundUnit>)>? _sounds;
   Future<(List<(String, String)>, List<SoundUnit>)> sounds() => _sounds ??= () async {
-        final m = json.decode(await loadAssetString('assets/data/alphabet/vi_sounds.json')) as Map<String, dynamic>;
+        final m = json.decode(await loadAssetString('assets/data/alphabet/el_sounds.json')) as Map<String, dynamic>;
         steps = [for (final g in ((m['meta']['steps'] as List?) ?? const [])) ((g as Map)['id'] as int, g['label'] as String, g['lead'] as String)];
         final groups = [for (final g in (m['meta']['groups'] as List)) ((g as Map)['id'] as String, g['label'] as String)];
         final units = [for (final u in (m['units'] as List)) SoundUnit.fromJson(u as Map<String, dynamic>)];

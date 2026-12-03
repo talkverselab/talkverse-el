@@ -55,7 +55,7 @@ class CsatWord {
         for (final w in ((jsonDecode(raw) as Map<String, dynamic>)['words'] as List).cast<Map<String, dynamic>>())
           CsatWord(w['word'] as String, w['ko'] as String, w['reading'] as String? ?? '', w['y15'] == true, w['y22'] == true),
       ];
-  static Future<List<CsatWord>> load() async => parse(await ScriptSync.instance.load('wordsets/csat_vi.json'));
+  static Future<List<CsatWord>> load() async => parse(await ScriptSync.instance.load('wordsets/csat_el.json'));
 }
 
 /// 수능 기본 어휘 — 판(2028학년도부터 / 2027학년도까지)을 고르고 20낱말 묶음으로 본다. 묶음마다 플래시카드.
@@ -196,7 +196,7 @@ class WordUnitScreen extends StatelessWidget {
 
 
 /// 말하기 시험(OPI·OPIc) 준비 — 주제별 낱말(사용자 2026-12-03). 문장·실전연습은 원고가 되는 대로 이 화면에 붙는다.
-/// 자료 `wordsets/opi_vi.json`(서버 판이 있으면 그것) = {units:[{group,title,words:[{word,ko,reading}]}]}.
+/// 자료 `wordsets/opi_el.json`(서버 판이 있으면 그것) = {units:[{group,title,words:[{word,ko,reading}]}]}.
 class OpiScreen extends StatefulWidget {
   const OpiScreen({super.key});
   @override
@@ -214,7 +214,7 @@ class _OpiScreenState extends State<OpiScreen> {
     OpiPractice.load().then((t) {
       if (mounted) setState(() => _topics = t);
     }).catchError((_) {});
-    ScriptSync.instance.load('wordsets/opi_vi.json').then((raw) {
+    ScriptSync.instance.load('wordsets/opi_el.json').then((raw) {
       if (mounted) setState(() => _units = ((jsonDecode(raw) as Map<String, dynamic>)['units'] as List).cast<Map<String, dynamic>>());
     });
   }

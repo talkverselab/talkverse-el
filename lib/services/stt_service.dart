@@ -10,7 +10,7 @@ class SttService {
 
   final SpeechToText _stt = SpeechToText();
   bool? _available;
-  String _localeId = 'vi_VN';
+  String _localeId = 'el_GR';
   String? _lastError;
 
   String? get lastError => _lastError;
@@ -34,13 +34,13 @@ class SttService {
   Future<void> _pickLocale() async {
     try {
       final locales = await _stt.locales();
-      for (final p in ['vi_VN', 'vi-VN']) {
+      for (final p in ['el_GR', 'el-GR']) {
         if (locales.any((l) => l.localeId == p)) {
           _localeId = p;
           return;
         }
       }
-      final any = locales.where((l) => l.localeId.toLowerCase().startsWith('vi'));
+      final any = locales.where((l) => l.localeId.toLowerCase().startsWith('el'));
       if (any.isNotEmpty) _localeId = any.first.localeId;
     } catch (_) {}
   }

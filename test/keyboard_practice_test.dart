@@ -5,9 +5,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:vietnamese_universe/core/app_prefs.dart';
-import 'package:vietnamese_universe/core/vi_text.dart';
-import 'package:vietnamese_universe/screens/keyboard_practice_screen.dart';
+import 'package:greek_universe/core/app_prefs.dart';
+import 'package:greek_universe/core/vi_text.dart';
+import 'package:greek_universe/screens/keyboard_practice_screen.dart';
 
 /// 키보드 연습 — Telex 치는 순서, 합친 꼴·푼 꼴을 같은 글로 보기, 자료, 따라 쓰기 화면.
 void main() {

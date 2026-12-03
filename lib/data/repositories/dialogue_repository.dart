@@ -10,21 +10,21 @@ import '../../services/script_sync.dart';
 class DialogueRepository {
   /// R2 챗(언어교류앱 채팅, 반전).
   static final DialogueRepository r2 = DialogueRepository._(
-    'assets/data/dialogues/vi_r2_dialogues.json',
+    'assets/data/dialogues/el_r2_dialogues.json',
     'r2',
     '언어교류앱 채팅',
   );
 
   /// R1 기초회화(상황 중심 8줄, 기능어·종결사 학습).
   static final DialogueRepository r1 = DialogueRepository._(
-    'assets/data/dialogues/vi_r1_dialogues.json',
+    'assets/data/dialogues/el_r1_dialogues.json',
     'r1',
     '기초 회화',
   );
 
   /// 플러팅(축제·카페·언어교류앱 첫 인사~데이트, 8줄).
   static final DialogueRepository flirt = DialogueRepository._(
-    'assets/data/dialogues/vi_flirt_dialogues.json',
+    'assets/data/dialogues/el_flirt_dialogues.json',
     'flirt',
     '연애 회화',
   );

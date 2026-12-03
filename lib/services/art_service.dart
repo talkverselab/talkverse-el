@@ -11,17 +11,17 @@ import '../core/embed_env.dart';
 
 /// 단어 그림 — talkverse.uk 공용 그림 저장소(2026-11-02 개통, 일본어앱 `art_service.dart` 와 같은 구조).
 ///
-/// - 목록 `GET https://auth.talkverse.uk/art/vi/manifest` (`?level=R1..R4`)
+/// - 목록 `GET https://auth.talkverse.uk/art/el/manifest` (`?level=R1..R4`)
 ///   → `{base, items:[{id, rank, level, word, reading, ko, en, pos, concept, jp, key_1024, key_512}]}`
 /// - 그림 = `base + key`(512·1024 webp). 개념(en)이 겹치는 단어는 일본어 그림을 공유하고, 베트남 전용(음식·인물·장소)은 uk 세션이 새로 그려 같은 매니페스트에 추가.
-/// - 회화 장면 컷(아직 없음): `GET …/art/vi/scene/manifest?episode=<편id>` → items[{episode, cut, key_1168, key_584}] — 들어오면 [sceneCut] 이 그대로 쓴다.
+/// - 회화 장면 컷(아직 없음): `GET …/art/el/scene/manifest?episode=<편id>` → items[{episode, cut, key_1168, key_584}] — 들어오면 [sceneCut] 이 그대로 쓴다.
 /// 매니페스트는 하루 캐시. 실패해도 화면은 그림 없이 멀쩡해야 한다.
 class ArtService {
   ArtService._();
   static final ArtService instance = ArtService._();
 
-  static const manifestUrl = 'https://auth.talkverse.uk/art/vi/manifest';
-  static const sceneManifestUrl = 'https://auth.talkverse.uk/art/vi/scene/manifest';
+  static const manifestUrl = 'https://auth.talkverse.uk/art/el/manifest';
+  static const sceneManifestUrl = 'https://auth.talkverse.uk/art/el/scene/manifest';
   static final _prefKey = pk('art_manifest_vi_v1');
   static final _prefAt = pk('art_manifest_vi_at');
   static const _ttl = Duration(hours: 24);
@@ -76,7 +76,7 @@ class ArtService {
     if (_conv != null) return _conv!;
     final m = <String, ({String ko, String reading})>{};
     try {
-      final j = jsonDecode(await loadAssetString('assets/data/words/vi_conv_words.json')) as Map<String, dynamic>;
+      final j = jsonDecode(await loadAssetString('assets/data/words/el_conv_words.json')) as Map<String, dynamic>;
       for (final e in (j['entries'] as List? ?? const [])) {
         final x = e as Map<String, dynamic>;
         m[(x['word'] as String).toLowerCase()] = (ko: x['ko'] as String? ?? '', reading: x['reading'] as String? ?? '');

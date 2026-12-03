@@ -7,7 +7,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../core/embed_env.dart';
 
 /// 토크버스 커리큘럼 단계 목록 — CURRICULUM_SPEC §12(2026-11-23 사용자 「내용도 모두 DB에서 · 5단계까지」).
-/// 기본값 = 앱 안 `assets/data/curriculum_vi.json`, 시작 때 서버 `talkverse.uk/api/curriculum/vi` 의 rev 가 더 크면 그것(기기에 보관).
+/// 기본값 = 앱 안 `assets/data/curriculum_el.json`, 시작 때 서버 `talkverse.uk/api/curriculum/el` 의 rev 가 더 크면 그것(기기에 보관).
 /// 형식 {rev, stages:[{n,title,desc,dialogueIds,pick,pass,daily}], prep:[]}. 편이 0개인 단계는 숨김. 읽기에 실패하면 [stages] 가 비어 옛 동작(회화 레벨).
 class CurStage {
   final int n;
@@ -37,8 +37,8 @@ class CurStage {
 class CurriculumConfig {
   CurriculumConfig._();
   static final CurriculumConfig instance = CurriculumConfig._();
-  static const url = 'https://talkverse.uk/api/curriculum/vi';
-  static const asset = 'assets/data/curriculum_vi.json';
+  static const url = 'https://talkverse.uk/api/curriculum/el';
+  static const asset = 'assets/data/curriculum_el.json';
   static String get _cacheKey => pk('curriculum_cfg_v1');
 
   int rev = 0;

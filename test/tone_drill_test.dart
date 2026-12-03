@@ -10,9 +10,9 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:talkverse_pitch/talkverse_pitch.dart';
-import 'package:vietnamese_universe/screens/home_shell_screen.dart';
-import 'package:vietnamese_universe/screens/tone_drill_screen.dart';
-import 'package:vietnamese_universe/services/pitch_coach.dart';
+import 'package:greek_universe/screens/home_shell_screen.dart';
+import 'package:greek_universe/screens/tone_drill_screen.dart';
+import 'package:greek_universe/services/pitch_coach.dart';
 
 /// 성조 부호에서 성조 번호(자료 생성기와 같은 규칙).
 int toneOf(String syl) {

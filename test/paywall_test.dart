@@ -2,8 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:in_app_purchase/in_app_purchase.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:vietnamese_universe/account/purchase.dart';
-import 'package:vietnamese_universe/screens/paywall_screen.dart';
+import 'package:greek_universe/account/purchase.dart';
+import 'package:greek_universe/screens/paywall_screen.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();

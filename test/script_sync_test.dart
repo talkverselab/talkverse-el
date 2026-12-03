@@ -3,7 +3,7 @@ import 'dart:io';
 
 import 'package:crypto/crypto.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:vietnamese_universe/services/script_sync.dart';
+import 'package:greek_universe/services/script_sync.dart';
 
 String sha(String s) => sha1.convert(utf8.encode(s)).toString().substring(0, 12);
 

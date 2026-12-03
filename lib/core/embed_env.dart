@@ -6,11 +6,11 @@ class Embed {
   Embed._();
   static bool embedded = false;
   static VoidCallback? onSwitchLanguage; // 있으면 프로필 설정 맨 위에 「다른 언어 배우기」
-  static const package = 'vietnamese_universe';
-  static const code = 'vi';
+  static const package = 'greek_universe';
+  static const code = 'el';
 }
 
-/// 에셋 경로 — 통합 앱이 패키지로 부르면 `packages/vietnamese_universe/assets/…`.
+/// 에셋 경로 — 통합 앱이 패키지로 부르면 `packages/greek_universe/assets/…`.
 String assetPath(String p) => Embed.embedded && !p.startsWith('packages/') ? 'packages/${Embed.package}/$p' : p;
 
 /// Image.asset 의 package 인자(단독 앱이면 null).

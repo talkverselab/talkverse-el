@@ -8,17 +8,17 @@ import 'package:path_provider/path_provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import '../core/embed_env.dart';
 
-/// 그림(장면 컷·단어 그림) 기기 내려받기 + 버전 관리 — 사용자 지시 2026-11-04(일본어앱 `content_sync.dart` 를 베트남어로 옮김)
+/// 그림(장면 컷·단어 그림) 기기 내려받기 + 버전 관리 — 사용자 지시 2026-11-04(일본어앱 `content_sync.dart` 를 그리스어로 옮김)
 /// "앱 시작할 때 로딩하면서 다운로드 받고, 업데이트 번호가 다르면 갱신".
 ///
-/// - 시작 때 매니페스트 둘(단어 그림 `/art/vi/manifest`, 장면 컷 `/art/vi/scene/manifest`)을 받아
+/// - 시작 때 매니페스트 둘(단어 그림 `/art/el/manifest`, 장면 컷 `/art/el/scene/manifest`)을 받아
 ///   기기에 맞는 크기(폰 584·512, 태블릿 1168·512)의 파일 목록을 만들고, 그 목록의 `?v=` 해시로 **그림 버전**을 계산한다.
 /// - 저장된 버전과 다르면(처음 설치 포함) 로딩 화면(`SyncScreen`)에서 바뀐 파일만 내려받는다(같은 `?v=` 는 건너뜀).
 ///   「나중에」를 누르면 앱을 먼저 열고 뒤에서 계속 받는다 — 아직 없는 그림은 네트워크로 바로 보인다.
 /// - 파일은 앱 지원 폴더 `art/<키>` 에 두고, 색인 `art/index.json`(키 → v) 으로 관리한다.
 /// - 그림을 그리는 쪽은 `artProvider(url)` 로 — 기기에 있으면 파일, 없으면 네트워크.
 /// - 베트남어앱은 회화·단어를 번들 JSON 에서 바로 읽어 DB 버전 번호가 필요 없다.
-/// - 회화 음성(mp4, 2026-11-07): 남부 `/art/vi/audio/manifest`, 북부 `/art/vin/audio/manifest`. 재생은 `DialogueAudio`.
+/// - 회화 음성(mp4, 2026-11-07): 남부 `/art/el/audio/manifest`, 북부 `/art/el/audio/manifest`. 재생은 `DialogueAudio`.
 ///   둘 다 색인에 넣고, 내려받기는 지금 방언·학습자 성별 판만 한다(다른 판은 주소로 바로 재생).
 
 /// 회화 음성 한 줄. key 는 `?v=` 포함, text = 그 음성이 읽는 본문, rd = 한글 독음, ko = 한국어 뜻.
@@ -41,12 +41,12 @@ class ContentSync {
   ContentSync._();
   static final ContentSync instance = ContentSync._();
 
-  static const wordsManifestUrl = 'https://auth.talkverse.uk/art/vi/manifest';
-  static const sceneManifestUrl = 'https://auth.talkverse.uk/art/vi/scene/manifest';
+  static const wordsManifestUrl = 'https://auth.talkverse.uk/art/el/manifest';
+  static const sceneManifestUrl = 'https://auth.talkverse.uk/art/el/scene/manifest';
   /// 회화 음성: 방언 → 주소. 아직 없거나 실패해도 그림 동기화는 그대로 간다.
   static const audioManifestUrls = {
-    'south': 'https://auth.talkverse.uk/art/vi/audio/manifest',
-    'north': 'https://auth.talkverse.uk/art/vin/audio/manifest',
+    'south': 'https://auth.talkverse.uk/art/el/audio/manifest',
+    'north': 'https://auth.talkverse.uk/art/el/audio/manifest',
   };
   static final _prefAudio = pk('art_audio_manifest_v1_'); // + 방언
   static final _prefVersion = pk('art_version_v1');

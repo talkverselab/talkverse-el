@@ -7,7 +7,7 @@ import '../core/theme.dart';
 class Legal {
   Legal._();
   static const terms = 'https://talkverse.uk/terms/';
-  static const privacy = 'https://talkverse.uk/talkverse/vi/privacy/';
+  static const privacy = 'https://talkverse.uk/talkverse/el/privacy/';
   static Future<void> open(String url) => launchUrl(Uri.parse(url), mode: LaunchMode.externalApplication);
 }
 

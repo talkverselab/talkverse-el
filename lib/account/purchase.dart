@@ -33,7 +33,7 @@ class Plan {
 class Purchase {
   Purchase._();
 
-  static String lang = 'vi';
+  static String lang = 'el';
   static List<Plan> plans = const [];
   /// 상품 ID → 만료 시각(ms, 평생이면 0)
   static final owned = ValueNotifier<Map<String, int>>(const {});
@@ -43,7 +43,7 @@ class Purchase {
   static StreamSubscription<List<PurchaseDetails>>? _sub;
   static bool _restoring = false, _restoredAny = false;
   /// 옛 평생 상품 ID(2026-11-02 첫 판) — 복원·영수증에 오면 `lang_<코드>_life` 로 친다.
-  static const _legacy = {'com.talkverse.vietnameseUniverse.lifetime': 'lang_vi_life', 'lang_vi': 'lang_vi_life'};
+  static const _legacy = <String, String>{};
 
   static Plan? plan(String id) => plans.where((p) => p.id == id).firstOrNull;
 

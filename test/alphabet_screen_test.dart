@@ -2,8 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:vietnamese_universe/data/repositories/alphabet_repository.dart';
-import 'package:vietnamese_universe/screens/alphabet_screen.dart';
+import 'package:greek_universe/data/repositories/alphabet_repository.dart';
+import 'package:greek_universe/screens/alphabet_screen.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();

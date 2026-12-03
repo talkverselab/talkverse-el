@@ -28,7 +28,7 @@ class EpisodeWordIntro extends StatefulWidget {
     if (_rank != null) return _rank!;
     final m = <String, int>{};
     try {
-      final j = jsonDecode(await ScriptSync.instance.load('cliff/words_vi.json')) as Map<String, dynamic>;
+      final j = jsonDecode(await ScriptSync.instance.load('cliff/words_el.json')) as Map<String, dynamic>;
       for (final w in (j['words'] as List).cast<Map<String, dynamic>>()) {
         m[(w['word'] as String).toLowerCase()] = w['rank'] as int;
       }
@@ -43,7 +43,7 @@ class EpisodeWordIntro extends StatefulWidget {
     if (_cliff != null) return _cliff!;
     final m = <String, WordArt>{};
     try {
-      final j = jsonDecode(await ScriptSync.instance.load('cliff/words_vi.json')) as Map<String, dynamic>;
+      final j = jsonDecode(await ScriptSync.instance.load('cliff/words_el.json')) as Map<String, dynamic>;
       for (final w in (j['words'] as List).cast<Map<String, dynamic>>()) {
         final ko = w['ko'] as String? ?? '';
         if (ko.isEmpty || w['excluded'] == true) continue;

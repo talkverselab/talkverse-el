@@ -9,7 +9,7 @@ class SceneCardRepository {
   static final SceneCardRepository instance = SceneCardRepository._();
   SceneCardRepository._();
 
-  static const _assetPath = 'assets/data/sentences/vi_scene_cards.json';
+  static const _assetPath = 'assets/data/sentences/el_scene_cards.json';
   static const hidden = {'pub', 'club'};
 
   SceneDeck? _cache;

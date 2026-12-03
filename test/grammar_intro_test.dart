@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:vietnamese_universe/data/repositories/dialogue_repository.dart';
-import 'package:vietnamese_universe/widgets/episode_grammar_intro.dart';
+import 'package:greek_universe/data/repositories/dialogue_repository.dart';
+import 'package:greek_universe/widgets/episode_grammar_intro.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();

@@ -3,7 +3,7 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:vietnamese_universe/screens/north_diff_screen.dart';
+import 'package:greek_universe/screens/north_diff_screen.dart';
 
 /// 북부 발음과의 차이 — 자료가 지금 문장 200개에서 나왔고, 갈리는 음절의 독음이 규칙대로다.
 void main() {

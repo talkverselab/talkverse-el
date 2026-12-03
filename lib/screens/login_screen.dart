@@ -1,18 +1,18 @@
 import 'package:flutter/material.dart';
 
 import '../core/theme.dart';
-import 'dialect_select_screen.dart';
+import 'home_shell_screen.dart';
 
 /// 로그인/온보딩 — daydream 종이톤: 잉크 워드마크 + 둥근 인증 버튼.
 class LoginScreen extends StatelessWidget {
   const LoginScreen({super.key});
 
   void _enter(BuildContext context) {
-    // 메인 진입 전 방언 선택 (북부 하노이 / 남부 호치민).
+    // 그리스어는 방언 선택 없이 바로 메인으로.
     Navigator.of(context).pushReplacement(
       PageRouteBuilder<void>(
         transitionDuration: const Duration(milliseconds: 600),
-        pageBuilder: (context, a, secondary) => const DialectSelectScreen(),
+        pageBuilder: (context, a, secondary) => const HomeShellScreen(),
         transitionsBuilder: (context, a, secondary, child) =>
             FadeTransition(opacity: a, child: child),
       ),
@@ -37,7 +37,7 @@ class LoginScreen extends StatelessWidget {
               ),
               const SizedBox(height: 18),
               const Text(
-                '베트남어\n유니버스',
+                '그리스어\n유니버스',
                 textAlign: TextAlign.center,
                 style: TextStyle(
                   color: AppTheme.ink,

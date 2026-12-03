@@ -1,8 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:vietnamese_universe/account/locks.dart';
-import 'package:vietnamese_universe/account/purchase.dart';
-import 'package:vietnamese_universe/data/repositories/dialogue_repository.dart';
-import 'package:vietnamese_universe/services/curriculum_config.dart';
+import 'package:greek_universe/account/locks.dart';
+import 'package:greek_universe/account/purchase.dart';
+import 'package:greek_universe/data/repositories/dialogue_repository.dart';
+import 'package:greek_universe/services/curriculum_config.dart';
 
 void main() {
   tearDown(() => Purchase.owned.value = const {});

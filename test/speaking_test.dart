@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:vietnamese_universe/screens/speaking_practice_screen.dart';
-import 'package:vietnamese_universe/services/speak_match.dart';
+import 'package:greek_universe/screens/speaking_practice_screen.dart';
+import 'package:greek_universe/services/speak_match.dart';
 
 void main() {
   test('판정: 음절 단위, 부호·대소문자 무시, 3음절 이하는 전부 맞아야', () {

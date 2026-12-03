@@ -2,7 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:vietnamese_universe/services/usage.dart';
+import 'package:greek_universe/services/usage.dart';
 
 void main() {
   test('화면 목록 — ID 꼴·겹침 없음·유료 화면이 있다', () {

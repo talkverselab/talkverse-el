@@ -85,7 +85,7 @@ class TalkverseApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: '베트남어 유니버스',
+      title: '그리스어 유니버스',
       scaffoldMessengerKey: AppPrefs.messengerKey,
       debugShowCheckedModeBanner: false,
       theme: AppTheme.light(),

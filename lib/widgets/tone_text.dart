@@ -11,7 +11,7 @@ import 'episode_word_intro.dart' show EpisodeWordIntro;
 import 'lemma_chips.dart' show showWordSheet;
 
 /// 베트남어 문장에서 **성조가 붙은 글자·특수 글자(ă â đ ê ô ơ ư)** 를 탭하면 작은 팝업으로 성조 이름·설명이 뜬다
-/// — Grok UX 시안 01 「성조 팝업」(일본어앱 한자 팝업 자리). 데이터는 `vi_alphabet.json` 의 tones·letters 를 그대로 쓴다.
+/// — Grok UX 시안 01 「성조 팝업」(일본어앱 한자 팝업 자리). 데이터는 `el_alphabet.json` 의 tones·letters 를 그대로 쓴다.
 /// [lemmas] 를 주면 문장을 레마 단위로 쪼갠다: 탭 = 단어창, 길게 누름 = 성조 팝업(2026-11-07 공통 개편 §6).
 /// 단어장에 없는 레마는 탭해도 성조 팝업이 뜬다.
 class ToneText extends StatelessWidget {

@@ -9,7 +9,7 @@ class SentenceRepository {
   static final SentenceRepository instance = SentenceRepository._();
   SentenceRepository._();
 
-  static const _assetPath = 'assets/data/sentences/vi_r1_sentences.json';
+  static const _assetPath = 'assets/data/sentences/el_r1_sentences.json';
 
   List<Sentence>? _cache;
   Future<List<Sentence>>? _inflight;

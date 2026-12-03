@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:vietnamese_universe/screens/curriculum_screen.dart';
+import 'package:greek_universe/screens/curriculum_screen.dart';
 
 void main() {
   for (final w in [300.0, 390.0]) {

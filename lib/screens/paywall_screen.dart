@@ -79,7 +79,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                   if (kCustomScriptLive) _row('나만의 맞춤 회화 만들기'),
                   _row('로그인하면 다른 기기에서도'),
                   const SizedBox(height: 8),
-                  const Text('베트남어', style: TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppTheme.muted)),
+                  const Text('그리스어', style: TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppTheme.muted)),
                   const SizedBox(height: 6),
                   // 가격은 스토어에서 받은 상품만(코드에 원화를 두지 않음). 하나도 못 받으면 다시 시도·닫기 — 끝없이 돌지 않는다
                   if (Purchase.products.value.isEmpty) ...[

@@ -31,7 +31,7 @@ class ScriptSync {
         _fetch = fetch,
         _testBaseline = baseline;
 
-  static const root = 'https://auth.talkverse.uk/art/script/vi';
+  static const root = 'https://auth.talkverse.uk/art/script/el';
   static const _kBaseline = 'assets/data/script_rev.json';
   static const startupWait = Duration(seconds: 15);
 

@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:vietnamese_universe/core/embed_env.dart';
-import 'package:vietnamese_universe/embed.dart';
+import 'package:greek_universe/core/embed_env.dart';
+import 'package:greek_universe/embed.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -18,9 +18,9 @@ void main() {
   });
   test('통합 모드 경로·글꼴·client', () {
     Embed.embedded = true;
-    expect(assetPath('assets/x.json'), 'packages/vietnamese_universe/assets/x.json');
-    expect(audioPrefix, 'packages/vietnamese_universe/assets/');
-    expect(fontName('BeVietnamPro'), 'packages/vietnamese_universe/BeVietnamPro');
+    expect(assetPath('assets/x.json'), 'packages/greek_universe/assets/x.json');
+    expect(audioPrefix, 'packages/greek_universe/assets/');
+    expect(fontName('BeVietnamPro'), 'packages/greek_universe/BeVietnamPro');
     Embed.embedded = false;
     expect(assetPath('assets/x.json'), 'assets/x.json');
   });

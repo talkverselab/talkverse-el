@@ -17,8 +17,8 @@ import '../core/embed_env.dart';
 class Account {
   Account._();
   static const base = 'https://auth.talkverse.uk';
-  static String get clientId => Embed.embedded ? 'talkverse' : 'vi'; // 통합 앱은 Talkverse ID 클라이언트 talkverse
-  static const scheme = 'talkverse.vi';
+  static String get clientId => Embed.embedded ? 'talkverse' : 'el'; // 통합 앱은 Talkverse ID 클라이언트 talkverse
+  static const scheme = 'talkverse.el';
   static const _redirect = '$scheme://auth';
 
   static const _store = FlutterSecureStorage();

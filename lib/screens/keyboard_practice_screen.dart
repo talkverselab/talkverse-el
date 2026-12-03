@@ -31,9 +31,10 @@ class TypeSet {
 }
 
 class KeyboardData {
-  static const wordAsset = 'assets/data/freq/freq_vi.json';
+  static const wordAsset = 'assets/data/freq/freq_el.json';
   /// 자주 쓰는 문장은 자기 호칭 판(em·anh·chi·toi)마다 따로 있다.
-  static String sentenceAsset([String? addr, bool? south]) => 'assets/data/sentences/addr/vi_l0_${(south ?? AppPrefs.isSouth) ? '' : 'north_'}${addr ?? AppPrefs.addr}.json';
+  // 그리스어는 호칭·방언 판이 없다 — 한 벌.
+  static String sentenceAsset([String? addr, bool? south]) => 'assets/data/sentences/el_l0_sentences.json';
 
   /// 12세 이용가 — 거친 말은 따라 쓰기에 넣지 않는다.
   static const skip = {'mày', 'tao', 'thằng', 'chết'};
@@ -172,12 +173,13 @@ class _KeyboardPracticeScreenState extends State<KeyboardPracticeScreen> {
   }
 }
 
-/// 성조·글자 넣는 법 — Telex 한 장. 설명은 이것뿐.
+/// 그리스 문자 넣는 법 — 자판 한 장. 설명은 이것뿐.
 class _TelexCard extends StatelessWidget {
   const _TelexCard();
 
-  static const tones = [('s', 'sắc', 'á', '올림'), ('f', 'huyền', 'à', '내림'), ('r', 'hỏi', 'ả', '물음'), ('x', 'ngã', 'ã', '꺾임'), ('j', 'nặng', 'ạ', '누름')];
-  static const letters = [('aa', 'â'), ('aw', 'ă'), ('ee', 'ê'), ('oo', 'ô'), ('ow', 'ơ'), ('uw', 'ư'), ('dd', 'đ')];
+  // 그리스어 자판: 강세는 강세 글쇠(;) 뒤 모음(폰은 모음을 길게 누름). 라틴 자판과 자리가 다른 글자만.
+  static const tones = [(';', '강세', 'ά', '글쇠 뒤 모음 · 폰은 모음 길게'), (':', '분음', 'ϊ', '두 모음을 따로 읽기')];
+  static const letters = [('w', 'ς'), ('u', 'θ'), ('h', 'η'), ('y', 'υ'), ('v', 'ω'), ('c', 'ψ'), ('j', 'ξ'), ('q', ';')];
 
   @override
   Widget build(BuildContext context) {
@@ -190,9 +192,9 @@ class _TelexCard extends StatelessWidget {
       padding: const EdgeInsets.all(14),
       decoration: BoxDecoration(color: AppTheme.card, borderRadius: BorderRadius.circular(AppTheme.rLg), border: Border.all(color: AppTheme.line)),
       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-        const Text('성조 넣는 법 (Telex)', style: TextStyle(color: AppTheme.ink, fontSize: 15, fontWeight: FontWeight.w800)),
+        const Text('그리스 문자 자판', style: TextStyle(color: AppTheme.ink, fontSize: 15, fontWeight: FontWeight.w800)),
         const SizedBox(height: 4),
-        const Text('휴대폰 키보드에 「베트남어(Telex)」를 추가하세요. 글자를 먼저 치고, 성조 글쇠를 음절 끝에 칩니다.', style: TextStyle(color: AppTheme.ink2, fontSize: 12.5, height: 1.5)),
+        const Text('휴대폰 키보드에 「그리스어」를 추가하세요. 강세 부호(΄)는 강세 글쇠를 먼저 누르고 모음을 칩니다. 끝 시그마 ς 는 자판에 따로 있어요.', style: TextStyle(color: AppTheme.ink2, fontSize: 12.5, height: 1.5)),
         const SizedBox(height: 10),
         Wrap(spacing: 14, runSpacing: 8, children: [
           for (final t in tones)

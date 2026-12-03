@@ -748,14 +748,14 @@ class _ServerLessonVideo extends StatefulWidget {
   final String video; // 원고의 video — 서버 파일 이름 또는 전체 주소(비면 id 에서)
   const _ServerLessonVideo({super.key, required this.lessonId, this.video = ''});
 
-  static const _root = 'https://auth.talkverse.uk/art/video/vi/';
+  static const _root = 'https://auth.talkverse.uk/art/video/el/';
 
   static String? urlFor(String lessonId, [String video = '']) {
     if (video.startsWith('http')) return video;
     if (video.isNotEmpty) return '$_root${video.endsWith('.mp4') ? video : '$video.mp4'}';
     final m = RegExp(r'^L(\d+)-talk$').firstMatch(lessonId);
     if (m == null) return null;
-    return 'https://auth.talkverse.uk/art/video/vi/sense_L${m.group(1)}.mp4';
+    return 'https://auth.talkverse.uk/art/video/el/sense_L${m.group(1)}.mp4';
   }
 
   @override

@@ -78,7 +78,7 @@ class AlphabetData {
       letters.where((l) => !l.isVowel).toList(growable: false);
 }
 
-/// 알파벳·발음 메뉴 한 칸(`vi_sounds.json`) — 모음·자음·겹자음·끝소리·성조.
+/// 알파벳·발음 메뉴 한 칸(`el_sounds.json`) — 모음·자음·겹자음·끝소리·성조.
 /// ipaS·ipaN = 남부·북부 대표 발음, dialect = 남북 차이 한 줄(같으면 빈 값), place = 조음 위치.
 /// 예시 낱말 하나 — f = 소리 파일 이름(audio/alpha/<south|north>/<f>.mp3), lv = 절벽 구간.
 class SoundWord {

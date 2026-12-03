@@ -40,7 +40,7 @@ class EpisodeGrammarIntro extends StatefulWidget {
 
   static Future<List<GrammarPoint>> points() async {
     if (_points != null) return _points!;
-    final j = jsonDecode(await loadAssetString('assets/data/grammar/points_vi.json')) as Map<String, dynamic>;
+    final j = jsonDecode(await loadAssetString('assets/data/grammar/points_el.json')) as Map<String, dynamic>;
     note = j['note'] as String? ?? '';
     return _points = [
       for (final p in (j['points'] as List).cast<Map<String, dynamic>>())

@@ -8,7 +8,7 @@ import '../core/theme.dart';
 import '../services/script_sync.dart';
 
 /// 앱 소개 — 이 앱의 뼈대인 절벽구간과 다섯 단계(L0~L4)의 뜻을 설명한다(2026-12-02 확정 기준).
-/// 글과 숫자는 `assets/data/cliff/levels_vi.json`(tools/freq/build_cliff_app_vi.py) — 서버 원고로도 받아 새 빌드 없이 고친다.
+/// 글과 숫자는 `assets/data/cliff/levels_el.json`(tools/freq/build_cliff_app_vi.py) — 서버 원고로도 받아 새 빌드 없이 고친다.
 /// 넓은 화면은 왼쪽 레일 맨 아래, 폰은 프로필 → 정보. 말뭉치 제공처·작품 이름은 적지 않는다.
 class AboutScreen extends StatefulWidget {
   const AboutScreen({super.key});
@@ -21,7 +21,7 @@ const _levelColors = [Color(0xFFE5484D), Color(0xFFC79A00), AppTheme.langVi, Col
 
 class _AboutScreenState extends State<AboutScreen> {
   late final Future<Map<String, dynamic>> _doc =
-      ScriptSync.instance.load('cliff/levels_vi.json').then((s) => jsonDecode(s) as Map<String, dynamic>);
+      ScriptSync.instance.load('cliff/levels_el.json').then((s) => jsonDecode(s) as Map<String, dynamic>);
 
   @override
   Widget build(BuildContext context) {
@@ -191,7 +191,7 @@ class _CliffChart extends StatelessWidget {
   final List<Map<String, dynamic>> levels;
   const _CliffChart(this.levels);
 
-  static final Future<List<Offset>> _pts = rootBundle.loadString(assetPath('assets/data/cliff/curve_vi.json')).then((s) => [
+  static final Future<List<Offset>> _pts = rootBundle.loadString(assetPath('assets/data/cliff/curve_el.json')).then((s) => [
         for (final p in ((jsonDecode(s) as Map<String, dynamic>)['points'] as List)) Offset(((p as List)[0] as num).toDouble(), (p[1] as num).toDouble()),
       ]);
 

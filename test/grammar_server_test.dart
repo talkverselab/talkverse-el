@@ -2,7 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:vietnamese_universe/screens/sense_course_screen.dart';
+import 'package:greek_universe/screens/sense_course_screen.dart';
 
 void main() {
   test('언어감각: 회차 없는 급은 숨기고, 회차가 생기면 보인다', () {
@@ -36,7 +36,7 @@ void main() {
     expect(SenseCourse.visibleLevels(d).length, 10);
     final base = json.decode(File('assets/data/script_rev.json').readAsStringSync()) as Map<String, dynamic>;
     final files = (base['files'] as Map).keys;
-    expect(files, containsAll(['grammar/sense_course.json', 'particles/vi_particles.json', 'functionwords/vi_functionwords.json']));
+    expect(files, containsAll(['grammar/sense_course.json', 'particles/el_particles.json', 'functionwords/el_functionwords.json']));
   });
 
   test('앱 묶음 원고에 작업 기록 칸(AI 이름·출처)이 없다 — 심사 점검 11-23', () {

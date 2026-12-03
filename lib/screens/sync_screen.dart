@@ -48,7 +48,7 @@ class _SyncScreenState extends State<SyncScreen> {
               child: ValueListenableBuilder<SyncProgress>(
                 valueListenable: ContentSync.instance.progress,
                 builder: (context, p, _) => Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-                  const Text('베트남어 유니버스', textAlign: TextAlign.center, style: TextStyle(fontSize: 26, fontWeight: FontWeight.w900, color: AppTheme.ink, letterSpacing: -0.6)),
+                  const Text('그리스어 유니버스', textAlign: TextAlign.center, style: TextStyle(fontSize: 26, fontWeight: FontWeight.w900, color: AppTheme.ink, letterSpacing: -0.6)),
                   const SizedBox(height: 28),
                   const Text('그림 내려받는 중', textAlign: TextAlign.center, style: TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: AppTheme.ink)),
                   const SizedBox(height: 8),

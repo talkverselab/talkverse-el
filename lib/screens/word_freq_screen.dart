@@ -51,7 +51,7 @@ String regionOf(int rank) {
   return 'R${kCliffs.length + 1}';
 }
 
-/// 낱말 분야(사용자 2026-12-03 「도메인별로 묶자」) — 자료 assets/data/cliff/domains_vi.json(순위 → 분야 키).
+/// 낱말 분야(사용자 2026-12-03 「도메인별로 묶자」) — 자료 assets/data/cliff/domains_el.json(순위 → 분야 키).
 const kDomains = <String, (String, String)>{
   'glue': ('🧩', '뼈대 말'),
   'people': ('🙋', '사람·호칭'),
@@ -113,10 +113,10 @@ List<CliffUnit> cliffUnits(List<_Word> words) {
 }
 
 Future<List<_Word>> _loadCliffWords() async {
-  final cliff = ((jsonDecode(await ScriptSync.instance.load('cliff/words_vi.json')) as Map<String, dynamic>)['words'] as List).cast<Map<String, dynamic>>();
+  final cliff = ((jsonDecode(await ScriptSync.instance.load('cliff/words_el.json')) as Map<String, dynamic>)['words'] as List).cast<Map<String, dynamic>>();
   var dom = const <String, dynamic>{};
   try {
-    dom = (jsonDecode(await ScriptSync.instance.load('cliff/domains_vi.json')) as Map<String, dynamic>)['domains'] as Map<String, dynamic>;
+    dom = (jsonDecode(await ScriptSync.instance.load('cliff/domains_el.json')) as Map<String, dynamic>)['domains'] as Map<String, dynamic>;
   } catch (_) {}
   return [
     for (final w in cliff)

@@ -10,11 +10,11 @@ import 'word_flashcard_screen.dart';
 
 /// 말하기 시험 실전연습(사용자 2026-12-03): 기본/업그레이드를 고르고 → 한국어 질문에 답하면 →
 /// 그 사람에게 맞는 답안 원고가 만들어지고 → 그 원고를 외운다.
-/// 자료 `opi/practice_vi.json`(tools/build_opi_practice_vi.py) = {topics:[{id,group,title,q,slots,basic,upgraded}]}.
+/// 자료 `opi/practice_el.json`(tools/build_opi_practice_vi.py) = {topics:[{id,group,title,q,slots,basic,upgraded}]}.
 class OpiPractice {
   static Future<List<Map<String, dynamic>>>? _f;
   static Future<List<Map<String, dynamic>>> load() => _f ??= ScriptSync.instance
-      .load('opi/practice_vi.json')
+      .load('opi/practice_el.json')
       .then((raw) => ((jsonDecode(raw) as Map<String, dynamic>)['topics'] as List).cast<Map<String, dynamic>>());
   static void clear() => _f = null;
 

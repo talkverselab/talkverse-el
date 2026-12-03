@@ -10,7 +10,7 @@ import '../core/embed_env.dart';
 import '../data/models/dialogue.dart';
 
 /// 맞춤 회화(고유 스크립트) — 일본어앱 `custom_script_service.dart`(ja ceb91c3 기준)를 언어 코드만 바꿔 옮김(CURRICULUM_SPEC §11, 2026-11-22).
-/// 계약: ja `docs/CUSTOM_SCRIPT_API.md`. 서버 `https://talkverse.uk/api/script/vi` — 작성기는 uk 공용(아직 꺼짐), 메뉴는 [kCustomScriptLive] 로 숨김.
+/// 계약: ja `docs/CUSTOM_SCRIPT_API.md`. 서버 `https://talkverse.uk/api/script/el` — 작성기는 uk 공용(아직 꺼짐), 메뉴는 [kCustomScriptLive] 로 숨김.
 ///
 /// 도메인·상황·레벨을 고르면 Cloudflare 에 요청이 ID 로 저장되고, 맥미니 코드 서버(Claude)가 편을 만들어
 /// 같은 ID 에 넣는다. 앱은 ID 목록을 들고 상태를 확인하고, ready 편은 로컬에 보관해 오프라인에서도 연다.
@@ -103,7 +103,7 @@ class CustomScriptService {
   CustomScriptService._();
   static final CustomScriptService instance = CustomScriptService._();
 
-  static const baseUrl = 'https://talkverse.uk/api/script/vi';
+  static const baseUrl = 'https://talkverse.uk/api/script/el';
   static String get _prefItems => pk('custom_scripts_v1');
   static String get _prefDevice => pk('device_id');
   static const levels = ['R1', 'R2', 'R3'];
