@@ -1,3 +1,8 @@
+import '../data/models/dialogue.dart';
+import '../services/art_service.dart';
+import '../services/dialogue_audio.dart';
+import '../widgets/episode_grammar_intro.dart';
+import '../widgets/episode_word_intro.dart';
 import '../services/achievements.dart';
 import 'speaking_practice_screen.dart';
 import '../services/script_sync.dart';
@@ -12,8 +17,6 @@ import '../core/app_prefs.dart';
 import '../core/embed_env.dart';
 import '../core/pane.dart';
 import '../core/theme.dart';
-import '../services/art_service.dart';
-import '../services/dialogue_audio.dart';
 import '../widgets/self_addr.dart';
 import 'sense_course_screen.dart' show LessonVideo;
 import 'keyboard_practice_screen.dart' show KeyboardData;
@@ -30,7 +33,7 @@ class L0Item {
 }
 
 class L0Data {
-  static const perDay = 20;
+  static const perDay = 12; // 2026-12-03 사용자: 12문장씩 묶어 L1 처럼(새 단어 → 문법 한 장 → 문장 → 플래시카드 → 말하기)
   static final Map<String, Future<List<L0Item>>> _f = {};
   static Future<List<L0Item>> load() =>
       _f['${AppPrefs.regionKey}:${AppPrefs.addr}'] ??= ScriptSync.instance.load(KeyboardData.sentenceAsset().replaceFirst('assets/data/', '')).then(parse);   // 서버 원고가 새것이면 그것을(새 빌드 없이 문장 고침)
@@ -50,6 +53,48 @@ class L0Data {
         ),
   ];
 
+  /// 묶음을 회화 한 편처럼 다루기 위한 틀(문법 한 장이 대사에서 문법 사항을 뽑는다).
+  static Dialogue asDialogue(List<L0Item> items, int day) => Dialogue(
+        id: day,
+        topic: 'L0',
+        title: '$day묶음',
+        twist: '',
+        lines: [for (final (i, x) in items.indexed) DialogueLine(sp: i.isEven ? 'A' : 'B', vi: x.vi, ko: x.ko, read: x.rd)],
+      );
+
+  static final _tok = RegExp(r'[\p{L}\p{M}]+', unicode: true);
+
+  /// 이 묶음에서 처음 만나는 L0 낱말(절벽 1~120위) — 앞 묶음에 나온 것은 뺀다. 두세 음절 낱말을 먼저 맞춘다.
+  static Future<List<WordArt>> wordsOf(List<L0Item> all, int day) async {
+    final cliff = await EpisodeWordIntro.cliffWords(), rank = await EpisodeWordIntro.ranks();
+    List<String> find(L0Item x) {
+      final t = [for (final m in _tok.allMatches(x.vi.toLowerCase())) m.group(0)!];
+      final out = <String>[];
+      for (var i = 0; i < t.length;) {
+        var hit = 1;
+        for (var n = 3; n >= 1; n--) {
+          if (i + n > t.length) continue;
+          final w = t.sublist(i, i + n).join(' ');
+          if (cliff.containsKey(w) && (rank[w] ?? 99999) <= EpisodeWordIntro.l0End) {
+            out.add(w);
+            hit = n;
+            break;
+          }
+        }
+        i += hit;
+      }
+      return out;
+    }
+
+    final before = {for (final x in reviewOf(all, day)) ...find(x)};
+    final seen = <String>{};
+    return [
+      for (final x in newOf(all, day))
+        for (final w in find(x))
+          if (!before.contains(w) && seen.add(w)) cliff[w]!,
+    ];
+  }
+
   static int dayCount(List<L0Item> all) => (all.length / perDay).ceil();
   static List<L0Item> newOf(List<L0Item> all, int day) =>
       all.skip((day - 1) * perDay).take(perDay).toList();
@@ -58,10 +103,11 @@ class L0Data {
 
   /// 누적 복습 안내(사용자 원문 2026-11-25).
   static String message(int day) {
-    if (day >= 10) return '놀랍지 않나요? 하루 10~20분이면 2주 만에 200문장을 80% 이상 말할 수 있어요.';
-    if (day >= 6) return '한 주 더 복습하면 80%가 돼요.';
-    if (day >= 5) return '5일을 채웠어요. 달성률이 50% 이상 올라갈 거예요.';
-    return '달성률이 10%가 나와도 괜찮아요. 믿고 5일만 누적 복습해 보세요.';
+    // 묶음이 12문장이 되어(2026-12-03) 고비를 묶음 수로 옮김: 8묶음 ≈ 100문장, 17묶음 ≈ 200문장
+    if (day >= 17) return '놀랍지 않나요? 하루 10~20분이면 200문장을 80% 이상 말할 수 있어요.';
+    if (day >= 9) return '계속 복습하면 80%가 돼요.';
+    if (day >= 8) return '여덟 묶음을 채웠어요. 달성률이 50% 이상 올라갈 거예요.';
+    return '달성률이 10%가 나와도 괜찮아요. 믿고 묶음마다 누적 복습해 보세요.';
   }
 
   static int rate(Set<String> known, List<L0Item> items) => items.isEmpty
@@ -265,7 +311,7 @@ class _L0CourseScreenState extends State<L0CourseScreen> {
                       ),
                       const SizedBox(height: 4),
                       const Text(
-                        '하루 20문장. 2일차부터는 누적 복습이 맨 위에 옵니다. 처음엔 달성률이 10%여도 괜찮아요 — 5일이면 50% 이상, 한 주 더 복습하면 80%가 됩니다.',
+                        '한 묶음 12문장. 새 단어 → 문법 한 장 → 문장 → 플래시카드 → 말하기 차례로 배워요. 둘째 묶음부터는 누적 복습이 맨 위에 옵니다. 처음엔 달성률이 10%여도 괜찮아요 — 5일이면 50% 이상, 한 주 더 복습하면 80%가 됩니다.',
                         style: TextStyle(
                           fontSize: 13.5,
                           color: AppTheme.ink2,
@@ -298,7 +344,7 @@ class _L0CourseScreenState extends State<L0CourseScreen> {
                               icon: const Icon(Icons.style_rounded, size: 18),
                               label: Text(
                                 seen.isEmpty
-                                    ? '복습 — 1일차를 먼저 열어 보세요'
+                                    ? '복습 — 1묶음을 먼저 열어 보세요'
                                     : '복습 · 플래시카드 ${seen.length}문장',
                               ),
                             ),
@@ -375,7 +421,7 @@ class _L0CourseScreenState extends State<L0CourseScreen> {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        '$d일차',
+                        '$d묶음',
                         style: const TextStyle(
                           fontSize: 15.5,
                           fontWeight: FontWeight.w800,
@@ -415,6 +461,7 @@ class L0DayScreen extends StatefulWidget {
 class _L0DayScreenState extends State<L0DayScreen> {
   List<L0Item>? _all;
   Set<String> _known = {}, _rev = {};
+  int _stage = 0; // 0 새 단어 → 1 문법 한 장 → 2 문장
 
   @override
   void initState() {
@@ -441,8 +488,18 @@ class _L0DayScreenState extends State<L0DayScreen> {
     if (all == null)
       return const Scaffold(body: Center(child: CircularProgressIndicator()));
     final nw = L0Data.newOf(all, d), prev = L0Data.reviewOf(all, d);
+    if (_stage < 2) {
+      final dlg = L0Data.asDialogue(nw, d);
+      return Scaffold(
+        backgroundColor: AppTheme.washed,
+        appBar: AppBar(title: Text('$d묶음 · ${_stage == 0 ? '새 단어' : '문법'}')),
+        body: _stage == 0
+            ? EpisodeWordIntro(key: const ValueKey('l0-words'), dialogue: dlg, words: () => L0Data.wordsOf(all, d), onDone: () => setState(() => _stage = 1))
+            : EpisodeGrammarIntro(key: const ValueKey('l0-grammar'), dialogue: dlg, speak: (l) => speakPhrase(l.vi), nextLabel: '문장 보기', onDone: () => setState(() => _stage = 2)),
+      );
+    }
     return Scaffold(
-      appBar: AppBar(title: Text('$d일차')),
+      appBar: AppBar(title: Text('$d묶음')),
       body: CustomScrollView(
         slivers: [
           if (d == 2) const SliverToBoxAdapter(child: L0IntroVideo()),
@@ -780,7 +837,7 @@ class _L0ReviewScreenState extends State<L0ReviewScreen> {
           onPressed: () => Navigator.of(context).pushReplacement(
             MaterialPageRoute(
               builder: (_) => SpeakingTestScreen.lines(
-                title: widget.day > 0 ? '${widget.day}일차 복습' : '자주 쓰는 문장',
+                title: widget.day > 0 ? '${widget.day}묶음 복습' : '자주 쓰는 문장',
                 keyId: 'l0_${widget.day}_${widget.items.length}',
                 lines: [for (var i = 0; i < widget.items.length; i++) SpeakLine(i + 1, widget.items[i].vi, widget.items[i].rd, widget.items[i].ko)],
                 stage: 1,

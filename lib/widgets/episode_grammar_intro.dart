@@ -29,7 +29,10 @@ class GrammarHit {
 class EpisodeGrammarIntro extends StatefulWidget {
   final Dialogue dialogue;
   final VoidCallback onDone;
-  const EpisodeGrammarIntro({super.key, required this.dialogue, required this.onDone});
+  /// 예문을 읽는 법 — 없으면 회화 음성([speakLine]).
+  final void Function(DialogueLine line)? speak;
+  final String nextLabel;
+  const EpisodeGrammarIntro({super.key, required this.dialogue, required this.onDone, this.speak, this.nextLabel = '회화 보기'});
 
   static const max = 5;
   static List<GrammarPoint>? _points;
@@ -120,7 +123,7 @@ class _EpisodeGrammarIntroState extends State<EpisodeGrammarIntro> {
                 const SizedBox(height: 8),
                 InkWell(
                   borderRadius: BorderRadius.circular(10),
-                  onTap: () => speakLine(h.line),
+                  onTap: () => widget.speak != null ? widget.speak!(h.line) : speakLine(h.line),
                   child: Container(
                     width: double.infinity,
                     padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
@@ -153,7 +156,7 @@ class _EpisodeGrammarIntroState extends State<EpisodeGrammarIntro> {
         child: SizedBox(
           width: double.infinity,
           height: 50,
-          child: FilledButton(key: const ValueKey('grammar-next'), onPressed: widget.onDone, child: const Text('회화 보기', style: TextStyle(fontSize: 16, fontWeight: FontWeight.w800))),
+          child: FilledButton(key: const ValueKey('grammar-next'), onPressed: widget.onDone, child: Text(widget.nextLabel, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800))),
         ),
       ),
     ]);

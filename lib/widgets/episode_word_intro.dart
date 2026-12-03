@@ -15,7 +15,9 @@ import '../services/script_sync.dart';
 class EpisodeWordIntro extends StatefulWidget {
   final Dialogue dialogue;
   final VoidCallback onDone;
-  const EpisodeWordIntro({super.key, required this.dialogue, required this.onDone});
+  /// 회화가 아닌 곳(L0 문장 묶음)은 낱말을 직접 넘긴다.
+  final Future<List<WordArt>> Function()? words;
+  const EpisodeWordIntro({super.key, required this.dialogue, required this.onDone, this.words});
 
   static const _soundKey = 'word_intro_sound';
   static const l0End = 120;
@@ -87,7 +89,7 @@ class _EpisodeWordIntroState extends State<EpisodeWordIntro> {
 
   Future<void> _load() async {
     final p = await SharedPreferences.getInstance();
-    final words = await EpisodeWordIntro.wordsOf(widget.dialogue);
+    final words = widget.words != null ? await widget.words!() : await EpisodeWordIntro.wordsOf(widget.dialogue);
     if (!mounted) return;
     if (words.isEmpty) {
       widget.onDone();

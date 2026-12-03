@@ -1,3 +1,4 @@
+import 'package:vietnamese_universe/widgets/episode_grammar_intro.dart';
 import 'dart:io';
 
 import 'package:flutter/material.dart';
@@ -13,23 +14,37 @@ void main() {
 
   test('200문장 = 10일 + 보충 35문장 = 12일, 하루 20문장, 누적 복습은 그 전날까지 전부', () {
     expect(all.length, 235);
-    expect(L0Data.dayCount(all), 12);
-    expect(L0Data.newOf(all, 12).length, 15);
-    expect(L0Data.newOf(all, 1).length, 20);
+    // 2026-12-03 부터 12문장씩 20묶음
+    expect(L0Data.dayCount(all), 20);
+    expect(L0Data.newOf(all, 20).length, 7);
+    expect(L0Data.newOf(all, 1).length, 12);
     expect(L0Data.reviewOf(all, 1), isEmpty);
-    expect(L0Data.reviewOf(all, 2).length, 20);
-    expect(L0Data.reviewOf(all, 10).length, 180);
-    expect(L0Data.newOf(all, 6).first.id, all[100].id);
+    expect(L0Data.reviewOf(all, 2).length, 12);
+    expect(L0Data.reviewOf(all, 10).length, 108);
+    expect(L0Data.newOf(all, 6).first.id, all[60].id);
+  });
+
+  test('묶음마다 새 단어(앞 묶음에 나온 것은 빼고)와 문법 사항이 뽑힌다', () async {
+    SharedPreferences.setMockInitialValues({});
+    final w1 = await L0Data.wordsOf(all, 1), w2 = await L0Data.wordsOf(all, 2);
+    expect(w1, isNotEmpty);
+    expect(w1.map((w) => w.word).toSet().intersection(w2.map((w) => w.word).toSet()), isEmpty);
+    final pts = await EpisodeGrammarIntro.points();
+    var none = 0;
+    for (var d = 1; d <= L0Data.dayCount(all); d++) {
+      if (EpisodeGrammarIntro.hitsOf(L0Data.asDialogue(L0Data.newOf(all, d), d), pts).isEmpty) none++;
+    }
+    expect(none, lessThanOrEqualTo(2));
   });
 
   test('달성률과 안내 문구', () {
     final prev = L0Data.reviewOf(all, 2);
-    expect(L0Data.rate({prev[0].id, prev[1].id}, prev), 10);
+    expect(L0Data.rate({prev[0].id, prev[1].id}, prev), 17);
     expect(L0Data.rate({}, prev), 0);
     expect(L0Data.message(2), contains('10%가 나와도 괜찮아요'));
-    expect(L0Data.message(5), contains('50%'));
-    expect(L0Data.message(7), contains('80%'));
-    expect(L0Data.message(10), contains('2주 만에 200문장'));
+    expect(L0Data.message(8), contains('50%'));
+    expect(L0Data.message(10), contains('80%'));
+    expect(L0Data.message(17), contains('200문장'));
   });
 
   test('칭찬 — 10% 고지마다, 그리고 얼마 만에 오든', () async {
