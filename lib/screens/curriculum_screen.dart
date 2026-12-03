@@ -149,6 +149,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
     if (l.ids == null) {
       final r = l.code == '2' ? DialogueRepository.r2 : DialogueRepository.fresh;
       for (final d in await load(r)) {
+        if (Locks.episode(r, d)) continue;
         all.add(d);
         _repoOf[d] = r;
       }
@@ -162,6 +163,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
       for (final id in l.ids!) {
         final e = byId[id];
         if (e == null) continue; // 앱에 없는 편(북부판 없음 등)은 건너뜀
+        if (Locks.episode(e.$1, e.$2)) continue; // 잠긴 편은 코스 고르기·연습·시험에서 뺀다 — 이용권이 없으면 열 수 있는 편만으로 단계를 마친다(2026-12-03)
         all.add(e.$2);
         _repoOf[e.$2] = e.$1;
       }
@@ -397,6 +399,12 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
     );
   }
 
+  /// 시험이 열렸는가 — 코스에 든 편 가운데 지금 열 수 있는 편을 모두 연습했으면(잠긴 편이 섞인 옛 코스도 막히지 않게).
+  bool get _examReady {
+    final open = [for (final id in st.courseIds) if (_byId(id) != null) id];
+    return st.hasCourse && open.isNotEmpty && open.every(st.practiced.contains);
+  }
+
   List<Widget> _course() {
     final ids = st.courseIds;
     final pr = st.practiced;
@@ -440,8 +448,8 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
       SizedBox(
         width: double.infinity,
         child: FilledButton(
-          onPressed: st.readyForExam ? _exam : null,
-          child: Text(st.readyForExam ? '코스 시험 보기 (${lv.pass}% 이상 통과)' : '모든 편을 연습하면 시험이 열려요'),
+          onPressed: _examReady ? _exam : null,
+          child: Text(_examReady ? '코스 시험 보기 (${lv.pass}% 이상 통과)' : '모든 편을 연습하면 시험이 열려요'),
         ),
       ),
     ];

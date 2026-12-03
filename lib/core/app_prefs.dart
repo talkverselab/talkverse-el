@@ -136,6 +136,7 @@ class AppPrefs {
     if (!text.contains('{name}')) return text;
     final n = learnerName.value;
     final f = learnerGender.value == 'female';
+    if (UiLang.code != 'ko') hangul = false; // 뜻풀이가 번역돼 나오는 언어에서는 한글 이름을 쓰지 않는다
     return text.replaceAll('{name}', n.isNotEmpty ? n : (hangul ? (f ? '스텔라' : '알렉스') : (f ? 'Stella' : 'Alex')));
   }
 

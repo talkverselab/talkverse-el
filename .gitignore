@@ -69,3 +69,4 @@ corpus/
 .wrangler/
 data/review/records.json
 __pycache__/
+data/i18n/content_chunks/
