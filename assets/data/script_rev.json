@@ -389,7 +389,7 @@
 "dialogues/vi_r2_dialogues.json": "4d588ffa3bf2",
 "functionwords/vi_functionwords.json": "4155d726af57",
 "grammar/points_vi.json": "5272fee3faec",
-"grammar/sense_course.json": "4a43c1d94cd7",
+"grammar/sense_course.json": "4543f5fe30b8",
 "map_places.json": "4eb341a38cfc",
 "particles/vi_particles.json": "7c4405f08fd9",
 "sentences/addr/vi_l0_anh.json": "4cc51347e71a",
@@ -406,5 +406,5 @@
 "sentences/vi_r1_sentences.json": "695146e9f9ca",
 "sentences/vi_scene_cards.json": "4e81165e3fa3"
 },
-"rev": 45
+"rev": 46
 }
