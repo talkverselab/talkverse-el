@@ -29,6 +29,9 @@ const plans = [
   Plan('lang_vi_1m', 1, 3900, 5500),
   Plan('lang_vi_3m', 3, 9000, 12900),
   Plan('lang_vi_1y', 12, 19900, 28500),
+  Plan('lang_vi_exam_1m', 1, 5900, 8400, exam: true), // 프로+OPI(12-03)
+  Plan('lang_vi_exam_3m', 3, 13500, 19300, exam: true),
+  Plan('lang_vi_exam_1y', 12, 29900, 42700, exam: true),
   Plan('lang_vi_life', 0, 65000, 92900), // 2026-11-28 인상(전 49,000 · 69,900)
   Plan('all_1y', 12, 79000, 112900, bundle: true),
   Plan('all_life', 0, 329000, 469000, bundle: true),

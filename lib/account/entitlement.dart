@@ -11,6 +11,9 @@ class Entitlement {
   static const lang = 'vi';
   static bool get premium => Account.has(lang) || Purchase.owns(lang);
 
+  /// 말하기 시험(OPI·OPIc) 메뉴 권한 — 「프로+OPI」·언어 평생·종합이 연다. 프로만으로는 안 열린다.
+  static bool get exam => Account.hasExam(lang) || Purchase.ownsExam(lang);
+
   static Future<void> showPaywall(BuildContext context) =>
       PaywallScreen.show(context);
 }

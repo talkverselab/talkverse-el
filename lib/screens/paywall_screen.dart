@@ -35,11 +35,13 @@ class _PaywallScreenState extends State<PaywallScreen> {
   String? _sel; // 미리 고르지 않는다
   bool _retrying = false;
 
-  static String title(Plan p) => switch ((p.bundle, p.months)) {
+  static String title(Plan p) => p.exam ? '프로+OPI ${_span(p)} · OPI·OPIc 포함' : _span(p);
+
+  static String _span(Plan p) => switch ((p.bundle, p.months)) {
         (false, 1) => '1개월',
         (false, 3) => '3개월',
         (false, 12) => '1년',
-        (false, _) => '평생 이용권(서비스 운영 기간 동안)',
+        (false, _) => '평생 이용권(서비스 운영 기간 동안) · OPI·OPIc 포함',
         (true, 12) => '종합 패키지 1년 — 모든 언어',
         (true, _) => '종합 패키지 평생 — 모든 언어(서비스 운영 기간 동안)',
       };

@@ -2,6 +2,8 @@ import 'dart:convert';
 
 import 'package:flutter/material.dart';
 
+import '../account/entitlement.dart';
+import '../account/locks.dart';
 import '../core/theme.dart';
 import '../services/script_sync.dart';
 import 'word_flashcard_screen.dart';
@@ -217,7 +219,7 @@ class _OpiScreenState extends State<OpiScreen> {
     final units = _units;
     final rows = <Widget>[];
     String? group;
-    var ui = 0;
+    var ui = 0, ci = 0; // ci = 묶음 차례(잠금 판단)
     for (final u in units ?? const <Map<String, dynamic>>[]) {
       ui++;
       if (u['group'] != group) {
@@ -232,6 +234,7 @@ class _OpiScreenState extends State<OpiScreen> {
       for (var i = 0; i < parts; i++) {
         final part = ws.sublist(i * unit, ((i + 1) * unit).clamp(0, ws.length));
         final title = parts == 1 ? u['title'] as String : '${u['title']} ${i + 1}';
+        final locked = Locks.opiUnit(ci++);
         rows.add(Padding(
           padding: const EdgeInsets.only(bottom: 8),
           child: Material(
@@ -243,8 +246,16 @@ class _OpiScreenState extends State<OpiScreen> {
               title: Text(title, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(color: AppTheme.ink, fontSize: 14.5, fontWeight: FontWeight.w800)),
               subtitle: Text('${part.take(3).map((w) => w.$1).join(' · ')} …  ${part.length}낱말',
                   maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(color: AppTheme.muted, fontSize: 12.5)),
-              trailing: const Icon(Icons.chevron_right, color: AppTheme.muted),
-              onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => WordUnitScreen(title: title, words: part))),
+              trailing: Icon(locked ? Icons.lock_outline : Icons.chevron_right, color: AppTheme.muted),
+              onTap: () async {
+                // 프로만으로는 안 열린다 — 프로+OPI·평생·종합이 연다. 첫 묶음은 맛보기.
+                if (locked) {
+                  await Entitlement.showPaywall(context);
+                  if (mounted) setState(() {});
+                  return;
+                }
+                Navigator.push(context, MaterialPageRoute(builder: (_) => WordUnitScreen(title: title, words: part)));
+              },
             ),
           ),
         ));
@@ -258,7 +269,7 @@ class _OpiScreenState extends State<OpiScreen> {
           : ListView(padding: const EdgeInsets.fromLTRB(16, 8, 16, 24), children: [
               const Padding(
                 padding: EdgeInsets.fromLTRB(4, 4, 4, 0),
-                child: Text('말하기 시험에 자주 나오는 주제별 낱말이에요. 묶음을 열면 그림 카드로 보고, 아래 버튼으로 플래시카드를 넘겨요.',
+                child: Text('말하기 시험에 자주 나오는 주제별 낱말이에요. 묶음을 열면 그림 카드로 보고, 아래 버튼으로 플래시카드를 넘겨요. 첫 묶음은 누구나, 나머지는 「프로+OPI」 이용권으로 열려요.',
                     style: TextStyle(fontSize: 12.5, color: AppTheme.muted, height: 1.5)),
               ),
               ...rows,

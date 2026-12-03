@@ -19,6 +19,9 @@ class Locks {
   /// 언어감각 급(0부터)이 잠겼는가.
   static bool senseLevel(int index) => !premium && index >= CurriculumConfig.instance.freeSenseLevels;
 
+  /// 말하기 시험(OPI·OPIc) 메뉴의 묶음(0부터)이 잠겼는가 — 첫 묶음만 맛보기로 열린다.
+  static bool opiUnit(int index) => !Entitlement.exam && index >= 1;
+
   /// 커리큘럼 단계가 잠겼는가.
   static bool stage(bool free) => !premium && !free;
 }
