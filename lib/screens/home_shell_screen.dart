@@ -24,6 +24,7 @@ import 'sense_course_screen.dart';
 import 'tone_drill_screen.dart';
 import 'word_quiz_screen.dart';
 import 'word_freq_screen.dart';
+import 'appendix_screen.dart';
 import '../core/embed_env.dart';
 
 /// 메인 — 일본어앱(main_screen)과 같은 구조(사용자 지시 2026-11-25 「일본어 앱처럼 수정」).
@@ -479,6 +480,16 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
               (_) => const KeyboardPracticeScreen(),
               key: const ValueKey('home-keyboard'),
               ach: 'keyboard',
+            ),
+            _sec('부록'),
+            _row(
+              context,
+              '📝',
+              AppTheme.purple,
+              '부록',
+              '수능 베트남어 기본 어휘',
+              (_) => const AppendixScreen(),
+              key: const ValueKey('home-appendix'),
             ),
           ],
         ),
