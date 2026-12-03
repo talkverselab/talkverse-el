@@ -49,8 +49,11 @@ CAT = json.load(open(ROOT / 'tool/usage_catalog.json', encoding='utf-8'))['pages
 UI = json.load(open(ROOT / 'data/i18n/ui_src.json', encoding='utf-8'))
 NUI = len(UI['s']) + len(UI['t']); NLANG = len(list((ROOT / 'assets/data/i18n').glob('*.json')))
 VER = [l.split(':')[1].strip() for l in open(ROOT / 'pubspec.yaml', encoding='utf-8') if l.startswith('version:')][0]
+# 맨 위 두 줄(NOTICES 12-03 밤 「끝난 것은 알림 대신 진행률 아티팩트로」) — 바뀔 때마다 고쳐 다시 올린다
+TOP_CONV = '쓰는 중 20/50편 — L1 20편은 앱에 들어감 · L2 30편은 다 쓰고 검수 중 · L3 는 아직 쓰지 않기로 함'
+TOP_BUILD = '3 끝 — <a href="https://apps.talkverse.uk/3CRLK/935">https://apps.talkverse.uk/3CRLK/935</a> · L2 가 들어간 빌드 4 는 아직'
 STATE = [
- ('회화', f"앱에 든 것 L1 {NEP['L1']}편(8턴, 앞 10편 무료) · L2 밑글 30 / 30편(12턴, 바꿔쓰기 모델 차례 대기 — 밑글까지 넣으면 L1 100% · L2 67.7%) · L3 0편"),
+ ('회화', f"앱에 든 것 L1 {NEP['L1']}편(8턴, 앞 10편 무료) · L2 밑글 30 / 30편(12턴, 검수 중 — 밑글까지 넣으면 L1 100% · L2 67.7%) · L3 0편"),
  ('L0 문장', '0개 — 아직 쓰지 않음'),
  ('무료 범위', 'L0 전부 · L1 절반(앞 10편) · L2·L3 다섯 편씩, 나머지는 이용권. 언어감각은 S5 까지 무료'),
  ('화면 목록', f"{len(CAT)}쪽(무료 {sum(x['tier'] == 'free' for x in CAT)} · 유료 {sum(x['tier'] == 'pro' for x in CAT)}) — 회화 20 · 언어감각 20"),
@@ -58,9 +61,9 @@ STATE = [
  ('음성', f'녹음 있는 줄 0 · 지금은 기기 음성 · 녹음 대기 {NL}줄(음성은 맨 나중 순서)'),
  ('낱말 그림', f'없음 — 학습 낱말 {n(len(learn(1, E3)))}개 모두 그림 전'),
  ('마지막 빌드', '설치본 0.1.0+3(안드로이드) — L1 회화 20편 · 화면 언어 고르기 · 이용권 상품 번호. iOS 는 나중에(스토어 앱 등록 전)'),
- ('정해진 것', 'OPI·OPIc 메뉴는 넣지 않음 · 부록은 빼고 자판 연습만 · 학습자 대사는 남자판·여자판 따로(L2 부터) · L1 무료는 앞 10편'),
+ ('정해진 것', 'OPI·OPIc 메뉴는 넣지 않음 · 부록은 빼고 자판 연습만 · 학습자 대사는 남자판·여자판 따로(L2 부터, 여자판의 연인은 다른 여성) · L3 는 아직 쓰지 않음 · L1 무료는 앞 10편'),
 ]
-ASK = ['L2 여자판에서 연인(엘레니)을 그대로 둘지, 남자 인물로 바꿀지 — 지금은 그대로', '뜻풀이·회화 번역(20개 언어)을 언제 시작할지', 'iOS 스토어 앱 등록(나중에 하기로 함)']
+ASK = ['뜻풀이·회화 번역(20개 언어)을 언제 시작할지', 'iOS 스토어 앱 등록(나중에 하기로 함)']
 state_rows = ''.join(f'<tr><th style="white-space:nowrap">{e(a)}</th><td class="tx">{e(b)}</td></tr>' for a, b in STATE)
 ask_rows = ''.join(f'<li>{e(x)}</li>' for x in ASK)
 
@@ -142,6 +145,8 @@ page = f'''<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>그리스어 절벽구간과 진행률</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Noto+Sans+KR:wght@400;500;700;900&display=swap">{css}</head><body><main>
 <header><h1>그리스어 절벽구간과 진행률</h1>
+<p style="font-size:1.05em;margin:.6em 0 .2em"><b>회화</b>: {TOP_CONV}</p>
+<p style="font-size:1.05em;margin:.2em 0 .8em"><b>빌드</b>: {TOP_BUILD}</p>
 <p class="mut">{now} 기준입니다. 그리스어는 소수언어라 L3 까지(L4 없음), 학습 낱말 약 1,500개를 목표로 합니다. <b>절벽구간 확정(12월 3일)</b>: 상위 {n(N)}개 안 — L0 1~{B}위 · L1 ~{E1} · L2 ~{E2} · L3 ~{n(E3)}위(원형 단위). {n(E3 + 1)}위부터는 모두 학습범위 밖입니다. 이 구간으로 L0 문장과 회화를 씁니다.</p></header>
 <section><h2>지금 상태</h2>
 <div class="tw"><table><tbody>{state_rows}</tbody></table></div>
