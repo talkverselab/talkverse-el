@@ -10,6 +10,7 @@ import '../data/repositories/dialogue_repository.dart';
 import '../screens/keyboard_practice_screen.dart';
 import '../screens/l0_course_screen.dart';
 import '../screens/sense_course_screen.dart';
+import '../screens/word_freq_screen.dart' show cliffUnitCount;
 import 'pitch_coach.dart';
 
 /// 한 갈래의 달성률 — 한 것 / 전체.
@@ -170,7 +171,7 @@ class Achieve {
 
     // 절벽 단어 — 플래시카드를 끝낸 묶음
     final cliffUnits = (await marks('cliff_unit')).length;
-    const cliffAll = 145; // 2,888낱말 ÷ 20
+    final cliffAll = await _safe(() => cliffUnitCount(), 145); // 단계·분야별 묶음 수
 
     final days = {...?p.getStringList(_kDays)};
     final streak = streakOf(days, now ?? DateTime.now());
@@ -209,8 +210,8 @@ class Achieve {
       AchBadge('speak10', '🏅', '말하기 메달 10개', '문장 말하기 메달 10개 모으기', medals >= 10),
       AchBadge('speak30', '🎖️', '말하기 메달 30개', '문장 말하기 메달 30개 모으기', medals >= 30),
       AchBadge('cliff1', '⛰️', '첫 낱말 묶음', '절벽 단어 플래시카드 한 묶음 끝내기', cliffUnits >= 1),
-      AchBadge('cliff6', '🏔️', 'L0 낱말 정복', '절벽 단어 6묶음(L0 120낱말) 끝내기', cliffUnits >= 6),
-      AchBadge('cliff26', '🗻', 'L1 낱말 정복', '절벽 단어 26묶음(L1까지) 끝내기', cliffUnits >= 26),
+      AchBadge('cliff6', '🏔️', '낱말 수집가', '절벽 단어 6묶음 끝내기', cliffUnits >= 6),
+      AchBadge('cliff26', '🗻', '낱말 부자', '절벽 단어 26묶음 끝내기', cliffUnits >= 26),
       AchBadge('tone', '🎼', '성조 박사', '성조연습 낱말을 모두 말하기', has('tone')),
       AchBadge('streak3', '✨', '3일 연속', '3일 이어서 공부하기', streak >= 3),
       AchBadge('streak7', '🔥', '7일 연속', '7일 이어서 공부하기', streak >= 7),

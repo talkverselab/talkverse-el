@@ -11,6 +11,7 @@ import '../services/art_service.dart';
 import '../widgets/abstract_glyph.dart';
 import '../services/content_sync.dart';
 import '../core/embed_env.dart';
+import '../services/achievements.dart';
 
 /// 절벽 단어 — 자주 쓰는 낱말 1~2,888위를 절벽구간(L0A·L0B·L1~L4, 내부 키 R1~R6)별 20어 단원으로, 낱말은 네모 타일로 보여 준다(2026-11-07 공통 개편).
 /// 「회화 단어 포함」이면 회화 레마 중 2,000위 밖이고 단어 DB 에 있는 것이 「회화」 구간으로 뒤에 붙는다.
@@ -24,23 +25,23 @@ class WordFreqScreen extends StatefulWidget {
 
 /// 절벽구간 끝 순위(2026-12-02 확정, 낱말 단위): L0A 93 · L0B 120 · L1 525 · L2 879 · L3 1,688 · L4 2,888(학습 범위 끝).
 /// 자료 = assets/data/cliff/(tools/freq/build_cliff_app_vi.py, 서버 원고로도 받는다).
-const kCliffs = [93, 120, 525, 879, 1688];
+const kCliffs = [120, 525, 879, 1688]; // L0 · L1 · L2 · L3 끝 순위(L4 = 2,888까지). L0A·L0B 구분은 화면에서 뺌(사용자 2026-12-03)
 const kWordCap = 2888;
 const kCapPct = 95.9;
 const kUnit = 20;
 
+/// 단계 색 — 앱 톤의 파스텔(바탕) + 같은 계열 진한 글자.
 const _regionColors = {
-  'R1': Color(0xFFE5484D),
-  'R2': Color(0xFFF08C2E),
-  'R3': Color(0xFFC79A00),
-  'R4': AppTheme.langVi,
-  'R5': Color(0xFF3B82C4),
-  'R6': Color(0xFF7A55B8),
-  'C': AppTheme.accent,
+  'R1': AppTheme.langVi,
+  'R2': Color(0xFF3B82C4),
+  'R3': AppTheme.accent,
+  'R4': Color(0xFFD9619B),
+  'R5': Color(0xFFD98A2B),
+  'C': AppTheme.ink2,
 };
 
-/// 화면 이름: 내부 키 R1~R6 → L0A·L0B·L1·L2·L3·L4.
-const kCliffNames = ['L0A', 'L0B', 'L1', 'L2', 'L3', 'L4'];
+/// 화면 이름: 내부 키 R1~R5 → L0·L1·L2·L3·L4.
+const kCliffNames = ['L0', 'L1', 'L2', 'L3', 'L4'];
 String cliffLabel(String region) => region.startsWith('R') ? kCliffNames[int.parse(region.substring(1)) - 1] : region;
 
 String regionOf(int rank) {
@@ -50,11 +51,89 @@ String regionOf(int rank) {
   return 'R${kCliffs.length + 1}';
 }
 
+/// 낱말 분야(사용자 2026-12-03 「도메인별로 묶자」) — 자료 assets/data/cliff/domains_vi.json(순위 → 분야 키).
+const kDomains = <String, (String, String)>{
+  'glue': ('🧩', '뼈대 말'),
+  'people': ('🙋', '사람·호칭'),
+  'time': ('⏰', '시간·수'),
+  'talk': ('💬', '말·생각'),
+  'feel': ('💗', '마음·성격'),
+  'action': ('🏃', '동작'),
+  'state': ('✨', '모양·상태'),
+  'food': ('🍜', '음식'),
+  'place': ('🛵', '장소·이동'),
+  'home': ('🏠', '집·생활'),
+  'things': ('🛍️', '물건·쇼핑·돈'),
+  'body': ('💪', '몸·건강'),
+  'work': ('💼', '일·공부'),
+  'nature': ('🌿', '자연·날씨'),
+  'society': ('🏛️', '사회·세상'),
+  'etc': ('🔖', '그 밖의 말'),
+};
+
+/// 한 묶음 — 같은 단계·같은 분야의 낱말 20개 안팎.
+class CliffUnit {
+  final String id, title, emoji, region;
+  final List<_Word> words;
+  const CliffUnit(this.id, this.title, this.emoji, this.region, this.words);
+}
+
+/// 낱말을 단계 → 분야 → 20개 안팎 묶음으로 나눈다. 한 단계에서 6개가 안 되는 분야는 「그 밖의 말」로 모은다.
+List<CliffUnit> cliffUnits(List<_Word> words) {
+  final out = <CliffUnit>[];
+  final regions = <String>[];
+  for (final w in words) {
+    if (!regions.contains(w.region)) regions.add(w.region);
+  }
+  for (final r in regions) {
+    final inR = words.where((w) => w.region == r).toList();
+    final by = <String, List<_Word>>{};
+    for (final w in inR) {
+      (by[kDomains.containsKey(w.domain) ? w.domain : 'etc'] ??= []).add(w);
+    }
+    if (r != 'C') {
+      for (final k in by.keys.toList()) {
+        if (k != 'etc' && by[k]!.length < 6) (by['etc'] ??= []).addAll(by.remove(k)!);
+      }
+    }
+    for (final k in kDomains.keys) {
+      final list = by[k];
+      if (list == null || list.isEmpty) continue;
+      list.sort((a, b) => a.rank.compareTo(b.rank));
+      final n = (list.length / kUnit).ceil(), per = (list.length / n).ceil();
+      for (var i = 0; i < n; i++) {
+        final part = list.sublist(i * per, ((i + 1) * per).clamp(0, list.length));
+        if (part.isEmpty) continue;
+        final name = r == 'C' ? '회화 단어' : kDomains[k]!.$2;
+        out.add(CliffUnit('$r-$k-${i + 1}', n > 1 ? '$name ${i + 1}' : name, r == 'C' ? '💬' : kDomains[k]!.$1, r, part));
+      }
+    }
+  }
+  return out;
+}
+
+Future<List<_Word>> _loadCliffWords() async {
+  final cliff = ((jsonDecode(await ScriptSync.instance.load('cliff/words_vi.json')) as Map<String, dynamic>)['words'] as List).cast<Map<String, dynamic>>();
+  var dom = const <String, dynamic>{};
+  try {
+    dom = (jsonDecode(await ScriptSync.instance.load('cliff/domains_vi.json')) as Map<String, dynamic>)['domains'] as Map<String, dynamic>;
+  } catch (_) {}
+  return [
+    for (final w in cliff)
+      _Word(w['rank'] as int, w['word'] as String, w['reading'] as String? ?? '', w['x'] == null ? (w['ko'] as String? ?? '') : '제외 · ${w['x']}',
+          regionOf(w['rank'] as int), excluded: w['x'] != null, domain: dom['${w['rank']}'] as String? ?? 'etc'),
+  ];
+}
+
+/// 절벽 단어 묶음 수(달성률의 전체 수).
+Future<int> cliffUnitCount() async => cliffUnits(await _loadCliffWords()).length;
+
 class _Word {
   final int rank;
   final String word, reading, ko, region;
   final bool excluded; // 가르치지 않는 낱말(영어 표기·이름 등) — 지우지 않고 까닭을 적어 보여 준다
-  const _Word(this.rank, this.word, this.reading, this.ko, this.region, {this.excluded = false});
+  final String domain;
+  const _Word(this.rank, this.word, this.reading, this.ko, this.region, {this.excluded = false, this.domain = 'etc'});
 }
 
 class _WordFreqScreenState extends State<WordFreqScreen> {
@@ -74,12 +153,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
   }
 
   Future<void> _load() async {
-    final cliff = ((jsonDecode(await ScriptSync.instance.load('cliff/words_vi.json')) as Map<String, dynamic>)['words'] as List).cast<Map<String, dynamic>>();
-    final words = [
-      for (final w in cliff)
-        _Word(w['rank'] as int, w['word'] as String, w['reading'] as String? ?? '', w['x'] == null ? (w['ko'] as String? ?? '') : '제외 · ${w['x']}',
-            regionOf(w['rank'] as int), excluded: w['x'] != null),
-    ];
+    final words = await _loadCliffWords();
     final raw = await _read('conv_words_vi');
     final conv = [
       for (var i = 0; i < raw.length; i++)
@@ -115,6 +189,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
     final pool = _withConv ? [..._words, ..._conv] : _words;
     final shown = _filter == 'ALL' ? pool : pool.where((w) => w.region == _filter).toList();
     final chips = _chips;
+    final units = cliffUnits(shown);
     return Scaffold(
       backgroundColor: AppTheme.washed,
       appBar: AppBar(
@@ -135,7 +210,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
           children: [
             Text('절벽 단어', style: TextStyle(color: AppTheme.ink, fontSize: 16, fontWeight: FontWeight.w800)),
             SizedBox(height: 2),
-            Text('자주 쓰는 낱말 2,888개 · 20어 묶음 · 묶음마다 플래시카드', style: TextStyle(color: AppTheme.muted, fontSize: 10.5)),
+            Text('자주 쓰는 낱말 2,888개 · 분야별 묶음 · 묶음마다 플래시카드', style: TextStyle(color: AppTheme.muted, fontSize: 10.5)),
           ],
         ),
       ),
@@ -171,10 +246,29 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
                 Expanded(
                   child: ListView.builder(
                     padding: EdgeInsets.fromLTRB(12, 4, 12, 16 + MediaQuery.paddingOf(context).bottom),
-                    itemCount: (shown.length + kUnit - 1) ~/ kUnit,
+                    itemCount: units.length,
                     itemBuilder: (context, i) {
-                      final end = (i * kUnit + kUnit).clamp(0, shown.length);
-                      return _UnitRow(index: i + 1, words: shown.sublist(i * kUnit, end));
+                      final u = units[i];
+                      final head = i == 0 || units[i - 1].region != u.region;
+                      if (!head) return _UnitRow(index: i + 1, unit: u);
+                      final inR = shown.where((w) => w.region == u.region).toList();
+                      final color = _regionColors[u.region] ?? AppTheme.ink;
+                      return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                        Padding(
+                          padding: EdgeInsets.fromLTRB(4, i == 0 ? 4 : 16, 4, 8),
+                          child: Row(children: [
+                            Container(
+                              padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 3),
+                              decoration: BoxDecoration(color: color.withValues(alpha: 0.12), borderRadius: BorderRadius.circular(999)),
+                              child: Text(u.region == 'C' ? '회화' : cliffLabel(u.region), style: TextStyle(color: color, fontSize: 12.5, fontWeight: FontWeight.w900)),
+                            ),
+                            const SizedBox(width: 8),
+                            Text(u.region == 'C' ? '${inR.length}낱말' : '${inR.first.rank}~${inR.last.rank}위 · ${inR.length}낱말',
+                                style: const TextStyle(color: AppTheme.muted, fontSize: 12, fontWeight: FontWeight.w700)),
+                          ]),
+                        ),
+                        _UnitRow(index: i + 1, unit: u),
+                      ]);
                     },
                   ),
                 ),
@@ -198,13 +292,13 @@ class _ModeButton extends StatelessWidget {
             padding: const EdgeInsets.symmetric(vertical: 9),
             alignment: Alignment.center,
             decoration: BoxDecoration(
-              color: selected ? AppTheme.ink : AppTheme.paper,
-              border: Border.all(color: selected ? AppTheme.ink : AppTheme.line),
+              color: selected ? AppTheme.purple : AppTheme.paper,
+              border: Border.all(color: selected ? AppTheme.accent : AppTheme.line),
               borderRadius: BorderRadius.circular(AppTheme.rMd),
             ),
             child: Text(label,
                 style: TextStyle(
-                    color: selected ? AppTheme.washed : AppTheme.ink, fontSize: 12.5, fontWeight: FontWeight.w700)),
+                    color: selected ? AppTheme.accentInk : AppTheme.ink, fontSize: 12.5, fontWeight: FontWeight.w700)),
           ),
         ),
       );
@@ -225,12 +319,12 @@ class _Chip extends StatelessWidget {
           child: Container(
             padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
             decoration: BoxDecoration(
-              color: selected ? color : AppTheme.paper,
-              border: Border.all(color: color, width: selected ? 1.5 : 0.8),
+              color: selected ? color.withValues(alpha: 0.14) : AppTheme.card,
+              border: Border.all(color: selected ? color : Colors.transparent, width: 1.2),
               borderRadius: BorderRadius.circular(999),
             ),
             child: Text(label,
-                style: TextStyle(color: selected ? Colors.white : color, fontSize: 12, fontWeight: FontWeight.w700)),
+                style: TextStyle(color: selected ? color : AppTheme.ink2, fontSize: 12, fontWeight: selected ? FontWeight.w800 : FontWeight.w700)),
           ),
         ),
       );
@@ -239,34 +333,43 @@ class _Chip extends StatelessWidget {
 /// 묶음 목록의 한 줄 — 누르면 그 묶음(20어) 화면으로.
 class _UnitRow extends StatelessWidget {
   final int index;
-  final List<_Word> words;
-  const _UnitRow({required this.index, required this.words});
+  final CliffUnit unit;
+  const _UnitRow({required this.index, required this.unit});
 
   @override
   Widget build(BuildContext context) {
-    final a = words.first, b = words.last;
-    final conv = a.region == 'C';
-    final color = _regionColors[a.region] ?? AppTheme.ink;
+    final words = unit.words;
+    final color = _regionColors[unit.region] ?? AppTheme.ink;
     final teach = words.where((w) => !w.excluded).toList();
     return Padding(
       padding: const EdgeInsets.only(bottom: 8),
       child: Material(
         color: AppTheme.paper,
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12), side: const BorderSide(color: AppTheme.line)),
-        child: ListTile(
-          key: ValueKey('cliff-unit-$index'),
-          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
-          leading: Container(
-            width: 44,
-            height: 44,
-            alignment: Alignment.center,
-            decoration: BoxDecoration(color: color, borderRadius: BorderRadius.circular(10)),
-            child: Text('$index', style: const TextStyle(color: Colors.white, fontSize: 16, fontWeight: FontWeight.w900)),
-          ),
-          title: Text('$index묶음 · ${conv ? '회화' : cliffLabel(a.region)} #${a.rank}-${b.rank}', style: const TextStyle(color: AppTheme.ink, fontSize: 14.5, fontWeight: FontWeight.w800)),
-          subtitle: Text(teach.take(6).map((w) => w.word).join(' · '), maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(color: AppTheme.ink2, fontSize: 12.5)),
-          trailing: const Icon(Icons.chevron_right, color: AppTheme.muted),
-          onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => _UnitScreen(index: index, words: words))),
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14), side: const BorderSide(color: AppTheme.line)),
+        child: FutureBuilder<Set<String>>(
+          future: Achieve.marks('cliff_unit'),
+          builder: (context, snap) {
+            final done = snap.data?.contains(unit.id) ?? false;
+            return ListTile(
+              key: ValueKey('cliff-unit-$index'),
+              shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+              leading: Container(
+                width: 44,
+                height: 44,
+                alignment: Alignment.center,
+                decoration: BoxDecoration(color: color.withValues(alpha: 0.12), borderRadius: BorderRadius.circular(12)),
+                child: Text(unit.emoji, style: const TextStyle(fontSize: 22)),
+              ),
+              title: Row(children: [
+                Flexible(child: Text(unit.title, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(color: AppTheme.ink, fontSize: 15, fontWeight: FontWeight.w800))),
+                const SizedBox(width: 6),
+                Text('${teach.length}낱말', style: const TextStyle(color: AppTheme.muted, fontSize: 12, fontWeight: FontWeight.w700)),
+              ]),
+              subtitle: Text(teach.take(6).map((w) => w.word).join(' · '), maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(color: AppTheme.ink2, fontSize: 12.5)),
+              trailing: Icon(done ? Icons.check_circle_rounded : Icons.chevron_right, color: done ? AppTheme.langVi : AppTheme.muted),
+              onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => _UnitScreen(unit: unit))),
+            );
+          },
         ),
       ),
     );
@@ -275,17 +378,17 @@ class _UnitRow extends StatelessWidget {
 
 /// 한 묶음(20어) 화면 — 낱말 격자, 아래에 플래시카드.
 class _UnitScreen extends StatelessWidget {
-  final int index;
-  final List<_Word> words;
-  const _UnitScreen({required this.index, required this.words});
+  final CliffUnit unit;
+  const _UnitScreen({required this.unit});
 
   @override
   Widget build(BuildContext context) {
+    final words = unit.words;
     final teach = words.where((w) => !w.excluded).toList();
     return Scaffold(
       backgroundColor: AppTheme.washed,
-      appBar: AppBar(backgroundColor: AppTheme.washed, foregroundColor: AppTheme.ink, elevation: 0, title: Text('$index묶음', style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800))),
-      body: ListView(padding: const EdgeInsets.fromLTRB(12, 4, 12, 12), children: [_Unit(index: index, words: words)]),
+      appBar: AppBar(backgroundColor: AppTheme.washed, foregroundColor: AppTheme.ink, elevation: 0, title: Text('${unit.emoji} ${cliffLabel(unit.region)} · ${unit.title}', style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800))),
+      body: ListView(padding: const EdgeInsets.fromLTRB(12, 4, 12, 12), children: [_Unit(unit: unit)]),
       bottomNavigationBar: SafeArea(
         child: Padding(
           padding: const EdgeInsets.fromLTRB(16, 6, 16, 12),
@@ -300,7 +403,7 @@ class _UnitScreen extends StatelessWidget {
                   : () => Navigator.push(
                         context,
                         MaterialPageRoute(
-                          builder: (_) => WordFlashcardScreen(title: '$index묶음 플래시카드', achId: '$index', cards: [for (final w in teach) WordCard(w.word, w.reading, w.ko)]),
+                          builder: (_) => WordFlashcardScreen(title: '${unit.title} 플래시카드', achId: unit.id, cards: [for (final w in teach) WordCard(w.word, w.reading, w.ko)]),
                         ),
                       ),
             ),
@@ -313,13 +416,13 @@ class _UnitScreen extends StatelessWidget {
 
 /// 한 단원 = 20어. 머리줄 + 네모 타일 격자.
 class _Unit extends StatelessWidget {
-  final int index;
-  final List<_Word> words;
-  const _Unit({required this.index, required this.words});
+  final CliffUnit unit;
+  const _Unit({required this.unit});
 
   @override
   Widget build(BuildContext context) {
-    final a = words.first, b = words.last;
+    final words = unit.words;
+    final a = words.first;
     final conv = a.region == 'C';
     final color = _regionColors[a.region] ?? AppTheme.ink;
     return Padding(
@@ -330,16 +433,16 @@ class _Unit extends StatelessWidget {
           Padding(
             padding: const EdgeInsets.fromLTRB(2, 6, 2, 6),
             child: Row(children: [
-              Text('$index단원', style: const TextStyle(color: AppTheme.ink, fontSize: 14, fontWeight: FontWeight.w800)),
+              Text(unit.title, style: const TextStyle(color: AppTheme.ink, fontSize: 14, fontWeight: FontWeight.w800)),
               const SizedBox(width: 8),
-              Text(conv ? '회화 ${a.rank}-${b.rank}' : '#${a.rank}-${b.rank}',
+              Text('${words.length}낱말',
                   style: const TextStyle(color: AppTheme.muted, fontSize: 11)),
               const Spacer(),
               Container(
                 padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
-                decoration: BoxDecoration(color: color, borderRadius: BorderRadius.circular(AppTheme.rSm)),
+                decoration: BoxDecoration(color: color.withValues(alpha: 0.12), borderRadius: BorderRadius.circular(AppTheme.rSm)),
                 child: Text(conv ? '회화' : cliffLabel(a.region),
-                    style: const TextStyle(color: Colors.white, fontSize: 10, fontWeight: FontWeight.w800)),
+                    style: TextStyle(color: color, fontSize: 10, fontWeight: FontWeight.w800)),
               ),
             ]),
           ),
