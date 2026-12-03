@@ -48,9 +48,9 @@ class EpisodeGrammarIntro extends StatefulWidget {
     ];
   }
 
-  static final _clause = RegExp(r'[.!?…,;:]+');
+  static final _clause = RegExp(r'[.!?…,;:·]+');
   static final _tok = RegExp(r'[\p{L}\p{M}]+', unicode: true);
-  static const _voc = {'anh', 'chị', 'em', 'con', 'cô', 'chú', 'bà', 'ông', 'bác', 'bạn', 'mày'};
+  static const _voc = <String>{}; // 그리스어: 문장 끝 부름말 예외 없음
 
   /// 이 편의 문법 사항 — 나온 횟수가 많은 것부터, 같으면 표의 차례대로.
   static List<GrammarHit> hitsOf(Dialogue d, List<GrammarPoint> points) {
