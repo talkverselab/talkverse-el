@@ -721,9 +721,12 @@ class _ServerLessonVideoState extends State<_ServerLessonVideo> {
     () async {
       for (final u in tries) {
         try {
-          final r = await http.head(Uri.parse(u)).timeout(const Duration(seconds: 6));
+          // 서버가 영상을 1년 캐시로 내려 주므로, 물어볼 때는 시각을 붙여 캐시를 피하고
+          // 재생 주소에는 파일의 지문(etag)을 붙인다 — 영상을 바꿔 올리면 주소가 달라져 새 영상이 나온다.
+          final r = await http.head(Uri.parse('$u?t=${DateTime.now().millisecondsSinceEpoch ~/ 60000}')).timeout(const Duration(seconds: 6));
           if (r.statusCode == 200) {
-            if (mounted) setState(() => _url = u);
+            final tag = (r.headers['etag'] ?? r.headers['content-length'] ?? '').replaceAll(RegExp(r'[^A-Za-z0-9]'), '');
+            if (mounted) setState(() => _url = tag.isEmpty ? u : '$u?v=${tag.length > 12 ? tag.substring(0, 12) : tag}');
             return;
           }
         } catch (_) {}
