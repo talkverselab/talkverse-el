@@ -26,3 +26,5 @@ _2026-12-03 시작. 사용자 지시 「베트남어 최신 빌드 가져와서 
 - 12-03 L1 밑글 20편(160줄) `data/newconv/draft/l1.txt`, 계획 `data/newconv/plan_l1.tsv`. 커버율 `~/corpus/el/venv/bin/python tools/newconv/coverage_el.py data/newconv/draft/l1.txt --ep --miss L1` → L0 95.1% · L1 81.0%(170/210). 이름은 `data/newconv/names.txt` 에 넣어 셈에서 뺀다.
 - 젬마: `python3 tools/newconv/gemma_para_el.py data/newconv/draft/l1.txt` → `data/newconv/gemma/<id>.json`. **uk 「젬마 시작」 뒤에만** 돌리고, 다 받으면 uk 에 「젬마 끝」. 검토본은 `data/newconv/review/l1.txt`(줄 끝에 출처 gemma / gemma+claude / draft) → Gemini 검수 → 커밋.
 - 12-03 vi 일주일 체크리스트(`~/talkverse/vi/docs/WEEK_CHECKLIST_20261203.md`) 확인: 1장 서버 갱신 11가지는 vi 7690f90 복사본이라 코드가 다 있음(서버 자리 `art/el`·`script/el`·`api/curriculum/el`·`video/el` — 12-03 기준 비어 있음). 빠져 있던 것: 원고 올리기 도구가 `script/vi` 를 가리킴 → `script/el` + `opi` 폴더 추가, 영상 올리기 `video/el`, Zealot 이름, iOS 번들 ID 주석. 그리스어에 없는 것(사용자 확인 대기): OPI·OPIc 메뉴, 부록(수능 어휘), 남자판·여자판, iOS 앱 레코드.
+- 12-03 무료 범위(uk NOTICES 6ad76506, PAYWALL_SPEC §2 개정): 무료 = L0 전부 · L1 절반 · L2·L3 는 구간마다 다섯 편, 나머지 이용권. 언어감각 무료 S5 그대로. 회화를 앱에 넣을 때 vi 방식(편 자료 free 표시 → 서버 원고)으로 적용.
+- 12-03 M6 디스크 부족(uk 요청): `flutter clean` 으로 build·.dart_tool 1.3GB 비움. 빌드는 여유 30GB 이상일 때만.
