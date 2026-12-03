@@ -79,6 +79,7 @@ class L0Data {
 
   static const perDay = 12; // 2026-12-03 사용자: 12문장씩 묶어 L1 처럼(새 단어 → 문법 한 장 → 문장 → 플래시카드 → 말하기)
   static final Map<String, Future<List<L0Item>>> _f = {};
+  static void clear() => _f.clear();
   static Future<List<L0Item>> load() =>
       _f['${AppPrefs.regionKey}:${AppPrefs.addr}'] ??= () async {
         final all = parse(await ScriptSync.instance.load(KeyboardData.sentenceAsset().replaceFirst('assets/data/', '')));

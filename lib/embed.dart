@@ -2,6 +2,8 @@ import 'services/usage.dart';
 import 'dart:io';
 import 'dart:ui' show PlatformDispatcher;
 
+import 'screens/sense_course_screen.dart' show SenseCourse;
+import 'screens/l0_course_screen.dart' show L0Data;
 import 'package:flutter/material.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -45,7 +47,11 @@ Future<void> _doInit(bool embedded) async {
   Usage.init().ignore(); // 화면 열람 기록(환불 규정의 열람률) — 실패해도 앱에는 영향 없음
   // 회화 원고 서버 판(2026-11-18 사용자 지시, 일본어앱과 같게) — 켤 때마다 무조건, 그림·음성 내려받기 앞에서. 15초 넘으면 뒤에서 마저 받는다
   final script = ScriptSync.instance.refresh().then((changed) {
-    if (changed) DialogueRepository.clearAll();
+    if (changed) {
+      DialogueRepository.clearAll();
+      SenseCourse.clear(); // 언어감각 새 회차
+      L0Data.clear();
+    }
     return changed;
   });
   try {

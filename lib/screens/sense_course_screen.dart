@@ -53,6 +53,9 @@ const _kAsset = 'assets/data/grammar/sense_course.json';
 
 class SenseCourse {
   static Map<String, dynamic>? _cache;
+
+  /// 서버 원고가 새로 들어오면 읽어 둔 것을 버린다 — 새로 올라온 회차가 앱을 다시 켜지 않아도 보이게(사용자 2026-12-03).
+  static void clear() => _cache = null;
   static Future<Map<String, dynamic>> load() async =>
       // loadString 은 큰 파일을 다른 isolate 에서 풀어 위젯 테스트가 멈춘다 — 바이트로 읽어 여기서 푼다.
       _cache ??=
@@ -206,7 +209,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
             children: [
               Expanded(
                 child: Text(
-                  '${senseLabel(lv['id'] as String)}  ${lv['title']}',
+                  'S$li  ${lv['title']}',
                   style: const TextStyle(
                     fontSize: 14,
                     fontWeight: FontWeight.w800,
@@ -410,7 +413,7 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
       backgroundColor: _C.washi,
       appBar: AppBar(
         title: Text(
-          '${senseLabel(lv['id'] as String)} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title']}',
+          'S${sensePos(all, lv)} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title']}',
           overflow: TextOverflow.ellipsis,
         ),
       ),
@@ -551,6 +554,16 @@ const _kMarkColors = [
 /// 화면 이름: 언어감각 급은 S1~S10(세션) — 커리큘럼 L 단계와 헷갈리지 않게(사용자 11-29). 내부 id·영상 주소는 `L<n>` 그대로.
 String senseLabel(String id) => id.replaceFirst(RegExp(r'^L'), 'S');
 
+/// 화면에 보이는 세션 번호 = 원고에 놓인 차례(1부터). 서버 원고에서 차례를 바꾸거나 새 세션을 끼워도 번호가 차례대로 붙는다.
+int sensePos(List<(Map<String, dynamic>, Map<String, dynamic>)> all, Map<String, dynamic> lv) {
+  final ids = <String>[];
+  for (final e in all) {
+    final id = e.$1['id'] as String;
+    if (!ids.contains(id)) ids.add(id);
+  }
+  return ids.indexOf(lv['id'] as String) + 1;
+}
+
 final _kMark = RegExp(r'\{([^|}]+)\|(\d+)\}');
 
 /// 표시 없앤 본문(듣기용).
@@ -599,13 +612,10 @@ class _Memorize extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        if (video.isNotEmpty) ...[
-          LessonVideo(url: video),
-          const SizedBox(height: 12),
-        ] else
-          // 원고에 주소가 없으면 서버의 정해진 자리(sense_L<급>.mp4)를 본다.
-          // 거기 올리기만 하면 새 빌드 없이 보이고, 없으면 칸째 숨긴다(심사 2.1).
-          _ServerLessonVideo(lessonId: (lesson['id'] as String?) ?? ''),
+        // 영상 자리 = 원고의 video(서버 파일 이름 「sense_L3」 또는 전체 주소)가 먼저, 없으면 회차 id 에서(sense_L<급>.mp4).
+        // 차례를 바꾸거나 새 세션을 넣어도 원고의 주소만 맞으면 새 빌드 없이 그 영상이 나온다(사용자 2026-12-03).
+        // 서버에 올리기만 하면 보이고, 없으면 칸째 숨긴다(심사 2.1).
+        _ServerLessonVideo(key: ValueKey('sense-video-${lesson['id']}-$video'), lessonId: (lesson['id'] as String?) ?? '', video: video),
         Container(
           padding: const EdgeInsets.all(12),
           decoration: BoxDecoration(
@@ -731,9 +741,14 @@ class _Memorize extends StatelessWidget {
 /// 서버의 정해진 자리에 영상이 있으면 보여 준다 — 없으면 아무것도 안 그린다.
 class _ServerLessonVideo extends StatefulWidget {
   final String lessonId; // 'L3-talk'
-  const _ServerLessonVideo({required this.lessonId});
+  final String video; // 원고의 video — 서버 파일 이름 또는 전체 주소(비면 id 에서)
+  const _ServerLessonVideo({super.key, required this.lessonId, this.video = ''});
 
-  static String? urlFor(String lessonId) {
+  static const _root = 'https://auth.talkverse.uk/art/video/vi/';
+
+  static String? urlFor(String lessonId, [String video = '']) {
+    if (video.startsWith('http')) return video;
+    if (video.isNotEmpty) return '$_root${video.endsWith('.mp4') ? video : '$video.mp4'}';
     final m = RegExp(r'^L(\d+)-talk$').firstMatch(lessonId);
     if (m == null) return null;
     return 'https://auth.talkverse.uk/art/video/vi/sense_L${m.group(1)}.mp4';
@@ -749,7 +764,7 @@ class _ServerLessonVideoState extends State<_ServerLessonVideo> {
   @override
   void initState() {
     super.initState();
-    final base = _ServerLessonVideo.urlFor(widget.lessonId);
+    final base = _ServerLessonVideo.urlFor(widget.lessonId, widget.video);
     if (base == null) return;
     // 북부를 고른 사람에게는 북부판(sense_L<n>_north.mp4)을 먼저 — 없으면 공통판(2026-11-30 사용자: 방언별 영상 제작).
     final tries = [if (AppPrefs.dialect == Dialect.north) base.replaceFirst('.mp4', '_north.mp4'), base];
