@@ -149,7 +149,7 @@ class _CsatWordsScreenState extends State<CsatWordsScreen> {
 }
 
 /// 표제어에서 카드에 쓸 한 낱말만 — 「a / b」는 앞의 것, 괄호 설명은 뺀다(그림·발음을 이 낱말로 찾는다).
-String csatHead(String w) => w.split('/').first.replaceAll(RegExp(r'\(.*?\)'), '').trim();
+String csatHead(String w) => w.replaceAll(RegExp(r'\(.*?\)'), '').split('/').first.trim();   // 괄호를 먼저 — 「phở(bò/gà)」가 「phở(bò」로 잘리지 않게
 
 /// 낱말 묶음 하나 — 그림 단어 카드 + 플래시카드. (낱말, 독음, 뜻)
 class WordUnitScreen extends StatelessWidget {
