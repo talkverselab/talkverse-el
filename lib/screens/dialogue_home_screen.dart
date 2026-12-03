@@ -33,7 +33,7 @@ class DialogueLevel {
 
   static final all = [
     DialogueLevel('L1', 'L1 · 챗으로 갈 수 있는 교두보', '짧은 채팅 · 한 편 8줄', '🌱', DialogueRepository.fresh),
-    DialogueLevel('L2', 'L2 · 친구를 만들 수 있는 교두보', '연애 위주의 긴 채팅·대화', '💬', DialogueRepository.fresh),
+    DialogueLevel('L2', 'L2 · 친구를 만들 수 있는 교두보', '친구와의 긴 대화', '💬', DialogueRepository.fresh),
     DialogueLevel('L3', 'L3 · 일상 회화 가능', '카페·가게·길·회사의 장면 회화', '☕', DialogueRepository.fresh),
     DialogueLevel('L4', 'L4 · 원하는 분야의 이야기', '여행·생활·연애·친구·일 주제별 회화', '🧭', DialogueRepository.fresh),
   ];

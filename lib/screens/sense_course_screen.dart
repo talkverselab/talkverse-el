@@ -72,7 +72,29 @@ class SenseCourse {
     final p = await SharedPreferences.getInstance();
     final s = (p.getStringList(pk(_kDoneKey)) ?? <String>[]).toSet()..add(id);
     await p.setStringList(pk(_kDoneKey), s.toList());
+    // 읽은 횟수 — 세 번 읽어야 그 회가 100%(사용자 2026-12-03). 하루에 한 번만 센다.
+    final n = await reads();
+    final t = DateTime.now(), day = '${t.year}-${t.month}-${t.day}';
+    if (p.getString(pk('sense_last_$id')) != day) {
+      n[id] = (n[id] ?? 0) + 1;
+      await p.setString(pk('sense_reads_v1'), json.encode(n));
+      await p.setString(pk('sense_last_$id'), day);
+    }
     Achieve.touch();
+  }
+
+  static const readsToFinish = 3;
+
+  /// 회차별 읽은 횟수. 횟수를 세기 전에 끝낸 회는 한 번 읽은 것으로 친다.
+  static Future<Map<String, int>> reads() async {
+    final p = await SharedPreferences.getInstance();
+    final m = <String, int>{for (final id in p.getStringList(pk(_kDoneKey)) ?? const <String>[]) id: 1};
+    try {
+      for (final e in (json.decode(p.getString(pk('sense_reads_v1')) ?? '{}') as Map<String, dynamic>).entries) {
+        m[e.key] = e.value as int;
+      }
+    } catch (_) {}
+    return m;
   }
 
   /// 보일 급 — 회차가 없는 급은 숨긴다(「준비 중」을 보이지 않음). 서버 원고에 회차가 생기면 저절로 나타난다(2026-11-23 사용자 지시 「스텝 10까지 미리 만들고 DB 업데이트로 갱신」).
@@ -102,6 +124,7 @@ class SenseCourseScreen extends StatefulWidget {
 class _SenseCourseScreenState extends State<SenseCourseScreen> {
   Map<String, dynamic>? _data;
   Set<String> _done = {};
+  Map<String, int> _reads = {};
 
   @override
   void initState() {
@@ -114,10 +137,12 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
         .ensureLoaded(); // 무료 급 수(서버 freeSenseLevels)
     final d = await SenseCourse.load();
     final done = await SenseCourse.done();
+    final reads = await SenseCourse.reads();
     if (!mounted) return;
     setState(() {
       _data = d;
       _done = done;
+      _reads = reads;
     });
   }
 
@@ -163,10 +188,10 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
       ),
       const SizedBox(height: 4),
       Text(
-        trf('{0}/{1}회 마침', [
+        '${trf('{0}/{1}회 마침', [
           real.where((e) => _done.contains(e.$2['id'])).length,
           real.length,
-        ]),
+        ])} · 세 번씩 읽으면 100%',
         style: const TextStyle(fontSize: 12, color: _C.muted),
       ),
     ];
@@ -271,6 +296,14 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
                           ),
                         ),
                       ),
+                      if (isDone && !isRef(ls)) ...[
+                        Text(
+                          '${(_reads[ls['id']] ?? 1).clamp(1, SenseCourse.readsToFinish)}/${SenseCourse.readsToFinish}',
+                          key: ValueKey('sense-reads-${ls['id']}'),
+                          style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w800, color: _C.muted),
+                        ),
+                        const SizedBox(width: 4),
+                      ],
                       if (isDone)
                         const Icon(
                           Icons.check_circle,

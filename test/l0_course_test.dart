@@ -10,18 +10,28 @@ import 'package:vietnamese_universe/screens/l0_course_screen.dart';
 /// 토크버스 커리큘럼 L0 — 하루 20문장 10일, 2일차부터 누적 복습, 달성률.
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
-  final all = L0Data.parse(File(KeyboardData.sentenceAsset('em', true)).readAsStringSync());
+  final all = L0Data.arrange(
+    L0Data.parse(File(KeyboardData.sentenceAsset('em', true)).readAsStringSync()),
+    L0Data.parseSits(File('assets/data/sentences/l0_situations.json').readAsStringSync()),
+  );
 
-  test('200문장 = 10일 + 보충 35문장 = 12일, 하루 20문장, 누적 복습은 그 전날까지 전부', () {
+  test('235문장을 상황 19묶음으로 — 빠지는 문장 없이, 누적 복습은 앞 묶음 전부', () {
     expect(all.length, 235);
-    // 2026-12-03 부터 12문장씩 20묶음
-    expect(L0Data.dayCount(all), 20);
-    expect(L0Data.newOf(all, 20).length, 7);
+    expect(all.map((x) => x.id).toSet().length, 235);
+    expect(L0Data.dayCount(all), 19);
+    expect(L0Data.titleOf(all, 1), '첫 인사');
     expect(L0Data.newOf(all, 1).length, 12);
+    expect(L0Data.newOf(all, 1).first.id, 's01');
     expect(L0Data.reviewOf(all, 1), isEmpty);
     expect(L0Data.reviewOf(all, 2).length, 12);
-    expect(L0Data.reviewOf(all, 10).length, 108);
-    expect(L0Data.newOf(all, 6).first.id, all[60].id);
+    expect([for (var d = 1; d <= 19; d++) L0Data.newOf(all, d).length].reduce((a, b) => a + b), 235);
+    for (var d = 1; d <= 19; d++) {
+      expect(L0Data.newOf(all, d).length, inInclusiveRange(12, 14));
+    }
+    // 상황 표가 없는 목록은 12문장씩 자른다
+    final plain = [for (var i = 0; i < 30; i++) L0Item('x$i', 'a', '', '')];
+    expect(L0Data.dayCount(plain), 3);
+    expect(L0Data.newOf(plain, 3).length, 6);
   });
 
   test('묶음마다 새 단어(앞 묶음에 나온 것은 빼고)와 문법 사항이 뽑힌다', () async {

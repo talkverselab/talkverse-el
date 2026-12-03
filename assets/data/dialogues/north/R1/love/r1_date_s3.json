@@ -1,0 +1,308 @@
+{
+ "id": "r1_date_s3",
+ "region": "R1",
+ "variant": "north",
+ "place": "chat",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "비 오는 날 우산",
+ "emoji": "💗",
+ "scene": "남자가 우산을 집에 두고 와서 둘 다 젖었는데 오히려 가까워짐",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(베트남 여자)"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "expressions": [],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Mưa to quá. Anh có mang ô không?",
+   "rd": "므어 또 꽈. 안 꼬 망 오 콩?",
+   "ko": "비 진짜 많이 온다. 우산 가져왔어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Mưa",
+     "mưa",
+     "므어"
+    ],
+    [
+     "ô",
+     "ô",
+     "오"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Mưa to quá. Em có mang ô không?",
+   "rd_f": "므어 또 꽈. 엠 꼬 망 오 콩?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Em có một cái thôi. Anh đứng gần em nhé.",
+   "rd": "엠 꼬 못 까이 토이. 안 등 건 엠 녜.",
+   "ko": "나 하나만 있어. 가까이 서.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đứng",
+     "đứng",
+     "등"
+    ],
+    [
+     "gần",
+     "gần",
+     "건"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Anh có một cái thôi. Em đứng gần anh nhé.",
+   "rd_f": "안 꼬 못 까이 토이. 엠 등 건 안 녜.",
+   "emoji": "😊"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Được, nhưng hơi chật đấy. Anh cố không đụng em.",
+   "rd": "득, 니응 허이 쩟 더이. 안 꼬 콩 둥 엠.",
+   "ko": "그래, 근데 좀 좁네. 안 닿게 조심할게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nhưng",
+     "nhưng",
+     "니응"
+    ],
+    [
+     "hơi",
+     "hơi",
+     "허이"
+    ],
+    [
+     "chật",
+     "chật",
+     "쩟"
+    ],
+    [
+     "cố",
+     "cố",
+     "꼬"
+    ],
+    [
+     "đụng",
+     "đụng",
+     "둥"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Được, nhưng hơi chật đấy. Em cố không đụng anh.",
+   "rd_f": "득, 니응 허이 쩟 더이. 엠 꼬 콩 둥 안."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Ôi sao anh ướt hết rồi? Anh để ô ở nhà à?",
+   "rd": "오이 싸오 안 으엇 헷 조이? 안 데 오 어 냐 아?",
+   "ko": "어? 왜 다 젖었어? 우산 집에 두고 온 거야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ôi",
+     "ôi",
+     "오이"
+    ],
+    [
+     "ướt",
+     "ướt",
+     "으엇"
+    ],
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "ô",
+     "ô",
+     "오"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ]
+   ],
+   "emotion": "surprised",
+   "tl_f": "Ôi sao em ướt hết rồi? Em để ô ở nhà à?",
+   "rd_f": "오이 싸오 엠 으엇 헷 조이? 엠 데 오 어 냐 아?",
+   "emoji": "😮"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Quên mất. Nhưng đứng chung thế cũng được.",
+   "rd": "꾸엔 멋. 니응 등 쭝 테 꿍 득.",
+   "ko": "깜빡했어. 그래도 같이 서 있으니까 괜찮아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Quên",
+     "quên",
+     "꾸엔"
+    ],
+    [
+     "mất",
+     "mất",
+     "멋"
+    ],
+    [
+     "Nhưng",
+     "nhưng",
+     "니응"
+    ],
+    [
+     "đứng",
+     "đứng",
+     "등"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Em cũng thấy thế. Lần sau nhớ mang ô nhé.",
+   "rd": "엠 꿍 터이 테. 런 싸우 녀 망 오 녜.",
+   "ko": "나도 그래. 다음엔 우산 꼭 챙겨.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "Lần",
+     "lần",
+     "런"
+    ],
+    [
+     "nhớ",
+     "nhớ",
+     "녀"
+    ],
+    [
+     "ô",
+     "ô",
+     "오"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Anh cũng thấy thế. Lần sau nhớ mang ô nhé.",
+   "rd_f": "안 꿍 터이 테. 런 싸우 녀 망 오 녜.",
+   "emoji": "😊"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Ừ, lần sau anh mang ô lớn cho hai người.",
+   "rd": "으, 런 싸우 안 망 오 런 쪼 하이 응어이.",
+   "ko": "응, 다음엔 둘이 쓸 큰 우산 가져올게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "ô",
+     "ô",
+     "오"
+    ],
+    [
+     "lớn",
+     "lớn",
+     "런"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Ừ, lần sau em mang ô lớn cho hai người.",
+   "rd_f": "으, 런 싸우 엠 망 오 런 쪼 하이 응어이."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Tự dưng thấy vui trong lòng phết...",
+   "rd": "뜨 지응 터이 부이 쫑 롱 펫...",
+   "ko": "괜히 기분이 좋아지네...",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tự dưng",
+     "tự dưng",
+     "뜨 지응"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "lòng",
+     "lòng",
+     "롱"
+    ],
+    [
+     "phết",
+     "phết",
+     "펫"
+    ]
+   ],
+   "emotion": "gentle"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "em(베트남 여자)(남자)"
+ },
+ "b_gender_f": "male"
+}

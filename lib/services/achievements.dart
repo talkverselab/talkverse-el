@@ -143,8 +143,12 @@ class Achieve {
     final medals = p.getKeys().where((k) => k.startsWith(pk('speak_rate_')) && (p.getInt(k) ?? -1) >= 80).length;
 
     // 언어감각
-    final sense = await _safe(() async => SenseCourse.flat(await SenseCourse.load()).length, 0);
-    final senseDone = (await _safe(() => SenseCourse.done(), <String>{})).length.clamp(0, sense == 0 ? 9999 : sense);
+    // 언어감각 — 회마다 세 번 읽어야 100%
+    final senseIds = await _safe(() async => [for (final x in SenseCourse.flat(await SenseCourse.load())) if (x.$2['kind'] != 'ref' && x.$2['open'] == null) x.$2['id'] as String], const <String>[]);
+    final reads = await _safe(() => SenseCourse.reads(), <String, int>{});
+    final sense = senseIds.length * SenseCourse.readsToFinish;
+    final senseDone = senseIds.fold<int>(0, (s, id) => s + (reads[id] ?? 0).clamp(0, SenseCourse.readsToFinish));
+    final senseOnce = senseIds.where((id) => (reads[id] ?? 0) >= 1).length;
 
     // 키보드
     final kb = await _safe(() async => (await KeyboardData.load()).length, 0);
@@ -175,7 +179,7 @@ class Achieve {
       AchArea('alpha', '🔤', '글자와 발음', alphaSeen.length, alphaAll.length, '칸'),
       AchArea('tone', '🎙️', '성조연습', toneDone, toneWords.length, '낱말'),
       AchArea('keyboard', '⌨️', '키보드 연습', kbDone, kb, '묶음'),
-      AchArea('sense', '🧠', '언어감각 익히기', senseDone, sense, '회'),
+      AchArea('sense', '🧠', '언어감각 익히기(3번씩)', senseDone, sense, '번'),
       AchArea('l0', '🗣️', 'L0 자주 쓰는 문장', l0Done, l0Days, '일'),
       for (final lv in ['L1', 'L2', 'L3', 'L4'])
         if (tt(lv) > 0) AchArea('dlg_$lv', '💬', '$lv 회화', dn(lv), tt(lv), '편'),
@@ -190,8 +194,10 @@ class Achieve {
       AchBadge('kb1', '⌨️', '첫 타자', '키보드 연습 한 묶음 끝내기', kbDone >= 1),
       AchBadge('kb', '🖋️', '타자 완주', '키보드 연습을 모두 끝내기', has('keyboard')),
       AchBadge('sense1', '🧠', '감각의 시작', '언어감각 한 회 읽기', senseDone >= 1),
-      AchBadge('sense', '🎓', '언어감각 완주', '언어감각을 모두 읽기', has('sense')),
+      AchBadge('sense1x', '📖', '언어감각 한 바퀴', '언어감각을 한 번씩 모두 읽기', senseIds.isNotEmpty && senseOnce >= senseIds.length),
+      AchBadge('sense', '🎓', '언어감각 완주', '언어감각을 세 번씩 모두 읽기', has('sense')),
       AchBadge('l0d1', '🌱', 'L0 첫날', 'L0 첫날 문장 보기', l0Done >= 1),
+      AchBadge('l0half', '🌿', 'L0 절반', 'L0 묶음을 절반 보기', l0Done * 2 >= l0Days),
       AchBadge('l0', '🌳', 'L0 완주', 'L0 문장을 끝까지 보기', has('l0')),
       AchBadge('l0k100', '💯', '문장 100개', '말할 수 있는 L0 문장 100개', l0Known >= 100),
       AchBadge('dlg1', '💬', '첫 회화', '회화 한 편 끝까지 보기', dlgDone >= 1),
@@ -201,8 +207,15 @@ class Achieve {
       AchBadge('dlgAll', '🏆', '회화 정복', '회화를 모두 보기', dlgAll > 0 && dlgDone >= dlgAll),
       AchBadge('speak1', '🎉', '첫 말하기 메달', '문장 말하기에서 80% 넘기기', medals >= 1),
       AchBadge('speak10', '🏅', '말하기 메달 10개', '문장 말하기 메달 10개 모으기', medals >= 10),
+      AchBadge('speak30', '🎖️', '말하기 메달 30개', '문장 말하기 메달 30개 모으기', medals >= 30),
       AchBadge('cliff1', '⛰️', '첫 낱말 묶음', '절벽 단어 플래시카드 한 묶음 끝내기', cliffUnits >= 1),
+      AchBadge('cliff6', '🏔️', 'L0 낱말 정복', '절벽 단어 6묶음(L0 120낱말) 끝내기', cliffUnits >= 6),
+      AchBadge('cliff26', '🗻', 'L1 낱말 정복', '절벽 단어 26묶음(L1까지) 끝내기', cliffUnits >= 26),
+      AchBadge('tone', '🎼', '성조 박사', '성조연습 낱말을 모두 말하기', has('tone')),
+      AchBadge('streak3', '✨', '3일 연속', '3일 이어서 공부하기', streak >= 3),
       AchBadge('streak7', '🔥', '7일 연속', '7일 이어서 공부하기', streak >= 7),
+      AchBadge('streak30', '🌟', '30일 연속', '30일 이어서 공부하기', streak >= 30),
+      AchBadge('all', '👑', '베트남어 유니버스', '모든 갈래를 100% 채우기', areas.every((a) => a.complete)),
     ];
     return AchSnapshot(areas, badges, streak, days.length);
   }

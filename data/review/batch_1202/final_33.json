@@ -1,0 +1,2156 @@
+[
+ {
+  "id": "l2_love_01",
+  "dom": "love",
+  "t": "카페에서 첫 데이트",
+  "e": "💗",
+  "sc": "반전: 남자가 계속 연습한 칭찬을 그대로 해서 여자가 눈치채고 놀림  ·  L2까지 익히면 낱말 93%  ·  L2 밖: luyện lộ rời thiệt hông xinh đối diện",
+  "scf": null,
+  "sp": {
+   "A": "{name}(학습자)",
+   "B": "em(베트남 여자)"
+  },
+  "turns": [
+   {
+    "s": "A",
+    "v": "Em ơi, hôm nay em xinh quá vậy. Anh ngồi đối diện mà nhìn không rời được.",
+    "k": "야, 오늘 너 정말 예뻐. 맞은편에 앉아서 눈이 안 떨어지네.",
+    "vn": "Em ơi, hôm nay em xinh quá nhé. Anh ngồi đối diện mà nhìn không rời được."
+   },
+   {
+    "s": "B",
+    "v": "Ủa anh nói vậy thiệt hông? Em nghe nhiều lần rồi đó.",
+    "k": "어? 정말 그렇게 말해? 그런 말 많이 들었어.",
+    "vn": "Ôi anh nói thế thật không ạ? Em nghe nhiều lần rồi đấy."
+   },
+   {
+    "s": "A",
+    "v": "Thiệt mà, anh chỉ nói với em thôi. Anh thích em cười lắm.",
+    "k": "진짜야, 오빠한테만 하는 말이야. 오빠는 네가 웃는 게 너무 좋아.",
+    "vn": "Thật mà, anh chỉ nói với em thôi. Anh thích em cười lắm."
+   },
+   {
+    "s": "B",
+    "v": "Anh luyện câu này ở nhà hả? Mặt anh đỏ hết rồi nè.",
+    "k": "집에서 이 말 연습한 거야? 얼굴이 다 빨개졌네.",
+    "vn": "Anh luyện câu này ở nhà à? Mặt anh đỏ hết rồi đấy."
+   },
+   {
+    "s": "A",
+    "v": "Hơi bị lộ rồi ha. Nhưng anh nói thật lòng đó.",
+    "k": "좀 들켰네. 그래도 진심이야.",
+    "vn": "Hơi bị lộ rồi nhỉ. Nhưng anh nói thật lòng đấy."
+   },
+   {
+    "s": "B",
+    "v": "Em biết rồi. Em cũng thích ngồi đây với anh lắm luôn á.",
+    "k": "알고 있어. 나도 여기 오빠랑 있는 거 너무 좋아.",
+    "vn": "Em biết rồi. Em cũng thích ngồi đây với anh lắm."
+   },
+   {
+    "s": "A",
+    "v": "Vậy mình ngồi thêm chút nữa nha, anh chưa muốn về.",
+    "k": "그럼 좀 더 앉아 있자, 아직 가기 싫어.",
+    "vn": "Vậy mình ngồi thêm chút nữa nhé, anh chưa muốn về."
+   },
+   {
+    "s": "B",
+    "v": "Được, nhưng lần sau anh đừng luyện trước nữa nha.",
+    "k": "좋아, 근데 다음엔 미리 연습하지 마.",
+    "vn": "Được, nhưng lần sau anh đừng luyện trước nữa nhé."
+   }
+  ]
+ },
+ {
+  "id": "l2_love_02",
+  "dom": "love",
+  "t": "같이 국 끓이기",
+  "e": "💗",
+  "sc": "반전: 국이 너무 짜서 둘 다 물을 들이켰는데 남자는 최고라고 함  ·  L2까지 익히면 낱말 94%  ·  L2 밖: khen muối mặn mà thiệt hông ít",
+  "scf": null,
+  "sp": {
+   "A": "{name}(학습자)",
+   "B": "em(베트남 여자)"
+  },
+  "turns": [
+   {
+    "s": "A",
+    "v": "Em nấu ngon quá vậy. Anh ăn hết rồi nè.",
+    "k": "너 요리 정말 잘한다. 오빠 다 먹었어.",
+    "vn": "Em nấu ngon quá. Anh ăn hết rồi đấy."
+   },
+   {
+    "s": "B",
+    "v": "Ủa thiệt hông? Em thấy hơi mặn mà.",
+    "k": "어? 진짜? 나 좀 짠 것 같은데.",
+    "vn": "Ôi thật không ạ? Em thấy hơi mặn mà."
+   },
+   {
+    "s": "A",
+    "v": "Không đâu, vừa miệng lắm. Anh thích kiểu này.",
+    "k": "아니야, 딱 맞아. 이런 맛이 좋아.",
+    "vn": "Không đâu, vừa miệng lắm. Anh thích kiểu này."
+   },
+   {
+    "s": "B",
+    "v": "Uống nước nhiều quá vậy. Ăn mặn nhiều nên khát nước hả?",
+    "k": "물 엄청 마시네. 짠 걸 많이 먹어서 물 먹고 싶은 거 아니야?",
+    "vn": "Uống nước nhiều thế. Ăn mặn nhiều nên khát nước à?"
+   },
+   {
+    "s": "A",
+    "v": "Đâu có khát gì đâu. Em nấu là anh ăn được hết.",
+    "k": "물 먹고 싶은 거 아니야. 네가 만든 건 다 먹을 수 있어.",
+    "vn": "Làm gì có khát đâu. Em nấu là anh ăn được hết."
+   },
+   {
+    "s": "B",
+    "v": "Vậy lần sau em cho muối ít lại nha, đừng cố nữa.",
+    "k": "그럼 다음엔 소금 적게 넣을게, 억지로 먹지 마.",
+    "vn": "Vậy lần sau em cho muối ít lại nhé, đừng cố nữa."
+   },
+   {
+    "s": "A",
+    "v": "Được, nhưng hôm nay vẫn ngon nhất anh từng ăn.",
+    "k": "그래, 그래도 오늘 게 오빠가 먹어본 것 중 최고야.",
+    "vn": "Được, nhưng hôm nay vẫn ngon nhất anh từng ăn."
+   },
+   {
+    "s": "B",
+    "v": "Anh nói vậy em vui lắm. Cảm ơn anh đã khen.",
+    "k": "그렇게 말해주니까 너무 기뻐. 칭찬해줘서 고마워.",
+    "vn": "Anh nói thế em vui lắm. Cảm ơn anh đã khen."
+   }
+  ]
+ },
+ {
+  "id": "l2_love_03",
+  "dom": "love",
+  "t": "비 오는 날 우산",
+  "e": "💗",
+  "sc": "반전: 남자가 우산을 집에 두고 와서 둘 다 젖었는데 오히려 가까워짐  ·  L2까지 익히면 낱말 97%  ·  L2 밖: chật ướt",
+  "scf": null,
+  "sp": {
+   "A": "{name}(학습자)",
+   "B": "em(베트남 여자)"
+  },
+  "turns": [
+   {
+    "s": "A",
+    "v": "Mưa to quá vậy. Anh có mang dù không?",
+    "k": "비 진짜 많이 온다. 우산 가져왔어?",
+    "vn": "Mưa to quá. Anh có mang ô không?"
+   },
+   {
+    "s": "B",
+    "v": "Em có một cái thôi. Anh đứng gần em nha.",
+    "k": "나 하나만 있어. 가까이 서.",
+    "vn": "Em có một cái thôi. Anh đứng gần em nhé."
+   },
+   {
+    "s": "A",
+    "v": "Được, nhưng hơi chật nè. Anh cố không đụng em.",
+    "k": "그래, 근데 좀 좁네. 안 닿게 조심할게.",
+    "vn": "Được, nhưng hơi chật đấy. Anh cố không đụng em."
+   },
+   {
+    "s": "B",
+    "v": "Ủa sao anh ướt hết rồi? Anh để dù ở nhà hả?",
+    "k": "어? 왜 다 젖었어? 우산 집에 두고 온 거야?",
+    "vn": "Ôi sao anh ướt hết rồi? Anh để ô ở nhà à?"
+   },
+   {
+    "s": "A",
+    "v": "Quên mất. Nhưng đứng chung vậy cũng được.",
+    "k": "깜빡했어. 그래도 같이 서 있으니까 괜찮아.",
+    "vn": "Quên mất. Nhưng đứng chung thế cũng được."
+   },
+   {
+    "s": "B",
+    "v": "Em cũng thấy vậy. Lần sau nhớ mang dù nha.",
+    "k": "나도 그래. 다음엔 우산 꼭 챙겨.",
+    "vn": "Em cũng thấy thế. Lần sau nhớ mang ô nhé."
+   },
+   {
+    "s": "A",
+    "v": "Ừ, lần sau anh mang dù lớn cho hai người.",
+    "k": "응, 다음엔 둘이 쓸 큰 우산 가져올게.",
+    "vn": "Ừ, lần sau anh mang ô lớn cho hai người."
+   },
+   {
+    "s": "B",
+    "v": "Tự nhiên thấy vui trong lòng ghê...",
+    "k": "괜히 기분이 좋아지네...",
+    "vn": "Tự dưng thấy vui trong lòng phết..."
+   }
+  ]
+ },
+ {
+  "id": "l2_love_04",
+  "dom": "love",
+  "t": "야시장에서 아이스크림",
+  "e": "💗",
+  "sc": "반전: 여자가 먹여주다가 남자 코에 묻혀서 닦아줌  ·  L2까지 익히면 낱말 85%  ·  L2 밖: chung nha cố tình dâu hứa nha kem lau mũi đút",
+  "scf": null,
+  "sp": {
+   "A": "{name}(학습자)",
+   "B": "em(베트남 여자)"
+  },
+  "turns": [
+   {
+    "s": "A",
+    "v": "Em muốn ăn gì không? Anh mua cho.",
+    "k": "뭐 먹고 싶어? 내가 사줄게.",
+    "vn": "Em muốn ăn gì không? Anh mua cho."
+   },
+   {
+    "s": "B",
+    "v": "Kem dâu đi. Mình ăn chung nha.",
+    "k": "딸기 아이스크림. 같이 먹자.",
+    "vn": "Kem dâu đi. Mình ăn chung nhé."
+   },
+   {
+    "s": "A",
+    "v": "Được, anh mua hai cây. Em cầm cái nào?",
+    "k": "그래, 두 개 살게. 어느 거 먹을래?",
+    "vn": "Được, anh mua hai que. Em cầm cái nào?"
+   },
+   {
+    "s": "B",
+    "v": "Em cầm một cây. Để em đút cho anh nè.",
+    "k": "나 하나 잡을게. 내가 먹여줄게.",
+    "vn": "Em cầm một que. Để em đút cho anh này."
+   },
+   {
+    "s": "A",
+    "v": "Ủa sao kem dính mũi anh rồi? Em cố tình hả?",
+    "k": "어? 왜 코에 묻었어? 일부러 한 거야?",
+    "vn": "Ôi sao kem dính mũi anh rồi? Em cố tình à?"
+   },
+   {
+    "s": "B",
+    "v": "Không cố đâu. Để em lau cho anh.",
+    "k": "일부러 아니야. 내가 닦아줄게.",
+    "vn": "Không cố đâu. Để em lau cho anh."
+   },
+   {
+    "s": "A",
+    "v": "Vậy lần này anh đút lại cho em nha.",
+    "k": "이번엔 내가 먹여줄게.",
+    "vn": "Vậy lần này anh đút lại cho em nhé."
+   },
+   {
+    "s": "B",
+    "v": "Ủa sao dính môi vậy, cố tình đúng hông!",
+    "k": "어? 왜 입술에 묻혔어, 일부러 그런 거지!",
+    "vn": "Ủa sao dính môi thế, cố tình đúng không!"
+   }
+  ]
+ },
+ {
+  "id": "l2_love_05",
+  "dom": "love",
+  "t": "영화 보고 나서",
+  "e": "💗",
+  "sc": "반전: 영화가 별로였는데 둘이 서로 어깨에 기대서 시간이 빨리 감  ·  L2까지 익히면 낱말 93%  ·  L2 밖: buồn ngủ miễn là tựa vai",
+  "scf": null,
+  "sp": {
+   "A": "{name}(학습자)",
+   "B": "em(베트남 여자)"
+  },
+  "turns": [
+   {
+    "s": "A",
+    "v": "Phim này hơi buồn ngủ vậy. Em thấy sao?",
+    "k": "이 영화 좀 졸리네. 너는 어때?",
+    "vn": "Phim này hơi buồn ngủ. Em thấy sao?"
+   },
+   {
+    "s": "B",
+    "v": "Em cũng thấy vậy. Nhưng ngồi cạnh anh thì không buồn.",
+    "k": "나도 그래. 근데 옆에 앉으니까 안 지루해.",
+    "vn": "Em cũng thấy thế. Nhưng ngồi cạnh anh thì không buồn."
+   },
+   {
+    "s": "A",
+    "v": "Anh cũng thế. Em tựa vai anh được không?",
+    "k": "나도 그래. 내 어깨에 기대도 돼?",
+    "vn": "Anh cũng thế. Em tựa vai anh được không?"
+   },
+   {
+    "s": "B",
+    "v": "Được nha. Anh cũng tựa lại em đi.",
+    "k": "좋아. 너도 나한테 기대.",
+    "vn": "Được nhé. Anh cũng tựa lại em đi."
+   },
+   {
+    "s": "A",
+    "v": "Vậy mình ngồi thêm chút nữa. Phim hết cũng được.",
+    "k": "그럼 좀 더 앉아 있자. 영화 끝나도 괜찮아.",
+    "vn": "Vậy mình ngồi thêm chút nữa. Phim hết cũng được."
+   },
+   {
+    "s": "B",
+    "v": "Ừ, em thích khoảng thời gian này lắm.",
+    "k": "응, 이 시간이 너무 좋아.",
+    "vn": "Ừ, em thích khoảng thời gian này lắm."
+   },
+   {
+    "s": "A",
+    "v": "Anh cũng vậy. Lần sau mình làm gì nè?",
+    "k": "나도 그래. 다음엔 뭐 할까?",
+    "vn": "Anh cũng thế. Lần sau mình làm gì nhỉ?"
+   },
+   {
+    "s": "B",
+    "v": "Sao cũng được hết. Có ở cạnh anh là được rồi.",
+    "k": "아무거나 괜찮아. 너랑 함께 있으면 돼.",
+    "vn": "Sao cũng được hết. Có ở cạnh anh là được rồi."
+   }
+  ]
+ },
+ {
+  "id": "l2_love_06",
+  "dom": "love",
+  "t": "비 오는 날 우산 하나",
+  "e": "💗",
+  "sc": "반전: 작은 우산 하나로 붙어 걷다가 서로 얼굴 빨개지고 심쿵  ·  L2까지 익히면 낱말 96%  ·  L2 밖: kẻo ngại tạm ấm",
+  "scf": null,
+  "sp": {
+   "A": "{name}(학습자)",
+   "B": "em(베트남 여자)"
+  },
+  "turns": [
+   {
+    "s": "A",
+    "v": "Trời mưa to quá nè, mình đứng tạm đây một chút hông?",
+    "k": "비가 엄청 오네, 여기 잠깐 서 있을까?",
+    "vn": "Trời mưa to quá đấy, mình đứng tạm đây một chút không?"
+   },
+   {
+    "s": "B",
+    "v": "Anh ơi, em chỉ có một cây dù thôi nha. Đi chung được hông?",
+    "k": "오빠, 저 우산 하나밖에 없어요. 같이 써도 돼요?",
+    "vn": "Anh ơi, em chỉ có một cái ô thôi nhé. Đi chung được không?"
+   },
+   {
+    "s": "A",
+    "v": "Được chứ, mà dù nhỏ quá, gần nhau ghê.",
+    "k": "당연하지, 근데 우산이 너무 작아서 가까이 붙네.",
+    "vn": "Được chứ, mà ô nhỏ quá, gần nhau thật."
+   },
+   {
+    "s": "B",
+    "v": "Ủa, mặt anh đỏ rồi hả? Ngại quá à.",
+    "k": "어, 오빠 얼굴 빨개졌어요? 진짜 부끄러워하네요.",
+    "vn": "Ơ, mặt anh đỏ rồi à? Ngại thật đấy."
+   },
+   {
+    "s": "A",
+    "v": "Đâu có, tại mưa lạnh thôi. Em có lạnh hông?",
+    "k": "아니야, 비가 차가워서 그래. 너 추워?",
+    "vn": "Đâu có, tại mưa lạnh thôi. Em có lạnh không?"
+   },
+   {
+    "s": "B",
+    "v": "Hơi lạnh nè, anh đứng gần thêm chút được hông?",
+    "k": "좀 추워요, 오빠 좀 더 가까이 서 줄 수 있어요?",
+    "vn": "Hơi lạnh đấy, anh đứng gần thêm chút được không?"
+   },
+   {
+    "s": "A",
+    "v": "Ừ, vậy ấm hơn thiệt. Tim anh đập nhanh quá.",
+    "k": "응, 그러니까 더 따뜻하네. 심장이 너무 빨리 뛰네.",
+    "vn": "Ừ, thế ấm hơn thật. Tim anh đập nhanh quá."
+   },
+   {
+    "s": "B",
+    "v": "Em cũng vậy nha. Anh có nghe thấy hông?",
+    "k": "저도 그래요. 오빠 들려요?",
+    "vn": "Em cũng thế nhé. Anh có nghe thấy không?"
+   },
+   {
+    "s": "A",
+    "v": "Nghe thấy nè. Em dễ thương quá.",
+    "k": "들려. 너 너무 귀엽다.",
+    "vn": "Nghe thấy đấy. Em dễ thương quá."
+   },
+   {
+    "s": "B",
+    "v": "Anh ơi, mình quen nhau nha?",
+    "k": "오빠 우리 사귈까요?",
+    "vn": "Anh ơi, mình yêu nhau nhé?"
+   }
+  ]
+ },
+ {
+  "id": "l2_love_07",
+  "dom": "love",
+  "t": "한 달 기념일 깜짝 선물",
+  "e": "💗",
+  "sc": "반전: 잊어버린 척하다가 주머니에서 작은 선물을 꺼내며 심쿵  ·  L2까지 익히면 낱말 94%  ·  L2 밖: nhẫn thiệt hả thích ghê tuần",
+  "scf": null,
+  "sp": {
+   "A": "{name}(학습자)",
+   "B": "em(베트남 여자)"
+  },
+  "turns": [
+   {
+    "s": "A",
+    "v": "Hôm nay ngày gì vậy em? Anh quên mất rồi.",
+    "k": "오늘이 무슨 날이지? 내가 까먹었네.",
+    "vn": "Hôm nay ngày gì thế em? Anh quên mất rồi."
+   },
+   {
+    "s": "B",
+    "v": "Ủa, anh quên thiệt hả? Một tháng rồi nha.",
+    "k": "어, 오빠 진짜 잊어버렸어요? 한 달 됐어요.",
+    "vn": "Ơ, anh quên thật à? Một tháng rồi nhé."
+   },
+   {
+    "s": "A",
+    "v": "Thiệt hả? Anh xin lỗi nha.",
+    "k": "진짜야? 미안해.",
+    "vn": "Thật à? Anh xin lỗi nhé."
+   },
+   {
+    "s": "B",
+    "v": "Không sao đâu, anh hay quên vậy mà.",
+    "k": "괜찮아요, 오빠는 원래 잘 까먹잖아요.",
+    "vn": "Không sao đâu, anh hay quên thế mà."
+   },
+   {
+    "s": "A",
+    "v": "Đâu có quên đâu. Anh giấu món này nè.",
+    "k": "까먹은 게 아니야. 이거 숨겨 뒀어.",
+    "vn": "Đâu có quên đâu. Anh giấu món này đấy."
+   },
+   {
+    "s": "B",
+    "v": "Ủa, cái gì vậy? Đẹp quá!",
+    "k": "어, 이게 뭐예요? 너무 예뻐요!",
+    "vn": "Ơ, cái gì thế? Đẹp quá!"
+   },
+   {
+    "s": "A",
+    "v": "Nhẫn nhỏ thôi, em thích hông?",
+    "k": "작은 반지야, 마음에 들어?",
+    "vn": "Nhẫn nhỏ thôi, em thích không?"
+   },
+   {
+    "s": "B",
+    "v": "Thích ghê luôn. Anh chuẩn bị từ hồi nào vậy?",
+    "k": "정말 좋아요. 언제부터 준비했어요?",
+    "vn": "Thích thật đấy. Anh chuẩn bị từ bao giờ thế?"
+   },
+   {
+    "s": "A",
+    "v": "Từ tuần trước nè. Em vui hông?",
+    "k": "지난주부터야. 기뻐?",
+    "vn": "Từ tuần trước đấy. Em vui không?"
+   },
+   {
+    "s": "B",
+    "v": "Vui lắm nha. Cảm ơn anh nhiều.",
+    "k": "정말 기뻐요. 고마워요 오빠.",
+    "vn": "Vui lắm nhé. Cảm ơn anh nhiều."
+   },
+   {
+    "s": "A",
+    "v": "Giờ tụi mình tiến xa hơn một xíu được hông ta?",
+    "k": "이제 우리 좀 더 발전된 관계로 가도 되지 않을까?",
+    "vn": "Giờ bọn mình tiến xa hơn một chút được không nhỉ?"
+   },
+   {
+    "s": "B",
+    "v": "Ủa cái này là cầu hôn hả? Hehe.",
+    "k": "이거 프러포즈예요? 헤헤",
+    "vn": "Ủa cái này là cầu hôn à? Hehe."
+   }
+  ]
+ },
+ {
+  "id": "l2_love_08",
+  "dom": "love",
+  "t": "다툰 뒤 화해하기",
+  "e": "💗",
+  "sc": "반전: 누가 먼저 사과하는지 실랑이하다 그녀가 간식을 들고 와서 화해  ·  L2까지 익히면 낱말 93%  ·  L2 밖: cãi giận thiệt hòa ngọt tối qua",
+  "scf": null,
+  "sp": {
+   "A": "{name}(학습자)",
+   "B": "em(베트남 여자)"
+  },
+  "turns": [
+   {
+    "s": "A",
+    "v": "Tối qua anh nói vậy không đúng hông?",
+    "k": "어제 내가 그렇게 말한 게 잘못이었지?",
+    "vn": "Tối qua anh nói thế không đúng không?"
+   },
+   {
+    "s": "B",
+    "v": "Anh biết rồi hả? Em giận thiệt đó.",
+    "k": "오빠 이제 알았어요? 저 진짜 화났어요.",
+    "vn": "Anh biết rồi à? Em giận thật đấy."
+   },
+   {
+    "s": "A",
+    "v": "Anh xin lỗi nha. Em đừng giận nữa.",
+    "k": "미안해. 화 풀어요.",
+    "vn": "Anh xin lỗi nhé. Em đừng giận nữa."
+   },
+   {
+    "s": "B",
+    "v": "Anh xin lỗi trước rồi đó. Em cũng hơi quá.",
+    "k": "오빠가 먼저 사과했네요. 저도 좀 심했어요.",
+    "vn": "Anh xin lỗi trước rồi đấy. Em cũng hơi quá."
+   },
+   {
+    "s": "A",
+    "v": "Không sao, mình làm hòa hông?",
+    "k": "괜찮아, 우리 화해할까?",
+    "vn": "Không sao, mình làm hòa không?"
+   },
+   {
+    "s": "B",
+    "v": "Làm hòa nha. Em mua bánh cho anh nè.",
+    "k": "화해해요. 오빠 주려고 빵 사 왔어요.",
+    "vn": "Làm hòa nhé. Em mua bánh cho anh đấy."
+   },
+   {
+    "s": "A",
+    "v": "Ủa, bánh gì vậy? Ngon quá.",
+    "k": "어, 무슨 빵이야? 맛있겠다.",
+    "vn": "Ơ, bánh gì thế? Ngon quá."
+   },
+   {
+    "s": "B",
+    "v": "Bánh ngọt nha. Anh ăn đi cho hết giận.",
+    "k": "단 빵이에요. 먹어서 화 풀어 봐요.",
+    "vn": "Bánh ngọt nhé. Anh ăn đi cho hết giận."
+   },
+   {
+    "s": "A",
+    "v": "Ăn xong là hết giận liền. Cảm ơn em.",
+    "k": "다 먹으면 화 바로 풀릴 거야. 고마워.",
+    "vn": "Ăn xong là hết giận liền. Cảm ơn em."
+   },
+   {
+    "s": "B",
+    "v": "Lần sau đừng cãi nhau nữa nha.",
+    "k": "다음엔 싸우지 말아요.",
+    "vn": "Lần sau đừng cãi nhau nữa nhé."
+   },
+   {
+    "s": "A",
+    "v": "Ừ, anh hứa nè. Em cũng vậy hông?",
+    "k": "응, 약속해. 너도 그렇지?",
+    "vn": "Ừ, anh hứa đấy. Em cũng thế không?"
+   },
+   {
+    "s": "B",
+    "v": "Em cũng hứa vậy. Ăn bánh đi anh.",
+    "k": "저도 약속해요. 빵 먹어요 오빠.",
+    "vn": "Em cũng hứa thế. Ăn bánh đi anh."
+   }
+  ]
+ },
+ {
+  "id": "l2_love_09",
+  "dom": "love",
+  "t": "장거리 영상 통화",
+  "e": "💗",
+  "sc": "반전: 영상 지연 때문에 웃기다가 “보고 싶다”며 심쿵  ·  L2까지 익히면 낱말 96%  ·  L2 밖: alo ngại tuần tắt",
+  "scf": null,
+  "sp": {
+   "A": "{name}(학습자)",
+   "B": "em(베트남 여자)"
+  },
+  "turns": [
+   {
+    "s": "A",
+    "v": "Alo em, nghe rõ hông? Mạng chậm quá.",
+    "k": "여보세요, 잘 들려? 인터넷이 너무 느려.",
+    "vn": "Alo em, nghe rõ không? Mạng chậm quá."
+   },
+   {
+    "s": "B",
+    "v": "Nghe rõ nha. Anh thấy em hông?",
+    "k": "잘 들려요. 오빠 저 보여요?",
+    "vn": "Nghe rõ nhé. Anh thấy em không?"
+   },
+   {
+    "s": "A",
+    "v": "Thấy nè, nhưng chậm chút. Em cười đẹp ghê.",
+    "k": "보여, 근데 좀 늦네. 너 웃음이 정말 예쁘다.",
+    "vn": "Thấy đấy, nhưng chậm chút. Em cười đẹp thật."
+   },
+   {
+    "s": "B",
+    "v": "Ủa, anh thấy em cười rồi hả? Ngại quá.",
+    "k": "어, 오빠 제가 웃는 거 봤어요? 너무 부끄러워요.",
+    "vn": "Ơ, anh thấy em cười rồi à? Ngại quá."
+   },
+   {
+    "s": "A",
+    "v": "Thấy rõ nè. Anh nhớ em nhiều lắm.",
+    "k": "확실히 보여. 나 너 많이 보고 싶어.",
+    "vn": "Thấy rõ đấy. Anh nhớ em nhiều lắm."
+   },
+   {
+    "s": "B",
+    "v": "Em cũng nhớ anh ghê. Khi nào anh về vậy?",
+    "k": "저도 오빠 많이 보고 싶어요. 언제 돌아와요?",
+    "vn": "Em cũng nhớ anh thật. Khi nào anh về thế?"
+   },
+   {
+    "s": "A",
+    "v": "Tuần sau nha. Em chờ anh hông?",
+    "k": "다음 주야. 나 기다려 줄래?",
+    "vn": "Tuần sau nhé. Em chờ anh không?"
+   },
+   {
+    "s": "B",
+    "v": "Chờ chứ. Anh về là em đón ngay.",
+    "k": "기다려요. 오빠 오면 바로 마중 갈게요.",
+    "vn": "Chờ chứ. Anh về là em đón ngay."
+   },
+   {
+    "s": "A",
+    "v": "Nghe vậy vui quá. Em nói yêu anh đi.",
+    "k": "그렇게 말하니 너무 기쁘네. 사랑한다고 말해 줘.",
+    "vn": "Nghe thế vui quá. Em nói yêu anh đi."
+   },
+   {
+    "s": "B",
+    "v": "Yêu anh nha. Anh cũng nói đi.",
+    "k": "사랑해요. 오빠도 말해 봐요.",
+    "vn": "Yêu anh nhé. Anh cũng nói đi."
+   },
+   {
+    "s": "A",
+    "v": "Yêu em nhiều lắm. Nhớ em ghê.",
+    "k": "많이 사랑해. 너무 보고 싶어.",
+    "vn": "Yêu em nhiều lắm. Nhớ em thật."
+   },
+   {
+    "s": "B",
+    "v": "Em cũng vậy. Tắt máy rồi nhớ gọi lại nha.",
+    "k": "저도 그래요. 끊고 나서 또 전화해요.",
+    "vn": "Em cũng thế. Tắt máy rồi nhớ gọi lại nhé."
+   }
+  ]
+ },
+ {
+  "id": "l2_love_10",
+  "dom": "love",
+  "t": "야시장에서 간식 먹기",
+  "e": "💗",
+  "sc": "반전: 먹여 주다가 그가 사레들려 웃고, 그녀가 닦아 주며 심쿵  ·  L2까지 익히면 낱말 88%  ·  L2 밖: bánh tráng lau mở miệng nướng quan tâm sặc to nha tất nhiên đông đút",
+  "scf": null,
+  "sp": {
+   "A": "{name}(학습자)",
+   "B": "em(베트남 여자)"
+  },
+  "turns": [
+   {
+    "s": "A",
+    "v": "Chợ đêm đông vậy nè. Em muốn ăn gì hông?",
+    "k": "야시장이 붐비네. 뭐 먹고 싶어?",
+    "vn": "Chợ đêm đông thế đấy. Em muốn ăn gì không?"
+   },
+   {
+    "s": "B",
+    "v": "Em muốn ăn bánh tráng nướng nha. Anh ăn chung hông?",
+    "k": "저 라이스페이퍼 피자 먹고 싶어요. 같이 먹을래요?",
+    "vn": "Em muốn ăn bánh tráng nướng nhé. Anh ăn chung không?"
+   },
+   {
+    "s": "A",
+    "v": "Ăn chung được. Em mua đi, anh trả tiền.",
+    "k": "같이 먹자. 네가 사고 내가 돈 낼게.",
+    "vn": "Ăn chung được. Em mua đi, anh trả tiền."
+   },
+   {
+    "s": "B",
+    "v": "Được nha. Đây nè, em đút cho anh một miếng.",
+    "k": "좋아요. 여기요, 제가 한 입 먹여 줄게요.",
+    "vn": "Được nhé. Đây đấy, em đút cho anh một miếng."
+   },
+   {
+    "s": "A",
+    "v": "Ủa, nóng quá! Anh sặc rồi.",
+    "k": "어, 너무 뜨거워! 사레들렸어.",
+    "vn": "Ơ, nóng quá! Anh sặc rồi."
+   },
+   {
+    "s": "B",
+    "v": "Ủa, anh không sao chứ? Để em lau cho.",
+    "k": "어, 괜찮아요? 제가 닦아 줄게요.",
+    "vn": "Ơ, anh không sao chứ? Để em lau cho."
+   },
+   {
+    "s": "A",
+    "v": "Không sao nè. Em quan tâm ghê.",
+    "k": "괜찮아. 너 정말 챙겨 주네.",
+    "vn": "Không sao đấy. Em quan tâm thật."
+   },
+   {
+    "s": "B",
+    "v": "Tất nhiên rồi. Anh là người yêu mà.",
+    "k": "당연하죠. 오빠는 제 남자친구잖아요.",
+    "vn": "Tất nhiên rồi. Anh là người yêu mà."
+   },
+   {
+    "s": "A",
+    "v": "Nghe vậy tim anh đập nhanh quá.",
+    "k": "그렇게 말하니 내 심장이 빨리 뛰네.",
+    "vn": "Nghe thế tim anh đập nhanh quá."
+   },
+   {
+    "s": "B",
+    "v": "Em cũng vậy nha. Ăn tiếp hông?",
+    "k": "저도 그래요. 더 먹을래요?",
+    "vn": "Em cũng thế nhé. Ăn tiếp không?"
+   },
+   {
+    "s": "A",
+    "v": "Ăn tiếp nè. Lần sau em đút nhẹ thôi.",
+    "k": "더 먹자. 다음엔 살살 먹여 줘.",
+    "vn": "Ăn tiếp đấy. Lần sau em đút nhẹ thôi."
+   },
+   {
+    "s": "B",
+    "v": "Được rồi, anh nhớ mở miệng to nha.",
+    "k": "알겠어요, 오빠는 입을 크게 벌려요.",
+    "vn": "Được rồi, anh nhớ mở miệng to nhé."
+   }
+  ]
+ },
+ {
+  "id": "l1_fill_01",
+  "dom": "l1fill",
+  "t": "베트남 음식 레시피",
+  "e": "💬",
+  "sc": "반전: 아빠 요리 자랑하다 내일 같이 만들어보자는 약속으로 이어짐  ·  L1까지 익히면 낱말 91%  ·  L1 밖: công thức phở rảnh rảnh nha",
+  "scf": null,
+  "sp": {
+   "A": "{name}(학습자)",
+   "B": "채팅 상대"
+  },
+  "turns": [
+   {
+    "s": "A",
+    "v": "Chào nha. Bạn từ Việt Nam phải hông?",
+    "k": "안녕. 베트남에서 왔어?",
+    "vn": "Chào nhé. Bạn từ Việt Nam phải không?"
+   },
+   {
+    "s": "B",
+    "v": "Ừ. Món phở ngon nhất luôn.",
+    "k": "응. 쌀국수가 제일 맛있어.",
+    "vn": "Ừ. Món phở ngon nhất luôn."
+   },
+   {
+    "s": "A",
+    "v": "Nếu rảnh thì chỉ tui nấu được hông?",
+    "k": "시간 되면 나한테 만드는 법 알려줄 수 있어?",
+    "vn": "Nếu rảnh thì chỉ tôi nấu được không?"
+   },
+   {
+    "s": "B",
+    "v": "Nên thử lúc rảnh nha.",
+    "k": "한가할 때 해보는 게 좋아.",
+    "vn": "Nên thử lúc rảnh nhé."
+   },
+   {
+    "s": "A",
+    "v": "Cha tui cũng hay nấu lắm.",
+    "k": "우리 아빠도 자주 요리해.",
+    "vn": "Bố tôi cũng hay nấu lắm."
+   },
+   {
+    "s": "B",
+    "v": "Vậy xin công thức đi.",
+    "k": "그럼 레시피 좀 알려줘.",
+    "vn": "Vậy xin công thức đi."
+   },
+   {
+    "s": "A",
+    "v": "Ngày mai làm thử được hông?",
+    "k": "내일 같이 해봐도 돼?",
+    "vn": "Ngày mai làm thử được không?"
+   },
+   {
+    "s": "B",
+    "v": "Được nha. Làm đi cho vui.",
+    "k": "돼. 재밌게 해보자.",
+    "vn": "Được nhé. Làm đi cho vui."
+   }
+  ]
+ },
+ {
+  "id": "l1_fill_02",
+  "dom": "l1fill",
+  "t": "응원 팀 이야기",
+  "e": "💬",
+  "sc": "반전: 다른 팀 이야기하다 같이 게임하자고 초대함  ·  L1까지 익히면 낱말 90%  ·  L1 밖: game thắng đổi ủng hộ",
+  "scf": null,
+  "sp": {
+   "A": "{name}(학습자)",
+   "B": "채팅 상대"
+  },
+  "turns": [
+   {
+    "s": "A",
+    "v": "Ê, bạn thích đội bóng nào?",
+    "k": "야, 너 어느 축구팀 좋아해?",
+    "vn": "Ê, bạn thích đội bóng nào?"
+   },
+   {
+    "s": "B",
+    "v": "Đội này nè. Cứ thắng hoài.",
+    "k": "이 팀이야. 계속 이겨.",
+    "vn": "Đội này này. Cứ thắng hoài."
+   },
+   {
+    "s": "A",
+    "v": "Đổi sang đội khác đi.",
+    "k": "다른 팀으로 바꿔 봐.",
+    "vn": "Đổi sang đội khác đi."
+   },
+   {
+    "s": "B",
+    "v": "Chính là đội hay nhất.",
+    "k": "바로 이게 제일 좋은 팀이야.",
+    "vn": "Chính là đội hay nhất."
+   },
+   {
+    "s": "A",
+    "v": "Ai cũng thích đội đó.",
+    "k": "다들 그 팀 좋아해.",
+    "vn": "Ai cũng thích đội đó."
+   },
+   {
+    "s": "B",
+    "v": "Vẫn ủng hộ nhau nha.",
+    "k": "그래도 서로 응원하자.",
+    "vn": "Vẫn ủng hộ nhau nhé."
+   },
+   {
+    "s": "A",
+    "v": "Mình chơi game chung được hông?",
+    "k": "우리 같이 게임할까?",
+    "vn": "Mình chơi game chung được không?"
+   },
+   {
+    "s": "B",
+    "v": "Được, cứ vào đi.",
+    "k": "좋아, 그냥 들어와.",
+    "vn": "Được, cứ vào đi."
+   }
+  ]
+ },
+ {
+  "id": "l1_fill_03",
+  "dom": "l1fill",
+  "t": "친구 구하기",
+  "e": "💬",
+  "sc": "반전: 구하고 있는 여자가 본인이라고 밝혀 웃음  ·  L1까지 익히면 낱말 89%  ·  L1 밖: bỏ qua haha nạt online",
+  "scf": null,
+  "sp": {
+   "A": "{name}(학습자)",
+   "B": "채팅 상대"
+  },
+  "turns": [
+   {
+    "s": "A",
+    "v": "Sao bạn online vậy?",
+    "k": "왜 접속했어?",
+    "vn": "Sao bạn online thế?"
+   },
+   {
+    "s": "B",
+    "v": "Đang cứu một đứa bạn.",
+    "k": "친구 한 명 도와주고 있어.",
+    "vn": "Đang cứu một đứa bạn."
+   },
+   {
+    "s": "A",
+    "v": "Chuyện gì xảy ra vậy?",
+    "k": "무슨 일이야?",
+    "vn": "Chuyện gì xảy ra thế?"
+   },
+   {
+    "s": "B",
+    "v": "Nó vừa bị bắt nạt.",
+    "k": "걔가 방금 괴롭힘당했어.",
+    "vn": "Nó vừa bị bắt nạt."
+   },
+   {
+    "s": "A",
+    "v": "Thôi bỏ qua đi.",
+    "k": "그냥 넘어가.",
+    "vn": "Thôi bỏ qua đi."
+   },
+   {
+    "s": "B",
+    "v": "Không, mình phải giúp nhau.",
+    "k": "안 돼, 같이 도와야 해.",
+    "vn": "Không, mình phải giúp nhau."
+   },
+   {
+    "s": "A",
+    "v": "Người đó là ai?",
+    "k": "그 사람 누구야?",
+    "vn": "Người đó là ai?"
+   },
+   {
+    "s": "B",
+    "v": "Là tui đó. Haha.",
+    "k": "나야. 하하.",
+    "vn": "Là tôi đó. Haha."
+   }
+  ]
+ },
+ {
+  "id": "l1_fill_16",
+  "dom": "l1fill",
+  "t": "개 생일 파티",
+  "e": "💬",
+  "sc": "반전: 생일인 줄 알고 준비했는데 강아지 생일이었다.  ·  L1까지 익히면 낱말 96%  ·  L1 밖: bánh đỏ chung nha",
+  "scf": null,
+  "sp": {
+   "A": "{name}(학습자)",
+   "B": "채팅 상대"
+  },
+  "turns": [
+   {
+    "s": "A",
+    "v": "Hôm nay sinh nhật hả? Anh làm bánh đỏ đặc biệt nha.",
+    "k": "오늘 생일이지? 형이 특별한 빨간 케이크 만들어 줄게.",
+    "vn": "Hôm nay sinh nhật à? Anh làm bánh đỏ đặc biệt nhé."
+   },
+   {
+    "s": "B",
+    "v": "Ủa, sinh nhật gì? Của con chó mà.",
+    "k": "어? 무슨 생일? 강아지 생일인데.",
+    "vn": "Ơ, sinh nhật gì? Của con chó mà."
+   },
+   {
+    "s": "A",
+    "v": "Vậy à? Mắt anh đỏ hết rồi.",
+    "k": "그래? 내 눈 다 빨개졌어.",
+    "vn": "Thế à? Mắt anh đỏ hết rồi."
+   },
+   {
+    "s": "B",
+    "v": "Dễ thương quá vậy. Nó hạnh phúc lắm.",
+    "k": "진짜 귀엽네. 걔 정말 행복해.",
+    "vn": "Dễ thương quá đấy. Nó hạnh phúc lắm."
+   },
+   {
+    "s": "A",
+    "v": "Anh hứa lần sau làm cho người.",
+    "k": "다음엔 사람 걸로 만들어 줄게 약속해.",
+    "vn": "Anh hứa lần sau làm cho người."
+   },
+   {
+    "s": "B",
+    "v": "Tuyệt vời! Cảm ơn anh nhiều.",
+    "k": "최고야! 형 고마워.",
+    "vn": "Tuyệt vời! Cảm ơn anh nhiều."
+   },
+   {
+    "s": "A",
+    "v": "Vậy anh em mình ăn chung nha.",
+    "k": "그럼 우리 같이 먹자.",
+    "vn": "Thế anh em mình ăn chung nhé."
+   },
+   {
+    "s": "B",
+    "v": "Được luôn! Nó cũng thích vậy.",
+    "k": "좋아! 걔도 그걸 좋아해.",
+    "vn": "Được luôn! Nó cũng thích thế."
+   }
+  ]
+ },
+ {
+  "id": "l1_fill_17",
+  "dom": "l1fill",
+  "t": "넘어지고 울다",
+  "e": "💬",
+  "sc": "반전: 넘어져서 울었는데 사실 게임에서 진 거였다.  ·  L1까지 익히면 낱말 94%  ·  L1 밖: an toàn thua trò chơi",
+  "scf": null,
+  "sp": {
+   "A": "{name}(학습자)",
+   "B": "채팅 상대"
+  },
+  "turns": [
+   {
+    "s": "A",
+    "v": "Em bị té hả? Thoát được không?",
+    "k": "넘어졌어? 빠져나올 수 있었어?",
+    "vn": "Em bị ngã à? Thoát được không?"
+   },
+   {
+    "s": "B",
+    "v": "Không sao, em cố gắng đứng dậy rồi.",
+    "k": "괜찮아, 나 힘써서 일어났어.",
+    "vn": "Không sao, em cố gắng đứng dậy rồi."
+   },
+   {
+    "s": "A",
+    "v": "Có lỗi gì không? Bệnh gì không?",
+    "k": "무슨 문제 있었어? 아픈 건 아니고?",
+    "vn": "Có lỗi gì không? Bệnh gì không?"
+   },
+   {
+    "s": "B",
+    "v": "Không, em khóc vì thua trò chơi.",
+    "k": "아니, 게임에서 져서 운 거야.",
+    "vn": "Không, em khóc vì thua trò chơi."
+   },
+   {
+    "s": "A",
+    "v": "Vậy an toàn rồi. Tiếp tục chơi đi.",
+    "k": "그럼 안전하네. 계속 게임해.",
+    "vn": "Thế an toàn rồi. Tiếp tục chơi đi."
+   },
+   {
+    "s": "B",
+    "v": "Ừ, em thoát được rồi.",
+    "k": "응, 나 빠져나왔어.",
+    "vn": "Ừ, em thoát được rồi."
+   },
+   {
+    "s": "A",
+    "v": "Lần sau đừng khóc nữa nha.",
+    "k": "다음엔 울지 마.",
+    "vn": "Lần sau đừng khóc nữa nhé."
+   },
+   {
+    "s": "B",
+    "v": "Được, em hứa không khóc nữa.",
+    "k": "응, 다신 안 울게 약속해.",
+    "vn": "Được, em hứa không khóc nữa."
+   }
+  ]
+ },
+ {
+  "id": "l1_fill_18",
+  "dom": "l1fill",
+  "t": "채소 요리 실패",
+  "e": "💬",
+  "sc": "반전: 요리 기계가 고장 나서 채소가 다 타 버렸다.  ·  L1까지 익히면 낱말 89%  ·  L1 밖: canh cháy hư liên tục đồ ăn",
+  "scf": null,
+  "sp": {
+   "A": "{name}(학습자)",
+   "B": "채팅 상대"
+  },
+  "turns": [
+   {
+    "s": "A",
+    "v": "Hôm nay nấu rau gì vậy?",
+    "k": "오늘 무슨 채소 요리해?",
+    "vn": "Hôm nay nấu rau gì thế?"
+   },
+   {
+    "s": "B",
+    "v": "Em nấu canh, nhưng máy hư rồi.",
+    "k": "나 국 끓이는데 기계가 고장 났어.",
+    "vn": "Em nấu canh, nhưng máy hỏng rồi."
+   },
+   {
+    "s": "A",
+    "v": "Vụ gì vậy? Cao quá hả?",
+    "k": "무슨 일이야? 온도가 너무 높았어?",
+    "vn": "Vụ gì thế? Cao quá à?"
+   },
+   {
+    "s": "B",
+    "v": "Không, máy đập liên tục. Rau cháy hết.",
+    "k": "아니, 기계가 계속 부딪혀서 채소 다 탔어.",
+    "vn": "Không, máy đập liên tục. Rau cháy hết."
+   },
+   {
+    "s": "A",
+    "v": "Vậy ăn gì bây giờ?",
+    "k": "그럼 이제 뭐 먹어?",
+    "vn": "Thế ăn gì bây giờ?"
+   },
+   {
+    "s": "B",
+    "v": "Tụi mình gọi đồ ăn ngoài vậy.",
+    "k": "우리 밖에서 시켜 먹자.",
+    "vn": "Mình gọi đồ ăn ngoài nhé."
+   },
+   {
+    "s": "A",
+    "v": "Được, lần sau anh nấu giúp.",
+    "k": "좋아, 다음엔 내가 요리 도와줄게.",
+    "vn": "Được, lần sau anh nấu giúp."
+   },
+   {
+    "s": "B",
+    "v": "Cảm ơn anh nhiều nha.",
+    "k": "형 정말 고마워.",
+    "vn": "Cảm ơn anh nhiều nhé."
+   }
+  ]
+ },
+ {
+  "id": "l1_fill_19",
+  "dom": "l1fill",
+  "t": "영화 장면 이야기",
+  "e": "💬",
+  "sc": "반전: 영화 장면인 줄 알았는데 실제 거리 공연이었다.  ·  L1까지 익히면 낱말 89%  ·  L1 밖: diễn viên gửi link đẹp trai",
+  "scf": null,
+  "sp": {
+   "A": "{name}(학습자)",
+   "B": "채팅 상대"
+  },
+  "turns": [
+   {
+    "s": "A",
+    "v": "Cảnh đó liên quan gì vậy?",
+    "k": "그 장면은 무슨 내용이야?",
+    "vn": "Cảnh đó liên quan gì thế?"
+   },
+   {
+    "s": "B",
+    "v": "Hình như là diễn viên diễn ngoài đường.",
+    "k": "배우가 길에서 연기하는 것 같아.",
+    "vn": "Hình như là diễn viên diễn ngoài đường."
+   },
+   {
+    "s": "A",
+    "v": "Phía trước có cầu không?",
+    "k": "앞에 다리가 있어?",
+    "vn": "Phía trước có cầu không?"
+   },
+   {
+    "s": "B",
+    "v": "Có, trò vui lắm. Nam diễn viên đẹp trai.",
+    "k": "있어, 구경거리 재밌었어. 남자 배우가 잘생겼어.",
+    "vn": "Có, trò vui lắm. Nam diễn viên đẹp trai."
+   },
+   {
+    "s": "A",
+    "v": "Rõ ràng là phim hả?",
+    "k": "확실히 영화야?",
+    "vn": "Rõ ràng là phim à?"
+   },
+   {
+    "s": "B",
+    "v": "Không, là diễn thật ngoài thành phố.",
+    "k": "아니, 시내에서 한 진짜 공연이었어.",
+    "vn": "Không, là diễn thật ngoài thành phố."
+   },
+   {
+    "s": "A",
+    "v": "Vậy hả? Anh cũng muốn coi trực tiếp luôn.",
+    "k": "그래? 나도 직접 보고 싶어.",
+    "vn": "Thế à? Anh cũng muốn xem trực tiếp luôn."
+   },
+   {
+    "s": "B",
+    "v": "Được, em gửi link cho.",
+    "k": "응, 내가 링크 보내줄게.",
+    "vn": "Được, em gửi link cho."
+   }
+  ]
+ },
+ {
+  "id": "l1_fill_20",
+  "dom": "l1fill",
+  "t": "산 여행 꿈",
+  "e": "💬",
+  "sc": "반전: 산 여행 꿈인 줄 알았는데 사실 로또 당첨 꿈이었다.  ·  L1까지 익히면 낱말 98%  ·  L1 밖: trúng",
+  "scf": null,
+  "sp": {
+   "A": "{name}(학습자)",
+   "B": "채팅 상대"
+  },
+  "turns": [
+   {
+    "s": "A",
+    "v": "Hôm qua em mơ đi núi hả?",
+    "k": "어제 산에 가는 꿈을 꿨어?",
+    "vn": "Hôm qua em mơ đi núi à?"
+   },
+   {
+    "s": "B",
+    "v": "Đêm qua, cuộc đời em may mắn quá.",
+    "k": "어젯밤, 내 인생이 너무 운이 좋았어.",
+    "vn": "Đêm qua, cuộc đời em may mắn quá."
+   },
+   {
+    "s": "A",
+    "v": "Bởi vì gì? Quen ai trên núi hả?",
+    "k": "왜? 산에서 누구 만났어?",
+    "vn": "Bởi vì gì? Quen ai trên núi à?"
+   },
+   {
+    "s": "B",
+    "v": "Hông phải, trai đẹp đưa tiền đó. Chắc phải mua vé số quá.",
+    "k": "아니, 잘생긴 남자가 돈을 줬어. 로또를 사야겠어.",
+    "vn": "Không phải, trai đẹp đưa tiền đấy. Chắc phải mua xổ số mất thôi."
+   },
+   {
+    "s": "A",
+    "v": "Ừ, cơ hội tốt vậy.",
+    "k": "응, 좋은 기회네.",
+    "vn": "Ừ, cơ hội tốt đấy."
+   },
+   {
+    "s": "B",
+    "v": "Ừ, em cố gắng nhớ lại. Vui trong lòng ghê.",
+    "k": "응, 기억해 내려고 애쓰는 중이야. 속으로 엄청 기뻐.",
+    "vn": "Ừ, em cố gắng nhớ lại. Vui trong lòng lắm."
+   },
+   {
+    "s": "A",
+    "v": "A-lô, kể tiếp đi.",
+    "k": "여보세요, 계속 말해 봐.",
+    "vn": "A-lô, kể tiếp đi."
+   },
+   {
+    "s": "B",
+    "v": "Ừ, muốn mơ lại ghê. Nên tụi mình đi núi thật cùng nhau nha.",
+    "k": "응, 다시 꾸고 싶어. 그래서 우리 진짜 산에 같이 갈거야.",
+    "vn": "Ừ, muốn mơ lại quá. Thế nên bọn mình đi núi thật cùng nhau nhé."
+   }
+  ]
+ },
+ {
+  "id": "l1_fill2_01",
+  "dom": "l1b",
+  "t": "언어교류앱에서 오늘 뭐 해?",
+  "e": "💬",
+  "sc": "반전: 서로 시간 많다고 해서 같이 베트남어 연습하자고 함",
+  "scf": null,
+  "sp": {
+   "A": "{name}(학습자)",
+   "B": "채팅 상대"
+  },
+  "turns": [
+   {
+    "s": "A",
+    "v": "Chào! Hôm nay bạn làm gì vậy?",
+    "k": "안녕! 오늘 뭐 해?",
+    "vn": "Chào! Hôm nay bạn làm gì thế?"
+   },
+   {
+    "s": "B",
+    "v": "Ờ, không có việc gì hết. Còn bạn?",
+    "k": "응, 할 일 없어. 너는?",
+    "vn": "Ờ, không có việc gì hết. Còn bạn?"
+   },
+   {
+    "s": "A",
+    "v": "Mình cũng vậy. Có thể cùng nói chuyện không?",
+    "k": "나도 그래. 같이 얘기할 수 있어?",
+    "vn": "Mình cũng thế. Có thể cùng nói chuyện không?"
+   },
+   {
+    "s": "B",
+    "v": "Được chứ! Bạn học tiếng Việt bao lâu rồi?",
+    "k": "물론이지! 너 베트남어 공부한 지 얼마나 됐어?",
+    "vn": "Được chứ! Bạn học tiếng Việt bao lâu rồi?"
+   },
+   {
+    "s": "A",
+    "v": "Khoảng một tháng thôi. Nhưng mà vui lắm!",
+    "k": "한 달쯤이야. 그런데 정말 재밌어!",
+    "vn": "Khoảng một tháng thôi. Nhưng mà vui lắm!"
+   },
+   {
+    "s": "B",
+    "v": "Vậy thì tốt. Thời gian này bạn rảnh hông?",
+    "k": "그럼 좋아. 요즘 너 시간 있어?",
+    "vn": "Vậy thì tốt. Thời gian này bạn rảnh không?"
+   },
+   {
+    "s": "A",
+    "v": "Rảnh luôn. Mình muốn thử nói thêm không?",
+    "k": "완전 있어. 더 말해볼래?",
+    "vn": "Rảnh luôn. Mình muốn thử nói thêm không?"
+   },
+   {
+    "s": "B",
+    "v": "Ừ! Mình nói chuyện cùng nhau mỗi ngày nha.",
+    "k": "응! 매일 같이 얘기하자.",
+    "vn": "Ừ! Mình nói chuyện cùng nhau mỗi ngày nhé."
+   }
+  ]
+ },
+ {
+  "id": "l1_fill2_02",
+  "dom": "l1b",
+  "t": "음식 이야기 중 반전",
+  "e": "💬",
+  "sc": "반전: 매운 거 다 먹을 수 있다고 했다가 바로 포기",
+  "scf": null,
+  "sp": {
+   "A": "{name}(학습자)",
+   "B": "채팅 상대"
+  },
+  "turns": [
+   {
+    "s": "A",
+    "v": "Bạn thích ăn đồ Việt không?",
+    "k": "베트남 음식 좋아해?",
+    "vn": "Bạn thích ăn đồ Việt không?"
+   },
+   {
+    "s": "B",
+    "v": "Thích chứ. Bạn ăn được cay không?",
+    "k": "좋아. 너 매운 거 먹을 수 있어?",
+    "vn": "Thích chứ. Bạn ăn được cay không?"
+   },
+   {
+    "s": "A",
+    "v": "Món nào cũng được! Mình khỏe lắm.",
+    "k": "다 돼! 나 튼튼해.",
+    "vn": "Món nào cũng được! Mình khỏe lắm."
+   },
+   {
+    "s": "B",
+    "v": "Thật hả? Vậy thử món này đi.",
+    "k": "진짜? 그럼 이거 먹어봐.",
+    "vn": "Thật hả? Vậy thử món này đi."
+   },
+   {
+    "s": "A",
+    "v": "Ủa... cay quá! Mình bỏ cuộc rồi.",
+    "k": "어... 너무 매워! 나 포기했어.",
+    "vn": "Ủa... cay quá! Mình bỏ cuộc rồi."
+   },
+   {
+    "s": "B",
+    "v": "Haha, sao nãy nói món nào cũng được?",
+    "k": "하하, 왜 아까 다 된다고 했어?",
+    "vn": "Haha, sao lúc nãy nói món nào cũng được?"
+   },
+   {
+    "s": "A",
+    "v": "Mình tưởng được thôi. Món này cay quá mức.",
+    "k": "될 줄 알았어. 이거 너무 매워.",
+    "vn": "Mình tưởng được thôi. Món này cay quá mức."
+   },
+   {
+    "s": "B",
+    "v": "Mà đồ Hàn hơi cay á nha.",
+    "k": "한국음식이 좀 많이 맵긴 해",
+    "vn": "Nhưng đồ Hàn hơi cay đấy nhé."
+   }
+  ]
+ },
+ {
+  "id": "l1_fill2_03",
+  "dom": "l1b",
+  "t": "언어 공부 제안",
+  "e": "💬",
+  "sc": "반전: 서로 언어 가르쳐주자고 해서 심쿵",
+  "scf": null,
+  "sp": {
+   "A": "{name}(학습자)",
+   "B": "채팅 상대"
+  },
+  "turns": [
+   {
+    "s": "A",
+    "v": "Mình đang học tiếng Việt. Khó lắm luôn á.",
+    "k": "나 베트남어 배우는 중이야. 많이 어려워.",
+    "vn": "Mình đang học tiếng Việt. Khó lắm ấy."
+   },
+   {
+    "s": "B",
+    "v": "Chắc vậy hả... mà bạn giỏi sẵn rồi.",
+    "k": "그렇겠지...그런데 너 이미 잘해.",
+    "vn": "Chắc thế nhỉ... nhưng mà bạn giỏi sẵn rồi."
+   },
+   {
+    "s": "A",
+    "v": "Cảm ơn nha! Mà mình nói còn dở lắm.",
+    "k": "고마워! 근데 말하는 건 아직 잘 못해.",
+    "vn": "Cảm ơn nhé! Nhưng mình nói vẫn kém lắm."
+   },
+   {
+    "s": "B",
+    "v": "Được chứ. Bạn cũng dạy mình tiếng Anh được không?",
+    "k": "물론이지. 너도 나 영어 가르쳐 줄 수 있어?",
+    "vn": "Được chứ. Bạn cũng dạy mình tiếng Anh được không?"
+   },
+   {
+    "s": "A",
+    "v": "Đương nhiên rồi! Mình dạy bạn được mà.",
+    "k": "당연하지! 내가 가르쳐 줄 수 있어.",
+    "vn": "Tất nhiên rồi! Mình dạy bạn được mà."
+   },
+   {
+    "s": "B",
+    "v": "Vậy thì tốt. Mình bắt đầu ngay hôm nay đi.",
+    "k": "그럼 좋아. 오늘 바로 시작하자.",
+    "vn": "Vậy thì tốt. Mình bắt đầu ngay hôm nay đi."
+   },
+   {
+    "s": "A",
+    "v": "Được. Mình thích ý này.",
+    "k": "좋아. 나 이 아이디어 맘에 들어.",
+    "vn": "Được. Mình thích ý này."
+   },
+   {
+    "s": "B",
+    "v": "Ngon lành luôn. Tụi mình nói chuyện nhiều nha.",
+    "k": "너무 잘됐다. 서로 많이 대화하자",
+    "vn": "Tuyệt vời luôn. Hai đứa nói chuyện nhiều nhé."
+   }
+  ]
+ },
+ {
+  "id": "l1_fill2_04",
+  "dom": "l1b",
+  "t": "꽃 사진 올리기",
+  "e": "💬",
+  "sc": "반전: 꽃 사진 보냈더니 상대가 감동해서 바로 답장",
+  "scf": null,
+  "sp": {
+   "A": "{name}(학습자)",
+   "B": "채팅 상대"
+  },
+  "turns": [
+   {
+    "s": "A",
+    "v": "Hôm nay mình chụp được hoa đẹp. Xem không?",
+    "k": "오늘 예쁜 꽃 찍었어. 볼래?",
+    "vn": "Hôm nay mình chụp được hoa đẹp. Xem không?"
+   },
+   {
+    "s": "B",
+    "v": "Ờ, đẹp thật! Bạn chụp ở đâu vậy?",
+    "k": "응, 진짜 예뻐! 어디서 찍었어?",
+    "vn": "Ờ, đẹp thật! Bạn chụp ở đâu thế?"
+   },
+   {
+    "s": "A",
+    "v": "Gần nhà thôi. Bạn thích hoa không?",
+    "k": "집 근처야. 꽃 좋아해?",
+    "vn": "Gần nhà thôi. Bạn thích hoa không?"
+   },
+   {
+    "s": "B",
+    "v": "Thích lắm. Hoa này màu gì vậy?",
+    "k": "정말 좋아. 이 꽃 무슨 색이야?",
+    "vn": "Thích lắm. Hoa này màu gì thế?"
+   },
+   {
+    "s": "A",
+    "v": "Màu hồng. Mình quay lại xem thêm không?",
+    "k": "분홍색이야. 다시 돌아가서 더 볼까?",
+    "vn": "Màu hồng. Mình quay lại xem thêm không?"
+   },
+   {
+    "s": "B",
+    "v": "Ừ! Bạn gửi thêm đi.",
+    "k": "응! 더 보내줘.",
+    "vn": "Ừ! Bạn gửi thêm đi."
+   },
+   {
+    "s": "A",
+    "v": "Được. Hoa nào cũng đẹp hết.",
+    "k": "좋아. 다 예뻐.",
+    "vn": "Được. Hoa nào cũng đẹp hết."
+   },
+   {
+    "s": "B",
+    "v": "Cảm ơn bạn. Hình đẹp quá, mình thích ngay.",
+    "k": "고마워. 사진 너무 예뻐, 바로 맘에 들었어.",
+    "vn": "Cảm ơn bạn. Hình đẹp quá, mình thích ngay."
+   }
+  ]
+ },
+ {
+  "id": "l1_fill2_05",
+  "dom": "l1b",
+  "t": "도전 이야기",
+  "e": "💬",
+  "sc": "반전: 작은 도전을 하자고 했다가 둘 다 포기해서 웃김",
+  "scf": null,
+  "sp": {
+   "A": "{name}(학습자)",
+   "B": "채팅 상대"
+  },
+  "turns": [
+   {
+    "s": "A",
+    "v": "Bạn có mục tiêu hay đang thử thách gì hông?",
+    "k": "너 목표나 도전하고 있는 거 있어?",
+    "vn": "Bạn có mục tiêu hay đang thử thách gì không?"
+   },
+   {
+    "s": "B",
+    "v": "Có một cái nhỏ thôi. Bạn muốn thử không?",
+    "k": "작은 거 하나 있어. 해볼래?",
+    "vn": "Có một cái nhỏ thôi. Bạn muốn thử không?"
+   },
+   {
+    "s": "A",
+    "v": "Được. Là gì vậy?",
+    "k": "좋아. 뭐야?",
+    "vn": "Được. Là gì vậy?"
+   },
+   {
+    "s": "B",
+    "v": "Đưa bạn một câu tiếng Việt khó, đọc lớn lên nha. Làm được hông?",
+    "k": "어려운 베트남어 문장 하나 줄테니까 소리내서 읽어봐. 할 수 있어?",
+    "vn": "Cho bạn một câu tiếng Việt khó, đọc to lên nhé. Làm được không?"
+   },
+   {
+    "s": "A",
+    "v": "Mình thử... nhưng mà khó quá.",
+    "k": "해볼게... 그런데 너무 어려워.",
+    "vn": "Mình thử... nhưng mà khó quá."
+   },
+   {
+    "s": "B",
+    "v": "Haha, mình cũng bỏ rồi. Không làm được.",
+    "k": "하하, 나도 포기했어. 못 하겠어.",
+    "vn": "Haha, mình cũng bỏ rồi. Không làm được."
+   },
+   {
+    "s": "A",
+    "v": "Ủa gì vậy, tự bạn làm cũng hông được mà sao kêu mình làm?",
+    "k": "뭐야, 자기도 못하면서 왜 해보라는 거야",
+    "vn": "Ủa sao thế, chính bạn cũng không làm được mà bảo mình làm?"
+   },
+   {
+    "s": "B",
+    "v": "Đồng ý. Bạn vui tính quá.",
+    "k": "동의해. 너 너무 재미있어.",
+    "vn": "Đồng ý. Bạn vui tính quá."
+   }
+  ]
+ },
+ {
+  "id": "l1_fill2_06",
+  "dom": "l1b",
+  "t": "발음 연습하다 심쿵",
+  "e": "💬",
+  "sc": "반전: 베트남 친구가 학습자 목소리에 살짝 반함",
+  "scf": null,
+  "sp": {
+   "A": "{name}(학습자)",
+   "B": "채팅 상대"
+  },
+  "turns": [
+   {
+    "s": "A",
+    "v": "Hôm nay học từ nào vậy?",
+    "k": "오늘 어떤 단어 배워?",
+    "vn": "Hôm nay học từ nào thế?"
+   },
+   {
+    "s": "B",
+    "v": "Cố nói \"đủ rồi\" đi nha!",
+    "k": "\"됐어\"라고 말해 봐!",
+    "vn": "Cố nói \"đủ rồi\" đi nhé!"
+   },
+   {
+    "s": "A",
+    "v": "Đủ rồi... hơi sai hông?",
+    "k": "됐어... 좀 틀렸나?",
+    "vn": "Đủ rồi... hơi sai nhỉ?"
+   },
+   {
+    "s": "B",
+    "v": "Không, tuyệt lắm đó!",
+    "k": "아니, 완전 잘했어!",
+    "vn": "Không, tuyệt lắm đấy!"
+   },
+   {
+    "s": "A",
+    "v": "Thiệt hông? Anh cố lắm.",
+    "k": "진짜? 나 엄청 노력했어.",
+    "vn": "Thật không? Anh cố lắm."
+   },
+   {
+    "s": "B",
+    "v": "Giọng anh hay ghê, nghe muốn nói chuyện tiếp.",
+    "k": "오빠 목소리 너무 좋아, 계속 얘기하고 싶어.",
+    "vn": "Giọng anh hay thế, nghe muốn nói chuyện tiếp."
+   },
+   {
+    "s": "A",
+    "v": "Ủa... anh cũng vậy đó.",
+    "k": "어... 나도 그래.",
+    "vn": "Ủa... anh cũng thế đấy."
+   },
+   {
+    "s": "B",
+    "v": "Vậy mai học thêm từ mới nha!",
+    "k": "그럼 내일 새 단어 더 배우자!",
+    "vn": "Vậy mai học thêm từ mới nhé!"
+   }
+  ]
+ },
+ {
+  "id": "l1_fill2_07",
+  "dom": "l1b",
+  "t": "주말 약속 잡다 반전",
+  "e": "💬",
+  "sc": "반전: 만나기로 한 곳이 경찰서 근처라 깜짝",
+  "scf": null,
+  "sp": {
+   "A": "{name}(학습자)",
+   "B": "채팅 상대"
+  },
+  "turns": [
+   {
+    "s": "A",
+    "v": "Cuối tuần gặp nhau không?",
+    "k": "주말에 만날까?",
+    "vn": "Cuối tuần gặp nhau không?"
+   },
+   {
+    "s": "B",
+    "v": "Được, chọn chỗ nào bớt đông nhé.",
+    "k": "좋아, 덜 붐비는 곳으로 골라 봐.",
+    "vn": "Được, chọn chỗ nào bớt đông nhé."
+   },
+   {
+    "s": "A",
+    "v": "Công viên dưới đó được hông?",
+    "k": "아래 공원 괜찮아?",
+    "vn": "Công viên dưới đó được nhỉ?"
+   },
+   {
+    "s": "B",
+    "v": "Được, nhưng gần đồn cảnh sát lắm.",
+    "k": "괜찮아, 근데 경찰서 바로 옆이야.",
+    "vn": "Được, nhưng gần đồn cảnh sát lắm."
+   },
+   {
+    "s": "A",
+    "v": "Ủa thiệt hả? Gần đồn cảnh sát thì có gì đâu mà sợ?",
+    "k": "어 진짜? 경찰서 옆인데 뭐가 문제야?",
+    "vn": "Ủa thật á? Ngay cạnh đồn cảnh sát thì có vấn đề gì đâu?"
+   },
+   {
+    "s": "B",
+    "v": "Em sợ cảnh sát á.",
+    "k": "난 경찰이 무서워.",
+    "vn": "Em sợ cảnh sát đấy."
+   },
+   {
+    "s": "A",
+    "v": "Hả? Kỳ vậy, sao em lại sợ cảnh sát?",
+    "k": "응? 이상한데 왜 경찰이 무서워?",
+    "vn": "Hả? Lạ thế, sao em lại sợ cảnh sát?"
+   },
+   {
+    "s": "B",
+    "v": "Thôi đổi chỗ khác đi. Hehehe.",
+    "k": "그냥 다른 곳으로 바꾸자. 헤헤헤",
+    "vn": "Thôi đổi chỗ khác đi. Hehehe."
+   }
+  ]
+ },
+ {
+  "id": "l1_fill2_08",
+  "dom": "l1b",
+  "t": "반려동물 얘기하다 웃음",
+  "e": "💬",
+  "sc": "반전: 베트남 친구 집에 토끼가 있고 매일 눕는다",
+  "scf": null,
+  "sp": {
+   "A": "{name}(학습자)",
+   "B": "채팅 상대"
+  },
+  "turns": [
+   {
+    "s": "A",
+    "v": "Nhà anh có nuôi con gì hông?",
+    "k": "집에 뭐 키워?",
+    "vn": "Nhà anh có nuôi con gì không?"
+   },
+   {
+    "s": "B",
+    "v": "Có thỏ, ngày nào cũng nằm đó.",
+    "k": "토끼 있어, 매일 거기 누워 있어.",
+    "vn": "Có thỏ, ngày nào cũng nằm đấy."
+   },
+   {
+    "s": "A",
+    "v": "Kiểu gì vậy? Nổi tiếng hông?",
+    "k": "어떤 타입이야? 유명해?",
+    "vn": "Kiểu gì thế? Nổi tiếng không?"
+   },
+   {
+    "s": "B",
+    "v": "Thỏ lười, nằm dưới ghế suốt.",
+    "k": "게으른 토끼야, 의자 밑에 계속 누워.",
+    "vn": "Thỏ lười, nằm dưới ghế suốt."
+   },
+   {
+    "s": "A",
+    "v": "Ghê vậy! Anh muốn xem.",
+    "k": "대박! 나도 보고 싶어.",
+    "vn": "Ghê thế! Anh muốn xem."
+   },
+   {
+    "s": "B",
+    "v": "Mai gửi hình nha, nó tự nhiên lắm.",
+    "k": "내일 사진 보낼게, 완전 자연스러워.",
+    "vn": "Mai gửi hình nhé, nó tự nhiên lắm."
+   },
+   {
+    "s": "A",
+    "v": "Được, anh thích thỏ lười. Giống anh ghê.",
+    "k": "좋아, 나 게으른 토끼 좋아해. 나랑 비슷해.",
+    "vn": "Được, anh thích thỏ lười. Giống anh phết."
+   },
+   {
+    "s": "B",
+    "v": "Ở nhà em cũng ngày nào cũng nằm hoài. Chắc em cũng là thỏ lười quá!",
+    "k": "나도 집에서 맨날 누워있어. 나도 게으른 토끼인가봐!",
+    "vn": "Ở nhà em cũng ngày nào cũng nằm suốt. Chắc em cũng là thỏ lười mất thôi!"
+   }
+  ]
+ },
+ {
+  "id": "l1_fill2_09",
+  "dom": "l1b",
+  "t": "프로필 사진 색깔",
+  "e": "💬",
+  "sc": "반전: 노란 색이 예쁜 줄 알았는데 가족 사진이었다",
+  "scf": null,
+  "sp": {
+   "A": "{name}(학습자)",
+   "B": "채팅 상대"
+  },
+  "turns": [
+   {
+    "s": "A",
+    "v": "Ảnh này màu vàng đẹp quá nha!",
+    "k": "이 사진 노란색 진짜 예쁘다!",
+    "vn": "Ảnh này màu vàng đẹp quá nhé!"
+   },
+   {
+    "s": "B",
+    "v": "Cảm ơn anh, anh tưởng gì vậy?",
+    "k": "고마워, 뭐라고 생각했어?",
+    "vn": "Cảm ơn anh, anh tưởng gì thế?"
+   },
+   {
+    "s": "A",
+    "v": "Hông biết nữa. Đồng nghiệp hả?",
+    "k": "모르겠어. 직장동료들이야?",
+    "vn": "Chịu luôn. Đồng nghiệp à?"
+   },
+   {
+    "s": "B",
+    "v": "Hông phải, đó là ảnh gia đình nè.",
+    "k": "아니야, 가족 사진이야.",
+    "vn": "Không phải, đó là ảnh gia đình đấy."
+   },
+   {
+    "s": "A",
+    "v": "Gia đình đẹp vậy luôn hả?",
+    "k": "가족이 이렇게 예뻐?",
+    "vn": "Gia đình đẹp thế luôn à?"
+   },
+   {
+    "s": "B",
+    "v": "Ừ, tụi mình chụp lần đầu tiên đó.",
+    "k": "응, 우리가 처음 찍은 거야.",
+    "vn": "Ừ, chúng mình chụp lần đầu tiên đấy."
+   },
+   {
+    "s": "A",
+    "v": "Phía sau nhiều màu vàng, anh thích ghê.",
+    "k": "배경에 노란색이 많아서 좋아.",
+    "vn": "Phía sau nhiều màu vàng, anh thích lắm."
+   },
+   {
+    "s": "B",
+    "v": "Hì, anh khen hay thiệt á.",
+    "k": "히, 칭찬 잘한다.",
+    "vn": "Hì, anh khen hay thật đấy."
+   }
+  ]
+ },
+ {
+  "id": "l1_fill2_10",
+  "dom": "l1b",
+  "t": "춤 영상 댓글",
+  "e": "💬",
+  "sc": "반전: 같이 춤 추자고 했는데 사실 첫 춤이었다",
+  "scf": null,
+  "sp": {
+   "A": "{name}(학습자)",
+   "B": "채팅 상대"
+  },
+  "turns": [
+   {
+    "s": "A",
+    "v": "Anh thấy em nhảy hay quá!",
+    "k": "춤 정말 잘 춘다!",
+    "vn": "Anh thấy em nhảy hay quá!"
+   },
+   {
+    "s": "B",
+    "v": "Dám nhảy với anh hông?",
+    "k": "나랑 같이 춤출 용기 있어?",
+    "vn": "Dám nhảy với anh không?"
+   },
+   {
+    "s": "A",
+    "v": "Dám chứ, cho nên anh nhắn đó.",
+    "k": "물론이지, 그래서 연락한 거야.",
+    "vn": "Dám chứ, cho nên anh nhắn đấy."
+   },
+   {
+    "s": "B",
+    "v": "Ổn hông? Anh mới nhảy lần đầu.",
+    "k": "괜찮아? 나 처음 추는 거야.",
+    "vn": "Ổn không? Anh mới nhảy lần đầu."
+   },
+   {
+    "s": "A",
+    "v": "Lần đầu mà hay vậy luôn?",
+    "k": "처음인데 이렇게 잘해?",
+    "vn": "Lần đầu mà hay thế luôn?"
+   },
+   {
+    "s": "B",
+    "v": "Hì, chỉ vài phút thôi nè.",
+    "k": "히, 몇 분밖에 안 됐어.",
+    "vn": "Hì, chỉ vài phút thôi nhé."
+   },
+   {
+    "s": "A",
+    "v": "Vậy hả, mà em nhảy dễ thương ghê luôn á.",
+    "k": "그렇구나, 근데 니가 춤추는게 너무 귀여워",
+    "vn": "Vậy à, nhưng mà em nhảy đáng yêu quá trời."
+   },
+   {
+    "s": "B",
+    "v": "Thiệt hả? Vậy lần sau nhảy chung nha.",
+    "k": "진짜야? 그럼 다음에 같이 춰.",
+    "vn": "Thật à? Thế lần sau nhảy chung nhé."
+   }
+  ]
+ },
+ {
+  "id": "l1_fill2_11",
+  "dom": "l1b",
+  "t": "프로그램 저장",
+  "e": "💬",
+  "sc": "반전: 저장하라고 했는데 마지막 편은 별로였다",
+  "scf": null,
+  "sp": {
+   "A": "{name}(학습자)",
+   "B": "채팅 상대"
+  },
+  "turns": [
+   {
+    "s": "A",
+    "v": "Chương trình này hay thiệt hông?",
+    "k": "이 프로그램 진짜 재밌어요?",
+    "vn": "Chương trình này hay thật không?"
+   },
+   {
+    "s": "B",
+    "v": "Hay đó, bữa sau anh coi nha.",
+    "k": "재밌어요, 다음에 보세요.",
+    "vn": "Hay đấy, hôm sau anh xem nhé."
+   },
+   {
+    "s": "A",
+    "v": "Biết rồi, anh lưu vô mục muốn xem rồi nè.",
+    "k": "알았어요, 보고 싶은 프로그램으로 저장했어요.",
+    "vn": "Biết rồi, anh lưu vào mục muốn xem rồi nhé."
+   },
+   {
+    "s": "B",
+    "v": "Ở giữa hơi chán một chút.",
+    "k": "중간은 좀 지루해요.",
+    "vn": "Ở giữa hơi chán một tẹo."
+   },
+   {
+    "s": "A",
+    "v": "Vậy đều hay hông?",
+    "k": "그럼 전부 재밌는 건 아니네요?",
+    "vn": "Thế đều hay không?"
+   },
+   {
+    "s": "B",
+    "v": "Hông đều, nhưng vẫn xem được.",
+    "k": "전부는 아니지만 볼 만해요.",
+    "vn": "Không đều, nhưng vẫn xem được."
+   },
+   {
+    "s": "A",
+    "v": "Biết rồi, để anh coi thử nha.",
+    "k": "알았어요, 한번 봐 볼게요.",
+    "vn": "Biết rồi, để anh xem thử nhé."
+   },
+   {
+    "s": "B",
+    "v": "Ừ, mà khúc cuối cũng khá ổn đó.",
+    "k": "응, 그래도 결말은 꽤 괜찮았어요.",
+    "vn": "Ừ, nhưng mà đoạn kết cũng khá ổn đấy."
+   }
+  ]
+ },
+ {
+  "id": "l1_fill2_12",
+  "dom": "l1b",
+  "t": "늦은 밤 혼자 있는 기분",
+  "e": "💬",
+  "sc": "반전: 둘 다 잠 못 들어서 채팅 중인 걸 알게 됨",
+  "scf": null,
+  "sp": {
+   "A": "{name}(학습자)",
+   "B": "채팅 상대"
+  },
+  "turns": [
+   {
+    "s": "A",
+    "v": "Anh thấy một mình suốt đêm nha.",
+    "k": "나 밤새 혼자인 기분이야.",
+    "vn": "Anh thấy một mình suốt đêm nhỉ."
+   },
+   {
+    "s": "B",
+    "v": "Ồ, em cũng vậy đó.",
+    "k": "어, 나도 그래.",
+    "vn": "Ồ, em cũng thế đấy."
+   },
+   {
+    "s": "A",
+    "v": "Rõ là không ngủ được luôn.",
+    "k": "정말 잠이 안 와.",
+    "vn": "Rõ là không ngủ được luôn."
+   },
+   {
+    "s": "B",
+    "v": "Em cũng trốn ngủ riêng nè.",
+    "k": "나도 혼자 잠 피하고 있어.",
+    "vn": "Em cũng trốn ngủ riêng đấy."
+   },
+   {
+    "s": "A",
+    "v": "Thấy cảm giác này lạ ghê.",
+    "k": "이 느낌이 좀 이상해.",
+    "vn": "Thấy cảm giác này lạ thế."
+   },
+   {
+    "s": "B",
+    "v": "Ừ, càng nói càng tỉnh hơn.",
+    "k": "응, 말할수록 더 깨어나.",
+    "vn": "Ừ, càng nói càng tỉnh hơn."
+   },
+   {
+    "s": "A",
+    "v": "Anh không biết tiếp theo sao.",
+    "k": "다음에 어떻게 할지 모르겠어.",
+    "vn": "Anh không biết tiếp theo sao."
+   },
+   {
+    "s": "B",
+    "v": "Thì cứ nói chuyện với em vậy.",
+    "k": "그럼 그냥 나랑 얘기하면 되지.",
+    "vn": "Thì cứ nói chuyện với em thế."
+   }
+  ]
+ },
+ {
+  "id": "l1_fill2_13",
+  "dom": "l1b",
+  "t": "바다 가고 싶은 마음",
+  "e": "💬",
+  "sc": "반전: 혼자 가려다 같이 가자는 말이 나옴",
+  "scf": null,
+  "sp": {
+   "A": "{name}(학습자)",
+   "B": "채팅 상대"
+  },
+  "turns": [
+   {
+    "s": "A",
+    "v": "Anh muốn đem đồ ra biển quá.",
+    "k": "나 짐 챙겨서 바다 가고 싶어.",
+    "vn": "Anh muốn đem đồ ra biển quá."
+   },
+   {
+    "s": "B",
+    "v": "Ồ, em cũng hướng về phía biển luôn.",
+    "k": "어, 나도 바다 쪽으로 마음이 가.",
+    "vn": "Ồ, em cũng hướng về phía biển luôn."
+   },
+   {
+    "s": "A",
+    "v": "Anh định đi một mình thôi.",
+    "k": "나 혼자 가려고 했어.",
+    "vn": "Anh định đi một mình thôi."
+   },
+   {
+    "s": "B",
+    "v": "Em cũng định đi riêng nè.",
+    "k": "나도 혼자 따로 가려고 했어.",
+    "vn": "Em cũng định đi riêng đấy."
+   },
+   {
+    "s": "A",
+    "v": "Phần anh thì thích sóng to.",
+    "k": "나는 파도가 큰 게 좋아.",
+    "vn": "Phần anh thì thích sóng to."
+   },
+   {
+    "s": "B",
+    "v": "Em cũng vậy, càng to càng thích.",
+    "k": "나도 그래, 클수록 좋아.",
+    "vn": "Em cũng thế, càng to càng thích."
+   },
+   {
+    "s": "A",
+    "v": "Vậy mình chia nhau chỗ ngồi không?",
+    "k": "그럼 우리 자리 나눠 앉을까?",
+    "vn": "Vậy mình chia nhau chỗ ngồi không?"
+   },
+   {
+    "s": "B",
+    "v": "Được luôn, anh chạy sang đây đi.",
+    "k": "좋아, 너 이쪽으로 달려와.",
+    "vn": "Được luôn, anh chạy sang đây đi."
+   }
+  ]
+ },
+ {
+  "id": "l1_fill2_14",
+  "dom": "l1b",
+  "t": "치킨 이야기하다 웃음",
+  "e": "💬",
+  "sc": "반전: 둘 다 야식으로 치킨 먹고 있던 중",
+  "scf": null,
+  "sp": {
+   "A": "{name}(학습자)",
+   "B": "채팅 상대"
+  },
+  "turns": [
+   {
+    "s": "A",
+    "v": "Anh đang ăn gà một mình nè.",
+    "k": "나 지금 혼자 치킨 먹고 있어.",
+    "vn": "Anh đang ăn gà một mình đấy."
+   },
+   {
+    "s": "B",
+    "v": "Ồ thiệt hả, em cũng vậy.",
+    "k": "어 진짜? 나도 그래.",
+    "vn": "Ồ thật hả, em cũng thế."
+   },
+   {
+    "s": "A",
+    "v": "Anh thấy ức gà ngon ghê luôn.",
+    "k": "난 가슴살이 너무 맛있어.",
+    "vn": "Anh thấy ức gà ngon lắm luôn."
+   },
+   {
+    "s": "B",
+    "v": "Em thấy đùi gà ngon ghê luôn.",
+    "k": "난 허벅지살이 너무 맛있어.",
+    "vn": "Em thấy đùi gà ngon lắm luôn."
+   },
+   {
+    "s": "A",
+    "v": "Khác gu mà vui ghê luôn á.",
+    "k": "취향이 달라서 너무 좋아.",
+    "vn": "Khác gu mà hay thế cơ chứ."
+   },
+   {
+    "s": "B",
+    "v": "Ừ, rõ là không sai.",
+    "k": "응, 확실히 맞아.",
+    "vn": "Ừ, rõ là không sai."
+   },
+   {
+    "s": "A",
+    "v": "Sáu miếng là đủ hả?",
+    "k": "여섯 조각이면 충분해?",
+    "vn": "Sáu miếng là đủ à?"
+   },
+   {
+    "s": "B",
+    "v": "Em còn ăn tiếp theo nữa.",
+    "k": "나 더 먹을 거야.",
+    "vn": "Em còn ăn tiếp theo nữa."
+   }
+  ]
+ },
+ {
+  "id": "l1_fill2_15",
+  "dom": "l1b",
+  "t": "다음 주 약속 같은 말",
+  "e": "💬",
+  "sc": "반전: 처음 만난 사이인데 자연스럽게 다음을 기대함",
+  "scf": null,
+  "sp": {
+   "A": "{name}(학습자)",
+   "B": "채팅 상대"
+  },
+  "turns": [
+   {
+    "s": "A",
+    "v": "Anh không biết tiếp theo sao.",
+    "k": "다음에 어떻게 될지 모르겠어.",
+    "vn": "Anh không biết tiếp theo sao."
+   },
+   {
+    "s": "B",
+    "v": "Ồ, em cảm thấy sẽ gặp lại.",
+    "k": "어, 나 또 만날 것 같은 느낌이야.",
+    "vn": "Ồ, em cảm thấy sẽ gặp lại."
+   },
+   {
+    "s": "A",
+    "v": "Anh đi một mình thì chán.",
+    "k": "나 혼자 다니면 심심해.",
+    "vn": "Anh đi một mình thì chán."
+   },
+   {
+    "s": "B",
+    "v": "Vậy mình chia sẻ lịch không nè.",
+    "k": "그럼 일정 공유해볼까?",
+    "vn": "Vậy mình chia sẻ lịch nhé."
+   },
+   {
+    "s": "A",
+    "v": "Rõ là em nói thiệt.",
+    "k": "너 진짜로 말하는 거지.",
+    "vn": "Rõ là em nói thật."
+   },
+   {
+    "s": "B",
+    "v": "Ừ, bọn mình hẹn sáu giờ.",
+    "k": "응, 우리 여섯 시에 약속하자.",
+    "vn": "Ừ, bọn mình hẹn sáu giờ."
+   },
+   {
+    "s": "A",
+    "v": "Anh chạy đến đúng giờ.",
+    "k": "나 시간에 맞춰 달려갈게.",
+    "vn": "Anh chạy đến đúng giờ."
+   },
+   {
+    "s": "B",
+    "v": "Được, đừng tự nhiên biến mất nha.",
+    "k": "좋아, 갑자기 잠수 타지마.",
+    "vn": "Được, đừng tự dưng bặt tăm nhé."
+   }
+  ]
+ }
+]

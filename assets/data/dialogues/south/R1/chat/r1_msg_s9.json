@@ -1,0 +1,283 @@
+{
+ "id": "r1_msg_s9",
+ "region": "R1",
+ "variant": "south",
+ "place": "chat",
+ "purpose": [
+  "chat"
+ ],
+ "domain": [
+  "chat"
+ ],
+ "title": "언어교류앱에서 오늘 뭐 해?",
+ "emoji": "💬",
+ "scene": "채팅. 서로 시간 많다고 해서 같이 베트남어 연습하자고 함",
+ "speakers": {
+  "A": "{name}",
+  "B": "채팅 상대"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [
+  "chat"
+ ],
+ "expressions": [],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Chào! Hôm nay bạn làm gì vậy?",
+   "rd": "짜오! 홈 나이 반 람 이 버이?",
+   "ko": "안녕! 오늘 뭐 해?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chào",
+     "chào",
+     "짜오"
+    ],
+    [
+     "Hôm nay",
+     "hôm nay",
+     "홈 나이"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Ờ, không có việc gì hết. Còn bạn?",
+   "rd": "어, 콩 꼬 비엑 이 헷. 꼰 반?",
+   "ko": "응, 할 일 없어. 너는?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "việc",
+     "việc",
+     "비엑"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ],
+    [
+     "Còn",
+     "còn",
+     "꼰"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Mình cũng vậy. Có thể cùng nói chuyện không?",
+   "rd": "민 꿍 버이. 꼬 테 꿍 노이 쭈옌 콩?",
+   "ko": "나도 그래. 같이 얘기할 수 있어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Có thể",
+     "có thể",
+     "꼬 테"
+    ],
+    [
+     "cùng",
+     "cùng",
+     "꿍"
+    ],
+    [
+     "nói chuyện",
+     "nói chuyện",
+     "노이 쭈옌"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Được chứ! Bạn học tiếng Việt bao lâu rồi?",
+   "rd": "득 쯔! 반 혹 띠엥 비엣 바오 러우 로이?",
+   "ko": "물론이지! 너 베트남어 공부한 지 얼마나 됐어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "học",
+     "học",
+     "혹"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "Việt",
+     "việt",
+     "비엣"
+    ],
+    [
+     "bao lâu",
+     "bao lâu",
+     "바오 러우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Khoảng một tháng thôi. Nhưng mà vui lắm!",
+   "rd": "콰앙 못 탕 토이. 니응 마 부이 람!",
+   "ko": "한 달쯤이야. 그런데 정말 재밌어!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Khoảng",
+     "khoảng",
+     "콰앙"
+    ],
+    [
+     "tháng",
+     "tháng",
+     "탕"
+    ],
+    [
+     "Nhưng",
+     "nhưng",
+     "니응"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Vậy thì tốt. Thời gian này bạn rảnh hông?",
+   "rd": "버이 티 똣. 터이 얀 나이 반 란 홍?",
+   "ko": "그럼 좋아. 요즘 너 시간 있어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tốt",
+     "tốt",
+     "똣"
+    ],
+    [
+     "Thời gian",
+     "thời gian",
+     "터이 얀"
+    ],
+    [
+     "rảnh",
+     "rảnh",
+     "란"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Rảnh luôn. Mình muốn thử nói thêm không?",
+   "rd": "란 루온. 민 무온 트 노이 템 콩?",
+   "ko": "완전 있어. 더 말해볼래?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Rảnh",
+     "rảnh",
+     "란"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "thử",
+     "thử",
+     "트"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "thêm",
+     "thêm",
+     "템"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ừ! Mình nói chuyện cùng nhau mỗi ngày nha.",
+   "rd": "으! 민 노이 쭈옌 꿍 냐우 모이 응아이 냐.",
+   "ko": "응! 매일 같이 얘기하자.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói chuyện",
+     "nói chuyện",
+     "노이 쭈옌"
+    ],
+    [
+     "cùng",
+     "cùng",
+     "꿍"
+    ],
+    [
+     "mỗi",
+     "mỗi",
+     "모이"
+    ],
+    [
+     "ngày",
+     "ngày",
+     "응아이"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L1"
+}

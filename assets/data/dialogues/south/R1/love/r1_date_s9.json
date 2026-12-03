@@ -1,0 +1,401 @@
+{
+ "id": "r1_date_s9",
+ "region": "R1",
+ "variant": "south",
+ "place": "chat",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "장거리 영상 통화",
+ "emoji": "💗",
+ "scene": "영상 지연 때문에 웃기다가 “보고 싶다”며 심쿵",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(베트남 여자)"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "expressions": [],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Alo em, nghe rõ hông? Mạng chậm quá.",
+   "rd": "알로 엠, 응에 로 홍? 망 쩜 꽈.",
+   "ko": "여보세요, 잘 들려? 인터넷이 너무 느려.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "rõ",
+     "rõ",
+     "로"
+    ],
+    [
+     "Mạng",
+     "mạng",
+     "망"
+    ],
+    [
+     "chậm",
+     "chậm",
+     "쩜"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Alo anh, nghe rõ hông? Mạng chậm quá.",
+   "rd_f": "알로 안, 응에 로 홍? 망 쩜 꽈."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Nghe rõ nha. Anh thấy em hông?",
+   "rd": "응에 로 냐. 안 터이 엠 홍?",
+   "ko": "잘 들려요. 오빠 저 보여요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "rõ",
+     "rõ",
+     "로"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Nghe rõ nha. Em thấy anh hông?",
+   "rd_f": "응에 로 냐. 엠 터이 안 홍?",
+   "ko_f": "잘 들려요. 너 저 보여요?",
+   "emoji": "😌"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Thấy nè, nhưng chậm chút. Em cười đẹp ghê.",
+   "rd": "터이 네, 니응 쩜 쭛. 엠 끄어이 뎁 게.",
+   "ko": "보여, 근데 좀 늦네. 너 웃음이 정말 예쁘다.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "nhưng",
+     "nhưng",
+     "니응"
+    ],
+    [
+     "chậm",
+     "chậm",
+     "쩜"
+    ],
+    [
+     "chút",
+     "chút",
+     "쭛"
+    ],
+    [
+     "cười",
+     "cười",
+     "끄어이"
+    ],
+    [
+     "đẹp",
+     "đẹp",
+     "뎁"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Thấy nè, nhưng chậm chút. Anh cười đẹp ghê.",
+   "rd_f": "터이 네, 니응 쩜 쭛. 안 끄어이 뎁 게.",
+   "ko_f": "보여, 근데 좀 늦네. 오빠 웃음이 정말 예쁘다.",
+   "emoji": "😊"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Ủa, anh thấy em cười rồi hả? Ngại quá.",
+   "rd": "우어, 안 터이 엠 끄어이 로이 하? 응아이 꽈.",
+   "ko": "어, 오빠 제가 웃는 거 봤어요? 너무 부끄러워요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "cười",
+     "cười",
+     "끄어이"
+    ],
+    [
+     "Ngại",
+     "ngại",
+     "응아이"
+    ]
+   ],
+   "emotion": "surprised",
+   "tl_f": "Ủa, em thấy anh cười rồi hả? Ngại quá.",
+   "rd_f": "우어, 엠 터이 안 끄어이 로이 하? 응아이 꽈.",
+   "ko_f": "어, 너 제가 웃는 거 봤어요? 너무 부끄러워요."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Thấy rõ nè. Anh nhớ em nhiều lắm.",
+   "rd": "터이 로 네. 안 녀 엠 니에우 람.",
+   "ko": "확실히 보여. 나 너 많이 보고 싶어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "rõ",
+     "rõ",
+     "로"
+    ],
+    [
+     "nhớ",
+     "nhớ",
+     "녀"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Thấy rõ nè. Em nhớ anh nhiều lắm.",
+   "rd_f": "터이 로 네. 엠 녀 안 니에우 람.",
+   "ko_f": "확실히 보여. 나 오빠 많이 보고 싶어."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Em cũng nhớ anh ghê. Khi nào anh về vậy?",
+   "rd": "엠 꿍 녀 안 게. 키 나오 안 베 버이?",
+   "ko": "저도 오빠 많이 보고 싶어요. 언제 돌아와요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nhớ",
+     "nhớ",
+     "녀"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Anh cũng nhớ em ghê. Khi nào em về vậy?",
+   "rd_f": "안 꿍 녀 엠 게. 키 나오 엠 베 버이?",
+   "ko_f": "저도 너 많이 보고 싶어요. 언제 돌아와요?",
+   "emoji": "😌"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Tuần sau nha. Em chờ anh hông?",
+   "rd": "뚜언 싸우 냐. 엠 쩌 안 홍?",
+   "ko": "다음 주야. 나 기다려 줄래?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tuần",
+     "tuần",
+     "뚜언"
+    ],
+    [
+     "chờ",
+     "chờ",
+     "쩌"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Tuần sau nha. Anh chờ em hông?",
+   "rd_f": "뚜언 싸우 냐. 안 쩌 엠 홍?",
+   "emoji": "😌"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Chờ chứ. Anh về là em đón ngay.",
+   "rd": "쩌 쯔. 안 베 라 엠 돈 응아이.",
+   "ko": "기다려요. 오빠 오면 바로 마중 갈게요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chờ",
+     "chờ",
+     "쩌"
+    ],
+    [
+     "đón",
+     "đón",
+     "돈"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Chờ chứ. Em về là anh đón ngay.",
+   "rd_f": "쩌 쯔. 엠 베 라 안 돈 응아이.",
+   "ko_f": "기다려요. 너 오면 바로 마중 갈게요."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Nghe vậy vui quá. Em nói yêu anh đi.",
+   "rd": "응에 버이 부이 꽈. 엠 노이 이에우 안 디.",
+   "ko": "그렇게 말하니 너무 기쁘네. 사랑한다고 말해 줘.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "yêu",
+     "yêu",
+     "이에우"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Nghe vậy vui quá. Anh nói yêu em đi.",
+   "rd_f": "응에 버이 부이 꽈. 안 노이 이에우 엠 디."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Yêu anh nha. Anh cũng nói đi.",
+   "rd": "이에우 안 냐. 안 꿍 노이 디.",
+   "ko": "사랑해요. 오빠도 말해 봐요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Yêu",
+     "yêu",
+     "이에우"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Yêu em nha. Em cũng nói đi.",
+   "rd_f": "이에우 엠 냐. 엠 꿍 노이 디."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Yêu em nhiều lắm. Nhớ em ghê.",
+   "rd": "이에우 엠 니에우 람. 녀 엠 게.",
+   "ko": "많이 사랑해. 너무 보고 싶어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Yêu",
+     "yêu",
+     "이에우"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ],
+    [
+     "Nhớ",
+     "nhớ",
+     "녀"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Yêu anh nhiều lắm. Nhớ anh ghê.",
+   "rd_f": "이에우 안 니에우 람. 녀 안 게.",
+   "emoji": "😄"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Em cũng vậy. Tắt máy rồi nhớ gọi lại nha.",
+   "rd": "엠 꿍 버이. 딱 마이 로이 녀 고이 라이 냐.",
+   "ko": "저도 그래요. 끊고 나서 또 전화해요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tắt",
+     "tắt",
+     "딱"
+    ],
+    [
+     "máy",
+     "máy",
+     "마이"
+    ],
+    [
+     "nhớ",
+     "nhớ",
+     "녀"
+    ],
+    [
+     "gọi",
+     "gọi",
+     "고이"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Anh cũng vậy. Tắt máy rồi nhớ gọi lại nha.",
+   "rd_f": "안 꿍 버이. 딱 마이 로이 녀 고이 라이 냐.",
+   "emoji": "😊"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "em(베트남 여자)(남자)"
+ },
+ "b_gender_f": "male"
+}

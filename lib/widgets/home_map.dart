@@ -106,7 +106,8 @@ class _MapCanvas extends StatelessWidget {
   final List<MapPlace> places;
   final String? selected;
   final void Function(MapPlace) onTap;
-  const _MapCanvas({required this.places, required this.selected, required this.onTap});
+  final Map<String, int>? doneCount; // 장소별 끝낸 수를 밖에서 줄 때(L0 상황 지도)
+  const _MapCanvas({required this.places, required this.selected, required this.onTap, this.doneCount});
 
   @override
   Widget build(BuildContext context) {
@@ -128,7 +129,7 @@ class _MapCanvas extends StatelessWidget {
                 Positioned(
                   left: p.x * c.maxWidth - pin / 2,
                   top: p.y * c.maxHeight - pin * 1.25,
-                  child: _Pin(place: p, size: pin, on: p.id == selected, done: p.episodes.where(done.contains).length, onTap: () => onTap(p)),
+                  child: _Pin(place: p, size: pin, on: p.id == selected, done: doneCount?[p.id] ?? p.episodes.where(done.contains).length, onTap: () => onTap(p)),
                 ),
             ]),
           );
@@ -136,6 +137,16 @@ class _MapCanvas extends StatelessWidget {
       ),
     );
   }
+}
+
+/// 같은 동네 그림에 핀만 얹는 지도 — 편 목록 없이 누름만 알려 준다(L0 상황 지도).
+class PlaceMap extends StatelessWidget {
+  final List<MapPlace> places;
+  final Map<String, int> done;
+  final void Function(MapPlace) onTap;
+  const PlaceMap({super.key, required this.places, required this.done, required this.onTap});
+  @override
+  Widget build(BuildContext context) => _MapCanvas(places: places, selected: null, onTap: onTap, doneCount: done);
 }
 
 class _Pin extends StatelessWidget {

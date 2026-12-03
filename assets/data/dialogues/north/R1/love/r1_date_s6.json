@@ -1,0 +1,358 @@
+{
+ "id": "r1_date_s6",
+ "region": "R1",
+ "variant": "north",
+ "place": "chat",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "비 오는 날 우산 하나",
+ "emoji": "💗",
+ "scene": "작은 우산 하나로 붙어 걷다가 서로 얼굴 빨개지고 심쿵",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(베트남 여자)"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "expressions": [],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Trời mưa to quá đấy, mình đứng tạm đây một chút không?",
+   "rd": "쩌이 므어 또 꽈 더이, 민 등 땀 더이 못 쭛 콩?",
+   "ko": "비가 엄청 오네, 여기 잠깐 서 있을까?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mưa",
+     "mưa",
+     "므어"
+    ],
+    [
+     "đứng",
+     "đứng",
+     "등"
+    ],
+    [
+     "tạm",
+     "tạm",
+     "땀"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "một chút",
+     "một chút",
+     "못 쭛"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Anh ơi, em chỉ có một cái ô thôi nhé. Đi chung được không?",
+   "rd": "안 어이, 엠 찌 꼬 못 까이 오 토이 녜. 디 쭝 득 콩?",
+   "ko": "오빠, 저 우산 하나밖에 없어요. 같이 써도 돼요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "ô",
+     "ô",
+     "오"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Em ơi, anh chỉ có một cái ô thôi nhé. Đi chung được không?",
+   "rd_f": "엠 어이, 안 찌 꼬 못 까이 오 토이 녜. 디 쭝 득 콩?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Được chứ, mà ô nhỏ quá, gần nhau thật.",
+   "rd": "득 쯔, 마 오 뇨 꽈, 건 냐우 텃.",
+   "ko": "당연하지, 근데 우산이 너무 작아서 가까이 붙네.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ô",
+     "ô",
+     "오"
+    ],
+    [
+     "nhỏ",
+     "nhỏ",
+     "뇨"
+    ],
+    [
+     "gần",
+     "gần",
+     "건"
+    ],
+    [
+     "thật",
+     "thật",
+     "텃"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Ơ, mặt anh đỏ rồi à? Ngại thật đấy.",
+   "rd": "어, 맛 안 도 조이 아? 응아이 텃 더이.",
+   "ko": "어, 오빠 얼굴 빨개졌어요? 진짜 부끄러워하네요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mặt",
+     "mặt",
+     "맛"
+    ],
+    [
+     "đỏ",
+     "đỏ",
+     "도"
+    ],
+    [
+     "Ngại",
+     "ngại",
+     "응아이"
+    ],
+    [
+     "thật",
+     "thật",
+     "텃"
+    ]
+   ],
+   "emotion": "surprised",
+   "tl_f": "Ơ, mặt em đỏ rồi à? Ngại thật đấy.",
+   "rd_f": "어, 맛 엠 도 조이 아? 응아이 텃 더이.",
+   "ko_f": "어, 너 얼굴 빨개졌어요? 진짜 부끄러워하네요.",
+   "emoji": "😲"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Đâu có, tại mưa lạnh thôi. Em có lạnh không?",
+   "rd": "더우 꼬, 따이 므어 란 토이. 엠 꼬 란 콩?",
+   "ko": "아니야, 비가 차가워서 그래. 너 추워?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "mưa",
+     "mưa",
+     "므어"
+    ],
+    [
+     "lạnh",
+     "lạnh",
+     "란"
+    ],
+    [
+     "lạnh",
+     "lạnh",
+     "란"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Đâu có, tại mưa lạnh thôi. Anh có lạnh không?",
+   "rd_f": "더우 꼬, 따이 므어 란 토이. 안 꼬 란 콩?",
+   "ko_f": "아니야, 비가 차가워서 그래. 오빠 추워?"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Hơi lạnh đấy, anh đứng gần thêm chút được không?",
+   "rd": "허이 란 더이, 안 등 건 템 쭛 득 콩?",
+   "ko": "좀 추워요, 오빠 좀 더 가까이 서 줄 수 있어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hơi",
+     "hơi",
+     "허이"
+    ],
+    [
+     "lạnh",
+     "lạnh",
+     "란"
+    ],
+    [
+     "đứng",
+     "đứng",
+     "등"
+    ],
+    [
+     "gần",
+     "gần",
+     "건"
+    ],
+    [
+     "thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "chút",
+     "chút",
+     "쭛"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Hơi lạnh đấy, em đứng gần thêm chút được không?",
+   "rd_f": "허이 란 더이, 엠 등 건 템 쭛 득 콩?",
+   "ko_f": "좀 추워요, 너 좀 더 가까이 서 줄 수 있어요?"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Ừ, thế ấm hơn thật. Tim anh đập nhanh quá.",
+   "rd": "으, 테 엄 헌 텃. 띰 안 덥 냔 꽈.",
+   "ko": "응, 그러니까 더 따뜻하네. 심장이 너무 빨리 뛰네.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thế ấm",
+     "thế ấm",
+     "테 엄"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ],
+    [
+     "thật",
+     "thật",
+     "텃"
+    ],
+    [
+     "đập",
+     "đập",
+     "덥"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Ừ, thế ấm hơn thật. Tim em đập nhanh quá.",
+   "rd_f": "으, 테 엄 헌 텃. 띰 엠 덥 냔 꽈."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Em cũng thế nhé. Anh có nghe thấy không?",
+   "rd": "엠 꿍 테 녜. 안 꼬 응에 터이 콩?",
+   "ko": "저도 그래요. 오빠 들려요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Anh cũng thế nhé. Em có nghe thấy không?",
+   "rd_f": "안 꿍 테 녜. 엠 꼬 응에 터이 콩?",
+   "ko_f": "저도 그래요. 너 들려요?"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Nghe thấy đấy. Em dễ thương quá.",
+   "rd": "응에 터이 더이. 엠 제 트엉 꽈.",
+   "ko": "들려. 너 너무 귀엽다.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "dễ thương",
+     "dễ thương",
+     "제 트엉"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Nghe thấy đấy. Anh dễ thương quá.",
+   "rd_f": "응에 터이 더이. 안 제 트엉 꽈.",
+   "ko_f": "들려. 오빠 너무 귀엽다."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Anh ơi, mình yêu nhau nhé?",
+   "rd": "안 어이, 민 이에우 냐우 녜?",
+   "ko": "오빠 우리 사귈까요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "yêu",
+     "yêu",
+     "이에우"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Em ơi, mình yêu nhau nhé?",
+   "rd_f": "엠 어이, 민 이에우 냐우 녜?",
+   "ko_f": "너 우리 사귈까요?",
+   "emoji": "🥰"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "em(베트남 여자)(남자)"
+ },
+ "b_gender_f": "male"
+}

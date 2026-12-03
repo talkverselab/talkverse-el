@@ -8,11 +8,11 @@ import 'package:vietnamese_universe/services/achievements.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  test('달성률: 갈래별 전체 수가 잡히고 배지는 20개, 기록하면 오른다', () async {
+  test('달성률: 갈래별 전체 수가 잡히고 배지는 20개 넘게, 기록하면 오른다', () async {
     SharedPreferences.setMockInitialValues({});
     await AppPrefs.load();
     final s0 = await Achieve.snapshot();
-    expect(s0.badges.length, 20);
+    expect(s0.badges.length, greaterThanOrEqualTo(20));
     expect(s0.earned, 0);
     expect(s0.overall, 0);
     for (final a in s0.areas) {

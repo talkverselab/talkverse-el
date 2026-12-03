@@ -18,6 +18,7 @@ import '../core/embed_env.dart';
 import '../core/pane.dart';
 import '../core/theme.dart';
 import '../widgets/self_addr.dart';
+import '../widgets/home_map.dart';
 import 'sense_course_screen.dart' show LessonVideo;
 import 'keyboard_practice_screen.dart' show KeyboardData;
 
@@ -32,11 +33,61 @@ class L0Item {
   const L0Item(this.id, this.vi, this.rd, this.ko);
 }
 
+/// 상황 묶음 — 문장을 상황(인사·시장·길 묻기…)별로 묶고 동네 지도의 장소에 건다(사용자 2026-12-03).
+class L0Sit {
+  final String id, title, place;
+  final List<String> ids;
+  const L0Sit(this.id, this.title, this.place, this.ids);
+}
+
 class L0Data {
+  static const sitAsset = 'sentences/l0_situations.json';
+  static List<L0Sit> sits = const [];
+  static List<int> _sizes = const [];
+
+  static List<L0Sit> parseSits(String raw) => [
+    for (final s in ((jsonDecode(raw) as Map<String, dynamic>)['sets'] as List).cast<Map<String, dynamic>>())
+      L0Sit(s['id'] as String, s['title'] as String, s['place'] as String, (s['ids'] as List).cast<String>()),
+  ];
+
+  /// 문장을 상황 차례로 다시 늘어놓는다. 표에 없는 문장은 맨 뒤 묶음에 붙인다.
+  static List<L0Item> arrange(List<L0Item> all, List<L0Sit> table) {
+    final by = {for (final x in all) x.id: x};
+    final out = <L0Item>[], sizes = <int>[], kept = <L0Sit>[];
+    for (final t in table) {
+      final part = [for (final id in t.ids) if (by.remove(id) case final x?) x];
+      if (part.isEmpty) continue;
+      out.addAll(part);
+      sizes.add(part.length);
+      kept.add(t);
+    }
+    if (by.isNotEmpty && sizes.isNotEmpty) {
+      out.addAll(by.values);
+      sizes[sizes.length - 1] += by.length;
+    }
+    if (sizes.isEmpty) return all;
+    sits = kept;
+    _sizes = sizes;
+    return out;
+  }
+
+  static bool _bySit(List<L0Item> all) => _sizes.isNotEmpty && _sizes.fold<int>(0, (a, b) => a + b) == all.length;
+  static int _start(int day) => _sizes.take(day - 1).fold<int>(0, (a, b) => a + b);
+
+  /// 묶음 이름(상황). 상황 표가 없으면 「n묶음」.
+  static String titleOf(List<L0Item> all, int day) => _bySit(all) && day >= 1 && day <= sits.length ? sits[day - 1].title : '$day묶음';
+
   static const perDay = 12; // 2026-12-03 사용자: 12문장씩 묶어 L1 처럼(새 단어 → 문법 한 장 → 문장 → 플래시카드 → 말하기)
   static final Map<String, Future<List<L0Item>>> _f = {};
   static Future<List<L0Item>> load() =>
-      _f['${AppPrefs.regionKey}:${AppPrefs.addr}'] ??= ScriptSync.instance.load(KeyboardData.sentenceAsset().replaceFirst('assets/data/', '')).then(parse);   // 서버 원고가 새것이면 그것을(새 빌드 없이 문장 고침)
+      _f['${AppPrefs.regionKey}:${AppPrefs.addr}'] ??= () async {
+        final all = parse(await ScriptSync.instance.load(KeyboardData.sentenceAsset().replaceFirst('assets/data/', '')));
+        try {
+          return arrange(all, parseSits(await ScriptSync.instance.load(sitAsset)));
+        } catch (_) {
+          return all;
+        }
+      }();   // 서버 원고가 새것이면 그것을(새 빌드 없이 문장 고침)
 
   /// 2일차 맨 위에 트는 「누적 복습」 소개 영상 — 서버에 올라와 있을 때만 보인다(새 빌드 없이 넣고 바꾼다).
   static const reviewVideoUrl =
@@ -88,18 +139,28 @@ class L0Data {
 
     final before = {for (final x in reviewOf(all, day)) ...find(x)};
     final seen = <String>{};
-    return [
-      for (final x in newOf(all, day))
-        for (final w in find(x))
-          if (!before.contains(w) && seen.add(w)) cliff[w]!,
-    ];
+    final out = <WordArt>[];
+    for (final x in newOf(all, day)) {
+      for (final w in find(x)) {
+        if (before.contains(w) || !seen.add(w)) continue;
+        final c = cliff[w]!;
+        // 그림은 단어 그림 표에서(절벽 단어표에는 그림 주소가 없다)
+        String? url;
+        try {
+          url = (await ArtService.instance.word(w))?.url;
+        } catch (_) {}
+        out.add(WordArt(c.word, c.ko, c.reading, url));
+      }
+    }
+    return out;
   }
 
-  static int dayCount(List<L0Item> all) => (all.length / perDay).ceil();
-  static List<L0Item> newOf(List<L0Item> all, int day) =>
-      all.skip((day - 1) * perDay).take(perDay).toList();
+  static int dayCount(List<L0Item> all) => _bySit(all) ? _sizes.length : (all.length / perDay).ceil();
+  static List<L0Item> newOf(List<L0Item> all, int day) => _bySit(all)
+      ? (day < 1 || day > _sizes.length ? const [] : all.skip(_start(day)).take(_sizes[day - 1]).toList())
+      : all.skip((day - 1) * perDay).take(perDay).toList();
   static List<L0Item> reviewOf(List<L0Item> all, int day) =>
-      all.take((day - 1) * perDay).toList();
+      all.take(_bySit(all) ? _start(day.clamp(1, _sizes.length + 1)) : (day - 1) * perDay).toList();
 
   /// 누적 복습 안내(사용자 원문 2026-11-25).
   static String message(int day) {
@@ -354,12 +415,20 @@ class _L0CourseScreenState extends State<L0CourseScreen> {
                     ],
                   ),
                 ),
+                if (L0Data.sits.isNotEmpty) ...[
+                  const SizedBox(height: 14),
+                  _map(all),
+                  const Padding(
+                    padding: EdgeInsets.fromLTRB(4, 8, 4, 0),
+                    child: Text('장소를 누르면 그곳의 상황이 펼쳐져요', style: TextStyle(fontSize: 12, color: AppTheme.muted)),
+                  ),
+                ],
                 for (var d = 1; d <= L0Data.dayCount(all); d++) ...[
-                  if (d == 1 || d == 6 || d == 11)
+                  if (d == 1)
                     Padding(
                       padding: const EdgeInsets.fromLTRB(4, 18, 4, 8),
                       child: Text(
-                        d == 1 ? '1주 · L0 100문장' : d == 6 ? '2주 · 둘째 100문장' : '보충 · L0 낱말 채우기',
+                        L0Data.sits.isNotEmpty ? '상황 목록으로 보기 · 위에서부터 차례로' : '묶음 목록',
                         style: const TextStyle(
                           color: AppTheme.muted,
                           fontSize: 12.5,
@@ -374,7 +443,49 @@ class _L0CourseScreenState extends State<L0CourseScreen> {
     );
   }
 
-  Widget _dayRow(List<L0Item> all, int d) {
+  bool _doneDay(int d) => _days.contains('$d') && (d == 1 || _rev.contains('$d'));
+
+  /// 동네 지도 — 장소 핀 = 그곳에서 쓰는 상황 묶음들. 핀 위 숫자 = 끝낸 묶음 수.
+  Widget _map(List<L0Item> all) => FutureBuilder<List<MapPlace>>(
+        future: MapPlace.load(),
+        builder: (context, snap) {
+          final days = <String, List<int>>{};
+          for (final (i, t) in L0Data.sits.indexed) {
+            (days[t.place] ??= []).add(i + 1);
+          }
+          final places = [for (final p in snap.data ?? const <MapPlace>[]) if (days.containsKey(p.id)) p];
+          return PlaceMap(
+            key: const ValueKey('l0-map'),
+            places: places,
+            done: {for (final p in places) p.id: days[p.id]!.where(_doneDay).length},
+            onTap: (p) => showModalBottomSheet<void>(
+              context: context,
+              showDragHandle: true,
+              backgroundColor: AppTheme.paper,
+              builder: (sheet) => SafeArea(
+                child: ListView(
+                  shrinkWrap: true,
+                  padding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
+                  children: [
+                    Padding(
+                      padding: const EdgeInsets.only(bottom: 10),
+                      child: Row(children: [
+                        Text(p.emoji, style: const TextStyle(fontSize: 26)),
+                        const SizedBox(width: 10),
+                        Text('${p.name} · 상황 ${days[p.id]!.length}개',
+                            style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900, color: AppTheme.ink)),
+                      ]),
+                    ),
+                    for (final d in days[p.id]!) _dayRow(all, d, before: () => Navigator.pop(sheet)),
+                  ],
+                ),
+              ),
+            ),
+          );
+        },
+      );
+
+  Widget _dayRow(List<L0Item> all, int d, {VoidCallback? before}) {
     final done = _days.contains('$d') && (d == 1 || _rev.contains('$d'));
     final nw = L0Data.newOf(all, d);
     return Padding(
@@ -386,9 +497,10 @@ class _L0CourseScreenState extends State<L0CourseScreen> {
           side: const BorderSide(color: AppTheme.line),
         ),
         child: InkWell(
-          key: ValueKey('l0-day-$d'),
+          key: before == null ? ValueKey('l0-day-$d') : ValueKey('l0-map-day-$d'),
           borderRadius: BorderRadius.circular(12),
           onTap: () async {
+            before?.call();
             await openPane(context, (_) => L0DayScreen(day: d));
             _load();
           },
@@ -421,7 +533,7 @@ class _L0CourseScreenState extends State<L0CourseScreen> {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        '$d묶음',
+                        L0Data.titleOf(all, d),
                         style: const TextStyle(
                           fontSize: 15.5,
                           fontWeight: FontWeight.w800,
@@ -431,7 +543,7 @@ class _L0CourseScreenState extends State<L0CourseScreen> {
                       Text(
                         d == 1
                             ? '새 문장 ${nw.length}개'
-                            : '누적 복습 ${(d - 1) * L0Data.perDay}문장 → 새 문장 ${nw.length}개',
+                            : '누적 복습 ${L0Data.reviewOf(all, d).length}문장 → 새 문장 ${nw.length}개',
                         style: const TextStyle(
                           fontSize: 12.5,
                           color: AppTheme.muted,
@@ -462,6 +574,8 @@ class _L0DayScreenState extends State<L0DayScreen> {
   List<L0Item>? _all;
   Set<String> _known = {}, _rev = {};
   int _stage = 0; // 0 새 단어 → 1 문법 한 장 → 2 문장
+  // ignore: unnecessary_getters_setters
+  set stageForTest(int v) => _stage = v;
 
   @override
   void initState() {
@@ -488,18 +602,19 @@ class _L0DayScreenState extends State<L0DayScreen> {
     if (all == null)
       return const Scaffold(body: Center(child: CircularProgressIndicator()));
     final nw = L0Data.newOf(all, d), prev = L0Data.reviewOf(all, d);
+    final prevCount = prev.length;
     if (_stage < 2) {
       final dlg = L0Data.asDialogue(nw, d);
       return Scaffold(
         backgroundColor: AppTheme.washed,
-        appBar: AppBar(title: Text('$d묶음 · ${_stage == 0 ? '새 단어' : '문법'}')),
+        appBar: AppBar(title: Text('${L0Data.titleOf(all, d)} · ${_stage == 0 ? '새 단어' : '문법'}')),
         body: _stage == 0
             ? EpisodeWordIntro(key: const ValueKey('l0-words'), dialogue: dlg, words: () => L0Data.wordsOf(all, d), onDone: () => setState(() => _stage = 1))
             : EpisodeGrammarIntro(key: const ValueKey('l0-grammar'), dialogue: dlg, speak: (l) => speakPhrase(l.vi), nextLabel: '문장 보기', onDone: () => setState(() => _stage = 2)),
       );
     }
     return Scaffold(
-      appBar: AppBar(title: Text('$d묶음')),
+      appBar: AppBar(title: Text(L0Data.titleOf(all, d))),
       body: CustomScrollView(
         slivers: [
           if (d == 2) const SliverToBoxAdapter(child: L0IntroVideo()),
@@ -619,15 +734,12 @@ class _L0DayScreenState extends State<L0DayScreen> {
           ),
           SliverPadding(
             padding: const EdgeInsets.fromLTRB(16, 0, 16, 32),
-            sliver: SliverGrid(
-              gridDelegate: const SliverGridDelegateWithMaxCrossAxisExtent(
-                maxCrossAxisExtent: 210,
-                mainAxisSpacing: 12,
-                crossAxisSpacing: 12,
-                childAspectRatio: 0.72,
-              ),
+            sliver: SliverList(
               delegate: SliverChildBuilderDelegate(
-                (_, i) => L0Card(nw[i], n: (d - 1) * L0Data.perDay + i + 1),
+                (_, i) => Padding(
+                  padding: const EdgeInsets.only(bottom: 10),
+                  child: L0Card(nw[i], n: prevCount + i + 1),
+                ),
                 childCount: nw.length,
               ),
             ),
@@ -638,7 +750,7 @@ class _L0DayScreenState extends State<L0DayScreen> {
   }
 }
 
-/// 문장 카드 — 단어 카드와 같은 꼴(위 그림, 아래 문장·독음·뜻). 그림이 아직 없으면 옅은 바탕만.
+/// 문장 카드 — 가로로 긴 꼴(왼쪽 그림, 오른쪽 문장·독음·뜻; 사용자 2026-12-03 「1×1 이 아닌 0.5×2」). 그림이 아직 없으면 옅은 바탕만.
 class L0Card extends StatelessWidget {
   final L0Item item;
   final int n;
@@ -653,62 +765,44 @@ class L0Card extends StatelessWidget {
     clipBehavior: Clip.antiAlias,
     child: InkWell(
       onTap: () => speakPhrase(item.vi),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          Expanded(
-            child: Stack(
-              fit: StackFit.expand,
-              children: [
-                L0Picture(item.id),
-                Positioned(
-                  right: 8,
-                  bottom: 5,
-                  child: Text(
-                    '$n',
-                    style: TextStyle(
-                      fontSize: 10,
-                      color: AppTheme.muted.withValues(alpha: 0.6),
-                    ),
-                  ),
+      child: SizedBox(
+        height: 108,
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            SizedBox(width: 108, child: L0Picture(item.id)),
+            Expanded(
+              child: Padding(
+                padding: const EdgeInsets.fromLTRB(14, 8, 10, 8),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    Text(item.vi,
+                        maxLines: 2,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800, color: AppTheme.ink, height: 1.25)),
+                    Text(item.rd,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: AppTheme.accentInk)),
+                    Text(item.ko,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w600, color: AppTheme.ink2)),
+                  ],
                 ),
-              ],
+              ),
             ),
-          ),
-          Padding(
-            padding: const EdgeInsets.fromLTRB(10, 8, 10, 9),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(
-                  item.vi,
-                  style: const TextStyle(
-                    fontSize: 16.5,
-                    fontWeight: FontWeight.w800,
-                    color: AppTheme.ink,
-                    height: 1.25,
-                  ),
-                ),
-                Text(
-                  item.rd,
-                  style: const TextStyle(
-                    fontSize: 13,
-                    fontWeight: FontWeight.w700,
-                    color: AppTheme.accentInk,
-                  ),
-                ),
-                Text(
-                  item.ko,
-                  style: const TextStyle(
-                    fontSize: 13,
-                    fontWeight: FontWeight.w600,
-                    color: AppTheme.ink2,
-                  ),
-                ),
-              ],
+            Padding(
+              padding: const EdgeInsets.only(right: 8, bottom: 5),
+              child: Align(
+                alignment: Alignment.bottomRight,
+                child: Text('$n', style: TextStyle(fontSize: 10, color: AppTheme.muted.withValues(alpha: 0.6))),
+              ),
             ),
-          ),
-        ],
+          ],
+        ),
       ),
     ),
   );

@@ -1,0 +1,35 @@
+{
+ "ep": "r1_msg_s22",
+ "cast": {
+  "B": "woman_y"
+ },
+ "cast_f": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": [
+   "cheerful"
+  ],
+  "2": [
+   "gentle"
+  ],
+  "3": [
+   "cheerful"
+  ],
+  "4": [
+   "cheerful"
+  ],
+  "5": [
+   "cheerful"
+  ],
+  "6": [
+   "gentle"
+  ],
+  "7": [
+   "gentle"
+  ],
+  "8": [
+   "gentle"
+  ]
+ }
+}

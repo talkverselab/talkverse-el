@@ -424,7 +424,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
               '🗣️',
               AppTheme.green,
               'L0 · 화자들이 가장 많이 쓰는 문장',
-              '자주 쓰는 문장 · 12문장씩 한 묶음 · 누적 복습',
+              '자주 쓰는 문장 · 상황별 묶음 · 누적 복습',
               (_) => const L0CourseScreen(),
               key: const ValueKey('home-l0'),
               ach: 'l0',

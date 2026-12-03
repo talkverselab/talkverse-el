@@ -25,7 +25,7 @@ void main() {
     expect([for (final l in DialogueLevel.all) l.code], ['L1', 'L2', 'L3', 'L4']);
     final all = [for (final l in DialogueLevel.all) await loadDomains(l)];
     int fresh(Map<String, List<DomainItem>> by) => by.values.expand((x) => x).where((x) => x.repo == DialogueRepository.fresh).length;
-    expect(all.map(fresh).reduce((a, b) => a + b), 155); // 새 회화 전체가 어느 한 단계에 들어 있다
+    expect(all.map(fresh).reduce((a, b) => a + b), 188); // 새 회화 전체가 어느 한 단계에 들어 있다
     expect(all.every((by) => fresh(by) > 0), isTrue);
     final l2 = all[1];
     final love = l2['love']!;

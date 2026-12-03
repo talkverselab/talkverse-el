@@ -1,0 +1,47 @@
+{
+ "ep": "r1_date_s7",
+ "cast": {
+  "B": "woman_y"
+ },
+ "cast_f": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": [
+   "gentle"
+  ],
+  "2": [
+   "surprised"
+  ],
+  "3": [
+   "surprised"
+  ],
+  "4": [
+   "gentle"
+  ],
+  "5": [
+   "cheerful"
+  ],
+  "6": [
+   "surprised"
+  ],
+  "7": [
+   "gentle"
+  ],
+  "8": [
+   "gentle"
+  ],
+  "9": [
+   "gentle"
+  ],
+  "10": [
+   "cheerful"
+  ],
+  "11": [
+   "gentle"
+  ],
+  "12": [
+   "surprised"
+  ]
+ }
+}

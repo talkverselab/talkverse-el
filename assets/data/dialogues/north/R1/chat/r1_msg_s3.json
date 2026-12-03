@@ -1,0 +1,195 @@
+{
+ "id": "r1_msg_s3",
+ "region": "R1",
+ "variant": "north",
+ "place": "chat",
+ "purpose": [
+  "chat"
+ ],
+ "domain": [
+  "chat"
+ ],
+ "title": "친구 구하기",
+ "emoji": "💬",
+ "scene": "채팅. 구하고 있는 여자가 본인이라고 밝혀 웃음",
+ "speakers": {
+  "A": "{name}",
+  "B": "채팅 상대"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [
+  "chat"
+ ],
+ "expressions": [],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Sao bạn online thế?",
+   "rd": "싸오 반 온라인 테?",
+   "ko": "왜 접속했어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Đang cứu một đứa bạn.",
+   "rd": "당 끄우 못 드어 반.",
+   "ko": "친구 한 명 도와주고 있어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "cứu",
+     "cứu",
+     "끄우"
+    ],
+    [
+     "đứa",
+     "đứa",
+     "드어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Chuyện gì xảy ra thế?",
+   "rd": "쭈옌 지 싸이 자 테?",
+   "ko": "무슨 일이야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chuyện",
+     "chuyện",
+     "쭈옌"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "xảy",
+     "xảy",
+     "싸이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Nó vừa bị bắt nạt.",
+   "rd": "노 브어 비 밧 낫.",
+   "ko": "걔가 방금 괴롭힘당했어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "vừa",
+     "vừa",
+     "브어"
+    ],
+    [
+     "bị",
+     "bị",
+     "비"
+    ],
+    [
+     "bắt nạt",
+     "bắt nạt",
+     "밧 낫"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Thôi bỏ qua đi.",
+   "rd": "토이 보 꽈 디.",
+   "ko": "그냥 넘어가.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bỏ qua",
+     "bỏ qua",
+     "보 꽈"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Không, mình phải giúp nhau.",
+   "rd": "콩, 민 파이 줍 냐우.",
+   "ko": "안 돼, 같이 도와야 해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "giúp",
+     "giúp",
+     "줍"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Người đó là ai?",
+   "rd": "응어이 도 라 아이?",
+   "ko": "그 사람 누구야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Người",
+     "người",
+     "응어이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Là tôi đó. Haha.",
+   "rd": "라 또이 도. 하하.",
+   "ko": "나야. 하하.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [],
+   "emotion": "gentle"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L1"
+}

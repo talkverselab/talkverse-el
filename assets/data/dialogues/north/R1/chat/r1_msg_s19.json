@@ -1,0 +1,270 @@
+{
+ "id": "r1_msg_s19",
+ "region": "R1",
+ "variant": "north",
+ "place": "chat",
+ "purpose": [
+  "chat"
+ ],
+ "domain": [
+  "chat"
+ ],
+ "title": "프로그램 저장",
+ "emoji": "💬",
+ "scene": "채팅. 저장하라고 했는데 마지막 편은 별로였다",
+ "speakers": {
+  "A": "{name}",
+  "B": "채팅 상대"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [
+  "chat"
+ ],
+ "expressions": [],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Chương trình này hay thật không?",
+   "rd": "쯔엉 찐 나이 하이 텃 콩?",
+   "ko": "이 프로그램 진짜 재밌어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chương trình",
+     "chương trình",
+     "쯔엉 찐"
+    ],
+    [
+     "thật",
+     "thật",
+     "텃"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Hay đấy, hôm sau anh xem nhé.",
+   "rd": "하이 더이, 홈 싸우 안 쌤 녜.",
+   "ko": "재밌어요, 다음에 보세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hôm",
+     "hôm",
+     "홈"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Hay đấy, hôm sau em xem nhé.",
+   "rd_f": "하이 더이, 홈 싸우 엠 쌤 녜.",
+   "emoji": "😄"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Biết rồi, anh lưu vào mục muốn xem rồi nhé.",
+   "rd": "비엣 조이, 안 르우 바오 묵 무온 쌤 조이 녜.",
+   "ko": "알았어요, 보고 싶은 프로그램으로 저장했어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "lưu",
+     "lưu",
+     "르우"
+    ],
+    [
+     "mục",
+     "mục",
+     "묵"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Biết rồi, em lưu vào mục muốn xem rồi nhé.",
+   "rd_f": "비엣 조이, 엠 르우 바오 묵 무온 쌤 조이 녜.",
+   "emoji": "😄"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Ở giữa hơi chán một tẹo.",
+   "rd": "어 저어 허이 짠 못 때오.",
+   "ko": "중간은 좀 지루해요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ở",
+     "ở",
+     "어"
+    ],
+    [
+     "giữa",
+     "giữa",
+     "저어"
+    ],
+    [
+     "hơi",
+     "hơi",
+     "허이"
+    ],
+    [
+     "chán",
+     "chán",
+     "짠"
+    ],
+    [
+     "tẹo",
+     "tẹo",
+     "때오"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Thế đều hay không?",
+   "rd": "테 데우 하이 콩?",
+   "ko": "그럼 전부 재밌는 건 아니네요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đều",
+     "đều",
+     "데우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Không đều, nhưng vẫn xem được.",
+   "rd": "콩 데우, 니응 번 쌤 득.",
+   "ko": "전부는 아니지만 볼 만해요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đều",
+     "đều",
+     "데우"
+    ],
+    [
+     "nhưng",
+     "nhưng",
+     "니응"
+    ],
+    [
+     "vẫn",
+     "vẫn",
+     "번"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Biết rồi, để anh xem thử nhé.",
+   "rd": "비엣 조이, 데 안 쌤 트 녜.",
+   "ko": "알았어요, 한번 봐 볼게요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "thử",
+     "thử",
+     "트"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Biết rồi, để em xem thử nhé.",
+   "rd_f": "비엣 조이, 데 엠 쌤 트 녜.",
+   "emoji": "😊"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ừ, nhưng mà đoạn kết cũng khá ổn đấy.",
+   "rd": "으, 니응 마 도안 껫 꿍 카 온 더이.",
+   "ko": "응, 그래도 결말은 꽤 괜찮았어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nhưng",
+     "nhưng",
+     "니응"
+    ],
+    [
+     "đoạn",
+     "đoạn",
+     "도안"
+    ],
+    [
+     "kết",
+     "kết",
+     "껫"
+    ],
+    [
+     "khá",
+     "khá",
+     "카"
+    ],
+    [
+     "ổn",
+     "ổn",
+     "온"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L1",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "채팅 상대(남자)"
+ },
+ "b_gender_f": "male"
+}

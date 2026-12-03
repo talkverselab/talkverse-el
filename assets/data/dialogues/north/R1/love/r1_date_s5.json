@@ -1,0 +1,258 @@
+{
+ "id": "r1_date_s5",
+ "region": "R1",
+ "variant": "north",
+ "place": "chat",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "영화 보고 나서",
+ "emoji": "💗",
+ "scene": "영화가 별로였는데 둘이 서로 어깨에 기대서 시간이 빨리 감",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(베트남 여자)"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "expressions": [],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Phim này hơi buồn ngủ. Em thấy sao?",
+   "rd": "핌 나이 허이 부온 응우. 엠 터이 싸오?",
+   "ko": "이 영화 좀 졸리네. 너는 어때?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hơi",
+     "hơi",
+     "허이"
+    ],
+    [
+     "buồn ngủ",
+     "buồn ngủ",
+     "부온 응우"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Phim này hơi buồn ngủ. Anh thấy sao?",
+   "rd_f": "핌 나이 허이 부온 응우. 안 터이 싸오?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Em cũng thấy thế. Nhưng ngồi cạnh anh thì không buồn.",
+   "rd": "엠 꿍 터이 테. 니응 응오이 깐 안 티 콩 부온.",
+   "ko": "나도 그래. 근데 옆에 앉으니까 안 지루해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "Nhưng",
+     "nhưng",
+     "니응"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "cạnh",
+     "cạnh",
+     "깐"
+    ],
+    [
+     "buồn",
+     "buồn",
+     "부온"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Anh cũng thấy thế. Nhưng ngồi cạnh em thì không buồn.",
+   "rd_f": "안 꿍 터이 테. 니응 응오이 깐 엠 티 콩 부온."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Anh cũng thế. Em tựa vai anh được không?",
+   "rd": "안 꿍 테. 엠 뜨어 바이 안 득 콩?",
+   "ko": "나도 그래. 내 어깨에 기대도 돼?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tựa",
+     "tựa",
+     "뜨어"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Em cũng thế. Anh tựa vai em được không?",
+   "rd_f": "엠 꿍 테. 안 뜨어 바이 엠 득 콩?"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Được nhé. Anh cũng tựa lại em đi.",
+   "rd": "득 녜. 안 꿍 뜨어 라이 엠 디.",
+   "ko": "좋아. 너도 나한테 기대.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tựa",
+     "tựa",
+     "뜨어"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Được nhé. Em cũng tựa lại anh đi.",
+   "rd_f": "득 녜. 엠 꿍 뜨어 라이 안 디."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Vậy mình ngồi thêm chút nữa. Phim hết cũng được.",
+   "rd": "버이 민 응오이 템 쭛 느어. 핌 헷 꿍 득.",
+   "ko": "그럼 좀 더 앉아 있자. 영화 끝나도 괜찮아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "chút",
+     "chút",
+     "쭛"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ừ, em thích khoảng thời gian này lắm.",
+   "rd": "으, 엠 틱 콰앙 터이 잔 나이 람.",
+   "ko": "응, 이 시간이 너무 좋아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thích",
+     "thích",
+     "틱"
+    ],
+    [
+     "khoảng",
+     "khoảng",
+     "콰앙"
+    ],
+    [
+     "thời gian",
+     "thời gian",
+     "터이 잔"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Ừ, anh thích khoảng thời gian này lắm.",
+   "rd_f": "으, 안 틱 콰앙 터이 잔 나이 람."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Anh cũng thế. Lần sau mình làm gì nhỉ?",
+   "rd": "안 꿍 테. 런 싸우 민 람 지 니?",
+   "ko": "나도 그래. 다음엔 뭐 할까?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Lần",
+     "lần",
+     "런"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Em cũng thế. Lần sau mình làm gì nhỉ?",
+   "rd_f": "엠 꿍 테. 런 싸우 민 람 지 니?",
+   "emoji": "😌"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Sao cũng được hết. Có ở cạnh anh là được rồi.",
+   "rd": "싸오 꿍 득 헷. 꼬 어 깐 안 라 득 조이.",
+   "ko": "아무거나 괜찮아. 너랑 함께 있으면 돼.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "cạnh",
+     "cạnh",
+     "깐"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Sao cũng được hết. Có ở cạnh em là được rồi.",
+   "rd_f": "싸오 꿍 득 헷. 꼬 어 깐 엠 라 득 조이."
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "em(베트남 여자)(남자)"
+ },
+ "b_gender_f": "male"
+}
