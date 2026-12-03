@@ -41,7 +41,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
         (false, 1) => '1개월',
         (false, 3) => '3개월',
         (false, 12) => '1년',
-        (false, _) => '평생 이용권(서비스 운영 기간 동안) · OPI·OPIc 포함',
+        (false, _) => '평생 이용권(서비스 운영 기간 동안)',
         (true, 12) => '종합 패키지 1년 — 모든 언어',
         (true, _) => '종합 패키지 평생 — 모든 언어(서비스 운영 기간 동안)',
       };
