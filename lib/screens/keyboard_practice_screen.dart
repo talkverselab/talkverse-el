@@ -1,3 +1,4 @@
+import '../services/achievements.dart';
 import '../services/script_sync.dart';
 import 'dart:convert';
 
@@ -64,6 +65,7 @@ class KeyboardProgress {
   static Future<void> mark(String id) async {
     final p = await SharedPreferences.getInstance();
     await p.setStringList(_key, ({...?p.getStringList(_key), id}).toList());
+    Achieve.touch();
   }
 }
 

@@ -300,7 +300,7 @@ class _UnitScreen extends StatelessWidget {
                   : () => Navigator.push(
                         context,
                         MaterialPageRoute(
-                          builder: (_) => WordFlashcardScreen(title: '$index묶음 플래시카드', cards: [for (final w in teach) WordCard(w.word, w.reading, w.ko)]),
+                          builder: (_) => WordFlashcardScreen(title: '$index묶음 플래시카드', achId: '$index', cards: [for (final w in teach) WordCard(w.word, w.reading, w.ko)]),
                         ),
                       ),
             ),

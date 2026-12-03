@@ -1,3 +1,4 @@
+import '../services/achievements.dart';
 import 'dart:async';
 
 import 'package:flutter/material.dart';
@@ -50,6 +51,7 @@ class SpeakMedals {
     final old = before[stage] ?? -1;
     if (pct <= old) return const [];
     await p.setInt(key(set, stage), pct);
+    Achieve.touch();
     final after = {...before, stage: pct};
     final got = <String>[];
     if (stageMedal(after[stage]!) != stageMedal(old)) got.add(stageMedal(pct));

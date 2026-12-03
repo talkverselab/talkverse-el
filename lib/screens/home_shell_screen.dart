@@ -1,3 +1,4 @@
+import 'achievement_screen.dart';
 import 'speaking_practice_screen.dart';
 import 'package:flutter/material.dart';
 
@@ -44,6 +45,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
     (Icons.menu_book_outlined, Icons.menu_book, '배우기'),
     (Icons.style_outlined, Icons.style, '복습'),
     (Icons.explore_outlined, Icons.explore, '탐색'),
+    (Icons.emoji_events_outlined, Icons.emoji_events, '달성률'),
     (Icons.person_outline, Icons.person, '설정 및 프로필'),
   ];
 
@@ -122,6 +124,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
         Builder(builder: _learn),
         Builder(builder: _review),
         Builder(builder: _explore),
+        const AchievementPane(),
         Builder(builder: _me),
       ],
     );
@@ -283,6 +286,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
     WidgetBuilder screen, {
     bool full = false,
     Key? key,
+    String? ach, // 달성률 갈래 — 있으면 줄 오른쪽에 동그란 달성률
   }) => Padding(
     padding: const EdgeInsets.only(bottom: 8),
     child: Container(
@@ -341,11 +345,14 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
                     ],
                   ),
                 ),
-                const Icon(
-                  Icons.chevron_right,
-                  color: AppTheme.muted,
-                  size: 20,
-                ),
+                if (ach != null)
+                  AchBuilder(builder: (context, s) => AchRing(s?.area(ach), size: 34))
+                else
+                  const Icon(
+                    Icons.chevron_right,
+                    color: AppTheme.muted,
+                    size: 20,
+                  ),
               ],
             ),
           ),
@@ -399,6 +406,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
                 ],
               ),
             ),
+            AchSummaryCard(onTap: () => setState(() => _tab = 3)),
             // 정규과정(사용자 2026-12-02): 언어감각 익히기 → L0~L4 를 차례로 → 절벽 단어
             _sec('정규과정'),
             _row(
@@ -409,6 +417,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
               '매일 읽으세요',
               (_) => const SenseCourseScreen(),
               key: const ValueKey('home-sense'),
+              ach: 'sense',
             ),
             _row(
               context,
@@ -418,6 +427,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
               '자주 쓰는 문장 · 하루 20문장 · 누적 복습',
               (_) => const L0CourseScreen(),
               key: const ValueKey('home-l0'),
+              ach: 'l0',
             ),
             for (final lv in DialogueLevel.all)
               _row(
@@ -428,6 +438,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
                 lv.sub,
                 (_) => DialogueLevelScreen(level: lv),
                 key: ValueKey('home-${lv.code}'),
+                ach: 'dlg_${lv.code}',
               ),
             _row(
               context,
@@ -437,6 +448,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
               '자주 쓰는 낱말 2,888개 · 20어 단원 · 그림 카드',
               (_) => const WordFreqScreen(),
               key: const ValueKey('home-cliff-words'),
+              ach: 'cliff',
             ),
             _sec('기초'),
             _row(
@@ -446,6 +458,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
               '글자와 발음',
               '문자와 성조부터',
               (_) => const AlphabetScreen(),
+              ach: 'alpha',
             ),
             _row(
               context,
@@ -455,6 +468,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
               '성조 조합 · 낱말 2→3→4개 → 문장 · 따라 말하기',
               (_) => const ToneDrillHubScreen(),
               key: const ValueKey('home-tone-drill'),
+              ach: 'tone',
             ),
             _row(
               context,
@@ -464,6 +478,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
               '성조 넣는 법 · L0 문장 따라 쓰기',
               (_) => const KeyboardPracticeScreen(),
               key: const ValueKey('home-keyboard'),
+              ach: 'keyboard',
             ),
           ],
         ),

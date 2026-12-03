@@ -1,3 +1,4 @@
+import '../services/achievements.dart';
 import 'speaking_practice_screen.dart';
 import '../services/script_sync.dart';
 import '../services/usage.dart';
@@ -143,6 +144,7 @@ class L0Progress {
   static Future<void> _add(String k, String v) async {
     final p = await SharedPreferences.getInstance();
     await p.setStringList(k, ({...?p.getStringList(k), v}).toList());
+    Achieve.touch();
   }
 
   static Future<void> markDay(int day) => _add(_days, '$day');

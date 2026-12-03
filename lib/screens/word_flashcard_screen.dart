@@ -1,3 +1,4 @@
+import '../services/achievements.dart';
 import 'package:flutter/material.dart';
 
 import '../core/app_prefs.dart';
@@ -14,7 +15,8 @@ class WordCard {
 class WordFlashcardScreen extends StatefulWidget {
   final String title;
   final List<WordCard> cards;
-  const WordFlashcardScreen({super.key, required this.title, required this.cards});
+  final String? achId; // 절벽 단어 묶음 번호 — 끝내면 달성률에 적는다
+  const WordFlashcardScreen({super.key, required this.title, required this.cards, this.achId});
 
   @override
   State<WordFlashcardScreen> createState() => _WordFlashcardScreenState();
@@ -44,6 +46,7 @@ class _WordFlashcardScreenState extends State<WordFlashcardScreen> {
         _round++;
       } else {
         _i = _q.length; // 끝
+        if (widget.achId != null) Achieve.mark('cliff_unit', widget.achId!);
       }
     });
   }

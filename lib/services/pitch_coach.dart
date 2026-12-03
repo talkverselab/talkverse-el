@@ -1,3 +1,4 @@
+import 'achievements.dart';
 import 'dart:convert';
 
 import 'package:shared_preferences/shared_preferences.dart';
@@ -208,6 +209,7 @@ class PitchCoach {
     if (l.contains(_today())) return;
     l.add(_today());
     (await SharedPreferences.getInstance()).setString(_kDays, jsonEncode(_days));
+    Achieve.touch();
   }
 
   /// 기기에 모인 평소 음높이. 처음 몇 번은 없다(그때는 발화 가운뎃값으로 대신).

@@ -1,3 +1,4 @@
+import '../services/achievements.dart';
 import '../core/app_prefs.dart';
 import '../services/usage.dart';
 import '../account/entitlement.dart';
@@ -71,6 +72,7 @@ class SenseCourse {
     final p = await SharedPreferences.getInstance();
     final s = (p.getStringList(pk(_kDoneKey)) ?? <String>[]).toSet()..add(id);
     await p.setStringList(pk(_kDoneKey), s.toList());
+    Achieve.touch();
   }
 
   /// 보일 급 — 회차가 없는 급은 숨긴다(「준비 중」을 보이지 않음). 서버 원고에 회차가 생기면 저절로 나타난다(2026-11-23 사용자 지시 「스텝 10까지 미리 만들고 DB 업데이트로 갱신」).

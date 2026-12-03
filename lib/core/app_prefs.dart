@@ -1,3 +1,4 @@
+import '../services/achievements.dart';
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'embed_env.dart';
@@ -95,6 +96,7 @@ class AppPrefs {
     doneEpisodes.value = {...doneEpisodes.value, k};
     final p = await SharedPreferences.getInstance();
     await p.setStringList(_doneKey, doneEpisodes.value.toList());
+    Achieve.touch();
   }
 
   // 자기 호칭(2026-11-25 사용자 지시 「호칭이 중요하므로 자기 호칭을 미리 정하게 해서 다른 DB로」 「em anh chi 그리고 하나 더, 4개만」).

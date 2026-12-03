@@ -1,3 +1,4 @@
+import '../services/achievements.dart';
 import 'package:audioplayers/audioplayers.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
@@ -89,6 +90,7 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
 
   Future<void> _play(SoundUnit u, {bool auto = false}) async {
     if (!auto) _touched = true;
+    Achieve.mark('alpha', u.key); // 들어 본 칸 — 달성률
     if (AlphabetScreen.muted) return;
     try {
       final p = _player ??= (AudioPlayer()..audioCache = AudioCache(prefix: audioPrefix));
