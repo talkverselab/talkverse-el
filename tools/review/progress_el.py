@@ -95,7 +95,7 @@ lists = ''.join(f'<details class="lv"><summary><span class="dot {c}"></span><b>{
 lists += f'<details class="lv"><summary><span class="dot c4"></span><b>{OUT}</b><span class="sm">{n(E3 + 1)}~{n(N)}위 · {n(N - E3)}개</span></summary><ul class="tiles">{tiles(E3 + 1, N)}</ul></details>'
 
 samp = open(pathlib.Path.home() / 'talkverse/_shared/cliff_progress_sample_vi.html', encoding='utf-8').read()
-i = samp.index('<style>', samp.index(':root') - 400); css = samp[i:samp.index('</style>', i) + 8]
+i = samp.rindex('<style>', 0, samp.index(':root{')); css = samp[i:samp.index('</style>', i) + 8]   # :root 색 변수가 든 블록
 css = css.replace('family=Be+Vietnam+Pro', 'family=Inter').replace('"Be Vietnam Pro"', '"Inter"')
 css += '''<style>.mt{display:inline-block;width:70px;height:8px;border-radius:4px;background:var(--line);overflow:hidden;vertical-align:middle;margin-right:6px}.mt span{display:block;height:100%}.mv{font-size:12px;color:var(--mut)}td.m{white-space:nowrap;text-align:left}
 .sub{display:block;font-size:11px;color:var(--mut);font-weight:400}td.tx{text-align:left;white-space:normal;min-width:120px}tr.on th,tr.on td{background:color-mix(in srgb,var(--c3) 12%,transparent)}
