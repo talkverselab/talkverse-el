@@ -15,7 +15,7 @@ FQ = [c for _, c in rows]; TOT = sum(FQ)
 OPT = json.load(open(ROOT / 'tools/freq/cliff_el_options.json', encoding='utf-8'))
 N = OPT['N']; A, B, E1, E2, E3 = OPT['ends']
 W = json.load(open(ROOT / 'assets/data/cliff/words_el.json', encoding='utf-8'))['words']
-LV = [('L0A', 'c0', 1, A), ('L0B', 'c1', A + 1, B), ('L1', 'c2', B + 1, E1), ('L2', 'c3', E1 + 1, E2), ('L3', 'c5', E2 + 1, E3)]
+LV = [('L0', 'c0', 1, B), ('L1', 'c2', B + 1, E1), ('L2', 'c3', E1 + 1, E2), ('L3', 'c5', E2 + 1, E3)]
 cum = lambda r: sum(FQ[:r]) / TOT * 100
 OUT = '학습범위 밖'
 learn = lambda a, b: [x for x in W if a <= x['rank'] <= b and not x.get('x')]
@@ -41,7 +41,7 @@ w_rows = wrow('L0', 'c0', 1, B, '문장(개수 미정)') + wrow('L1', 'c2', B + 
 o_rows = ''
 for o in OPT['options']:
     on = o['N'] == N; ee = o['ends']
-    o_rows += (f'<tr{" class=on" if on else ""}><th>상위 {n(o["N"])}개{" · 확정" if on else ""}</th><td>{ee[0]}</td><td>{ee[1]}</td><td>{ee[2]}</td><td>{n(ee[3])}</td><td><b>{n(ee[4])}</b></td>'
+    o_rows += (f'<tr{" class=on" if on else ""}><th>상위 {n(o["N"])}개{" · 확정" if on else ""}</th><td>{ee[1]}</td><td>{ee[2]}</td><td>{n(ee[3])}</td><td><b>{n(ee[4])}</b></td>'
                f'<td><b>{n(o["learn_to_L3"])}</b></td><td>{o["cum_all"][1]} · {o["cum_all"][2]} · {o["cum_all"][3]} · {o["cum_all"][4]}%</td><td>{o["pop_cov"]}%</td></tr>')
 it = ' · '.join(f'상위 {n(o["N"])}개 → {n(o["it_style"][4])}위' for o in OPT['options'])
 
@@ -55,8 +55,7 @@ t_rows += f'<tr><th><span class="dot c4"></span>{OUT}</th><td>{n(E3 + 1)}~{n(N)}
 bc += f'<span class="rest" style="flex:{100 - cum(E3):.1f}"></span>'
 
 ex = lambda a, b, k=8: ' · '.join(x['word'] for x in learn(a, b)[:k])
-FEAT = [('L0A', 'c0', '말의 뼈대', f'관사·부정·미래(θα)·접속(να)과 「나·너·우리」, 「이다·있다·하다·말하다·알다·원하다」. 대화의 절반이 이 {A}개입니다. 낱말 하나가 {n(FQ[A - 1])}번 넘게 나옵니다.', ex(1, A)),
-        ('L0B', 'c1', '뼈대 마무리', f'「해야 한다·하지 마」, 「왜·지금·여기」, 오다·보다·가지다. 여기까지가 「자주 쓰는 문장」으로 배우는 범위입니다.', ex(A + 1, B)),
+FEAT = [('L0', 'c0', '말의 뼈대', f'관사·부정·미래(θα)·접속(να)과 「나·너·우리」, 「이다·있다·하다·말하다·알다·원하다」, 「해야 한다·하지 마·왜·지금·여기」. 대화의 57%가 이 {B}개입니다. 여기까지가 「자주 쓰는 문장」으로 배우는 범위입니다.', ex(1, B)),
         ('L1', 'c2', '기본 동사·대답 말', f'괜찮아·고마워 같은 대답, 누구·누군가·아무도, 생각하다·떠나다·듣다·주다 같은 기본 동사. {n(FQ[E1 - 1])}번 넘게 나옵니다.', ex(B + 1, E1)),
         ('L2', 'c3', '생활 낱말', f'내일·오늘 밤, 방·의사·도움, 열다·닫다·앉다·자다·지불하다처럼 하루를 말하는 낱말. {n(FQ[E2 - 1])}번 넘게.', ex(E1 + 1, E2)),
         ('L3', 'c5', '장면 낱말', f'바다·신발·가방·약·신문처럼 장면마다 다른 물건 이름과 성격·감정을 말하는 낱말. 영화 대사라 보안관·악마 같은 낱말도 섞여 있어 회화에는 쓰지 않습니다. {n(FQ[E3 - 1])}번 넘게.', ex(E2 + 1, E3))]
@@ -115,14 +114,14 @@ page = f'''<!DOCTYPE html>
 <p class="mut" style="margin-top:10px">「그 레벨까지 배우면서 만나는 낱말」은 L0 문장과 그 레벨까지의 회화를 모두 공부한 사람이 그 레벨 학습 낱말 가운데 한 번이라도 본 낱말 수입니다. 아직 문장·회화가 없어 모두 0 입니다.</p></section>
 <h1 style="margin-top:14px">절벽구간</h1>
 <section><h2>견준 안 — 상위 {n(N)}개 안으로 확정</h2>
-<div class="tw"><table><thead><tr><th>모집단</th><th>L0A 끝</th><th>L0B 끝</th><th>L1 끝</th><th>L2 끝</th><th>L3 끝</th><th>L3 까지 학습 낱말</th><th>전체 누적 L0 · L1 · L2 · L3</th><th>모집단이 덮는 몫</th></tr></thead><tbody>{o_rows}</tbody></table></div>
-<p class="mut" style="margin-top:10px">끊는 법은 몽골어·카자흐어에서 확정한 소수언어 방식입니다: 상위 N개 원형의 빈도 합을 100%로 놓고 L0A·L0B 는 55·60% 직전, L1 은 L0 를 뺀 나머지의 55%, L2 는 L0·L1 을 뺀 나머지의 60%, L3 는 L2 까지 뺀 나머지의 60%입니다. 세 안 모두 모집단 안에서는 L0 60% · L1 82% · L2 93% · L3 97% 근처로 같고, 모집단을 크게 잡을수록 L3 가 길어집니다. 견줄 값 — 이탈리아어 조건(L1 뒤 나머지의 60·70%)으로 끊으면 L3 끝은 {it}이라 1,500 에 못 미칩니다.</p></section>
+<div class="tw"><table><thead><tr><th>모집단</th><th>L0 끝</th><th>L1 끝</th><th>L2 끝</th><th>L3 끝</th><th>L3 까지 학습 낱말</th><th>전체 누적 L0 · L1 · L2 · L3</th><th>모집단이 덮는 몫</th></tr></thead><tbody>{o_rows}</tbody></table></div>
+<p class="mut" style="margin-top:10px">끊는 법은 몽골어·카자흐어에서 확정한 소수언어 방식입니다: 상위 N개 원형의 빈도 합을 100%로 놓고 L0 는 60% 직전, L1 은 L0 를 뺀 나머지의 55%, L2 는 L0·L1 을 뺀 나머지의 60%, L3 는 L2 까지 뺀 나머지의 60%입니다. 세 안 모두 모집단 안에서는 L0 60% · L1 82% · L2 93% · L3 97% 근처로 같고, 모집단을 크게 잡을수록 L3 가 길어집니다. 견줄 값 — 이탈리아어 조건(L1 뒤 나머지의 60·70%)으로 끊으면 L3 끝은 {it}이라 1,500 에 못 미칩니다.</p></section>
 <section><h2>구간 — L0 · L1 · L2 · L3 (상위 {n(N)}개 안)</h2>
 <div class="bars" style="margin-top:6px"><span class="lab">낱말 수</span><div class="bar">{bw}</div><span class="lab">덮는 몫</span><div class="bar">{bc}</div></div>
 <div class="tw" style="margin-top:14px"><table><thead><tr><th>구간</th><th>빈도 순위</th><th>낱말 수</th><th>학습</th><th>덮는 몫</th><th>전체 누적</th><th>낱말 100개당 %p</th></tr></thead><tbody>{t_rows}</tbody></table></div>
 <h2 style="margin-top:22px">구간별 특징</h2><div class="tw"><table><thead><tr><th>구간</th><th style="text-align:left">성격</th><th style="text-align:left">어떤 낱말인가</th><th style="text-align:left">보기</th></tr></thead><tbody>{f_rows}</tbody></table></div>
 <p class="mut" style="margin-top:10px">세는 단위는 원형(기본형)입니다. 관사 ο·η·το·τον·την… 은 ο 하나로, μου 는 εγώ, σου 는 εσύ 로, στο·στην 은 σε + ο 로 묶어 셌습니다. 원형 약 6만 종(낱말꼴 148만 종)으로 묶였습니다. 사전 밖 꼴(외국 이름·오타)·라틴 문자·숫자와 손으로 고른 사람·땅 이름 164종을 빼고 셌고, 「전체 누적」은 그렇게 뺀 말 전체를 100%로 놓은 값입니다.</p></section>
-<section><h2>그래프 1 — L0 포함, 전체 낱말로</h2><div class="fig">{chart(0, [A, B], ['c0', 'c1', 'c4'], 'L0 포함')}<div class="leg"><span><span class="dot c0"></span>L0A</span><span><span class="dot c1"></span>L0B</span><span><span class="dot c4"></span>그 뒤</span></div></div>
+<section><h2>그래프 1 — L0 포함, 전체 낱말로</h2><div class="fig">{chart(0, [B], ['c0', 'c4'], 'L0 포함')}<div class="leg"><span><span class="dot c0"></span>L0</span><span><span class="dot c4"></span>그 뒤</span></div></div>
 <p class="mut" style="margin-top:8px">세로는 전체 대사에서 차지하는 누적 몫입니다. 낱말 {B}개가 {cum(B):.0f}%를 덮습니다.</p></section>
 <section><h2>그래프 2 — L0 제외, {B + 1}위부터 남은 낱말로</h2><div class="fig">{chart(B, [E1], ['c2', 'c4'], 'L0 제외')}<div class="leg"><span><span class="dot c2"></span>L1</span><span><span class="dot c4"></span>그 뒤</span></div></div>
 <p class="mut" style="margin-top:8px">L0 가 덮는 몫을 빼고 남은 것을 100%로 놓았습니다(가로축은 3,000위까지).</p></section>
