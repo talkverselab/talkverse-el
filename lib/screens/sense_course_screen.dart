@@ -494,7 +494,7 @@ class _Point extends StatelessWidget {
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         Text(
-                          s['tl'] as String,
+                          senseTl(s),
                           style: const TextStyle(
                             fontSize: 18,
                             fontWeight: FontWeight.w800,
@@ -502,9 +502,9 @@ class _Point extends StatelessWidget {
                             height: 1.35,
                           ),
                         ),
-                        if (s['rd'] != null)
+                        if (senseRd(s) != null)
                           Text(
-                            s['rd'] as String,
+                            senseRd(s)!,
                             style: const TextStyle(
                               fontSize: 11.5,
                               color: _C.sumiLight,
@@ -525,7 +525,7 @@ class _Point extends StatelessWidget {
                     tooltip: tr('듣기'),
                     icon: const Icon(Icons.volume_up, color: _C.beni, size: 22),
                     onPressed: () =>
-                        SpeechService.instance.speak(s['tl'] as String),
+                        SpeechService.instance.speak(senseTl(s)),
                   ),
                 ],
               ),
@@ -552,6 +552,10 @@ const _kMarkColors = [
 ];
 
 /// 화면 이름: 언어감각 급은 S1~S10(세션) — 커리큘럼 L 단계와 헷갈리지 않게(사용자 11-29). 내부 id·영상 주소는 `L<n>` 그대로.
+/// 문장 본문·독음 — 북부를 고른 사람에게는 북부판(tl_n·rd_n)이 있으면 그것(사용자 2026-12-03).
+String senseTl(Map<String, dynamic> s) => (AppPrefs.dialect == Dialect.north ? s['tl_n'] as String? : null) ?? s['tl'] as String;
+String? senseRd(Map<String, dynamic> s) => (AppPrefs.dialect == Dialect.north ? s['rd_n'] as String? : null) ?? s['rd'] as String?;
+
 String senseLabel(String id) => id.replaceFirst(RegExp(r'^L'), 'S');
 
 /// 화면에 보이는 세션 번호 = 원고에 놓인 차례(1부터). 서버 원고에서 차례를 바꾸거나 새 세션을 끼워도 번호가 차례대로 붙는다.
@@ -672,14 +676,14 @@ class _Memorize extends StatelessWidget {
                         TextSpan(
                           style: jaStyle,
                           children: markedSpans(
-                            sentences[i]['tl'] as String,
+                            senseTl(sentences[i]),
                             jaStyle,
                           ),
                         ),
                       ),
-                      if (sentences[i]['rd'] != null)
+                      if (senseRd(sentences[i]) != null)
                         Text(
-                          sentences[i]['rd'] as String,
+                          senseRd(sentences[i])!,
                           style: const TextStyle(
                             fontSize: 11.5,
                             color: _C.sumiLight,
@@ -702,7 +706,7 @@ class _Memorize extends StatelessWidget {
                   tooltip: tr('듣기'),
                   icon: const Icon(Icons.volume_up, color: _C.beni, size: 22),
                   onPressed: () => SpeechService.instance.speak(
-                    plainMarked(sentences[i]['tl'] as String),
+                    plainMarked(senseTl(sentences[i])),
                   ),
                 ),
               ],

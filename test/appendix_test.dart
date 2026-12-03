@@ -6,6 +6,24 @@ import 'package:vietnamese_universe/screens/appendix_screen.dart';
 import 'package:vietnamese_universe/screens/sense_course_screen.dart';
 
 void main() {
+  test('언어감각: 북부판 문장은 표시 번호가 남부와 같고 남부 어미가 남지 않는다', () {
+    final j = jsonDecode(File('assets/data/grammar/sense_course.json').readAsStringSync()) as Map<String, dynamic>;
+    final mark = RegExp(r'\{[^|}]+\|(\d+)\}');
+    var n = 0;
+    for (final lv in j['levels'] as List) {
+      for (final ls in (lv as Map)['lessons'] as List) {
+        for (final s in ((ls as Map)['sentences'] as List? ?? const [])) {
+          final tn = (s as Map)['tl_n'] as String?;
+          if (tn == null) continue;
+          n++;
+          expect([for (final m in mark.allMatches(tn)) m.group(1)], [for (final m in mark.allMatches(s['tl'] as String)) m.group(1)], reason: tn);
+          expect(RegExp(r'(^|[ {])(nha|hông|vậy|nè|tui)([ |}.,!?]|\$)', caseSensitive: false).hasMatch(tn), false, reason: tn);
+        }
+      }
+    }
+    expect(n, greaterThan(50));
+  });
+
   test('말하기 시험 낱말: 단원마다 묶음 이름과 낱말·뜻이 있다', () {
     final j = jsonDecode(File('assets/data/wordsets/opi_vi.json').readAsStringSync()) as Map<String, dynamic>;
     final units = (j['units'] as List).cast<Map<String, dynamic>>();

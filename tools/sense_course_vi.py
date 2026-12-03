@@ -238,9 +238,35 @@ def rd_of(tl, D, miss):
     return reading(plain(tl), D, miss)
 
 
+# 북부판 문장에서 손으로 정한 것(북부 영상 문장과 맞춤): 부모에게 답 = vâng, 반미 세는 말 = cái, 지명은 북쪽 것
+NORTH_FIX = [('Dạ {con|2} ra đây rồi.', 'Vâng, {con|2} ra đây rồi ạ.'), ('{ổ|1}', '{cái|1}'), ('ổ bánh mì', 'cái bánh mì'), ('Vũng Tàu', 'Hạ Long'), ('mấy ký', 'mấy cân'), ('hai ký', 'hai cân')]
+NORTH_READ = {'tao': '따오', 'tắc': '딱', 'cân': '껀', 'cốc': '꼭', 'vâng': '벙', 'hạ': '하', 'long': '롱', 'bát': '밧', 'quả': '꾸아', 'lợn': '런', 'đấy': '더이', 'nhỉ': '니', 'muộn': '무온', 'bố': '보', 'ấy': '어이', 'ơ': '어', 'ngõ': '응오',
+              'tầng': '떵', 'nghìn': '응인', 'mũ': '무', 'thìa': '티어', 'béo': '배오', 'ngã': '응아', 'thuyền': '투옌', 'tìm': '띰', 'mãi': '마이', 'đỗ': '도', 'rẽ': '래', 'dùng': '융', 'ngô': '응오', 'lễ': '레', 'tớ': '떠'}
+
+
+def add_north(s, D, miss, rough=False):
+    """문장에 북부판(tl_n·rd_n)을 붙인다 — 남부와 글자가 같으면 독음만 북부식으로."""
+    from north_words_vi import north
+    from finalize_vi import north_read
+    tl = s['tl']
+    if rough:   # mày 와 짝이 되는 말은 북부에서 tao
+        tl = re.sub(r'\btui\b', 'tao', tl); tl = re.sub(r'\bTui\b', 'Tao', tl)
+    for a, b in NORTH_FIX:
+        tl = tl.replace(a, b)
+    tl = north(tl)
+    rd = north_read(plain(tl), reading(plain(tl), D, miss))
+    if tl != s['tl']:
+        s['tl_n'] = tl
+    if rd != s['rd']:
+        s['rd_n'] = rd
+    return s
+
+
 def main():
     D = build_dict()
     D.update(READ)
+    for k, v in NORTH_READ.items():
+        D.setdefault(k, v)
     miss = set()
     levels = []
     gp = R / 'data/review/sense/grok_talk.json'  # Grok 이 새로 쓴 외울 대화(tools/grok_sense_vi.py take) — 있으면 그것을 쓴다
@@ -250,6 +276,11 @@ def main():
         sents = [{'who': w, 'tl': tl, 'rd': rd_of(tl, D, miss), 'ko': ko} for w, tl, ko in talk]
         mem = {'id': f'{lid}-talk', 'title': title, 'kind': 'memorize', 'video': '', 'note': NOTE.format(what), 'sentences': sents, 'footnotes': foot}
         pts = [{'head': h, 'tip': tip, 'sentences': [{'tl': a, 'rd': rd_of(a, D, miss), 'ko': b} for a, b in ss]} for h, tip, ss in ref]
+        rough = any(re.search(r'\bm[àầ]y\b', x['tl'].lower()) for x in sents)
+        for x in sents:
+            add_north(x, D, miss, rough)
+        for x in [y for p in pts for y in p['sentences']]:
+            add_north(x, D, miss)
         levels.append({'id': lid, 'title': ltitle, 'lessons': [mem, {'id': f'{lid}-ref', 'kind': 'ref', 'title': f'{ltitle} 한눈에', 'points': pts}]})
         for s in sents:
             a, b = MARK.findall(s['tl']), MARK.findall(s['ko'])
