@@ -173,7 +173,7 @@ class ScriptSync {
     final client = HttpClient()..connectionTimeout = const Duration(seconds: 8);
     try {
       final req = await client.getUrl(Uri.parse(url));
-      req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-vi/0.1');
+      req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-el/0.1');
       final res = await req.close().timeout(const Duration(seconds: 12));
       if (res.statusCode != 200) return null;
       return await res.transform(utf8.decoder).join();

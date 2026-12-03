@@ -245,7 +245,7 @@ class CustomScriptService {
     try {
       final req = await client.openUrl(method, Uri.parse(url));
       req.headers.contentType = ContentType.json;
-      req.headers.set('User-Agent', 'talkverse-vi-app/1.0');
+      req.headers.set('User-Agent', 'talkverse-el-app/1.0');
       // 로그인돼 있으면 Talkverse ID 토큰 — Worker 가 이용권(lang vi)을 확인해 2편째부터의 402 를 풀 수 있다(uk 세션에 요청, 2026-11-02)
       final at = Account.signedIn ? await Account.accessToken() : null;
       if (at != null) req.headers.set('Authorization', 'Bearer $at');
