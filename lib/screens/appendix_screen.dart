@@ -6,6 +6,7 @@ import '../account/entitlement.dart';
 import '../account/locks.dart';
 import '../core/theme.dart';
 import '../services/script_sync.dart';
+import 'opi_practice_screen.dart';
 import 'word_flashcard_screen.dart';
 import 'word_freq_screen.dart' show WordCardGrid;
 
@@ -205,10 +206,14 @@ class OpiScreen extends StatefulWidget {
 class _OpiScreenState extends State<OpiScreen> {
   static const unit = 20;
   List<Map<String, dynamic>>? _units;
+  List<Map<String, dynamic>> _topics = const [];
 
   @override
   void initState() {
     super.initState();
+    OpiPractice.load().then((t) {
+      if (mounted) setState(() => _topics = t);
+    }).catchError((_) {});
     ScriptSync.instance.load('wordsets/opi_vi.json').then((raw) {
       if (mounted) setState(() => _units = ((jsonDecode(raw) as Map<String, dynamic>)['units'] as List).cast<Map<String, dynamic>>());
     });
@@ -220,6 +225,44 @@ class _OpiScreenState extends State<OpiScreen> {
     final rows = <Widget>[];
     String? group;
     var ui = 0, ci = 0; // ci = 묶음 차례(잠금 판단)
+    // 실전연습 — 주제마다: 기본/업그레이드 고르기 → 한국어 질문 → 내 답안 → 외우기. 첫 주제만 맛보기.
+    if (_topics.isNotEmpty) {
+      rows.add(const Padding(
+        padding: EdgeInsets.fromLTRB(4, 16, 4, 8),
+        child: Text('실전연습 · 내 답안 만들기', style: TextStyle(color: AppTheme.muted, fontSize: 12.5, fontWeight: FontWeight.w700, letterSpacing: 0.5)),
+      ));
+      for (var i = 0; i < _topics.length; i++) {
+        final t = _topics[i];
+        final locked = Locks.opiUnit(i);
+        rows.add(Padding(
+          padding: const EdgeInsets.only(bottom: 8),
+          child: Material(
+            color: AppTheme.paper,
+            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14), side: const BorderSide(color: AppTheme.line)),
+            child: ListTile(
+              key: ValueKey('opi-practice-${t['id']}'),
+              shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+              leading: const Text('🎤', style: TextStyle(fontSize: 22)),
+              title: Text(t['title'] as String, style: const TextStyle(color: AppTheme.ink, fontSize: 14.5, fontWeight: FontWeight.w800)),
+              subtitle: Text((t['q'] as Map)['ko'] as String, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(color: AppTheme.muted, fontSize: 12.5)),
+              trailing: Icon(locked ? Icons.lock_outline : Icons.chevron_right, color: AppTheme.muted),
+              onTap: () async {
+                if (locked) {
+                  await Entitlement.showPaywall(context);
+                  if (mounted) setState(() {});
+                  return;
+                }
+                Navigator.push(context, MaterialPageRoute(builder: (_) => OpiPracticeScreen(topic: t)));
+              },
+            ),
+          ),
+        ));
+      }
+      rows.add(const Padding(
+        padding: EdgeInsets.fromLTRB(4, 14, 4, 0),
+        child: Text('주제별 낱말', style: TextStyle(color: AppTheme.ink, fontSize: 14, fontWeight: FontWeight.w800)),
+      ));
+    }
     for (final u in units ?? const <Map<String, dynamic>>[]) {
       ui++;
       if (u['group'] != group) {
@@ -263,13 +306,13 @@ class _OpiScreenState extends State<OpiScreen> {
     }
     return Scaffold(
       backgroundColor: AppTheme.washed,
-      appBar: AppBar(title: const Text('OPI · OPIc 낱말')),
+      appBar: AppBar(title: const Text('OPI · OPIc')),
       body: units == null
           ? const Center(child: CircularProgressIndicator(color: AppTheme.accent))
           : ListView(padding: const EdgeInsets.fromLTRB(16, 8, 16, 24), children: [
               const Padding(
                 padding: EdgeInsets.fromLTRB(4, 4, 4, 0),
-                child: Text('말하기 시험에 자주 나오는 주제별 낱말이에요. 묶음을 열면 그림 카드로 보고, 아래 버튼으로 플래시카드를 넘겨요. 첫 묶음은 누구나, 나머지는 「프로+OPI」 이용권으로 열려요.',
+                child: Text('실전연습에서는 한국어 질문에 답하면 내 답안이 만들어지고, 그 답안을 외워요. 낱말 묶음은 그림 카드와 플래시카드로 익혀요. 첫 주제와 첫 묶음은 누구나, 나머지는 「프로+OPI」 이용권으로 열려요.',
                     style: TextStyle(fontSize: 12.5, color: AppTheme.muted, height: 1.5)),
               ),
               ...rows,

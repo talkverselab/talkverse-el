@@ -487,7 +487,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
               '🎤',
               AppTheme.blue,
               'OPI · OPIc',
-              '주제별 낱말 · 그림 카드 · 플래시카드',
+              '실전연습(내 답안 만들기) · 주제별 낱말',
               (_) => const OpiScreen(),
               key: const ValueKey('home-opi'),
             ),

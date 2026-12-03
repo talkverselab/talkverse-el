@@ -3,9 +3,40 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:vietnamese_universe/screens/appendix_screen.dart';
+import 'package:vietnamese_universe/screens/opi_practice_screen.dart';
 import 'package:vietnamese_universe/screens/sense_course_screen.dart';
 
 void main() {
+  test('실전연습: 고른 답으로 베트남어·한국어 답안이 채워지고 조사가 받침에 맞는다', () {
+    final j = jsonDecode(File('assets/data/opi/practice_vi.json').readAsStringSync()) as Map<String, dynamic>;
+    final topics = (j['topics'] as List).cast<Map<String, dynamic>>();
+    expect(topics.length, greaterThanOrEqualTo(8));
+    for (final t in topics) {
+      final slots = {for (final s in t['slots'] as List) (s as Map)['id'] as String: s};
+      // 보기를 차례로 돌려 가며 모든 꼴을 채워 본다 — 빈 칸·중괄호가 남으면 안 된다
+      for (var k = 0; k < 7; k++) {
+        final ans = {
+          for (final s in t['slots'] as List)
+            (s as Map)['id'] as String: s['options'] == null ? 'Minsu' : ((s['options'] as List)[k % (s['options'] as List).length] as Map)['ko'] as String,
+        };
+        for (final lv in ['basic', 'upgraded']) {
+          for (final l in t[lv] as List) {
+            final vi = OpiPractice.fillVi((l as Map)['vi'] as String, slots, ans), ko = OpiPractice.fillKo(l['ko'] as String, slots, ans);
+            expect(RegExp(r'[{}\[\]]').hasMatch('$vi $ko'), false, reason: '$vi | $ko');
+            expect(vi.trim().isNotEmpty && ko.trim().isNotEmpty, true);
+          }
+        }
+      }
+    }
+    final home = topics.firstWhere((t) => t['id'] == 'home');
+    final slots = {for (final s in home['slots'] as List) (s as Map)['id'] as String: s};
+    final line = (home['basic'] as List).cast<Map>().firstWhere((l) => (l['ko'] as String).contains('{near}'));
+    expect(OpiPractice.fillKo(line['ko'] as String, slots, {'near': '공원'}), '집 근처에는 공원이 있습니다.');
+    expect(OpiPractice.fillKo(line['ko'] as String, slots, {'near': '큰 마트'}), '집 근처에는 큰 마트가 있습니다.');
+    expect(OpiPractice.batchim('10년'), isNot(0));
+    expect(OpiPractice.batchim('서울'), 8);
+  });
+
   test('언어감각: 북부판 문장은 표시 번호가 남부와 같고 남부 어미가 남지 않는다', () {
     final j = jsonDecode(File('assets/data/grammar/sense_course.json').readAsStringSync()) as Map<String, dynamic>;
     final mark = RegExp(r'\{[^|}]+\|(\d+)\}');
