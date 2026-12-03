@@ -4,7 +4,7 @@
 # 덮어 설치 조건: 서명 SHA-1 이 아래 값과 같고, 빌드 번호가 폰에 깔린 것보다 커야 한다(CLAUDE.md §1·§5).
 set -euo pipefail
 APP_NAME="그리스어유니버스"
-SIGN_SHA1="9cc4bc932638be43a3982df20b71c4750288476b"
+SIGN_SHA1="72080258f3b8ebac2c9293fb7dbee3377e77e7bb"  # M6 debug.keystore(Doppler ANDROID_DEBUG_KEYSTORE_B64) — build 2 와 같은 키. vi 키 값이 남아 있던 것을 12-03 고침
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 
 APK="$(ls -t "$ROOT"/build/app/outputs/flutter-apk/*release*.apk 2>/dev/null | head -1 || true)"
