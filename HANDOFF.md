@@ -23,3 +23,5 @@ _2026-12-03 시작. 사용자 지시 「베트남어 최신 빌드 가져와서 
 - 진행률 페이지 「그리스어 절벽구간과 진행률」 https://claude.ai/artifact/QzRQKfNv1MgypjKbD8uHUQ (slug c2469f55-7480-4727-8241-86f91a1ec105) — `python3 tools/review/progress_el.py <출력.html>` 로 만들고 publish_files 로 올린다.
 - 회화 방식: Claude 밑글 → GB10 젬마(uk 「젬마 시작」 뒤, 소수언어 차례) → 젬마 변형을 Claude 가 고쳐 확정(줄마다 출처) → Gemini 검수(M4 크롬 9268 `~/chrome-gemini-el`) → 커밋. 절벽 커버율을 편마다 세고, 끝나면 진행률 페이지에 구간별 커버율 표.
 - 글꼴은 Inter(그리스 문자 포함). 독음 κ π τ = ㄲ ㅃ ㄸ.
+- 12-03 L1 밑글 20편(160줄) `data/newconv/draft/l1.txt`, 계획 `data/newconv/plan_l1.tsv`. 커버율 `~/corpus/el/venv/bin/python tools/newconv/coverage_el.py data/newconv/draft/l1.txt --ep --miss L1` → L0 95.1% · L1 81.0%(170/210). 이름은 `data/newconv/names.txt` 에 넣어 셈에서 뺀다.
+- 젬마: `python3 tools/newconv/gemma_para_el.py data/newconv/draft/l1.txt` → `data/newconv/gemma/<id>.json`. **uk 「젬마 시작」 뒤에만** 돌리고, 다 받으면 uk 에 「젬마 끝」. 검토본은 `data/newconv/review/l1.txt`(줄 끝에 출처 gemma / gemma+claude / draft) → Gemini 검수 → 커밋.
