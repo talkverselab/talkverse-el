@@ -20,7 +20,7 @@ class EpisodeWordIntro extends StatefulWidget {
   const EpisodeWordIntro({super.key, required this.dialogue, required this.onDone, this.words});
 
   static const _soundKey = 'word_intro_sound';
-  static const l0End = 120;
+  static const l0End = 41; // 그리스어 L0 끝 순위
   static Map<String, int>? _rank;
 
   /// 절벽 낱말 순위(낱말 → 순위). 서버 원고가 새것이면 그것을 쓴다.

@@ -22,8 +22,8 @@ class QWord {
   const QWord(this.rank, this.vi, this.rd, this.ko);
 }
 
-/// 단계별 끝 순위(절벽 v2 — word_freq_screen kCliffs: R2 끝 115, R4 끝 362).
-const kQuizStages = [('핵심', '1-115위', 115), ('중급까지', '1-362위', 362), ('전체', '1-2,000위', 2000)];
+/// 단계별 끝 순위(그리스어 절벽 — word_freq_screen kCliffs: L1 끝 253, L2 끝 824, L3 끝 1,518).
+const kQuizStages = [('L0~L1', '1-253위', 253), ('L2까지', '1-824위', 824), ('전체', '1-1,518위', 1518)];
 
 // 성조: 0 없음 · 1 huyền(`) · 2 sắc(´) · 3 hỏi(?) · 4 ngã(~) · 5 nặng(.)
 const _toneRows = [
@@ -89,7 +89,7 @@ class WordQuizHome extends StatelessWidget {
       backgroundColor: AppTheme.washed,
       appBar: AppBar(backgroundColor: AppTheme.washed, foregroundColor: AppTheme.ink, elevation: 0, title: const Text('단어 퀴즈')),
       body: ListView(padding: EdgeInsets.fromLTRB(16, 8, 16, 24 + bottomInset(context)), children: [
-        const Text('뜻 고르기와 성조 표기 고르기, 10문제씩. 틀린 단어는 다음에 먼저 나와요.', style: TextStyle(fontSize: 13, color: AppTheme.muted)),
+        const Text('뜻 고르기 10문제씩. 틀린 단어는 다음에 먼저 나와요.', style: TextStyle(fontSize: 13, color: AppTheme.muted)),
         const SizedBox(height: 14),
         for (var i = 0; i < kQuizStages.length; i++)
           Padding(

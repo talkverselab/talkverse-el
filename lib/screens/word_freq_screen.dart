@@ -13,7 +13,7 @@ import '../services/content_sync.dart';
 import '../core/embed_env.dart';
 import '../services/achievements.dart';
 
-/// 절벽 단어 — 자주 쓰는 낱말 1~2,888위를 절벽구간(L0A·L0B·L1~L4, 내부 키 R1~R6)별 20어 단원으로, 낱말은 네모 타일로 보여 준다(2026-11-07 공통 개편).
+/// 절벽 단어 — 자주 쓰는 낱말 1~1,518위를 절벽구간(L0~L3, 내부 키 R1~R4)별 20어 단원으로, 낱말은 네모 타일로 보여 준다(2026-11-07 공통 개편).
 /// 「회화 단어 포함」이면 회화 레마 중 2,000위 밖이고 단어 DB 에 있는 것이 「회화」 구간으로 뒤에 붙는다.
 /// 빈도표와 회화 레마 목록은 합치지 않고 화면에서만 잇는다. 자료 = `tools/freq/build_word_freq_vi.py`.
 class WordFreqScreen extends StatefulWidget {
@@ -23,11 +23,11 @@ class WordFreqScreen extends StatefulWidget {
   State<WordFreqScreen> createState() => _WordFreqScreenState();
 }
 
-/// 절벽구간 끝 순위(2026-12-02 확정, 낱말 단위): L0A 93 · L0B 120 · L1 525 · L2 879 · L3 1,688 · L4 2,888(학습 범위 끝).
-/// 자료 = assets/data/cliff/(tools/freq/build_cliff_app_vi.py, 서버 원고로도 받는다).
-const kCliffs = [120, 525, 879, 1688]; // L0 · L1 · L2 · L3 끝 순위(L4 = 2,888까지). L0A·L0B 구분은 화면에서 뺌(사용자 2026-12-03)
-const kWordCap = 2888;
-const kCapPct = 95.9;
+/// 그리스어 절벽구간 끝 순위(2026-12-03, 모집단 상위 2,500 원형 — 사용자 확정 전): L0A 29 · L0B 41 · L1 253 · L2 824 · L3 1,518(학습 범위 끝). 소수언어라 L4 없음.
+/// 자료 = assets/data/cliff/(tools/freq/cliff_el.py, 서버 원고로도 받는다). 모집단을 바꾸면 이 숫자도 함께 바꾼다.
+const kCliffs = [41, 253, 824]; // L0 · L1 · L2 끝 순위(L3 = 1,518까지). L0A·L0B 구분은 화면에서 뺌
+const kWordCap = 1518;
+const kCapPct = 92.6;
 const kUnit = 20;
 
 /// 단계 색 — 앱 톤의 파스텔(바탕) + 같은 계열 진한 글자.
@@ -41,7 +41,7 @@ const _regionColors = {
 };
 
 /// 화면 이름: 내부 키 R1~R5 → L0·L1·L2·L3·L4.
-const kCliffNames = ['L0', 'L1', 'L2', 'L3', 'L4'];
+const kCliffNames = ['L0', 'L1', 'L2', 'L3'];
 String cliffLabel(String region) => region.startsWith('R') ? kCliffNames[int.parse(region.substring(1)) - 1] : region;
 
 String regionOf(int rank) {
@@ -210,7 +210,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
           children: [
             Text('절벽 단어', style: TextStyle(color: AppTheme.ink, fontSize: 16, fontWeight: FontWeight.w800)),
             SizedBox(height: 2),
-            Text('자주 쓰는 낱말 2,888개 · 분야별 묶음 · 묶음마다 플래시카드', style: TextStyle(color: AppTheme.muted, fontSize: 10.5)),
+            Text('자주 쓰는 낱말 1,518위까지 · 분야별 묶음 · 묶음마다 플래시카드', style: TextStyle(color: AppTheme.muted, fontSize: 10.5)),
           ],
         ),
       ),
