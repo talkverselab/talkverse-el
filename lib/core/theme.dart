@@ -41,7 +41,7 @@ class AppTheme {
   static const rXl = 18.0;
 
   /// 제목·본문 = Be Vietnam Pro(베트남어 전용 설계, 2026-11-02). 한국어는 폴백(Noto)이 처리.
-  static String get fontFamily => fontName('BeVietnamPro');
+  static String get fontFamily => fontName('Inter');
 
   /// 모노 강조(키커·카운트·칩) = Source Code Pro.
   static String get mono => fontName('SourceCodePro');

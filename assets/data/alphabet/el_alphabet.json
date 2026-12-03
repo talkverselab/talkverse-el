@@ -1,0 +1,253 @@
+{
+  "meta": {
+    "title": "그리스어 알파벳",
+    "dialect": "",
+    "letterCount": 24,
+    "toneCount": 0,
+    "note": "현대 그리스어 표준(아테네) 발음 기준 근사 표기. 성조는 없고 강세(´)가 있다 — 강세는 el_sounds.json 의 stress 칸. audio 는 비어 있다(기기 음성으로 읽음). 한글 표기 규칙(현대 그리스어 아테네 표준 발음 기준, 이 앱 전체 공통): 모음 α 아 · ε/αι 에 · ι/η/υ/ει/οι/υι 이 · ο/ω 오 · ου 우. κ π τ 는 바람 없는 소리라 된소리 ㄲ ㅃ ㄸ. β ㅂ(실제 v) · φ ㅍ(실제 f) · θ ㅆ(실제 영어 think 의 th) · σ ㅅ(낱말 끝 「스」, 울림 자음 앞 ㅈ) · δ ㄷ(실제 영어 this 의 th) · γ ㄱ(실제 갈아 내는 [ɣ], ε·ι 소리 앞 「이」 계열: γεια 야) · χ ㅎ · ζ ㅈ · λ ㄹ(모음 사이 ㄹㄹ) · ρ ㄹ · μ ㅁ · ν ㄴ · ξ 크스 · ψ 프스. μπ ㅂ · ντ ㄷ · γκ ㄱ(낱말 가운데 ㅇ받침+ㄱ) · γγ ㅇ받침+ㄱ · γχ ㅇ받침+ㅎ · τσ ㅊ · τζ ㅈ. αυ/ευ 는 뒤 소리에 따라 아브·아프/에브·에프. 한글은 θ/σ, δ/ντ, β/μπ, γ/γκ, ζ/τζ 를 가르지 못하고 강세 자리도 못 보이므로 그 차이는 각 칸 설명과 그리스 글자의 강세 부호(´)로 익힌다."
+  },
+  "letters": [
+    {
+      "upper": "Α",
+      "lower": "α",
+      "name": "άλφα",
+      "ko": "아",
+      "type": "vowel",
+      "example": "αλλά",
+      "exampleKo": "하지만",
+      "audio": ""
+    },
+    {
+      "upper": "Β",
+      "lower": "β",
+      "name": "βήτα",
+      "ko": "브(v)",
+      "type": "consonant",
+      "example": "βλέπω",
+      "exampleKo": "보다",
+      "audio": ""
+    },
+    {
+      "upper": "Γ",
+      "lower": "γ",
+      "name": "γάμα",
+      "ko": "그(갈아서)",
+      "type": "consonant",
+      "example": "γάλα",
+      "exampleKo": "우유",
+      "audio": ""
+    },
+    {
+      "upper": "Δ",
+      "lower": "δ",
+      "name": "δέλτα",
+      "ko": "드(this 의 th)",
+      "type": "consonant",
+      "example": "δύο",
+      "exampleKo": "둘",
+      "audio": ""
+    },
+    {
+      "upper": "Ε",
+      "lower": "ε",
+      "name": "έψιλον",
+      "ko": "에",
+      "type": "vowel",
+      "example": "εγώ",
+      "exampleKo": "나",
+      "audio": ""
+    },
+    {
+      "upper": "Ζ",
+      "lower": "ζ",
+      "name": "ζήτα",
+      "ko": "즈(z)",
+      "type": "consonant",
+      "example": "ζω",
+      "exampleKo": "살다",
+      "audio": ""
+    },
+    {
+      "upper": "Η",
+      "lower": "η",
+      "name": "ήτα",
+      "ko": "이",
+      "type": "vowel",
+      "example": "η",
+      "exampleKo": "그(여성 관사)",
+      "audio": ""
+    },
+    {
+      "upper": "Θ",
+      "lower": "θ",
+      "name": "θήτα",
+      "ko": "쓰(think 의 th)",
+      "type": "consonant",
+      "example": "θέλω",
+      "exampleKo": "원하다",
+      "audio": ""
+    },
+    {
+      "upper": "Ι",
+      "lower": "ι",
+      "name": "γιώτα",
+      "ko": "이",
+      "type": "vowel",
+      "example": "τι",
+      "exampleKo": "무엇",
+      "audio": ""
+    },
+    {
+      "upper": "Κ",
+      "lower": "κ",
+      "name": "κάπα",
+      "ko": "끄",
+      "type": "consonant",
+      "example": "καλά",
+      "exampleKo": "잘",
+      "audio": ""
+    },
+    {
+      "upper": "Λ",
+      "lower": "λ",
+      "name": "λάμδα",
+      "ko": "르(l)",
+      "type": "consonant",
+      "example": "λέω",
+      "exampleKo": "말하다",
+      "audio": ""
+    },
+    {
+      "upper": "Μ",
+      "lower": "μ",
+      "name": "μι",
+      "ko": "므",
+      "type": "consonant",
+      "example": "μου",
+      "exampleKo": "나의",
+      "audio": ""
+    },
+    {
+      "upper": "Ν",
+      "lower": "ν",
+      "name": "νι",
+      "ko": "느",
+      "type": "consonant",
+      "example": "ναι",
+      "exampleKo": "네",
+      "audio": ""
+    },
+    {
+      "upper": "Ξ",
+      "lower": "ξ",
+      "name": "ξι",
+      "ko": "크스",
+      "type": "consonant",
+      "example": "ξέρω",
+      "exampleKo": "알다",
+      "audio": ""
+    },
+    {
+      "upper": "Ο",
+      "lower": "ο",
+      "name": "όμικρον",
+      "ko": "오",
+      "type": "vowel",
+      "example": "όχι",
+      "exampleKo": "아니요",
+      "audio": ""
+    },
+    {
+      "upper": "Π",
+      "lower": "π",
+      "name": "πι",
+      "ko": "쁘",
+      "type": "consonant",
+      "example": "πού",
+      "exampleKo": "어디",
+      "audio": ""
+    },
+    {
+      "upper": "Ρ",
+      "lower": "ρ",
+      "name": "ρο",
+      "ko": "르(r, 혀 튕김)",
+      "type": "consonant",
+      "example": "ρωτάω",
+      "exampleKo": "묻다",
+      "audio": ""
+    },
+    {
+      "upper": "Σ",
+      "lower": "σ, ς",
+      "name": "σίγμα",
+      "ko": "스 (낱말 끝은 ς)",
+      "type": "consonant",
+      "example": "σας",
+      "exampleKo": "당신의",
+      "audio": "",
+      "note": "σ 는 낱말 첫머리·가운데, ς 는 낱말 끝에만 씁니다(소리는 같은 s). 예: σας, πώς."
+    },
+    {
+      "upper": "Τ",
+      "lower": "τ",
+      "name": "ταυ",
+      "ko": "뜨",
+      "type": "consonant",
+      "example": "τι",
+      "exampleKo": "무엇",
+      "audio": ""
+    },
+    {
+      "upper": "Υ",
+      "lower": "υ",
+      "name": "ύψιλον",
+      "ko": "이",
+      "type": "vowel",
+      "example": "πολύ",
+      "exampleKo": "매우",
+      "audio": ""
+    },
+    {
+      "upper": "Φ",
+      "lower": "φ",
+      "name": "φι",
+      "ko": "프(f)",
+      "type": "consonant",
+      "example": "φίλος",
+      "exampleKo": "친구",
+      "audio": ""
+    },
+    {
+      "upper": "Χ",
+      "lower": "χ",
+      "name": "χι",
+      "ko": "흐(목에서)",
+      "type": "consonant",
+      "example": "χαρά",
+      "exampleKo": "기쁨",
+      "audio": ""
+    },
+    {
+      "upper": "Ψ",
+      "lower": "ψ",
+      "name": "ψι",
+      "ko": "프스",
+      "type": "consonant",
+      "example": "ψωμί",
+      "exampleKo": "빵",
+      "audio": ""
+    },
+    {
+      "upper": "Ω",
+      "lower": "ω",
+      "name": "ωμέγα",
+      "ko": "오",
+      "type": "vowel",
+      "example": "ώρα",
+      "exampleKo": "시간",
+      "audio": ""
+    }
+  ],
+  "tones": []
+}

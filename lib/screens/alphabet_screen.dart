@@ -3,7 +3,6 @@ import 'package:audioplayers/audioplayers.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
-import '../core/app_prefs.dart';
 import '../core/embed_env.dart';
 import '../core/speech_service.dart';
 import '../core/theme.dart';
@@ -29,6 +28,7 @@ class AlphabetScreen extends StatefulWidget {
 const _placeKo = {
   'bilabial': '두 입술',
   'labiodental': '아랫입술 + 윗니',
+  'dental': '혀끝 + 윗니(이 사이)',
   'alveolar': '혀끝 + 윗잇몸',
   'retroflex': '말아 올린 혀끝 + 잇몸 뒤',
   'palatal': '혓바닥 + 센입천장',
@@ -38,6 +38,7 @@ const _placeKo = {
 const _placeArtic = {
   'bilabial': Artic.lips,
   'labiodental': Artic.teeth,
+  'dental': Artic.teeth,
   'alveolar': Artic.alveolar,
   'retroflex': Artic.retroflex,
   'palatal': Artic.palate,
@@ -46,19 +47,22 @@ const _placeArtic = {
 };
 // 발음(IPA) → 입 단면 그림(assets/images/sagittal/<이름>.svg — 혀·입술 모양이 그 소리대로 그려진 CC0 조음도).
 const _sagittal = {
+  // 그리스어
+  'b': 'b', 'd': 'd', 'g': 'g', 'θ': 'th', 'ð': 'dh', 'ɾ': 'd', 'r': 'd', 'ts': 't', 'dz': 'd', 'ks': 'k', 'ps': 'p', 'ŋg': 'ng', 'ŋx': 'ng', 'ç': 'x', 'ʝ': 'j_fric',
   'ɓ': 'b', 'm': 'm', 'p': 'p', 'f': 'f', 'v': 'v', 'ɗ': 'd', 't': 't', 'tʰ': 't', 'n': 'n', 'l': 'd',
   's': 's_laminal', 'z': 'z_laminal', 'ʂ': 'sh_apical', 'ʈ': 'retroflex', 'ɹ': 'retroflex',
   'c': 'c', 'tɕ': 'c', 'ɲ': 'nj', 'j': 'j_fric', 'k': 'k', 'ɣ': 'g', 'x': 'x', 'ŋ': 'ng', 'w': 'u', 'kw': 'k', 'h': 'neutral',
 };
 // 모음 칸 → 입 단면 그림(true = 딱 그 소리의 그림이 없어 가장 가까운 소리의 그림)
 const _vowelFace = {
-  'v_a': ('a_vowel', false), 'v_aw': ('a_vowel', false), 'v_e': ('eh_vowel', false), 'v_i': ('i_vowel', false), 'v_y': ('i_vowel', false), 'v_u': ('u', false),
-  'v_ee': ('ih_vowel', true), 'v_o': ('uh_vowel', true), 'v_oo': ('uh_vowel', true), 'v_aa': ('neutral', true), 'v_ow': ('neutral', true), 'v_uw': ('neutral', true),
+  'v_alpha': ('a_vowel', false), 'vd_ai': ('eh_vowel', false), 'v_epsilon': ('eh_vowel', false),
+  'v_iota': ('i_vowel', false), 'v_eta': ('i_vowel', false), 'v_upsilon': ('i_vowel', false), 'vd_ei': ('i_vowel', false), 'vd_oi': ('i_vowel', false),
+  'v_omicron': ('uh_vowel', true), 'v_omega': ('uh_vowel', true), 'vd_ou': ('u', false),
 };
 // 모음 칸 → 모음 위치 그림의 자리
 const _vowelSpot = {
-  'v_a': 'a', 'v_aw': 'a', 'v_aa': 'ə', 'v_e': 'ɛ', 'v_ee': 'e', 'v_i': 'i', 'v_y': 'i',
-  'v_o': 'ɔ', 'v_oo': 'o', 'v_ow': 'ɤ', 'v_u': 'u', 'v_uw': 'ɯ',
+  'v_alpha': 'a', 'v_epsilon': 'e', 'vd_ai': 'e', 'v_iota': 'i', 'v_eta': 'i', 'v_upsilon': 'i', 'vd_ei': 'i', 'vd_oi': 'i',
+  'v_omicron': 'o', 'v_omega': 'o', 'vd_ou': 'u',
 };
 
 class _AlphabetScreenState extends State<AlphabetScreen> {
@@ -66,7 +70,7 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
   AudioPlayer? _player; // 처음 소리를 낼 때 만든다
   int _step = 1; // 1 모양이 다른 글자 · 2 소리가 다른 글자 · 3 나머지
   int _i = 0; // 그 단계의 글자 띠에서 고른 칸
-  bool _south = AppPrefs.isSouth;
+  static const bool _south = true; // 그리스어는 표준 발음 하나(남부·북부 구분 없음)
 
   @override
   void initState() {
@@ -92,26 +96,14 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
     if (!auto) _touched = true;
     Achieve.mark('alpha', u.key); // 들어 본 칸 — 달성률
     if (AlphabetScreen.muted) return;
-    try {
-      final p = _player ??= (AudioPlayer()..audioCache = AudioCache(prefix: audioPrefix));
-      await p.stop();
-      await p.play(AssetSource(u.audio(_south)));
-    } catch (_) {
-      SpeechService.instance.speak(u.example); // 소리 파일이 없으면 기기 음성
-    }
+    SpeechService.instance.speak(u.example); // 그리스어는 녹음이 없어 기기 음성으로 읽는다
   }
 
   /// 예시 낱말 하나를 읽는다.
   Future<void> _say(SoundWord w) async {
     _touched = true;
     if (AlphabetScreen.muted) return;
-    try {
-      final p = _player ??= (AudioPlayer()..audioCache = AudioCache(prefix: audioPrefix));
-      await p.stop();
-      await p.play(AssetSource(w.audio(_south)));
-    } catch (_) {
-      SpeechService.instance.speak(w.w);
-    }
+    SpeechService.instance.speak(w.w);
   }
 
   @override
@@ -120,18 +112,6 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
       backgroundColor: AppTheme.card,
       appBar: AppBar(
         title: const Text('글자와 발음', style: TextStyle(fontWeight: FontWeight.w800, letterSpacing: -0.4)),
-        actions: [
-          Padding(
-            padding: const EdgeInsets.only(right: 10),
-            child: SegmentedButton<bool>(
-              style: const ButtonStyle(visualDensity: VisualDensity.compact),
-              segments: const [ButtonSegment(value: true, label: Text('남부')), ButtonSegment(value: false, label: Text('북부'))],
-              selected: {_south},
-              showSelectedIcon: false,
-              onSelectionChanged: (s) => setState(() => _south = s.first),
-            ),
-          ),
-        ],
       ),
       body: FutureBuilder<(List<(String, String)>, List<SoundUnit>)>(
         future: _future,
@@ -212,7 +192,7 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
           scrollDirection: Axis.horizontal,
           padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 12),
           itemCount: units.length,
-          separatorBuilder: (_, i) => SizedBox(width: units[i].group != units[i + 1].group && _step == 3 ? 22 : 8), // 3단계는 글자·끝소리·성조 사이를 띄운다
+          separatorBuilder: (_, i) => SizedBox(width: units[i].group != units[i + 1].group && _step == 4 ? 22 : 8), // 4단계는 두 글자 소리·강세 묶음 사이를 띄운다
           itemBuilder: (_, i) {
             final on = i == _i;
             return GestureDetector(
@@ -251,10 +231,10 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
         child: Row(children: [
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text('${u.glyph} · ${u.group == 'tone' ? '성조 ${u.name}' : u.group == 'final' ? '끝소리' : u.name}',
+              Text('${u.glyph} · ${u.group == 'stress' ? '강세 · ${u.name}' : u.name}',
                   style: const TextStyle(fontSize: 17, fontWeight: FontWeight.bold, color: AppTheme.accentInk)),
               const SizedBox(height: 2),
-              Text('IPA [${u.ipa(_south)}] · ${_south ? '남부' : '북부'}',
+              Text('IPA [${u.ipa(_south)}]',
                   style: TextStyle(fontSize: 12, color: AppTheme.ink2, fontFamily: AppTheme.mono)),
             ]),
           ),
@@ -265,7 +245,7 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
   /// 윗줄 셋(큰 글자·작은 글자·한글로) + 아랫줄 넓게(예시 낱말, 강조 테두리).
   Widget _cells(SoundUnit u) {
     const h = 104.0;
-    final letter = u.group == 'vowel' || u.group == 'consonant' || u.group == 'digraph';
+    final letter = u.group == 'vowel' || u.group == 'consonant' || u.group == 'digraph' || u.group == 'vdigraph' || u.group == 'avev';
     final cap = u.glyph.isEmpty ? '' : u.glyph[0].toUpperCase() + u.glyph.substring(1);
     final ko = u.koSim.replaceAll(RegExp(r'^남부 |·.*$'), '');
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
@@ -425,7 +405,7 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
     final vf = _vowelFace[u.key];
     final svg = vowel ? vf?.$1 : _sagittal[u.ipa(_south)];
     const cap = TextStyle(fontSize: 11.5, color: AppTheme.muted);
-    return _box(Icons.place_outlined, vowel ? '입 모양과 혀의 자리' : '소리 나는 곳(${_south ? '남부' : '북부'}) · ${_placeKo[place]}', [
+    return _box(Icons.place_outlined, vowel ? '입 모양과 혀의 자리' : '소리 나는 곳 · ${_placeKo[place] ?? place}', [
       if (svg != null) ...[
         Center(child: _face(svg, place: vowel ? 'vowel' : place)),
         Padding(
@@ -436,10 +416,10 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
       if (vowel) ...[
         const SizedBox(height: 8),
         Center(child: ConstrainedBox(constraints: const BoxConstraints(maxWidth: 300), child: VowelChart(vowel: _vowelSpot[u.key] ?? 'a', color: AppTheme.accent))),
-      ] else if (svg == null)
+      ] else if (svg == null && _placeArtic[place] != null)
         Center(child: ConstrainedBox(constraints: const BoxConstraints(maxWidth: 300), child: MouthSection(place: _placeArtic[place]!, color: AppTheme.accent))),
       const SizedBox(height: 6),
-      Center(child: Text('IPA  남부 [${u.ipaS}] · 북부 [${u.ipaN}]', style: TextStyle(fontSize: 13, color: AppTheme.ink2, fontFamily: AppTheme.mono))),
+      Center(child: Text('IPA  [${u.ipaS}]', style: TextStyle(fontSize: 13, color: AppTheme.ink2, fontFamily: AppTheme.mono))),
     ]);
   }
 

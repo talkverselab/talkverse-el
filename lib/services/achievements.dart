@@ -172,7 +172,7 @@ class Achieve {
     ];
     bool has(String k) => areas.any((a) => a.key == k && a.complete);
     final badges = [
-      AchBadge('alpha1', '🔡', '낯선 글자 7개', '글자와 발음 1단계를 모두 듣기', step1.isNotEmpty && alphaSeen.containsAll(step1)),
+      AchBadge('alpha1', '🔡', '낯선 글자 10개', '글자와 발음 1단계를 모두 듣기', step1.isNotEmpty && alphaSeen.containsAll(step1)),
       AchBadge('alpha', '🔤', '글자 박사', '글자와 발음을 모두 듣기', has('alpha')),
       AchBadge('kb1', '⌨️', '첫 타자', '키보드 연습 한 묶음 끝내기', kbDone >= 1),
       AchBadge('kb', '🖋️', '타자 완주', '키보드 연습을 모두 끝내기', has('keyboard')),

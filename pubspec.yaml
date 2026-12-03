@@ -61,21 +61,20 @@ flutter_launcher_icons:
 flutter:
   uses-material-design: true
 
-  # 본문·제목 = Be Vietnam Pro(베트남어 전용 설계 — 성조 2단 쌓임·đ ơ ư 또렷, OFL; 사용자 결정 2026-11-02 "좋은거 하나로").
-  # 옛 Raleway 는 latin 서브셋이라 ạ ậ ề 같은 성조 글자가 없어 시스템 폰트와 섞여 보였다.
+  # 본문·제목 = Inter(라틴·그리스 문자 모두 갖춤, OFL — 2026-12-03 그리스어앱: Be Vietnam Pro 에는 그리스 문자가 없음).
   # 한국어 글리프는 시스템 폴백(Noto)이 처리. 모노 강조 = Source Code Pro.
   fonts:
-    - family: BeVietnamPro
+    - family: Inter
       fonts:
-        - asset: assets/fonts/BeVietnamPro-Regular.ttf
+        - asset: assets/fonts/Inter-Regular.ttf
           weight: 400
-        - asset: assets/fonts/BeVietnamPro-Medium.ttf
+        - asset: assets/fonts/Inter-Medium.ttf
           weight: 500
-        - asset: assets/fonts/BeVietnamPro-SemiBold.ttf
+        - asset: assets/fonts/Inter-SemiBold.ttf
           weight: 600
-        - asset: assets/fonts/BeVietnamPro-Bold.ttf
+        - asset: assets/fonts/Inter-Bold.ttf
           weight: 700
-        - asset: assets/fonts/BeVietnamPro-ExtraBold.ttf
+        - asset: assets/fonts/Inter-ExtraBold.ttf
           weight: 800
     - family: SourceCodePro
       fonts:
