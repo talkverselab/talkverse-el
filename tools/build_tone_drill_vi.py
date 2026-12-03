@@ -166,6 +166,71 @@ def phrases():
     return out
 
 
+# 세 음절 연습(사용자 2026-12-03 「성조연습에 3음절 연습도」) — 자주 쓰는 세 음절 덩어리, 앞 음절 성조별 8개(묶음 2개). 남·북 어디서나 쓰는 말만.
+TRI = """bao nhiêu tiền|얼마예요
+không có gì|천만에요
+cà phê sữa|연유 커피
+đi làm về|일 마치고 오다
+ăn cơm chưa|밥 먹었어?
+ra sân bay|공항에 가다
+ba mươi phút|삼십 분
+đi du lịch|여행 가다
+nhà vệ sinh|화장실
+người Hàn Quốc|한국 사람
+người Việt Nam|베트남 사람
+bình thường thôi|그냥 그래
+mười lăm phút|십오 분
+bàn bên kia|저쪽 테이블
+rồi tính sau|나중에 생각하자
+về nhà thôi|집에 가자
+nói tiếng Việt|베트남어를 하다
+cái này ngon|이거 맛있다
+sáng mai gặp|내일 아침에 봐
+bánh mì thịt|고기 반미
+khách sạn này|이 호텔
+tính tiền đi|계산해 주세요
+chúc ngủ ngon|잘 자
+số điện thoại|전화번호
+cảm ơn nhiều|정말 고마워
+phở bò tái|살짝 익힌 소고기 쌀국수
+hỏi một chút|좀 물어볼게요
+để xem sao|어디 보자
+chỉ đường giúp|길 좀 알려 줘
+ở gần đây|이 근처에
+cả ngày nay|오늘 하루 종일
+thử một lần|한번 해 보다
+cũng được thôi|그래도 돼
+đã ăn rồi|이미 먹었어
+sẽ quay lại|다시 올게
+mỗi buổi sáng|매일 아침
+sữa đậu nành|두유
+vẫn còn sớm|아직 일러
+dễ thương quá|너무 귀엽다
+nghĩ lại đi|다시 생각해 봐
+một chút thôi|조금만
+đẹp quá đi|너무 예쁘다
+được không ạ|될까요?
+chợ Bến Thành|벤탄 시장
+hẹn gặp lại|또 만나
+bạn tên gì|이름이 뭐야?
+mệt quá rồi|너무 피곤해
+một cái nữa|하나 더"""
+TRI_READ = {'bến': '벤', 'thành': '탄', 'nành': '난', 'lịch': '릭', 'tái': '따이', 'vệ': '베'}
+
+
+def tri(D):
+    by = collections.defaultdict(list); miss = []
+    for line in TRI.split('\n'):
+        vi, ko = line.split('|'); syl = [core(w) for w in vi.split()]
+        rd = [D.get(x) or TRI_READ.get(x) for x in syl]
+        if None in rd:
+            miss.append(vi); continue
+        by[tone(syl[0])].append({'vi': vi, 'rd': ' '.join(rd), 'ko': ko, 't': [tone(x) for x in syl]})
+    if miss:
+        sys.exit('세 음절 독음 없음: ' + ', '.join(miss))
+    return [{'first': t, 'rounds': [{'words': by[t][j:j + 4]} for j in range(0, len(by[t]), 4)]} for t in sorted(by)]
+
+
 def main():
     ws, miss = words()
     cells = collections.defaultdict(list)
@@ -184,7 +249,7 @@ def main():
             rounds.append({'words': [{x: w[x] for x in ('vi', 'rd', 'ko', 't')} for w in grp],
                            'sentence': {d: pick(k, grp, cands[d], used[d]) for d in WAV}})
         combos.append({'cell': k, 'rounds': rounds})
-    out = {'_meta': '성조연습 자료 — tools/build_tone_drill_vi.py 가 만든다(손으로 고치지 말 것)', 'phrases': phrases(), 'combos': combos}
+    out = {'_meta': '성조연습 자료 — tools/build_tone_drill_vi.py 가 만든다(손으로 고치지 말 것)', 'phrases': phrases(), 'tri': tri(readings()), 'combos': combos}
     json.dump(out, open(f'{ROOT}/assets/data/tone_drill.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     nr = sum(len(c['rounds']) for c in combos)
     print('낱말', len(ws), '독음 없어 뺌', miss, '| 조합', len(combos), '묶음', nr, '뺀 칸', skipped)

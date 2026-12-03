@@ -481,6 +481,16 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
               key: const ValueKey('home-keyboard'),
               ach: 'keyboard',
             ),
+            _sec('말하기 시험'),
+            _row(
+              context,
+              '🎤',
+              AppTheme.blue,
+              'OPI · OPIc',
+              '주제별 낱말 · 그림 카드 · 플래시카드',
+              (_) => const OpiScreen(),
+              key: const ValueKey('home-opi'),
+            ),
             _sec('부록'),
             _row(
               context,

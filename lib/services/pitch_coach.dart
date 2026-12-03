@@ -97,8 +97,11 @@ class DrillPhraseSet {
 }
 
 class ToneDrillData {
-  ToneDrillData(this.combos, [this.phrasesBy = const {}]);
+  ToneDrillData(this.combos, [this.phrasesBy = const {}, this.tri = const []]);
   final List<DrillCombo> combos;
+
+  /// 세 음절 연습 — 앞 음절 성조별 묶음(title = 성조 번호 글자).
+  final List<DrillPhraseSet> tri;
 
   /// 자주 쓰는 짧은 문장 — 방언(south·north) → 자기 호칭 판(em·anh·chi·toi)마다 따로.
   final Map<String, Map<String, List<DrillPhraseSet>>> phrasesBy;
@@ -127,7 +130,12 @@ class ToneDrillData {
             DrillRound([for (final w in r['words'] as List) DrillWord.fromJson(w as Map<String, dynamic>)],
                 DrillSentence.fromJson((r['sentence'] as Map)['south'] as Map<String, dynamic>?), DrillSentence.fromJson((r['sentence'] as Map)['north'] as Map<String, dynamic>?)),
         ]),
-    ], phrases);
+    ], phrases, [
+      for (final p in (j['tri'] as List? ?? const []))
+        DrillPhraseSet('${p['first']}', [
+          for (final r in p['rounds'] as List) DrillRound([for (final w in r['words'] as List) DrillWord.fromJson(w as Map<String, dynamic>)], null, null),
+        ]),
+    ]);
   }
 }
 

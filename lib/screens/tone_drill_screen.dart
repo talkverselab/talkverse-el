@@ -74,7 +74,7 @@ class _ToneDrillHubScreenState extends State<ToneDrillHubScreen> {
         _days[w.vi] = await PitchCoach.instance.days(w.vi);
       }
     }
-    for (final p in d.allPhrases) {
+    for (final p in [...d.allPhrases, ...d.tri]) {
       for (final w in p.words) {
         _days[w.vi] = await PitchCoach.instance.days(w.vi);
       }
@@ -144,6 +144,14 @@ class _ToneDrillHubScreenState extends State<ToneDrillHubScreen> {
                 ),
                 for (final c in d.combos.where((c) => c.first == t && !(AppPrefs.isSouth && c.second == 5))) _comboTile(c),
               ],
+              // 세 음절 연습(사용자 2026-12-03) — 두 음절 조합 다음 단계. 앞 음절 성조별 묶음.
+              if (d.tri.isNotEmpty) ...[
+                const Padding(
+                  padding: EdgeInsets.fromLTRB(2, 22, 2, 2),
+                  child: Text('세 음절 연습', style: TextStyle(color: AppTheme.muted, fontSize: 12.5, fontWeight: FontWeight.w700, letterSpacing: 0.5)),
+                ),
+                for (final p in d.tri) _triTile(p),
+              ],
             ]),
     );
   }
@@ -167,6 +175,28 @@ class _ToneDrillHubScreenState extends State<ToneDrillHubScreen> {
       subtitle: Text('${ws.take(3).map((w) => w.vi).join(' · ')} …  완료 $done/${ws.length}', maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 12)),
       trailing: const Icon(Icons.chevron_right),
       onTap: () => _open(TonePhraseScreen(set: p)),
+    );
+  }
+
+  Widget _triTile(DrillPhraseSet p) {
+    final ws = p.words;
+    final t = int.tryParse(p.title) ?? 1;
+    final done = ws.where((w) => (_days[w.vi] ?? 0) >= PitchCoach.daysToFinish).length;
+    final all = done == ws.length;
+    return ListTile(
+      key: ValueKey('tone-tri-$t'),
+      contentPadding: EdgeInsets.zero,
+      leading: Container(
+        width: 42,
+        height: 42,
+        alignment: Alignment.center,
+        decoration: BoxDecoration(color: toneColor(t).withValues(alpha: 0.3), borderRadius: BorderRadius.circular(10), border: Border.all(color: all ? AppTheme.langVi : AppTheme.line, width: all ? 2 : 1)),
+        child: all ? const Icon(Icons.check, color: AppTheme.langVi) : Text('$t··', style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w800, color: AppTheme.ink)),
+      ),
+      title: Text('앞 음절 ${kToneNames[t]} · ${ws.length}개', style: const TextStyle(fontWeight: FontWeight.w800, color: AppTheme.ink)),
+      subtitle: Text('${ws.take(3).map((w) => w.vi).join(' · ')} …  완료 $done/${ws.length}', maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 12)),
+      trailing: const Icon(Icons.chevron_right),
+      onTap: () => _open(TonePhraseScreen(set: DrillPhraseSet('세 음절 · 앞 ${kToneNames[t]}', p.rounds), unit: '말')),
     );
   }
 
@@ -248,8 +278,9 @@ class _ToneComboScreenState extends State<ToneComboScreen> {
 
 /// 짧은 문장 묶음: 아직 완료 안 된 문장이 있는 첫 묶음부터.
 class TonePhraseScreen extends StatefulWidget {
-  const TonePhraseScreen({super.key, required this.set});
+  const TonePhraseScreen({super.key, required this.set, this.unit = '문장'});
   final DrillPhraseSet set;
+  final String unit;
 
   @override
   State<TonePhraseScreen> createState() => _TonePhraseScreenState();
@@ -285,7 +316,7 @@ class _TonePhraseScreenState extends State<TonePhraseScreen> {
       title: '${widget.set.title} · 묶음 ${i + 1}/$n',
       round: widget.set.rounds[i],
       last: i == n - 1,
-      unit: '문장',
+      unit: widget.unit,
       onNext: () => setState(() => _i = (i + 1) % n),
     );
   }

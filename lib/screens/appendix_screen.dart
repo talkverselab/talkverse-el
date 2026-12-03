@@ -142,7 +142,7 @@ class _CsatWordsScreenState extends State<CsatWordsScreen> {
                 maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(color: AppTheme.ink, fontSize: 14.5, fontWeight: FontWeight.w800)),
             subtitle: Text('${words.length}낱말', style: const TextStyle(color: AppTheme.muted, fontSize: 12.5)),
             trailing: const Icon(Icons.chevron_right, color: AppTheme.muted),
-            onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => _CsatUnitScreen(n: n, words: words))),
+            onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => WordUnitScreen(title: '수능 어휘 $n묶음', words: [for (final w in words) (csatHead(w.word), w.reading.split(' / ').first, w.ko)]))),
           ),
         ),
       );
@@ -151,20 +151,21 @@ class _CsatWordsScreenState extends State<CsatWordsScreen> {
 /// 표제어에서 카드에 쓸 한 낱말만 — 「a / b」는 앞의 것, 괄호 설명은 뺀다(그림·발음을 이 낱말로 찾는다).
 String csatHead(String w) => w.split('/').first.replaceAll(RegExp(r'\(.*?\)'), '').trim();
 
-class _CsatUnitScreen extends StatelessWidget {
-  final int n;
-  final List<CsatWord> words;
-  const _CsatUnitScreen({required this.n, required this.words});
+/// 낱말 묶음 하나 — 그림 단어 카드 + 플래시카드. (낱말, 독음, 뜻)
+class WordUnitScreen extends StatelessWidget {
+  final String title;
+  final List<(String, String, String)> words;
+  const WordUnitScreen({super.key, required this.title, required this.words});
 
   @override
   Widget build(BuildContext context) => Scaffold(
         backgroundColor: AppTheme.washed,
-        appBar: AppBar(title: Text('수능 어휘 $n묶음')),
+        appBar: AppBar(title: Text(title)),
         // 절벽 단어와 같은 단어 카드 — 그림 있는 낱말은 큰 그림 카드, 누르면 발음(사용자 2026-12-03 「그림까지 나오게」).
         body: ListView(
           padding: const EdgeInsets.fromLTRB(12, 8, 12, 16),
           children: [
-            WordCardGrid(key: const ValueKey('csat-cards'), words: [for (final w in words) (csatHead(w.word), w.reading.split(' / ').first, w.ko)]),
+            WordCardGrid(key: const ValueKey('csat-cards'), words: words),
           ],
         ),
         bottomNavigationBar: SafeArea(
@@ -180,7 +181,7 @@ class _CsatUnitScreen extends StatelessWidget {
                   context,
                   MaterialPageRoute(
                     builder: (_) => WordFlashcardScreen(
-                        title: '수능 어휘 $n묶음', cards: [for (final w in words) WordCard(csatHead(w.word), w.reading.split(' / ').first, w.ko)]),
+                        title: title, cards: [for (final w in words) WordCard(w.$1, w.$2, w.$3)]),
                   ),
                 ),
               ),
@@ -188,4 +189,80 @@ class _CsatUnitScreen extends StatelessWidget {
           ),
         ),
       );
+}
+
+
+/// 말하기 시험(OPI·OPIc) 준비 — 주제별 낱말(사용자 2026-12-03). 문장·실전연습은 원고가 되는 대로 이 화면에 붙는다.
+/// 자료 `wordsets/opi_vi.json`(서버 판이 있으면 그것) = {units:[{group,title,words:[{word,ko,reading}]}]}.
+class OpiScreen extends StatefulWidget {
+  const OpiScreen({super.key});
+  @override
+  State<OpiScreen> createState() => _OpiScreenState();
+}
+
+class _OpiScreenState extends State<OpiScreen> {
+  static const unit = 20;
+  List<Map<String, dynamic>>? _units;
+
+  @override
+  void initState() {
+    super.initState();
+    ScriptSync.instance.load('wordsets/opi_vi.json').then((raw) {
+      if (mounted) setState(() => _units = ((jsonDecode(raw) as Map<String, dynamic>)['units'] as List).cast<Map<String, dynamic>>());
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final units = _units;
+    final rows = <Widget>[];
+    String? group;
+    var ui = 0;
+    for (final u in units ?? const <Map<String, dynamic>>[]) {
+      ui++;
+      if (u['group'] != group) {
+        group = u['group'] as String?;
+        rows.add(Padding(
+          padding: const EdgeInsets.fromLTRB(4, 16, 4, 8),
+          child: Text(group ?? '', style: const TextStyle(color: AppTheme.muted, fontSize: 12.5, fontWeight: FontWeight.w700, letterSpacing: 0.5)),
+        ));
+      }
+      final ws = [for (final w in (u['words'] as List).cast<Map<String, dynamic>>()) (w['word'] as String, (w['reading'] as String?) ?? '', w['ko'] as String)];
+      final parts = (ws.length / unit).ceil();
+      for (var i = 0; i < parts; i++) {
+        final part = ws.sublist(i * unit, ((i + 1) * unit).clamp(0, ws.length));
+        final title = parts == 1 ? u['title'] as String : '${u['title']} ${i + 1}';
+        rows.add(Padding(
+          padding: const EdgeInsets.only(bottom: 8),
+          child: Material(
+            color: AppTheme.paper,
+            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14), side: const BorderSide(color: AppTheme.line)),
+            child: ListTile(
+              key: ValueKey('opi-unit-$ui-${i + 1}'),
+              shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+              title: Text(title, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(color: AppTheme.ink, fontSize: 14.5, fontWeight: FontWeight.w800)),
+              subtitle: Text('${part.take(3).map((w) => w.$1).join(' · ')} …  ${part.length}낱말',
+                  maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(color: AppTheme.muted, fontSize: 12.5)),
+              trailing: const Icon(Icons.chevron_right, color: AppTheme.muted),
+              onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => WordUnitScreen(title: title, words: part))),
+            ),
+          ),
+        ));
+      }
+    }
+    return Scaffold(
+      backgroundColor: AppTheme.washed,
+      appBar: AppBar(title: const Text('OPI · OPIc 낱말')),
+      body: units == null
+          ? const Center(child: CircularProgressIndicator(color: AppTheme.accent))
+          : ListView(padding: const EdgeInsets.fromLTRB(16, 8, 16, 24), children: [
+              const Padding(
+                padding: EdgeInsets.fromLTRB(4, 4, 4, 0),
+                child: Text('말하기 시험에 자주 나오는 주제별 낱말이에요. 묶음을 열면 그림 카드로 보고, 아래 버튼으로 플래시카드를 넘겨요.',
+                    style: TextStyle(fontSize: 12.5, color: AppTheme.muted, height: 1.5)),
+              ),
+              ...rows,
+            ]),
+    );
+  }
 }
