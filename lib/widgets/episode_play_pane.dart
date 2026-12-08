@@ -39,6 +39,7 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
   bool _showKo = true;
   int _session = 0; // 재생 루프 세대(중단 판별)
   bool _done = false; // 완주 연출
+  bool _hasArt = false; // 이 편에 장면 그림이 있는가 — 없으면 좁은 화면에서 빈 그림 판을 그리지 않는다
   late final List<GlobalKey> _keys = List.generate(widget.dialogue.lines.length, (_) => GlobalKey());
 
   Dialogue get d => widget.dialogue;
@@ -51,6 +52,9 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
     AppPrefs.showRead.addListener(_rebuild);
     AppPrefs.learnerName.addListener(_rebuild);
     AppPrefs.learnerGender.addListener(_rebuild);
+    ArtService.instance.sceneCut(widget.dialogue.ref, 1, large: true).then((u) {
+      if (mounted && u != null) setState(() => _hasArt = true);
+    });
     WidgetsBinding.instance.addPostFrameCallback((_) async {
       if (!mounted) return;
       // 대사에 {name} 자리가 있는데 이름이 없으면 먼저 묻는다(앱 켠 뒤 한 번, 2026-11-04)
@@ -128,7 +132,7 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
   Widget build(BuildContext context) {
     final wide = isWide(context);
     final script = _Script(d: d, current: _i, keys: _keys, showRead: _showRead, showKo: _showKo, onTap: (i) => _goto(i, play: true), onSpeak: _speakOne);
-    final cut = _CutPanel(d: d, line: line, index: _i, emoji: widget.emoji, showRead: _showRead, showKo: _showKo, onSpeak: () => _speakOne(line));
+    final cut = _CutPanel(d: d, line: line, index: _i, emoji: widget.emoji, showRead: _showRead, showKo: _showKo, onSpeak: () => _speakOne(line), art: _hasArt || isWide(context));
     final controls = _ControlBar(
       playing: _playing,
       index: _i,
@@ -153,7 +157,7 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
                   Expanded(flex: 6, child: cut),
                 ])
               : Column(children: [
-                  SizedBox(height: (c.maxHeight * 0.44).clamp(240, 520), child: cut),
+                  if (_hasArt) SizedBox(height: (c.maxHeight * 0.44).clamp(240, 520), child: cut) else cut,
                   const Divider(height: 1, color: AppTheme.line),
                   Expanded(child: script),
                 ]),
@@ -262,14 +266,15 @@ class _CutPanel extends StatelessWidget {
   final String emoji;
   final bool showRead, showKo;
   final VoidCallback onSpeak;
-  const _CutPanel({required this.d, required this.line, required this.index, required this.emoji, required this.showRead, required this.showKo, required this.onSpeak});
+  final bool art;
+  const _CutPanel({required this.d, required this.line, required this.index, required this.emoji, required this.showRead, required this.showKo, required this.onSpeak, this.art = true});
 
   @override
   Widget build(BuildContext context) {
     final wide = isWide(context);
     return Padding(
       padding: EdgeInsets.fromLTRB(wide ? 16 : 12, 10, wide ? 16 : 12, 10),
-      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+      child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: art ? MainAxisSize.max : MainAxisSize.min, children: [
         if (wide)
           Padding(
             padding: const EdgeInsets.only(bottom: 8),
@@ -281,8 +286,10 @@ class _CutPanel extends StatelessWidget {
               Text(d.topic, style: const TextStyle(fontSize: 11, color: AppTheme.muted, fontWeight: FontWeight.w700)),
             ]),
           ),
-        Expanded(child: SceneCut(dialogue: d, line: line, index: index, emoji: emoji)), // 문장은 아래 캡션에(그림을 덮지 않음)
-        const SizedBox(height: 10),
+        if (art) ...[
+          Expanded(child: SceneCut(dialogue: d, line: line, index: index, emoji: emoji)), // 문장은 아래 캡션에(그림을 덮지 않음)
+          const SizedBox(height: 10),
+        ],
         _Caption(line: line, showRead: showRead, showKo: showKo, onSpeak: onSpeak),
       ]),
     );
