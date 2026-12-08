@@ -310,7 +310,7 @@
 "생활": "Dagelijks leven",
 "선택": "Optioneel",
 "설정": "Instellingen",
-"설정 및 프로필": "Instellingen en profiel",
+"설정 및 프로필": "Instellingen",
 "설치": "Installeren",
 "성문": "Glottis",
 "성별 = 회화 그림 속 「나」": "Geslacht = de ‘ik’ in de dialoogplaatjes",
@@ -851,6 +851,7 @@
 "🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Je doet het al {0} dagen elke dag. Top!",
 "Ελληνικά · {0}회": "Ελληνικά · {0} keer",
 "소리 나는 곳 · {0}": "Waar de klank ontstaat · {0}",
-"언어감각 익히기 {0}단계부터": "Taalgevoel vanaf stap {0}"
+"언어감각 익히기 {0}단계부터": "Taalgevoel vanaf stap {0}",
+"{0}회": "{0}×"
 }
 }

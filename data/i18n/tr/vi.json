@@ -314,7 +314,7 @@
 "생활": "Đời sống",
 "선택": "Tùy chọn",
 "설정": "Cài đặt",
-"설정 및 프로필": "Cài đặt và hồ sơ",
+"설정 및 프로필": "Cài đặt",
 "설치": "Cài đặt",
 "성문": "Thanh môn",
 "성별 = 회화 그림 속 「나」": "Giới tính = “tôi” trong hình hội thoại",
@@ -788,6 +788,7 @@
 "👏 달성률 {0}% 달성! 지난번보다 더 많이 말했어요.": "👏 Đạt tỷ lệ hoàn thành {0}%! Bạn nói được nhiều hơn lần trước.",
 "🔥 {0}일 연속": "🔥 {0} ngày liên tiếp",
 "🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Bạn đã học mỗi ngày suốt {0} ngày. Tuyệt vời!",
-"언어감각 익히기 {0}단계부터": "Cảm nhận ngôn ngữ từ giai đoạn {0}"
+"언어감각 익히기 {0}단계부터": "Cảm nhận ngôn ngữ từ giai đoạn {0}",
+"{0}회": "Buổi {0}"
 }
 }

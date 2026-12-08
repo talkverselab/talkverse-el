@@ -310,7 +310,7 @@
 "생활": "Daily life",
 "선택": "Optional",
 "설정": "Settings",
-"설정 및 프로필": "Settings & profile",
+"설정 및 프로필": "Settings",
 "설치": "Install",
 "성문": "Glottis",
 "성별 = 회화 그림 속 「나」": "Gender = “me” in the dialogue pictures",
@@ -851,6 +851,7 @@
 "🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 You've been at it every day for {0} days. Awesome!",
 "Ελληνικά · {0}회": "Ελληνικά · {0} times",
 "소리 나는 곳 · {0}": "Where the sound is made · {0}",
-"언어감각 익히기 {0}단계부터": "Language Sense from stage {0}"
+"언어감각 익히기 {0}단계부터": "Language Sense from stage {0}",
+"{0}회": "Session {0}"
 }
 }

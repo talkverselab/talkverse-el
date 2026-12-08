@@ -310,7 +310,7 @@
 "생활": "Kehidupan",
 "선택": "Pilih",
 "설정": "Pengaturan",
-"설정 및 프로필": "Pengaturan dan profil",
+"설정 및 프로필": "Pengaturan",
 "설치": "Pasang",
 "성문": "Glotis",
 "성별 = 회화 그림 속 「나」": "Jenis kelamin = “saya” dalam gambar percakapan",
@@ -851,6 +851,7 @@
 "🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Sudah {0} hari belajar setiap hari. Hebat!",
 "Ελληνικά · {0}회": "Ελληνικά · {0} kali",
 "소리 나는 곳 · {0}": "Tempat bunyi dihasilkan · {0}",
-"언어감각 익히기 {0}단계부터": "Rasa Bahasa mulai Tahap {0}"
+"언어감각 익히기 {0}단계부터": "Rasa Bahasa mulai Tahap {0}",
+"{0}회": "Sesi {0}"
 }
 }

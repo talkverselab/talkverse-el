@@ -310,7 +310,7 @@
 "생활": "Vita quotidiana",
 "선택": "Facoltativo",
 "설정": "Impostazioni",
-"설정 및 프로필": "Impostazioni e profilo",
+"설정 및 프로필": "Impostazioni",
 "설치": "Installa",
 "성문": "Glottide",
 "성별 = 회화 그림 속 「나」": "Genere = l'«io» nelle immagini dei dialoghi",
@@ -851,6 +851,7 @@
 "🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Lo fai ogni giorno da {0} giorni. Fantastico!",
 "Ελληνικά · {0}회": "Ελληνικά · {0} volte",
 "소리 나는 곳 · {0}": "Dove nasce il suono · {0}",
-"언어감각 익히기 {0}단계부터": "Senso della lingua dalla fase {0}"
+"언어감각 익히기 {0}단계부터": "Senso della lingua dalla fase {0}",
+"{0}회": "{0}×"
 }
 }

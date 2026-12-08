@@ -211,7 +211,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
             children: [
               Expanded(
                 child: Text(
-                  'S$li  ${UiLang.tr(lv['title'] as String)}',
+                  '${UiLang.tr('${li}단계')}  ${UiLang.tr(lv['title'] as String)}',
                   style: const TextStyle(
                     fontSize: 14,
                     fontWeight: FontWeight.w800,
@@ -288,7 +288,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
                           child: Padding(
                             padding: const EdgeInsets.only(right: 6),
                             child: Text(
-                              isRef(ls) ? tr('참고') : trf('{0}회', [n]),
+                              isRef(ls) ? tr('참고') : UiLang.tr('${n}회'),
                               maxLines: 1,
                               softWrap: false,
                               style: const TextStyle(
@@ -424,7 +424,7 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
       backgroundColor: _C.washi,
       appBar: AppBar(
         title: Text(
-          'S${sensePos(all, lv)} · ${isRef ? UiLang.tr('참고') : '$n'}  ${UiLang.tr(ls['title'] as String)}',
+          '${() { final p = sensePos(all, lv); return UiLang.tr('${p}단계'); }()} · ${isRef ? UiLang.tr('참고') : '$n'}  ${UiLang.tr(ls['title'] as String)}',
           overflow: TextOverflow.ellipsis,
         ),
       ),

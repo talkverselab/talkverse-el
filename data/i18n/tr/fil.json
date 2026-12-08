@@ -310,7 +310,7 @@
 "생활": "Pamumuhay",
 "선택": "Opsyonal",
 "설정": "Settings",
-"설정 및 프로필": "Settings at profile",
+"설정 및 프로필": "Settings",
 "설치": "I-install",
 "성문": "Glotis",
 "성별 = 회화 그림 속 「나」": "Kasarian = ang \"ako\" sa mga larawan ng usapan",
@@ -851,6 +851,7 @@
 "🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Ika-{0} araw mo nang araw-araw na nag-aaral. Ang galing!",
 "Ελληνικά · {0}회": "Ελληνικά · {0} beses",
 "소리 나는 곳 · {0}": "Kung saan nabubuo ang tunog · {0}",
-"언어감각 익히기 {0}단계부터": "Language Sense mula Hakbang {0}"
+"언어감각 익히기 {0}단계부터": "Language Sense mula Hakbang {0}",
+"{0}회": "{0} beses"
 }
 }

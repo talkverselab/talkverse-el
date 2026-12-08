@@ -310,7 +310,7 @@
 "생활": "Dia a dia",
 "선택": "Opcional",
 "설정": "Configurações",
-"설정 및 프로필": "Configurações e perfil",
+"설정 및 프로필": "Configurações",
 "설치": "Instalar",
 "성문": "Glote",
 "성별 = 회화 그림 속 「나」": "Gênero = o “eu” nas imagens dos diálogos",
@@ -851,6 +851,7 @@
 "🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Você está estudando todos os dias há {0} dias. Sensacional!",
 "Ελληνικά · {0}회": "Ελληνικά · {0} vezes",
 "소리 나는 곳 · {0}": "Onde o som é produzido · {0}",
-"언어감각 익히기 {0}단계부터": "Senso da Língua a partir da etapa {0}"
+"언어감각 익히기 {0}단계부터": "Senso da Língua a partir da etapa {0}",
+"{0}회": "{0} vezes"
 }
 }
