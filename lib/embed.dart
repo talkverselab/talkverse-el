@@ -94,7 +94,7 @@ class TalkverseApp extends StatelessWidget {
         debugShowCheckedModeBanner: false,
         theme: AppTheme.light(),
         themeMode: ThemeMode.light,
-        // 흐름: 스플래시 → 로그인 → (처음이면 화면 언어) → 방언 선택 → 홈(daydream 셸)
+        // 흐름: (처음이면 내려받기) → (처음이면 화면 언어) → 홈. 로그인은 프로필에서만(12-08)
         home: syncFirst ? const SyncScreen(next: SplashScreen()) : const SplashScreen(),
       ),
     );
