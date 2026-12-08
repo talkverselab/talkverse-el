@@ -414,7 +414,7 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
       backgroundColor: _C.washi,
       appBar: AppBar(
         title: Text(
-          'S${sensePos(all, lv)} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title']}',
+          '${trf('{0}단계', [sensePos(all, lv)])} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title']}',
           overflow: TextOverflow.ellipsis,
         ),
       ),

@@ -639,7 +639,8 @@
 "💬 이 장면 핵심 표현": "💬 Mẫu câu chính của cảnh này",
 "💬 이 편의 핵심 표현": "💬 Mẫu câu chính của tập này",
 "😊 일주일 안에 돌아왔어요. 다시 온 게 제일 잘한 거예요!": "😊 Bạn đã quay lại trong vòng một tuần. Quay lại là điều tuyệt nhất!",
-"🤗 다시 돌아왔어요! 돌아온 것만으로 충분히 잘했어요.": "🤗 Bạn đã quay lại! Chỉ cần quay lại thôi đã giỏi lắm rồi."
+"🤗 다시 돌아왔어요! 돌아온 것만으로 충분히 잘했어요.": "🤗 Bạn đã quay lại! Chỉ cần quay lại thôi đã giỏi lắm rồi.",
+"L1·L2 회화 전체(무료는 L1 절반·L2 다섯 편)": "Toàn bộ hội thoại L1·L2 (miễn phí: một nửa L1 · L2 năm tập)"
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",
@@ -786,6 +787,7 @@
 "🎉 달성률 {0}% 달성! 절반을 넘었어요. 입에 붙기 시작했어요.": "🎉 Đạt tỷ lệ hoàn thành {0}%! Bạn đã qua một nửa. Bắt đầu quen miệng rồi đấy.",
 "👏 달성률 {0}% 달성! 지난번보다 더 많이 말했어요.": "👏 Đạt tỷ lệ hoàn thành {0}%! Bạn nói được nhiều hơn lần trước.",
 "🔥 {0}일 연속": "🔥 {0} ngày liên tiếp",
-"🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Bạn đã học mỗi ngày suốt {0} ngày. Tuyệt vời!"
+"🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Bạn đã học mỗi ngày suốt {0} ngày. Tuyệt vời!",
+"언어감각 익히기 {0}단계부터": "Cảm nhận ngôn ngữ từ giai đoạn {0}"
 }
 }

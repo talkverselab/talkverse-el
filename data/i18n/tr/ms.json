@@ -697,7 +697,8 @@
 "탭 → 그리스어": "Ketik → bahasa Yunani",
 "한국어 → 그리스어로 말해보기": "Makna → sebut dalam bahasa Yunani",
 "혀끝 + 윗니(이 사이)": "Hujung lidah + gigi atas (di celah gigi)",
-"휴대폰 키보드에 「그리스어」를 추가하세요. 강세 부호(΄)는 강세 글쇠를 먼저 누르고 모음을 칩니다. 끝 시그마 ς 는 자판에 따로 있어요.": "Tambah “Bahasa Yunani” pada papan kekunci telefon anda. Untuk tanda tekanan (΄), tekan kekunci aksen dahulu, kemudian taip vokal. Sigma akhir ς ada kekunci tersendiri pada papan kekunci."
+"휴대폰 키보드에 「그리스어」를 추가하세요. 강세 부호(΄)는 강세 글쇠를 먼저 누르고 모음을 칩니다. 끝 시그마 ς 는 자판에 따로 있어요.": "Tambah “Bahasa Yunani” pada papan kekunci telefon anda. Untuk tanda tekanan (΄), tekan kekunci aksen dahulu, kemudian taip vokal. Sigma akhir ς ada kekunci tersendiri pada papan kekunci.",
+"L1·L2 회화 전체(무료는 L1 절반·L2 다섯 편)": "Semua perbualan L1·L2 (percuma: separuh L1 · lima episod L2)"
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",
@@ -849,6 +850,7 @@
 "🔥 {0}일 연속": "🔥 {0} hari berturut-turut",
 "🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Sudah {0} hari belajar setiap hari. Hebat!",
 "Ελληνικά · {0}회": "Ελληνικά · {0} kali",
-"소리 나는 곳 · {0}": "Tempat bunyi dihasilkan · {0}"
+"소리 나는 곳 · {0}": "Tempat bunyi dihasilkan · {0}",
+"언어감각 익히기 {0}단계부터": "Deria Bahasa dari Peringkat {0}"
 }
 }

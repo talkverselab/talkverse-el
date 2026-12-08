@@ -697,7 +697,8 @@
 "탭 → 그리스어": "Tap → Greek",
 "한국어 → 그리스어로 말해보기": "See the meaning → say it in Greek",
 "혀끝 + 윗니(이 사이)": "Tongue tip + upper teeth (between the teeth)",
-"휴대폰 키보드에 「그리스어」를 추가하세요. 강세 부호(΄)는 강세 글쇠를 먼저 누르고 모음을 칩니다. 끝 시그마 ς 는 자판에 따로 있어요.": "Add “Greek” to your phone's keyboards. For the accent mark (΄), press the accent key first, then type the vowel. The final sigma ς has its own key."
+"휴대폰 키보드에 「그리스어」를 추가하세요. 강세 부호(΄)는 강세 글쇠를 먼저 누르고 모음을 칩니다. 끝 시그마 ς 는 자판에 따로 있어요.": "Add “Greek” to your phone's keyboards. For the accent mark (΄), press the accent key first, then type the vowel. The final sigma ς has its own key.",
+"L1·L2 회화 전체(무료는 L1 절반·L2 다섯 편)": "All L1·L2 dialogues (free: half of L1 · five episodes of L2)"
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",
@@ -849,6 +850,7 @@
 "🔥 {0}일 연속": "🔥 {0}-day streak",
 "🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 You've been at it every day for {0} days. Awesome!",
 "Ελληνικά · {0}회": "Ελληνικά · {0} times",
-"소리 나는 곳 · {0}": "Where the sound is made · {0}"
+"소리 나는 곳 · {0}": "Where the sound is made · {0}",
+"언어감각 익히기 {0}단계부터": "Language Sense from stage {0}"
 }
 }

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
 
+import '../services/curriculum_config.dart';
 import '../services/usage.dart';
 import '../account/account.dart';
 import '../account/purchase.dart';
@@ -9,6 +10,7 @@ import '../core/platform.dart';
 import '../core/theme.dart';
 import '../widgets/legal_links.dart';
 import 'account_login_screen.dart';
+import 'sense_course_screen.dart' show trf;
 
 /// 이용권 시트 — 상품 고르기 + 인앱 결제(가격표 ~/talkverse/PRICING.md, 2026-11-09 확정. 일본어앱 판을 베트남어앱 톤으로).
 /// 스토어 규정: 가격·기간·자동 갱신·해지 방법을 구매 버튼 가까이, 평생은 「서비스 운영 기간 동안」, 구매 복원, 미리 선택된 상품 없음,
@@ -74,9 +76,8 @@ class _PaywallScreenState extends State<PaywallScreen> {
                   const Text('이용권 선택', style: TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: AppTheme.ink)),
                   const SizedBox(height: 10),
                   // 혜택 = 유료 범위(PAYWALL_SPEC §2, 11-23)
-                  _row('L1~L4 회화 전체(무료는 L1 절반·L2~L4 다섯 편씩)'),
-                  _row('언어교류앱 채팅 50편 · 플러팅 팩'),
-                  _row('언어감각 익히기 S6 이상'),
+                  _row('L1·L2 회화 전체(무료는 L1 절반·L2 다섯 편)'),
+                  _row(trf('언어감각 익히기 {0}단계부터', [CurriculumConfig.instance.freeSenseLevels + 1])),
                   if (kCustomScriptLive) _row('나만의 맞춤 회화 만들기'),
                   _row('로그인하면 다른 기기에서도'),
                   const SizedBox(height: 8),

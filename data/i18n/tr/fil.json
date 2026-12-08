@@ -697,7 +697,8 @@
 "탭 → 그리스어": "I-tap → Greek",
 "한국어 → 그리스어로 말해보기": "Kahulugan → sabihin sa Greek",
 "혀끝 + 윗니(이 사이)": "Dulo ng dila + itaas na ngipin (sa pagitan ng mga ngipin)",
-"휴대폰 키보드에 「그리스어」를 추가하세요. 강세 부호(΄)는 강세 글쇠를 먼저 누르고 모음을 칩니다. 끝 시그마 ς 는 자판에 따로 있어요.": "Idagdag ang \"Greek\" sa keyboard ng telepono mo. Para sa tanda ng diin (΄), pindutin muna ang accent key, saka i-type ang patinig. May sariling key sa keyboard ang panghuling sigma ς."
+"휴대폰 키보드에 「그리스어」를 추가하세요. 강세 부호(΄)는 강세 글쇠를 먼저 누르고 모음을 칩니다. 끝 시그마 ς 는 자판에 따로 있어요.": "Idagdag ang \"Greek\" sa keyboard ng telepono mo. Para sa tanda ng diin (΄), pindutin muna ang accent key, saka i-type ang patinig. May sariling key sa keyboard ang panghuling sigma ς.",
+"L1·L2 회화 전체(무료는 L1 절반·L2 다섯 편)": "Lahat ng usapan sa L1·L2 (libre: kalahati ng L1 · 5 episode sa L2)"
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",
@@ -849,6 +850,7 @@
 "🔥 {0}일 연속": "🔥 {0} araw na sunod-sunod",
 "🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Ika-{0} araw mo nang araw-araw na nag-aaral. Ang galing!",
 "Ελληνικά · {0}회": "Ελληνικά · {0} beses",
-"소리 나는 곳 · {0}": "Kung saan nabubuo ang tunog · {0}"
+"소리 나는 곳 · {0}": "Kung saan nabubuo ang tunog · {0}",
+"언어감각 익히기 {0}단계부터": "Language Sense mula Hakbang {0}"
 }
 }

@@ -52,7 +52,15 @@ void main() {
     (await SharedPreferences.getInstance()).clear();
     await embedInit();
     await t.pumpWidget(embedApp());
-    await wait(t, 3000);
+    await wait(t, 1200);
+    // 첫 실행: 내용 내려받기 화면(받을 것이 있을 때만) → 화면 언어 고르기
+    if (find.text('한국어').evaluate().isEmpty) {
+      await shot(t, 'first_run_download', 'ko');
+      for (var i = 0; i < 180 && find.text('한국어').evaluate().isEmpty; i++) {
+        await wait(t, 1000);
+      }
+    }
+    await wait(t, 1500);
     await shot(t, 'first_run_ui_lang', 'ko');
     await tap(t, find.text('한국어'));
     await tap(t, find.textContaining('OK'), ms: 3000);
@@ -87,6 +95,8 @@ void main() {
     await back(t);
     await tap(t, find.byIcon(Icons.lock_rounded), ms: 3000);
     await shot(t, 'episode_locked_tap', 'ko');
+    await t.drag(find.byType(Scrollable).last, const Offset(0, -900));
+    await shot(t, 'episode_locked_paywall_bottom', 'ko');
     await back(t);
     await back(t);
     await back(t);
@@ -122,7 +132,11 @@ void main() {
     await tap(t, find.text('화면 언어'), ms: 1500);
     await shot(t, 'ui_lang_settings', 'ko');
     await back(t);
-    if (await tap(t, find.textContaining('이용권'), ms: 2500)) await shot(t, 'paywall', 'ko');
+    if (await tap(t, find.textContaining('이용권'), ms: 2500)) {
+      await shot(t, 'paywall_top', 'ko');
+      await t.drag(find.byType(Scrollable).last, const Offset(0, -900));
+      await shot(t, 'paywall_bottom', 'ko');
+    }
     await back(t);
     await tap(t, find.textContaining('로그인'), ms: 2000);
     await shot(t, 'account_login', 'ko');
@@ -145,8 +159,24 @@ void main() {
     await back(t);
     await back(t);
     await back(t);
+    if (await tap(t, find.byKey(const ValueKey('home-cliff-words')), ms: 2500)) {
+      await shot(t, 'cliff_words', 'en');
+      if (await tap(t, find.byType(ListTile), ms: 2500)) {
+        await shot(t, 'cliff_words_unit', 'en');
+        await back(t);
+      }
+      await back(t);
+    }
+    if (await tap(t, find.byKey(const ValueKey('home-sense')), ms: 2500)) {
+      await shot(t, 'sense_course', 'en');
+      await back(t);
+    }
     await tab(t, Icons.person_outline);
     await shot(t, 'tab_settings', 'en');
-    if (await tap(t, find.textContaining('ass'), ms: 2500)) await shot(t, 'paywall', 'en');
+    if (await tap(t, find.textContaining('ass'), ms: 2500)) {
+      await shot(t, 'paywall_top', 'en');
+      await t.drag(find.byType(Scrollable).last, const Offset(0, -900));
+      await shot(t, 'paywall_bottom', 'en');
+    }
   });
 }

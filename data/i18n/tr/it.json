@@ -697,7 +697,8 @@
 "탭 → 그리스어": "Tocca → greco",
 "한국어 → 그리스어로 말해보기": "Dal significato → dillo in greco",
 "혀끝 + 윗니(이 사이)": "Punta della lingua + denti superiori (tra i denti)",
-"휴대폰 키보드에 「그리스어」를 추가하세요. 강세 부호(΄)는 강세 글쇠를 먼저 누르고 모음을 칩니다. 끝 시그마 ς 는 자판에 따로 있어요.": "Aggiungi «Greco» alla tastiera del telefono. Per l'accento (΄), premi prima il tasto dell'accento e poi digita la vocale. Il sigma finale ς ha un tasto a parte."
+"휴대폰 키보드에 「그리스어」를 추가하세요. 강세 부호(΄)는 강세 글쇠를 먼저 누르고 모음을 칩니다. 끝 시그마 ς 는 자판에 따로 있어요.": "Aggiungi «Greco» alla tastiera del telefono. Per l'accento (΄), premi prima il tasto dell'accento e poi digita la vocale. Il sigma finale ς ha un tasto a parte.",
+"L1·L2 회화 전체(무료는 L1 절반·L2 다섯 편)": "Tutti i dialoghi L1·L2 (gratis: metà di L1 e cinque episodi di L2)"
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",
@@ -849,6 +850,7 @@
 "🔥 {0}일 연속": "🔥 {0} giorni di fila",
 "🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Lo fai ogni giorno da {0} giorni. Fantastico!",
 "Ελληνικά · {0}회": "Ελληνικά · {0} volte",
-"소리 나는 곳 · {0}": "Dove nasce il suono · {0}"
+"소리 나는 곳 · {0}": "Dove nasce il suono · {0}",
+"언어감각 익히기 {0}단계부터": "Senso della lingua dalla fase {0}"
 }
 }
