@@ -8,6 +8,7 @@ import 'dart:convert';
 
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
+import '../core/ui_lang.dart';
 import 'package:http/http.dart' as http;
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:video_player/video_player.dart';
@@ -192,10 +193,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
       ),
       const SizedBox(height: 4),
       Text(
-        '${trf('{0}/{1}회 마침', [
-          real.where((e) => _done.contains(e.$2['id'])).length,
-          real.length,
-        ])} · 세 번씩 읽으면 100%',
+        UiLang.tr('${real.where((e) => _done.contains(e.$2['id'])).length}/${real.length} · 세 번씩 읽으면 100%'),
         style: const TextStyle(fontSize: 12, color: _C.muted),
       ),
     ];
@@ -210,7 +208,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
             children: [
               Expanded(
                 child: Text(
-                  'S$li  ${lv['title']}',
+                  'S$li  ${UiLang.tr(lv['title'] as String)}',
                   style: const TextStyle(
                     fontSize: 14,
                     fontWeight: FontWeight.w800,
@@ -280,7 +278,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
                   child: Row(
                     children: [
                       SizedBox(
-                        width: 44,
+                        width: 64,
                         child: Text(
                           isRef(ls) ? tr('참고') : trf('{0}회', [n]),
                           style: const TextStyle(
@@ -414,7 +412,7 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
       backgroundColor: _C.washi,
       appBar: AppBar(
         title: Text(
-          '${trf('{0}단계', [sensePos(all, lv)])} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title']}',
+          'S${sensePos(all, lv)} · ${isRef ? UiLang.tr('참고') : '$n'}  ${UiLang.tr(ls['title'] as String)}',
           overflow: TextOverflow.ellipsis,
         ),
       ),

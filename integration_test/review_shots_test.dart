@@ -39,6 +39,12 @@ void main() {
     return true;
   }
 
+  Future<void> scroll(WidgetTester t, double dy) async {
+    final f = find.byType(Scrollable);
+    if (f.evaluate().isEmpty) return;
+    await t.drag(f.last, Offset(0, dy), warnIfMissed: false);
+  }
+
   Future<void> back(WidgetTester t) async {
     final nav = t.state<NavigatorState>(find.byType(Navigator).last);
     nav.maybePop();
@@ -82,9 +88,9 @@ void main() {
     // 회화 L1 → 주제 → 편 목록 → 편
     await tap(t, find.byKey(const ValueKey('home-L1')));
     await shot(t, 'dialogue_L1_topics', 'ko');
-    await tap(t, find.byKey(const ValueKey('dlg-domain-chat')));
-    await shot(t, 'dialogue_list_chat', 'ko');
-    await tap(t, find.text('언어교류앱 첫 인사'), ms: 3000);
+    await tap(t, find.byKey(const ValueKey('dlg-domain-friends')));
+    await shot(t, 'dialogue_list_friends', 'ko');
+    if (!await tap(t, find.text('언어교류앱 첫 인사'), ms: 3000)) await tap(t, find.byType(ListTile), ms: 3000);
     if (find.text('나중에').evaluate().isNotEmpty) {
       await shot(t, 'episode_name_dialog', 'ko');
       await tap(t, find.text('나중에'));
@@ -95,7 +101,7 @@ void main() {
     await back(t);
     await tap(t, find.byIcon(Icons.lock_rounded), ms: 3000);
     await shot(t, 'episode_locked_tap', 'ko');
-    await t.drag(find.byType(Scrollable).last, const Offset(0, -900));
+    await scroll(t, -900);
     await shot(t, 'episode_locked_paywall_bottom', 'ko');
     await back(t);
     await back(t);
@@ -107,7 +113,11 @@ void main() {
       await tap(t, find.byKey(const ValueKey('dlg-domain-love')));
       await tap(t, find.text('꿈에서 봤어'), ms: 3000);
       await tap(t, find.text('나중에'));
-      await shot(t, 'episode_L2', 'ko');
+      await shot(t, 'episode_L2_grammar', 'ko');
+      if (await tap(t, find.text('회화 보기'), ms: 2500)) {
+        await shot(t, 'episode_L2', 'ko');
+        await back(t);
+      }
       await back(t);
       await back(t);
       await back(t);
@@ -134,7 +144,7 @@ void main() {
     await back(t);
     if (await tap(t, find.textContaining('이용권'), ms: 2500)) {
       await shot(t, 'paywall_top', 'ko');
-      await t.drag(find.byType(Scrollable).last, const Offset(0, -900));
+      await scroll(t, -900);
       await shot(t, 'paywall_bottom', 'ko');
     }
     await back(t);
@@ -147,8 +157,8 @@ void main() {
     await wait(t, 4000);
     await shot(t, 'home_learn', 'en');
     await tap(t, find.byKey(const ValueKey('home-L1')));
-    await tap(t, find.byKey(const ValueKey('dlg-domain-chat')));
-    await shot(t, 'dialogue_list_chat', 'en');
+    await tap(t, find.byKey(const ValueKey('dlg-domain-friends')));
+    await shot(t, 'dialogue_list_friends', 'en');
     await tap(t, find.byType(ListTile), ms: 3000);
     await tap(t, find.text('Later'));
     await tap(t, find.text('나중에'));
@@ -175,7 +185,7 @@ void main() {
     await shot(t, 'tab_settings', 'en');
     if (await tap(t, find.textContaining('ass'), ms: 2500)) {
       await shot(t, 'paywall_top', 'en');
-      await t.drag(find.byType(Scrollable).last, const Offset(0, -900));
+      await scroll(t, -900);
       await shot(t, 'paywall_bottom', 'en');
     }
   });

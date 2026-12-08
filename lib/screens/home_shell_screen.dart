@@ -2,6 +2,7 @@ import 'achievement_screen.dart';
 import 'speaking_practice_screen.dart';
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
+import '../core/ui_lang.dart';
 
 import '../core/app_prefs.dart';
 import '../core/pane.dart';
@@ -130,7 +131,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
               NavigationDestination(
                 icon: Icon(t.$1),
                 selectedIcon: Icon(t.$2),
-                label: t.$3,
+                label: UiLang.tr(t.$3),
               ),
           ],
         ),
@@ -372,7 +373,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
-                    'Xin chào!',
+                    'Γεια σου!',
                     style: TextStyle(
                       color: AppTheme.ink,
                       fontSize: 24,
@@ -602,7 +603,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
         '🌐',
         AppTheme.green2,
         '화면 언어',
-        '${UiLang.nameOf(UiLang.code)} — ${UiLang.tr('탭해서 변경')}',
+        UiLang.tr('${UiLang.nameOf(UiLang.code)} — 탭해서 변경'),
         onTap: () => Navigator.of(context, rootNavigator: true).push(
           MaterialPageRoute<void>(builder: (_) => const UiLangSelectScreen()),
         ),

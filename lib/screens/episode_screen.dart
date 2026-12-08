@@ -2,6 +2,7 @@ import '../widgets/episode_grammar_intro.dart';
 import 'dialogue_flashcard_screen.dart';
 import 'speaking_practice_screen.dart';
 import '../services/usage.dart';
+import 'dialogue_home_screen.dart' show Domains;
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
 
@@ -76,7 +77,7 @@ class _EpisodeScreenState extends State<EpisodeScreen> {
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   Text(d.title, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(color: AppTheme.ink, fontSize: 17, fontWeight: FontWeight.w800, letterSpacing: -0.4)),
-                  Text('${widget.repository.label} · ${d.topic} · ${d.id}', style: const TextStyle(color: AppTheme.muted, fontSize: 12)),
+                  if (Domains.label[d.topic] != null) Text(Domains.label[d.topic]!, style: const TextStyle(color: AppTheme.muted, fontSize: 12)),
                 ]),
               ),
               IconButton(

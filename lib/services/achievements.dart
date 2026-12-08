@@ -163,9 +163,7 @@ class Achieve {
 
     final areas = [
       AchArea('alpha', '🔤', '글자와 발음', alphaSeen.length, alphaAll.length, '칸'),
-      AchArea('keyboard', '⌨️', '키보드 연습', kbDone, kb, '묶음'),
       AchArea('sense', '🧠', '언어감각 익히기(3번씩)', senseDone, sense, '번'),
-      AchArea('l0', '🗣️', 'L0 자주 쓰는 문장', l0Done, l0Days, '일'),
       for (final lv in ['L1', 'L2', 'L3'])
         if (tt(lv) > 0) AchArea('dlg_$lv', '💬', '$lv 회화', dn(lv), tt(lv), '편'),
       AchArea('cliff', '⛰️', '절벽 단어', cliffUnits.clamp(0, cliffAll), cliffAll, '묶음'),
