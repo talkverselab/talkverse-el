@@ -130,6 +130,6 @@ void main() {
     for (final id in p.$2.firstWhere((s) => s.n == 1).dialogueIds) {
       expect(south.contains('/$id.json'), isTrue, reason: id);
     }
-    expect(p.$2.firstWhere((s) => s.n == 2).dialogueIds.length, 50);
+    expect(p.$2.firstWhere((s) => s.n == 2).dialogueIds.length, 23); // L2 검수 끝난 23편(12-08)
   });
 }

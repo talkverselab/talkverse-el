@@ -28,7 +28,9 @@ def walk(o, out, key=''):
         for k, v in o.items():
             if k in SKIP: continue
             if isinstance(v, str):
-                if HAN.search(v): out.append((v, ctx))
+                # 여자판 뜻(ko_f)의 짝은 여자판 대사(tl_f) — 12-08
+                c = o['tl_f'] if k == 'ko_f' and isinstance(o.get('tl_f'), str) else ctx
+                if HAN.search(v): out.append((v, c))
             else:
                 walk(v, out, k)
     elif isinstance(o, list):

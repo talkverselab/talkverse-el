@@ -16,9 +16,6 @@ import 'ui_lang_select_screen.dart';
 import 'alphabet_screen.dart';
 import 'dialogue_home_screen.dart';
 import 'flashcard_screen.dart';
-import 'keyboard_practice_screen.dart';
-import 'l0_course_screen.dart';
-import 'scene_flashcard_screen.dart';
 import 'sense_course_screen.dart';
 import 'word_quiz_screen.dart';
 import 'word_freq_screen.dart';
@@ -408,17 +405,8 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
               key: const ValueKey('home-sense'),
               ach: 'sense',
             ),
-            _row(
-              context,
-              '🗣️',
-              AppTheme.green,
-              'L0 · 화자들이 가장 많이 쓰는 문장',
-              '자주 쓰는 문장 · 상황별 묶음 · 누적 복습',
-              (_) => const L0CourseScreen(),
-              key: const ValueKey('home-l0'),
-              ach: 'l0',
-            ),
-            for (final lv in DialogueLevel.all)
+            // 그리스어: 아직 회화가 없는 레벨(L3)은 숨긴다(12-08 심사 판정).
+            for (final lv in DialogueLevel.all.where((l) => l.code != 'L3'))
               _row(
                 context,
                 lv.emoji,
@@ -449,16 +437,6 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
               (_) => const AlphabetScreen(),
               ach: 'alpha',
             ),
-            _row(
-              context,
-              '⌨️',
-              AppTheme.green2,
-              '키보드 연습',
-              '그리스 문자 자판 · L0 문장 따라 쓰기',
-              (_) => const KeyboardPracticeScreen(),
-              key: const ValueKey('home-keyboard'),
-              ach: 'keyboard',
-            ),
           ],
         ),
       ],
@@ -470,8 +448,6 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
   Widget _review(BuildContext context) => ListView(
     padding: _pad(context),
     children: [
-      _sec('오늘의 한마디'),
-      _hero(),
       _sec('복습'),
       _row(
         context,
@@ -491,15 +467,6 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
         '3단계 · 뜻 4지선다 10문제',
         (_) => const WordQuizHome(),
       ),
-      _row(
-        context,
-        '🗂️',
-        AppTheme.pink,
-        '문장 카드',
-        '카페·칭찬·약속 문장 · 한글 보고 말하기',
-        (_) => const SceneFlashcardScreen(),
-        full: true,
-      ),
     ],
   );
 
@@ -508,15 +475,6 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
   Widget _explore(BuildContext context) => ListView(
     padding: _pad(context),
     children: [
-      _sec('우리 동네'),
-      _row(
-        context,
-        '🗺️',
-        AppTheme.green2,
-        '동네 지도',
-        '장소를 누르면 그곳의 회화가 펼쳐져요',
-        (_) => const _MapScreen(),
-      ),
       _sec('단어'),
       _row(
         context,
@@ -539,6 +497,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
   );
 
   /// 히어로 카드 — 오늘의 학습(플래시카드) 진입.
+  // ignore: unused_element
   Widget _hero() {
     return GestureDetector(
       onTap: () => openFull(context, (_) => const FlashcardScreen()),
@@ -759,6 +718,7 @@ class _PanePlaceholder extends StatelessWidget {
 }
 
 /// 탐색 → 동네 지도(장소 핀 = 주제, Grok UX 시안 03). 홈에서 여기로 옮김.
+// ignore: unused_element
 class _MapScreen extends StatelessWidget {
   const _MapScreen();
 

@@ -11,7 +11,6 @@ import '../data/models/dialogue.dart';
 import '../data/repositories/dialogue_repository.dart';
 import '../data/repositories/scene_card_repository.dart';
 import '../widgets/dialect_toggle.dart';
-import '../widgets/home_map.dart';
 import '../widgets/today_cut.dart';
 import 'custom_script_screen.dart' show kCustomScriptLive, CustomScriptEntryCard;
 import '../services/script_sync.dart';
@@ -282,7 +281,7 @@ class DialogueLevelScreen extends StatelessWidget {
                       child: Text('이 레벨은 남부판만 있어요.', style: TextStyle(color: AppTheme.muted, fontSize: 12)),
                     ),
                   // 레벨에 들어오면 먼저 동네 지도 — 장소 핀 = 주제(사용자 지시 2026-11-25 「레벨에 들어가면 도메인 지도가 나와야 해」)
-                  HomeMap(key: ValueKey('dlg-map-${level.code}'), repoKeys: level.mapRepos),
+                  // 그리스어: 동네 지도 자료가 없다(베트남어 지도 그림) — 지도 없이 주제 목록만(12-08).
                   const Padding(
                     padding: EdgeInsets.fromLTRB(4, 18, 4, 8),
                     child: Text('주제 목록으로 보기', style: TextStyle(color: AppTheme.muted, fontSize: 12.5, fontWeight: FontWeight.w700, letterSpacing: 0.5)),
