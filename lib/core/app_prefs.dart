@@ -137,7 +137,26 @@ class AppPrefs {
     final n = learnerName.value;
     final f = learnerGender.value == 'female';
     if (UiLang.code != 'ko') hangul = false; // 뜻풀이가 번역돼 나오는 언어에서는 한글 이름을 쓰지 않는다
-    return text.replaceAll('{name}', n.isNotEmpty ? n : (hangul ? (f ? '스텔라' : '알렉스') : (f ? 'Stella' : 'Alex')));
+    final name = n.isNotEmpty ? n : (hangul ? (f ? '스텔라' : '알렉스') : (f ? 'Stella' : 'Alex'));
+    // 한국어 글에서는 이름 끝소리에 맞춰 조사를 고른다(「{name}이」가 「알렉스이」로 나오던 것).
+    if (UiLang.code == 'ko') {
+      final b = _endsClosed(name);
+      text = text.replaceAllMapped(RegExp(r'\{name\}(이|가|을|를|은|는|과|와)(?=[\s,.!?])'), (m) {
+        const pairs = {'이': '이가', '가': '이가', '을': '을를', '를': '을를', '은': '은는', '는': '은는', '과': '과와', '와': '과와'};
+        final pr = pairs[m[1]]!;
+        return '{name}${b ? pr[0] : pr[1]}';
+      });
+    }
+    return text.replaceAll('{name}', name);
+  }
+
+  /// 이름이 받침(닫힌 소리)으로 끝나는가. 한글은 받침으로, 로마자는 끝 글자로 어림한다(Alex·Stella 는 열린 소리).
+  static bool _endsClosed(String name) {
+    if (name.isEmpty) return false;
+    final c = name.runes.last;
+    if (c >= 0xAC00 && c <= 0xD7A3) return (c - 0xAC00) % 28 != 0;
+    final ch = String.fromCharCode(c).toLowerCase();
+    return 'lmnr'.contains(ch);
   }
 
   static bool get isSouth => dialect == Dialect.south;

@@ -193,7 +193,10 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
       ),
       const SizedBox(height: 4),
       Text(
-        UiLang.tr('${real.where((e) => _done.contains(e.$2['id'])).length}/${real.length} · 세 번씩 읽으면 100%'),
+        () {
+          final p = '${real.where((e) => _done.contains(e.$2['id'])).length}/${real.length}';
+          return UiLang.tr('$p · 세 번씩 읽으면 100%');
+        }(),
         style: const TextStyle(fontSize: 12, color: _C.muted),
       ),
     ];
@@ -279,12 +282,21 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
                     children: [
                       SizedBox(
                         width: 64,
-                        child: Text(
-                          isRef(ls) ? tr('참고') : trf('{0}회', [n]),
-                          style: const TextStyle(
-                            fontSize: 13,
-                            fontWeight: FontWeight.w800,
-                            color: _C.ai,
+                        child: FittedBox(
+                          fit: BoxFit.scaleDown,
+                          alignment: Alignment.centerLeft,
+                          child: Padding(
+                            padding: const EdgeInsets.only(right: 6),
+                            child: Text(
+                              isRef(ls) ? tr('참고') : trf('{0}회', [n]),
+                              maxLines: 1,
+                              softWrap: false,
+                              style: const TextStyle(
+                                fontSize: 13,
+                                fontWeight: FontWeight.w800,
+                                color: _C.ai,
+                              ),
+                            ),
                           ),
                         ),
                       ),
