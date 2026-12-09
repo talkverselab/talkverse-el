@@ -76,7 +76,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                   const SizedBox(height: 10),
                   // 혜택 = 유료 범위(PAYWALL_SPEC §2, 11-23)
                   _row('L1·L2 회화 전체(무료는 L1 절반·L2 다섯 편)'),
-                  _row('언어감각 익히기 ${CurriculumConfig.instance.freeSenseLevels + 1}단계부터'),
+                  _row('언어감각 익히기 S${CurriculumConfig.instance.freeSenseLevels + 1}부터'),
                   if (kCustomScriptLive) _row('나만의 맞춤 회화 만들기'),
                   _row('로그인하면 다른 기기에서도'),
                   const SizedBox(height: 8),

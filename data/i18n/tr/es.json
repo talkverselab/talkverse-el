@@ -852,6 +852,7 @@
 "Ελληνικά · {0}회": "Ελληνικά · {0} veces",
 "소리 나는 곳 · {0}": "Dónde se produce el sonido · {0}",
 "언어감각 익히기 {0}단계부터": "Sentido del idioma desde la etapa {0}",
-"{0}회": "Sesión {0}"
+"{0}회": "Sesión {0}",
+"언어감각 익히기 S{0}부터": "Sentido del idioma desde S{0}"
 }
 }
