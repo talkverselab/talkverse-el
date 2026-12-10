@@ -37,6 +37,18 @@ class _PaywallScreenState extends State<PaywallScreen> {
   String? _sel; // 미리 고르지 않는다
   bool _retrying = false;
 
+  @override
+  void initState() {
+    super.initState();
+    // 창을 열 때 상품을 아직 못 받았으면 그때 받기 시작(NOTICES 12-10 04:30) — 받는 동안 「불러오는 중…」, 10초 안에 실패 안내로
+    if (Purchase.products.value.isEmpty) {
+      _retrying = true;
+      Purchase.reloadProducts().whenComplete(() {
+        if (mounted) setState(() => _retrying = false);
+      });
+    }
+  }
+
   static String title(Plan p) => p.exam ? '프로+OPI ${_span(p)} · OPI·OPIc 포함' : _span(p);
 
   static String _span(Plan p) => switch ((p.bundle, p.months)) {

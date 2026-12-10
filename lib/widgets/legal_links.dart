@@ -14,14 +14,18 @@ class Legal {
 
 /// 「이용약관 · 개인정보처리방침」 한 줄 링크.
 class LegalLinks extends StatelessWidget {
-  const LegalLinks({super.key});
+  final String? lead; // 앞에 붙는 안내(예: 로그인 동의 문구)
+  const LegalLinks({super.key, this.lead});
   @override
   Widget build(BuildContext context) {
     const link = TextStyle(fontSize: 12, color: AppTheme.accent, fontWeight: FontWeight.w700, decoration: TextDecoration.underline);
-    return Wrap(alignment: WrapAlignment.center, crossAxisAlignment: WrapCrossAlignment.center, children: [
-      TextButton(onPressed: () => Legal.open(Legal.terms), child: const Text('이용약관', style: link)),
-      const Text('·', style: TextStyle(color: AppTheme.muted)),
-      TextButton(onPressed: () => Legal.open(Legal.privacy), child: const Text('개인정보처리방침', style: link)),
+    return Column(mainAxisSize: MainAxisSize.min, children: [
+      if (lead != null) Text(lead!, textAlign: TextAlign.center, style: const TextStyle(fontSize: 11.5, color: AppTheme.muted, height: 1.45)),
+      Wrap(alignment: WrapAlignment.center, crossAxisAlignment: WrapCrossAlignment.center, children: [
+        TextButton(onPressed: () => Legal.open(Legal.terms), child: const Text('이용약관', style: link)),
+        const Text('·', style: TextStyle(color: AppTheme.muted)),
+        TextButton(onPressed: () => Legal.open(Legal.privacy), child: const Text('개인정보처리방침', style: link)),
+      ]),
     ]);
   }
 }

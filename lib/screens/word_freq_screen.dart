@@ -146,7 +146,7 @@ Future<List<_Word>> _loadCliffWords() async {
         w['rank'] as int,
         w['word'] as String,
         w['reading'] as String? ?? '',
-        w['x'] == null ? (w['ko'] as String? ?? '') : '제외 · ${w['x']}',
+        w['x'] == null ? (w['ko'] as String? ?? '') : '${UiLang.tr('제외')} · ${UiLang.tr(w['x'] as String)}',
         regionOf(w['rank'] as int),
         excluded: w['x'] != null,
         domain: dom['${w['rank']}'] as String? ?? 'etc',
@@ -920,3 +920,7 @@ class _Tile extends StatelessWidget {
     );
   }
 }
+
+/// 절벽 단어의 「제외」 이유(cliff/words_el.json 의 x) — 화면 문구 번역에 실리도록 여기 적어 둔다(extract_ui 가 뽑는다).
+// ignore: unused_element
+const _excludeReasons = ['제외', '12세 기준(폭력·술·성)', '12세 기준(욕설)', '자막 제작 표시', '잘못 붙은 조각', '줄임 표기'];

@@ -89,12 +89,17 @@ class Purchase {
   }
 
   /// 상품 정보를 스토어에서 다시 받는다(결제 화면 「다시 시도」). 받은 상품 수.
-  static Future<int> reloadProducts() async {
+  /// 이용권 창을 열 때도 부른다 — 받는 중이면 같은 받기를 기다리고(겹침 방지), 스토어 확인은 10초에서 끊는다(NOTICES 12-10 04:30).
+  static Future<int> reloadProducts() => _reload ??= _reloadOnce().whenComplete(() => _reload = null);
+  static Future<int>? _reload;
+  static Future<int> _reloadOnce() async {
     if (kIsWeb || !(Platform.isIOS || Platform.isAndroid)) return 0;
     try {
-      if (!await InAppPurchase.instance.isAvailable()) return 0;
-      final r = await InAppPurchase.instance.queryProductDetails({for (final x in plans) x.id});
-      products.value = {for (final d in r.productDetails) d.id: d};
+      await () async {
+        if (!await InAppPurchase.instance.isAvailable()) return;
+        final r = await InAppPurchase.instance.queryProductDetails({for (final x in plans) x.id});
+        products.value = {for (final d in r.productDetails) d.id: d};
+      }().timeout(const Duration(seconds: 10));
     } catch (_) {}
     return products.value.length;
   }
