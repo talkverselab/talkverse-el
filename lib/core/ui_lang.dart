@@ -192,6 +192,7 @@ class UiLang {
         final mm = re.firstMatch(ko);
         if (mm == null) continue;
         out = tpl.replaceAllMapped(RegExp('\u0001(\\d+)\u0002'), (x) => tr(mm.group(int.parse(x[1]!) + 1) ?? ''));
+        if (code == 'en') out = _enCount(out);
         break;
       }
       // 「💡 καλός = 좋은」「☕ 수업 끝나고」처럼 앞에 그림 글자·기호가 붙은 내용 — 앞을 떼고 뒤만 옮긴다
@@ -207,6 +208,13 @@ class UiLang {
     return _memo[ko] = out;
   }
 }
+
+/// 영어 틀에 수를 넣은 뒤 「1 episodes」「every 1 month」 같은 꼴을 바로잡는다(EN_SCREEN_CHECK 12-10).
+final _en1 = RegExp(r'(^|[^\d.,])1 (episodes|days|words|lines|times|sessions|badges|letters|cards)\b');
+String _enCount(String s) => s
+    .replaceAllMapped(_en1, (m) => '${m[1]}1 ${m[2]!.substring(0, m[2]!.length - 1)}')
+    .replaceAll('every 1 month', 'every month')
+    .replaceAll('every 1 year', 'every year');
 
 extension UiLangString on String {
   /// 화면 언어로 옮긴 문장.

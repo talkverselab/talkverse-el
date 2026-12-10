@@ -704,8 +704,9 @@ class _Memorize extends StatelessWidget {
                       Text.rich(
                         TextSpan(
                           style: koStyle,
+                          // 문장째 번역한 뒤 조각낸다(번역 원고도 {낱말|번호} 표시를 지닌다) — 조각마다 찾으면 한국어로 남는다
                           children: markedSpans(
-                            sentences[i]['ko'] as String,
+                            UiLang.tr(sentences[i]['ko'] as String),
                             koStyle,
                           ),
                         ),
