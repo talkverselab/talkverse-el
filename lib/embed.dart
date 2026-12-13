@@ -99,7 +99,11 @@ class TalkverseApp extends StatelessWidget {
         theme: AppTheme.light(),
         themeMode: ThemeMode.light,
         // 두 화면 기기(듀오) 가림 — 모든 화면 공통 여백(외부 리뷰 12-13)
-        builder: (context, child) => DisplayFeatureInset(child: child ?? const SizedBox.shrink()),
+        // 아랍어·페르시아어 화면은 오른쪽에서 왼쪽으로(12-13) — 대화상자·메뉴도 이 아래라 함께 바뀐다
+        builder: (context, child) => Directionality(
+          textDirection: UiLang.isRtl(lang) ? TextDirection.rtl : TextDirection.ltr,
+          child: DisplayFeatureInset(child: child ?? const SizedBox.shrink()),
+        ),
         // 흐름: (처음이면 내려받기) → (처음이면 화면 언어) → 홈. 로그인은 프로필에서만(12-08)
         home: syncFirst && !SyncScreen.passed ? const SyncScreen(next: SplashScreen()) : const SplashScreen(),
       ),
