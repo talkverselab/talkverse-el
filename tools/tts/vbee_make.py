@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+import sys as _s; _s.exit("그리스어앱: 베트남어 복사본 도구(voices_vi.json·vi 계획용) — 그리스어 음성은 plan_from_dialogue.py·run_all.py(TTS_ENGINE=vox). 12-13")
 """남부 회화 음성을 vbee 합성으로 만든다(사용자 지시 2026-11-07, 남부는 MOSS 억양 시험 실패). 북부는 MOSS 그대로.
 조각 목록은 ttslib.seg_files 를 그대로 써서 pack.py 가 같은 방식으로 턴별 mp4·R2·D1 로 올린다. vbee 에는 감정 지시가 없어 감정 열은 기록으로만 남는다.
   doppler run -p keys -c prd -- python3 tools/tts/vbee_make.py --lang vi <wav폴더> <편id>...   (VBEE_TOKEN, VBEE_APP_ID)

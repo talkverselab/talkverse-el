@@ -1,140 +1,36 @@
 {
- "_meta": "베트남어 회화 음성 목소리·감정. accent = 방언별 설명(instruct 끝에 붙음). 감정 참고 문장은 방언마다 그 방언 말투로 쓴다(참고 음성 전용, 앱에 나오지 않는다).",
- "base_text": {
-  "south": "Hôm nay tui đi uống cà phê với bạn ở quận Nhất, xong về nhà ăn cơm với ba má.",
-  "north": "Hôm nay tôi đi uống cà phê với bạn ở phố cổ, xong về nhà ăn cơm với bố mẹ."
- },
- "accent": {
-  "south": "speaking Vietnamese with a clear Southern accent from Saigon, soft and flowing Southern tones",
-  "north": "speaking Vietnamese with a clear Northern accent from Hanoi, crisp standard Hanoi tones"
- },
- "voices": {
-  "am": {
-   "desc": "A young Korean man in his twenties speaking fluent Vietnamese, clear and gentle voice"
-  },
-  "af": {
-   "desc": "A young Korean woman in her twenties speaking fluent Vietnamese, clear and soft voice"
-  },
-  "thu": {
-   "desc": "A young Vietnamese woman in her twenties, warm, bright and sweet voice"
-  },
-  "khoa": {
-   "desc": "A young Vietnamese man in his late twenties, relaxed, warm and slightly deep voice"
-  },
-  "man_y": {
-   "desc": "A Vietnamese man around twenty, natural and clear voice"
-  },
-  "man_m": {
-   "desc": "A Vietnamese man in his forties, steady and calm voice"
-  },
-  "man_o": {
-   "desc": "A Vietnamese man in his seventies, aged and gentle voice"
-  },
-  "woman_y": {
-   "desc": "A Vietnamese woman around twenty, natural and clear voice"
-  },
-  "woman_m": {
-   "desc": "A Vietnamese woman in her forties, brisk and kind voice"
-  },
-  "woman_o": {
-   "desc": "A Vietnamese woman in her seventies, aged, slow and affectionate voice"
-  },
-  "kid": {
-   "desc": "A Vietnamese child around eight years old, small and bright voice"
-  },
-  "announce": {
-   "desc": "A clear, even female announcer voice, like an airport or store announcement"
-  },
-  "robot": {
-   "desc": "A flat synthetic machine voice, like a kiosk or payment terminal"
-  }
- },
- "emotions": {
-  "neutral": {
-   "instruct": "calm and natural, everyday tone",
-   "south": "Hôm nay trời đẹp ghê, mình ra quán ngồi chút nha.",
-   "north": "Hôm nay trời đẹp thật, mình ra quán ngồi một lúc nhé."
-  },
-  "polite": {
-   "instruct": "polite and professional, like a clerk or staff",
-   "south": "Dạ, chào anh. Món của anh đây, anh dùng ngon miệng nha.",
-   "north": "Vâng, em chào anh ạ. Món của anh đây ạ, mời anh dùng."
-  },
-  "stiff": {
-   "instruct": "very nervous and stiff, formal and overly polite",
-   "south": "Dạ, cảm ơn anh đã dành thời gian. Em sẽ cố gắng hết sức.",
-   "north": "Vâng, cảm ơn anh đã dành thời gian ạ. Em sẽ cố gắng hết sức."
-  },
-  "cheerful": {
-   "instruct": "cheerful, bright and friendly",
-   "south": "Ê, tới rồi hả? Vui ghê, hôm nay đi chơi đã luôn nha!",
-   "north": "Ơ, đến rồi à? Vui quá, hôm nay đi chơi thật thích nhé!"
-  },
-  "amused": {
-   "instruct": "amused, laughing warmly, relaxed",
-   "south": "Ha ha, mắc cười quá trời. Thôi được, cứ vậy đi.",
-   "north": "Ha ha, buồn cười quá đi mất. Thôi được, cứ thế đi."
-  },
-  "teasing": {
-   "instruct": "teasing, playful and mischievous",
-   "south": "Gì vậy, mặt đỏ hết rồi kìa. Nói thiệt đi, em hông kể ai đâu.",
-   "north": "Gì thế, mặt đỏ hết rồi kìa. Nói thật đi, em không kể ai đâu."
-  },
-  "excited": {
-   "instruct": "excited, bursting with energy, bright and loud",
-   "south": "Được rồi, được rồi! Trời ơi, vui quá trời luôn á!",
-   "north": "Được rồi, được rồi! Trời ơi, vui quá đi mất!"
-  },
-  "surprised": {
-   "instruct": "surprised, caught off guard, voice jumps",
-   "south": "Hả? Thiệt hả? Khoan đã, vậy là sao?",
-   "north": "Hả? Thật á? Khoan đã, thế là sao?"
-  },
-  "shout": {
-   "instruct": "surprised and loud, an exaggerated comic retort",
-   "south": "Cái gì? Bây giờ hả? Sao tự nhiên vậy trời!",
-   "north": "Cái gì? Bây giờ á? Sao tự dưng lại thế!"
-  },
-  "tsukkomi": {
-   "instruct": "a quick sharp comic retort, exasperated but fond",
-   "south": "Trời đất, hông phải vậy! Sao lại làm vậy chứ!",
-   "north": "Trời đất, không phải thế! Sao lại làm thế chứ!"
-  },
-  "annoyed": {
-   "instruct": "annoyed, irritated, sighing",
-   "south": "Trời ơi, lại chuyện đó nữa hả? Thôi đi mà.",
-   "north": "Giời ơi, lại chuyện đấy nữa à? Thôi đi mà."
-  },
-  "sad": {
-   "instruct": "sad, quiet, voice slightly trembling",
-   "south": "Tại… em mệt quá thôi. Hông sao đâu, đừng lo cho em.",
-   "north": "Tại… em mệt quá thôi. Không sao đâu, đừng lo cho em."
-  },
-  "worried": {
-   "instruct": "worried and anxious, hesitant",
-   "south": "Có sao hông? Bị đau chỗ nào hả? Đi bệnh viện liền nha.",
-   "north": "Có sao không? Đau ở đâu à? Đi bệnh viện ngay nhé."
-  },
-  "flustered": {
-   "instruct": "flustered and embarrassed, stammering, unsure",
-   "south": "Ơ, em, cái đó, khoan đã… em hổng biết nói sao nữa…",
-   "north": "Ơ, em, cái đấy, khoan đã… em chẳng biết nói thế nào nữa…"
-  },
-  "shy": {
-   "instruct": "shy, soft, slightly trailing off",
-   "south": "Dạ… cái đó… em cũng thích. Vậy… mình đi chung nha.",
-   "north": "Vâng… cái đấy… em cũng thích. Thế… mình đi cùng nhé."
-  },
-  "gentle": {
-   "instruct": "gentle, warm and tender, quiet",
-   "south": "Hông sao mà. Từ từ thôi nha. Có anh ở đây rồi.",
-   "north": "Không sao mà. Cứ từ từ thôi nhé. Có anh ở đây rồi."
-  }
- },
- "fill": {
-  "{name}": {
-   "tl": "Min",
-   "ko": "민"
-  }
- }
+"_meta": "그리스어 회화 음성 — 목소리·감정(12-13 VoxCPM2 준비 때 새로 만듦, 폴란드어앱 data/tts/voices.json 과 같은 짜임). 참고 음성은 VoxCPM2(설명은 영어), 문장도 TTS_ENGINE=vox 면 VoxCPM2(참고 음성 복제). 감정 참고 문장(ref)은 참고 음성 전용이라 앱에 나오지 않는다. 베트남어 복사본은 voices_vi.json(베트남어 도구용, 쓰지 않음).",
+"base_text": "Σήμερα το απόγευμα έχω μια συνάντηση, οπότε θα ετοιμάσω νωρίτερα τα χαρτιά. Μετά πάμε μαζί για φαγητό;",
+"voices": {
+"am": {"desc": "A young Greek man in his twenties, clear and gentle voice, standard Athenian Greek"},
+"af": {"desc": "A young Greek woman in her twenties, clear and soft voice, standard Athenian Greek"},
+"eleni": {"desc": "A young Greek woman in her twenties, warm, bright and sweet voice, standard Athenian Greek"},
+"danai": {"desc": "A young Greek woman in her late twenties, calm, gentle and slightly low voice, standard Athenian Greek"},
+"dimitris": {"desc": "A young Greek man in his late twenties, relaxed, playful and slightly deep voice, standard Athenian Greek"},
+"woman_y": {"desc": "A Greek woman in her early twenties, lively and clear voice, standard Athenian Greek"},
+"woman_y2": {"desc": "A Greek woman in her mid twenties, cool, quick and slightly husky voice, standard Athenian Greek"},
+"man_y": {"desc": "A Greek man in his early twenties, natural and clear voice, standard Athenian Greek"},
+"man_y2": {"desc": "A Greek man in his late twenties, polite, serious and calm voice, standard Athenian Greek"},
+"woman_m": {"desc": "A Greek woman in her fifties, warm, brisk and motherly voice, standard Athenian Greek"},
+"man_m": {"desc": "A Greek man in his forties, steady and calm voice, standard Athenian Greek"},
+"man_o": {"desc": "A Greek man in his sixties, deep, aged and warm voice, standard Athenian Greek"}
+},
+"emotions": {
+"neutral": {"instruct": "calm and natural, everyday tone", "ref": "Σήμερα το απόγευμα έχω μια συνάντηση, οπότε θα ετοιμάσω νωρίτερα τα χαρτιά."},
+"polite": {"instruct": "polite and professional, like a clerk or station staff", "ref": "Καλημέρα σας. Η παραγγελία σας είναι έτοιμη. Καλή σας όρεξη."},
+"stiff": {"instruct": "very nervous and stiff, formal and overly polite", "ref": "Σας ευχαριστώ πολύ για τον χρόνο σας. Θα κάνω ό,τι καλύτερο μπορώ."},
+"cheerful": {"instruct": "cheerful, bright and friendly", "ref": "Α, ήρθες! Τέλεια που ήρθες. Σήμερα είναι πανέμορφη μέρα."},
+"amused": {"instruct": "amused, laughing warmly, relaxed", "ref": "Χαχα, αυτό είναι πολύ αστείο. Εντάξει, ας το αφήσουμε έτσι."},
+"teasing": {"instruct": "teasing, playful and mischievous", "ref": "Τι φάτσα είναι αυτή; Πες μου ειλικρινά. Δεν θα το πω σε κανέναν."},
+"excited": {"instruct": "excited, bursting with energy, bright and loud", "ref": "Τα καταφέραμε! Δεν το πιστεύω. Σε ευχαριστώ, αλήθεια!"},
+"surprised": {"instruct": "surprised, caught off guard, voice jumps", "ref": "Τι; Αλήθεια; Περίμενε, περίμενε. Τι λες τώρα;"},
+"tsukkomi": {"instruct": "a quick sharp comic retort, exasperated but fond", "ref": "Όχι, δεν εννοώ αυτό! Γιατί το κάνεις αυτό, σοβαρά;"},
+"annoyed": {"instruct": "annoyed, irritated, sighing", "ref": "Ωχ, όχι. Πάλι τα ίδια; Άσε το πια."},
+"sad": {"instruct": "sad, quiet, voice slightly trembling", "ref": "Απλώς ήταν μια δύσκολη μέρα. Δεν πειράζει, μην ανησυχείς για μένα."},
+"worried": {"instruct": "worried and anxious, hesitant", "ref": "Είσαι καλά; Πονάς κάπου; Πάμε στον γιατρό αμέσως."},
+"flustered": {"instruct": "flustered and embarrassed, stammering, unsure", "ref": "Ε... όχι, δηλαδή... δεν ήθελα να το πω έτσι. Συγγνώμη."},
+"shy": {"instruct": "shy, soft, slightly trailing off", "ref": "Ξέρεις... ήθελα να σου πω κάτι. Μου αρέσει πολύ να είμαι μαζί σου."},
+"gentle": {"instruct": "gentle, warm and tender, quiet", "ref": "Μην ανησυχείς. Είμαι εδώ, δίπλα σου. Όλα θα πάνε καλά."}
+},
+"fill": {"{name}": {"m": {"text": "Άλεξ", "rd": "알렉스", "ko": "알렉스"}, "f": {"text": "Στέλλα", "rd": "스텔라", "ko": "스텔라"}}}
 }

@@ -1,55 +1,77 @@
 #!/usr/bin/env python3
 """전편 회화 음성 생성 진행기(M6 에서 길게 돈다). 묶음마다: 작업 파일 → PC 생성 → 받아 오기 → 받아쓰기 검사·재생성(두 번까지) → mp4·R2·D1.
-  <venv>/bin/python tools/tts/run_all.py --lang vi <작업폴더> [묶음 크기=12] [편id...]   끝난 편은 <작업폴더>/done.txt 에 적히고 다시 돌리면 건너뛴다.
-  <venv>/bin/python tools/tts/run_all.py --lang vi <작업폴더> --refs [편id...]            참고 음성만 만든다(작업폴더/job/vox_jobs.json 이 있으면 그 내용 그대로 — 남부·북부 함께 돌릴 때).
-작업폴더는 방언마다 따로 둔다(~/tts_work/vi, ~/tts_work/vin).
-PC 쪽은 작업 스케줄러 'TTS job 2060'(run_job.sh)이 돈다 — 참고 음성 2060, 문장 3090. 중간에 멈춰도 있는 파일은 건너뛰고 이어서 한다."""
+  <venv>/bin/python tools/tts/run_all.py <작업폴더> [묶음 크기=12] [--refs]     끝난 편은 <작업폴더>/done.txt 에 적히고 다시 돌리면 건너뛴다. 참고 음성(PC 에 없는 것만)은 늘 먼저 만든다(--refs 는 다른 앱과 맞춘 표시).
+TTS_ENGINE=vox = 문장도 2060 VoxCPM2(vox_jobs.json, language 칸 없음), TTS_POST=<1|2|3> = pack 음질 후처리 단계, TTS_EPS=<파일> = 그 파일의 편만 그 순서로(12-13 pl 52286c5 이식).
+PC 쪽은 작업 스케줄러 'TTS job 2060'(run_job.sh)이 돈다 — 참고 음성 2060, 문장 3090(vox 면 2060). 중간에 멈춰도 있는 파일은 건너뛰고 이어서 한다. 멈춤 = <작업폴더>/PAUSE(묶음 경계)."""
 import glob, json, os, subprocess, sys, time
 import ttslib as L
 PC = 'Administrator@100.127.143.37'; HERE = os.path.dirname(os.path.abspath(__file__))
-G = ['--lang', L.LANG]; work = sys.argv[1]; REFS = sys.argv[2:3] == ['--refs']
-A = sys.argv[3:] if REFS else sys.argv[2:]
-N = int(A.pop(0)) if A and A[0].isdigit() else 12
+_a = [x for x in sys.argv[1:] if not x.startswith('--')]; work = _a[0]; N = int(_a[1]) if len(_a) > 1 else 12
+ENGINE = os.environ.get('TTS_ENGINE', 'moss')
 os.makedirs(f'{work}/job', exist_ok=True); os.makedirs(f'{work}/wav', exist_ok=True)
 log = lambda *a: print(time.strftime('%H:%M:%S'), *a, flush=True)
 
 
 def sh(*a, check=True, **k):
-    return subprocess.run(a, check=check, capture_output=True, text=True, **k)
+    # PC PowerShell 오류문은 한국어 코드페이지(cp949)라 utf-8 로 못 읽으면 실행이 죽는다(pt 11-23, tr 과 같게) — 못 읽는 글자는 바꿔 넣는다
+    return subprocess.run(a, check=check, capture_output=True, text=True, encoding='utf-8', errors='replace', **k)
 
 
-def pc_run(name='moss_jobs.json'):
-    """작업 스케줄러를 돌리고 끝날 때까지 기다린다. name = 이번에 보낼 작업 파일(다른 쪽 작업 파일은 PC 에서 지운다)."""
+def pc_run(kind='moss'):
+    """작업 스케줄러를 돌리고 JOB_END 까지 기다린다."""
     while 'Ready' not in sh('ssh', PC, "(Get-ScheduledTask -TaskName 'TTS job 2060').State", check=False).stdout:
         time.sleep(30)                     # 앞선 작업(참고 음성 등)이 끝날 때까지
-    other = 'vox_jobs.json' if name == 'moss_jobs.json' else 'moss_jobs.json'
-    sh('scp', '-q', f'{work}/job/{name}', f'{PC}:D:/tts_test/job/')
-    sh('ssh', PC, f"Remove-Item D:\\tts_test\\job\\{other} -ErrorAction SilentlyContinue; Start-ScheduledTask -TaskName 'TTS job 2060'")
+    if ENGINE == 'vox' and kind == 'moss':   # 같은 목록(out·text·reference)을 VoxCPM2 가 읽는다
+        os.replace(f'{work}/job/moss_jobs.json', f'{work}/job/vox_jobs.json'); kind = 'vox'
+    other = 'vox' if kind == 'moss' else 'moss'
+    J = 'D:\\tts_test\\job\\'
+    # 작업 파일 이름은 여러 앱 공용(uk 11-22) — 다른 앱이 미리 올려 둔 파일이면 지우지 않고 잠시 옮겼다가 끝나면 되돌린다(tr·pt run_all 과 같게)
+    held = False
+    o = sh('ssh', PC, f"if (Test-Path {J}{other}_jobs.json) {{ if (Select-String -Path {J}{other}_jobs.json -Pattern 'ref_el/' -SimpleMatch -Quiet) {{ 'MINE' }} else {{ 'OTHER' }} }} else {{ 'NONE' }}", check=False).stdout
+    if 'OTHER' in o:
+        sh('ssh', PC, f"Move-Item -Force {J}{other}_jobs.json {J}{other}_jobs.json.held_by_el"); held = True
+        log('다른 앱의', f'{other}_jobs.json', '잠시 옮김')
+    elif 'MINE' in o:
+        sh('ssh', PC, f"Remove-Item {J}{other}_jobs.json -ErrorAction SilentlyContinue")
+    sh('scp', '-q', f'{work}/job/{kind}_jobs.json', f'{PC}:D:/tts_test/job/')
+    sh('ssh', PC, "Start-ScheduledTask -TaskName 'TTS job 2060'")
     time.sleep(20)
-    while True:
-        r = sh('ssh', PC, "(Get-ScheduledTask -TaskName 'TTS job 2060').State", check=False).stdout
-        if 'Ready' in r:
-            return
-        time.sleep(30)
+    try:
+        while True:
+            r = sh('ssh', PC, "(Get-ScheduledTask -TaskName 'TTS job 2060').State", check=False).stdout
+            if 'Ready' in r:
+                break
+            time.sleep(30)
+    finally:
+        sh('ssh', PC, f"Remove-Item {J}{kind}_jobs.json -ErrorAction SilentlyContinue", check=False)   # 끝난 el 작업 파일은 남기지 않는다
+        if held:
+            sh('ssh', PC, f"Move-Item -Force {J}{other}_jobs.json.held_by_el {J}{other}_jobs.json", check=False); log('되돌림', f'{other}_jobs.json')
 
 
 def fetch(path):
     os.makedirs(os.path.dirname(f'{work}/wav/{path}'), exist_ok=True)
-    sh('scp', '-q', '-r', f'{PC}:D:/tts_test/job/out/{L.LANG}/{path}', os.path.dirname(f'{work}/wav/{path}') + '/', check=False)
+    sh('scp', '-q', '-r', f'{PC}:D:/tts_test/job/out/el/{path}', os.path.dirname(f'{work}/wav/{path}') + '/', check=False)
 
 
-if REFS:
-    if not os.path.exists(f'{work}/job/vox_jobs.json'):
-        sh(sys.executable, f'{HERE}/make_jobs.py', *G, f'{work}/job', '--refs', *A)
-    pc_run('vox_jobs.json'); log('참고 음성 끝'); sys.exit()
 done = set(open(f'{work}/done.txt').read().split()) if os.path.exists(f'{work}/done.txt') else set()
-ids = [e for e in (A or L.planned()) if e not in done]
+ids = [e for e in L.planned() if e not in done]   # 그리스어앱은 _release.json 이 없다 — 편 고르기는 TTS_EPS(plan/ 의 베트남어 복사본 189개는 편 id 가 앱에 없어 planned() 에서 빠짐)
+if os.environ.get('TTS_EPS'):    # 편 목록 파일(공백·줄바꿈 구분)의 편만, 그 순서대로
+    _keep = open(os.environ['TTS_EPS']).read().split(); _s = set(ids); ids = [e for e in dict.fromkeys(_keep) if e in _s]
 log('남은 편', len(ids))
+if ids:   # 참고 음성(2060) 먼저 — 없으면 문장 생성이 첫 조각에서 멈춘다(11-24 65편 전부 실패). 이미 있는 파일은 PC 가 건너뜀
+    for n in ('vox_jobs.json', 'moss_jobs.json'):
+        if os.path.exists(f'{work}/job/{n}'):
+            os.remove(f'{work}/job/{n}')
+    log(sh(sys.executable, f'{HERE}/make_jobs.py', f'{work}/job', '--refs', *ids).stdout.strip())
+    pc_run('vox')
+    if os.path.exists(f'{work}/job/vox_jobs.json'):
+        os.remove(f'{work}/job/vox_jobs.json')
+    log('참고 음성 끝')
 for i in range(0, len(ids), N):
+    if os.path.exists(f'{work}/PAUSE'):      # 묶음 경계에서 멈춤(파일을 지우고 다시 실행하면 done.txt 로 이어간다) — pt 와 같게
+        log('PAUSE 로 멈춤 — 남은 편', len(ids) - i); sys.exit(0)
     eps = ids[i:i + N]
-    if os.path.exists(f'{work}/job/moss_jobs.json'):
-        os.remove(f'{work}/job/moss_jobs.json')
-    sh(sys.executable, f'{HERE}/make_jobs.py', *G, f'{work}/job', *eps); pc_run()
+    sh(sys.executable, f'{HERE}/make_jobs.py', f'{work}/job', *eps); pc_run()
     for ep in eps:
         fetch(ep)
     for rnd in range(3):
@@ -57,7 +79,7 @@ for i in range(0, len(ids), N):
         tot = 0
         for ep in eps:
             try:
-                r = subprocess.run([sys.executable, f'{HERE}/qa.py', *G, f'{work}/wav', ep, '--jobs', f'{work}/job/qa_{ep}.json'], capture_output=True, text=True, timeout=600)
+                r = subprocess.run([sys.executable, f'{HERE}/qa.py', f'{work}/wav', ep, '--jobs', f'{work}/job/qa_{ep}.json'], capture_output=True, text=True, timeout=600)
                 log(r.stdout.strip() or r.stderr.strip()[-200:])
             except subprocess.TimeoutExpired:
                 log('TIMEOUT', ep)
@@ -75,14 +97,14 @@ for i in range(0, len(ids), N):
         pc_run()
         for ep in eps:
             fetch(f'retake/{ep}')
-    for ep in eps:   # 마지막(3회째) 재생성본 채점·반영 — 빠지면 받아만 두고 예전 판을 묶는다(11-24)
+    for ep in eps:   # 마지막 회차에 받아 온 재생성본도 검사·반영하고 묶는다(fr a39cf4b — 11-24 tr 127조각의 t3 이 빠졌다)
         try:
-            r = subprocess.run([sys.executable, f'{HERE}/qa.py', *G, f'{work}/wav', ep], capture_output=True, text=True, timeout=600)
-            log('마지막', ep, r.stdout.strip() or r.stderr.strip()[-200:])
+            r = subprocess.run([sys.executable, f'{HERE}/qa.py', f'{work}/wav', ep], capture_output=True, text=True, timeout=600)
+            log('마지막', r.stdout.strip() or r.stderr.strip()[-200:])
         except subprocess.TimeoutExpired:
-            log('TIMEOUT 마지막', ep)
+            log('TIMEOUT(마지막)', ep)
     for ep in eps:
-        r = sh(sys.executable, f'{HERE}/pack.py', *G, f'{work}/wav', ep, '--upload', check=False)
+        r = sh(sys.executable, f'{HERE}/pack.py', f'{work}/wav', ep, '--upload', check=False)
         if r.returncode:
             log('실패', ep, (r.stderr or r.stdout)[-300:]); continue
         log(r.stdout.strip()); open(f'{work}/done.txt', 'a').write(ep + '\n')

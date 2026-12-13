@@ -2,6 +2,8 @@
 
 지난 기록(12-03~12-10 날짜별)은 `docs/HANDOFF_log_20261203-10.md`. 다시 열기 `~/logs/rc/start_el_lab.sh`.
 
+- **12-13 21시 회화 음성 VoxCPM2 시작(문법 세션 에이전트)**: 앱 회화 43편(L1 l1_sh 20·L2 l2_lg 23, 436턴·872줄·722조각), 2060 + 후처리 2단계, 실행 폴더 `~/tts_work/el/run_1213/`(go.sh·run.log·done.txt, 멈춤 touch PAUSE). 도구 `tools/tts/` 를 pl 방식으로 다시 씀(plan_from_dialogue.py 에 턴별 감정·목소리 배정, voices.json 은 그리스어 새로 — 베트남어 복사본은 voices_vi.json, vi 계획 189개는 그대로·쓰이지 않음). 끝나면 `data/tts/audio_el.json` 커밋. 들어 보지 않음.
+
 ## 12-13 외부 앱 리뷰 수정(uk 전달 RELAY_from_uk_20261213.md, 사용자 지시) — 빌드 15
 - 커밋 1e5664eb · **빌드 15** Zealot https://apps.talkverse.uk/3CRLK/1383 (12-13 11:56) · PC 백업 됨. 확인 컷 `integration_test/review13_test.dart`(홈·결제창) — Flutter 3.50 에서 SHOT 신호가 안 나와 컷 없음(NOTICES 12-13 대로 건너뜀). 본보기 vi 3b89e4ac·56b85532, ko dd2fca9, lo 1e8a8ba·3f1dfca(Gradle).
 - 고친 것: 구매·복원 예외(복원 30초)·기한 지난 구독은 「복원됨」 아님 · 영수증은 400 만 버림 · 종합 이용권 공용 칸(all_entitlement_v1) 합치기 · 서버 'all' 이용권도 엶 · usage_log 공용 원본(로그인 때만, 로그아웃·탈퇴 때 `UsageLog.clear()`) · 결제창 X·해지 안내 「설정」·상품 없으면 구매 단추 숨김 · 환불 문구 「스토어 정책」 · 계정 삭제 창에 구독 따로 해지 · 로그인·탈퇴 15초 제한 · 이메일 로그인 「(심사·테스트용)」 · 하단 탭 흰 띠 · 듀오 좌우 여백(`core/display_feature_inset.dart`, embed builder 한 곳) · 시작 대기 15→6·8초 · 앱이 뒤로 가면 소리·음성 인식·영상 멈춤 · 코스 문제 풀던 중 뒤로 가기 확인 · 그리스어 말하기 판정(강세·끝 시그마·; « ») · 글자와 발음 그리스어 음성 없음 안내 · REQUEST_INSTALL_PACKAGES·설치 코드·업데이트 화면 삭제 · Gradle 9.3.1·AGP 9.1.1·Kotlin 2.4.0 · iOS 앱 이름(영어 기기 Greek Universe)·마이크/음성 인식 문구(영어+한국어) · PrivacyInfo.xcprivacy · 스토어 문서 3개 다시 씀.
