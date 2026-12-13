@@ -1,9 +1,16 @@
-# 그리스어앱(el) HANDOFF — 2026-12-10 세션 닫음(uk 전달, 사용자 지시). 같은 날 다시 열어 빠진 것 고치고(빌드 13), 영어 네 곳 확인(빌드 14) 뒤 다시 닫음
+# 그리스어앱(el) HANDOFF — 2026-12-13 외부 리뷰 수정(빌드 15) · 2026-12-10 세션 닫음(uk 전달, 사용자 지시). 같은 날 다시 열어 빠진 것 고치고(빌드 13), 영어 네 곳 확인(빌드 14) 뒤 다시 닫음
 
 지난 기록(12-03~12-10 날짜별)은 `docs/HANDOFF_log_20261203-10.md`. 다시 열기 `~/logs/rc/start_el_lab.sh`.
 
+## 12-13 외부 앱 리뷰 수정(uk 전달 RELAY_from_uk_20261213.md, 사용자 지시) — 빌드 15
+- 커밋 1e5664eb · **빌드 15** Zealot https://apps.talkverse.uk/3CRLK/1383 (12-13 11:56) · PC 백업 됨. 확인 컷 `integration_test/review13_test.dart`(홈·결제창) — Flutter 3.50 에서 SHOT 신호가 안 나와 컷 없음(NOTICES 12-13 대로 건너뜀). 본보기 vi 3b89e4ac·56b85532, ko dd2fca9, lo 1e8a8ba·3f1dfca(Gradle).
+- 고친 것: 구매·복원 예외(복원 30초)·기한 지난 구독은 「복원됨」 아님 · 영수증은 400 만 버림 · 종합 이용권 공용 칸(all_entitlement_v1) 합치기 · 서버 'all' 이용권도 엶 · usage_log 공용 원본(로그인 때만, 로그아웃·탈퇴 때 `UsageLog.clear()`) · 결제창 X·해지 안내 「설정」·상품 없으면 구매 단추 숨김 · 환불 문구 「스토어 정책」 · 계정 삭제 창에 구독 따로 해지 · 로그인·탈퇴 15초 제한 · 이메일 로그인 「(심사·테스트용)」 · 하단 탭 흰 띠 · 듀오 좌우 여백(`core/display_feature_inset.dart`, embed builder 한 곳) · 시작 대기 15→6·8초 · 앱이 뒤로 가면 소리·음성 인식·영상 멈춤 · 코스 문제 풀던 중 뒤로 가기 확인 · 그리스어 말하기 판정(강세·끝 시그마·; « ») · 글자와 발음 그리스어 음성 없음 안내 · REQUEST_INSTALL_PACKAGES·설치 코드·업데이트 화면 삭제 · Gradle 9.3.1·AGP 9.1.1·Kotlin 2.4.0 · iOS 앱 이름(영어 기기 Greek Universe)·마이크/음성 인식 문구(영어+한국어) · PrivacyInfo.xcprivacy · 스토어 문서 3개 다시 씀.
+- 그대로 둔 것: 안드로이드 RECORD_AUDIO·음성 인식 queries(문장 말하기가 씀). 성조연습 화면은 열리지 않아 그대로.
+- 해당 없음: 홈 연속 칩(el 홈에 없음) · L0 상황 지도(el 에 L0 과정·문장이 없음 — 앱·서버 문장 파일 비어 있고 화면이 열리지 않음).
+- 남김: 앱 아이콘(베트남어 「V」 — 새 그림) · 구독 기한 기기 계산·안드로이드 구독 바꿀 때 기존 구매 넘기기(서버 검증 기한 필요, ko·vi 본보기에도 없음) · 디버그 키 서명 폴백(새 서명 키 금지 — 사용자 결정) · 내려받기 묻지 않고 시작·「나중에」도 계속 받음(사용자 11-04 지시와 충돌 — 사용자 결정).
+
 ## 지금 상태
-- **최종 빌드 14** (커밋 bf9ab707) — Zealot 「그리스어유니버스」 https://apps.talkverse.uk/3CRLK/1328 (PC 백업은 PC 이전 중이라 미룸 — NOTICES 12-10 14:05; PC 에 있는 것은 빌드 13) · PC 백업 `D:\OneDrive\app project\greek_universe\greek_universe-latest.apk` · `~/talkverse/BUILD_DONE.tsv` 기록. pubspec 의 빌드 번호(+3)는 쓰지 않고 `--build-number=<N>` 으로 준다 → 다음은 **15**.
+- **최종 빌드 15** (12-13, 위 절) · 그 전 빌드 14 (커밋 bf9ab707) — Zealot 「그리스어유니버스」 https://apps.talkverse.uk/3CRLK/1328 (PC 백업은 PC 이전 중이라 미룸 — NOTICES 12-10 14:05; PC 에 있는 것은 빌드 13) · PC 백업 `D:\OneDrive\app project\greek_universe\greek_universe-latest.apk` · `~/talkverse/BUILD_DONE.tsv` 기록. pubspec 의 빌드 번호(+3)는 쓰지 않고 `--build-number=<N>` 으로 준다 → 다음은 **16**.
 - **화면 리뷰 통과**(uk, 12-08~10). 확인 컷 34장 `~/talkverse/READY/shots/el/`(README 의 1~3차 확인), `READY/el.md`.
 - **내용**: 회화 L1 20편(무료 앞 10편) · L2 23편(무료 앞 5편) · 언어감각 S1~S10(무료 S1~S5) · 절벽 단어 L0~L3 1,518위 · 글자와 발음. L3 는 쓰지 않음(사용자).
 - **서버 원고**: 뜻풀이 번역 21개 언어 `auth.talkverse.uk/art/script/el/i18n_content/<코드>.json`(3,784줄, 12-08 23:07 올림, en ETag 4d51ee4f…). 화면 문구는 앱 묶음(`assets/data/i18n/`). 커리큘럼은 앱 묶음 rev 2(서버 커리큘럼 안 건드림). TR_DONE `el 11`.
