@@ -11,6 +11,7 @@ import 'embed_env.dart';
 
 /// 화면 언어(설명 언어) — 출시 43개국에서 쓰는 말 가운데 고른다(사용자 지시 2026-12-03).
 /// 그리스어앱: 가르치는 말(el)은 목록에 없고 vi 를 더해 22개(uk 12-03).
+/// + 사용자 12-13 추가 7개(간체 중국어·러시아어·튀르키예어·폴란드어·헝가리어·아랍어·페르시아어 — 그리스어는 가르치는 말이라 뺌) = 29개.
 /// 처음 로그인할 때 고르고 프로필에서 바꾼다. 원문은 한국어이고, 번역 묶음 `i18n/<코드>.json` 이
 /// 「한국어 문장 → 그 언어 문장」 표다. 묶음은 서버 원고(ScriptSync)로도 받아 빌드 없이 고칠 수 있다.
 /// 묶음에 없는 문장은 한국어 그대로 나온다.
@@ -41,7 +42,18 @@ class UiLang {
     ('fr', 'Français', '프랑스어'),
     ('it', 'Italiano', '이탈리아어'),
     ('nl', 'Nederlands', '네덜란드어'),
+    ('zh-Hans', '简体中文', '중국어 간체'),
+    ('ru', 'Русский', '러시아어'),
+    ('tr', 'Türkçe', '튀르키예어'),
+    ('pl', 'Polski', '폴란드어'),
+    ('hu', 'Magyar', '헝가리어'),
+    ('ar', 'العربية', '아랍어'),
+    ('fa', 'فارسی', '페르시아어'),
   ];
+
+  /// 오른쪽에서 왼쪽으로 쓰는 말(아랍어·페르시아어) — 앱 틀(embed.dart builder)이 화면 전체를 RTL 로 그린다.
+  static bool isRtl(String c) => c == 'ar' || c == 'fa';
+  static bool get rtl => isRtl(code);
 
   static String code = 'ko';
   static bool chosen = false;
@@ -60,7 +72,8 @@ class UiLang {
 
   static Future<void> init() async {
     final p = await SharedPreferences.getInstance();
-    final c = p.getString(_key);
+    var c = p.getString(_key);
+    if (c == 'zh') c = 'zh-Hans'; // 옛 「中文」(간체) 저장값 → 간체(12-13 간체가 생김)
     chosen = c != null;
     if (c != null && langs.any((l) => l.$1 == c)) {
       code = c;
@@ -72,7 +85,10 @@ class UiLang {
   /// 기기 언어에서 짐작한 첫 제안.
   static String guess() {
     final l = PlatformDispatcher.instance.locale;
-    if (l.languageCode == 'zh') return 'zh-Hant';
+    // 중국어: 간체(본토·싱가포르·말레이시아, 또는 글자 표시 Hans) / 번체(대만·홍콩·마카오)
+    if (l.languageCode == 'zh') {
+      return (l.scriptCode == 'Hans' || (l.scriptCode == null && const {'CN', 'SG', 'MY'}.contains(l.countryCode))) ? 'zh-Hans' : 'zh-Hant';
+    }
     if (l.languageCode == 'tl') return 'fil';
     return langs.any((x) => x.$1 == l.languageCode) ? l.languageCode : 'en';
   }
@@ -208,6 +224,9 @@ class UiLang {
     return _memo[ko] = out;
   }
 }
+
+/// 「A → B」 화살표 — 오른쪽에서 왼쪽으로 쓰는 화면(아랍어·페르시아어)에서는 차례가 거꾸로 그려지므로 ←(12-13).
+String get arrowFwd => UiLang.rtl ? '←' : '→';
 
 /// 영어 틀에 수를 넣은 뒤 「1 episodes」「every 1 month」 같은 꼴을 바로잡는다(EN_SCREEN_CHECK 12-10).
 final _en1 = RegExp(r'(^|[^\d.,])1 (episodes|days|words|lines|times|sessions|badges|letters|cards)\b');

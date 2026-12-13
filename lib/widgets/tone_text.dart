@@ -308,7 +308,7 @@ class _TonePopup extends StatelessWidget {
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   if (t != null) ...[
                     Text('성조 ${t.name} · ${t.descShort}', style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppTheme.accent)),
-                    Text('${t.sample} → ${t.ko}', style: const TextStyle(fontSize: 13, color: AppTheme.ink2)),
+                    Text('${t.sample} $arrowFwd ${t.ko}', style: const TextStyle(fontSize: 13, color: AppTheme.ink2)),
                   ] else if (l != null)
                     Text('글자 ${l.lower} · ${l.ko}', style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppTheme.accent)),
                 ]),
