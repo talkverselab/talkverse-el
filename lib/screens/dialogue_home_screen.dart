@@ -113,7 +113,7 @@ Future<Map<String, List<DomainItem>>> loadDomains(DialogueLevel lv) async {
   final list = (await lv.repo.load()).where((d) => d.cliff == lv.code);
   final by = <String, List<DomainItem>>{};
   for (final d in list) {
-    final key = Domains.of(d.domain.isNotEmpty ? d.domain : d.topic);
+    final key = d.essential ? kEssential : Domains.of(d.domain.isNotEmpty ? d.domain : d.topic);
     by.putIfAbsent(key, () => []).add(DomainItem.episode(d, lv.repo));
   }
   if (lv.withLegacy) {
@@ -144,6 +144,7 @@ Future<Map<String, List<DomainItem>>> loadDomains(DialogueLevel lv) async {
   }
   final keys = by.keys.toList()
     ..sort((a, b) {
+      if (a == kEssential || b == kEssential) return a == kEssential ? (b == kEssential ? 0 : -1) : 1; // 필수 회화는 늘 맨 위
       final ia = Domains.order.indexOf(a), ib = Domains.order.indexOf(b);
       if (ia >= 0 || ib >= 0) return (ia < 0 ? 99 : ia).compareTo(ib < 0 ? 99 : ib);
       return by[b]!.length.compareTo(by[a]!.length);
@@ -151,8 +152,23 @@ Future<Map<String, List<DomainItem>>> loadDomains(DialogueLevel lv) async {
   return {for (final k in keys) k: by[k]!};
 }
 
-String domainLabel(String key) => Domains.label[key] ?? key;
-String domainEmoji(String key) => Domains.emoji[key] ?? '💬';
+/// 「토크버스 필수 회화」 묶음의 주제 키 — 편 파일에 series 가 있는 편이 모인다(vi·ko 와 같은 이름).
+const kEssential = 'essential';
+
+String domainLabel(String key) => key == kEssential ? '토크버스 필수 회화' : Domains.label[key] ?? key;
+String domainEmoji(String key) => key == kEssential ? '⭐' : Domains.emoji[key] ?? '💬';
+
+/// 필수 회화 편 카드의 붉은 뱃지.
+class EssentialBadge extends StatelessWidget {
+  const EssentialBadge({super.key});
+  @override
+  Widget build(BuildContext context) => Container(
+        margin: const EdgeInsets.only(bottom: 3),
+        padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 1.5),
+        decoration: BoxDecoration(color: const Color(0xFFD64545), borderRadius: BorderRadius.circular(6)),
+        child: const Text('★ 필수', style: TextStyle(color: Colors.white, fontSize: 10.5, fontWeight: FontWeight.w800)),
+      );
+}
 
 AppBar _bar(BuildContext context, String title, {String? sub}) => AppBar(
       backgroundColor: AppTheme.washed,
@@ -375,7 +391,10 @@ class DialogueDomainScreen extends StatelessWidget {
                         // 편 화면 = 만화책 읽기형 리더 — 전체 화면
                         onTap: () => openFull(context, (_) => EpisodeScreen(dialogue: d, repository: repo, emoji: TodayCut.emojiOf(repo))),
                         leading: Text(TodayCut.emojiOf(repo), style: const TextStyle(fontSize: 22)),
-                        title: Text(d.title, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppTheme.ink)),
+                        title: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
+                          if (d.essential) const EssentialBadge(),
+                          Text(d.title, maxLines: d.essential ? 2 : 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppTheme.ink)),
+                        ]),
                         subtitle: Text(AppPrefs.fill(UiLang.tr(d.scene.isNotEmpty ? d.scene : d.lines.first.vi), hangul: true),
                             maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 11.5, color: AppTheme.muted, height: 1.3)),
                         trailing: Locks.episode(repo, d)

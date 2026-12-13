@@ -21,11 +21,20 @@ void main() {
     expect(interleave(base, const []).length, 9);
   });
 
+  test('필수 회화 태그 — series 를 빼면 뱃지·맨 위 줄에서 내려간다', () {
+    Map<String, dynamic> j(String? series) => {
+          'id': 'tv_x', 'title': 't', 'cliff': 'L1', 'domain': ['life'], if (series != null) 'series': series,
+          'speakers': {'A': '{name}', 'B': 'b'}, 'turns': [{'num': 1, 'speaker': 'A', 'tl': 'Γεια', 'ko': '안녕'}],
+        };
+    expect(Dialogue.fromEpisode(j('토크버스 필수 회화'), 1).essential, isTrue);
+    expect(Dialogue.fromEpisode(j(null), 1).essential, isFalse);
+  });
+
   test('단계 = 절벽구간 L1~L4 — 편 파일의 cliff 로 나뉘고, 옛 묶음(챗 대화·플러팅·문장 카드)은 L2 안에 낀다', () async {
     expect([for (final l in DialogueLevel.all) l.code], ['L1', 'L2', 'L3', 'L4']);
     final all = [for (final l in DialogueLevel.all) await loadDomains(l)];
     int fresh(Map<String, List<DomainItem>> by) => by.values.expand((x) => x).where((x) => x.repo == DialogueRepository.fresh).length;
-    expect(all.map(fresh).reduce((a, b) => a + b), 188); // 새 회화 전체가 어느 한 단계에 들어 있다
+    expect(all.map(fresh).reduce((a, b) => a + b), 193); // 필수 회화 5편 포함(12-14) // 새 회화 전체가 어느 한 단계에 들어 있다
     expect(all.every((by) => fresh(by) > 0), isTrue);
     final l2 = all[1];
     final love = l2['love']!;
@@ -38,8 +47,12 @@ void main() {
     }
     // 주제는 다섯 개(여행·생활·연애·친구·문화·일·공부)로만 — 채팅 편은 친구·문화에 묶인다
     for (final by in all) {
-      expect(by.keys.toSet().difference({'travel', 'life', 'love', 'friends', 'work'}), isEmpty);
+      expect(by.keys.toSet().difference({'travel', 'life', 'love', 'friends', 'work', kEssential}), isEmpty); // 필수 회화(series 태그)는 맨 위 줄
     }
+    // 서버 원고의 series 가 있는 편은 L1 맨 위 줄로, 없으면 원래 주제로(편 id 는 코드에 없음)
+    expect(all[0].keys.first, kEssential);
+    expect(all[0][kEssential]!.length, 5);
+    expect(domainLabel(kEssential), '토크버스 필수 회화');
     expect(all[0]['friends']!.length, greaterThanOrEqualTo(7));
     expect(domainLabel('friends'), '친구·문화');
   });

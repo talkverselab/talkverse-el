@@ -99,6 +99,7 @@ flutter:
     - assets/data/i18n/
     - assets/data/dialogues/
     - assets/data/dialogues/south/
+    - assets/data/dialogues/south/R1/essential/
     - assets/data/dialogues/south/R1/chat/
     - assets/data/dialogues/south/R1/friends/
     - assets/data/dialogues/south/R1/life/

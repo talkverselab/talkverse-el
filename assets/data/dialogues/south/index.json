@@ -1,5 +1,10 @@
 {
  "episodes": [
+  "R1/essential/tv_01.json",
+  "R1/essential/tv_02.json",
+  "R1/essential/tv_03.json",
+  "R1/essential/tv_04.json",
+  "R1/essential/tv_05.json",
   "R1/chat/l1_sh_01.json",
   "R1/life/l1_sh_02.json",
   "R1/life/l1_sh_03.json",
