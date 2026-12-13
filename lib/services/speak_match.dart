@@ -1,46 +1,29 @@
-/// 말하기 판정(베트남어) — 음절을 띄어 쓰므로 **낱말(음절) 단위**로 견준다(아랍어앱과 같은 방식, 한국어앱은 글자 단위).
-/// 문장부호·대소문자는 무시하고, 숫자는 인식기가 「3」/「ba」로 달리 내므로 숫자 토막은 뺀다.
-/// 목표 음절 중 순서대로 맞힌 비율 ≥ 0.8 이면 통과, 3음절 이하는 전부 맞아야 통과.
+/// 말하기 판정(그리스어, 외부 리뷰 12-13 — 베트남어용에서 바꿈) — **낱말 단위**로 견준다.
+/// 강세 부호(ά/α)·분음 부호(ϊ/ι)·끝 시그마(ς/σ)·대소문자·문장부호(그리스어 물음표 ; ·, 윗점 ·, « »)는 무시하고,
+/// 숫자는 인식기가 「3」/「τρία」로 달리 내므로 숫자 토막은 뺀다.
+/// 목표 낱말 중 순서대로 맞힌 비율 ≥ 0.8 이면 통과, 3낱말 이하는 전부 맞아야 통과.
 class SpeakMatch {
   SpeakMatch._();
 
   static const double threshold = 0.8;
 
-  /// 합성형(NFC)으로 맞춘다 — 인식기가 성조 부호를 분리형으로 줄 때가 있다.
-  static const _compose = {
-    '̀': 'aàeèiìoòuùyỳâầêềôồăằơờưừ',
-    '́': 'aáeéiíoóuúyýâấêếôốăắơớưứ',
-    '̃': 'aãeẽiĩoõuũyỹâẫêễôỗăẵơỡưữ',
-    '̉': 'aảeẻiỉoỏuủyỷâẩêểôổăẳơởưử',
-    '̣': 'aạeẹiịoọuụyỵâậêệôộăặơợưự',
+  /// 부호 붙은 그리스어 글자 → 맨 글자(합성형). 분리형 부호(U+0301·U+0308·U+0344)는 따로 지운다.
+  static const _fold = {
+    'ά': 'α', 'έ': 'ε', 'ή': 'η', 'ί': 'ι', 'ό': 'ο', 'ύ': 'υ', 'ώ': 'ω',
+    'ϊ': 'ι', 'ϋ': 'υ', 'ΐ': 'ι', 'ΰ': 'υ', 'ς': 'σ',
+    'ὰ': 'α', 'ὲ': 'ε', 'ὴ': 'η', 'ὶ': 'ι', 'ὸ': 'ο', 'ὺ': 'υ', 'ὼ': 'ω',
   };
 
-  static String _nfc(String s) {
-    if (!s.contains(RegExp('[\u0300\u0301\u0303\u0309\u0323]'))) return s;
-    final out = <String>[];
-    for (final c in s.split('')) {
-      final table = _compose[c];
-      if (table != null && out.isNotEmpty) {
-        final i = _indexOfPair(table, out.last);
-        if (i >= 0) {
-          out[out.length - 1] = table[i + 1];
-          continue;
-        }
-      }
-      out.add(c);
+  static String _plain(String s) {
+    final b = StringBuffer();
+    for (final c in s.toLowerCase().replaceAll(RegExp('[\u0300\u0301\u0308\u0344\u0342]'), '').split('')) {
+      b.write(_fold[c] ?? c);
     }
-    return out.join();
+    return b.toString();
   }
 
-  static int _indexOfPair(String table, String base) {
-    for (var i = 0; i + 1 < table.length; i += 2) {
-      if (table[i] == base) return i;
-    }
-    return -1;
-  }
-
-  static List<String> words(String s) => _nfc(s.toLowerCase())
-      .replaceAll(RegExp(r'''[.,!?;:…“”"'`()\[\]{}\-–—~]'''), ' ')
+  static List<String> words(String s) => _plain(s)
+      .replaceAll(RegExp(r'''[.,!?;:…“”"'`()\[\]{}\-–—~«»\u037E\u0387·]'''), ' ')
       .split(RegExp(r'\s+'))
       .where((w) => w.isNotEmpty && !RegExp(r'\d').hasMatch(w))
       .toList();

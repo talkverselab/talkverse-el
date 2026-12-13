@@ -653,7 +653,16 @@
 "수블라키 가게 추천받기": "Nhờ giới thiệu quán souvlaki",
 "이름 축일 축하하기": "Chúc mừng ngày lễ tên thánh",
 "타베르나에서 메제 고르기": "Chọn meze ở quán taverna",
-"택시 기사와 길이 엇갈림": "Hiểu nhầm đường đi với tài xế taxi"
+"택시 기사와 길이 엇갈림": "Hiểu nhầm đường đi với tài xế taxi",
+"환불은 구입한 스토어(App Store · Google Play)의 정책에 따릅니다.": "Việc hoàn tiền tuân theo chính sách của cửa hàng bạn đã mua (App Store · Google Play).",
+"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → Talkverse → 구독 취소": "Hủy gói đăng ký: Cài đặt → tên của bạn (Apple ID) → Đăng ký → Talkverse → Hủy đăng ký",
+"구독은 계정을 지워도 해지되지 않아요. App Store·Google Play 에서 따로 해지해 주세요.": "Xóa tài khoản không hủy gói đăng ký. Hãy hủy riêng trong App Store hoặc Google Play.",
+"이메일로 로그인 (심사·테스트용)": "Đăng nhập bằng email (dùng cho xét duyệt·thử nghiệm)",
+"풀던 문제를 그만둘까요? 지금까지 푼 것은 결과에 들어가지 않아요.": "Dừng bài này? Những câu đã làm sẽ không được tính.",
+"계속 풀기": "Làm tiếp",
+"그만두기": "Dừng lại",
+"이 기기에는 그리스어 음성이 없어 소리가 나지 않아요. 기기 설정에서 그리스어 음성을 내려받아 주세요.": "Thiết bị này không có giọng đọc tiếng Hy Lạp nên không có âm thanh. Hãy tải giọng tiếng Hy Lạp trong phần cài đặt thiết bị.",
+"단어 · 플래시카드": "Từ vựng · Thẻ ghi nhớ"
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",
@@ -803,6 +812,7 @@
 "🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Bạn đã học mỗi ngày suốt {0} ngày. Tuyệt vời!",
 "언어감각 익히기 {0}단계부터": "Cảm nhận ngôn ngữ từ giai đoạn {0}",
 "{0}회": "Buổi {0}",
-"언어감각 익히기 S{0}부터": "Cảm nhận ngôn ngữ từ S{0}"
+"언어감각 익히기 S{0}부터": "Cảm nhận ngôn ngữ từ S{0}",
+"{0} — 탭해서 변경": "{0} — chạm để đổi"
 }
 }

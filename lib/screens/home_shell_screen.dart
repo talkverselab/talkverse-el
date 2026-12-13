@@ -121,7 +121,9 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
         backgroundColor: AppTheme.washed,
         appBar: appBar,
         body: stack,
-        bottomNavigationBar: NavigationBar(
+        bottomNavigationBar: MediaQuery.withClampedTextScaling(
+          maxScaleFactor: 1.1,
+          child: NavigationBar(
           backgroundColor: AppTheme.paper,
           indicatorColor: AppTheme.green,
           selectedIndex: _tab,
@@ -134,6 +136,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
                 label: UiLang.tr(t.$3),
               ),
           ],
+        ),
         ),
       );
     }
@@ -536,7 +539,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  'VOCAB · FLASHCARD',
+                  '단어 · 플래시카드',
                   style: AppTheme.monoLabel(
                     size: 10.5,
                     color: AppTheme.ink.withValues(alpha: 0.7),

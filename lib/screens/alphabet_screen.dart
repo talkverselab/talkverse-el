@@ -67,6 +67,7 @@ const _vowelSpot = {
 };
 
 class _AlphabetScreenState extends State<AlphabetScreen> {
+  final Future<bool> _voice = SpeechService.instance.hasGreekVoice(); // 그리스어 음성 유무(외부 리뷰 12-13)
   final _future = AlphabetRepository.instance.sounds();
   AudioPlayer? _player; // 처음 소리를 낼 때 만든다
   int _step = 1; // 1 모양이 다른 글자 · 2 소리가 다른 글자 · 3 나머지
@@ -127,6 +128,18 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
           return SafeArea(
             top: false,
             child: Column(children: [
+              FutureBuilder<bool>(
+                future: _voice,
+                builder: (c, v) => v.data == false
+                    ? Container(
+                        width: double.infinity,
+                        color: const Color(0xFFFFF4D6),
+                        padding: const EdgeInsets.fromLTRB(14, 8, 14, 8),
+                        child: const Text('이 기기에는 그리스어 음성이 없어 소리가 나지 않아요. 기기 설정에서 그리스어 음성을 내려받아 주세요.',
+                            style: TextStyle(fontSize: 12.5, fontWeight: FontWeight.w700, color: AppTheme.ink)),
+                      )
+                    : const SizedBox.shrink(),
+              ),
               Container(
                 color: AppTheme.paper,
                 padding: const EdgeInsets.fromLTRB(12, 8, 12, 0),

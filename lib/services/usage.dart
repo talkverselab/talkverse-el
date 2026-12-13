@@ -19,7 +19,8 @@ class Usage {
   /// 환불 규정의 열람률 기준(%) — 숫자는 여기 한 곳. 서버가 rule 을 주면 그 값을 쓴다.
   static const refundCutPct = 30;
   static const refundUrl = 'https://talkverse.uk/refund/';
-  static String refundLine([int? pct]) => '유료 화면의 ${pct ?? refundCutPct}% 이상을 열람하면 환불되지 않습니다';
+  // 앱이 환불 불가를 못 박지 않는다 — 환불은 스토어 정책(외부 리뷰 12-13, ko dd2fca9 와 같게)
+  static String refundLine([int? pct]) => '환불은 구입한 스토어(App Store · Google Play)의 정책에 따릅니다.';
 
   /// 이용권 사는 화면(앱 안 결제)에 쓰는 한 줄 — 30% 문구는 쓰지 않는다(앱 안 결제 환불은 스토어가 정함, 사용자 확정 2026-11-28).
   static const storeRefundLine = '환불 심사 때 이용 기록이 스토어에 제공될 수 있습니다.';

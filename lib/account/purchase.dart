@@ -115,7 +115,14 @@ class Purchase {
     }
     status.value = 'pending';
     // 자동 갱신 구독도 이 호출로 산다(in_app_purchase 는 구독·비소모성을 같은 경로로 처리).
-    return InAppPurchase.instance.buyNonConsumable(purchaseParam: PurchaseParam(productDetails: d));
+    try {
+      final ok = await InAppPurchase.instance.buyNonConsumable(purchaseParam: PurchaseParam(productDetails: d));
+      if (!ok) status.value = 'error';
+      return ok;
+    } catch (_) {
+      status.value = 'error'; // 스토어 호출 예외 — 'pending' 에 멈추지 않게
+      return false;
+    }
   }
 
   /// 구매 복원(스토어 심사 요구). 결과는 [status] 로: 'restored' 또는 'nothing'.
@@ -123,7 +130,13 @@ class Purchase {
     _restoring = true;
     _restoredAny = false;
     status.value = 'pending';
-    await InAppPurchase.instance.restorePurchases();
+    try {
+      await InAppPurchase.instance.restorePurchases().timeout(const Duration(seconds: 30));
+    } catch (_) {
+      _restoring = false;
+      status.value = 'error'; // 스토어 예외·시간 초과
+      return;
+    }
     // 복원할 것이 없으면 스트림에 아무것도 안 오는 플랫폼이 있다 — 잠시 뒤 결과를 정한다
     Future.delayed(const Duration(seconds: 4), () {
       if (_restoring) {
@@ -161,10 +174,16 @@ class Purchase {
         case PurchaseStatus.purchased:
         case PurchaseStatus.restored:
           if (id != null) {
-            await _grant(id, pd);
-            _restoredAny = true;
-            status.value = pd.status == PurchaseStatus.restored ? 'restored' : 'done';
-            if (_restoring) _restoring = false;
+            final exp = await _grant(id, pd);
+            final live = exp == 0 || exp > DateTime.now().millisecondsSinceEpoch;
+            if (pd.status == PurchaseStatus.purchased) {
+              status.value = 'done';
+            } else if (live) {
+              // 기한이 남은 것만 「복원됨」으로 센다
+              _restoredAny = true;
+              status.value = 'restored';
+              if (_restoring) _restoring = false;
+            }
           }
       }
       if (pd.pendingCompletePurchase && !Embed.embedded) await InAppPurchase.instance.completePurchase(pd); // 통합 앱이면 완료 처리는 통합 앱이
@@ -178,7 +197,8 @@ class Purchase {
     return DateTime(t.year, t.month + months, t.day + 3, t.hour, t.minute).millisecondsSinceEpoch;
   }
 
-  static Future<void> _grant(String id, PurchaseDetails pd) async {
+  /// 이용권을 기록하고 그 기한(ms, 평생 0)을 돌려준다.
+  static Future<int> _grant(String id, PurchaseDetails pd) async {
     final exp = _expiry(id, pd);
     final cur = owned.value[id];
     final keep = cur != null && (cur == 0 || (exp != 0 && cur > exp)); // 더 긴 기한이 있으면 유지
@@ -187,7 +207,19 @@ class Purchase {
     await p.setString(pk('iap_owned2'), jsonEncode(owned.value));
     await p.setString(pk('entitlement_v1'), jsonEncode({for (final e in owned.value.entries) if (e.key.startsWith('lang_$lang') || e.key.startsWith('all_')) e.key: e.value}));
     final all = {for (final e in owned.value.entries) if (e.key.startsWith('all_')) e.key: e.value};
-    if (all.isNotEmpty) await p.setString('all_entitlement_v1', jsonEncode(all));
+    // 다른 언어 앱이 적어 둔 값과 합친다 — 같은 상품은 더 긴 기한(0 = 평생)을 남긴다(외부 리뷰 12-13)
+    if (all.isNotEmpty) {
+      final merged = <String, int>{};
+      try {
+        final old = p.getString('all_entitlement_v1');
+        if (old != null) (jsonDecode(old) as Map).forEach((k, v) => merged['$k'] = (v as num).toInt());
+      } catch (_) {}
+      all.forEach((k, v) {
+        final o = merged[k];
+        merged[k] = (o == null) ? v : (o == 0 || v == 0) ? 0 : (o > v ? o : v);
+      });
+      await p.setString('all_entitlement_v1', jsonEncode(merged));
+    }
     // 서버로 보낼 영수증 — 로그인 전이면 쌓아 두었다가 로그인 때 보낸다
     final rec = {
       'platform': Platform.isIOS ? 'ios' : 'android',
@@ -197,6 +229,7 @@ class Purchase {
     };
     await p.setStringList(pk('iap_pending'), {...?p.getStringList(pk('iap_pending')), jsonEncode(rec)}.toList());
     await _flush();
+    return exp;
   }
 
   static void _onAccount() {
@@ -217,9 +250,9 @@ class Purchase {
             body: jsonEncode({...jsonDecode(s) as Map<String, dynamic>, 'client_id': Account.clientId})).timeout(const Duration(seconds: 15));
         if (r.statusCode == 200) {
           sent = true;
-        } else if (r.statusCode >= 500 || r.statusCode == 401) {
-          left.add(s); // 서버 준비 전·일시 오류 → 다시
-        } // 400(잘못된 영수증)은 버린다
+        } else if (r.statusCode != 400) {
+          left.add(s); // 401·403·404·409·429·5xx = 일시 오류일 수 있음 → 다시
+        } // 400(잘못된 영수증)만 버린다
       } catch (_) {
         left.add(s);
       }

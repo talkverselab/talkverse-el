@@ -712,7 +712,16 @@
 "수블라키 가게 추천받기": "Demander une adresse de souvlaki",
 "이름 축일 축하하기": "Fêter une fête du prénom",
 "타베르나에서 메제 고르기": "Choisir des mezzés dans une taverne",
-"택시 기사와 길이 엇갈림": "Malentendu sur le chemin avec un chauffeur de taxi"
+"택시 기사와 길이 엇갈림": "Malentendu sur le chemin avec un chauffeur de taxi",
+"환불은 구입한 스토어(App Store · Google Play)의 정책에 따릅니다.": "Les remboursements suivent la politique de la boutique où vous avez acheté (App Store · Google Play).",
+"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → Talkverse → 구독 취소": "Résilier l'abonnement : Réglages → votre nom (identifiant Apple) → Abonnements → Talkverse → Annuler l'abonnement",
+"구독은 계정을 지워도 해지되지 않아요. App Store·Google Play 에서 따로 해지해 주세요.": "Supprimer le compte ne résilie pas les abonnements. Résiliez-les séparément dans l'App Store ou Google Play.",
+"이메일로 로그인 (심사·테스트용)": "Se connecter par e-mail (validation et tests)",
+"풀던 문제를 그만둘까요? 지금까지 푼 것은 결과에 들어가지 않아요.": "Arrêter ce quiz ? Les réponses données jusqu'ici ne seront pas comptées.",
+"계속 풀기": "Continuer",
+"그만두기": "Arrêter",
+"단어 · 플래시카드": "Mots · Cartes mémoire",
+"이 기기에는 그리스어 음성이 없어 소리가 나지 않아요. 기기 설정에서 그리스어 음성을 내려받아 주세요.": "Cet appareil n'a pas de voix grecque, donc aucun son n'est émis. Téléchargez une voix grecque dans les réglages de l'appareil."
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",

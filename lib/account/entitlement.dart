@@ -9,7 +9,8 @@ import 'purchase.dart';
 class Entitlement {
   Entitlement._();
   static const lang = 'el';
-  static bool get premium => Account.has(lang) || Purchase.owns(lang);
+  // 서버가 종합 이용권을 'all' 로 내려주는 경우도 연다(외부 리뷰 12-13)
+  static bool get premium => Account.has(lang) || Account.has('all') || Purchase.owns(lang);
 
   /// 말하기 시험(OPI·OPIc) 메뉴 권한 — 「프로+OPI」·언어 평생·종합이 연다. 프로만으로는 안 열린다.
   static bool get exam => Account.hasExam(lang) || Purchase.ownsExam(lang);

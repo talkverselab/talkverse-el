@@ -711,7 +711,16 @@
 "수블라키 가게 추천받기": "Suvlaki do'konini tavsiya qilishni so'rash",
 "이름 축일 축하하기": "Ism kunini nishonlash",
 "타베르나에서 메제 고르기": "Tavernada meze tanlash",
-"택시 기사와 길이 엇갈림": "Taksi haydovchisi bilan yo'l bo'yicha tushunmovchilik"
+"택시 기사와 길이 엇갈림": "Taksi haydovchisi bilan yo'l bo'yicha tushunmovchilik",
+"환불은 구입한 스토어(App Store · Google Play)의 정책에 따릅니다.": "Pulni qaytarish siz xarid qilgan do‘kon (App Store · Google Play) siyosatiga muvofiq amalga oshiriladi.",
+"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → Talkverse → 구독 취소": "Obunani bekor qilish: Sozlamalar → Ismim (Apple ID) → Obunalar → Talkverse → Obunani bekor qilish",
+"구독은 계정을 지워도 해지되지 않아요. App Store·Google Play 에서 따로 해지해 주세요.": "Hisobni o‘chirish obunani bekor qilmaydi. Uni App Store yoki Google Play’da alohida bekor qiling.",
+"이메일로 로그인 (심사·테스트용)": "Email orqali kirish (tekshiruv·sinov uchun)",
+"풀던 문제를 그만둘까요? 지금까지 푼 것은 결과에 들어가지 않아요.": "Testni to‘xtatasizmi? Shu paytgacha bergan javoblaringiz hisoblanmaydi.",
+"계속 풀기": "Davom etish",
+"그만두기": "To‘xtatish",
+"단어 · 플래시카드": "So‘zlar · Kartochkalar",
+"이 기기에는 그리스어 음성이 없어 소리가 나지 않아요. 기기 설정에서 그리스어 음성을 내려받아 주세요.": "Bu qurilmada yunon tilidagi ovoz yo'q, shuning uchun tovush chiqmaydi. Qurilma sozlamalaridan yunon ovozini yuklab oling."
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",

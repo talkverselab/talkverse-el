@@ -1,1 +1,3 @@
-"CFBundleDisplayName" = "Vietnamese Universe";
+"CFBundleDisplayName" = "Greek Universe";
+"NSMicrophoneUsageDescription" = "Listens when you repeat a sentence in Speaking practice. Recordings are not saved.";
+"NSSpeechRecognitionUsageDescription" = "Recognizes the Greek you speak in Speaking practice to tell you whether it matched.";

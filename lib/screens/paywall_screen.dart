@@ -83,7 +83,11 @@ class _PaywallScreenState extends State<PaywallScreen> {
               child: SingleChildScrollView(
                 padding: EdgeInsets.fromLTRB(20, 0, 20, 16 + bottomInset(context)),
                 child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-                  const Text('Talkverse', style: TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppTheme.langVi)),
+                  Row(children: [
+                    const Expanded(child: Text('Talkverse', style: TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppTheme.langVi))),
+                    // 닫기 단추는 언제나 보이게(스토어 심사, 외부 리뷰 12-13)
+                    IconButton(tooltip: '닫기', icon: const Icon(Icons.close, color: AppTheme.ink), onPressed: () => Navigator.maybePop(context)),
+                  ]),
                   const Text('이용권 선택', style: TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: AppTheme.ink)),
                   const SizedBox(height: 10),
                   // 혜택 = 유료 범위(PAYWALL_SPEC §2, 11-23)
@@ -92,8 +96,6 @@ class _PaywallScreenState extends State<PaywallScreen> {
                   if (kCustomScriptLive) _row('나만의 맞춤 회화 만들기'),
                   _row('로그인하면 다른 기기에서도'),
                   const SizedBox(height: 8),
-                  const Text('그리스어', style: TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppTheme.muted)),
-                  const SizedBox(height: 6),
                   // 가격은 스토어에서 받은 상품만(코드에 원화를 두지 않음). 하나도 못 받으면 다시 시도·닫기 — 끝없이 돌지 않는다
                   if (Purchase.products.value.isEmpty) ...[
                     const Padding(padding: EdgeInsets.symmetric(vertical: 10), child: Text('상품 정보를 불러오지 못했어요. 잠시 뒤 다시 시도해 주세요.', textAlign: TextAlign.center, style: TextStyle(color: AppTheme.muted, fontWeight: FontWeight.w700))),
@@ -114,6 +116,8 @@ class _PaywallScreenState extends State<PaywallScreen> {
                       ),
                     ]),
                   ] else ...[
+                    const Text('그리스어', style: TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppTheme.muted)),
+                    const SizedBox(height: 6),
                     for (final p in Purchase.plans.where((x) => !x.bundle && Purchase.price(x.id) != null)) _planTile(p, busy),
                     const SizedBox(height: 8),
                     const Text('종합 패키지 — Talkverse 모든 언어 앱', style: TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppTheme.muted)),
@@ -135,6 +139,8 @@ class _PaywallScreenState extends State<PaywallScreen> {
                         style: const TextStyle(fontSize: 12, color: AppTheme.ink, height: 1.45, fontWeight: FontWeight.w600),
                       ),
                     ),
+                  // 상품을 못 받았으면 구매 단추·해지 안내를 숨긴다(위 「다시 시도」·「닫기」만)
+                  if (Purchase.products.value.isNotEmpty) ...[
                   FilledButton(
                     style: FilledButton.styleFrom(backgroundColor: AppTheme.accent, minimumSize: const Size.fromHeight(54), textStyle: const TextStyle(fontSize: 16.5, fontWeight: FontWeight.w900)),
                     onPressed: busy || sel == null || selPrice == null ? null : () => Purchase.buy(sel.id),
@@ -145,11 +151,12 @@ class _PaywallScreenState extends State<PaywallScreen> {
                   const SizedBox(height: 8),
                   Text(
                     isIOS
-                        ? '구독 해지: 아이폰 설정 → 내 이름(Apple ID) → 구독 → Talkverse → 구독 취소'
+                        ? '구독 해지: 설정 → 내 이름(Apple ID) → 구독 → Talkverse → 구독 취소'
                         : '구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → Talkverse → 해지',
                     textAlign: TextAlign.center,
                     style: const TextStyle(fontSize: 11.5, color: AppTheme.muted, height: 1.4),
                   ),
+                  ],
                   const SizedBox(height: 6),
                   OutlinedButton(onPressed: busy ? null : () => Purchase.restore(), child: const Text('이전 구매 복원')),
                   const SizedBox(height: 6),

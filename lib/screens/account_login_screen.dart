@@ -101,7 +101,7 @@ class _AccountLoginScreenState extends State<AccountLoginScreen> {
                   Center(
                     child: TextButton(
                       onPressed: () => setState(() => emailOpen = !emailOpen),
-                      child: Text('이메일로 로그인', style: const TextStyle(fontSize: 12.5, color: AppTheme.muted)),
+                      child: Text('이메일로 로그인 (심사·테스트용)', style: const TextStyle(fontSize: 12.5, color: AppTheme.muted)),
                     ),
                   ),
                   if (emailOpen) ...[

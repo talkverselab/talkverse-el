@@ -1,2 +1,4 @@
 /* 앱 이름(한국어 기기) — 사용자 지시 2026-11-03 */
-"CFBundleDisplayName" = "베트남어 유니버스";
+"CFBundleDisplayName" = "그리스어 유니버스";
+"NSMicrophoneUsageDescription" = "문장 말하기에서 따라 말한 소리를 듣습니다. 녹음은 저장하지 않습니다.";
+"NSSpeechRecognitionUsageDescription" = "문장 말하기에서 말한 그리스어를 인식해 맞았는지 알려 줍니다.";

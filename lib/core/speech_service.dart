@@ -33,6 +33,16 @@ class SpeechService {
     return s;
   }
 
+  /// 기기에 그리스어 음성이 있는지(외부 리뷰 12-13 — 없으면 「글자와 발음」에서 알린다). 알 수 없으면 있다고 본다.
+  Future<bool> hasGreekVoice() async {
+    try {
+      final ok = await _tts.isLanguageAvailable('el-GR');
+      return ok == true || ok == 1;
+    } catch (_) {
+      return true;
+    }
+  }
+
   Future<void> _initTts() async {
     if (_ttsReady) return;
     await _tts.setLanguage('el-GR');
