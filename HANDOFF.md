@@ -2,6 +2,7 @@
 
 지난 기록(12-03~12-10 날짜별)은 `docs/HANDOFF_log_20261203-10.md`. 다시 열기 `~/logs/rc/start_el_lab.sh`.
 
+- **12-14 토크버스 필수 회화(uk 전달 TV_ESSENTIAL_ROLLOUT_20261214.md)**: 5편 `R1/essential/tv_01~05`(전화번호·그리스 시간·요일·장터 돈·아테네 집세, 14줄씩, 원본 `data/newconv/tv/tv.txt` → `tools/newconv/tv_build_el.py`, simplemma venv 필요). 앱은 `series` 태그를 읽어 L1 맨 위 줄·「★ 필수」 뱃지(커밋 7567eca6, 테스트 통과). **서버 원고 rev 1 올림 — 지금 원고는 Opus 판**(uk: 그대로 둠). **12-19 13:00 Fable 한도 풀리면** 같은 Fable 에이전트(af56f98e6b7a7b62e)로 tv.txt 다시 씀 → tv_build_el → `tools/script_publish.py --publish` → 커밋 → 그림 요청서 첫 줄 「Fable 작성 원고」 → uk 에 「el 필수 회화 Fable 재작성 끝」. Opus 로 대신 쓰지 않음. 제미나이 검수 못 함(M4 에 el 크롬 프로필 없음). 번역 남음 — 15번 묶음(3785~3893줄) 21개 언어 tsv 는 커밋만, merge·업로드 안 함(번역 정지, 사용자 말 있을 때). vi 묶음에 「★ 필수」 자체 번역 없음. **빌드 16 은 안 함**(NOTICES 12-14 12:20 사용자 「빌드는 내가 말할 때 한 번에」) — 확인 컷 `integration_test/essential_test.dart` 도 그때. 12-15 남아 있던 빌드 잠금(12-14 10:51, el 기다리던 스크립트가 세션과 함께 죽은 것으로 보임)을 풀었음.
 - **12-13 21시 회화 음성 VoxCPM2 시작(문법 세션 에이전트)**: 앱 회화 43편(L1 l1_sh 20·L2 l2_lg 23, 436턴·872줄·722조각), 2060 + 후처리 2단계, 실행 폴더 `~/tts_work/el/run_1213/`(go.sh·run.log·done.txt, 멈춤 touch PAUSE). 도구 `tools/tts/` 를 pl 방식으로 다시 씀(plan_from_dialogue.py 에 턴별 감정·목소리 배정, voices.json 은 그리스어 새로 — 베트남어 복사본은 voices_vi.json, vi 계획 189개는 그대로·쓰이지 않음). 끝나면 `data/tts/audio_el.json` 커밋. 들어 보지 않음.
 
 ## 12-13 외부 앱 리뷰 수정(uk 전달 RELAY_from_uk_20261213.md, 사용자 지시) — 빌드 15
