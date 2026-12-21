@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>그리스어 필수 회화</title>
+<meta name="claude:search" content="그리스어 학습 앱의 필수 회화 열 편을 한 화면에 한 편씩 넘겨 보는 원고 모음. 편마다 주제와 고른 까닭, 그리스어 원문과 한국어 뜻을 채팅 말풍선으로 보여 준다. 좌우로 넘기는 카드 슬라이드 형태의 대본 검토용 페이지.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&family=Noto+Serif:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1a2e);--ink:light-dark(#0f1c2c,#eef3fa);--sea:#0d5eaf;--seaD:light-dark(#0d5eaf,#5ea2ec);--soft:light-dark(#e8f1fb,#13294a);--mine:light-dark(#0d5eaf,#2a6fbf);--acc:#e8a317;--mut:light-dark(#4d5d70,#a9b8ca)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+header{background:var(--sea);color:#fff;padding:22px 16px 18px}
+header .in,nav .in{max-width:1240px;margin:0 auto}
+h1{font:700 clamp(30px,6vw,46px)/1.05 "Noto Serif",serif;margin:0 0 6px}
+header p{margin:0;opacity:.92;font-size:15px}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--soft)}
+nav .in{display:flex;gap:6px;overflow-x:auto;padding:8px 16px}
+nav button{flex:none;min-height:44px;min-width:44px;border:0;border-radius:22px;background:var(--soft);color:var(--ink);font:700 15px "Noto Sans KR";padding:0 14px;cursor:pointer}
+nav button[aria-current=true]{background:var(--acc);color:#1a1300}
+nav button:focus-visible,.arrow:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.deck{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth}
+.ep{flex:0 0 100%;scroll-snap-align:start;padding:18px 16px 40px}
+.ep>div{max-width:760px;margin:0 auto}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:var(--seaD);margin-bottom:4px}
+.new{background:var(--acc);color:#1a1300;border-radius:4px;padding:1px 7px;margin-left:6px;font-size:12px}
+h2{font:700 clamp(24px,4.5vw,32px)/1.15 "Noto Sans KR";margin:0 0 10px}
+.topic{background:var(--soft);border-left:5px solid var(--acc);padding:10px 14px;border-radius:6px;margin:0 0 10px}
+.topic b{color:var(--seaD)}
+.scene{color:var(--mut);font-size:15px;margin:0 0 16px}
+.row{display:flex;gap:8px;margin:10px 0;align-items:flex-end}
+.row.a{flex-direction:row-reverse}
+.who{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:700;background:var(--soft);color:var(--seaD)}
+.row.a .who{background:var(--sea);color:#fff}
+.bub{max-width:80%;padding:9px 13px;border-radius:16px;background:var(--soft)}
+.row.a .bub{background:var(--mine);color:#fff;border-bottom-right-radius:4px}
+.row.b .bub{border-bottom-left-radius:4px}
+.gr{font-size:17px;font-weight:700;line-height:1.4}
+.ko{font-size:14px;opacity:.85;margin-top:2px}
+.row.last .bub{box-shadow:0 0 0 3px var(--acc)}
+h3{font-size:16px;margin:22px 0 6px}
+ul{margin:0;padding-left:20px}li{margin:3px 0}
+.fix{border:1px dashed var(--acc);border-radius:8px;padding:8px 14px;margin-top:16px}
+.foot{display:flex;justify-content:space-between;margin-top:22px}
+.arrow{min-height:44px;border:0;border-radius:22px;background:var(--sea);color:#fff;font:700 15px "Noto Sans KR";padding:0 18px;cursor:pointer}
+.arrow[disabled]{opacity:.3}
+@media(prefers-reduced-motion:reduce){.deck{scroll-behavior:auto}}
+</style></head><body>
+<header><div class="in"><h1>그리스어 필수 회화</h1><p>기초 하나를 웃기는 장면 하나로 — 한 화면 한 편, 좌우로 넘겨 보세요. 노란 테두리 = 끝줄 반전.</p><p id="st"></p></div></header>
+<nav><div class="in" id="nav"></div></nav>
+<main class="deck" id="deck"></main>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('data').textContent),E=D.eps,N=D.notes||{};
+const x=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const nm=s=>x(s).replace(/\{name\}/g,'나');
+document.getElementById('st').textContent=`${E.length}편 · ${E.reduce((a,e)=>a+e.turns.length,0)}줄 · tv_06~10 은 12-21 새로 씀(검수 전)`;
+document.getElementById('nav').innerHTML=E.map((e,i)=>`<button data-i="${i}">${i+1}</button>`).join('');
+document.getElementById('deck').innerHTML=E.map((e,i)=>{const t=e.topic||['','',''];const n=+e.id.slice(-2);return `<section class="ep" id="${x(e.id)}" aria-label="${x(e.title)}"><div>
+<span class="tag">${x(e.id)} · ${x(t[2]||'')}${n>5?'<span class="new">새 편</span>':''}</span>
+<h2>${x(e.title)}</h2>
+<p class="topic"><b>주제 · ${x(t[0])}</b><br>${x(t[1])}</p>
+<p class="scene">${nm(e.scene)} — B: ${x(e.b)} (${x(e.bko)})</p>
+${e.turns.map((r,k)=>`<div class="row ${r[0]=='A'?'a':'b'}${k==e.turns.length-1?' last':''}"><div class="who">${r[0]=='A'?'나':x(e.b.slice(0,2))}</div><div class="bub"><div class="gr" lang="el">${x(r[1])}</div><div class="ko">${nm(r[2])}</div></div></div>`).join('')}
+${e.expr.length?`<h3>외울 표현</h3><ul>${e.expr.map(p=>`<li><b lang="el">${x(p[0])}</b> — ${x(p[1])}${p[2]?` <span style="opacity:.7">(${x(p[2])})</span>`:''}</li>`).join('')}</ul>`:''}
+${N[e.id]&&N[e.id].length?`<div class="fix"><h3 style="margin-top:6px">한국어 편과 견줘 고칠 곳</h3><ul>${N[e.id].map(s=>`<li>${x(s)}</li>`).join('')}</ul></div>`:''}
+<div class="foot"><button class="arrow" data-go="${i-1}" ${i?'':'disabled'}>← 이전</button><button class="arrow" data-go="${i+1}" ${i<E.length-1?'':'disabled'}>다음 →</button></div>
+</div></section>`}).join('');
+const deck=document.getElementById('deck'),secs=[...deck.children],btns=[...document.querySelectorAll('nav button')];
+const go=i=>{if(i<0||i>=secs.length)return;deck.scrollTo({left:secs[i].offsetLeft});};
+const mark=()=>{const i=Math.round(deck.scrollLeft/deck.clientWidth);btns.forEach((b,k)=>b.setAttribute('aria-current',k==i));};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-i],[data-go]');if(b){go(+(b.dataset.i??b.dataset.go));window.scrollTo({top:0});}});
+document.addEventListener('keydown',e=>{const i=Math.round(deck.scrollLeft/deck.clientWidth);if(e.key=='ArrowRight')go(i+1);if(e.key=='ArrowLeft')go(i-1);});
+deck.addEventListener('scroll',()=>requestAnimationFrame(mark));mark();
+addEventListener('claude:export',ev=>ev.detail.setRows('#deck',E.flatMap(e=>e.turns.map(r=>({편:e.id,제목:e.title,화자:r[0]=='A'?'나':e.b,그리스어:r[1],뜻:r[2].replace(/\{name\}/g,'나')})))));
+}
+</script></body></html>
