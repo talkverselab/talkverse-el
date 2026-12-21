@@ -102,6 +102,10 @@ class Dialogue {
   /// 절벽구간 단계(L1~L4, 편 파일의 `cliff`). 옛 묶음은 빈 문자열.
   final String cliff;
 
+  /// 묶음 이름(편 파일의 `series`, 서버 원고). 값이 있는 편(「토크버스 필수 회화」)은 L1 주제 목록 맨 위 줄로 모이고 「★ 필수」 뱃지가 붙는다 — 편 id 는 코드에 두지 않는다(2026-12-14, vi b8ba227d).
+  final String series;
+  bool get essential => series.isNotEmpty;
+
   /// 이용권 없이 열리는 편(편 파일의 `free`). L1 의 절반과 L2·L3·L4(여행) 다섯 편씩 — 서버 원고로 바꿀 수 있다.
   final bool free;
 
@@ -120,6 +124,7 @@ class Dialogue {
     this.targets = const [],
     this.domain = '',
     this.cliff = '',
+    this.series = '',
     this.free = false,
   }) : sceneM = scene;
 
@@ -138,6 +143,7 @@ class Dialogue {
     return Dialogue(
       domain: domain,
       cliff: j['cliff'] as String? ?? '',
+      series: j['series'] as String? ?? '',
       free: j['free'] == true,
       key: j['id'] as String,
       scene: j['scene'] as String? ?? '',

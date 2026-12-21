@@ -80,7 +80,8 @@ for ep in eps:
     if fn and ep['b'] == fn[0]: j['speakers_f'] = {'A': '{name}', 'B': fn[3]}
     p = OUT / 'R1' / dom / f"{ep['id']}.json"; p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(json.dumps(j, ensure_ascii=False, indent=1) + '\n', encoding='utf-8'); files.append(f"R1/{dom}/{ep['id']}.json")
-(OUT / 'index.json').write_text(json.dumps({'episodes': files}, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+keep = [e for e in json.load(open(OUT / 'index.json', encoding='utf-8'))['episodes'] if e.startswith('R1/essential/')]  # 필수 회화(tv_build_el.py)는 맨 앞에 남긴다
+(OUT / 'index.json').write_text(json.dumps({'episodes': keep + files}, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
 c = json.load(open(R / 'assets/data/curriculum_el.json', encoding='utf-8')); ch = False
 for k, (lv, desc) in enumerate((('l1', 'L1 · 짧은 채팅과 대화'), ('l2', 'L2 · 긴 채팅과 대화'))):
     if ids.get(lv) and c['stages'][k].get('dialogueIds') != ids[lv]: c['stages'][k].update(dialogueIds=ids[lv], desc=desc); ch = True

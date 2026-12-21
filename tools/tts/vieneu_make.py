@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+import sys as _s; _s.exit("그리스어앱: 베트남어 복사본 도구(voices_vi.json·vi 계획용) — 그리스어 음성은 plan_from_dialogue.py·run_all.py(TTS_ENGINE=vox). 12-13")
 """남부 회화 음성을 VieNeu-TTS 남부 프리셋으로 만든다(2026-11-08 결정: MOSS 남부 억양 실패 → VieNeu, Apache 2.0·상업 사용 명시·남부 목소리 8개). 북부는 MOSS 그대로.
 조각 목록은 ttslib.seg_files 를 그대로 써서 pack.py 가 턴별 mp4·R2·D1 로 올린다. 감정은 지시할 수 없어 감정 열은 기록으로만 남는다.
   <vieneu venv>/bin/python tools/tts/vieneu_make.py --lang vi <wav폴더> <편id>...    (pip install vieneu, onnxruntime==1.22.1 — 1.31 은 HF 캐시 경로 검사로 실패)

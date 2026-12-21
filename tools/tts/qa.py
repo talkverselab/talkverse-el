@@ -1,14 +1,13 @@
 #!/usr/bin/env python3
 """생성된 문장 조각을 받아쓰기로 검사하고, 나쁜 조각의 재생성 작업을 만든다(mlx-whisper 필요).
-  python qa.py --lang vi <wav폴더> <편id>... [--jobs <moss_jobs.json>]   결과는 <wav폴더>/qa.json 에 쌓인다(조각 → sim·dur·tries·ok)
-성조 부호를 둔 채 소문자로 바꾸고 공백·문장부호를 빼서 견준다. 나쁨 = 비슷함 0.72 미만 또는 길이가 음절 수에 견줘 지나치게 길거나 짧음.
+  python qa.py <wav폴더> <편id>... [--jobs <moss_jobs.json>]   결과는 <wav폴더>/qa.json 에 쌓인다(조각 → sim·dur·tries·ok)
+그리스어 글자만 남겨(강세 부호 지우고 끝 시그마 ς→σ) 견준다(띄어쓰기·문장부호 무시). 나쁨 = 비슷함 0.72 미만 또는 길이가 글자 수에 견줘 지나치게 길거나 짧음.
 재생성본은 PC 의 out/retake/<편>/<조각>.t<N>.wav — 받아 온 뒤 다시 돌리면 가장 잘 나온 판을 본 파일로 고른다. 세 번 해도 나쁘면 가장 나은 판을 쓰고 qa.json 에 ok=false 로 남긴다."""
-import difflib, glob, json, os, re, shutil, subprocess, sys
+import difflib, glob, json, os, re, shutil, subprocess, sys, unicodedata
 import mlx_whisper
 import ttslib as L
 M = 'mlx-community/whisper-large-v3-turbo'
-MIN = float(os.environ.get('QA_MIN', '0.72'))   # 합격선(uk 2026-11-23 바뀐 줄 0.85). 이 값으로 새로 잰 조각엔 min 을 남겨 pack.py 가 미달 줄을 목록에서 뺀다
-norm = lambda s: re.sub(r'[\W_]+', '', s.lower(), flags=re.U)   # 베트남어: 성조 부호 포함 소문자, 공백·문장부호 제거
+norm = lambda s: re.sub(r'[^α-ω]', '', ''.join(c for c in unicodedata.normalize('NFD', s.lower()) if not unicodedata.combining(c)).replace('ς', 'σ'))   # 그리스어: 강세 지우고 글자만 남겨 견준다(띄어쓰기·문장부호 무시)
 
 
 def dur(f):
@@ -22,14 +21,14 @@ def peak(f):
 
 
 def score(f, text):
-    w = norm(text); n = len(text.split()); d = dur(f)
+    w = norm(text); d = dur(f)
     if d <= 0 or peak(f) < -30:            # 거의 무음으로 나온 조각(생성 실패)
         return 0.0, d
-    if d > 1.8 + 0.62 * n or d < 0.08 * n:   # 음절(띄어쓴 단위) 기준
+    if d > 2.0 + 0.17 * len(w) or d < 0.025 * len(w):
         return 0.0, d
-    if n <= 1:                            # 한 음절은 받아쓰기를 믿을 수 없다 — 길이만 본다
+    if len(w) <= 3:                       # 서너 글자는 받아쓰기를 믿을 수 없다 — 길이만 본다
         return (1.0 if d <= 2.0 else 0.0), d
-    g = norm(mlx_whisper.transcribe(f, path_or_hf_repo=M, language='vi', condition_on_previous_text=False)['text'])
+    g = norm(mlx_whisper.transcribe(f, path_or_hf_repo=M, language='el', condition_on_previous_text=False)['text'])
     return difflib.SequenceMatcher(None, w, g).ratio(), d
 
 
@@ -47,19 +46,17 @@ def main():
                 q.update(sim=0.0, ok=False); bad += 1; continue
             if 'sim' not in q:
                 q['sim'], q['dur'] = score(f, text)
-                if MIN != 0.72:
-                    q['min'] = MIN
             for c in sorted(glob.glob(f'{wav}/retake/{k[:-4]}.t*.wav')):          # 받아 온 재생성본 중 더 나은 것을 본 파일로
                 s, d = score(c, text)
                 if s > q['sim']:
                     shutil.copy(c, f); q['sim'], q['dur'] = s, d
                 os.remove(c)
-            q['ok'] = q['sim'] >= q.get('min', 0.72)
+            q['ok'] = q['sim'] >= 0.72
             if not q['ok']:
                 bad += 1
-                if jobs_out and q['tries'] < 3:   # --jobs 없이 채점만 할 때는 시도 수를 올리지 않는다
+                if q['tries'] < 3:
                     q['tries'] += 1
-                    jobs.append({'out': f"{L.LANG}/retake/{k[:-4]}.t{q['tries']}.wav", 'text': text, 'language': 'Vietnamese', 'reference': f'out/ref_{L.LANG}/{voice}_{emo}.wav', 'seed': 42 + 97 * q['tries']})
+                    jobs.append({'out': f"el/retake/{k[:-4]}.t{q['tries']}.wav", 'text': text, **L.lang(), 'reference': f'out/ref_el/{voice}_{emo}.wav', 'seed': 42 + 97 * q['tries']})
     json.dump(Q, open(qf, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     if jobs_out:
         json.dump(jobs, open(jobs_out, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)

@@ -1,4 +1,5 @@
 #!/usr/bin/python3
+import sys as _s; _s.exit("그리스어앱: 베트남어 복사본 도구(voices_vi.json·vi 계획용) — 그리스어 음성은 plan_from_dialogue.py·run_all.py(TTS_ENGINE=vox). 12-13")
 """회화 파일의 감정 열 → 감정 계획 자동 생성. 감정을 손으로 다시 적지 않게 한다(사용자 지시 2026-11-07).
   python3 tools/tts/make_plan.py [편id...]    (없으면 감정 열이 있는 남부 편 전부)
 턴의 `segs`([감정, 본문] 목록)가 있으면 그 감정들, 없으면 `emotion`. 여자판은 `segs_f`·`emotion_f` 가 있으면 `turns_f` 에 넣는다.

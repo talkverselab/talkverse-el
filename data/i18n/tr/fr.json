@@ -721,7 +721,9 @@
 "계속 풀기": "Continuer",
 "그만두기": "Arrêter",
 "단어 · 플래시카드": "Mots · Cartes mémoire",
-"이 기기에는 그리스어 음성이 없어 소리가 나지 않아요. 기기 설정에서 그리스어 음성을 내려받아 주세요.": "Cet appareil n'a pas de voix grecque, donc aucun son n'est émis. Téléchargez une voix grecque dans les réglages de l'appareil."
+"이 기기에는 그리스어 음성이 없어 소리가 나지 않아요. 기기 설정에서 그리스어 음성을 내려받아 주세요.": "Cet appareil n'a pas de voix grecque, donc aucun son n'est émis. Téléchargez une voix grecque dans les réglages de l'appareil.",
+"토크버스 필수 회화": "Dialogues essentiels Talkverse",
+"★ 필수": "★ Essentiel"
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",

@@ -1,30 +1,25 @@
 #!/usr/bin/python3
-"""감정 계획 → PC 작업 파일(D:\\tts_test\\job). language 'Vietnamese'. PC 출력은 ref_<lang>/, <lang>/<편>/ 로 나눈다(같은 이름의 다른 언어 파일을 건너뛰지 않게).
-  python3 tools/tts/make_jobs.py --lang vi <출력폴더> --refs [편id...]   쓰이는 (목소리, 감정) 참고 음성 → vox_jobs.json 에 덧붙임
-  python3 tools/tts/make_jobs.py --lang vi <출력폴더> <편id>...          문장 조각 → moss_jobs.json 에 덧붙임 (out/<lang>/<편>/<턴>_<조각>_<c|m|f>.wav)
-같은 파일에 덧붙이므로 남부·북부를 차례로 돌리면 PC 를 한 번만 돌려도 된다. 새로 만들려면 파일을 먼저 지운다."""
-import json, os, sys
+"""감정 계획 → PC 작업 파일(D:\\tts_test\\job 에 넣는다). 그리스어 = language 'Greek'(MOSS 때만).
+  python3 tools/tts/make_jobs.py <출력폴더> --refs [편id...]   쓰이는 (목소리, 감정) 참고 음성 → vox_jobs.json (편을 주면 그 편들만)
+  PC 출력은 out/el/<편>/, 참고 음성은 out/ref_el/ 에 둔다(편 id·목소리 이름이 언어와 같아 다른 언어 결과가 있으면 건너뛰어 버림) — 일본어 out/ref/ 와 이름(am·af·man_y…)이 겹쳐 건너뛰기 때문.
+  python3 tools/tts/make_jobs.py <출력폴더> <편id>...          문장 조각 → moss_jobs.json (out/el/<편>/<턴>_<조각>_<c|m|f>.wav)
+  TTS_ENGINE=vox 면 문장 작업에 language 칸을 넣지 않는다(run_all 이 vox_jobs.json 으로 바꿔 2060 VoxCPM2 로 보낸다)."""
+import json, sys
 import ttslib as L
 
 
-def add(path, rows):
-    old = json.load(open(path, encoding='utf-8')) if os.path.exists(path) else []
-    seen = {x['out'] for x in old}
-    old += [r for r in rows if r['out'] not in seen]
-    json.dump(old, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=0); print(os.path.basename(path), len(old))
-
-
 def main():
-    out, eps = sys.argv[1], sys.argv[2:]; G = L.LANG; D = L.DIALECT
+    out, eps = sys.argv[1], sys.argv[2:]
     if eps and eps[0] == '--refs':
         ids = eps[1:] or L.planned()
         need = sorted({(v, e) for ep in ids for _, v, e, _ in L.seg_files(ep)})
-        vox = [{'out': f'ref_{G}/{v}_base.wav', 'text': L.V['base_text'][D], 'instruct': L.desc(v)} for v in sorted({v for v, _ in need})]
+        vox = [{'out': f'ref_el/{v}_base.wav', 'text': L.V['base_text'], 'instruct': L.V['voices'][v]['desc']} for v in sorted({v for v, _ in need})]
         for v, e in need:
-            E = L.V['emotions'][e]
-            vox.append({'out': f'ref_{G}/{v}_{e}.wav', 'text': E[D], 'instruct': f"{L.desc(v)}, {E['instruct']}", 'reference': f'out/ref_{G}/{v}_base.wav'})
-        add(f'{out}/vox_jobs.json', vox); return
-    add(f'{out}/moss_jobs.json', [{'out': f'{G}/{ep}/{f}', 'text': text, 'language': 'Vietnamese', 'reference': f'out/ref_{G}/{v}_{e}.wav'} for ep in eps for f, v, e, text in L.seg_files(ep)])
+            x, E = L.V['voices'][v], L.V['emotions'][e]
+            vox.append({'out': f'ref_el/{v}_{e}.wav', 'text': E['ref'], 'instruct': f"{x['desc']}, {E['instruct']}", 'reference': f'out/ref_el/{v}_base.wav'})
+        json.dump(vox, open(f'{out}/vox_jobs.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0); print(len(vox), 'vox'); return
+    moss = [{'out': f'el/{ep}/{f}', 'text': text, **L.lang(), 'reference': f'out/ref_el/{v}_{e}.wav'} for ep in eps for f, v, e, text in L.seg_files(ep)]
+    json.dump(moss, open(f'{out}/moss_jobs.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0); print(len(moss), 'moss')
 
 
 if __name__ == '__main__':
