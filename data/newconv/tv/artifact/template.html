@@ -55,7 +55,7 @@ ul{margin:0;padding-left:20px}li{margin:3px 0}
 const D=JSON.parse(document.getElementById('data').textContent),E=D.eps,N=D.notes||{};
 const x=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const nm=s=>x(s).replace(/\{name\}/g,'나');
-document.getElementById('st').textContent=`${E.length}편 · ${E.reduce((a,e)=>a+e.turns.length,0)}줄 · tv_06~10 은 12-21 새로 씀(검수 전)`;
+document.getElementById('st').textContent=`${E.length}편 · ${E.reduce((a,e)=>a+e.turns.length,0)}줄 · 열 편 모두 Fable 작성(12-21) · 검수 전`;
 document.getElementById('nav').innerHTML=E.map((e,i)=>`<button data-i="${i}">${i+1}</button>`).join('');
 document.getElementById('deck').innerHTML=E.map((e,i)=>{const t=e.topic||['','',''];const n=+e.id.slice(-2);return `<section class="ep" id="${x(e.id)}" aria-label="${x(e.title)}"><div>
 <span class="tag">${x(e.id)} · ${x(t[2]||'')}${n>5?'<span class="new">새 편</span>':''}</span>
@@ -64,7 +64,7 @@ document.getElementById('deck').innerHTML=E.map((e,i)=>{const t=e.topic||['','',
 <p class="scene">${nm(e.scene)} — B: ${x(e.b)} (${x(e.bko)})</p>
 ${e.turns.map((r,k)=>`<div class="row ${r[0]=='A'?'a':'b'}${k==e.turns.length-1?' last':''}"><div class="who">${r[0]=='A'?'나':x(e.b.slice(0,2))}</div><div class="bub"><div class="gr" lang="el">${x(r[1])}</div><div class="ko">${nm(r[2])}</div></div></div>`).join('')}
 ${e.expr.length?`<h3>외울 표현</h3><ul>${e.expr.map(p=>`<li><b lang="el">${x(p[0])}</b> — ${x(p[1])}${p[2]?` <span style="opacity:.7">(${x(p[2])})</span>`:''}</li>`).join('')}</ul>`:''}
-${N[e.id]&&N[e.id].length?`<div class="fix"><h3 style="margin-top:6px">한국어 편과 견줘 고칠 곳</h3><ul>${N[e.id].map(s=>`<li>${x(s)}</li>`).join('')}</ul></div>`:''}
+${N[e.id]&&N[e.id].length?`<div class="fix"><h3 style="margin-top:6px">12-14 판에서 바뀐 것 · 남은 의문</h3><ul>${N[e.id].map(s=>`<li>${x(s)}</li>`).join('')}</ul></div>`:''}
 <div class="foot"><button class="arrow" data-go="${i-1}" ${i?'':'disabled'}>← 이전</button><button class="arrow" data-go="${i+1}" ${i<E.length-1?'':'disabled'}>다음 →</button></div>
 </div></section>`}).join('');
 const deck=document.getElementById('deck'),secs=[...deck.children],btns=[...document.querySelectorAll('nav button')];
