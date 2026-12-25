@@ -3,7 +3,7 @@
 "cliff/curve_el.json": "994b11147d3a",
 "cliff/domains_el.json": "d35b83d9fd1c",
 "cliff/levels_el.json": "21794f56ece3",
-"cliff/words_el.json": "777d2dcb3421",
+"cliff/words_el.json": "665921ed719f",
 "dialogues/el_flirt_dialogues.json": "7a7d5c2ce49d",
 "dialogues/el_r1_dialogues.json": "7a7d5c2ce49d",
 "dialogues/el_r2_dialogues.json": "7a7d5c2ce49d",
@@ -94,5 +94,5 @@
 "sentences/el_scene_cards.json": "0ec5fb0575a1",
 "sentences/l0_situations.json": "f25cd5e1ea3e"
 },
-"rev": 6
+"rev": 7
 }
