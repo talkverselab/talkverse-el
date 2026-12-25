@@ -18,10 +18,7 @@ import '../core/app_prefs.dart';
 import '../core/embed_env.dart';
 import '../core/pane.dart';
 import '../core/theme.dart';
-import '../widgets/self_addr.dart';
-import '../widgets/home_map.dart';
 import 'sense_course_screen.dart' show LessonVideo;
-import 'keyboard_practice_screen.dart' show KeyboardData;
 
 /// 토크버스 커리큘럼 L0 — 자주 쓰는 문장 200개, 하루 20문장 × 10일(첫 100 = L0 5일, 둘째 100 = 둘째 주).
 /// 11·12일째 = 보충 35문장(2026-12-01, L0 낱말 120개 중 앞 200문장에 없던 것을 채움).
@@ -81,9 +78,10 @@ class L0Data {
   static const perDay = 12; // 2026-12-03 사용자: 12문장씩 묶어 L1 처럼(새 단어 → 문법 한 장 → 문장 → 플래시카드 → 말하기)
   static final Map<String, Future<List<L0Item>>> _f = {};
   static void clear() => _f.clear();
+  static const sentenceAsset = 'sentences/el_l0_sentences.json'; // 그리스어는 호칭·방언 판이 없다 — 한 벌
   static Future<List<L0Item>> load() =>
-      _f['${AppPrefs.regionKey}:${AppPrefs.addr}'] ??= () async {
-        final all = parse(await ScriptSync.instance.load(KeyboardData.sentenceAsset().replaceFirst('assets/data/', '')));
+      _f[AppPrefs.regionKey] ??= () async {
+        final all = parse(await ScriptSync.instance.load(sentenceAsset));
         try {
           return arrange(all, parseSits(await ScriptSync.instance.load(sitAsset)));
         } catch (_) {
@@ -324,10 +322,7 @@ class _L0CourseScreenState extends State<L0CourseScreen> {
   @override
   void initState() {
     super.initState();
-    WidgetsBinding.instance.addPostFrameCallback((_) async {
-      await ensureSelfAddr(context);
-      _load();
-    });
+    _load();
   }
 
   Future<void> _load() async {
@@ -417,14 +412,6 @@ class _L0CourseScreenState extends State<L0CourseScreen> {
                     ],
                   ),
                 ),
-                if (L0Data.sits.isNotEmpty) ...[
-                  const SizedBox(height: 14),
-                  _map(all),
-                  const Padding(
-                    padding: EdgeInsets.fromLTRB(4, 8, 4, 0),
-                    child: Text('장소를 누르면 그곳의 상황이 펼쳐져요', style: TextStyle(fontSize: 12, color: AppTheme.muted)),
-                  ),
-                ],
                 for (var d = 1; d <= L0Data.dayCount(all); d++) ...[
                   if (d == 1)
                     Padding(
@@ -444,48 +431,6 @@ class _L0CourseScreenState extends State<L0CourseScreen> {
             ),
     );
   }
-
-  bool _doneDay(int d) => _days.contains('$d') && (d == 1 || _rev.contains('$d'));
-
-  /// 동네 지도 — 장소 핀 = 그곳에서 쓰는 상황 묶음들. 핀 위 숫자 = 끝낸 묶음 수.
-  Widget _map(List<L0Item> all) => FutureBuilder<List<MapPlace>>(
-        future: MapPlace.load(),
-        builder: (context, snap) {
-          final days = <String, List<int>>{};
-          for (final (i, t) in L0Data.sits.indexed) {
-            (days[t.place] ??= []).add(i + 1);
-          }
-          final places = [for (final p in snap.data ?? const <MapPlace>[]) if (days.containsKey(p.id)) p];
-          return PlaceMap(
-            key: const ValueKey('l0-map'),
-            places: places,
-            done: {for (final p in places) p.id: days[p.id]!.where(_doneDay).length},
-            onTap: (p) => showModalBottomSheet<void>(
-              context: context,
-              showDragHandle: true,
-              backgroundColor: AppTheme.paper,
-              builder: (sheet) => SafeArea(
-                child: ListView(
-                  shrinkWrap: true,
-                  padding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
-                  children: [
-                    Padding(
-                      padding: const EdgeInsets.only(bottom: 10),
-                      child: Row(children: [
-                        Text(p.emoji, style: const TextStyle(fontSize: 26)),
-                        const SizedBox(width: 10),
-                        Text('${p.name} · 상황 ${days[p.id]!.length}개',
-                            style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900, color: AppTheme.ink)),
-                      ]),
-                    ),
-                    for (final d in days[p.id]!) _dayRow(all, d, before: () => Navigator.pop(sheet)),
-                  ],
-                ),
-              ),
-            ),
-          );
-        },
-      );
 
   Widget _dayRow(List<L0Item> all, int d, {VoidCallback? before}) {
     final done = _days.contains('$d') && (d == 1 || _rev.contains('$d'));

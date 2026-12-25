@@ -19,7 +19,7 @@ HAN = re.compile('[가-힣]')
 VI = re.compile('[α-ωΑ-Ωά-ώ]')   # 그리스어 글자(변수 이름은 vi 도구 그대로)
 SKIP = {'rd', 'rd_n', 'rd_f', 'read', 'reading', '_meta', 'lemmas', 'lemmas_f', 'x', 'south', 'north'}
 CTX = ('el', 'vi', 'tl', 'word', 'text', 'tl_f', 'phrase', 'q', 'a')
-AREAS = ['sentences', 'grammar', 'particles', 'functionwords', 'alphabet', 'tone_drill.json', 'cliff', 'words', 'wordsets', 'opi', 'map_places.json', 'curriculum_el.json', 'dialogues']
+AREAS = ['sentences', 'grammar', 'particles', 'functionwords', 'alphabet', 'cliff', 'words', 'opi', 'map_places.json', 'curriculum_el.json', 'dialogues']
 
 
 def walk(o, out, key=''):

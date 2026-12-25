@@ -10,7 +10,6 @@ import '../core/platform.dart';
 import '../core/theme.dart';
 import '../widgets/account_section.dart';
 import '../widgets/dialect_toggle.dart';
-import '../widgets/home_map.dart';
 import '../widgets/dream_sky.dart';
 import 'about_screen.dart';
 import 'ui_lang_select_screen.dart';
@@ -717,35 +716,6 @@ class _PanePlaceholder extends StatelessWidget {
         textAlign: TextAlign.center,
         style: TextStyle(color: AppTheme.muted, fontWeight: FontWeight.w600),
       ),
-    ),
-  );
-}
-
-/// 탐색 → 동네 지도(장소 핀 = 주제, Grok UX 시안 03). 홈에서 여기로 옮김.
-// ignore: unused_element
-class _MapScreen extends StatelessWidget {
-  const _MapScreen();
-
-  @override
-  Widget build(BuildContext context) => Scaffold(
-    backgroundColor: AppTheme.washed,
-    appBar: AppBar(
-      backgroundColor: AppTheme.washed,
-      foregroundColor: AppTheme.ink,
-      surfaceTintColor: Colors.transparent,
-      elevation: 0,
-      title: const Text(
-        '동네 지도',
-        style: TextStyle(
-          color: AppTheme.ink,
-          fontSize: 17,
-          fontWeight: FontWeight.w800,
-        ),
-      ),
-    ),
-    body: ListView(
-      padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
-      children: const [HomeMap()],
     ),
   );
 }

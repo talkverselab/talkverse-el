@@ -1,50 +1,20 @@
-import 'package:greek_universe/widgets/episode_grammar_intro.dart';
-import 'dart:io';
-
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:greek_universe/screens/keyboard_practice_screen.dart';
 import 'package:greek_universe/screens/l0_course_screen.dart';
 
 /// 토크버스 커리큘럼 L0 — 하루 20문장 10일, 2일차부터 누적 복습, 달성률.
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
-  final all = L0Data.arrange(
-    L0Data.parse(File(KeyboardData.sentenceAsset('em', true)).readAsStringSync()),
-    L0Data.parseSits(File('assets/data/sentences/l0_situations.json').readAsStringSync()),
-  );
+  // 그리스어 L0 문장은 아직 없다(원고 작성 중) — 셈과 화면은 만든 문장 30개로 본다
+  final all = [for (var i = 0; i < 30; i++) L0Item('x$i', 'Καλημέρα $i', '', '안녕 $i')];
 
-  test('235문장을 상황 19묶음으로 — 빠지는 문장 없이, 누적 복습은 앞 묶음 전부', () {
-    expect(all.length, 235);
-    expect(all.map((x) => x.id).toSet().length, 235);
-    expect(L0Data.dayCount(all), 19);
-    expect(L0Data.titleOf(all, 1), '첫 인사');
+  test('상황 표가 없으면 12문장씩 자르고, 누적 복습은 앞 묶음 전부', () {
+    expect(L0Data.dayCount(all), 3);
     expect(L0Data.newOf(all, 1).length, 12);
-    expect(L0Data.newOf(all, 1).first.id, 's01');
+    expect(L0Data.newOf(all, 3).length, 6);
     expect(L0Data.reviewOf(all, 1), isEmpty);
     expect(L0Data.reviewOf(all, 2).length, 12);
-    expect([for (var d = 1; d <= 19; d++) L0Data.newOf(all, d).length].reduce((a, b) => a + b), 235);
-    for (var d = 1; d <= 19; d++) {
-      expect(L0Data.newOf(all, d).length, inInclusiveRange(12, 14));
-    }
-    // 상황 표가 없는 목록은 12문장씩 자른다
-    final plain = [for (var i = 0; i < 30; i++) L0Item('x$i', 'a', '', '')];
-    expect(L0Data.dayCount(plain), 3);
-    expect(L0Data.newOf(plain, 3).length, 6);
-  });
-
-  test('묶음마다 새 단어(앞 묶음에 나온 것은 빼고)와 문법 사항이 뽑힌다', () async {
-    SharedPreferences.setMockInitialValues({});
-    final w1 = await L0Data.wordsOf(all, 1), w2 = await L0Data.wordsOf(all, 2);
-    expect(w1, isNotEmpty);
-    expect(w1.map((w) => w.word).toSet().intersection(w2.map((w) => w.word).toSet()), isEmpty);
-    final pts = await EpisodeGrammarIntro.points();
-    var none = 0;
-    for (var d = 1; d <= L0Data.dayCount(all); d++) {
-      if (EpisodeGrammarIntro.hitsOf(L0Data.asDialogue(L0Data.newOf(all, d), d), pts).isEmpty) none++;
-    }
-    expect(none, lessThanOrEqualTo(2));
   });
 
   test('달성률과 안내 문구', () {

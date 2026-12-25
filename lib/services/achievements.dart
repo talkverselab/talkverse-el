@@ -6,7 +6,6 @@ import '../core/app_prefs.dart';
 import '../core/embed_env.dart';
 import '../data/repositories/alphabet_repository.dart';
 import '../data/repositories/dialogue_repository.dart';
-import '../screens/keyboard_practice_screen.dart';
 import '../screens/l0_course_screen.dart';
 import '../screens/sense_course_screen.dart';
 import '../screens/word_freq_screen.dart' show cliffUnitCount;
@@ -149,11 +148,6 @@ class Achieve {
     final senseDone = senseIds.fold<int>(0, (s, id) => s + (reads[id] ?? 0).clamp(0, SenseCourse.readsToFinish));
     final senseOnce = senseIds.where((id) => (reads[id] ?? 0) >= 1).length;
 
-    // 키보드
-    final kb = await _safe(() async => (await KeyboardData.load()).length, 0);
-    final kbDone = (await KeyboardProgress.done()).length.clamp(0, kb == 0 ? 9999 : kb);
-
-
     // 절벽 단어 — 플래시카드를 끝낸 묶음
     final cliffUnits = (await marks('cliff_unit')).length;
     final cliffAll = await _safe(() => cliffUnitCount(), 145); // 단계·분야별 묶음 수
@@ -172,15 +166,15 @@ class Achieve {
     final badges = [
       AchBadge('alpha1', '🔡', '낯선 글자 10개', '글자와 발음 1단계를 모두 듣기', step1.isNotEmpty && alphaSeen.containsAll(step1)),
       AchBadge('alpha', '🔤', '글자 박사', '글자와 발음을 모두 듣기', has('alpha')),
-      AchBadge('kb1', '⌨️', '첫 타자', '키보드 연습 한 묶음 끝내기', kbDone >= 1),
-      AchBadge('kb', '🖋️', '타자 완주', '키보드 연습을 모두 끝내기', has('keyboard')),
       AchBadge('sense1', '🧠', '감각의 시작', '언어감각 한 회 읽기', senseDone >= 1),
       AchBadge('sense1x', '📖', '언어감각 한 바퀴', '언어감각을 한 번씩 모두 읽기', senseIds.isNotEmpty && senseOnce >= senseIds.length),
       AchBadge('sense', '🎓', '언어감각 완주', '언어감각을 세 번씩 모두 읽기', has('sense')),
-      AchBadge('l0d1', '🌱', 'L0 첫날', 'L0 첫날 문장 보기', l0Done >= 1),
-      AchBadge('l0half', '🌿', 'L0 절반', 'L0 묶음을 절반 보기', l0Done * 2 >= l0Days),
-      AchBadge('l0', '🌳', 'L0 완주', 'L0 문장을 끝까지 보기', has('l0')),
-      AchBadge('l0k100', '💯', '문장 100개', '말할 수 있는 L0 문장 100개', l0Known >= 100),
+      if (l0.isNotEmpty) ...[ // 그리스어 L0 문장이 들어올 때까지 받을 수 없는 배지는 숨긴다(12-25)
+        AchBadge('l0d1', '🌱', 'L0 첫날', 'L0 첫날 문장 보기', l0Done >= 1),
+        AchBadge('l0half', '🌿', 'L0 절반', 'L0 묶음을 절반 보기', l0Done * 2 >= l0Days),
+        AchBadge('l0', '🌳', 'L0 완주', 'L0 문장을 끝까지 보기', has('l0')),
+        AchBadge('l0k100', '💯', '문장 100개', '말할 수 있는 L0 문장 100개', l0Known >= 100),
+      ],
       AchBadge('dlg1', '💬', '첫 회화', '회화 한 편 끝까지 보기', dlgDone >= 1),
       AchBadge('dlg10', '🗨️', '회화 10편', '회화 10편 끝까지 보기', dlgDone >= 10),
       AchBadge('dlg50', '📚', '회화 50편', '회화 50편 끝까지 보기', dlgDone >= 50),

@@ -18,10 +18,11 @@ void main() {
     for (final a in s0.areas) {
       expect(a.total, greaterThan(0), reason: a.key);
     }
-    expect(s0.areas.map((a) => a.key), containsAll(['alpha', 'tone', 'keyboard', 'sense', 'l0', 'dlg_L1', 'dlg_L4', 'cliff']));
-    expect(s0.area('alpha')!.total, 53); // 남부 — ngã 칸 없음
+    expect(s0.areas.map((a) => a.key), containsAll(['alpha', 'sense', 'dlg_L1', 'dlg_L2', 'cliff']));
+    expect(s0.area('alpha')!.total, 40);
+    expect(s0.badges.where((b) => b.id.startsWith('l0') || b.id.startsWith('kb')), isEmpty); // 받을 길이 없는 배지는 없다
     await Achieve.mark('cliff_unit', '1');
-    await Achieve.mark('alpha', 'v_aw');
+    await Achieve.mark('alpha', 'v_alpha');
     final s1 = await Achieve.snapshot();
     expect(s1.badges.firstWhere((b) => b.id == 'cliff1').earned, isTrue);
     expect(s1.area('alpha')!.done, 1);
@@ -43,7 +44,7 @@ void main() {
       await t.pump();
     }
     expect(find.byKey(const ValueKey('ach-overall')), findsOneWidget);
-    expect(find.byKey(const ValueKey('ach-area-l0')), findsOneWidget);
+    expect(find.byKey(const ValueKey('ach-area-dlg_L1')), findsOneWidget);
     expect(find.byKey(const ValueKey('ach-badge-streak7'), skipOffstage: false), findsOneWidget);
     expect(t.takeException(), isNull);
   });

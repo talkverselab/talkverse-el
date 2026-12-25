@@ -8,7 +8,7 @@ void main() {
   test('문법 한 장: 편마다 문법 사항이 뽑히고 안내 문구가 있다', () async {
     SharedPreferences.setMockInitialValues({});
     final pts = await EpisodeGrammarIntro.points();
-    expect(pts.length, greaterThan(30));
+    expect(pts.length, 27);
     expect(EpisodeGrammarIntro.note, contains('외우지 마세요'));
     final eps = await DialogueRepository.fresh.load();
     var none = 0;

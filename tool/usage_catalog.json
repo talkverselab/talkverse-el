@@ -1,6 +1,55 @@
 {
- "build": 3,
  "pages": [
+  {
+   "page": "tv_01",
+   "tier": "free",
+   "title": "피자 세 판, 전화번호 열 자리"
+  },
+  {
+   "page": "tv_02",
+   "tier": "free",
+   "title": "점심은 세 시에"
+  },
+  {
+   "page": "tv_03",
+   "tier": "free",
+   "title": "월요일부터"
+  },
+  {
+   "page": "tv_04",
+   "tier": "free",
+   "title": "5분 더"
+  },
+  {
+   "page": "tv_05",
+   "tier": "free",
+   "title": "3천 유로짜리 집"
+  },
+  {
+   "page": "tv_06",
+   "tier": "free",
+   "title": "커피는 남자, 소녀는 중성"
+  },
+  {
+   "page": "tv_07",
+   "tier": "free",
+   "title": "한 명인데 「여러분」"
+  },
+  {
+   "page": "tv_08",
+   "tier": "free",
+   "title": "야니스는 이름이 네 개"
+  },
+  {
+   "page": "tv_09",
+   "tier": "free",
+   "title": "먹어? 먹었어?"
+  },
+  {
+   "page": "tv_10",
+   "tier": "free",
+   "title": "한 번 걸게, 매일 걸게"
+  },
   {
    "page": "l1_sh_01",
    "tier": "free",
@@ -100,6 +149,121 @@
    "page": "l1_sh_20",
    "tier": "pro",
    "title": "떠나는 날"
+  },
+  {
+   "page": "l2_lg_01",
+   "tier": "free",
+   "title": "꿈에서 봤어"
+  },
+  {
+   "page": "l2_lg_02",
+   "tier": "free",
+   "title": "첫 통화"
+  },
+  {
+   "page": "l2_lg_03",
+   "tier": "free",
+   "title": "사진 속 그 여자"
+  },
+  {
+   "page": "l2_lg_04",
+   "tier": "free",
+   "title": "깜짝 방문"
+  },
+  {
+   "page": "l2_lg_05",
+   "tier": "free",
+   "title": "아버님의 질문"
+  },
+  {
+   "page": "l2_lg_06",
+   "tier": "pro",
+   "title": "집 보러 가기"
+  },
+  {
+   "page": "l2_lg_07",
+   "tier": "pro",
+   "title": "오토바이 사고"
+  },
+  {
+   "page": "l2_lg_08",
+   "tier": "pro",
+   "title": "범인은 변호사"
+  },
+  {
+   "page": "l2_lg_09",
+   "tier": "pro",
+   "title": "첫 출근"
+  },
+  {
+   "page": "l2_lg_10",
+   "tier": "pro",
+   "title": "한 시간을 기다렸어"
+  },
+  {
+   "page": "l2_lg_11",
+   "tier": "pro",
+   "title": "게임 한 판"
+  },
+  {
+   "page": "l2_lg_12",
+   "tier": "pro",
+   "title": "언니의 결혼식"
+  },
+  {
+   "page": "l2_lg_13",
+   "tier": "pro",
+   "title": "은행에서"
+  },
+  {
+   "page": "l2_lg_15",
+   "tier": "pro",
+   "title": "호텔 방"
+  },
+  {
+   "page": "l2_lg_16",
+   "tier": "pro",
+   "title": "잠 못 드는 밤"
+  },
+  {
+   "page": "l2_lg_17",
+   "tier": "pro",
+   "title": "숙제 검사"
+  },
+  {
+   "page": "l2_lg_18",
+   "tier": "pro",
+   "title": "이웃집 개"
+  },
+  {
+   "page": "l2_lg_19",
+   "tier": "pro",
+   "title": "돈 좀 빌려 줘"
+  },
+  {
+   "page": "l2_lg_21",
+   "tier": "pro",
+   "title": "면접"
+  },
+  {
+   "page": "l2_lg_22",
+   "tier": "pro",
+   "title": "아기 보기"
+  },
+  {
+   "page": "l2_lg_24",
+   "tier": "pro",
+   "title": "지갑을 도둑맞다"
+  },
+  {
+   "page": "l2_lg_25",
+   "tier": "pro",
+   "title": "우리 어디로 가는 걸까"
+  },
+  {
+   "page": "l2_lg_26",
+   "tier": "pro",
+   "title": "헬스장의 그 여자"
   },
   {
    "page": "sense/L1-talk",

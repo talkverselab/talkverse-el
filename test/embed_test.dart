@@ -5,16 +5,16 @@ import 'package:greek_universe/embed.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
-  test('옛 저장 이름을 vi_ 로 한 번 옮기고, 학습자 이름은 그대로 둔다', () async {
+  test('옛 저장 이름을 el_ 로 한 번 옮기고, 학습자 이름은 그대로 둔다', () async {
     SharedPreferences.setMockInitialValues({'dialect': 'north', 'done_episodes': ['r1:a'], 'learner_name': 'Min', 'iap_owned2': '{}'});
     await migrateStorage();
     final p = await SharedPreferences.getInstance();
-    expect(p.getString('vi_dialect'), 'north');
-    expect(p.getStringList('vi_done_episodes'), ['r1:a']);
-    expect(p.getString('vi_iap_owned2'), '{}');
+    expect(p.getString('el_dialect'), 'north');
+    expect(p.getStringList('el_done_episodes'), ['r1:a']);
+    expect(p.getString('el_iap_owned2'), '{}');
     expect(p.containsKey('dialect'), false);
     expect(p.getString('learner_name'), 'Min');
-    expect(p.getBool('vi_storage_migrated_v1'), true);
+    expect(p.getBool('el_storage_migrated_v1'), true);
   });
   test('통합 모드 경로·글꼴·client', () {
     Embed.embedded = true;
