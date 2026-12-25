@@ -47,17 +47,8 @@ dev_dependencies:
   flutter_lints: ^6.0.0
 
   # Launcher icons
-  flutter_launcher_icons: ^0.14.1
 
-# 앱 아이콘: daydream 연두(#C7FFD6) 배경 + 다크 말풍선 + 흰 "Vt"
-# (branding/icons/A-vietnamese.svg → tool/make_icon_vi.py 로 PNG 생성)
-flutter_launcher_icons:
-  android: true
-  ios: true
-  image_path: "assets/icon/vi_icon.png"
-  adaptive_icon_background: "#C7FFD6"
-  adaptive_icon_foreground: "assets/icon/vi_icon_fg.png"
-  remove_alpha_ios: true
+# 앱 아이콘(Ω)은 android/.../mipmap-*·ios/.../AppIcon.appiconset 의 파일을 직접 둔다(12-25 uk 제작). 아이콘 생성 도구는 쓰지 않음 — 옛 「Vt」로 되돌아간다.
 
 flutter:
   uses-material-design: true
@@ -109,9 +100,8 @@ flutter:
     - assets/data/dialogues/north/
     - assets/data/opi/
     - assets/data/map_places.json
-    # 브랜딩 이미지 / 아이콘
+    # 브랜딩 이미지
     - assets/images/
-    - assets/icon/
     # 캐릭터/무기 스프라이트 (GPT 생성 → tool/import_assets3.py로 슬라이스)
     - assets/character/
     - assets/weapons/
