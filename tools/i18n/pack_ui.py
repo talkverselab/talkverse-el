@@ -38,6 +38,12 @@ def main():
                 bad += 1; continue
             t.append([k, v])
         t.sort(key=lambda x: -len(PH.sub('', x[0])))
+        # 이름이 든 회화 문장 틀을 뒤에 함께 싣는다 — 빌드 17 까지의 앱은 영어 뜻풀이의 틀을 고른 언어보다 먼저 써서
+        # 이 문장들이 영어로 나온다. 화면 문구 묶음은 그보다 먼저 실리므로 깔린 앱도 고쳐진다(12-26). 지우지 말 것.
+        ct = json.loads((ROOT / f'data/i18n/content_tr/{code}/all.json').read_text(encoding='utf-8'))
+        for k, v in ct.items():
+            if '{name}' in k and v and k.count('{name}') == v.count('{name}') and not HAN.search(v):
+                t.append([k.replace('{name}', '{0}'), v.replace('{name}', '{0}')])
         han = sum(1 for k, v in d.get('s', {}).items() if k in S and v and HAN.search(v))
         (out_dir / f'{code}.json').write_text(json.dumps({'s': s, 't': t}, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
         print(f'{code}: 문장 {len(s)}/{len(S)} · 틀 {len(t)}/{len(T)} · 뺀 틀 {bad} · 한글 남아 뺀 문장 {han}')

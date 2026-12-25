@@ -103,12 +103,11 @@ class UiLang {
       _t = const [];
       return;
     }
-    final s = <String, String>{};
-    final t = <(RegExp, String)>[];
     // 화면 문구 묶음(앱 안 + 서버 원고) → 학습 자료 뜻풀이 묶음(기기에 받아 둔 것, 고른 언어 것만)
-    final texts = <String>[];
+    String? ui;
+    final contents = <String>[];
     try {
-      texts.add(await ScriptSync.instance.load('i18n/$want.json'));
+      ui = await ScriptSync.instance.load('i18n/$want.json');
     } catch (_) {}
     // 고른 언어의 뜻풀이가 아직 없으면 영어 뜻풀이라도 — 그 위에 고른 언어 것을 얹는다
     var content = false;
@@ -116,12 +115,34 @@ class UiLang {
       try {
         final f = await _contentFile(c);
         if (f.existsSync()) {
-          texts.add(await f.readAsString());
+          contents.add(await f.readAsString());
           content = true;
         }
       } catch (_) {}
     }
-    for (final text in texts) {
+    final (s, t) = merge(ui, contents);
+    if (want != code) return;
+    // 다 읽은 뒤에 한꺼번에 바꾼다 — 다시 읽는 사이에 한국어가 비치지 않게
+    _memo.clear();
+    _content = content;
+    _s = s;
+    _t = t;
+    if (fetch) {
+      if (want != 'en') _fetchContent('en').ignore();
+      _fetchContent(want).ignore();
+    }
+  }
+
+  /// 묶음을 한 표로 합친다. [contents] 는 뒤로 갈수록 우선(영어 → 고른 언어).
+  /// 문장(s)은 나중 것이 이기고 틀(t)은 먼저 맞는 것이 이기므로, 틀은 화면 문구 → 고른 언어 → 영어 차례로 쌓는다
+  /// (12-26 — 이름이 든 문장이 다른 언어 화면에서 영어로 나오던 것).
+  @visibleForTesting
+  static (Map<String, String>, List<(RegExp, String)>) merge(String? ui, List<String> contents) {
+    final s = <String, String>{};
+    final ts = <List<(RegExp, String)>>[];
+    for (final text in [?ui, ...contents]) {
+      final t = <(RegExp, String)>[];
+      ts.add(t);
       try {
         final j = json.decode(text) as Map<String, dynamic>;
         (j['s'] as Map<String, dynamic>? ?? const {}).forEach((k, v) {
@@ -142,16 +163,19 @@ class UiLang {
         }
       } catch (_) {/* 묶음이 없으면 한국어 그대로 */}
     }
-    if (want != code) return;
-    // 다 읽은 뒤에 한꺼번에 바꾼다 — 다시 읽는 사이에 한국어가 비치지 않게
+    final first = ui == null ? const <(RegExp, String)>[] : ts.removeAt(0);
+    return (s, [...first, for (final t in ts.reversed) ...t]);
+  }
+
+  /// 시험용 — 묶음을 앱과 같은 차례로 얹는다.
+  @visibleForTesting
+  static void debugUse(String c, String? ui, List<String> contents) {
+    code = c;
     _memo.clear();
-    _content = content;
+    final (s, t) = merge(ui, contents);
     _s = s;
     _t = t;
-    if (fetch) {
-      if (want != 'en') _fetchContent('en').ignore();
-      _fetchContent(want).ignore();
-    }
+    _content = contents.isNotEmpty;
   }
 
   /// 학습 자료 뜻풀이 묶음 — 언어마다 크므로(수만 문장) 고른 언어 것만, 서버 자리
