@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""토크버스 필수 회화 5편(data/newconv/tv/tv.txt) → 앱 편 파일 assets/data/dialogues/south/R1/essential/tv_0N.json + index.json 맨 앞.
+"""토크버스 필수 회화(data/newconv/tv/tv.txt + tv_06_10.txt, 12-25 두 파일) → 앱 편 파일 assets/data/dialogues/south/R1/essential/tv_0N.json + index.json 맨 앞.
   <simplemma 가 있는 python> tools/newconv/tv_build_el.py
 편마다 cliff L1 · series 「토크버스 필수 회화」(앱이 이 값으로 L1 주제 목록 맨 위 줄·★ 필수 뱃지를 붙인다 — 편 id 는 코드에 없음) · free · 끝줄 twist.
 독음·낱말 칩은 app_build_el.py 와 같은 규칙(translit_el.hangul · coverage_el.lemmas). 2026-12-14 uk 전달 사용자 지시."""
@@ -28,12 +28,15 @@ def chips(el, names):
 
 
 eps, cur = [], None
-for l in open(R / 'data/newconv/tv/tv.txt', encoding='utf-8'):
+lines = [l for f in ('tv.txt', 'tv_06_10.txt') if (R / 'data/newconv/tv' / f).exists()
+         for l in open(R / 'data/newconv/tv' / f, encoding='utf-8')]
+for l in lines:
     l = l.rstrip('\n')
+    if l.startswith('#주제|') and cur: cur['level'] = l.split('|')[3].strip() if len(l.split('|')) > 3 else 'L1'; continue
     if not l or l.startswith('#'): continue
     if l.startswith('@'):
         i, b, bko, bg, title, scene = l[1:].split('|')
-        cur = {'id': i, 'b': b, 'bko': bko, 'bg': bg, 'title': title, 'scene': scene, 'turns': [], 'expr': []}; eps.append(cur)
+        cur = {'id': i, 'b': b, 'bko': bko, 'bg': bg, 'title': title, 'scene': scene, 'turns': [], 'expr': [], 'level': 'L1'}; eps.append(cur)
     elif l.startswith('+|'): cur['expr'].append(l.split('|')[1:])
     else:
         s, el, ko = l.split('|'); cur['turns'].append((s, el, ko))
@@ -46,7 +49,8 @@ for ep in eps:
     j = {'id': ep['id'], 'region': 'R1', 'variant': 'south', 'place': 'life', 'domain': ['life'], 'title': ep['title'], 'emoji': '⭐',
          'scene': ep['scene'], 'speakers': {'A': '{name}', 'B': ep['bko']}, 'register': 'polite', 'flags': [],
          'expressions': [x[0] for x in ep['expr']], 'expr_notes': [{'el': x[0], 'ko': x[1], 'use': x[2]} for x in ep['expr']],
-         'b_gender': ep['bg'], 'cliff': 'L1', 'series': SERIES, 'free': True, 'turns': turns}
+         'b_gender': ep['bg'], 'cliff': 'L1',  # 필수 회화는 단계와 상관없이 L1 맨 위 한 줄에 모은다 (주제 줄의 L2 는 원고 메모)
+         'series': SERIES, 'free': True, 'turns': turns}
     p = OUT / 'R1/essential' / f"{ep['id']}.json"; p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(json.dumps(j, ensure_ascii=False, indent=1) + '\n', encoding='utf-8'); files.append(f"R1/essential/{ep['id']}.json")
 idx = json.load(open(OUT / 'index.json', encoding='utf-8'))
