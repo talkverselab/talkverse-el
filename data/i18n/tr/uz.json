@@ -94,7 +94,6 @@
 "구독 해지: 아이폰 설정 → 내 이름(Apple ID) → 구독 → Talkverse → 구독 취소": "Obunani bekor qilish: iPhone Sozlamalari → Ismim (Apple ID) → Obunalar → Talkverse → Obunani bekor qilish",
 "그 밖의 말": "Boshqa so‘zlar",
 "그랩 기사와 길이 엇갈림": "Grab haydovchisi bilan topisha olmaslik",
-"그림 내려받는 중": "Rasmlar yuklab olinmoqda",
 "글자": "Harf",
 "글자 박사": "Harflar bilimdoni",
 "글자와 발음": "Harflar va talaffuz",
@@ -122,7 +121,6 @@
 "나보다 어린 사람과(남자)": "O‘zimdan kichik odam bilan (erkak)",
 "나보다 어린 사람과(여자)": "O‘zimdan kichik odam bilan (ayol)",
 "나중에": "Keyinroq",
-"나중에 — 앱 먼저 열기(뒤에서 계속 받음)": "Keyinroq — avval ilovani ochish (yuklash fonda davom etadi)",
 "남": "E",
 "남부": "Janubiy",
 "남부 발음과의 차이": "Janubiy talaffuzdan farqi",
@@ -529,7 +527,6 @@
 "채운 곡선 = 회화 음성 · 선 = 내 소리 — 문장은 판정 없이 겹쳐 보기만 해요": "To‘ldirilgan egri chiziq = suhbat ovozi · chiziq = mening ovozim — gaplar baholanmaydi, faqat ustma-ust ko‘rsatiladi",
 "채팅": "Chat",
 "처음 묶음으로": "Birinchi to‘plamga",
-"처음 한 번만 그림을 내려받습니다. 다음부터는 바로 열립니다.": "Rasmlar faqat birinchi marta yuklab olinadi. Keyingi safardan darhol ochiladi.",
 "처음부터": "Boshidan",
 "처음부터 다시": "Boshidan qaytadan",
 "처음부터 다시 만들기": "Boshidan qayta yaratish",
@@ -722,7 +719,21 @@
 "단어 · 플래시카드": "So‘zlar · Kartochkalar",
 "이 기기에는 그리스어 음성이 없어 소리가 나지 않아요. 기기 설정에서 그리스어 음성을 내려받아 주세요.": "Bu qurilmada yunon tilidagi ovoz yo'q, shuning uchun tovush chiqmaydi. Qurilma sozlamalaridan yunon ovozini yuklab oling.",
 "토크버스 필수 회화": "Talkverse majburiy suhbatlari",
-"★ 필수": "★ Majburiy"
+"★ 필수": "★ Majburiy",
+"그림·음성 내려받기": "Rasm va audioni yuklab olish",
+"그림·음성을 내려받는 중": "Rasm va audio yuklab olinmoqda",
+"회화 음성과 그림을 기기에 받아 두면 기다리지 않고 바로 듣고 볼 수 있어요.": "Suhbatlar audiosi va rasmlarni qurilmaga saqlab qo‘ysangiz, kutmasdan darhol tinglab, ko‘rishingiz mumkin.",
+"와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고, 설정에서 언제든 받을 수 있어요.": "Wi-Fi orqali yuklab olish tavsiya etiladi. “Keyinroq”ni tanlasangiz, hech narsa yuklanmaydi, istalgan payt Sozlamalarda yuklab olishingiz mumkin.",
+"그만 받기": "Yuklashni to‘xtatish",
+"모두 받았어요.": "Hammasi yuklab olindi.",
+"탭해서 확인": "Tekshirish uchun bosing",
+"지금 받기": "Hozir yuklab olish",
+"그만 받고 앱 열기": "Yuklashni to‘xtatib, ilovani ochish",
+"다시 받기": "Qayta yuklab olish",
+"앱 열기": "Ilovani ochish",
+"그림 내려받는 중": "Rasmlar yuklab olinmoqda",
+"나중에 — 앱 먼저 열기(뒤에서 계속 받음)": "Keyinroq — avval ilovani ochish (yuklash fonda davom etadi)",
+"처음 한 번만 그림을 내려받습니다. 다음부터는 바로 열립니다.": "Rasmlar faqat birinchi marta yuklab olinadi. Keyingi safardan darhol ochiladi."
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",
@@ -741,7 +752,6 @@
 "Tiếng Việt · {0}회": "Tiếng Việt · {0}-dars",
 "{0}\n인식: {1}": "{0}\nAniqlangan: {1}",
 "{0}  참고 점수 {1}": "{0}  taxminiy ball {1}",
-"{0} / {1}   ·   그림 {2}장 · 약 {3}MB": "{0} / {1}   ·   {2} ta rasm · taxminan {3}MB",
 "{0} 2개": "2 ta {0}",
 "{0} = {1}  ·  예: {2} ({3})": "{0} = {1}  ·  masalan: {2} ({3})",
 "{0} MB 받는 중…": "{0} MB yuklab olinmoqda…",
@@ -877,6 +887,9 @@
 "소리 나는 곳 · {0}": "Tovush hosil bo‘ladigan joy · {0}",
 "언어감각 익히기 {0}단계부터": "Til sezgisi {0}-bosqichdan",
 "{0}회": "{0}-dars",
-"언어감각 익히기 S{0}부터": "Til sezgisi S{0} dan"
+"언어감각 익히기 S{0}부터": "Til sezgisi S{0} dan",
+"파일 {0}개 · 약 {1}MB": "{0} ta fayl · taxminan {1}MB",
+"파일 {0}개를 받지 못했어요.": "{0} ta fayl yuklab olinmadi.",
+"{0} / {1}   ·   그림 {2}장 · 약 {3}MB": "{0} / {1}   ·   {2} ta rasm · taxminan {3}MB"
 }
 }

@@ -94,7 +94,6 @@
 "구독 해지: 아이폰 설정 → 내 이름(Apple ID) → 구독 → Talkverse → 구독 취소": "Abo kündigen: iPhone-Einstellungen → dein Name (Apple-ID) → Abonnements → Talkverse → Abo kündigen",
 "그 밖의 말": "Sonstige Wörter",
 "그랩 기사와 길이 엇갈림": "Den Grab-Fahrer verpasst",
-"그림 내려받는 중": "Bilder werden heruntergeladen",
 "글자": "Buchstaben",
 "글자 박사": "Buchstaben-Profi",
 "글자와 발음": "Buchstaben und Aussprache",
@@ -122,7 +121,6 @@
 "나보다 어린 사람과(남자)": "Mit jemandem, der jünger ist als ich (Mann)",
 "나보다 어린 사람과(여자)": "Mit jemandem, der jünger ist als ich (Frau)",
 "나중에": "Später",
-"나중에 — 앱 먼저 열기(뒤에서 계속 받음)": "Später — erst die App öffnen (Download läuft im Hintergrund weiter)",
 "남": "Mann",
 "남부": "Süden",
 "남부 발음과의 차이": "Unterschiede zur südlichen Aussprache",
@@ -529,7 +527,6 @@
 "채운 곡선 = 회화 음성 · 선 = 내 소리 — 문장은 판정 없이 겹쳐 보기만 해요": "Gefüllte Kurve = Dialogaufnahme · Linie = deine Stimme — bei Sätzen wird nur übereinandergelegt, nicht bewertet",
 "채팅": "Chat",
 "처음 묶음으로": "Zum ersten Set",
-"처음 한 번만 그림을 내려받습니다. 다음부터는 바로 열립니다.": "Die Bilder werden nur beim ersten Mal heruntergeladen. Danach öffnet es sich sofort.",
 "처음부터": "Von vorn",
 "처음부터 다시": "Noch einmal von vorn",
 "처음부터 다시 만들기": "Von Grund auf neu erstellen",
@@ -723,7 +720,21 @@
 "단어 · 플래시카드": "Wörter · Karteikarten",
 "이 기기에는 그리스어 음성이 없어 소리가 나지 않아요. 기기 설정에서 그리스어 음성을 내려받아 주세요.": "Auf diesem Gerät gibt es keine griechische Stimme, daher ist nichts zu hören. Bitte lade in den Geräteeinstellungen eine griechische Stimme herunter.",
 "토크버스 필수 회화": "Talkverse-Pflichtdialoge",
-"★ 필수": "★ Pflicht"
+"★ 필수": "★ Pflicht",
+"그림·음성 내려받기": "Bilder und Audio herunterladen",
+"그림·음성을 내려받는 중": "Bilder und Audio werden heruntergeladen",
+"회화 음성과 그림을 기기에 받아 두면 기다리지 않고 바로 듣고 볼 수 있어요.": "Speichere die Dialog-Audios und Bilder auf deinem Gerät, dann kannst du sie sofort und ohne Wartezeit anhören und ansehen.",
+"와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고, 설정에서 언제든 받을 수 있어요.": "Wir empfehlen den Download über WLAN. Mit „Später“ wird nichts heruntergeladen; du kannst es jederzeit in den Einstellungen nachholen.",
+"그만 받기": "Download stoppen",
+"모두 받았어요.": "Alles ist heruntergeladen.",
+"탭해서 확인": "Zum Prüfen tippen",
+"지금 받기": "Jetzt herunterladen",
+"그만 받고 앱 열기": "Download stoppen und App öffnen",
+"다시 받기": "Erneut herunterladen",
+"앱 열기": "App öffnen",
+"그림 내려받는 중": "Bilder werden heruntergeladen",
+"나중에 — 앱 먼저 열기(뒤에서 계속 받음)": "Später — erst die App öffnen (Download läuft im Hintergrund weiter)",
+"처음 한 번만 그림을 내려받습니다. 다음부터는 바로 열립니다.": "Die Bilder werden nur beim ersten Mal heruntergeladen. Danach öffnet es sich sofort."
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",
@@ -742,7 +753,6 @@
 "Tiếng Việt · {0}회": "Tiếng Việt · {0}-mal",
 "{0}\n인식: {1}": "{0}\nErkannt: {1}",
 "{0}  참고 점수 {1}": "{0}  Richtwert {1}",
-"{0} / {1}   ·   그림 {2}장 · 약 {3}MB": "{0} / {1}   ·   {2} Bilder · ca. {3} MB",
 "{0} 2개": "2 {0}",
 "{0} = {1}  ·  예: {2} ({3})": "{0} = {1}  ·  z. B. {2} ({3})",
 "{0} MB 받는 중…": "{0} MB werden heruntergeladen …",
@@ -878,6 +888,9 @@
 "소리 나는 곳 · {0}": "Artikulationsstelle · {0}",
 "언어감각 익히기 {0}단계부터": "Sprachgefühl ab Schritt {0}",
 "{0}회": "{0}-mal",
-"언어감각 익히기 S{0}부터": "Sprachgefühl ab S{0}"
+"언어감각 익히기 S{0}부터": "Sprachgefühl ab S{0}",
+"파일 {0}개 · 약 {1}MB": "Dateien: {0} · ca. {1} MB",
+"파일 {0}개를 받지 못했어요.": "Nicht heruntergeladene Dateien: {0}",
+"{0} / {1}   ·   그림 {2}장 · 약 {3}MB": "{0} / {1}   ·   {2} Bilder · ca. {3} MB"
 }
 }

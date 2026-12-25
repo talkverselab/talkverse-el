@@ -102,7 +102,6 @@
 "그리스어 유니버스": "Vũ trụ tiếng Hy Lạp",
 "그리스어로 말해 보세요": "Hãy nói bằng tiếng Hy Lạp",
 "그리스어를 잘 못 해요.": "Tôi nói tiếng Hy Lạp không giỏi lắm.",
-"그림 내려받는 중": "Đang tải hình",
 "글쇠 뒤 모음 · 폰은 모음 길게": "Phím dấu trước, nguyên âm sau · Điện thoại: nhấn giữ nguyên âm",
 "글자": "Chữ cái",
 "글자 박사": "Bậc thầy chữ cái",
@@ -128,7 +127,6 @@
 "나보다 어린 사람과(남자)": "Với người nhỏ tuổi hơn bạn (nam)",
 "나보다 어린 사람과(여자)": "Với người nhỏ tuổi hơn bạn (nữ)",
 "나중에": "Để sau",
-"나중에 — 앱 먼저 열기(뒤에서 계속 받음)": "Để sau — mở ứng dụng trước (vẫn tải tiếp trong nền)",
 "남": "Nam",
 "남부": "Miền Nam",
 "남부 발음과의 차이": "Khác biệt với phát âm miền Nam",
@@ -515,7 +513,6 @@
 "채운 곡선 = 회화 음성 · 선 = 내 소리 — 문장은 판정 없이 겹쳐 보기만 해요": "Đường cong tô màu = giọng hội thoại · Đường kẻ = giọng của bạn — câu chỉ được chồng lên để xem, không chấm điểm",
 "채팅": "Trò chuyện",
 "처음 묶음으로": "Về bộ đầu tiên",
-"처음 한 번만 그림을 내려받습니다. 다음부터는 바로 열립니다.": "Hình chỉ được tải về một lần đầu. Từ lần sau sẽ mở ngay.",
 "처음부터": "Từ đầu",
 "처음부터 다시": "Làm lại từ đầu",
 "처음부터 다시 만들기": "Tạo lại từ đầu",
@@ -664,7 +661,21 @@
 "이 기기에는 그리스어 음성이 없어 소리가 나지 않아요. 기기 설정에서 그리스어 음성을 내려받아 주세요.": "Thiết bị này không có giọng đọc tiếng Hy Lạp nên không có âm thanh. Hãy tải giọng tiếng Hy Lạp trong phần cài đặt thiết bị.",
 "단어 · 플래시카드": "Từ vựng · Thẻ ghi nhớ",
 "토크버스 필수 회화": "Hội thoại thiết yếu Talkverse",
-"★ 필수": "★ Thiết yếu"
+"★ 필수": "★ Thiết yếu",
+"그림·음성 내려받기": "Tải hình ảnh và âm thanh",
+"그림·음성을 내려받는 중": "Đang tải hình ảnh và âm thanh",
+"회화 음성과 그림을 기기에 받아 두면 기다리지 않고 바로 듣고 볼 수 있어요.": "Lưu sẵn âm thanh hội thoại và hình ảnh vào máy để nghe và xem ngay, không phải chờ.",
+"와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고, 설정에서 언제든 받을 수 있어요.": "Nên tải qua Wi-Fi. Nếu chọn “Để sau”, ứng dụng sẽ không tải, và bạn có thể tải bất cứ lúc nào trong Cài đặt.",
+"그만 받기": "Dừng tải",
+"모두 받았어요.": "Đã tải xong tất cả.",
+"탭해서 확인": "Chạm để kiểm tra",
+"지금 받기": "Tải ngay",
+"그만 받고 앱 열기": "Dừng tải và mở ứng dụng",
+"다시 받기": "Tải lại",
+"앱 열기": "Mở ứng dụng",
+"그림 내려받는 중": "Đang tải hình",
+"나중에 — 앱 먼저 열기(뒤에서 계속 받음)": "Để sau — mở ứng dụng trước (vẫn tải tiếp trong nền)",
+"처음 한 번만 그림을 내려받습니다. 다음부터는 바로 열립니다.": "Hình chỉ được tải về một lần đầu. Từ lần sau sẽ mở ngay."
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",
@@ -681,7 +692,6 @@
 "ScriptSync: 상태 읽기 실패 {0}": "",
 "{0}\n인식: {1}": "{0}\nNhận dạng: {1}",
 "{0}  참고 점수 {1}": "{0}  Điểm tham khảo {1}",
-"{0} / {1}   ·   그림 {2}장 · 약 {3}MB": "{0} / {1}   ·   {2} hình · khoảng {3} MB",
 "{0} 2개": "{0} ×2",
 "{0} = {1}  ·  예: {2} ({3})": "{0} = {1}  ·  VD: {2} ({3})",
 "{0} MB 받는 중…": "Đang tải {0} MB…",
@@ -815,6 +825,9 @@
 "언어감각 익히기 {0}단계부터": "Cảm nhận ngôn ngữ từ giai đoạn {0}",
 "{0}회": "Buổi {0}",
 "언어감각 익히기 S{0}부터": "Cảm nhận ngôn ngữ từ S{0}",
-"{0} — 탭해서 변경": "{0} — chạm để đổi"
+"{0} — 탭해서 변경": "{0} — chạm để đổi",
+"파일 {0}개 · 약 {1}MB": "{0} tệp · khoảng {1}MB",
+"파일 {0}개를 받지 못했어요.": "Không tải được {0} tệp.",
+"{0} / {1}   ·   그림 {2}장 · 약 {3}MB": "{0} / {1}   ·   {2} hình · khoảng {3} MB"
 }
 }

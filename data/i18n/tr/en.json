@@ -94,7 +94,6 @@
 "구독 해지: 아이폰 설정 → 내 이름(Apple ID) → 구독 → Talkverse → 구독 취소": "Cancel subscription: iPhone Settings → your name (Apple ID) → Subscriptions → Talkverse → Cancel Subscription",
 "그 밖의 말": "Other words",
 "그랩 기사와 길이 엇갈림": "Missing the Grab driver",
-"그림 내려받는 중": "Downloading pictures",
 "글자": "Letters",
 "글자 박사": "Letter Master",
 "글자와 발음": "Letters & Sounds",
@@ -122,7 +121,6 @@
 "나보다 어린 사람과(남자)": "With someone younger than you (male)",
 "나보다 어린 사람과(여자)": "With someone younger than you (female)",
 "나중에": "Later",
-"나중에 — 앱 먼저 열기(뒤에서 계속 받음)": "Later — open the app first (downloads continue in the background)",
 "남": "M",
 "남부": "Southern",
 "남부 발음과의 차이": "Differences from Southern pronunciation",
@@ -529,7 +527,6 @@
 "채운 곡선 = 회화 음성 · 선 = 내 소리 — 문장은 판정 없이 겹쳐 보기만 해요": "Filled curve = dialogue audio · Line = your voice — sentences are only overlaid, with no scoring",
 "채팅": "Chat",
 "처음 묶음으로": "To the first set",
-"처음 한 번만 그림을 내려받습니다. 다음부터는 바로 열립니다.": "Pictures are downloaded only the first time. After that, it opens right away.",
 "처음부터": "From the start",
 "처음부터 다시": "Start over",
 "처음부터 다시 만들기": "Create again from scratch",
@@ -723,7 +720,21 @@
 "단어 · 플래시카드": "Words · Flashcards",
 "이 기기에는 그리스어 음성이 없어 소리가 나지 않아요. 기기 설정에서 그리스어 음성을 내려받아 주세요.": "This device has no Greek voice, so no sound will play. Please download a Greek voice in your device settings.",
 "토크버스 필수 회화": "Talkverse Essential Dialogues",
-"★ 필수": "★ Essential"
+"★ 필수": "★ Essential",
+"그림·음성 내려받기": "Download pictures & audio",
+"그림·음성을 내려받는 중": "Downloading pictures & audio",
+"회화 음성과 그림을 기기에 받아 두면 기다리지 않고 바로 듣고 볼 수 있어요.": "Save the dialogue audio and pictures to your device to hear and see them right away, without waiting.",
+"와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고, 설정에서 언제든 받을 수 있어요.": "We recommend downloading on Wi-Fi. If you choose “Later”, nothing is downloaded, and you can download any time in Settings.",
+"그만 받기": "Stop downloading",
+"모두 받았어요.": "Everything is downloaded.",
+"탭해서 확인": "Tap to check",
+"지금 받기": "Download now",
+"그만 받고 앱 열기": "Stop downloading and open the app",
+"다시 받기": "Download again",
+"앱 열기": "Open app",
+"그림 내려받는 중": "Downloading pictures",
+"나중에 — 앱 먼저 열기(뒤에서 계속 받음)": "Later — open the app first (downloads continue in the background)",
+"처음 한 번만 그림을 내려받습니다. 다음부터는 바로 열립니다.": "Pictures are downloaded only the first time. After that, it opens right away."
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",
@@ -742,7 +753,6 @@
 "Tiếng Việt · {0}회": "Tiếng Việt · Session {0}",
 "{0}\n인식: {1}": "{0}\nRecognized: {1}",
 "{0}  참고 점수 {1}": "{0}  Reference score {1}",
-"{0} / {1}   ·   그림 {2}장 · 약 {3}MB": "{0} / {1}   ·   {2} pictures · about {3}MB",
 "{0} 2개": "{0} ×2",
 "{0} = {1}  ·  예: {2} ({3})": "{0} = {1}  ·  e.g. {2} ({3})",
 "{0} MB 받는 중…": "Downloading {0} MB…",
@@ -878,6 +888,9 @@
 "소리 나는 곳 · {0}": "Where the sound is made · {0}",
 "언어감각 익히기 {0}단계부터": "Language Sense from stage {0}",
 "{0}회": "Session {0}",
-"언어감각 익히기 S{0}부터": "Language Sense from S{0}"
+"언어감각 익히기 S{0}부터": "Language Sense from S{0}",
+"파일 {0}개 · 약 {1}MB": "Files: {0} · about {1} MB",
+"파일 {0}개를 받지 못했어요.": "Files that couldn’t be downloaded: {0}",
+"{0} / {1}   ·   그림 {2}장 · 약 {3}MB": "{0} / {1}   ·   {2} pictures · about {3}MB"
 }
 }
