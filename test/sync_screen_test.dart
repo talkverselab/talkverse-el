@@ -105,6 +105,37 @@ void main() {
     expect(sync.downloading, isFalse);
     expect(sync.remaining, files);
 
+    // 받기·멈춤을 빨리 번갈아 눌러도 마지막이 멈춤이면 받지 않고, 마지막이 받기면 받는다(uk 12-25)
+    gate = Completer<void>();
+    sync.download().ignore();
+    await until(() => asked > n);
+    sync.cancel();
+    sync.download().ignore();
+    expect(sync.downloading, isTrue);
+    sync.cancel();
+    expect(sync.downloading, isFalse);
+    final m = asked;
+    await pause();
+    await pause();
+    expect(asked, m);
+    expect(sync.downloading, isFalse);
+    sync.download().ignore();
+    await until(() => asked > m);
+    sync.cancel();
+    final k = asked;
+    var ended = false;
+    sync.download().whenComplete(() => ended = true).ignore();
+    await until(() => asked > k);
+    expect(sync.downloading, isTrue);
+    sync.cancel();
+    await until(() => ended);
+    gate.complete();
+
+    // 성별이 바뀌어 받을 음성이 달라져도 다시 묻지 않는다
+    expect(await t.runAsync(() => sync.init(female: true)), isFalse);
+    expect(sync.remaining, files);
+    expect(await t.runAsync(() => sync.init()), isFalse);
+
     // ④ 다시 열어 끝까지 받는다
     await openFromSettings();
     await until(() => find.text('모두 받았어요.').evaluate().isNotEmpty);

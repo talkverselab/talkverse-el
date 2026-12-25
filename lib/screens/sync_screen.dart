@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
 
+import '../core/app_prefs.dart';
 import '../core/theme.dart';
 import '../services/content_sync.dart';
 
@@ -42,7 +43,7 @@ class _SyncScreenState extends State<SyncScreen> {
   }
 
   Future<void> _check() async {
-    final ok = await _sync.recheck();
+    final ok = await _sync.recheck(region: AppPrefs.regionKey, female: AppPrefs.isFemale);
     if (!mounted) return;
     setState(() => _step = !ok ? _Step.offline : (_sync.remaining == 0 ? _Step.done : _Step.ask));
   }

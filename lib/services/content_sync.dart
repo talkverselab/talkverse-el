@@ -57,7 +57,8 @@ class ContentSync {
   final ValueNotifier<SyncProgress> progress = ValueNotifier(const SyncProgress('idle', 0, 0, false));
   Directory? _dir;
   final Map<String, String> _index = {}; // 키(?v 뺀 것) → v
-  final Map<String, String> _wanted = {}; // 키 → v (이번 버전 목록)
+  final Map<String, String> _wanted = {}; // 키 → v (이번 버전 목록 — 이 기기·성별이 받을 것)
+  final Set<String> _all = {}; // 서버 목록 전체(두 성별·두 크기) — 버전 번호는 이것으로 센다
   String _base = 'https://auth.talkverse.uk/art';
   String? _wantedVersion;
   bool _large = false;
@@ -104,8 +105,10 @@ class ContentSync {
   }
 
   /// 설정에서 열 때 — 목록을 새로 받아 남은 것을 다시 센다. 못 받으면 false.
-  Future<bool> recheck() async {
-    await init(large: _large, region: _region, female: _female);
+  /// 켠 뒤에 바뀌었을 수 있는 방언·성별은 부르는 쪽이 지금 값을 준다.
+  Future<bool> recheck({required String region, required bool female}) async {
+    if (_cancel) await _running; // 멈추는 중이면 정리된 뒤에 — 목록을 비우고 다시 채우는 사이와 겹치지 않게
+    await init(large: _large, region: region, female: female);
     return progress.value.phase != 'offline';
   }
 
@@ -126,11 +129,15 @@ class ContentSync {
       final (w, s) = await (_get(client, wordsManifestUrl), _get(client, sceneManifestUrl)).wait;
       if (w == null || s == null) return false;
       _wanted.clear();
+      _all.clear();
       final wj = json.decode(w) as Map<String, dynamic>;
       _base = (wj['base'] as String? ?? _base).replaceAll(RegExp(r'/$'), '');
       for (final it in (wj['items'] as List? ?? const [])) {
         final k = (it as Map)['key_512'] as String?;
-        if (k != null) _put(k);
+        if (k != null) {
+          _all.add(k);
+          _put(k);
+        }
       }
       _applyScene(s);
       await prefs.setString(_prefScene, s);
@@ -143,7 +150,8 @@ class ContentSync {
           if (old != null) _applyAudio(e.key, old); // _wanted 를 비웠으니 저장본으로 다시 채운다
         }
       }
-      final keys = _wanted.entries.map((e) => '${e.key}@${e.value}').toList()..sort();
+      // 성별이나 화면 크기가 바뀌어도 같은 버전이어야 「나중에」 뒤에 다시 묻지 않는다(uk 12-25)
+      final keys = _all.toList()..sort();
       _wantedVersion = sha1.convert(utf8.encode(keys.join('\n'))).toString().substring(0, 16);
       return true;
     } catch (e) {
@@ -165,6 +173,7 @@ class ContentSync {
         final ep = m['episode'] as String?, k = m['key'] as String?, voice = m['voice'] as String?;
         final turn = m['turn'];
         if (ep == null || k == null || voice == null || turn is! int) continue;
+        _all.add(k);
         String s(String f) => m[f] is String ? m[f] as String : '';
         idx.putIfAbsent(ep, () => {}).putIfAbsent(turn, () => {})[voice] = AudioLine(k, (m['ms'] as num?)?.toInt() ?? 0, s('text'), s('rd'), s('ko'));
         if (region == _region && voice == mine) _put(k);
@@ -185,6 +194,9 @@ class ContentSync {
       for (final it in (sj['items'] as List? ?? const [])) {
         final m = it as Map<String, dynamic>;
         final k = (_large ? m['key_1168'] : m['key_584']) as String? ?? m['key_1168'] as String?;
+        for (final f in const ['key_584', 'key_1168']) {
+          if (m[f] case final String x) _all.add(x);
+        }
         final ep = m['episode'] as String?;
         final cut = m['cut'];
         if (k == null || ep == null || cut is! int) continue;
@@ -207,10 +219,18 @@ class ContentSync {
   /// 모자란 파일을 내려받는다(여러 번 불러도 한 번만 돈다). 끝나면 버전을 저장.
   Future<void>? _running;
   HttpClient? _client;
-  bool get downloading => _running != null && !_cancel;
+  bool _resume = false; // 멈추는 중에 「받기」를 다시 눌렀다 — 정리되면 새로 시작한다. 그사이 또 멈추면 꺼진다
+  bool get downloading => _running != null && (!_cancel || _resume);
   Future<void> download() {
     final r = _running;
-    if (r != null && _cancel) return r.then((_) => download()); // 멈추는 중이면 끝난 뒤 새로 시작
+    if (r != null && _cancel) {
+      _resume = true;
+      return r.then((_) {
+        if (_running == null && !_resume) return null; // 기다리는 사이 다시 멈췄다
+        _resume = false;
+        return download();
+      });
+    }
     return _running ??= _download().whenComplete(() => _running = null);
   }
 
@@ -252,6 +272,7 @@ class ContentSync {
   void cancel() {
     if (_running == null) return;
     _cancel = true;
+    _resume = false;
     _client?.close(force: true);
   }
 
