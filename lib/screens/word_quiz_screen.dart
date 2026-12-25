@@ -23,6 +23,20 @@ class QWord {
   const QWord(this.rank, this.vi, this.rd, this.ko);
 }
 
+/// 표제어를 고친 낱말(옛 글자 → 새 글자, 12-26) — 틀린 단어 기록의 열쇠가 글자라, 고쳐도 기록이 이어지게 한다.
+const kRenamedWords = {
+  'βιάζω': 'βιάζομαι',
+  'ανάμεσος': 'ανάμεσα',
+  'υποτίθεμαι': 'υποτίθεται',
+  'μέσης': 'μέση',
+  'κόλπος': 'κόλπο',
+  'πλάτος': 'πλάτη',
+  'παρασκευή': 'Παρασκευή',
+  'προσποιώ': 'προσποιούμαι',
+  'γερμανός': 'Γερμανός',
+};
+Set<String> _wrongSet(SharedPreferences p) => {for (final w in p.getStringList(pk(_kWrong)) ?? const <String>[]) kRenamedWords[w] ?? w};
+
 /// 단계별 끝 순위(그리스어 절벽 — word_freq_screen kCliffs: L1 끝 253, L2 끝 824, L3 끝 1,518).
 const kQuizStages = [('L0~L1', '1-253위', 253), ('L2까지', '1-824위', 824), ('전체', '1-1,518위', 1518)];
 
@@ -155,7 +169,7 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
 
   Future<void> _build() async {
     final p = await SharedPreferences.getInstance();
-    final wrong = (p.getStringList(pk(_kWrong)) ?? const []).toSet();
+    final wrong = _wrongSet(p);
     final uniq = <String, QWord>{for (final w in widget.words) w.vi: w}.values.toList()..shuffle(_rnd);
     uniq.sort((a, b) => (wrong.contains(b.vi) ? 1 : 0) - (wrong.contains(a.vi) ? 1 : 0));
     final picked = uniq.take(kWordQuizSize).toList()..shuffle(_rnd);
@@ -176,7 +190,7 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
 
   Future<void> _record(String vi, bool ok) async {
     final p = await SharedPreferences.getInstance();
-    final s = (p.getStringList(pk(_kWrong)) ?? const []).toSet();
+    final s = _wrongSet(p);
     ok ? s.remove(vi) : s.add(vi);
     await p.setStringList(pk(_kWrong), s.toList());
   }

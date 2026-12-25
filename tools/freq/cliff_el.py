@@ -21,6 +21,7 @@ SRC = sys.argv[2] if len(sys.argv) > 2 else os.path.expanduser('~/corpus/el/el_l
 OPTIONS = [2000, 2500, 3000]
 FREQ_TOP = 3000
 OUT_SCOPE = '학습범위 밖'
+CURSE = '12세 기준(욕설)'   # 목록에도 싣지 않는다(사용자 결정 12-26). 순위 번호는 비워 둔다
 
 
 def ends(f, start, targets):
@@ -45,7 +46,7 @@ def load_gloss():
         if line.startswith('#') or not line.strip():
             continue
         f = line.rstrip('\n').split('\t')
-        e = {'ko': f[1], 'name': False, 'x': None, 'r': None}
+        e = {'ko': f[1], 'name': False, 'x': None, 'r': None, 'w': None}
         for fl in f[2:]:
             if fl == 'N':
                 e['name'] = True
@@ -53,6 +54,8 @@ def load_gloss():
                 e['x'] = fl[2:]
             elif fl.startswith('R:'):
                 e['r'] = fl[2:]
+            elif fl.startswith('W:'):
+                e['w'] = fl[2:]
         g[f[0]] = e
     return g
 
@@ -69,9 +72,10 @@ GLUE = set('''ο να δεν και θα για ένας που τι από ότ
 βεβαίως διότι κιόλας εκ υπό αντί ενώ περίπου άλλος ποιος κάποιος όλος τέτοιος οποίος όποιος οποιοσδήποτε οτιδήποτε εκείνος αυτός
 μερικοί τόσος καθένας είμαι έχω μπορώ πρέπει θέλω γίνομαι υπάρχω οκ έι ωχ αχ μπα ντε μωρέ ουάου ώπα αμάν ούτως ωστόσο προτού
 έπειτα πιθανώς επομένως ύστερα αντίθετα άμα παρεμπιπτόντως άλλωστε εξάλλου κατευθείαν επιπλέον περί ενάντιος εφόσον αφότου ώσπου
-ανά συν υπέρ έως εντός διά προ ταυτόχρονα απευθείας μοναχά εξίσου περαιτέρω προηγουμένως ήτοι μέσης πας παν τούτος κείνος έστω
+ανάμεσα ανά συν υπέρ έως εντός διά προ ταυτόχρονα απευθείας μοναχά εξίσου περαιτέρω προηγουμένως ήτοι μέσης πας παν τούτος κείνος έστω
 εξής πρώτον δεύτερον επίτηδες ίσια ευχαρίστως οπωσδήποτε κυρίως πλέον καλώς'''.split())
-DOMAIN_FIX = {**{w: 'time' for w in 'δύο τρεις τέσσερις πέντε έξι επτά οκτώ εννιά δέκα δώδεκα είκοσι τριάντα πενήντα εκατό χίλιοι μηδέν'.split()},
+DOMAIN_FIX = {'μέση': 'place', 'κόλπο': 'society', 'πλάτη': 'body',
+              **{w: 'time' for w in 'δύο τρεις τέσσερις πέντε έξι επτά οκτώ εννιά δέκα δώδεκα είκοσι τριάντα πενήντα εκατό χίλιοι μηδέν'.split()},
               'καινούργιος': 'state', 'νέος': 'state', 'ζωή': 'people', 'θάνατος': 'body', 'εβδομάδα': 'time'}
 GREET = set('γεια καλημέρα καλησπέρα καληνύχτα αντίο ευχαριστώ παρακαλώ συγγνώμη συγχαρητήρια μπράβο ορίστε'.split())
 PEOPLE_W = set('εγώ εσύ εμείς εσείς κύριος κυρία δεσποινίς φίλος'.split())
@@ -231,6 +235,9 @@ def main():
     words, dom = [], {}
     for i, (w, _) in enumerate(rows[:N]):
         r = i + 1; e = G[w]
+        if e['x'] == CURSE:
+            continue
+        w = e['w'] or w     # W: = 화면에 보일 표제어
         reading = e['r'] or READ_FIX.get(w) or hangul(w)
         if e['x']:
             words.append({'rank': r, 'word': w, 'reading': '', 'ko': '', 'x': e['x']})
@@ -244,18 +251,19 @@ def main():
         e = G.get(w)
         if e is None or e['x']:
             continue
+        w = e['w'] or w
         freq.append({'rank': i + 1, 'word': w, 'reading': e['r'] or READ_FIX.get(w) or hangul(w), 'ko': e['ko']})
 
-    excl = {}
+    excl = {CURSE: sum(1 for w, _ in rows[:N] if G[w]['x'] == CURSE)}
     for x in words:
         if x.get('x') and x['x'] != OUT_SCOPE:
             excl[x['x']] = excl.get(x['x'], 0) + 1
 
     def learn(lo, hi):
-        return sum(1 for x in words[lo:hi] if 'x' not in x)
+        return sum(1 for x in words if lo < x['rank'] <= hi and 'x' not in x)
 
     def pick(lo, hi, cand):
-        got = [x['word'] for x in words[lo:hi] if 'x' not in x and x['word'] in cand]
+        got = [x['word'] for x in words if lo < x['rank'] <= hi and 'x' not in x and x['word'] in cand]
         return ' · '.join(got[:6])
 
     levels = {
