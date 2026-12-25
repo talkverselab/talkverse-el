@@ -16,7 +16,7 @@
 "dialogues/south/R1/chat/l1_sh_13.json": "4f94f52dd084",
 "dialogues/south/R1/chat/l1_sh_15.json": "50385a165753",
 "dialogues/south/R1/chat/l1_sh_17.json": "b3c63e188a84",
-"dialogues/south/R1/essential/tv_01.json": "b5a8ee898578",
+"dialogues/south/R1/essential/tv_01.json": "d4894c1d8181",
 "dialogues/south/R1/essential/tv_02.json": "522423ddff7b",
 "dialogues/south/R1/essential/tv_03.json": "011543a50ba2",
 "dialogues/south/R1/essential/tv_04.json": "e28b08b83fe7",
@@ -94,5 +94,5 @@
 "sentences/el_scene_cards.json": "0ec5fb0575a1",
 "sentences/l0_situations.json": "f25cd5e1ea3e"
 },
-"rev": 3
+"rev": 4
 }

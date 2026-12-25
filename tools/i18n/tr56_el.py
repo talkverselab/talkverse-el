@@ -27,7 +27,7 @@ Input rows: number<TAB>Korean<TAB>Greek (if any). \\n inside text means a line b
 
 Output JSON only, no other text: {{"<number>": "<translation>", ...}} with every number above. Empty string only if rule 4 says it cannot be translated."""
     (wd / 'p.txt').write_text(prompt)
-    r = subprocess.run(f'CLAUDE_CONFIG_DIR=$HOME/.claude-debug ~/.local/bin/claude -p --model claude-opus-5-6 --output-format json < p.txt', shell=True, cwd=wd, capture_output=True, text=True)
+    r = subprocess.run('CLAUDE_CONFIG_DIR="${CLAUDE_CONFIG_DIR:-$HOME/.claude-world}" ~/.local/bin/claude -p --model claude-opus-5-6 --output-format json < p.txt', shell=True, cwd=wd, capture_output=True, text=True)
     try:
         j = json.loads(r.stdout); mu = list(j.get('modelUsage', {}))
         t = j['result']; d = json.loads(t[t.find('{'):t.rfind('}') + 1])
