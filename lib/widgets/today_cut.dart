@@ -23,9 +23,9 @@ class TodayCut extends StatelessWidget {
         final parts = last?.split(':');
         final repo = (parts != null && parts.length == 2 ? DialogueRepository.byKey(parts[0]) : null) ?? DialogueRepository.r1;
         final id = parts != null && parts.length == 2 ? parts[1] : null;
-        return ValueListenableBuilder<Dialect>(
-          valueListenable: AppPrefs.dialectNotifier,
-          builder: (context, _, _) => FutureBuilder<List<Dialogue>>(
+        return ListenableBuilder(
+          listenable: DialogueRepository.changes,
+          builder: (context, _) => FutureBuilder<List<Dialogue>>(
             future: repo.load(),
             builder: (context, snap) {
               final list = snap.data;

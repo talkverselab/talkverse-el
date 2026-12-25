@@ -1,5 +1,6 @@
 import 'dart:convert';
 
+import 'package:flutter/foundation.dart';
 
 import '../../core/app_prefs.dart';
 import '../models/dialogue.dart';
@@ -59,12 +60,19 @@ class DialogueRepository {
   static List<DialogueRepository> get all => [r1, r2, flirt, fresh];
 
   /// 서버에서 새 원고를 받았으면 읽어 둔 회화를 버린다(다음 load 때 다시 읽음).
+  /// 열려 있는 목록 화면도 다시 읽게 [revision] 을 올린다(원고는 홈이 열린 뒤에 도착할 수 있다, 12-25).
   static void clearAll() {
     for (final r in all) {
       r._cache.clear();
       r._inflight.clear();
     }
+    revision.value++;
   }
+
+  static final ValueNotifier<int> revision = ValueNotifier(0);
+
+  /// 목록 화면이 듣는 것 — 방언이 바뀌거나 새 원고가 들어옴.
+  static final Listenable changes = Listenable.merge([AppPrefs.dialectNotifier, revision]);
 
   final Map<Dialect, List<Dialogue>> _cache = {};
   final Map<Dialect, Future<List<Dialogue>>> _inflight = {};
@@ -81,6 +89,7 @@ class DialogueRepository {
   }
 
   Future<List<Dialogue>> _loadIndex(Dialect d) async {
+    final rev = revision.value;
     // 북부판 = assets/data/dialogues/north/index.json(같은 편 id·같은 장면 컷). 없으면 남부판으로 대신
     String raw;
     var base = 'assets/data/dialogues/south/';
@@ -103,12 +112,13 @@ class DialogueRepository {
       final seg = files[i].split('/');
       out.add(Dialogue.fromEpisode(e, i + 1, domain: seg.length >= 3 ? seg[seg.length - 2] : ''));
     }
-    _cache[d] = out;
+    if (rev == revision.value) _cache[d] = out; // 읽는 사이에 새 원고가 들어왔으면 남기지 않는다
     return out;
   }
 
   Future<List<Dialogue>> _load(Dialect d) async {
     if (_assetPath.endsWith('index.json')) return _loadIndex(d);
+    final rev = revision.value;
     String raw;
     if (d == Dialect.north) {
       try {
@@ -125,7 +135,7 @@ class DialogueRepository {
     final list = ((map['dialogues'] as List<dynamic>?) ?? const [])
         .map((e) => Dialogue.fromJson(e as Map<String, dynamic>))
         .toList(growable: false);
-    _cache[d] = list;
+    if (rev == revision.value) _cache[d] = list;
     return list;
   }
 }

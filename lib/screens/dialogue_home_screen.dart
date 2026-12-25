@@ -52,6 +52,9 @@ class Domains {
   };
   static bool _loaded = false;
 
+  /// 서버 원고가 새로 들어오면 다시 읽는다.
+  static void clear() => _loaded = false;
+
   static String of(String raw) => merge[raw] ?? raw;
 
   static Future<void> ensure() async {
@@ -199,9 +202,9 @@ class DialogueHomeScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: AppTheme.washed,
       appBar: _bar(context, '회화'),
-      body: ValueListenableBuilder<Dialect>(
-        valueListenable: AppPrefs.dialectNotifier,
-        builder: (context, _, _) => ListView(
+      body: ListenableBuilder(
+        listenable: DialogueRepository.changes,
+        builder: (context, _) => ListView(
           padding: EdgeInsets.fromLTRB(16, 8, 16, 24 + bottomInset(context)),
           children: [
             const TodayCut(),
@@ -279,9 +282,9 @@ class DialogueLevelScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: AppTheme.washed,
       appBar: _bar(context, level.title, sub: level.sub),
-      body: ValueListenableBuilder<Dialect>(
-        valueListenable: AppPrefs.dialectNotifier,
-        builder: (context, _, _) => FutureBuilder<Map<String, List<DomainItem>>>(
+      body: ListenableBuilder(
+        listenable: DialogueRepository.changes,
+        builder: (context, _) => FutureBuilder<Map<String, List<DomainItem>>>(
           key: ValueKey(AppPrefs.regionKey),
           future: loadDomains(level),
           builder: (context, snap) {
@@ -362,9 +365,9 @@ class DialogueDomainScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: AppTheme.washed,
       appBar: _bar(context, '${domainEmoji(domain)} ${domainLabel(domain)}'.trim(), sub: level.title),
-      body: ValueListenableBuilder<Dialect>(
-        valueListenable: AppPrefs.dialectNotifier,
-        builder: (context, _, _) => FutureBuilder<Map<String, List<DomainItem>>>(
+      body: ListenableBuilder(
+        listenable: DialogueRepository.changes,
+        builder: (context, _) => FutureBuilder<Map<String, List<DomainItem>>>(
           key: ValueKey(AppPrefs.regionKey),
           future: loadDomains(level),
           builder: (context, snap) {
