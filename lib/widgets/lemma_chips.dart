@@ -46,6 +46,13 @@ class LemmaChips extends StatelessWidget {
   }
 }
 
+/// 칩에 싣는 짧은 뜻 — 먼저 옮기고 나서 첫 뜻만 자른다. 자른 한국어를 옮기면 표에 없거나
+/// 화면 문구(「이름」「일」 따위)의 번역이 나온다(12-26). 괄호 안의 설명은 뺀다.
+String firstGloss(String ko) {
+  final t = UiLang.show(ko).replaceAll(RegExp(r'\s*[(（][^()（）]*[)）]'), '');
+  return t.split(RegExp(r'[,;·/]')).map((x) => x.trim()).firstWhere((x) => x.isNotEmpty, orElse: () => t.trim());
+}
+
 class _Chip extends StatelessWidget {
   final String label;
   final String? gloss;
@@ -74,7 +81,7 @@ class _Chip extends StatelessWidget {
               const SizedBox(width: 5),
               ConstrainedBox(
                 constraints: const BoxConstraints(maxWidth: 110),
-                child: Text(gloss!.split(RegExp(r'[,;·/]')).first.trim(), maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: compact ? 10 : 11, color: AppTheme.ink2)),
+                child: Text(firstGloss(gloss!), maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: compact ? 10 : 11, color: AppTheme.ink2)),
               ),
             ],
           ]),

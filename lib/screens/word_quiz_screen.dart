@@ -23,6 +23,12 @@ class QWord {
   const QWord(this.rank, this.vi, this.rd, this.ko);
 }
 
+/// 퀴즈 결과의 틀린 단어 한 줄. 그리스어와 섞인 줄은 통째로 옮겨지지 않으므로 독음과 뜻을 따로 옮긴다.
+String missedLine(QWord w) {
+  final rd = UiLang.show(w.rd);
+  return '${w.vi}  ${rd.isEmpty ? '' : '[$rd] '}${UiLang.show(w.ko)}';
+}
+
 /// 표제어를 고친 낱말(옛 글자 → 새 글자, 12-26) — 틀린 단어 기록의 열쇠가 글자라, 고쳐도 기록이 이어지게 한다.
 const kRenamedWords = {
   'βιάζω': 'βιάζομαι',
@@ -232,7 +238,7 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
               for (final w in _missed)
                 Padding(
                   padding: const EdgeInsets.symmetric(vertical: 2),
-                  child: Text('${w.vi}  ${w.rd.isEmpty ? '' : '[${w.rd}] '}${w.ko}', textAlign: TextAlign.center, style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w700, color: AppTheme.ink)),
+                  child: Text(missedLine(w), textAlign: TextAlign.center, style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w700, color: AppTheme.ink)),
                 ),
             ],
             const SizedBox(height: 16),
