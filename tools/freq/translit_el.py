@@ -25,6 +25,7 @@ def syl(c, v, j=''):
 def phonemes(word):
     w = unicodedata.normalize('NFC', word.lower())
     out, i, n = [], 0, len(w)
+    hiatus = set()  # 강세가 있는 「이」 — 뒤 모음과 줄여 읽지 않는다
     plain = w.translate(ACC)
     while i < n:
         c, p = w[i], plain[i]
@@ -62,13 +63,16 @@ def phonemes(word):
             out.append(('C', 'ts')); i += 2; continue
         if two == 'τζ':
             out.append(('C', 'dz')); i += 2; continue
-        if p == nx and p in 'λσςτπκμνρ':
+        if p == nx and p in 'βλσςτπκμνρ':
             i += 1; continue
         if p == 'γ':
             # ε·ι 소리 앞 = 반모음 j
             rest = plain[i + 1:i + 3]
             if rest[:1] in ('ε', 'ι', 'η', 'υ') or rest in ('ει', 'οι', 'αι'):
-                out.append(('C', 'j')); i += 1; continue
+                out.append(('C', 'j'))
+                if nx_raw in 'ίήύ' or (rest in ('ει', 'οι') and w[i + 2] == 'ί'):
+                    hiatus.add(len(out))
+                i += 1; continue
             out.append(('C', 'ɣ')); i += 1; continue
         m = {'β': 'v', 'δ': 'ð', 'ζ': 'z', 'θ': 'θ', 'κ': 'k', 'λ': 'l', 'μ': 'm', 'ν': 'n', 'π': 'p', 'ρ': 'r', 'σ': 's', 'ς': 's',
              'τ': 't', 'φ': 'f', 'χ': 'x'}.get(p)
@@ -79,10 +83,10 @@ def phonemes(word):
         if p == 'ψ':
             out += [('C', 'p'), ('C', 's')]; i += 1; continue
         i += 1
-    # j + i(반모음 뒤 ι) + 모음: γιατί → j a
+    # j + i(반모음 뒤 ι) + 모음: γιατί → j a. 강세가 그 ι 에 있으면 줄지 않는다: υγεία → 이이아, ψυγείο → 프시이오
     res = []
     for k, (t, v) in enumerate(out):
-        if t == 'V' and v == 'i' and res and res[-1] == ('C', 'j') and k + 1 < len(out) and out[k + 1][0] == 'V':
+        if t == 'V' and v == 'i' and res and res[-1] == ('C', 'j') and k not in hiatus and k + 1 < len(out) and out[k + 1][0] == 'V':
             continue
         res.append((t, v))
     return res
